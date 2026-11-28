@@ -8,6 +8,7 @@ import { Loader2 } from "lucide-react";
 import { AddressAutocomplete, type AddressSuggestion } from "@/components/address-autocomplete";
 import { COUNTRIES } from "@/lib/countries";
 import { PasswordInput } from "@/components/password-input";
+import { trackAdsConversion } from "@/lib/ads-conversions";
 
 export function BusinessApplyForm({
   categories,
@@ -93,6 +94,8 @@ export function BusinessApplyForm({
       setError(data.error === "EMAIL_IN_USE" ? tAuth("emailInUse") : locale === "vi" ? "Có lỗi xảy ra, vui lòng thử lại." : locale === "fi" ? "Jokin meni pieleen, yritä uudelleen." : "Something went wrong, please try again.");
       return;
     }
+    // The salon exists now: count the sign-up for Google Ads before leaving the form.
+    trackAdsConversion("businessSignup");
     if (!isAuthenticated) {
       await signIn("credentials", {
         email: account.email,
