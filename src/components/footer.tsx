@@ -8,6 +8,7 @@ import { spotlightStrings } from "@/lib/business-landing/spotlight";
 import QRCode from "qrcode";
 import { BellRing, Check, Sparkles } from "lucide-react";
 import { FooterAppDownload } from "@/components/footer-app-download";
+import { CookieSettingsLink } from "@/components/cookie-consent";
 import { academyNavLabel, academyOwnerNavLabel } from "@/lib/academy/strings";
 import { wikiStrings } from "@/lib/wiki/strings";
 
@@ -153,7 +154,7 @@ export async function Footer() {
         />
       </div>
       <div className="border-t border-ink-100 py-4 text-center text-xs text-ink-400">
-        © {year} VaraaAi.Com — {t("rights")}
+        © {year} VaraaAi.Com — {t("rights")} · <CookieSettingsLink locale={locale} />
       </div>
     </footer>
   );

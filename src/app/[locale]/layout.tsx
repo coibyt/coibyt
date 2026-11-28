@@ -17,6 +17,8 @@ import "../globals.css";
 import { ogImage } from "@/lib/og-image";
 import { siteThemeFor } from "@/lib/platform-season";
 import { SiteSeasonStrip } from "@/components/site-season-strip";
+import { CookieConsent } from "@/components/cookie-consent";
+import { CONSENT_BOOT_SCRIPT } from "@/lib/consent";
 
 const GOOGLE_TAG_ID = "GT-PL3VR4KX";
 const META_PIXEL_ID = "7997185890363074";
@@ -81,19 +83,20 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} dir={RTL_LOCALES.has(locale) ? "rtl" : "ltr"} className={sans.variable}>
       <head>
+        {/* Cookie consent first (Consent Mode v2): visitors in Europe start with
+            ad and analytics storage denied until they choose in <CookieConsent>. */}
+        <script dangerouslySetInnerHTML={{ __html: CONSENT_BOOT_SCRIPT }} />
         {/* Google tag (gtag.js) for Google Ads. Left out of the /embed pages on purpose —
             those render inside salons' own websites. */}
         <script async src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_TAG_ID}`} />
         <script
           dangerouslySetInnerHTML={{
-            __html: `window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
+            __html: `gtag('js', new Date());
 gtag('config', '${GOOGLE_TAG_ID}');`,
           }}
         />
         {/* Meta Pixel for Facebook/Instagram Ads — same /embed exclusion
-            reasoning as the Google tag above. */}
+            reasoning as the Google tag above. It waits for consent too. */}
         <script
           dangerouslySetInnerHTML={{
             __html: `!function(f,b,e,v,n,t,s)
@@ -104,19 +107,11 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
+fbq('consent', window.__varaaaiConsent && window.__varaaaiConsent.granted ? 'grant' : 'revoke');
 fbq('init', '${META_PIXEL_ID}');
 fbq('track', 'PageView');`,
           }}
         />
-        <noscript>
-          <img
-            height="1"
-            width="1"
-            style={{ display: "none" }}
-            src={`https://www.facebook.com/tr?id=${META_PIXEL_ID}&ev=PageView&noscript=1`}
-            alt=""
-          />
-        </noscript>
       </head>
       <body className="flex min-h-screen flex-col font-sans">
         <NextIntlClientProvider messages={messages}>
@@ -130,6 +125,7 @@ fbq('track', 'PageView');`,
             <Footer />
             <InstallAppBanner locale={locale} />
             <BookingAlarm locale={locale} global />
+            <CookieConsent locale={locale} />
           </SessionProvider>
         </NextIntlClientProvider>
       </body>
