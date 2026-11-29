@@ -4,17 +4,21 @@
 const SEND_TO = {
   /** A salon owner finished the sign-up form at /business/apply. */
   businessSignup: "AW-18416486531/uy89CIDzrcEdEIOR1c1E",
-  /** A Loyalty Lite account was created or a trial was saved. */
+  /** A salon started using Loyalty Lite (first visit to its studio). */
   loyaltyLiteSignup: "AW-18416486531/aHk7CIPzrcEdEIOR1c1E",
 } as const;
 
 export type AdsConversion = keyof typeof SEND_TO;
 
-/** Reports a conversion to Google Ads. Does nothing when the Google tag is not on the page. */
+/** Reports a conversion to Google Ads, and the salon sign-up to the Meta Pixel as
+ * well. Does nothing for a tag that is not on the page. Loyalty Lite reports its
+ * own Meta events from its sign-up components. */
 export function trackAdsConversion(name: AdsConversion) {
   try {
-    const w = window as unknown as { gtag?: (...a: unknown[]) => void };
+    const w = window as unknown as { gtag?: (...a: unknown[]) => void; fbq?: (...a: unknown[]) => void };
     w.gtag?.("event", "conversion", { send_to: SEND_TO[name] });
+    if (name === "businessSignup")
+      w.fbq?.("track", "CompleteRegistration", { content_name: "Salon sign-up", content_category: "business" });
   } catch {
     // Measuring must never break a sign-up.
   }
