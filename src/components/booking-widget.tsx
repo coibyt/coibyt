@@ -21,6 +21,7 @@ import { fi, vi } from "date-fns/locale";
 import { Link } from "@/i18n/navigation";
 import { SignInForm } from "@/components/guest-booking-auth";
 import { EmbedTopBar } from "@/components/embed-topbar";
+import { notifyHostPageOfBooking } from "@/lib/embed-events";
 import { EmbedBookingProgress } from "@/components/embed-booking-progress";
 import { formatMoney } from "@/lib/money";
 import { BOOKING_DAYS_AHEAD } from "@/lib/booking-window";
@@ -454,6 +455,7 @@ export function BookingWidget({
       if (isGuest) {
         await signIn("credentials", { email: guestEmail, password: guestPassword, redirect: false });
       }
+      notifyHostPageOfBooking(totalServiceCents, service.currency);
       window.location.href = data.redirectUrl;
     } catch {
       setError(tPay("failed"));
