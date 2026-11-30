@@ -42,6 +42,8 @@ const FILES: Record<ExplainerPage, Partial<Record<Lang, { file: string; seconds:
   },
   business: {
     vi: { file: "business-vi", seconds: 54, vertical: true, poster: "business", captions: true },
+    en: { file: "business-en", seconds: 52, vertical: true, poster: "business-en", captions: true },
+    fi: { file: "business-fi", seconds: 64, vertical: true, poster: "business-fi", captions: true },
   },
 };
 
