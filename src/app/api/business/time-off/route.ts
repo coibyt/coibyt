@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { addDays } from "date-fns";
 import { fromZonedTime } from "date-fns-tz";
 import { prisma } from "@/lib/prisma";
-import { timeOffAccess, timeOffSchema } from "@/lib/time-off-api";
+import { timeOffAccess, timeOffSchema, warrantyCustomerData } from "@/lib/time-off-api";
 import { externalBusy } from "@/lib/staff-branches";
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
@@ -27,7 +27,19 @@ export async function GET(req: Request) {
       startsAt: { lt: end },
       endsAt: { gt: start },
     },
-    select: { id: true, staffId: true, kind: true, reason: true, startsAt: true, endsAt: true, staff: { select: { name: true } } },
+    select: {
+      id: true,
+      staffId: true,
+      kind: true,
+      reason: true,
+      startsAt: true,
+      endsAt: true,
+      customerId: true,
+      customerName: true,
+      customerPhone: true,
+      customerEmail: true,
+      staff: { select: { name: true } },
+    },
     orderBy: { startsAt: "asc" },
   });
 
@@ -50,6 +62,12 @@ export async function GET(req: Request) {
         note: r.reason,
         startsAt: r.startsAt.toISOString(),
         endsAt: r.endsAt.toISOString(),
+        // Warranty fixes: who for. Contact details only for viewers who may
+        // see customers' contact details.
+        customerId: r.customerId,
+        customerName: r.customerName,
+        customerPhone: access.access.canViewCustomerContactInfo ? r.customerPhone : null,
+        customerEmail: access.access.canViewCustomerContactInfo ? r.customerEmail : null,
       })),
       ...elsewhere.map((x) => ({
         id: x.id,
@@ -85,7 +103,14 @@ export async function POST(req: Request) {
   if (!staff) return NextResponse.json({ error: "NOT_FOUND" }, { status: 404 });
 
   const row = await prisma.staffTimeOff.create({
-    data: { staffId: d.staffId, kind: d.kind, reason: d.note?.trim() || null, startsAt: new Date(d.startsAt), endsAt: new Date(d.endsAt) },
+    data: {
+      staffId: d.staffId,
+      kind: d.kind,
+      reason: d.note?.trim() || null,
+      startsAt: new Date(d.startsAt),
+      endsAt: new Date(d.endsAt),
+      ...(await warrantyCustomerData(access, d)),
+    },
   });
   return NextResponse.json({ id: row.id }, { status: 201 });
 }

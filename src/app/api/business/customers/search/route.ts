@@ -20,7 +20,12 @@ export async function GET(req: Request) {
     where: {
       businessId: { in: businessIds },
       customer: {
-        OR: [{ name: { contains: q } }, { phone: { contains: q } }],
+        // By email too, for those who may see customers' emails.
+        OR: [
+          { name: { contains: q } },
+          { phone: { contains: q } },
+          ...(access.canViewCustomerContactInfo && q.length >= 3 ? [{ email: { contains: q.toLowerCase() } }] : []),
+        ],
       },
     },
     select: {

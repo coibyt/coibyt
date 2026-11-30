@@ -20,6 +20,7 @@ import {
   Scissors,
   Search,
   Send,
+  ShieldCheck,
   Sparkles,
   StickyNote,
   Ticket,
@@ -81,6 +82,9 @@ interface CustomerDetail {
   loyalty: { pointsRequired: number; discountPercent: number } | null;
   note: string;
   card: { token: string; points: number } | null;
+  /** Warranty fixes done for this customer (personal time, kind WARRANTY). */
+  warrantyCount?: number;
+  warranties?: { id: string; startsAt: string; staffName: string; branchName: string; note: string | null }[];
 }
 
 const DAY = 24 * 60 * 60 * 1000;
@@ -581,6 +585,15 @@ export function CustomersManager({
                       <span className="truncate font-semibold text-ink-900">{x.value}</span>
                     </p>
                   ))}
+                  <p className="flex items-center justify-between gap-3">
+                    <span className="flex items-center gap-2 text-ink-400">
+                      <ShieldCheck className="h-4 w-4" />
+                      {S.warranty}
+                    </span>
+                    <span className={`font-semibold ${d.warrantyCount ? "text-teal-700" : "text-ink-900"}`}>
+                      {d.warrantyCount ? fill(S.warrantyTimes, { n: d.warrantyCount }) : "—"}
+                    </span>
+                  </p>
                   {d.card && (
                     <p className="flex items-center justify-between gap-3">
                       <span className="flex items-center gap-2 text-ink-400">
@@ -616,6 +629,28 @@ export function CustomersManager({
                     </button>
                   )}
                 </div>
+
+                {/* Warranty fixes */}
+                {!!d.warranties?.length && (
+                  <div>
+                    <p className="mb-2 flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-teal-700">
+                      <ShieldCheck className="h-3.5 w-3.5" />
+                      {S.warrantyTitle}
+                    </p>
+                    <ul className="space-y-2">
+                      {d.warranties.map((w) => (
+                        <li key={w.id} className="rounded-2xl bg-teal-50/70 p-3.5 text-xs ring-1 ring-teal-200">
+                          <span className="block text-sm font-bold text-teal-900">{dateFmt.format(new Date(w.startsAt))}</span>
+                          <span className="text-teal-800/80">
+                            {w.staffName}
+                            {` · ${w.branchName}`}
+                          </span>
+                          {w.note && <p className="mt-1 text-ink-700">{w.note}</p>}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
 
                 {/* History */}
                 <div>

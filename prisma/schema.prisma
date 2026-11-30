@@ -825,10 +825,18 @@ model StaffTimeOff {
   kind      String?  @db.VarChar(24)
   // A free-text note for the salon.
   reason    String?
+  // WARRANTY only: the customer whose earlier work is being fixed. The id is
+  // set when they match a customer of the salon; the typed details are kept
+  // either way.
+  customerId    String?
+  customerName  String?  @db.VarChar(191)
+  customerPhone String?  @db.VarChar(40)
+  customerEmail String?  @db.VarChar(191)
   createdAt DateTime @default(now())
 
   @@index([staffId])
   @@index([staffId, startsAt])
+  @@index([customerId])
 }
 
 // A salon's own section headings for its service menu ("Nails", "Lash

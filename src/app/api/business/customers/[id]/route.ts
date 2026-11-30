@@ -111,6 +111,27 @@ export async function GET(
     });
   }
 
+  // Warranty fixes for this customer (personal time of kind WARRANTY) at the
+  // branches this viewer sees: tied to them, or typed with their email or phone.
+  const warranties = await prisma.staffTimeOff.findMany({
+    where: {
+      kind: "WARRANTY",
+      staff: { businessId: { in: scopeIds } },
+      OR: [
+        { customerId: id },
+        { customerEmail: customer.email.toLowerCase() },
+        ...(customer.phone ? [{ customerPhone: customer.phone }] : []),
+      ],
+    },
+    select: {
+      id: true,
+      startsAt: true,
+      reason: true,
+      staff: { select: { name: true, business: { select: { name: true } } } },
+    },
+    orderBy: { startsAt: "desc" },
+  });
+
   // Staff only see contact details when they're allowed to — and, when the
   // owner says so, only on a day this customer is booked with them.
   const todayOnly = access.canViewCustomerContactInfo ? await contactCustomersToday(access, timezone) : null;
@@ -120,6 +141,14 @@ export async function GET(
       ? { name: customer.name, phone: customer.phone, email: customer.email }
       : { name: customer.name, phone: null, email: "" },
     visitCount: completed.length,
+    warrantyCount: warranties.length,
+    warranties: warranties.map((w) => ({
+      id: w.id,
+      startsAt: w.startsAt.toISOString(),
+      staffName: w.staff.name,
+      branchName: w.staff.business.name,
+      note: w.reason,
+    })),
     totalSpentCents: completed.reduce((sum, b) => sum + b.priceCents, 0),
     currency: bookings[0].currency,
     bookings: bookings.map((b) => ({

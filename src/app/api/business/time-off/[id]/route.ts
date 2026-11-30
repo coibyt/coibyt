@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
-import { timeOffAccess, timeOffSchema } from "@/lib/time-off-api";
+import { timeOffAccess, timeOffSchema, warrantyCustomerData } from "@/lib/time-off-api";
 
 /** The block, if the viewer may change it. */
 async function ownedBlock(id: string) {
@@ -8,7 +8,7 @@ async function ownedBlock(id: string) {
   if (!access) return { error: NextResponse.json({ error: "FORBIDDEN" }, { status: 403 }) };
   const row = await prisma.staffTimeOff.findFirst({
     where: { id, staff: { businessId: access.businessId } },
-    select: { id: true, staffId: true },
+    select: { id: true, staffId: true, customerPhone: true, customerEmail: true },
   });
   if (!row || (access.actionStaffId && row.staffId !== access.actionStaffId)) {
     return { error: NextResponse.json({ error: "NOT_FOUND" }, { status: 404 }) };
@@ -31,7 +31,15 @@ export async function PATCH(req: Request, { params }: { params: Promise<{ id: st
 
   await prisma.staffTimeOff.update({
     where: { id },
-    data: { staffId: d.staffId, kind: d.kind, reason: d.note?.trim() || null, startsAt: new Date(d.startsAt), endsAt: new Date(d.endsAt) },
+    data: {
+      staffId: d.staffId,
+      kind: d.kind,
+      reason: d.note?.trim() || null,
+      startsAt: new Date(d.startsAt),
+      endsAt: new Date(d.endsAt),
+      // Staff who see contact details hidden send none: keep what is there.
+      ...(await warrantyCustomerData(found.access, d, found.access.access.canViewCustomerContactInfo ? undefined : found.row)),
+    },
   });
   return NextResponse.json({ ok: true });
 }

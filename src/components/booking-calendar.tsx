@@ -51,6 +51,7 @@ import { MoveBranchButton } from "@/components/move-branch-button";
 import { IncomeOverdueBanner } from "@/components/income-overdue-banner";
 import { ExternalBusyEditor, type ExternalBusyBlock } from "@/components/external-busy-editor";
 import { BookingRepeatControls } from "@/components/booking-repeat";
+import { WarrantyCustomerFields, type WarrantyCustomer } from "@/components/warranty-customer-fields";
 
 interface StaffOption {
   id: string;
@@ -177,6 +178,9 @@ interface CustomerMatch {
 interface CustomerDetail {
   customer: { name: string; phone: string | null; email: string };
   visitCount: number;
+  /** Warranty fixes done for this customer (personal time, kind WARRANTY). */
+  warrantyCount?: number;
+  warranties?: { id: string; startsAt: string; staffName: string; branchName: string; note: string | null }[];
   totalSpentCents: number;
   currency: string;
   bookings: {
@@ -429,6 +433,11 @@ interface TimeOffBlock {
   note: string | null;
   startsAt: string;
   endsAt: string;
+  /** Warranty fixes: the customer (contact details null when hidden). */
+  customerId?: string | null;
+  customerName?: string | null;
+  customerPhone?: string | null;
+  customerEmail?: string | null;
   /** Time at another branch: the travel either side, already in the times. */
   travelMinutes?: number;
   /** Time at another branch: what it is there, its own times, and whether
@@ -446,6 +455,18 @@ interface TimeOffDraft {
   startsAt: Date;
   endsAt: Date;
   note: string;
+  /** Who a warranty fix is for. */
+  customer: WarrantyCustomer;
+}
+
+/** A warranty fix's customer, as the time-off API takes it. */
+function warrantyBody(c: WarrantyCustomer) {
+  return {
+    customerId: c.customerId || undefined,
+    customerName: c.name.trim() || undefined,
+    customerPhone: c.phone.trim() || undefined,
+    customerEmail: c.email.trim() || undefined,
+  };
 }
 
 interface PendingReschedule {
@@ -1695,6 +1716,14 @@ export function BookingCalendar({
           startsAt: newBooking.startsAt.toISOString(),
           endsAt: newBooking.endsAt.toISOString(),
           note: newBooking.customerNote || undefined,
+          ...(personalKind === "WARRANTY"
+            ? warrantyBody({
+                customerId: newBooking.customerId ?? null,
+                name: newBooking.customerName,
+                phone: newBooking.customerPhone,
+                email: newBooking.customerEmail,
+              })
+            : {}),
         }),
       }).catch(() => null);
       setCreatingBooking(false);
@@ -1942,6 +1971,12 @@ export function BookingCalendar({
             startsAt: new Date(t.startsAt),
             endsAt: new Date(t.endsAt),
             note: t.note ?? "",
+            customer: {
+              customerId: t.customerId ?? null,
+              name: t.customerName ?? "",
+              phone: t.customerPhone ?? "",
+              email: t.customerEmail ?? "",
+            },
           });
         }}
         title={`${personalTimeLabel(t.kind, locale)} · ${t.staffName}`}
@@ -1967,6 +2002,7 @@ export function BookingCalendar({
               {personalTimeLabel(t.kind, locale)}
             </p>
             {compact && <p className="truncate leading-tight opacity-80">{t.staffName}</p>}
+            {t.customerName && <p className="truncate font-semibold leading-tight">{t.customerName}</p>}
             {!compact && t.note && <p className="truncate leading-tight opacity-80">{t.note}</p>}
           </>
         )}
@@ -1987,6 +2023,7 @@ export function BookingCalendar({
         startsAt: editTimeOff.startsAt.toISOString(),
         endsAt: editTimeOff.endsAt.toISOString(),
         note: editTimeOff.note || undefined,
+        ...(editTimeOff.kind === "WARRANTY" ? warrantyBody(editTimeOff.customer) : {}),
       }),
     }).catch(() => null);
     setSavingTimeOff(false);
@@ -3033,6 +3070,25 @@ export function BookingCalendar({
                     {customerDetail.visitCount > 0 &&
                       ` · ${formatMoney(customerDetail.totalSpentCents, customerDetail.currency, locale)}`}
                   </p>
+                  {!!customerDetail.warrantyCount && (
+                    <div className="rounded-lg bg-teal-50 px-2.5 py-2 text-xs text-teal-800 ring-1 ring-teal-200">
+                      <p className="flex items-center gap-1.5 font-bold">
+                        <ShieldCheck className="h-3.5 w-3.5" />
+                        {locale === "vi"
+                          ? `Đã bảo hành ${customerDetail.warrantyCount} lần`
+                          : locale === "fi" ? `Takuukorjauksia ${customerDetail.warrantyCount}` : `${customerDetail.warrantyCount} warranty fix${customerDetail.warrantyCount === 1 ? "" : "es"}`}
+                      </p>
+                      <ul className="mt-1 space-y-0.5 opacity-80">
+                        {customerDetail.warranties?.map((w) => (
+                          <li key={w.id} className="truncate">
+                            {new Date(w.startsAt).toLocaleDateString(locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-US", { dateStyle: "medium" })}
+                            {` · ${w.staffName}`}
+                            {w.note && ` · ${w.note}`}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
                   <ul className="max-h-40 space-y-1.5 overflow-y-auto text-xs text-ink-400">
                     {customerDetail.bookings.map((b) => (
                       <li key={b.id}>
@@ -3814,6 +3870,13 @@ export function BookingCalendar({
                   ))}
                 </select>
               </div>
+              {editTimeOff.kind === "WARRANTY" && (
+                <WarrantyCustomerFields
+                  value={editTimeOff.customer}
+                  onChange={(customer) => setEditTimeOff({ ...editTimeOff, customer })}
+                  locale={locale}
+                />
+              )}
               {staff.length > 1 && (
                 <div>
                   <label className="label">{locale === "vi" ? "Nhân viên" : locale === "fi" ? "Työntekijä" : "Staff"}</label>
@@ -4149,6 +4212,20 @@ export function BookingCalendar({
                     );
                   })()}
                 </div>
+              )}
+              {personalKindFromOption(newBooking.serviceId) === "WARRANTY" && (
+                <WarrantyCustomerFields
+                  value={{
+                    customerId: newBooking.customerId ?? null,
+                    name: newBooking.customerName,
+                    phone: newBooking.customerPhone,
+                    email: newBooking.customerEmail,
+                  }}
+                  onChange={(c) =>
+                    setNewBooking({ ...newBooking, customerId: c.customerId, customerName: c.name, customerPhone: c.phone, customerEmail: c.email })
+                  }
+                  locale={locale}
+                />
               )}
               {!personalKindFromOption(newBooking.serviceId) && (
               <>
