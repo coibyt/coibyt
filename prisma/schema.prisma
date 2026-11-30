@@ -235,6 +235,9 @@ model Business {
   seasonalTheme       String?   @db.VarChar(24)
   themeOnBookingPage  Boolean   @default(true)
   themeOnCalendar     Boolean   @default(true)
+  // The branch's colour in the dashboard (src/lib/branch-colors.ts): a colour
+  // id, "none" for no colour, or null = picked automatically by branch order.
+  branchColor         String?   @db.VarChar(16)
   // Admin's cap on marketing emails per day (null = the platform default,
   // PlatformSetting "emailDailyLimit"); bigger campaigns go out in daily
   // batches — see src/lib/marketing-send.ts.

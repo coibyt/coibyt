@@ -14,6 +14,7 @@ import { BookingProtectionCard } from "@/components/booking-protection-card";
 import { BusinessProfileCard } from "@/components/business-profile-card";
 import { AccountSettingsCard } from "@/components/account-settings-card";
 import { AppearanceCard } from "@/components/appearance-card";
+import { BranchColorsCard } from "@/components/branch-colors-card";
 import { StaffNotificationsCard } from "@/components/staff-notifications-card";
 import { SettingsHero, SettingsNav, SettingsSection } from "@/components/settings-shell";
 import { siteSerif } from "@/lib/site-fonts";
@@ -201,6 +202,15 @@ export default async function BusinessSettingsPage({
                 <AddBranchButton locale={locale} />
               </div>
             </div>
+            {allBranches.length >= 2 && (
+              <div className="mt-4">
+                <BranchColorsCard
+                  branches={allBranches.map((b) => ({ id: b.id, name: b.name, stored: b.branchColor }))}
+                  activeId={business.id}
+                  locale={locale}
+                />
+              </div>
+            )}
           </SettingsSection>
 
           {currentUser && (

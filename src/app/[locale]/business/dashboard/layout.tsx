@@ -20,6 +20,7 @@ import { inventoryStrings } from "@/lib/inventory-strings";
 import { profileChecklist } from "@/lib/profile-completeness";
 import { newWaitlistCount } from "@/lib/waitlist";
 import { academyStrings } from "@/lib/academy/strings";
+import { ownerBranchColors } from "@/lib/branch-colors-server";
 
 export default async function BusinessDashboardLayout({
   children,
@@ -53,9 +54,11 @@ export default async function BusinessDashboardLayout({
     : isOwner
       ? (await listOwnedBusinesses(session.user.id)).map((b) => ({ id: b.id, name: b.name }))
       : await staffBranches(session.user.id);
+  // Each branch's colour, when the owner has several (Settings › Branches).
+  const branchColor = (await ownerBranchColors(business.ownerId)).find((b) => b.id === business.id)?.color ?? null;
   const switcher =
     branches.length > 1 ? (
-      <BranchSwitcher branches={branches} activeId={business.id} locale={locale} />
+      <BranchSwitcher branches={branches} activeId={business.id} locale={locale} color={branchColor} />
     ) : null;
 
   if (business.status !== "APPROVED") {
@@ -156,7 +159,7 @@ export default async function BusinessDashboardLayout({
   return (
     <DashboardShell>
       <DashboardSidebar links={links} title={t("dashboardTitle")} />
-      <DashboardBody switcher={switcher}>
+      <DashboardBody switcher={switcher} branchColor={branchColor}>
         <div key={business.id} className="contents">
           {children}
         </div>

@@ -2350,7 +2350,7 @@ export function BookingCalendar({
       )}
 
       {view === "day" && (staff.length === 0 || visibleStaff.length > 0) && (
-        <div className="flex flex-col overflow-hidden rounded-3xl border border-ink-100 bg-white shadow-sm">
+        <div className="flex flex-col overflow-hidden rounded-3xl branch-card bg-white shadow-sm">
           {/* Header row and body row each have their own [frozen cell, scrolling
               content] pair instead of relying on position:sticky. Sticky broke
               two different ways here: (1) sticky-left on a grid item's inline
@@ -2366,7 +2366,7 @@ export function BookingCalendar({
               region, so it never needs to stick — sidesteps both bugs. The
               two rows' horizontal scroll positions are kept in sync manually. */}
           <div className="flex">
-            <div className="h-14 w-10 shrink-0 border-b border-r border-ink-100 bg-gradient-to-b from-primary-50 to-mist-50 md:h-24" />
+            <div className="h-14 w-10 shrink-0 border-b border-r border-ink-100 branch-head md:h-24" />
             <div ref={headerScrollRef} className="min-w-0 flex-1 overflow-hidden">
               <div
                 className="grid"
@@ -2375,7 +2375,7 @@ export function BookingCalendar({
                 }}
               >
                 {staff.length === 0 ? (
-                  <div className="flex h-14 items-center border-b border-ink-100 md:h-24 bg-gradient-to-b from-primary-50 to-mist-50 px-3 text-xs font-semibold text-ink-700">
+                  <div className="flex h-14 items-center border-b border-ink-100 md:h-24 branch-head px-3 text-xs font-semibold text-ink-700">
                     {t("unassigned")}
                   </div>
                 ) : (
@@ -2386,7 +2386,7 @@ export function BookingCalendar({
                       <div
                         key={s.id}
                         title={s.name}
-                        className="flex h-14 min-w-0 flex-col items-center justify-center gap-0.5 overflow-hidden border-b border-l border-ink-100 bg-gradient-to-b from-primary-50 to-mist-50 px-1 py-1 md:h-24 md:gap-1 md:py-2"
+                        className="flex h-14 min-w-0 flex-col items-center justify-center gap-0.5 overflow-hidden border-b border-l border-ink-100 branch-head px-1 py-1 md:h-24 md:gap-1 md:py-2"
                       >
                         <div className="relative">
                           {s.avatarUrl ? (
@@ -2610,11 +2610,11 @@ export function BookingCalendar({
       )}
 
       {view === "week" && (
-        <div className="flex flex-col overflow-hidden rounded-3xl border border-ink-100 bg-white shadow-sm">
+        <div className="flex flex-col overflow-hidden rounded-3xl branch-card bg-white shadow-sm">
           {/* See the matching comment in the day view for why header/body are
               split into separate rows instead of using position:sticky. */}
           <div className="flex">
-            <div className="h-14 w-10 shrink-0 border-b border-r border-ink-100 bg-gradient-to-b from-primary-50 to-mist-50" />
+            <div className="h-14 w-10 shrink-0 border-b border-r border-ink-100 branch-head" />
             <div ref={headerScrollRef} className="min-w-0 flex-1 overflow-hidden">
               <div className="grid" style={{ gridTemplateColumns: `repeat(7, minmax(120px, 1fr))` }}>
                 {Array.from({ length: 7 }, (_, i) => addDays(rangeStart, i)).map((day) => {
@@ -2623,7 +2623,7 @@ export function BookingCalendar({
                   return (
                     <div
                       key={day.toISOString()}
-                      className="flex h-14 flex-col items-center justify-center gap-0.5 border-b border-l border-ink-100 bg-gradient-to-b from-primary-50 to-mist-50 px-2 text-center"
+                      className="flex h-14 flex-col items-center justify-center gap-0.5 border-b border-l border-ink-100 branch-head px-2 text-center"
                     >
                       <span className="text-[10px] font-semibold uppercase tracking-wider text-ink-400">
                         {format(day, locale === "fi" ? "cccccc" : "EEE", { locale: dfLocale })}
@@ -2715,8 +2715,8 @@ export function BookingCalendar({
       )}
 
       {view === "month" && (
-        <div className="overflow-hidden rounded-3xl border border-ink-100 bg-white shadow-sm">
-          <div className="grid grid-cols-7 bg-gradient-to-b from-primary-50 to-mist-50 text-center text-[10px] font-semibold uppercase tracking-wider text-ink-400">
+        <div className="overflow-hidden rounded-3xl branch-card bg-white shadow-sm">
+          <div className="grid grid-cols-7 branch-head text-center text-[10px] font-semibold uppercase tracking-wider text-ink-400">
             {Array.from({ length: 7 }, (_, i) => addDays(gridStart, i)).map((d) => (
               <div key={d.toISOString()} className="border-b border-ink-100 py-2.5">
                 {format(d, locale === "fi" ? "cccccc" : "EEE", { locale: dfLocale })}

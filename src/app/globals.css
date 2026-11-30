@@ -33,6 +33,15 @@
   .card {
     @apply rounded-2xl border border-ink-100 bg-white shadow-card;
   }
+  /* The bookings calendar in the open branch's colour (src/lib/branch-colors.ts,
+     set as CSS variables by DashboardBody); plain without one. */
+  .branch-card {
+    border: 1px solid var(--branch-ring, #e4e9e9);
+    border-top: var(--branch-top, 1px) solid var(--branch, #e4e9e9);
+  }
+  .branch-head {
+    background-image: linear-gradient(to bottom, var(--branch-soft, #f4f1fa), #f2f5f5);
+  }
   .input {
     @apply w-full rounded-xl border border-ink-100 bg-white px-4 py-2.5 text-sm text-ink-900 placeholder:text-ink-400 focus:border-primary-400 focus:outline-none focus:ring-2 focus:ring-primary-100;
   }
