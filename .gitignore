@@ -49,3 +49,6 @@ scripts/og/.chrome/
 # Videos are not in git: they live in public_html/media on Hostinger (src/lib/media.ts, scripts/upload-media.sh)
 public/academy/**/*.mp4
 public/social/**/*.mp4
+
+# Explainer videos of /loyalty-lite and /business (src/lib/explainer-videos.ts): uploaded like the others
+public/explainer/**/*.mp4

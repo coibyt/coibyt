@@ -6,6 +6,8 @@ import { LiteSignupForm } from "@/components/loyalty-lite/signup-form";
 import { LiteOr, LiteTryNow } from "@/components/loyalty-lite/try-now";
 import type { LiteStrings } from "@/lib/loyalty-lite-strings";
 import { trackLite } from "@/components/loyalty-lite/visit-tracker";
+import { ExplainerVideo } from "@/components/explainer-video";
+import { explainerVideo } from "@/lib/explainer-videos";
 
 /** The welcome card over /loyalty-lite for visitors without an account:
  * the page blurs behind it and the sign-up form is the first thing they
@@ -13,6 +15,7 @@ import { trackLite } from "@/components/loyalty-lite/visit-tracker";
  * form stays on the page underneath. */
 export function LiteSignupPopup({ locale, t, expired, initialMode }: { locale: string; t: LiteStrings; expired: boolean; initialMode: "signup" | "login" }) {
   const [open, setOpen] = useState(false);
+  const video = explainerVideo("loyalty-lite", locale);
 
   useEffect(() => {
     try {
@@ -71,8 +74,10 @@ export function LiteSignupPopup({ locale, t, expired, initialMode }: { locale: s
             </p>
             <h2 className="mt-2 font-serif text-3xl leading-tight text-[#4a1236] sm:text-4xl">{t.popupTitle}</h2>
             <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-ink-600 sm:text-base">{t.popupSub}</p>
+            {/* The explainer video opens over this card and comes back to it. */}
+            {video && <ExplainerVideo video={video} variant="pill" ctaHref="#lite-popup-form" className="mt-4" />}
 
-            <div className="mt-6 text-left">
+            <div id="lite-popup-form" className="mt-6 text-left">
               {/* Try first, email later; an expired sign-in link goes straight to the form. */}
               {!expired && initialMode === "signup" && (
                 <>

@@ -10,6 +10,8 @@ import { LiteSignupForm } from "@/components/loyalty-lite/signup-form";
 import { LiteSignupPopup } from "@/components/loyalty-lite/signup-popup";
 import { LiteVisitTracker } from "@/components/loyalty-lite/visit-tracker";
 import { LiteOr, LiteTryNow } from "@/components/loyalty-lite/try-now";
+import { ExplainerVideo } from "@/components/explainer-video";
+import { explainerVideo } from "@/lib/explainer-videos";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -30,6 +32,7 @@ export default async function LoyaltyLitePage({ params, searchParams }: { params
   const { link, login } = await searchParams;
   const t = liteStrings(locale);
   const signedIn = await currentLiteSalon();
+  const video = explainerVideo("loyalty-lite", locale);
 
   return (
     <div className={`${siteSerif.variable} relative overflow-hidden bg-gradient-to-b from-[#fdf2f8] via-[#fbeaf4] to-white`}>
@@ -60,6 +63,9 @@ export default async function LoyaltyLitePage({ params, searchParams }: { params
               </li>
             ))}
           </ul>
+
+          {/* The explainer video: a picture with a play button; the film opens over the page. */}
+          {video && <ExplainerVideo video={video} ctaHref="#start" className="mt-7" />}
 
           {/* The sign-up box */}
           <div

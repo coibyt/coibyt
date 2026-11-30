@@ -48,6 +48,8 @@ import { BusinessMapShowcase } from "@/components/business-map-showcase";
 import { businessMapStrings } from "@/lib/business-landing/map-strings";
 import { ogImage } from "@/lib/og-image";
 import { alternatesFor, faqJsonLd, jsonLd } from "@/lib/seo";
+import { ExplainerVideo } from "@/components/explainer-video";
+import { explainerVideo } from "@/lib/explainer-videos";
 
 type Params = Promise<{ locale: string }>;
 
@@ -93,6 +95,8 @@ export default async function BusinessLandingPage({ params }: { params: Params }
   const center = supportCenterStrings(locale);
   const spot = spotlightStrings(locale);
   const map = businessMapStrings(locale);
+  const video = explainerVideo("business", locale);
+  const applyHref = `${locale === routing.defaultLocale ? "" : `/${locale}`}/business/apply`;
   const faq = [t.faq[0], { q: map.faqQ, a: map.faqA }, t.faq[1], spot.faq, ...t.faq.slice(2)];
   // For search engines and AI assistants: what VaraaAi is, that it's free,
   // and the questions answered on this page.
@@ -163,6 +167,11 @@ export default async function BusinessLandingPage({ params }: { params: Params }
                 {t.hero.chatCta}
               </OpenSupportButton>
             </div>
+            {video && (
+              <div className="mt-5 flex justify-center lg:justify-start">
+                <ExplainerVideo video={video} variant="pill" tone="dark" ctaHref={applyHref} />
+              </div>
+            )}
             <ul className="mt-6 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-white/70 lg:justify-start">
               {t.hero.trust.map((item) => (
                 <li key={item} className="flex items-center gap-1.5">
@@ -179,6 +188,16 @@ export default async function BusinessLandingPage({ params }: { params: Params }
           <HeroVisual t={t} />
         </div>
       </section>
+
+      {/* The explainer video, half on the hero's dark background */}
+      {video && (
+        <section className="relative bg-white">
+          <div className="absolute inset-x-0 top-0 h-28 bg-[#1a1326] sm:h-40" />
+          <div className="container relative max-w-3xl">
+            <ExplainerVideo video={video} ctaHref={applyHref} />
+          </div>
+        </section>
+      )}
 
       {/* Audience + stats */}
       <section className="border-b border-ink-100 bg-white">
