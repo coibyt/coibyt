@@ -36,9 +36,11 @@ type Lang = "vi" | "en" | "fi";
 /** The files of each video, per language. */
 const FILES: Record<ExplainerPage, Partial<Record<Lang, { file: string; seconds: number; vertical: boolean; poster: string; captions: boolean }>>> = {
   "loyalty-lite": {
-    vi: { file: "loyalty-lite-intro-vi", seconds: 59, vertical: true, poster: "loyalty-lite-intro", captions: false },
+    vi: { file: "loyalty-lite-vi", seconds: 44, vertical: true, poster: "loyalty-lite", captions: true },
   },
-  business: {},
+  business: {
+    vi: { file: "business-vi", seconds: 54, vertical: true, poster: "business", captions: true },
+  },
 };
 
 const TEXT: Record<ExplainerPage, Record<Lang, { eyebrow: (s: number) => string; title: string; sub: string; watch: (s: number) => string; cta: string }>> = {
