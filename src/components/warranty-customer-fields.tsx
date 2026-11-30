@@ -89,7 +89,9 @@ export function WarrantyCustomerFields({
   }, [q, active, value.customerId]);
 
   function pick(m: Match) {
-    onChange({ customerId: m.id, name: m.name, phone: m.phone ?? "", email: m.email ?? "" });
+    // Walk-ins booked without an email get a made-up one: not worth showing.
+    const email = m.email && !m.email.includes("@walkin.") ? m.email : "";
+    onChange({ customerId: m.id, name: m.name, phone: m.phone ?? "", email });
     setMatches([]);
     setActive(null);
   }

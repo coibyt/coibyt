@@ -28,7 +28,7 @@ export function DashboardBody({
   switcher: ReactNode;
   /** The open branch's colour (src/lib/branch-colors.ts), for owners with
    * several branches: the calendar wears it through these CSS variables. */
-  branchColor?: { main: string; soft: string; ring: string } | null;
+  branchColor?: { main: string; deep: string; soft: string; ring: string } | null;
   children: ReactNode;
 }) {
   const [slot, setSlot] = useState<HTMLElement | null>(null);
@@ -44,6 +44,7 @@ export function DashboardBody({
           branchColor
             ? ({
                 "--branch": branchColor.main,
+                "--branch-deep": branchColor.deep,
                 "--branch-soft": branchColor.soft,
                 "--branch-ring": branchColor.ring,
                 "--branch-top": "4px",

@@ -24,7 +24,7 @@ import {
 } from "date-fns";
 import { formatInTimeZone, fromZonedTime, toZonedTime } from "date-fns-tz";
 import { fi, vi } from "date-fns/locale";
-import { AlertTriangle, CalendarDays, Check, ChevronLeft, ChevronRight, Clock, Globe, Link2, Loader2, Lock, Mail, Pencil, Repeat, ShieldCheck, Star, Trash2, UserPen, X } from "lucide-react";
+import { AlertTriangle, CalendarDays, Check, ChevronLeft, ChevronRight, Clock, Globe, Link2, Loader2, Lock, Mail, MapPin, Pencil, Repeat, ShieldCheck, Star, Trash2, UserPen, X } from "lucide-react";
 import { bookingProtectStrings } from "@/lib/booking-protect-strings";
 import { waitlistStrings } from "@/lib/waitlist-strings";
 import { formatMoney, toSmallestUnit, fromSmallestUnit } from "@/lib/money";
@@ -459,6 +459,18 @@ interface TimeOffDraft {
   customer: WarrantyCustomer;
 }
 
+/** A customer's bookings and warranty fixes in one list, newest first. */
+function historyItems(d: CustomerDetail) {
+  type Item =
+    | { kind: "booking"; at: number; b: CustomerDetail["bookings"][number] }
+    | { kind: "warranty"; at: number; w: NonNullable<CustomerDetail["warranties"]>[number] };
+  const items: Item[] = [
+    ...d.bookings.map((b) => ({ kind: "booking" as const, at: new Date(b.startsAt).getTime(), b })),
+    ...(d.warranties ?? []).map((w) => ({ kind: "warranty" as const, at: new Date(w.startsAt).getTime(), w })),
+  ];
+  return items.sort((a, b) => b.at - a.at);
+}
+
 /** A warranty fix's customer, as the time-off API takes it. */
 function warrantyBody(c: WarrantyCustomer) {
   return {
@@ -579,6 +591,7 @@ export function BookingCalendar({
   businessId,
   bookingColors = null,
   onlineColors = null,
+  branchName = null,
 }: {
   staff: StaffOption[];
   services: ServiceOption[];
@@ -597,6 +610,9 @@ export function BookingCalendar({
   // customer-history visit belongs here (open its edit form in place) or at
   // another of the owner's branches (switch branches, then land back here).
   businessId: string;
+  /** For owners with several branches: shown under the staff name when the
+   * day view shows a single staff member, so the branch is easy to tell. */
+  branchName?: string | null;
   /** Settings › Look: colours for live (confirmed / awaiting payment) bookings. */
   bookingColors?: { bg: string; text: string } | null;
   // The owner's colours for bookings customers made online (null = emerald).
@@ -1244,6 +1260,7 @@ export function BookingCalendar({
       if (!res.ok) return;
       const data: CalendarBooking = await res.json();
       setActiveBooking(null);
+      setEditTimeOff(null);
       setCustomerDetail(null);
       if (data.status === "CANCELLED") {
         setActiveBooking(data);
@@ -1964,6 +1981,7 @@ export function BookingCalendar({
           e.stopPropagation();
           if (!canActOn(t.staffId)) return;
           setTimeOffError(null);
+          setCustomerDetail(null);
           setEditTimeOff({
             id: t.id,
             staffId: t.staffId,
@@ -2033,6 +2051,154 @@ export function BookingCalendar({
     }
     setEditTimeOff(null);
     reloadBookings();
+  }
+
+  /** "Chi tiết khách hàng": the customer's visits and warranty fixes, newest
+   * first — under a booking and under a warranty fix alike. */
+  function renderCustomerDetail() {
+    return (
+      <>
+              {loadingCustomerDetail && (
+                <p className="flex items-center gap-2 text-ink-400">
+                  <Loader2 className="h-3.5 w-3.5 animate-spin" /> ...
+                </p>
+              )}
+              {customerDetail && (
+                <div className="space-y-2 rounded-lg bg-mist-50 p-3">
+                  {customerDetail.customer.phone && (
+                    <p className="text-ink-700">{customerDetail.customer.phone}</p>
+                  )}
+                  <p className="text-ink-700">
+                    {locale === "vi"
+                      ? `Đã hoàn thành ${customerDetail.visitCount} lượt tại salon này`
+                      : locale === "fi" ? `${customerDetail.visitCount} ${customerDetail.visitCount === 1 ? "valmis käynti" : "valmista käyntiä"} tässä salongissa` : `${customerDetail.visitCount} completed visit${customerDetail.visitCount === 1 ? "" : "s"} at this salon`}
+                    {customerDetail.visitCount > 0 &&
+                      ` · ${formatMoney(customerDetail.totalSpentCents, customerDetail.currency, locale)}`}
+                  </p>
+                  {!!customerDetail.warrantyCount && (
+                    <p className="flex items-center gap-1.5 font-semibold text-teal-700">
+                      <ShieldCheck className="h-3.5 w-3.5" />
+                      {locale === "vi"
+                        ? `Đã bảo hành ${customerDetail.warrantyCount} lần`
+                        : locale === "fi" ? `Takuukorjauksia ${customerDetail.warrantyCount}` : `${customerDetail.warrantyCount} warranty fix${customerDetail.warrantyCount === 1 ? "" : "es"}`}
+                    </p>
+                  )}
+                  <ul className="max-h-60 space-y-1.5 overflow-y-auto text-xs text-ink-400">
+                    {historyItems(customerDetail).map((item) =>
+                      item.kind === "warranty" ? (
+                      <li key={`w-${item.w.id}`} className="rounded-md bg-teal-50 px-2 py-1 text-teal-800 ring-1 ring-teal-200">
+                        <div className="flex justify-between gap-2">
+                          <span className="truncate">
+                            {new Date(item.w.startsAt).toLocaleDateString(
+                              locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-US",
+                              { dateStyle: "medium" }
+                            )}{" "}
+                            — <span className="font-semibold">{personalTimeLabel("WARRANTY", locale)}</span>
+                          </span>
+                          <ShieldCheck className="h-3.5 w-3.5 shrink-0" />
+                        </div>
+                        <div className="flex flex-wrap items-center gap-x-2 opacity-80">
+                          <span className="font-medium">{item.w.branchName}</span>
+                          <span>{item.w.staffName}</span>
+                        </div>
+                        {item.w.note && <p className="mt-0.5 whitespace-pre-line text-ink-700">{item.w.note}</p>}
+                      </li>
+                      ) : (() => { const b = item.b; return (
+                      <li key={b.id}>
+                        <div className="flex justify-between gap-2">
+                          <span className="truncate">
+                            {new Date(b.startsAt).toLocaleDateString(
+                              locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-US",
+                              { dateStyle: "medium" }
+                            )}{" "}
+                            — {b.serviceName}
+                          </span>
+                          <span className="shrink-0">{formatMoney(b.priceCents, b.currency, locale)}</span>
+                        </div>
+                        <div className="flex flex-wrap items-center gap-x-2">
+                          <span className="font-medium text-ink-700">{b.branchName}</span>
+                          {b.staffName && <span>{b.staffName}</span>}
+                          <span>{tStatus(b.status as never)}</span>
+                          {b.cancelReason && (
+                            <span>{tCancelReason(b.cancelReason as never)}</span>
+                          )}
+                          <button
+                            type="button"
+                            disabled={jumpingToBookingId === b.id}
+                            onClick={() => openBookingFromHistory(b.id, b.businessId)}
+                            className="font-medium text-primary-600 hover:underline disabled:opacity-50"
+                          >
+                            {jumpingToBookingId === b.id
+                              ? "..."
+                              : locale === "vi"
+                                ? "Sửa cuộc hẹn này"
+                                : locale === "fi" ? "Muokkaa tätä varausta" : "Edit this booking"}
+                          </button>
+                        </div>
+                        {b.loyaltyScans.length > 0 && (
+                          <div className="mt-1 flex flex-wrap gap-1">
+                            {b.loyaltyScans.map((time, i) => (
+                              <span key={i} className="rounded-md bg-sage-50 px-1.5 py-0.5 text-xs font-medium text-sage-700">
+                                {locale === "vi" ? `+1 điểm · ${time}` : locale === "fi" ? `+1 piste · ${time}` : `+1 point · ${time}`}
+                              </span>
+                            ))}
+                          </div>
+                        )}
+                        {b.rewardApplied && (
+                          <p className="mt-1 rounded-md bg-berry-50 px-2 py-1 text-xs font-semibold text-berry-500">
+                            {locale === "vi"
+                              ? `Đã giảm ${customerDetail.loyalty?.discountPercent ?? 0}% do tích đủ ${customerDetail.loyalty?.pointsRequired ?? 0} điểm`
+                              : locale === "fi" ? `${customerDetail.loyalty?.discountPercent ?? 0} % alennus myönnetty ${customerDetail.loyalty?.pointsRequired ?? 0} pisteen jälkeen` : `${customerDetail.loyalty?.discountPercent ?? 0}% off applied after ${customerDetail.loyalty?.pointsRequired ?? 0} points`}
+                          </p>
+                        )}
+                        {b.customerNote && (
+                          <p className="mt-1 whitespace-pre-line rounded-md bg-mist-50 px-2 py-1 text-xs text-ink-700">
+                            {b.customerNote}
+                          </p>
+                        )}
+                        {b.invoiceId && b.invoiceUrl && (
+                          <div className="mt-1 flex flex-wrap items-center gap-2 rounded-md bg-sage-50 px-2 py-1 text-sage-700">
+                            <span className="font-medium">
+                              {locale === "vi" ? "Đã xuất hóa đơn" : locale === "fi" ? "Lasku laadittu" : "Invoice issued"}
+                            </span>
+                            <a href={b.invoiceUrl} target="_blank" rel="noreferrer" className="underline">
+                              {locale === "vi" ? "Xem hóa đơn" : locale === "fi" ? "Näytä lasku" : "View invoice"}
+                            </a>
+                            {!customerDetail.customer.email.includes("@walkin.") && (
+                              <button
+                                type="button"
+                                disabled={resendingInvoiceId === b.invoiceId}
+                                onClick={() => resendInvoice(b.invoiceId!, customerDetail.customer.email)}
+                                className="underline disabled:opacity-50"
+                              >
+                                {resendingInvoiceId === b.invoiceId
+                                  ? "..."
+                                  : locale === "vi"
+                                    ? "Gửi lại cho khách"
+                                    : locale === "fi" ? "Lähetä asiakkaalle uudelleen" : "Resend to customer"}
+                              </button>
+                            )}
+                            {resendInvoiceResult?.id === b.invoiceId && (
+                              <span className={resendInvoiceResult.ok ? "text-sage-700" : "text-berry-500"}>
+                                {resendInvoiceResult.ok
+                                  ? locale === "vi"
+                                    ? "Đã gửi"
+                                    : locale === "fi" ? "Lähetetty" : "Sent"
+                                  : locale === "vi"
+                                    ? "Gửi lỗi"
+                                    : locale === "fi" ? "Epäonnistui" : "Failed"}
+                              </span>
+                            )}
+                          </div>
+                        )}
+                      </li>
+                      ); })()
+                    )}
+                  </ul>
+                </div>
+              )}
+      </>
+    );
   }
 
   async function deleteTimeOff() {
@@ -2417,6 +2583,18 @@ export function BookingCalendar({
             </div>
           </div>
 
+          {branchName && visibleStaff.length === 1 && (
+            // One staff member on screen: which branch this is, in its colour.
+            <div
+              className="flex items-center justify-center gap-2 px-3 py-1.5 text-xs font-bold text-white md:text-sm"
+              style={{ backgroundImage: "linear-gradient(120deg, var(--branch, #5b3d8f), var(--branch-deep, #35215a))" }}
+            >
+              <MapPin className="h-3.5 w-3.5 shrink-0 md:h-4 md:w-4" />
+              <span className="truncate">
+                {locale === "vi" ? "Đang ở chi nhánh" : locale === "fi" ? "Toimipiste" : "Branch"}: {branchName}
+              </span>
+            </div>
+          )}
           <div className={`flex items-start overflow-y-auto ${GRID_MAX_H}`}>
             {/* items-start (instead of the flex row's default align-items:
                 stretch) keeps both children at their true content height.
@@ -3053,136 +3231,7 @@ export function BookingCalendar({
               >
                 {locale === "vi" ? "Chi tiết khách hàng" : locale === "fi" ? "Asiakkaan tiedot" : "Customer details"}
               </button>}
-              {loadingCustomerDetail && (
-                <p className="flex items-center gap-2 text-ink-400">
-                  <Loader2 className="h-3.5 w-3.5 animate-spin" /> ...
-                </p>
-              )}
-              {customerDetail && (
-                <div className="space-y-2 rounded-lg bg-mist-50 p-3">
-                  {customerDetail.customer.phone && (
-                    <p className="text-ink-700">{customerDetail.customer.phone}</p>
-                  )}
-                  <p className="text-ink-700">
-                    {locale === "vi"
-                      ? `Đã hoàn thành ${customerDetail.visitCount} lượt tại salon này`
-                      : locale === "fi" ? `${customerDetail.visitCount} ${customerDetail.visitCount === 1 ? "valmis käynti" : "valmista käyntiä"} tässä salongissa` : `${customerDetail.visitCount} completed visit${customerDetail.visitCount === 1 ? "" : "s"} at this salon`}
-                    {customerDetail.visitCount > 0 &&
-                      ` · ${formatMoney(customerDetail.totalSpentCents, customerDetail.currency, locale)}`}
-                  </p>
-                  {!!customerDetail.warrantyCount && (
-                    <div className="rounded-lg bg-teal-50 px-2.5 py-2 text-xs text-teal-800 ring-1 ring-teal-200">
-                      <p className="flex items-center gap-1.5 font-bold">
-                        <ShieldCheck className="h-3.5 w-3.5" />
-                        {locale === "vi"
-                          ? `Đã bảo hành ${customerDetail.warrantyCount} lần`
-                          : locale === "fi" ? `Takuukorjauksia ${customerDetail.warrantyCount}` : `${customerDetail.warrantyCount} warranty fix${customerDetail.warrantyCount === 1 ? "" : "es"}`}
-                      </p>
-                      <ul className="mt-1 space-y-0.5 opacity-80">
-                        {customerDetail.warranties?.map((w) => (
-                          <li key={w.id} className="truncate">
-                            {new Date(w.startsAt).toLocaleDateString(locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-US", { dateStyle: "medium" })}
-                            {` · ${w.staffName}`}
-                            {w.note && ` · ${w.note}`}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
-                  <ul className="max-h-40 space-y-1.5 overflow-y-auto text-xs text-ink-400">
-                    {customerDetail.bookings.map((b) => (
-                      <li key={b.id}>
-                        <div className="flex justify-between gap-2">
-                          <span className="truncate">
-                            {new Date(b.startsAt).toLocaleDateString(
-                              locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-US",
-                              { dateStyle: "medium" }
-                            )}{" "}
-                            — {b.serviceName}
-                          </span>
-                          <span className="shrink-0">{formatMoney(b.priceCents, b.currency, locale)}</span>
-                        </div>
-                        <div className="flex flex-wrap items-center gap-x-2">
-                          <span className="font-medium text-ink-700">{b.branchName}</span>
-                          {b.staffName && <span>{b.staffName}</span>}
-                          <span>{tStatus(b.status as never)}</span>
-                          {b.cancelReason && (
-                            <span>{tCancelReason(b.cancelReason as never)}</span>
-                          )}
-                          <button
-                            type="button"
-                            disabled={jumpingToBookingId === b.id}
-                            onClick={() => openBookingFromHistory(b.id, b.businessId)}
-                            className="font-medium text-primary-600 hover:underline disabled:opacity-50"
-                          >
-                            {jumpingToBookingId === b.id
-                              ? "..."
-                              : locale === "vi"
-                                ? "Sửa cuộc hẹn này"
-                                : locale === "fi" ? "Muokkaa tätä varausta" : "Edit this booking"}
-                          </button>
-                        </div>
-                        {b.loyaltyScans.length > 0 && (
-                          <div className="mt-1 flex flex-wrap gap-1">
-                            {b.loyaltyScans.map((time, i) => (
-                              <span key={i} className="rounded-md bg-sage-50 px-1.5 py-0.5 text-xs font-medium text-sage-700">
-                                {locale === "vi" ? `+1 điểm · ${time}` : locale === "fi" ? `+1 piste · ${time}` : `+1 point · ${time}`}
-                              </span>
-                            ))}
-                          </div>
-                        )}
-                        {b.rewardApplied && (
-                          <p className="mt-1 rounded-md bg-berry-50 px-2 py-1 text-xs font-semibold text-berry-500">
-                            {locale === "vi"
-                              ? `Đã giảm ${customerDetail.loyalty?.discountPercent ?? 0}% do tích đủ ${customerDetail.loyalty?.pointsRequired ?? 0} điểm`
-                              : locale === "fi" ? `${customerDetail.loyalty?.discountPercent ?? 0} % alennus myönnetty ${customerDetail.loyalty?.pointsRequired ?? 0} pisteen jälkeen` : `${customerDetail.loyalty?.discountPercent ?? 0}% off applied after ${customerDetail.loyalty?.pointsRequired ?? 0} points`}
-                          </p>
-                        )}
-                        {b.customerNote && (
-                          <p className="mt-1 whitespace-pre-line rounded-md bg-mist-50 px-2 py-1 text-xs text-ink-700">
-                            {b.customerNote}
-                          </p>
-                        )}
-                        {b.invoiceId && b.invoiceUrl && (
-                          <div className="mt-1 flex flex-wrap items-center gap-2 rounded-md bg-sage-50 px-2 py-1 text-sage-700">
-                            <span className="font-medium">
-                              {locale === "vi" ? "Đã xuất hóa đơn" : locale === "fi" ? "Lasku laadittu" : "Invoice issued"}
-                            </span>
-                            <a href={b.invoiceUrl} target="_blank" rel="noreferrer" className="underline">
-                              {locale === "vi" ? "Xem hóa đơn" : locale === "fi" ? "Näytä lasku" : "View invoice"}
-                            </a>
-                            {!customerDetail.customer.email.includes("@walkin.") && (
-                              <button
-                                type="button"
-                                disabled={resendingInvoiceId === b.invoiceId}
-                                onClick={() => resendInvoice(b.invoiceId!, customerDetail.customer.email)}
-                                className="underline disabled:opacity-50"
-                              >
-                                {resendingInvoiceId === b.invoiceId
-                                  ? "..."
-                                  : locale === "vi"
-                                    ? "Gửi lại cho khách"
-                                    : locale === "fi" ? "Lähetä asiakkaalle uudelleen" : "Resend to customer"}
-                              </button>
-                            )}
-                            {resendInvoiceResult?.id === b.invoiceId && (
-                              <span className={resendInvoiceResult.ok ? "text-sage-700" : "text-berry-500"}>
-                                {resendInvoiceResult.ok
-                                  ? locale === "vi"
-                                    ? "Đã gửi"
-                                    : locale === "fi" ? "Lähetetty" : "Sent"
-                                  : locale === "vi"
-                                    ? "Gửi lỗi"
-                                    : locale === "fi" ? "Epäonnistui" : "Failed"}
-                              </span>
-                            )}
-                          </div>
-                        )}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
+              {renderCustomerDetail()}
             </div>
             <div className="mt-4 flex flex-wrap gap-2">
               {activeBooking.status === "CONFIRMED" && canActOn(activeBooking.staffId) && (
@@ -3873,9 +3922,31 @@ export function BookingCalendar({
               {editTimeOff.kind === "WARRANTY" && (
                 <WarrantyCustomerFields
                   value={editTimeOff.customer}
-                  onChange={(customer) => setEditTimeOff({ ...editTimeOff, customer })}
+                  onChange={(customer) => {
+                    setEditTimeOff({ ...editTimeOff, customer });
+                    setCustomerDetail(null);
+                  }}
                   locale={locale}
                 />
+              )}
+              {editTimeOff.kind === "WARRANTY" && editTimeOff.customer.customerId && (
+                <div className="space-y-2 text-sm">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setLoadingCustomerDetail(true);
+                      setCustomerDetail(null);
+                      fetch(`/api/business/customers/${editTimeOff.customer.customerId}`)
+                        .then((r) => (r.ok ? r.json() : null))
+                        .then((data) => setCustomerDetail(data))
+                        .finally(() => setLoadingCustomerDetail(false));
+                    }}
+                    className="font-medium text-primary-600 hover:underline"
+                  >
+                    {locale === "vi" ? "Chi tiết khách hàng" : locale === "fi" ? "Asiakkaan tiedot" : "Customer details"}
+                  </button>
+                  {renderCustomerDetail()}
+                </div>
               )}
               {staff.length > 1 && (
                 <div>

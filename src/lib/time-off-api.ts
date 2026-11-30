@@ -57,7 +57,9 @@ export async function warrantyCustomerData(
   const name = d.customerName?.trim() || null;
   const sees = t.access.canViewCustomerContactInfo;
   const phone = (sees ? d.customerPhone?.trim() : null) || keep?.customerPhone || null;
-  const email = (sees ? d.customerEmail?.trim().toLowerCase() : null) || keep?.customerEmail || null;
+  const typedEmail = sees ? d.customerEmail?.trim().toLowerCase() : null;
+  // Walk-ins' made-up emails (…@walkin.varaaai.com) are not kept.
+  const email = (typedEmail && !typedEmail.includes("@walkin.") ? typedEmail : null) || keep?.customerEmail || null;
   if (!name && !phone && !email && !d.customerId) return none;
 
   const scope = await customerScopeBusinessIds(t.access);

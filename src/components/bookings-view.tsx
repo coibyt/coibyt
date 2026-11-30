@@ -38,6 +38,7 @@ export function BookingsView({
   businessId,
   look,
   waitlistNew = 0,
+  branchName = null,
 }: {
   title: string;
   initialBookings: BookingRow[];
@@ -67,6 +68,8 @@ export function BookingsView({
   look?: { theme: SeasonalTheme | null; colors: { bg: string; text: string } | null; onlineColors?: { bg: string; text: string } | null };
   /** Wait-list entries since the owner last opened that tab (the red dot). */
   waitlistNew?: number;
+  /** For owners with several branches: the open branch's name. */
+  branchName?: string | null;
 }) {
   const t = useTranslations("business");
   const W = waitlistStrings(locale);
@@ -151,6 +154,7 @@ export function BookingsView({
           businessId={businessId}
           bookingColors={look?.colors ?? null}
           onlineColors={look?.onlineColors ?? null}
+          branchName={branchName}
         />
       ) : view === "waitlist" ? (
         <WaitlistPanel locale={locale} onSeen={() => setUnseenWaitlist(0)} />

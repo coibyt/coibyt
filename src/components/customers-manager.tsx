@@ -630,28 +630,6 @@ export function CustomersManager({
                   )}
                 </div>
 
-                {/* Warranty fixes */}
-                {!!d.warranties?.length && (
-                  <div>
-                    <p className="mb-2 flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-teal-700">
-                      <ShieldCheck className="h-3.5 w-3.5" />
-                      {S.warrantyTitle}
-                    </p>
-                    <ul className="space-y-2">
-                      {d.warranties.map((w) => (
-                        <li key={w.id} className="rounded-2xl bg-teal-50/70 p-3.5 text-xs ring-1 ring-teal-200">
-                          <span className="block text-sm font-bold text-teal-900">{dateFmt.format(new Date(w.startsAt))}</span>
-                          <span className="text-teal-800/80">
-                            {w.staffName}
-                            {` · ${w.branchName}`}
-                          </span>
-                          {w.note && <p className="mt-1 text-ink-700">{w.note}</p>}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-
                 {/* History */}
                 <div>
                   <p className="mb-2 flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-[#b08a3e]">
@@ -659,7 +637,33 @@ export function CustomersManager({
                     {S.historyTitle}
                   </p>
                   <ol className="relative space-y-2.5 border-l-2 border-ink-100 pl-4">
-                    {d.bookings.map((b) => {
+                    {/* Warranty fixes sit in the same timeline, by date. */}
+                    {[
+                      ...d.bookings.map((b) => ({ at: new Date(b.startsAt).getTime(), b, w: null })),
+                      ...(d.warranties ?? []).map((w) => ({ at: new Date(w.startsAt).getTime(), b: null, w })),
+                    ]
+                      .sort((x, y) => y.at - x.at)
+                      .map(({ b, w }) => {
+                      if (w) {
+                        return (
+                          <li key={`w-${w.id}`} className="relative rounded-2xl bg-teal-50/70 p-3.5 text-xs ring-1 ring-teal-200">
+                            <span className="absolute -left-[23px] top-4 h-3 w-3 rounded-full bg-teal-500 ring-4 ring-[#faf8fd]" />
+                            <div className="flex items-start justify-between gap-2">
+                              <span className="min-w-0">
+                                <span className="block text-sm font-bold text-teal-900">{S.warranty}</span>
+                                <span className="text-teal-800/80">
+                                  {dateFmt.format(new Date(w.startsAt))}
+                                  {` · ${w.staffName}`}
+                                  {` · ${w.branchName}`}
+                                </span>
+                              </span>
+                              <ShieldCheck className="h-4 w-4 shrink-0 text-teal-600" />
+                            </div>
+                            {w.note && <p className="mt-1.5 whitespace-pre-line text-ink-700">{w.note}</p>}
+                          </li>
+                        );
+                      }
+                      if (!b) return null;
                       const future = new Date(b.startsAt).getTime() > now;
                       const dot =
                         b.status === "COMPLETED" ? "bg-emerald-500" : b.status === "CANCELLED" || b.status === "NO_SHOW" ? "bg-berry-500" : future ? "bg-primary-500" : "bg-ink-300";
