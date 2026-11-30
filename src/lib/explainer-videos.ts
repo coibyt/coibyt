@@ -37,6 +37,8 @@ type Lang = "vi" | "en" | "fi";
 const FILES: Record<ExplainerPage, Partial<Record<Lang, { file: string; seconds: number; vertical: boolean; poster: string; captions: boolean }>>> = {
   "loyalty-lite": {
     vi: { file: "loyalty-lite-vi", seconds: 44, vertical: true, poster: "loyalty-lite", captions: true },
+    en: { file: "loyalty-lite-en", seconds: 44, vertical: true, poster: "loyalty-lite-en", captions: true },
+    fi: { file: "loyalty-lite-fi", seconds: 53, vertical: true, poster: "loyalty-lite-fi", captions: true },
   },
   business: {
     vi: { file: "business-vi", seconds: 54, vertical: true, poster: "business", captions: true },
@@ -80,14 +82,14 @@ const TEXT: Record<ExplainerPage, Record<Lang, { eyebrow: (s: number) => string;
       title: "See what VaraaAi does for your salon",
       sub: "24/7 booking, automatic reminders, loyalty cards, Google reviews — sign-up takes 5 minutes.",
       watch: (s) => `Watch the ${s}-second video`,
-      cta: "Sign up your salon for free",
+      cta: "Register your salon free",
     },
     fi: {
       eyebrow: (s) => `${s} sekunnin video`,
       title: "Katso, mitä VaraaAi tekee salongillesi",
       sub: "Ajanvaraus 24/7, automaattiset muistutukset, kanta-asiakaskortit, Google-arvostelut — rekisteröityminen vie 5 minuuttia.",
       watch: (s) => `Katso ${s} sekunnin video`,
-      cta: "Rekisteröi salonkisi ilmaiseksi",
+      cta: "Rekisteröi salonki ilmaiseksi",
     },
   },
 };
