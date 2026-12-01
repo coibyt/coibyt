@@ -204,6 +204,28 @@ const COUNTRY_LOCALES: Record<string, string> = {
   TH: "th",
 };
 
+// The currency a new salon starts with, by country, so an owner in Ireland or
+// the UK does not find prices in đồng on day one. Only currencies a salon can
+// price in (SUPPORTED_CURRENCIES in src/lib/money.ts); a country not listed
+// keeps the database default and the owner picks in Settings.
+const EURO_COUNTRIES = [
+  "AT", "BE", "BG", "HR", "CY", "EE", "FI", "FR", "DE", "GR", "IE", "IT", "LV", "LT", "LU", "MT", "NL", "PT", "SK", "SI", "ES",
+  "AD", "MC", "ME", "SM", "XK",
+];
+const COUNTRY_CURRENCIES: Record<string, string> = {
+  VN: "VND",
+  US: "USD",
+  GB: "GBP",
+  AU: "AUD",
+  CA: "CAD",
+  NZ: "NZD",
+  ...Object.fromEntries(EURO_COUNTRIES.map((c) => [c, "EUR"])),
+};
+
+export function currencyForCountry(code: string | null | undefined): string | undefined {
+  return code ? COUNTRY_CURRENCIES[code] : undefined;
+}
+
 export function localeForCountry(code: string | null | undefined): string {
   return (code && COUNTRY_LOCALES[code]) || "en";
 }
