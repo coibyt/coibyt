@@ -49,7 +49,9 @@
       "https://gaiabeauty.fi/kauneushoitolat/kamppi/",
       "https://gaiabeauty.fi/hinnasto-helsinki/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.16872,
+    "lng": 24.935699
   },
   {
     "id": "blue-lagoon-beauty-kamppi",
@@ -92,7 +94,9 @@
       "https://bluelagoon.fi/en/palvelukuvaus/lash-extensions/",
       "https://bluelagoon.fi/en/pricelist/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.169461,
+    "lng": 24.933015
   },
   {
     "id": "kauneuskeskus-kristalli-kamppi",
@@ -128,7 +132,9 @@
       "https://www.kauneuskeskuskristalli.fi/palvelut/geelilakkaus-uudet/",
       "https://www.kauneuskeskuskristalli.fi/palvelukategoriat/ripsienpidennykset/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.165793,
+    "lng": 24.934147
   },
   {
     "id": "blushington-kamppi",
@@ -195,7 +201,9 @@
       "https://blushington.fi/kadet-ja-kynnet/",
       "https://blushington.fi/kasvohoidot/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.165901,
+    "lng": 24.929345
   },
   {
     "id": "bio-sculpture-helsinki-kamppi",
@@ -229,7 +237,9 @@
       "https://www.biosalonki.fi/",
       "https://www.biosalonki.fi/hinnasto/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.163968,
+    "lng": 24.932028
   },
   {
     "id": "inspire-nail-studio-kamppi",
@@ -268,7 +278,9 @@
       "https://www.inspiremanicure.fi/",
       "https://www.inspiremanicure.fi/booking"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.164873,
+    "lng": 24.931287
   },
   {
     "id": "sunny-glow-nail-lash-hakaniemi",
@@ -326,7 +338,9 @@
       "https://www.sunnyglow.fi/palvelut",
       "https://www.sunnyglow.fi/ajanvaraus"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.182326,
+    "lng": 24.947038
   },
   {
     "id": "california-nails-hakaniemi",
@@ -377,7 +391,9 @@
     "sourceUrls": [
       "https://www.californianails.fi/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.178687,
+    "lng": 24.949294
   },
   {
     "id": "flash-lash-hakaniemi",
@@ -417,7 +433,9 @@
       "https://www.flashlash.fi/",
       "https://www.flashlash.fi/hinnasto"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.183396,
+    "lng": 24.958248
   },
   {
     "id": "gaia-beauty-kallio-hakaniemi",
@@ -471,7 +489,9 @@
       "https://gaiabeauty.fi/en/lashes/",
       "https://gaiabeauty.fi/en/pricelist-helsinki/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.181533,
+    "lng": 24.953814
   },
   {
     "id": "mila-beauty-hakaniemi",
@@ -491,7 +511,9 @@
     "sourceUrls": [
       "https://www.milabeauty.fi/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.182172,
+    "lng": 24.955761
   },
   {
     "id": "lia-beauty-hakaniemi",
@@ -544,7 +566,9 @@
       "https://liabeauty.fi/fi/services/",
       "https://liabeauty.fi/fi/booking/?location=hakaniemi"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.182445,
+    "lng": 24.951495
   },
   {
     "id": "ak-nailstudio-hakaniemi",
@@ -591,7 +615,9 @@
       "https://rakennekynsi.net/yhteystiedot/",
       "https://rakennekynsi.net/hinnasto/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.179181,
+    "lng": 24.953338
   },
   {
     "id": "kauneushuone-sondag-hakaniemi",
@@ -630,7 +656,9 @@
       "https://sondag.fi/",
       "https://sondag.fi/hinnasto"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.181657,
+    "lng": 24.951649
   },
   {
     "id": "kosmetologi-lea-hakaniemi",
@@ -683,7 +711,9 @@
       "https://kosmetologilea.fi/hinnasto/",
       "https://kosmetologilea.fi/ota-yhteytta/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.181042,
+    "lng": 24.955631
   },
   {
     "id": "yvy-beauty-sornainen",
@@ -735,7 +765,9 @@
       "https://www.yvybeauty.fi/",
       "https://www.yvybeauty.fi/palvelut"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.189055,
+    "lng": 24.964265
   },
   {
     "id": "wanille-hair-sornainen",
@@ -787,7 +819,9 @@
       "https://www.wanillehair.com/",
       "https://www.wanillehair.com/hinnasto"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.185181,
+    "lng": 24.935713
   },
   {
     "id": "janinas-beauty-spa-sornainen",
@@ -846,7 +880,9 @@
       "https://www.janinas.fi/ripsipidennykset",
       "https://www.janinas.fi/hinnasto"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.185794,
+    "lng": 24.983739
   },
   {
     "id": "dalyas-aesthetic-sornainen",
@@ -914,7 +950,9 @@
       "https://dalyasaesthetic.fi/kauneushoitola-hakaniemi/",
       "https://dalyasaesthetic.fi/meikkaukset-ja-kampaukset/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.188421,
+    "lng": 24.968242
   },
   {
     "id": "peony-beauty-sornainen",
@@ -972,7 +1010,9 @@
       "https://peony.fi/en/services",
       "https://peony.fi/en/booking"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.192311,
+    "lng": 24.980974
   },
   {
     "id": "fixingpoint-kamppi",
@@ -1011,7 +1051,9 @@
       "https://www.hierojakamppi.fi",
       "https://www.hierojakamppi.fi/hinnasto/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.173208,
+    "lng": 24.922862
   },
   {
     "id": "kamppi-day-spa-kamppi",
@@ -1053,7 +1095,9 @@
       "https://kamppidayspa.fi/",
       "https://kamppidayspa.fi/palvelut/kasvohoidot-helsinki/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.168788,
+    "lng": 24.928154
   },
   {
     "id": "hilla-helsinki-kamppi",
@@ -1095,7 +1139,9 @@
       "https://hillahelsinki.fi/",
       "https://hillahelsinki.fi/fi/palvelut-55"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.166487,
+    "lng": 24.941199
   },
   {
     "id": "huh-kamppi",
@@ -1135,7 +1181,9 @@
       "https://huh.fi/toimipisteet/kamppi/",
       "https://huh.fi/palvelut/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.165949,
+    "lng": 24.931992
   },
   {
     "id": "helsinki-wellness-center-kamppi",
@@ -1174,7 +1222,9 @@
       "https://helsinkiwellnesscenter.fi",
       "https://helsinkiwellnesscenter.fi/hinnasto-kamppi/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.164085,
+    "lng": 24.924146
   },
   {
     "id": "sabai-wellness-spa-kamppi",
@@ -1213,7 +1263,9 @@
       "https://sabaiwellness.fi",
       "https://sabaiwellness.fi/hintalista/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.169461,
+    "lng": 24.933015
   },
   {
     "id": "he-fysio-kamppi",
@@ -1253,7 +1305,9 @@
       "https://hefysio.fi/kamppi/",
       "https://hefysio.fi/hinnasto/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.165563,
+    "lng": 24.927785
   },
   {
     "id": "the-oriental-thai-kamppi",
@@ -1273,7 +1327,9 @@
       "https://theorientalthai.com/fi/",
       "https://theorientalthai.com/fi/ajanvaraus/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.165128,
+    "lng": 24.926604
   },
   {
     "id": "studio-siltasaari-hakaniemi",
@@ -1300,7 +1356,9 @@
       "https://www.studiosiltasaari.com/hieronta-hakaniemi-helsinki/",
       "https://www.studiosiltasaari.com/palvelut/klassinen-hieronta-helsinki/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.177743,
+    "lng": 24.94668
   },
   {
     "id": "hierontapax-hakaniemi",
@@ -1338,7 +1396,9 @@
     "sourceUrls": [
       "https://hierontapax.fi/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.177308,
+    "lng": 24.948489
   },
   {
     "id": "he-fysio-kallio-hakaniemi",
@@ -1377,7 +1437,9 @@
       "https://hefysio.fi/kallio/",
       "https://hefysio.fi/hinnasto/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.182338,
+    "lng": 24.956106
   },
   {
     "id": "huh-kurvi-sornainen",
@@ -1417,7 +1479,9 @@
       "https://huh.fi/toimipisteet/kurvi/",
       "https://huh.fi/palvelut/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.188027,
+    "lng": 24.964083
   },
   {
     "id": "kallio-body-mind-sornainen",
@@ -1456,7 +1520,9 @@
       "https://kalliobodymind.fi/hieronta-helsinki-kallio/",
       "https://kalliobodymind.fi/hinnastojalahjakortit/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.18739,
+    "lng": 24.956975
   },
   {
     "id": "flexus-hieronta-sornainen",
@@ -1495,7 +1561,9 @@
       "https://www.flexus.fi/hieronta-s%C3%B6rn%C3%A4inen-helsinki",
       "https://www.flexus.fi/hinnasto"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.184906,
+    "lng": 24.966438
   },
   {
     "id": "rela-hierojat-sornainen",
@@ -1535,7 +1603,9 @@
       "https://www.relahierojat.fi/vastaanottomme/",
       "https://www.relahierojat.fi/hinnasto/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.173293,
+    "lng": 24.959882
   },
   {
     "id": "bonjour-kamppi",
@@ -1568,7 +1638,9 @@
       "https://www.bonjourhelsinki.fi/",
       "https://www.bonjourhelsinki.fi/kasvo-ja-vartalohoidot/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.169986,
+    "lng": 24.925297
   },
   {
     "id": "4-soulmates-beauty-clinic-kamppi",
@@ -1587,7 +1659,9 @@
     "sourceUrls": [
       "https://www.soulmates.fi/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.168341,
+    "lng": 24.928223
   },
   {
     "id": "rolling-beauty-kamppi",
@@ -1615,7 +1689,9 @@
       "https://rollingbeauty.fi/palvelut",
       "https://rollingbeauty.fi/blog/kauneushoitola-kamppi-rolling-beauty-helsingin-sydamessa"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.166343,
+    "lng": 24.926619
   },
   {
     "id": "sky-beauty-siltasaari-hakaniemi",
@@ -1654,7 +1730,9 @@
       "https://skybeauty.fi/",
       "https://skybeauty.fi/wp-content/uploads/2025/02/SkyBeauty_siltasaari_palveluhinnasto_2025-02_web.pdf"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.177299,
+    "lng": 24.950436
   },
   {
     "id": "pinta-hakaniemi",
@@ -1692,7 +1770,9 @@
     "sourceUrls": [
       "http://www.kallionpinta.fi/kauneushoitola.html"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.186803,
+    "lng": 24.95184
   },
   {
     "id": "kallion-aloha-sornainen",
@@ -1730,7 +1810,9 @@
     "sourceUrls": [
       "https://www.kallionaloha.fi/palvelut"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.186426,
+    "lng": 24.952907
   },
   {
     "id": "q-hair-malminrinne-kamppi",
@@ -1764,7 +1846,9 @@
       "https://qhair.fi/hinnasto/hiustenleikkaus/",
       "https://qhair.fi/hinnasto/varjays/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.167337,
+    "lng": 24.930803
   },
   {
     "id": "cube-kamppi",
@@ -1802,7 +1886,9 @@
     "sourceUrls": [
       "https://cubekamppi.fi/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.166653,
+    "lng": 24.929933
   },
   {
     "id": "a-studio-kamppi",
@@ -1836,7 +1922,9 @@
       "https://a-studiokampaamo.fi/yhteystiedot/",
       "https://a-studiokampaamo.fi/hinnasto/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.165186,
+    "lng": 24.936692
   },
   {
     "id": "hairstyle-kamppi",
@@ -1874,7 +1962,9 @@
     "sourceUrls": [
       "https://www.hairstyle-kamppi.fi/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null
   },
   {
     "id": "kram-helsinki-kamppi",
@@ -1912,7 +2002,9 @@
     "sourceUrls": [
       "https://kramhelsinki.fi"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.166884,
+    "lng": 24.932861
   },
   {
     "id": "kamp32-kamppi",
@@ -1952,7 +2044,9 @@
       "https://kamp32.fi/1_4_yhteystiedot.html",
       "https://kamp32.fi/1_2_hinnasto.html"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.167676,
+    "lng": 24.926396
   },
   {
     "id": "hiusmaailma-kamppi",
@@ -1992,7 +2086,9 @@
       "https://www.hiusmaailma.fi/Yhteystiedot.html",
       "https://www.hiusmaailma.fi/Hinnastot.html"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.168755,
+    "lng": 24.927062
   },
   {
     "id": "magnetic-hakaniemi",
@@ -2032,7 +2128,9 @@
       "https://magnetic.fi/palvelut",
       "https://magnetic.fi/ajanvaraus"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.177929,
+    "lng": 24.950824
   },
   {
     "id": "rh-hair-hakaniemi",
@@ -2089,7 +2187,9 @@
     "sourceUrls": [
       "https://www.rh-hair.fi/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.180103,
+    "lng": 24.952234
   },
   {
     "id": "hiusduetto-hakaniemi",
@@ -2110,7 +2210,9 @@
       "https://www.hiusduetto.fi/yhteystiedot/",
       "https://www.hiusduetto.fi/hinnasto-parturi-kampaamo-ekokampaamo/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.179526,
+    "lng": 24.953512
   },
   {
     "id": "hius-haka-hakaniemi",
@@ -2130,7 +2232,9 @@
       "https://www.hiushaka.fi/",
       "https://www.hiushaka.fi/ajanvaraus"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.180658,
+    "lng": 24.951599
   },
   {
     "id": "sarma-hiusstudio-hakaniemi",
@@ -2169,7 +2273,9 @@
       "https://www.xn--srmhiusstudio-bfbc.fi/",
       "https://www.xn--srmhiusstudio-bfbc.fi/hinnasto"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.18074,
+    "lng": 24.95094
   },
   {
     "id": "hius-helsinki-hakaniemi",
@@ -2208,7 +2314,9 @@
       "https://www.hiuspistehelsinki.fi/",
       "https://www.hiuspistehelsinki.fi/hinnastojapalvelut"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.182338,
+    "lng": 24.956106
   },
   {
     "id": "kurvi-hair-premiere-sornainen",
@@ -2249,7 +2357,9 @@
       "https://www.kurvihairpremiere.fi/palvelut",
       "https://www.kurvihairpremiere.fi/ajanvaraus"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.188347,
+    "lng": 24.965216
   },
   {
     "id": "kaunishius-heleena-sornainen",
@@ -2288,7 +2398,9 @@
       "https://www.kaunishiusheleena.fi/",
       "https://www.kaunishiusheleena.fi/kampaamo-helsinki-sornainen"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.188251,
+    "lng": 24.960058
   },
   {
     "id": "hiusstudio-nj-sornainen",
@@ -2327,7 +2439,9 @@
       "https://www.hiusstudionj.fi/",
       "https://www.hiusstudionj.fi/palvelut"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.184564,
+    "lng": 24.960486
   },
   {
     "id": "hiusstudio-naava-sornainen",
@@ -2347,7 +2461,9 @@
     "sourceUrls": [
       "https://www.hiusstudionaava.fi/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.185299,
+    "lng": 24.960307
   },
   {
     "id": "studio-backstage-sornainen",
@@ -2387,7 +2503,9 @@
       "https://studiobackstage.fi/yhteystiedot/",
       "https://studiobackstage.fi/palvelut/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.181042,
+    "lng": 24.955631
   },
   {
     "id": "groom-classic-kamppi",
@@ -2427,7 +2545,9 @@
       "https://groom.fi/en/barbershops/barber-kamppi-classic/",
       "https://groom.fi/en/services/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.164267,
+    "lng": 24.929602
   },
   {
     "id": "groom-rock-kamppi",
@@ -2467,7 +2587,9 @@
       "https://groom.fi/en/barbershops/barber-kamppi-rock/",
       "https://groom.fi/en/services/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.166198,
+    "lng": 24.930268
   },
   {
     "id": "groom-garage-kamppi",
@@ -2507,7 +2629,9 @@
       "https://groom.fi/en/barbershops/groom-garage/",
       "https://groom.fi/en/services/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.164979,
+    "lng": 24.927411
   },
   {
     "id": "m-room-kamppi",
@@ -2540,7 +2664,9 @@
       "https://mroom.com/fi/en/shops/helsinki/",
       "https://mroom.com/fi/en/shops/helsinki/kamppi/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.169461,
+    "lng": 24.933015
   },
   {
     "id": "dick-johnson-barber-shop-kamppi",
@@ -2573,7 +2699,9 @@
       "https://dickjohnson.fi/pages/barbershop",
       "https://dickjohnson.fi/pages/hinnasto-barbershop"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.166097,
+    "lng": 24.929569
   },
   {
     "id": "barber-shop-tea-kamppi",
@@ -2612,7 +2740,9 @@
       "https://barbershoptea.fi/parturi-kamppi/",
       "https://barbershoptea.fi/parturi-helsinki-hinnat/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.165564,
+    "lng": 24.92978
   },
   {
     "id": "groom-hideout-hakaniemi",
@@ -2652,7 +2782,9 @@
       "https://groom.fi/en/barbershops/groom-hideout/",
       "https://groom.fi/en/services/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.180686,
+    "lng": 24.954203
   },
   {
     "id": "omar-prime-hakaniemi",
@@ -2685,7 +2817,9 @@
       "https://www.omarprime.fi/",
       "https://www.omarprime.fi/palvelut"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.181349,
+    "lng": 24.953796
   },
   {
     "id": "helsinki-barber-hakaniemi",
@@ -2723,7 +2857,9 @@
     "sourceUrls": [
       "https://www.helsinkibarber.fi/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.181962,
+    "lng": 24.951845
   },
   {
     "id": "barbers-and-beer-kallio-hakaniemi",
@@ -2763,7 +2899,9 @@
       "https://www.barbersandbeer.fi/en/kallio/",
       "https://www.barbersandbeer.fi/en/hinnasto/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.184346,
+    "lng": 24.948147
   },
   {
     "id": "81barber-hakaniemi",
@@ -2796,7 +2934,9 @@
       "https://81barber.fi/",
       "https://81barber.fi/yhteystiedot/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.180658,
+    "lng": 24.951599
   },
   {
     "id": "hair-it-is-hakaniemi",
@@ -2815,7 +2955,9 @@
     "sourceUrls": [
       "https://www.hairitis.fi/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.18254,
+    "lng": 24.950222
   },
   {
     "id": "paja-hakaniemi",
@@ -2841,7 +2983,9 @@
     "sourceUrls": [
       "https://www.kampaamopaja.fi/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.177966,
+    "lng": 24.946622
   },
   {
     "id": "damask-kallio-sornainen",
@@ -2881,7 +3025,9 @@
       "https://damask.fi/en/book",
       "https://damask.fi/en/services"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.188087,
+    "lng": 24.958986
   },
   {
     "id": "spiffy-barbershop-sornainen",
@@ -2919,7 +3065,9 @@
     "sourceUrls": [
       "https://www.spiffybarbershop.fi/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.180407,
+    "lng": 24.951213
   },
   {
     "id": "groom-rysa-sornainen",
@@ -2959,7 +3107,9 @@
       "https://groom.fi/en/barbershops/barber-kalasatama/",
       "https://groom.fi/en/services/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.189289,
+    "lng": 24.97565
   },
   {
     "id": "m-room-redi-sornainen",
@@ -2992,7 +3142,9 @@
       "https://mroom.com/fi/en/shops/helsinki/",
       "https://mroom.com/fi/en/shops/helsinki/redi/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.188659,
+    "lng": 24.975102
   },
   {
     "id": "studio-kaunis-kamppi",
@@ -3032,7 +3184,9 @@
       "https://www.studiokaunis.fi/palvelut",
       "https://www.studiokaunis.fi/ajanvaraus"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.16398,
+    "lng": 24.939099
   },
   {
     "id": "mohair-helsinki-kamppi",
@@ -3059,7 +3213,9 @@
       "https://www.mohairhelsinki.fi/",
       "https://www.mohairhelsinki.fi/hinnasto/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.16812,
+    "lng": 24.937366
   },
   {
     "id": "salon-beauty-by-eeva-kamppi",
@@ -3079,7 +3235,9 @@
       "https://www.salonbeautybyeeva.fi/",
       "https://www.salonbeautybyeeva.fi/ajanvaraus"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.165685,
+    "lng": 24.928196
   },
   {
     "id": "studio-marilyn-kamppi",
@@ -3118,7 +3276,9 @@
       "https://marilyn.fi/",
       "https://marilyn.fi/?lang=en"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.17133,
+    "lng": 24.92855
   },
   {
     "id": "salon-beauty-by-eeva-hakaniemi",
@@ -3138,7 +3298,9 @@
       "https://www.salonbeautybyeeva.fi/",
       "https://www.salonbeautybyeeva.fi/ajanvaraus"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.182524,
+    "lng": 24.947191
   },
   {
     "id": "hohde-make-up-hair-hakaniemi",
@@ -3165,7 +3327,9 @@
       "https://www.hohdemakeuphair.com/hinnasto.html",
       "https://www.hohdemakeuphair.com/yhteystiedot.html"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.179181,
+    "lng": 24.953338
   },
   {
     "id": "mustt-sornainen",
@@ -3203,6 +3367,8 @@
     "sourceUrls": [
       "https://mustt.fi/"
     ],
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "lat": 60.189076,
+    "lng": 24.95326
   }
 ]

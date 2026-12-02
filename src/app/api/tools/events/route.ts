@@ -1,7 +1,12 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { clientIp, rateLimit } from "@/lib/rate-limit";
-import { LISTING_IDS, VARAAAI_SLUGS } from "@/lib/listings";
+import { LISTING_IDS, MARKETS, VARAAAI_SLUGS, places, serviceSlugs } from "@/lib/listings";
+
+// "<market>-<service>-<place>" of every directory page, as DirectoryMap counts them.
+const DIRECTORY_PAGES = new Set(
+  Object.values(MARKETS).flatMap((m) => serviceSlugs(m).flatMap((s) => places(m).map((p) => `${m.id}-${s}-${p}`))),
+);
 
 // Only these (tool, event) pairs are counted — anything else is ignored.
 const ALLOWED: Record<string, string[]> = {
@@ -15,11 +20,13 @@ const ALLOWED: Record<string, string[]> = {
 };
 
 /** Salon directory (/salongit/…): "out:<listing id>", "claim:<listing id>",
- * "book:<VaraaAi salon slug>" — only ids that exist are counted. */
+ * "book:<VaraaAi salon slug>", "map:<id>" / "gmaps:<id>" (opened the
+ * Google map / Google Maps) — only ids that exist are counted. */
 function listingEventOk(event: string) {
-  const m = /^(out|claim|book):([a-z0-9-]{2,80})$/.exec(event);
+  const m = /^(out|claim|book|map|gmaps):([a-z0-9-]{2,80})$/.exec(event);
   if (!m) return false;
-  return m[1] === "book" ? VARAAAI_SLUGS.has(m[2]) : LISTING_IDS.has(m[2]);
+  if (m[1] === "map" && DIRECTORY_PAGES.has(m[2])) return true; // a directory page's map
+  return m[1] === "book" ? VARAAAI_SLUGS.has(m[2]) : LISTING_IDS.has(m[2]) || VARAAAI_SLUGS.has(m[2]);
 }
 
 /** Public — anonymous usage counters for the free marketing tools. */

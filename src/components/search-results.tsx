@@ -5,7 +5,8 @@ import dynamic from "next/dynamic";
 import { useRouter, useSearchParams } from "next/navigation";
 import { List, Map as MapIcon, LocateFixed, Loader2, SearchX, Globe2 } from "lucide-react";
 import { BusinessCard } from "@/components/business-card";
-import type { MapBusiness } from "@/components/search-map";
+import type { MapBusiness, MapPin } from "@/components/search-map";
+import { Link } from "@/i18n/navigation";
 import { getCachedCountry, rememberCountryCookie } from "@/lib/detect-country-client";
 
 const SearchMap = dynamic(
@@ -66,6 +67,9 @@ const TEXT = {
     sortedByDistance: "Đang sắp xếp theo khoảng cách gần bạn",
     inCountry: "Salon tại",
     changeCountry: "Đổi quốc gia",
+    more: "Tiệm khác trong khu vực",
+    moreHint: "Các tiệm chưa nhận lịch qua VaraaAi. Bấm để xem giá, bản đồ và đặt trên trang của tiệm.",
+    seeAll: "Xem tất cả trong danh bạ",
   },
   en: {
     count: (n: number) => `${n} salon${n === 1 ? "" : "s"}`,
@@ -79,6 +83,9 @@ const TEXT = {
     sortedByDistance: "Sorted by distance from you",
     inCountry: "Salons in",
     changeCountry: "Change country",
+    more: "More salons in the area",
+    moreHint: "Salons that don't take VaraaAi bookings yet. Tap to see prices, the map and their own booking page.",
+    seeAll: "See all in the directory",
   },
   fi: {
     count: (n: number) => `${n} salonkia`,
@@ -92,6 +99,9 @@ const TEXT = {
     sortedByDistance: "Järjestetty etäisyyden mukaan",
     inCountry: "Salongit maassa",
     changeCountry: "Vaihda maata",
+    more: "Muut salongit alueella",
+    moreHint: "Salongit, jotka eivät vielä ota varauksia VaraaAin kautta. Katso hinnat, kartta ja salongin oma varaussivu.",
+    seeAll: "Katso kaikki hakemistossa",
   },
 };
 
@@ -101,8 +111,14 @@ export function SearchResults({
   country = null,
   countryChosen = false,
   countries = [],
+  pins = [],
+  directoryHref = null,
 }: {
   businesses: BusinessForCard[];
+  /** Directory salons (not on VaraaAi) of the same area and service, shown on the map and under the list. */
+  pins?: MapPin[];
+  /** The directory page these pins come from. */
+  directoryHref?: string | null;
   locale: string;
   /** Country the results are limited to (the visitor's own), if any. */
   country?: string | null;
@@ -201,7 +217,7 @@ export function SearchResults({
       avgRating: b.reviews.length > 0 ? b.reviews.reduce((s, r) => s + r.rating, 0) / b.reviews.length : null,
     }));
 
-  const hasResults = businesses.length > 0;
+  const hasResults = businesses.length > 0 || pins.length > 0;
   const countryName = countries.find((c) => c.code === country)?.name ?? null;
 
   return (
@@ -287,6 +303,7 @@ export function SearchResults({
         ) : view === "map" && !isDesktop ? (
           <SearchMap
             businesses={mapBusinesses}
+            pins={pins}
             locale={locale}
             userLocation={userLocation}
             className="h-[70vh] min-h-[420px] rounded-[28px] border border-ink-100"
@@ -310,6 +327,30 @@ export function SearchResults({
                 />
               </div>
             ))}
+            {pins.length > 0 && (
+              <div className="sm:col-span-2">
+                <p className="mt-2 text-lg font-bold text-ink-900">{L.more}</p>
+                <p className="mt-0.5 text-xs text-ink-500">{L.moreHint}</p>
+                <ul className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
+                  {pins.slice(0, 24).map((p) => (
+                    <li key={p.id}>
+                      <Link
+                        href={p.infoHref ?? directoryHref ?? "/search"}
+                        className="block rounded-2xl border border-ink-100 bg-white px-4 py-3 hover:border-primary-200"
+                      >
+                        <span className="block text-sm font-semibold text-ink-900">{p.name}</span>
+                        <span className="block truncate text-xs text-ink-500">{p.address}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+                {directoryHref && (
+                  <Link href={directoryHref} className="mt-3 inline-flex text-sm font-semibold text-primary-700 hover:underline">
+                    {L.seeAll} →
+                  </Link>
+                )}
+              </div>
+            )}
           </div>
         )}
       </div>
@@ -322,6 +363,7 @@ export function SearchResults({
             {isDesktop && (
               <SearchMap
                 businesses={mapBusinesses}
+                pins={pins}
                 locale={locale}
                 userLocation={userLocation}
                 activeId={activeId}

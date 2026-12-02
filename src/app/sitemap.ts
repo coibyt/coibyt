@@ -13,6 +13,13 @@ export const dynamic = "force-dynamic";
 type Entry = MetadataRoute.Sitemap[number];
 type Freq = Entry["changeFrequency"];
 
+/** The newest "checked on" date of a directory page's salons (code changes
+ * like the map are not tracked here). */
+function latestCheck(dates: string[]) {
+  const d = dates.sort().at(-1);
+  return d ? new Date(`${d}T12:00:00Z`) : undefined;
+}
+
 function latest(...dates: (Date | null | undefined)[]) {
   const t = Math.max(0, ...dates.map((d) => d?.getTime() ?? 0));
   return t ? new Date(t) : undefined;
@@ -149,7 +156,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       serviceSlugs(m)
         .flatMap((s) => places(m).map((pl) => ({ s, pl })))
         .filter(({ s, pl }) => listingsFor(m, s, pl).length + varaaaiSlugsFor(m, pl).length >= 3)
-        .map(({ s, pl }) => entry(pagePath(m, s, pl), pl === m.city ? 0.8 : 0.7, "weekly")),
+        .map(({ s, pl }) =>
+          entry(pagePath(m, s, pl), pl === m.city ? 0.8 : 0.7, "weekly", latestCheck(listingsFor(m, s, pl).map((l) => l.checkedAt))),
+        ),
     ),
     entry("/privacy", 0.2, "yearly"),
     entry("/terms", 0.2, "yearly"),

@@ -7,6 +7,9 @@ import { Link } from "@/i18n/navigation";
 import { alternatesFor, faqJsonLd, jsonLd, localizedUrl, metaDescription, SEO_LOCALES } from "@/lib/seo";
 import { ogImage } from "@/lib/og-image";
 import { TrackLink } from "@/components/listings/track-link";
+import { SalonMap } from "@/components/listings/salon-map";
+import { DirectoryMap } from "@/components/listings/directory-map";
+import { relatedGuides } from "@/lib/listings/guides";
 import {
   LISTING_STRINGS,
   MARKETS,
@@ -55,6 +58,8 @@ async function varaaaiSalons(m: Market, service: string, place: string) {
       name: true,
       addressLine: true,
       city: true,
+      lat: true,
+      lng: true,
       coverUrl: true,
       reviews: { where: { status: "APPROVED" }, select: { rating: true } },
       services: { where: { active: true }, select: { name: true, priceCents: true, currency: true }, orderBy: { sortOrder: "asc" } },
@@ -72,6 +77,9 @@ async function varaaaiSalons(m: Market, service: string, place: string) {
         name: r.name,
         address: [r.addressLine, r.city].filter(Boolean).join(", "),
         coverUrl: r.coverUrl,
+        lat: r.lat,
+        lng: r.lng,
+        currency: m.currency,
         avg: r.reviews.length ? r.reviews.reduce((s, x) => s + x.rating, 0) / r.reviews.length : null,
         reviewCount: r.reviews.length,
         prices: matching.slice(0, 4).map((s) => ({ label: s.name, amount: s.priceCents / unit })),
@@ -177,6 +185,7 @@ function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; servic
           </a>
         )}
       </div>
+      <SalonMap id={l.id} name={l.name} address={l.address} lang={lang} />
       <p className="mt-3 border-t border-ink-50 pt-3 text-xs text-ink-500">
         {t.claim}{" "}
         <TrackLink href={`/${lang === "vi" ? "" : `${lang}/`}business?claim=${l.id}`} event={`claim:${l.id}`} className="font-semibold text-primary-700 underline-offset-2 hover:underline">
@@ -202,6 +211,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
   const otherPlaces = isCity ? m.areas : [m.city, ...m.areas.filter((a) => a !== place)];
   const groups = isCity ? m.areas.map((a) => ({ area: a, items: others.filter((o) => o.area === a) })) : [{ area: place, items: others }];
   const path = (s: string, pl: string) => pagePath(m, s, pl);
+  const guides = relatedGuides(kindOf(m, service), p.locale);
 
   const structured = [
     {
@@ -269,6 +279,28 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
       </section>
 
       <div className="container max-w-4xl space-y-10 py-10">
+        <DirectoryMap
+          locale={p.locale}
+          lang={lang}
+          page={`${m.id}-${service}-${place}`.replace(/[^a-z0-9-]/g, "")}
+          businesses={own
+            .filter((o): o is typeof o & { lat: number; lng: number } => o.lat !== null && o.lng !== null)
+            .map((o) => ({
+              id: o.slug,
+              slug: o.slug,
+              name: o.name,
+              lat: o.lat,
+              lng: o.lng,
+              // The map's price label takes the database's smallest unit.
+              minPriceCents: o.all.length ? Math.min(...o.all) * (m.currency === "VND" ? 1 : 100) : null,
+              currency: m.currency,
+              coverUrl: o.coverUrl,
+              avgRating: o.avg,
+            }))}
+          pins={others
+            .filter((l): l is Listing & { lat: number; lng: number } => typeof l.lat === "number" && typeof l.lng === "number")
+            .map((l) => ({ id: l.id, name: l.name, address: l.address, lat: l.lat, lng: l.lng, bookingUrl: l.bookingUrl ?? l.website, infoHref: null }))}
+        />
         {own.length > 0 && (
           <section>
             <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.bookNowTitle}</h2>
@@ -304,6 +336,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
                       >
                         {t.bookNow} →
                       </TrackLink>
+                      <SalonMap id={o.slug} name={o.name} address={o.address} lang={lang} />
                     </div>
                   </div>
                 </li>
@@ -334,6 +367,26 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
             ),
           )}
         </section>
+
+        {guides.length > 0 && (
+          <section>
+            <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.guidesTitle}</h2>
+            <ul className="mt-4 grid gap-4 sm:grid-cols-2">
+              {guides.map((g) => (
+                <li key={g.slug}>
+                  <Link href={`/wiki/${g.slug}`} className="group flex h-full gap-3 rounded-2xl border border-ink-100 bg-white p-3 hover:border-primary-200">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={g.image.src} alt={g.image.alt} className="h-20 w-28 shrink-0 rounded-xl object-cover" loading="lazy" />
+                    <span className="min-w-0">
+                      <span className="block font-bold leading-snug text-ink-900 group-hover:text-primary-700">{g.title}</span>
+                      <span className="mt-1 line-clamp-2 block text-xs text-ink-500">{g.excerpt}</span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <section className="rounded-3xl bg-primary-800 p-6 text-white sm:p-8">
           <h2 className="text-xl font-extrabold">{t.ownerTitle}</h2>

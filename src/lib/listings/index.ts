@@ -38,6 +38,9 @@ export interface Listing {
   priceSourceUrl: string | null;
   sourceUrls: string[];
   checkedAt: string;
+  /** From OpenStreetMap (geocoded once); null when the address was not found. */
+  lat?: number | null;
+  lng?: number | null;
 }
 
 export interface Market {
@@ -118,7 +121,8 @@ export const MARKETS: Record<MarketId, Market> = {
       "binh-thanh": { vi: "Bình Thạnh", en: "Binh Thanh", fi: "Binh Thanh" },
     },
     cityTail: { vi: "TP.HCM", en: "Ho Chi Minh City", fi: "Ho Chi Minh City" },
-    names: { "lam-nail": { vi: "Làm nail" } },
+    // Vietnamese names as people search them ("salon tóc quận 1", "spa chăm sóc da mặt quận 1").
+    names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
     phrases: { "lam-nail": { vi: "làm nail" } },
   },
 };
@@ -282,6 +286,7 @@ export const LISTING_STRINGS = {
     ownerBody: "VaraaAi on ilmainen ajanvaraus salongeille: oma varaussivu, muistutukset ja kanta-asiakaskortti. Ei provisiota asiakkaista, jotka löytävät sinut täältä.",
     ownerCta: "Aloita ilmaiseksi",
     faqTitle: "Usein kysyttyä",
+    guidesTitle: "Hyödyllistä luettavaa ennen varausta",
     empty: "Tälle alueelle ei ole vielä lisätty muita salonkeja.",
     areaCount: (n: number) => `${n} salonkia`,
   },
@@ -311,6 +316,7 @@ export const LISTING_STRINGS = {
     ownerBody: "VaraaAi is free booking software for salons: your own booking page, reminders and a loyalty card. No commission on customers who find you here.",
     ownerCta: "Start free",
     faqTitle: "Frequently asked questions",
+    guidesTitle: "Good to read before you book",
     empty: "No other salons have been added for this area yet.",
     areaCount: (n: number) => `${n} salons`,
   },
@@ -340,6 +346,7 @@ export const LISTING_STRINGS = {
     ownerBody: "VaraaAi là phần mềm đặt lịch miễn phí cho salon: trang đặt lịch riêng, nhắc lịch và thẻ tích điểm. Không thu hoa hồng khách tìm thấy bạn ở đây.",
     ownerCta: "Bắt đầu miễn phí",
     faqTitle: "Câu hỏi thường gặp",
+    guidesTitle: "Nên đọc trước khi đặt lịch",
     empty: "Chưa có tiệm nào khác ở khu vực này.",
     areaCount: (n: number) => `${n} tiệm`,
   },
@@ -479,4 +486,36 @@ export function directoryHrefForCategory(categorySlug: string, country: string |
   if (!m) return null;
   const slug = Object.keys(m.services).find((s) => SERVICE_CATEGORY[m.services[s]] === categorySlug);
   return slug ? pagePath(m, slug, m.city) : null;
+}
+
+const CITY_MATCH: Record<MarketId, RegExp> = {
+  fi: /helsinki|helsingfors/i,
+  vn: /h[oồ]\s*ch[ií]\s*minh|hcm|s[aà]i\s*g[oò]n/i,
+};
+
+/** Directory salons to show on the /search map for a visitor in `country`:
+ * same city (when one is searched) and same category (when one is picked).
+ * Null when there is no directory for that country, city or category. */
+export function directoryPins(opts: { country: string | null; city: string | null; category: string | null }) {
+  const m = opts.country === "FI" ? MARKETS.fi : opts.country === "VN" ? MARKETS.vn : null;
+  if (!m) return null;
+  if (opts.city && !CITY_MATCH[m.id].test(opts.city)) return null;
+  let service: string | null = null;
+  if (opts.category) {
+    service = Object.keys(m.services).find((s) => SERVICE_CATEGORY[m.services[s]] === opts.category) ?? null;
+    if (!service) return null;
+  }
+  const list = service ? listingsFor(m, service, m.city) : m.listings;
+  const pins = list
+    .filter((l): l is Listing & { lat: number; lng: number } => typeof l.lat === "number" && typeof l.lng === "number")
+    .map((l) => ({
+      id: l.id,
+      name: l.name,
+      address: l.address,
+      lat: l.lat,
+      lng: l.lng,
+      bookingUrl: l.bookingUrl ?? l.website,
+      infoHref: pagePath(m, service ?? l.services[0], l.area),
+    }));
+  return { pins, directoryHref: pagePath(m, service ?? Object.keys(m.services)[0], m.city) };
 }

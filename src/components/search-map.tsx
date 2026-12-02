@@ -21,6 +21,48 @@ export interface MapBusiness {
   avgRating: number | null;
 }
 
+/** A salon from the directory (not on VaraaAi yet): a small pin whose popup
+ * links to its directory page and its own booking page. */
+export interface MapPin {
+  id: string;
+  name: string;
+  address: string;
+  lat: number;
+  lng: number;
+  /** The salon's own booking page or website. */
+  bookingUrl: string | null;
+  /** Its page in the VaraaAi salon directory (site-relative). */
+  infoHref: string | null;
+}
+
+const PIN_TEXT = {
+  vi: { book: "Đặt trên trang của tiệm", info: "Xem giá & thông tin" },
+  fi: { book: "Varaa salongin sivulla", info: "Katso hinnat ja tiedot" },
+  en: { book: "Book on the salon's page", info: "See prices & details" },
+} as const;
+
+function pinIcon() {
+  return L.divIcon({
+    className: "",
+    html: `<div style="
+      width:14px;height:14px;border-radius:50%;
+      background:#7c5cbf;border:2px solid #fff;
+      box-shadow:0 1px 4px rgba(13,23,24,0.35);
+    "></div>`,
+    iconSize: [14, 14],
+    iconAnchor: [7, 7],
+  });
+}
+
+function trackPin(event: string) {
+  try {
+    const body = JSON.stringify({ tool: "listing", event });
+    if (typeof navigator.sendBeacon === "function") navigator.sendBeacon("/api/tools/events", new Blob([body], { type: "application/json" }));
+  } catch {
+    // Counting is optional.
+  }
+}
+
 function priceIcon(label: string, active = false) {
   return L.divIcon({
     className: "",
@@ -55,7 +97,7 @@ function FitBounds({
   businesses,
   userLocation,
 }: {
-  businesses: MapBusiness[];
+  businesses: { id: string; lat: number; lng: number }[];
   userLocation: [number, number] | null;
 }) {
   const map = useMap();
@@ -74,6 +116,7 @@ function FitBounds({
 
 export function SearchMap({
   businesses,
+  pins = [],
   locale,
   userLocation = null,
   activeId = null,
@@ -81,6 +124,7 @@ export function SearchMap({
   className = "h-[600px] rounded-2xl border border-ink-100",
 }: {
   businesses: MapBusiness[];
+  pins?: MapPin[];
   locale: string;
   userLocation?: [number, number] | null;
   /** Salon to highlight — e.g. the list card under the mouse. */
@@ -92,7 +136,10 @@ export function SearchMap({
     userLocation ??
     (businesses.length > 0
       ? [businesses[0].lat, businesses[0].lng]
-      : [16.0544, 108.2022]); // Vietnam, roughly central, as a fallback
+      : pins.length > 0
+        ? [pins[0].lat, pins[0].lng]
+        : [16.0544, 108.2022]); // Vietnam, roughly central, as a fallback
+  const pt = PIN_TEXT[locale as keyof typeof PIN_TEXT] ?? PIN_TEXT.en;
 
   return (
     // `isolate` keeps Leaflet's z-index 400–1000 panes under the site header.
@@ -102,7 +149,33 @@ export function SearchMap({
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
-        <FitBounds businesses={businesses} userLocation={userLocation} />
+        <FitBounds businesses={[...businesses, ...pins]} userLocation={userLocation} />
+        {pins.map((p) => (
+          <Marker key={`pin-${p.id}`} position={[p.lat, p.lng]} icon={pinIcon()} eventHandlers={{ click: () => trackPin(`map:${p.id}`) }}>
+            <Popup>
+              <div className="flex w-52 flex-col gap-1.5">
+                <span className="text-sm font-semibold text-ink-900">{p.name}</span>
+                <span className="text-xs text-ink-500">{p.address}</span>
+                {p.infoHref && (
+                  <Link href={p.infoHref} className="text-xs font-semibold text-primary-700 hover:underline">
+                    {pt.info} →
+                  </Link>
+                )}
+                {p.bookingUrl && (
+                  <a
+                    href={p.bookingUrl}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
+                    onClick={() => trackPin(`out:${p.id}`)}
+                    className="text-xs font-semibold text-primary-700 hover:underline"
+                  >
+                    {pt.book} ↗
+                  </a>
+                )}
+              </div>
+            </Popup>
+          </Marker>
+        ))}
         {userLocation && <Marker position={userLocation} icon={userIcon()} />}
         {businesses.map((b) => (
           <Marker

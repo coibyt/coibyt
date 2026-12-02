@@ -9,6 +9,8 @@ import { searchSeo } from "@/lib/search-seo";
 import { categoryName } from "@/lib/category-names";
 import { formatMoney } from "@/lib/money";
 import { ogImage } from "@/lib/og-image";
+import { directoryPins } from "@/lib/listings";
+import { categoriesForTerm } from "@/lib/business-search";
 
 type Params = Promise<{ locale: string }>;
 type SearchQuery = Promise<{ q?: string; city?: string; category?: string; country?: string }>;
@@ -102,6 +104,12 @@ export default async function SearchPage({ params, searchParams }: { params: Par
   const countries = available.map((code) => ({ code, name: regionNames.of(code) ?? code }));
   const vi = locale === "vi";
   const prefix = localePrefix(locale);
+  // Salons of the directory (not on VaraaAi) of the same city and service,
+  // on the map and under the list. A one-word query like "nail" counts as
+  // its category; other free-text searches show VaraaAi salons only.
+  const qCats = q ? [...new Set(q.split(/\s+/).flatMap((w) => categoriesForTerm(w)))] : [];
+  const pinCategory = category?.slug ?? (qCats.length === 1 ? qCats[0] : null);
+  const directory = !q || pinCategory ? directoryPins({ country, city, category: pinCategory }) : null;
 
   const jsonLd = [
     {
@@ -198,6 +206,8 @@ export default async function SearchPage({ params, searchParams }: { params: Par
           locale={locale}
           country={country}
           countryChosen={!!chosen}
+          pins={directory?.pins ?? []}
+          directoryHref={directory?.directoryHref ?? null}
           countries={countries}
         />
       </div>
