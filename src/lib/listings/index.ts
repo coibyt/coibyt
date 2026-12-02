@@ -113,7 +113,7 @@ export const MARKETS: Record<MarketId, Market> = {
     profileBase: "/tiem",
     city: "ho-chi-minh",
     currency: "VND",
-    areas: ["quan-1", "quan-3", "phu-nhuan", "binh-thanh", "quan-7", "quan-10", "tan-binh", "go-vap"],
+    areas: ["quan-1", "quan-3", "phu-nhuan", "binh-thanh", "quan-7", "quan-10", "tan-binh", "go-vap", "quan-2", "quan-5", "tan-phu", "binh-tan"],
     services: {
       "noi-mi": "ripsienpidennykset",
       "lam-nail": "geelikynnet",
@@ -137,6 +137,10 @@ export const MARKETS: Record<MarketId, Market> = {
       "quan-10": { vi: "Quận 10", en: "District 10", fi: "District 10" },
       "tan-binh": { vi: "Tân Bình", en: "Tan Binh", fi: "Tan Binh" },
       "go-vap": { vi: "Gò Vấp", en: "Go Vap", fi: "Go Vap" },
+      "quan-2": { vi: "Quận 2", en: "District 2", fi: "District 2" },
+      "quan-5": { vi: "Quận 5", en: "District 5", fi: "District 5" },
+      "tan-phu": { vi: "Tân Phú", en: "Tan Phu", fi: "Tan Phu" },
+      "binh-tan": { vi: "Bình Tân", en: "Binh Tan", fi: "Binh Tan" },
     },
     cityTail: { vi: "TP.HCM", en: "Ho Chi Minh City", fi: "Ho Chi Minh City" },
     centers: {
@@ -149,6 +153,10 @@ export const MARKETS: Record<MarketId, Market> = {
       "quan-10": [10.773, 106.668],
       "tan-binh": [10.801, 106.652],
       "go-vap": [10.838, 106.665],
+      "quan-2": [10.795, 106.735],
+      "quan-5": [10.756, 106.667],
+      "tan-phu": [10.79, 106.628],
+      "binh-tan": [10.765, 106.603],
     },
     // Vietnamese names as people search them ("salon tóc quận 1", "spa chăm sóc da mặt quận 1").
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
