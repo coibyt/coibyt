@@ -9,11 +9,12 @@
 import helsinki from "@/content/listings/helsinki.json";
 import hoChiMinh from "@/content/listings/ho-chi-minh.json";
 import haNoi from "@/content/listings/ha-noi.json";
+import daNang from "@/content/listings/da-nang.json";
 
 /** The kind of service; also the Finnish market's URL slug. */
 export type ServiceSlug = "ripsienpidennykset" | "geelikynnet" | "hieronta" | "kasvohoidot" | "kampaamo" | "parturi" | "meikkaus";
 export type Lang = "vi" | "en" | "fi";
-export type MarketId = "fi" | "vn" | "hn";
+export type MarketId = "fi" | "vn" | "hn" | "dn";
 type L = Record<Lang, string>;
 
 export interface ListingPrice {
@@ -215,6 +216,43 @@ export const MARKETS: Record<MarketId, Market> = {
       "hoang-mai": [20.975, 105.857],
     },
     cityTail: { vi: "Hà Nội", en: "Hanoi", fi: "Hanoi" },
+    names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
+    phrases: { "lam-nail": { vi: "nail" } },
+  },
+  // Đà Nẵng: a third Vietnamese city, also under /salon/… and /tiem/….
+  dn: {
+    id: "dn",
+    base: "/salon",
+    profileBase: "/tiem",
+    city: "da-nang",
+    currency: "VND",
+    areas: ["hai-chau", "son-tra", "ngu-hanh-son", "thanh-khe"],
+    services: {
+      "noi-mi": "ripsienpidennykset",
+      "lam-nail": "geelikynnet",
+      massage: "hieronta",
+      "cham-soc-da-mat": "kasvohoidot",
+      "lam-toc": "kampaamo",
+      "cat-toc-nam": "parturi",
+    },
+    listings: daNang as Listing[],
+    // The VaraaAi salon in Đà Nẵng is a demo salon — none shown first.
+    varaaai: {},
+    placeNames: {
+      "da-nang": { vi: "Đà Nẵng", en: "Da Nang", fi: "Da Nang" },
+      "hai-chau": { vi: "Hải Châu", en: "Hai Chau", fi: "Hai Chau" },
+      "son-tra": { vi: "Sơn Trà", en: "Son Tra", fi: "Son Tra" },
+      "ngu-hanh-son": { vi: "Ngũ Hành Sơn", en: "Ngu Hanh Son", fi: "Ngu Hanh Son" },
+      "thanh-khe": { vi: "Thanh Khê", en: "Thanh Khe", fi: "Thanh Khe" },
+    },
+    centers: {
+      "da-nang": [16.0544, 108.2022],
+      "hai-chau": [16.0544, 108.2125],
+      "son-tra": [16.075, 108.235],
+      "ngu-hanh-son": [16.0, 108.25],
+      "thanh-khe": [16.065, 108.185],
+    },
+    cityTail: { vi: "Đà Nẵng", en: "Da Nang", fi: "Da Nang" },
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
     phrases: { "lam-nail": { vi: "nail" } },
   },
@@ -590,6 +628,7 @@ export function directoryHrefForCategory(categorySlug: string, country: string |
 const CITY_MATCH: Record<MarketId, RegExp> = {
   fi: /helsinki|helsingfors/i,
   hn: /h[aà]\s*n[oộ]i|hanoi/i,
+  dn: /[dđ][aà]\s*n[aẵ]ng/i,
   vn: /h[oồ]\s*ch[ií]\s*minh|hcm|s[aà]i\s*g[oò]n/i,
 };
 
@@ -607,7 +646,9 @@ export function directoryPins(opts: { country: string | null; city: string | nul
       : opts.country === "VN"
         ? opts.city && CITY_MATCH.hn.test(opts.city)
           ? MARKETS.hn
-          : MARKETS.vn
+          : opts.city && CITY_MATCH.dn.test(opts.city)
+            ? MARKETS.dn
+            : MARKETS.vn
         : null);
   if (!m) return null;
   if (opts.city && !hit && !CITY_MATCH[m.id].test(opts.city)) return null;
@@ -777,12 +818,12 @@ export function mapFocus(m: Market, l: Listing): [number, number] {
 }
 
 /** Which Vietnamese city a /salon/… place slug belongs to. */
-export function vnMarketForPlace(place: string): "vn" | "hn" {
-  return places(MARKETS.hn).includes(place) ? "hn" : "vn";
+export function vnMarketForPlace(place: string): "vn" | "hn" | "dn" {
+  return places(MARKETS.hn).includes(place) ? "hn" : places(MARKETS.dn).includes(place) ? "dn" : "vn";
 }
 /** Which Vietnamese city a /tiem/… salon id belongs to. */
-export function vnMarketForListing(id: string): "vn" | "hn" {
-  return MARKETS.hn.listings.some((l) => l.id === id) ? "hn" : "vn";
+export function vnMarketForListing(id: string): "vn" | "hn" | "dn" {
+  return MARKETS.hn.listings.some((l) => l.id === id) ? "hn" : MARKETS.dn.listings.some((l) => l.id === id) ? "dn" : "vn";
 }
 
 /** Every directory salon of a city with coordinates, as map pins (home page map). */
