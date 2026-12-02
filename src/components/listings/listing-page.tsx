@@ -7,11 +7,11 @@ import { Link } from "@/i18n/navigation";
 import { alternatesFor, faqJsonLd, jsonLd, localizedUrl, metaDescription, SEO_LOCALES } from "@/lib/seo";
 import { ogImage } from "@/lib/og-image";
 import { TrackLink } from "@/components/listings/track-link";
-import { SalonMap } from "@/components/listings/salon-map";
 import { SalonBanner } from "@/components/listings/salon-banner";
 import { ChatButton } from "@/components/listings/chat-button";
 import { LocationPicker } from "@/components/listings/location-picker";
-import { DirectoryMap } from "@/components/listings/directory-map";
+import { DirectoryMap, ShowOnMapButton } from "@/components/listings/directory-map";
+import { varaaaiMapBusinesses } from "@/lib/listings/varaaai-map";
 import { relatedGuides } from "@/lib/listings/guides";
 import {
   LISTING_STRINGS,
@@ -28,6 +28,7 @@ import {
   listingFaq,
   listingsFor,
   bannerFor,
+  mapFocus,
   chatLink,
   otherCityLinks,
   pageHeading,
@@ -198,7 +199,7 @@ function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; servic
           </a>
         )}
       </div>
-      <SalonMap id={l.id} name={l.name} address={l.address} lang={lang} />
+      <ShowOnMapButton id={l.id} center={mapFocus(m, l)} lang={lang} />
       <p className="mt-3 border-t border-ink-50 pt-3 text-xs text-ink-500">
         {t.claim}{" "}
         <TrackLink href={`/${lang === "vi" ? "" : `${lang}/`}business?claim=${l.id}`} event={`claim:${l.id}`} className="font-semibold text-primary-700 underline-offset-2 hover:underline">
@@ -227,6 +228,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
   const groups = isCity ? m.areas.map((a) => ({ area: a, items: others.filter((o) => o.area === a) })) : [{ area: place, items: others }];
   const path = (s: string, pl: string) => pagePath(m, s, pl);
   const guides = relatedGuides(kindOf(m, service), p.locale);
+  const mapOwn = await varaaaiMapBusinesses(m, service);
 
   const structured = [
     {
@@ -299,23 +301,11 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
           locale={p.locale}
           lang={lang}
           page={`${m.id}-${service}-${place}`.replace(/[^a-z0-9-]/g, "")}
-          businesses={own
-            .filter((o): o is typeof o & { lat: number; lng: number } => o.lat !== null && o.lng !== null)
-            .map((o) => ({
-              id: o.slug,
-              slug: o.slug,
-              name: o.name,
-              lat: o.lat,
-              lng: o.lng,
-              // The map's price label takes the database's smallest unit.
-              minPriceCents: o.all.length ? Math.min(...o.all) * (m.currency === "VND" ? 1 : 100) : null,
-              currency: m.currency,
-              coverUrl: o.coverUrl,
-              avgRating: o.avg,
-            }))}
-          pins={others
+          businesses={mapOwn}
+          pins={listingsFor(m, service, m.city)
             .filter((l): l is Listing & { lat: number; lng: number } => typeof l.lat === "number" && typeof l.lng === "number")
             .map((l) => ({ id: l.id, name: l.name, address: l.address, lat: l.lat, lng: l.lng, bookingUrl: null, infoHref: profilePath(m, l.id), banner: bannerFor(m, l, lang, service) }))}
+          initialFocus={isCity ? null : { id: "", center: m.centers[place] ?? m.centers[m.city] }}
         />
         {own.length > 0 && (
           <section>
@@ -352,7 +342,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
                       >
                         {t.bookNow} →
                       </TrackLink>
-                      <SalonMap id={o.slug} name={o.name} address={o.address} lang={lang} />
+                      <ShowOnMapButton id={o.slug} center={o.lat !== null && o.lng !== null ? [o.lat, o.lng] : m.centers[place] ?? m.centers[m.city]} lang={lang} />
                     </div>
                   </div>
                 </li>

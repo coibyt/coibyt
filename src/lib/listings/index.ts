@@ -61,6 +61,8 @@ export interface Market {
   /** VaraaAi salons (Business.slug) shown first in each area. */
   varaaai: Record<string, string[]>;
   placeNames: Record<string, L>;
+  /** Rough center of the city and each area, for maps of salons without coordinates. */
+  centers: Record<string, [number, number]>;
   /** What follows an area's name in an English/Vietnamese heading ("Kamppi, Helsinki"). */
   cityTail: L;
   /** Vietnamese-market wording that differs from the kind's default name. */
@@ -98,6 +100,12 @@ export const MARKETS: Record<MarketId, Market> = {
       sornainen: { fi: "Sörnäinen", en: "Sörnäinen", vi: "Sörnäinen" },
     },
     cityTail: { fi: "Helsinki", en: "Helsinki", vi: "Helsinki" },
+    centers: {
+      helsinki: [60.1699, 24.9384],
+      kamppi: [60.1688, 24.931],
+      hakaniemi: [60.179, 24.951],
+      sornainen: [60.187, 24.961],
+    },
   },
   vn: {
     id: "vn",
@@ -131,6 +139,17 @@ export const MARKETS: Record<MarketId, Market> = {
       "go-vap": { vi: "Gò Vấp", en: "Go Vap", fi: "Go Vap" },
     },
     cityTail: { vi: "TP.HCM", en: "Ho Chi Minh City", fi: "Ho Chi Minh City" },
+    centers: {
+      "ho-chi-minh": [10.7769, 106.7009],
+      "quan-1": [10.7769, 106.7009],
+      "quan-3": [10.784, 106.684],
+      "phu-nhuan": [10.799, 106.68],
+      "binh-thanh": [10.8106, 106.7091],
+      "quan-7": [10.734, 106.722],
+      "quan-10": [10.773, 106.668],
+      "tan-binh": [10.801, 106.652],
+      "go-vap": [10.838, 106.665],
+    },
     // Vietnamese names as people search them ("salon tóc quận 1", "spa chăm sóc da mặt quận 1").
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
     phrases: { "lam-nail": { vi: "làm nail" } },
@@ -559,17 +578,6 @@ export function findListing(m: Market, id: string) {
 export function nearbyListings(m: Market, l: Listing, max = 6) {
   return m.listings.filter((x) => x.id !== l.id && x.area === l.area && x.services.some((s) => l.services.includes(s))).slice(0, max);
 }
-/** Google's map of a place by name and address: the free Maps Embed API with
- * NEXT_PUBLIC_GOOGLE_MAPS_EMBED_KEY, else Google's keyless embed. */
-export function googleMapEmbedSrc(name: string, address: string, lang: Lang) {
-  const key = process.env.NEXT_PUBLIC_GOOGLE_MAPS_EMBED_KEY;
-  const q = encodeURIComponent(`${name}, ${address}`);
-  return key ? `https://www.google.com/maps/embed/v1/place?key=${key}&q=${q}&language=${lang}` : `https://maps.google.com/maps?q=${q}&hl=${lang}&z=16&output=embed`;
-}
-export function googleMapsLink(name: string, address: string) {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name}, ${address}`)}`;
-}
-
 export const PROFILE_STRINGS = {
   fi: {
     title: (n: string) => `${n} – hinnat ja ajanvaraus | VaraaAi`,
@@ -585,6 +593,7 @@ export const PROFILE_STRINGS = {
     location: "Sijainti",
     nearby: "Muut salongit lähellä",
     openMaps: "Avaa Google Mapsissa",
+    mapHint: "Salonki ja muut lähellä olevat salongit hintoineen.",
   },
   en: {
     title: (n: string) => `${n} – prices & booking | VaraaAi`,
@@ -600,6 +609,7 @@ export const PROFILE_STRINGS = {
     location: "Location",
     nearby: "Other salons nearby",
     openMaps: "Open in Google Maps",
+    mapHint: "The salon and other salons nearby, with prices.",
   },
   vi: {
     title: (n: string) => `${n} – bảng giá & đặt lịch | VaraaAi`,
@@ -615,6 +625,7 @@ export const PROFILE_STRINGS = {
     location: "Vị trí",
     nearby: "Tiệm khác gần đây",
     openMaps: "Mở Google Maps",
+    mapHint: "Tiệm này và các tiệm khác gần đó, kèm giá.",
   },
 } as const;
 
@@ -685,4 +696,9 @@ export function chatLink(m: Market, l: Listing): { app: "zalo" | "whatsapp"; hre
   if (d.startsWith("0")) d = `358${d.slice(1)}`;
   // Finnish mobiles: +358 4x… and +358 50…
   return /^358(4\d|50)\d{5,8}$/.test(d) ? { app: "whatsapp", href: `https://wa.me/${d}` } : null;
+}
+
+/** Where a map opened for this salon should center: the salon itself, else its area. */
+export function mapFocus(m: Market, l: Listing): [number, number] {
+  return typeof l.lat === "number" && typeof l.lng === "number" ? [l.lat, l.lng] : (m.centers[l.area] ?? m.centers[m.city]);
 }

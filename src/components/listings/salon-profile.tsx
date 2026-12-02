@@ -11,6 +11,8 @@ import { alternatesFor, jsonLd, localizedUrl, metaDescription, SEO_LOCALES } fro
 import { ogImage } from "@/lib/og-image";
 import { TrackLink } from "@/components/listings/track-link";
 import { ChatButton } from "@/components/listings/chat-button";
+import { DirectoryMap } from "@/components/listings/directory-map";
+import { varaaaiMapBusinesses } from "@/lib/listings/varaaai-map";
 import {
   LISTING_STRINGS,
   MARKETS,
@@ -20,8 +22,8 @@ import {
   findListing,
   fmtDate,
   fmtMoney,
-  googleMapEmbedSrc,
-  googleMapsLink,
+  bannerFor,
+  mapFocus,
   langOf,
   nearbyListings,
   pagePath,
@@ -70,6 +72,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
   const nearby = nearbyListings(m, l);
   const area = placeName(m, l.area, lang);
   const firstService = l.services[0];
+  const mapOwn = await varaaaiMapBusinesses(m, null);
 
   const structured = {
     "@context": "https://schema.org",
@@ -200,11 +203,30 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
 
         <section>
           <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.location}</h2>
-          <div className="mt-4 overflow-hidden rounded-3xl border border-ink-100 bg-white">
-            <iframe title={`${l.name} – Google Maps`} src={googleMapEmbedSrc(l.name, l.address, lang)} className="h-80 w-full" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
-            <TrackLink href={googleMapsLink(l.name, l.address)} event={`gmaps:${l.id}`} external className="block px-4 py-2 text-right text-xs font-semibold text-primary-700 hover:underline">
-              {t.openMaps} ↗
-            </TrackLink>
+          <p className="mt-1 text-sm text-ink-500">{t.mapHint}</p>
+          {/* VaraaAi's own map: this salon and the others nearby, with prices. */}
+          <div className="mt-4">
+            <DirectoryMap
+              locale={p.locale}
+              lang={lang}
+              page={l.id}
+              alwaysOpen
+              initialFocus={{ id: l.id, center: mapFocus(m, l) }}
+              businesses={mapOwn}
+              pins={m.listings
+                .filter((x) => x.id === l.id || x.services.some((s) => l.services.includes(s)))
+                .filter((x): x is typeof x & { lat: number; lng: number } => typeof x.lat === "number" && typeof x.lng === "number")
+                .map((x) => ({
+                  id: x.id,
+                  name: x.name,
+                  address: x.address,
+                  lat: x.lat,
+                  lng: x.lng,
+                  bookingUrl: null,
+                  infoHref: x.id === l.id ? null : profilePath(m, x.id),
+                  banner: bannerFor(m, x, lang, l.services.find((s) => x.services.includes(s)) ?? null),
+                }))}
+            />
           </div>
         </section>
 

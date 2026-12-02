@@ -57,6 +57,23 @@ function pinIcon() {
   });
 }
 
+/** A directory salon's pin: its lowest price on a purple label with a gold
+ * edge (VaraaAi salons keep the dark price label), a small dot without one. */
+function directoryIcon(label: string | null, active: boolean) {
+  if (!label) return pinIcon();
+  return L.divIcon({
+    className: "",
+    html: `<div style="
+      background:${active ? "#ec6a47" : "#4a2a72"};color:${active ? "#fff" : "#f3e3bd"};font-weight:700;font-size:11px;
+      padding:4px 8px;border-radius:999px;white-space:nowrap;
+      box-shadow:0 2px 6px rgba(13,23,24,0.3);border:2px solid ${active ? "#fff" : "#e8d3a6"};
+      transform:scale(${active ? 1.15 : 1});
+    ">${label}</div>`,
+    iconSize: undefined,
+    iconAnchor: [20, 13],
+  });
+}
+
 function trackPin(event: string) {
   try {
     const body = JSON.stringify({ tool: "listing", event });
@@ -99,12 +116,19 @@ function userIcon() {
 function FitBounds({
   businesses,
   userLocation,
+  focus,
 }: {
   businesses: { id: string; lat: number; lng: number }[];
   userLocation: [number, number] | null;
+  /** Center on one salon (or its area) instead of fitting everything. */
+  focus?: [number, number] | null;
 }) {
   const map = useMap();
   useMemo(() => {
+    if (focus) {
+      map.setView(focus, 15);
+      return;
+    }
     if (userLocation) {
       map.setView(userLocation, 14);
       return;
@@ -113,7 +137,7 @@ function FitBounds({
     const bounds = L.latLngBounds(businesses.map((b) => [b.lat, b.lng]));
     map.fitBounds(bounds, { padding: [40, 40], maxZoom: 15 });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [userLocation?.join(","), businesses.map((b) => b.id).join(",")]);
+  }, [focus?.join(","), userLocation?.join(","), businesses.map((b) => b.id).join(",")]);
   return null;
 }
 
@@ -124,6 +148,8 @@ export function SearchMap({
   userLocation = null,
   activeId = null,
   onMarkerClick,
+  focus = null,
+  focusId = null,
   className = "h-[600px] rounded-2xl border border-ink-100",
 }: {
   businesses: MapBusiness[];
@@ -133,9 +159,14 @@ export function SearchMap({
   /** Salon to highlight — e.g. the list card under the mouse. */
   activeId?: string | null;
   onMarkerClick?: (id: string) => void;
+  /** Point to center on (a salon, or its area when it has no coordinates). */
+  focus?: [number, number] | null;
+  /** Directory salon to highlight, with its popup open. */
+  focusId?: string | null;
   className?: string;
 }) {
   const center: [number, number] =
+    focus ??
     userLocation ??
     (businesses.length > 0
       ? [businesses[0].lat, businesses[0].lng]
@@ -152,9 +183,21 @@ export function SearchMap({
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
-        <FitBounds businesses={[...businesses, ...pins]} userLocation={userLocation} />
+        <FitBounds businesses={[...businesses, ...pins]} userLocation={userLocation} focus={focus} />
         {pins.map((p) => (
-          <Marker key={`pin-${p.id}`} position={[p.lat, p.lng]} icon={pinIcon()} eventHandlers={{ click: () => trackPin(`map:${p.id}`) }}>
+          <Marker
+            key={`pin-${p.id}-${p.id === focusId ? "on" : "off"}`}
+            position={[p.lat, p.lng]}
+            icon={directoryIcon(p.banner?.fromPrice ? `${p.banner.fromLabel} ${p.banner.fromPrice}` : null, p.id === focusId)}
+            zIndexOffset={p.id === focusId ? 1000 : 0}
+            eventHandlers={{
+              click: () => trackPin(`map:${p.id}`),
+              // The salon the map was opened for shows its card straight away.
+              add: (e) => {
+                if (p.id === focusId) setTimeout(() => e.target.openPopup(), 300);
+              },
+            }}
+          >
             <Popup>
               <div className="flex w-60 flex-col gap-1.5">
                 {p.banner ? (
