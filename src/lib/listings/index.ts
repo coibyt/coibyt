@@ -160,7 +160,7 @@ export const MARKETS: Record<MarketId, Market> = {
     },
     // Vietnamese names as people search them ("salon tóc quận 1", "spa chăm sóc da mặt quận 1").
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
-    phrases: { "lam-nail": { vi: "làm nail" } },
+    phrases: { "lam-nail": { vi: "nail" } },
   },
 };
 
