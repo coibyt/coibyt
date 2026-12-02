@@ -11,7 +11,6 @@ import {
   PLACE_NAME,
   PLATFORM_NAME,
   SERVICES,
-  SERVICE_CATEGORY,
   SERVICE_EXCLUDE,
   SERVICE_MATCH,
   VARAAAI_SALONS,
@@ -49,7 +48,9 @@ const pathOf = (service: ServiceSlug, place: PlaceSlug) => `/salongit/${service}
 async function varaaaiSalons(service: ServiceSlug, place: PlaceSlug) {
   const slugs = areasOf(place).flatMap((a) => VARAAAI_SALONS[a]);
   const rows = await prisma.business.findMany({
-    where: { slug: { in: slugs }, status: "APPROVED", categories: { some: { category: { slug: SERVICE_CATEGORY[service] } } } },
+    // Not filtered by category: a salon's categories are often incomplete
+    // (a branch tagged only "spa"), so its actual services decide below.
+    where: { slug: { in: slugs }, status: "APPROVED" },
     select: {
       slug: true,
       name: true,
@@ -76,7 +77,8 @@ async function varaaaiSalons(service: ServiceSlug, place: PlaceSlug) {
         prices: matching.slice(0, 4).map((s) => ({ label: s.name, eur: s.priceCents / 100 })),
         allEur: matching.map((s) => s.priceCents / 100),
       };
-    });
+    })
+    .filter((o) => o.allEur.length > 0);
 }
 
 async function load(p: Awaited<Params>) {
