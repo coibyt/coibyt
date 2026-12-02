@@ -1,7 +1,7 @@
 "use client";
 
-import { useMemo } from "react";
-import { MapContainer, TileLayer, Marker, Popup, useMap } from "react-leaflet";
+import { useMemo, useRef, useState } from "react";
+import { MapContainer, TileLayer, Marker, Popup, useMap, useMapEvents } from "react-leaflet";
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 import Image from "next/image";
@@ -73,6 +73,14 @@ function directoryIcon(label: string | null, active: boolean) {
     iconAnchor: [20, 13],
   });
 }
+
+/** Reports the map's zoom, so directory pins show their price only when the
+ * map is close enough for the labels not to pile up. */
+function ZoomWatch({ onZoom }: { onZoom: (z: number) => void }) {
+  const map = useMapEvents({ zoomend: () => onZoom(map.getZoom()) });
+  return null;
+}
+const PRICE_ZOOM = 14;
 
 function trackPin(event: string) {
   try {
@@ -174,6 +182,9 @@ export function SearchMap({
         ? [pins[0].lat, pins[0].lng]
         : [16.0544, 108.2022]); // Vietnam, roughly central, as a fallback
   const pt = PIN_TEXT[locale as keyof typeof PIN_TEXT] ?? PIN_TEXT.en;
+  const [zoom, setZoom] = useState(focus ? 15 : 12);
+  // The focused salon's card opens once, not again on every zoom.
+  const openedFor = useRef<string | null>(null);
 
   return (
     // `isolate` keeps Leaflet's z-index 400–1000 panes under the site header.
@@ -184,17 +195,24 @@ export function SearchMap({
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
         <FitBounds businesses={[...businesses, ...pins]} userLocation={userLocation} focus={focus} />
+        <ZoomWatch onZoom={setZoom} />
         {pins.map((p) => (
           <Marker
-            key={`pin-${p.id}-${p.id === focusId ? "on" : "off"}`}
+            key={`pin-${p.id}-${p.id === focusId ? "on" : "off"}-${zoom >= PRICE_ZOOM ? "price" : "dot"}`}
             position={[p.lat, p.lng]}
-            icon={directoryIcon(p.banner?.fromPrice ? `${p.banner.fromLabel} ${p.banner.fromPrice}` : null, p.id === focusId)}
+            icon={directoryIcon(
+              p.banner?.fromPrice && (zoom >= PRICE_ZOOM || p.id === focusId) ? `${p.banner.fromLabel} ${p.banner.fromPrice}` : null,
+              p.id === focusId,
+            )}
             zIndexOffset={p.id === focusId ? 1000 : 0}
             eventHandlers={{
               click: () => trackPin(`map:${p.id}`),
               // The salon the map was opened for shows its card straight away.
               add: (e) => {
-                if (p.id === focusId) setTimeout(() => e.target.openPopup(), 300);
+                if (p.id === focusId && openedFor.current !== focusId) {
+                  openedFor.current = focusId;
+                  setTimeout(() => e.target.openPopup(), 300);
+                }
               },
             }}
           >

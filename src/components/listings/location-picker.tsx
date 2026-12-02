@@ -17,6 +17,7 @@ import {
 const COUNTRY: Record<Market["id"], Record<Lang, string>> = {
   fi: { fi: "Suomi", en: "Finland", vi: "Phần Lan" },
   vn: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam" },
+  hn: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam" },
 };
 
 const T = {
@@ -41,14 +42,16 @@ export function LocationPicker({ m, service, place, lang }: { m: Market; service
       <div className="border-t border-ink-100 px-4 pb-4 pt-3">
         <p className="text-xs font-bold uppercase tracking-wide text-ink-400">{t.choose}</p>
         <div className="mt-3 space-y-4">
-          {Object.values(MARKETS).map((mk) => {
+          {Object.values(MARKETS).map((mk, i, all) => {
+            // One country heading over its cities (Ho Chi Minh City and Hà Nội are both Vietnam).
+            const newCountry = i === 0 || COUNTRY[all[i - 1].id][lang] !== COUNTRY[mk.id][lang];
             // The same kind of service in that market, else its first service.
             const svc = Object.keys(mk.services).find((s) => mk.services[s] === kind) ?? Object.keys(mk.services)[0];
             const areas = mk.areas.filter((a) => listingsFor(mk, svc, a).length + varaaaiSlugsFor(mk, a).length > 0);
             const isHereCity = mk.id === m.id && place === m.city;
             return (
               <div key={mk.id}>
-                <p className="text-sm font-bold text-ink-500">{COUNTRY[mk.id][lang]}</p>
+                {newCountry && <p className="text-sm font-bold text-ink-500">{COUNTRY[mk.id][lang]}</p>}
                 <Link
                   href={pagePath(mk, svc, mk.city)}
                   className={`mt-1.5 block rounded-xl border px-4 py-3 text-base font-bold ${

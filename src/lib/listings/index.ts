@@ -8,11 +8,12 @@
 // page" link.
 import helsinki from "@/content/listings/helsinki.json";
 import hoChiMinh from "@/content/listings/ho-chi-minh.json";
+import haNoi from "@/content/listings/ha-noi.json";
 
 /** The kind of service; also the Finnish market's URL slug. */
 export type ServiceSlug = "ripsienpidennykset" | "geelikynnet" | "hieronta" | "kasvohoidot" | "kampaamo" | "parturi" | "meikkaus";
 export type Lang = "vi" | "en" | "fi";
-export type MarketId = "fi" | "vn";
+export type MarketId = "fi" | "vn" | "hn";
 type L = Record<Lang, string>;
 
 export interface ListingPrice {
@@ -162,6 +163,44 @@ export const MARKETS: Record<MarketId, Market> = {
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
     phrases: { "lam-nail": { vi: "nail" } },
   },
+  // Hà Nội: a second Vietnamese city, sharing /salon/… and /tiem/… with
+  // Ho Chi Minh City (the route picks the city by its place slugs).
+  hn: {
+    id: "hn",
+    base: "/salon",
+    profileBase: "/tiem",
+    city: "ha-noi",
+    currency: "VND",
+    areas: ["hoan-kiem", "ba-dinh", "dong-da", "cau-giay"],
+    services: {
+      "noi-mi": "ripsienpidennykset",
+      "lam-nail": "geelikynnet",
+      massage: "hieronta",
+      "cham-soc-da-mat": "kasvohoidot",
+      "lam-toc": "kampaamo",
+      "cat-toc-nam": "parturi",
+    },
+    listings: haNoi as Listing[],
+    // The VaraaAi salon in Hà Nội is a demo salon — none shown first.
+    varaaai: {},
+    placeNames: {
+      "ha-noi": { vi: "Hà Nội", en: "Hanoi", fi: "Hanoi" },
+      "hoan-kiem": { vi: "Hoàn Kiếm", en: "Hoan Kiem", fi: "Hoan Kiem" },
+      "ba-dinh": { vi: "Ba Đình", en: "Ba Dinh", fi: "Ba Dinh" },
+      "dong-da": { vi: "Đống Đa", en: "Dong Da", fi: "Dong Da" },
+      "cau-giay": { vi: "Cầu Giấy", en: "Cau Giay", fi: "Cau Giay" },
+    },
+    centers: {
+      "ha-noi": [21.0278, 105.8342],
+      "hoan-kiem": [21.0285, 105.852],
+      "ba-dinh": [21.035, 105.825],
+      "dong-da": [21.015, 105.825],
+      "cau-giay": [21.033, 105.795],
+    },
+    cityTail: { vi: "Hà Nội", en: "Hanoi", fi: "Hanoi" },
+    names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
+    phrases: { "lam-nail": { vi: "nail" } },
+  },
 };
 
 export const ALL_LISTINGS = Object.values(MARKETS).flatMap((m) => m.listings);
@@ -280,7 +319,7 @@ export function pageHeading(m: Market, service: string, place: string, lang: Lan
   const full = place === m.city ? p : `${p}, ${m.cityTail[lang]}`;
   if (lang === "fi") return `${s} ${p}`;
   if (lang === "en") return `${s} in ${full}`;
-  return m.id === "vn" ? `${s} ${full}` : `${s} tại ${full}`;
+  return m.currency === "VND" ? `${s} ${full}` : `${s} tại ${full}`;
 }
 
 export function fmtMoney(n: number, currency: Market["currency"], lang: Lang) {
@@ -533,6 +572,7 @@ export function directoryHrefForCategory(categorySlug: string, country: string |
 
 const CITY_MATCH: Record<MarketId, RegExp> = {
   fi: /helsinki|helsingfors/i,
+  hn: /h[aà]\s*n[oộ]i|hanoi/i,
   vn: /h[oồ]\s*ch[ií]\s*minh|hcm|s[aà]i\s*g[oò]n/i,
 };
 
@@ -543,7 +583,15 @@ export function directoryPins(opts: { country: string | null; city: string | nul
   const lang = opts.lang ?? "vi";
   // A searched area ("Kamppi", "Quận 1", "Q1") picks its market and narrows to it.
   const hit = opts.city ? matchArea(opts.city) : null;
-  const m = hit?.market ?? (opts.country === "FI" ? MARKETS.fi : opts.country === "VN" ? MARKETS.vn : null);
+  const m =
+    hit?.market ??
+    (opts.country === "FI"
+      ? MARKETS.fi
+      : opts.country === "VN"
+        ? opts.city && CITY_MATCH.hn.test(opts.city)
+          ? MARKETS.hn
+          : MARKETS.vn
+        : null);
   if (!m) return null;
   if (opts.city && !hit && !CITY_MATCH[m.id].test(opts.city)) return null;
   const place = hit?.area ?? m.city;
@@ -691,7 +739,7 @@ export function matchArea(text: string): { market: Market; area: string } | null
  * salon's mobile number, opening the app straight on that number. Landlines,
  * hotlines and service numbers get none: they can't be on either app. */
 export function chatLink(m: Market, l: Listing): { app: "zalo" | "whatsapp"; href: string } | null {
-  if (m.id === "vn") {
+  if (m.currency === "VND") {
     if (l.bookingUrl && /^https?:\/\/(www\.)?zalo\.me\//i.test(l.bookingUrl)) return { app: "zalo", href: l.bookingUrl };
     if (!l.phone) return null;
     let d = l.phone.replace(/\D/g, "");
@@ -709,4 +757,29 @@ export function chatLink(m: Market, l: Listing): { app: "zalo" | "whatsapp"; hre
 /** Where a map opened for this salon should center: the salon itself, else its area. */
 export function mapFocus(m: Market, l: Listing): [number, number] {
   return typeof l.lat === "number" && typeof l.lng === "number" ? [l.lat, l.lng] : (m.centers[l.area] ?? m.centers[m.city]);
+}
+
+/** Which Vietnamese city a /salon/… place slug belongs to. */
+export function vnMarketForPlace(place: string): "vn" | "hn" {
+  return places(MARKETS.hn).includes(place) ? "hn" : "vn";
+}
+/** Which Vietnamese city a /tiem/… salon id belongs to. */
+export function vnMarketForListing(id: string): "vn" | "hn" {
+  return MARKETS.hn.listings.some((l) => l.id === id) ? "hn" : "vn";
+}
+
+/** Every directory salon of a city with coordinates, as map pins (home page map). */
+export function cityPins(m: Market, lang: Lang) {
+  return m.listings
+    .filter((l): l is Listing & { lat: number; lng: number } => typeof l.lat === "number" && typeof l.lng === "number")
+    .map((l) => ({
+      id: l.id,
+      name: l.name,
+      address: l.address,
+      lat: l.lat,
+      lng: l.lng,
+      bookingUrl: null,
+      infoHref: profilePath(m, l.id),
+      banner: bannerFor(m, l, lang, null),
+    }));
 }
