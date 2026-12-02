@@ -78,7 +78,7 @@ export const MARKETS: Record<MarketId, Market> = {
     profileBase: "/salonki",
     city: "helsinki",
     currency: "EUR",
-    areas: ["kamppi", "hakaniemi", "sornainen"],
+    areas: ["kamppi", "hakaniemi", "sornainen", "kallio", "toolo", "itakeskus", "pasila"],
     services: {
       ripsienpidennykset: "ripsienpidennykset",
       geelikynnet: "geelikynnet",
@@ -99,6 +99,11 @@ export const MARKETS: Record<MarketId, Market> = {
       kamppi: { fi: "Kamppi", en: "Kamppi", vi: "Kamppi" },
       hakaniemi: { fi: "Hakaniemi", en: "Hakaniemi", vi: "Hakaniemi" },
       sornainen: { fi: "Sörnäinen", en: "Sörnäinen", vi: "Sörnäinen" },
+      // Kallio = postal code 00510 (00500/00530 are the Sörnäinen and Hakaniemi pages).
+      kallio: { fi: "Kallio", en: "Kallio", vi: "Kallio" },
+      toolo: { fi: "Töölö", en: "Töölö", vi: "Töölö" },
+      itakeskus: { fi: "Itäkeskus", en: "Itäkeskus", vi: "Itäkeskus" },
+      pasila: { fi: "Pasila", en: "Pasila", vi: "Pasila" },
     },
     cityTail: { fi: "Helsinki", en: "Helsinki", vi: "Helsinki" },
     centers: {
@@ -106,6 +111,10 @@ export const MARKETS: Record<MarketId, Market> = {
       kamppi: [60.1688, 24.931],
       hakaniemi: [60.179, 24.951],
       sornainen: [60.187, 24.961],
+      kallio: [60.1875, 24.948],
+      toolo: [60.181, 24.922],
+      itakeskus: [60.2105, 25.081],
+      pasila: [60.1985, 24.934],
     },
   },
   vn: {
