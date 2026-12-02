@@ -10,6 +10,7 @@ import { TrackLink } from "@/components/listings/track-link";
 import { SalonMap } from "@/components/listings/salon-map";
 import { SalonBanner } from "@/components/listings/salon-banner";
 import { ChatButton } from "@/components/listings/chat-button";
+import { LocationPicker } from "@/components/listings/location-picker";
 import { DirectoryMap } from "@/components/listings/directory-map";
 import { relatedGuides } from "@/lib/listings/guides";
 import {
@@ -289,6 +290,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
               </Link>
             ))}
           </div>
+          <LocationPicker m={m} service={service} place={place} lang={lang} />
         </div>
       </section>
 
