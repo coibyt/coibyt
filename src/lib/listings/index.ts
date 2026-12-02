@@ -5,7 +5,7 @@
 // link to the salon's own booking page and a "claim this page" link.
 import helsinki from "@/content/listings/helsinki.json";
 
-export type ServiceSlug = "ripsienpidennykset" | "geelikynnet";
+export type ServiceSlug = "ripsienpidennykset" | "geelikynnet" | "hieronta" | "kasvohoidot" | "kampaamo" | "parturi" | "meikkaus";
 export type AreaSlug = "kamppi" | "hakaniemi" | "sornainen";
 export type PlaceSlug = AreaSlug | "helsinki";
 export type Lang = "vi" | "en" | "fi";
@@ -36,7 +36,7 @@ export interface Listing {
 export const LISTINGS = helsinki as Listing[];
 export const LISTING_IDS = new Set(LISTINGS.map((l) => l.id));
 
-export const SERVICES: ServiceSlug[] = ["ripsienpidennykset", "geelikynnet"];
+export const SERVICES: ServiceSlug[] = ["ripsienpidennykset", "geelikynnet", "hieronta", "kasvohoidot", "kampaamo", "parturi", "meikkaus"];
 export const AREAS: AreaSlug[] = ["kamppi", "hakaniemi", "sornainen"];
 export const PLACES: PlaceSlug[] = ["helsinki", ...AREAS];
 
@@ -44,12 +44,22 @@ export const PLACES: PlaceSlug[] = ["helsinki", ...AREAS];
 export const SERVICE_CATEGORY: Record<ServiceSlug, string> = {
   ripsienpidennykset: "eyebrows-lashes",
   geelikynnet: "nails",
+  hieronta: "spa-massage",
+  kasvohoidot: "skincare",
+  kampaamo: "hair-salon",
+  parturi: "barber",
+  meikkaus: "makeup",
 };
 
 /** Which of a salon's own VaraaAi services count as this directory service. */
 export const SERVICE_MATCH: Record<ServiceSlug, RegExp> = {
   ripsienpidennykset: /ripsienpidenn|ripset|ripsi|lash|nối mi|noi mi|\bmi\b/i,
   geelikynnet: /geeli|rakenne|kynn|kynsi|gel|nail|móng|mong|akryyli|acryl/i,
+  hieronta: /hieronta|hieronnat|massage|mát xa|mat xa|matxa/i,
+  kasvohoidot: /kasvohoi|ihonhoi|facial|da mặt|chăm sóc da|kuorinta|peeling/i,
+  kampaamo: /kampaamo|hius|hiusten|värjäys|raidat|balayage|haircut|hair|tóc/i,
+  parturi: /parturi|miesten|barber|parta|parran|beard|cắt tóc nam|fade/i,
+  meikkaus: /meik|ehostus|makeup|make-up|trang điểm/i,
 };
 
 /** Services that match the words above but are not the service itself
@@ -57,6 +67,11 @@ export const SERVICE_MATCH: Record<ServiceSlug, RegExp> = {
 export const SERVICE_EXCLUDE: Record<ServiceSlug, RegExp> = {
   ripsienpidennykset: /poisto|värj|kestotaivut|kulm|removal|tint|lift|brow|tháo|nhuộm|uốn|chân mày/i,
   geelikynnet: /poisto|removal|tháo|korjaus|repair|kynnen|one nail|varpa|jalka|pedi|toe/i,
+  hieronta: /lahjakortti|gift/i,
+  kasvohoidot: /kulm|ripsi|lash|brow/i,
+  kampaamo: /miesten|parta|parran|beard|ripsi|kulm|lash|brow|nam\b/i,
+  parturi: /naisten|women|ripsi|kulm|lash|brow/i,
+  meikkaus: /poisto|removal|kestopigment|microblading/i,
 };
 
 /** VaraaAi salons (Business.slug) shown first in each area. */
@@ -93,6 +108,11 @@ export const PLACE_NAME: Record<PlaceSlug, string> = {
 const SERVICE_NAME: Record<ServiceSlug, Record<Lang, string>> = {
   ripsienpidennykset: { fi: "Ripsienpidennykset", en: "Eyelash extensions", vi: "Nối mi" },
   geelikynnet: { fi: "Geelikynnet", en: "Gel nails", vi: "Làm móng gel" },
+  hieronta: { fi: "Hieronta", en: "Massage", vi: "Massage" },
+  kasvohoidot: { fi: "Kasvohoidot", en: "Facials", vi: "Chăm sóc da mặt" },
+  kampaamo: { fi: "Kampaamo", en: "Hair salons", vi: "Làm tóc" },
+  parturi: { fi: "Parturi", en: "Barbers", vi: "Cắt tóc nam" },
+  meikkaus: { fi: "Meikkaus", en: "Make-up", vi: "Trang điểm" },
 };
 export function serviceName(service: ServiceSlug, lang: Lang) {
   return SERVICE_NAME[service][lang];
@@ -102,6 +122,11 @@ export function serviceName(service: ServiceSlug, lang: Lang) {
 const SERVICE_PHRASE: Record<ServiceSlug, Record<Lang, string>> = {
   ripsienpidennykset: { fi: "ripsienpidennyksiä", en: "eyelash extensions", vi: "nối mi" },
   geelikynnet: { fi: "geelilakkauksia ja rakennekynsiä", en: "gel polish and nail extensions", vi: "sơn gel và đắp móng" },
+  hieronta: { fi: "hierontaa", en: "massage", vi: "massage" },
+  kasvohoidot: { fi: "kasvohoitoja", en: "facials", vi: "chăm sóc da mặt" },
+  kampaamo: { fi: "hiustenleikkauksia ja värjäyksiä", en: "haircuts and colouring", vi: "cắt và nhuộm tóc" },
+  parturi: { fi: "parturipalveluja", en: "men's haircuts", vi: "cắt tóc nam" },
+  meikkaus: { fi: "meikkauksia", en: "make-up", vi: "trang điểm" },
 };
 export function servicePhrase(service: ServiceSlug, lang: Lang) {
   return SERVICE_PHRASE[service][lang];
@@ -227,6 +252,17 @@ export const LISTING_STRINGS = {
 /** General, salon-independent answers — no prices claimed beyond the page's own data. */
 export function listingFaq(service: ServiceSlug, place: PlaceSlug, lang: Lang, range: { lo: string; hi: string } | null): [string, string][] {
   const p = PLACE_NAME[place];
+  const extra = EXTRA_FAQ[service];
+  if (extra) {
+    const name = serviceName(service, lang);
+    const price: [string, string] =
+      lang === "fi"
+        ? [`${name} ${p}: paljonko se maksaa?`, range ? `Tämän sivun salongeissa hinnat ovat noin ${range.lo}–${range.hi}. Tarkista ajantasainen hinta salongilta.` : "Katso salonkien hinnat yltä tai salongin omilta sivuilta."]
+        : lang === "en"
+          ? [`${name} in ${p}: how much does it cost?`, range ? `At the salons on this page prices are about ${range.lo}–${range.hi}. Confirm the current price with the salon.` : "See the salons' prices above or on their own websites."]
+          : [`${name} ở ${p} giá bao nhiêu?`, range ? `Ở các tiệm trên trang này giá khoảng ${range.lo}–${range.hi}. Hãy hỏi tiệm giá mới nhất.` : "Xem bảng giá của các tiệm ở trên hoặc trên website của tiệm."];
+    return [price, ...extra[lang]];
+  }
   if (service === "ripsienpidennykset") {
     if (lang === "fi")
       return [
@@ -264,3 +300,77 @@ export function listingFaq(service: ServiceSlug, place: PlaceSlug, lang: Lang, r
     ["Móng gel giữ được bao lâu?", "Thường 2–4 tuần, sau đó cần dặm lại hoặc tháo sơn."],
   ];
 }
+
+/** Two general questions per newer service; the price question is built from the page's own data. */
+const EXTRA_FAQ: Partial<Record<ServiceSlug, Record<Lang, [string, string][]>>> = {
+  hieronta: {
+    fi: [
+      ["Millainen hieronta kannattaa valita?", "Klassinen hieronta sopii lihasjännityksiin, urheiluhieronta palautumiseen ja rentouttava hieronta stressiin. Kerro toiveistasi varatessa."],
+      ["Kuinka usein hierontaan kannattaa mennä?", "Moni käy 2–6 viikon välein. Jos lihakset ovat kipeät, käynnit voivat aluksi olla tiheämpiä."],
+    ],
+    en: [
+      ["Which massage should I choose?", "Classic massage helps with muscle tension, sports massage with recovery and relaxing massage with stress. Mention what you need when booking."],
+      ["How often should I get a massage?", "Many people go every 2–6 weeks. With sore muscles, visits can be more frequent at first."],
+    ],
+    vi: [
+      ["Nên chọn kiểu massage nào?", "Massage cổ điển giúp giảm căng cơ, massage thể thao giúp phục hồi, massage thư giãn giúp giảm căng thẳng. Hãy nói nhu cầu khi đặt lịch."],
+      ["Bao lâu nên đi massage một lần?", "Nhiều người đi 2–6 tuần một lần. Khi cơ đau nhiều, lúc đầu có thể đi dày hơn."],
+    ],
+  },
+  kasvohoidot: {
+    fi: [
+      ["Mitä kasvohoito sisältää?", "Yleensä puhdistuksen, kuorinnan, naamion ja hieronnan. Sisältö valitaan ihotyypin ja toiveiden mukaan."],
+      ["Kuinka usein kasvohoidossa kannattaa käydä?", "Noin 4–6 viikon välein, ihon uusiutumisen tahdissa."],
+    ],
+    en: [
+      ["What does a facial include?", "Usually cleansing, exfoliation, a mask and a massage. The treatment is chosen to suit your skin type and wishes."],
+      ["How often should I get a facial?", "About every 4–6 weeks, in step with the skin's renewal cycle."],
+    ],
+    vi: [
+      ["Chăm sóc da mặt gồm những gì?", "Thường gồm làm sạch, tẩy tế bào chết, đắp mặt nạ và massage. Liệu trình được chọn theo loại da và mong muốn của bạn."],
+      ["Bao lâu nên chăm sóc da mặt một lần?", "Khoảng 4–6 tuần một lần, theo chu kỳ tái tạo của da."],
+    ],
+  },
+  kampaamo: {
+    fi: [
+      ["Miksi värjäyksen hinta vaihtelee?", "Hinta riippuu hiusten pituudesta ja tekniikasta (kokovärjäys, raidat, balayage). Siksi moni kampaamo ilmoittaa alkaen-hinnan."],
+      ["Kuinka usein hiukset kannattaa leikata?", "Pitkät hiukset noin 8–12 viikon välein, lyhyet 4–6 viikon välein. Juurikasvu värjätään yleensä 6–8 viikon välein."],
+    ],
+    en: [
+      ["Why do colouring prices vary?", "The price depends on hair length and technique (full colour, highlights, balayage), which is why many salons list a starting price."],
+      ["How often should I get a haircut?", "Long hair about every 8–12 weeks, short hair every 4–6 weeks. Roots are usually coloured every 6–8 weeks."],
+    ],
+    vi: [
+      ["Vì sao giá nhuộm tóc khác nhau nhiều?", "Giá tùy độ dài tóc và kỹ thuật (nhuộm toàn bộ, highlight, balayage), nên nhiều tiệm chỉ ghi giá khởi điểm."],
+      ["Bao lâu nên cắt tóc một lần?", "Tóc dài khoảng 8–12 tuần, tóc ngắn 4–6 tuần. Chân tóc thường nhuộm lại sau 6–8 tuần."],
+    ],
+  },
+  parturi: {
+    fi: [
+      ["Kuinka usein lyhyet hiukset kannattaa leikata?", "Noin 3–5 viikon välein, jotta muoto pysyy siistinä."],
+      ["Voiko parturissa muotoilla parran?", "Useimmat parturit tekevät parran muotoilun ja ajon. Katso palvelut salongin omalta sivulta."],
+    ],
+    en: [
+      ["How often should short hair be cut?", "About every 3–5 weeks to keep the shape tidy."],
+      ["Can I get my beard done at a barber?", "Most barbers offer beard trims and shaves. Check the services on the salon's own page."],
+    ],
+    vi: [
+      ["Tóc ngắn nên cắt bao lâu một lần?", "Khoảng 3–5 tuần một lần để giữ dáng tóc gọn."],
+      ["Tiệm cắt tóc nam có tỉa râu không?", "Hầu hết tiệm có tỉa và cạo râu. Xem dịch vụ trên trang riêng của tiệm."],
+    ],
+  },
+  meikkaus: {
+    fi: [
+      ["Kauanko meikkaus kestää?", "Juhlameikki vie yleensä noin 45–60 minuuttia. Hääkampaus ja -meikki vievät pidempään."],
+      ["Kannattaako hääpäivää varten tehdä koemeikki?", "Kyllä. Koemeikissä tyyli sovitaan etukäteen, joten varaa se muutamaa viikkoa ennen häitä."],
+    ],
+    en: [
+      ["How long does a make-up appointment take?", "Party make-up usually takes about 45–60 minutes. Bridal hair and make-up take longer."],
+      ["Should I book a trial before my wedding?", "Yes. The trial settles the look in advance, so book it a few weeks before the wedding."],
+    ],
+    vi: [
+      ["Trang điểm mất bao lâu?", "Trang điểm dự tiệc thường khoảng 45–60 phút. Làm tóc và trang điểm cô dâu lâu hơn."],
+      ["Có nên trang điểm thử trước ngày cưới?", "Nên. Buổi thử giúp chốt kiểu trước, hãy đặt vài tuần trước đám cưới."],
+    ],
+  },
+};

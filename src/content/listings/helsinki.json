@@ -136,8 +136,9 @@
     "area": "kamppi",
     "address": "Ruoholahdenkatu 6, 00180 Helsinki",
     "services": [
-      "ripsienpidennykset",
-      "geelikynnet"
+      "geelikynnet",
+      "kasvohoidot",
+      "ripsienpidennykset"
     ],
     "website": "https://www.blushington.fi/",
     "bookingUrl": "https://blushington.fi/ajanvaraus/",
@@ -167,13 +168,32 @@
         "label": "Rakennekynnet (150 min)",
         "eur": 130,
         "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Environ Vitamiinikasvohoito 60 min",
+        "eur": 99,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Derma SR happohoito 60 min",
+        "eur": 87,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hydrafacial Signature Light 30 min",
+        "eur": 123,
+        "from": false
       }
     ],
     "priceSourceUrl": "https://blushington.fi/ripset-ja-kulmat/",
     "sourceUrls": [
       "https://www.blushington.fi/",
       "https://blushington.fi/ripset-ja-kulmat/",
-      "https://blushington.fi/kadet-ja-kynnet/"
+      "https://blushington.fi/kadet-ja-kynnet/",
+      "https://blushington.fi/kasvohoidot/"
     ],
     "checkedAt": "2026-12-02"
   },
@@ -618,7 +638,8 @@
     "area": "hakaniemi",
     "address": "Vetehisenkuja 4, 00530 Helsinki",
     "services": [
-      "geelikynnet"
+      "geelikynnet",
+      "kasvohoidot"
     ],
     "website": "https://kosmetologilea.fi/",
     "bookingUrl": "https://kosmetologilea.fi/ajanvaraus/",
@@ -636,12 +657,31 @@
         "label": "Geelilakkaus, ranskalainen lakkaus",
         "eur": 68,
         "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraääni-ihonpuhdistus",
+        "eur": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Neostrata Classic",
+        "eur": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Fire & Ice -kasvohoito",
+        "eur": 96,
+        "from": false
       }
     ],
     "priceSourceUrl": "https://kosmetologilea.fi/hinnasto/",
     "sourceUrls": [
       "https://kosmetologilea.fi/",
-      "https://kosmetologilea.fi/hinnasto/"
+      "https://kosmetologilea.fi/hinnasto/",
+      "https://kosmetologilea.fi/ota-yhteytta/"
     ],
     "checkedAt": "2026-12-02"
   },
@@ -755,6 +795,7 @@
     "area": "sornainen",
     "address": "Sörnäistenlaituri 5 L 1, 00540 Helsinki",
     "services": [
+      "kasvohoidot",
       "ripsienpidennykset"
     ],
     "website": "https://www.janinas.fi/",
@@ -779,12 +820,31 @@
         "label": "Ripsipidennys Megavolyymi",
         "eur": 140,
         "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito 60 min",
+        "eur": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito 90 min",
+        "eur": 109,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Nuorison ihonpuhdistus n. 50 min",
+        "eur": 73,
+        "from": false
       }
     ],
     "priceSourceUrl": "https://www.janinas.fi/ripsipidennykset",
     "sourceUrls": [
       "https://www.janinas.fi/",
-      "https://www.janinas.fi/ripsipidennykset"
+      "https://www.janinas.fi/ripsipidennykset",
+      "https://www.janinas.fi/hinnasto"
     ],
     "checkedAt": "2026-12-02"
   },
@@ -794,6 +854,8 @@
     "area": "sornainen",
     "address": "Suvilahdenkatu 9, 00500 Helsinki",
     "services": [
+      "kasvohoidot",
+      "meikkaus",
       "ripsienpidennykset"
     ],
     "website": "https://www.dalyasaesthetic.fi/",
@@ -818,12 +880,39 @@
         "label": "Kevyet volyymiripset 2D-4D (harjoitteluhinta)",
         "eur": 45,
         "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito 75 min",
+        "eur": 120,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mekaaninen ihonpuhdistus 60 min",
+        "eur": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Timanttihionta 45 min",
+        "eur": 85,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki (ilta- ja kuvausmeikki)",
+        "eur": 95,
+        "from": false
       }
     ],
     "priceSourceUrl": "https://dalyasaesthetic.fi/hinnasto/",
     "sourceUrls": [
       "https://www.dalyasaesthetic.fi/",
-      "https://dalyasaesthetic.fi/hinnasto/"
+      "https://dalyasaesthetic.fi/hinnasto/",
+      "https://dalyasaesthetic.fi/kauneushoitola-kallio/",
+      "https://dalyasaesthetic.fi/kauneushoitola-hakaniemi/",
+      "https://dalyasaesthetic.fi/meikkaukset-ja-kampaukset/"
     ],
     "checkedAt": "2026-12-02"
   },
@@ -882,6 +971,2237 @@
     "sourceUrls": [
       "https://peony.fi/en/services",
       "https://peony.fi/en/booking"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "fixingpoint-kamppi",
+    "name": "FixingPoint – Hieronta Helsinki Kamppi",
+    "area": "kamppi",
+    "address": "Runeberginkatu 8 C 17, 00100 Helsinki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hierojakamppi.fi",
+    "bookingUrl": "https://varaa.timma.fi/hierojakamppi",
+    "bookingPlatform": "timma",
+    "phone": "+358 41 744 3083",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "eur": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 90 min",
+        "eur": 95,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta 60 min",
+        "eur": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hierojakamppi.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.hierojakamppi.fi",
+      "https://www.hierojakamppi.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "kamppi-day-spa-kamppi",
+    "name": "Kamppi Day Spa",
+    "area": "kamppi",
+    "address": "Runeberginkatu 4 B, 00100 Helsinki",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://kamppidayspa.fi",
+    "bookingUrl": "https://kamppidayspa.fi/ajanvaraus-kauneushoitola-helsinki/",
+    "bookingPlatform": "own",
+    "phone": "010 200 8700",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito räätälöitynä 60 min",
+        "eur": 99,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito Detox effect syväpuhdistava 70 min",
+        "eur": 115,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Signature Light Hydrafacial 30 min",
+        "eur": 125,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kamppidayspa.fi/palvelut/kasvohoidot-helsinki/",
+    "sourceUrls": [
+      "https://kamppidayspa.fi",
+      "https://kamppidayspa.fi/palvelut/hieronta-helsinki/",
+      "https://kamppidayspa.fi/",
+      "https://kamppidayspa.fi/palvelut/kasvohoidot-helsinki/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "hilla-helsinki-kamppi",
+    "name": "Hilla Helsinki – Day Spa & Shop",
+    "area": "kamppi",
+    "address": "Yrjönkatu 11, 00120 Helsinki",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://hillahelsinki.fi",
+    "bookingUrl": "https://www.phorest.com/salon/hillahelsinkiyrjonkatu/locations",
+    "bookingPlatform": "other",
+    "phone": "050 518 2828",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen kokovartalohieronta",
+        "eur": 130,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Aromaattinen vartalohieronta",
+        "eur": 110,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "LÄMPÖ Selkä-hartia-päähieronta 55 min",
+        "eur": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hillahelsinki.fi/fi/hieronnat-44",
+    "sourceUrls": [
+      "https://hillahelsinki.fi",
+      "https://hillahelsinki.fi/fi/hieronnat-44",
+      "https://hillahelsinki.fi/",
+      "https://hillahelsinki.fi/fi/palvelut-55"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "huh-kamppi",
+    "name": "HUH Kamppi (Helsingin Urheiluhieronta)",
+    "area": "kamppi",
+    "address": "Eerikinkatu 28, 00100 Helsinki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://huh.fi",
+    "bookingUrl": "https://huh.fi/varaa-aika/?office=4",
+    "bookingPlatform": "own",
+    "phone": "040 160 1554",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "eur": 57.5,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "eur": 67.5,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "eur": 92.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://huh.fi/palvelut/#hinnasto",
+    "sourceUrls": [
+      "https://huh.fi",
+      "https://huh.fi/toimipisteet/kamppi/",
+      "https://huh.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "helsinki-wellness-center-kamppi",
+    "name": "Helsinki Wellness Center Kamppi",
+    "area": "kamppi",
+    "address": "Köydenpunojankatu 15, 00180 Helsinki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://helsinkiwellnesscenter.fi",
+    "bookingUrl": "https://helsinkiwellnesscenter.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "+358 40 160 7777",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen- ja urheiluhieronta 45 min",
+        "eur": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen- ja urheiluhieronta 60 min",
+        "eur": 75,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen- ja urheiluhieronta 90 min",
+        "eur": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://helsinkiwellnesscenter.fi/hinnasto-kamppi/",
+    "sourceUrls": [
+      "https://helsinkiwellnesscenter.fi",
+      "https://helsinkiwellnesscenter.fi/hinnasto-kamppi/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "sabai-wellness-spa-kamppi",
+    "name": "Sabai Wellness Spa Kamppi",
+    "area": "kamppi",
+    "address": "Urho Kekkosenkatu 1, 00100 Helsinki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://sabaiwellness.fi",
+    "bookingUrl": "https://sabaiwellnessspa.phorest.me/locations/",
+    "bookingPlatform": "other",
+    "phone": "050 552 8998",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 45 min",
+        "eur": 74,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokovartalohieronta 60 min",
+        "eur": 94,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Perinteinen thai-hieronta 60 min",
+        "eur": 94,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sabaiwellness.fi/hintalista/",
+    "sourceUrls": [
+      "https://sabaiwellness.fi",
+      "https://sabaiwellness.fi/hintalista/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "he-fysio-kamppi",
+    "name": "HE Fysio Kamppi",
+    "area": "kamppi",
+    "address": "Ruoholahdenkatu 12, 00180 Helsinki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hefysio.fi",
+    "bookingUrl": "https://hefysio.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "050 354 1952",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "eur": 52,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "eur": 64,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "eur": 88,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hefysio.fi/hinnasto/",
+    "sourceUrls": [
+      "https://hefysio.fi",
+      "https://hefysio.fi/kamppi/",
+      "https://hefysio.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "the-oriental-thai-kamppi",
+    "name": "The Oriental Thai",
+    "area": "kamppi",
+    "address": "Ruoholahdenkatu 16 A, 00180 Helsinki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://theorientalthai.com/fi/",
+    "bookingUrl": "https://theorientalthai.com/fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "+358 45 852 2616",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://theorientalthai.com/fi/",
+      "https://theorientalthai.com/fi/ajanvaraus/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "studio-siltasaari-hakaniemi",
+    "name": "Studio Siltasaari",
+    "area": "hakaniemi",
+    "address": "Saariniemenkatu 2, 00530 Helsinki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.studiosiltasaari.com",
+    "bookingUrl": "https://varaa.timma.fi/studiosiltasaari",
+    "bookingPlatform": "timma",
+    "phone": "046 563 6688",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta (alk. 45 min)",
+        "eur": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.studiosiltasaari.com/palvelut/klassinen-hieronta-helsinki/",
+    "sourceUrls": [
+      "https://www.studiosiltasaari.com/hieronta-hakaniemi-helsinki/",
+      "https://www.studiosiltasaari.com/palvelut/klassinen-hieronta-helsinki/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "hierontapax-hakaniemi",
+    "name": "HierontaPAX",
+    "area": "hakaniemi",
+    "address": "Pitkänsillanranta 7-9 A 1, 00530 Helsinki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hierontapax.fi",
+    "bookingUrl": "https://varaa.timma.fi/tmihennalaiho",
+    "bookingPlatform": "timma",
+    "phone": "+358 45 152 5188",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "eur": 53,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "eur": 61,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "eur": 87,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hierontapax.fi/",
+    "sourceUrls": [
+      "https://hierontapax.fi/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "he-fysio-kallio-hakaniemi",
+    "name": "HE Fysio Kallio",
+    "area": "hakaniemi",
+    "address": "Hämeentie 22, 00530 Helsinki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hefysio.fi",
+    "bookingUrl": "https://hefysio.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "050 354 1952",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "eur": 52,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "eur": 64,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "eur": 88,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hefysio.fi/hinnasto/",
+    "sourceUrls": [
+      "https://hefysio.fi/kallio/",
+      "https://hefysio.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "huh-kurvi-sornainen",
+    "name": "HUH Kurvi (Helsingin Urheiluhieronta)",
+    "area": "sornainen",
+    "address": "Hämeentie 33, 00500 Helsinki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://huh.fi",
+    "bookingUrl": "https://huh.fi/varaa-aika/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "eur": 57.5,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "eur": 67.5,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "eur": 92.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://huh.fi/palvelut/#hinnasto",
+    "sourceUrls": [
+      "https://huh.fi",
+      "https://huh.fi/toimipisteet/kurvi/",
+      "https://huh.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "kallio-body-mind-sornainen",
+    "name": "Kallio Body & Mind",
+    "area": "sornainen",
+    "address": "Helsinginkatu 9 B 54, 00500 Helsinki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://kalliobodymind.fi",
+    "bookingUrl": "https://slotti.fi/booking/kalliobodymind",
+    "bookingPlatform": "other",
+    "phone": "040 541 5377",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen- ja urheiluhieronta 45 min",
+        "eur": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen- ja urheiluhieronta 60 min",
+        "eur": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen- ja urheiluhieronta 90 min",
+        "eur": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kalliobodymind.fi/hinnastojalahjakortit/",
+    "sourceUrls": [
+      "https://kalliobodymind.fi/hieronta-helsinki-kallio/",
+      "https://kalliobodymind.fi/hinnastojalahjakortit/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "flexus-hieronta-sornainen",
+    "name": "Flexus Hieronta Sörnäinen",
+    "area": "sornainen",
+    "address": "Käenkuja 1b, 00500 Helsinki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.flexus.fi",
+    "bookingUrl": "https://www.flexus.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "+358 44 719 4905",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 45 min",
+        "eur": 57,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 60 min",
+        "eur": 67,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 90 min",
+        "eur": 87,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.flexus.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.flexus.fi/hieronta-s%C3%B6rn%C3%A4inen-helsinki",
+      "https://www.flexus.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "rela-hierojat-sornainen",
+    "name": "Rela-hierojat Sörnäinen",
+    "area": "sornainen",
+    "address": "Hämeentie 17 A, 2. krs, Helsinki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.relahierojat.fi",
+    "bookingUrl": "https://www.relahierojat.fi/vastaanottomme/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 25 min",
+        "eur": 35,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "eur": 68,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 75 min",
+        "eur": 99,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.relahierojat.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.relahierojat.fi/hieronta/helsinki/hieronta-helsinki-sornainen/",
+      "https://www.relahierojat.fi/vastaanottomme/",
+      "https://www.relahierojat.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "bonjour-kamppi",
+    "name": "Bonjour",
+    "area": "kamppi",
+    "address": "Hietaniemenkatu 3, 00100 Helsinki",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.bonjourhelsinki.fi/",
+    "bookingUrl": "https://slotti.fi/booking/bonjourhelsinki/",
+    "bookingPlatform": "other",
+    "phone": "040 159 1955",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus 90 min",
+        "eur": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Nuorison ihonpuhdistus 75 min",
+        "eur": 78,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bonjourhelsinki.fi/kasvo-ja-vartalohoidot/",
+    "sourceUrls": [
+      "https://www.bonjourhelsinki.fi/",
+      "https://www.bonjourhelsinki.fi/kasvo-ja-vartalohoidot/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "4-soulmates-beauty-clinic-kamppi",
+    "name": "4 Soulmates Beauty Clinic",
+    "area": "kamppi",
+    "address": "Salomonkatu 19, 00100 Helsinki",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.soulmates.fi/",
+    "bookingUrl": "https://phorest.com/book/salons/skindividual",
+    "bookingPlatform": "other",
+    "phone": "+358 40 561 1277",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.soulmates.fi/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "rolling-beauty-kamppi",
+    "name": "Rolling Beauty",
+    "area": "kamppi",
+    "address": "Lapinrinne 2, 00180 Helsinki",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://rollingbeauty.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "041 317 0455",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoidot",
+        "eur": 109,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://rollingbeauty.fi/blog/kauneushoitola-kamppi-rolling-beauty-helsingin-sydamessa",
+    "sourceUrls": [
+      "https://rollingbeauty.fi/contacts",
+      "https://rollingbeauty.fi/palvelut",
+      "https://rollingbeauty.fi/blog/kauneushoitola-kamppi-rolling-beauty-helsingin-sydamessa"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "sky-beauty-siltasaari-hakaniemi",
+    "name": "Sky Beauty Siltasaari",
+    "area": "hakaniemi",
+    "address": "Siltasaarenkatu 1, 00530 Helsinki",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://skybeauty.fi/",
+    "bookingUrl": "https://slotti.fi/booking/skybeautyoy",
+    "bookingPlatform": "other",
+    "phone": "(09) 498 267",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Le Grand Classique 90 min",
+        "eur": 110,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hydralessence 60 min",
+        "eur": 102,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Purity Treatment 60 min",
+        "eur": 98,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://skybeauty.fi/wp-content/uploads/2025/02/SkyBeauty_siltasaari_palveluhinnasto_2025-02_web.pdf",
+    "sourceUrls": [
+      "https://skybeauty.fi/",
+      "https://skybeauty.fi/wp-content/uploads/2025/02/SkyBeauty_siltasaari_palveluhinnasto_2025-02_web.pdf"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "pinta-hakaniemi",
+    "name": "Pinta",
+    "area": "hakaniemi",
+    "address": "Helsinginkatu 20, 00530 Helsinki",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.kallionpinta.fi/",
+    "bookingUrl": "http://www.kallionpinta.fi/varaa-aika.html",
+    "bookingPlatform": "own",
+    "phone": "044 211 8973",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito 90 min",
+        "eur": 100,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus 70 min",
+        "eur": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hemmottelun hetki 60 min",
+        "eur": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.kallionpinta.fi/kauneushoitola.html",
+    "sourceUrls": [
+      "http://www.kallionpinta.fi/kauneushoitola.html"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "kallion-aloha-sornainen",
+    "name": "Kallion Aloha",
+    "area": "sornainen",
+    "address": "Fleminginkatu 14, 00530 Helsinki",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.kallionaloha.fi/",
+    "bookingUrl": "https://www.kallionaloha.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "044 388 1280",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito Lakshmi",
+        "eur": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito Aloha",
+        "eur": 110,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito Teineille",
+        "eur": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kallionaloha.fi/palvelut",
+    "sourceUrls": [
+      "https://www.kallionaloha.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "q-hair-malminrinne-kamppi",
+    "name": "Q Hair Malminrinne",
+    "area": "kamppi",
+    "address": "Malminrinne 2–4, 00100 Helsinki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://qhair.fi",
+    "bookingUrl": "https://qhair.fi/ajanvaraus/?offices=3",
+    "bookingPlatform": "own",
+    "phone": "+358 9 2525 1100",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "eur": 74,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Klassinen värjäys tai touch up -raidoitus",
+        "eur": 111,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://qhair.fi/hinnasto/",
+    "sourceUrls": [
+      "https://qhair.fi",
+      "https://qhair.fi/hinnasto/hiustenleikkaus/",
+      "https://qhair.fi/hinnasto/varjays/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "cube-kamppi",
+    "name": "Cube Kamppi",
+    "area": "kamppi",
+    "address": "Lapinlahdenkatu 7, 00180 Helsinki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://cubekamppi.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Naisten hiustenleikkaus",
+        "eur": 65,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri",
+        "eur": 80,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus, lyhyt",
+        "eur": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://cubekamppi.fi/",
+    "sourceUrls": [
+      "https://cubekamppi.fi/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "a-studio-kamppi",
+    "name": "A-Studio",
+    "area": "kamppi",
+    "address": "Lönnrotinkatu 14, 00120 Helsinki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://a-studiokampaamo.fi/",
+    "bookingUrl": "https://a-studiokampaamo.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "050 300 8053",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus",
+        "eur": 49,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten värjäys ja leikkaus, lyhyet",
+        "eur": 154,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://a-studiokampaamo.fi/hinnasto/",
+    "sourceUrls": [
+      "https://a-studiokampaamo.fi/",
+      "https://a-studiokampaamo.fi/yhteystiedot/",
+      "https://a-studiokampaamo.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "hairstyle-kamppi",
+    "name": "Hairstyle Kamppi",
+    "area": "kamppi",
+    "address": "Simonkentän kauppakuja 1, Kampin kauppakeskus E-taso, 00100 Helsinki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.hairstyle-kamppi.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": "other",
+    "phone": "040 6818434",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaukset",
+        "eur": 20,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäykset",
+        "eur": 60,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat & balayage",
+        "eur": 95,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairstyle-kamppi.fi/",
+    "sourceUrls": [
+      "https://www.hairstyle-kamppi.fi/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "kram-helsinki-kamppi",
+    "name": "KRAM Helsinki",
+    "area": "kamppi",
+    "address": "Fredrikinkatu 42, 00100 Helsinki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://kramhelsinki.fi",
+    "bookingUrl": "https://slotti.fi/booking/kramhelsinki/",
+    "bookingPlatform": "other",
+    "phone": "050 550 8012",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "eur": 87,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys, lyhyet hiukset (ei sis. leikkausta)",
+        "eur": 138,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidoitus ja moniväripaketti, lyhyet hiukset",
+        "eur": 188,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kramhelsinki.fi/#hinnasto",
+    "sourceUrls": [
+      "https://kramhelsinki.fi"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "kamp32-kamppi",
+    "name": "Kamp32",
+    "area": "kamppi",
+    "address": "Malminkatu 32, 00100 Helsinki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://kamp32.fi/",
+    "bookingUrl": "https://kamp32.fi/1_5_ajanvaraus.html",
+    "bookingPlatform": "own",
+    "phone": "040 712 2267",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamotyö (sis. pesu + föönaus)",
+        "eur": 56,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys, lyhyet hiukset",
+        "eur": 98,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat, lyhyet hiukset",
+        "eur": 106,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kamp32.fi/1_2_hinnasto.html",
+    "sourceUrls": [
+      "https://kamp32.fi/",
+      "https://kamp32.fi/1_4_yhteystiedot.html",
+      "https://kamp32.fi/1_2_hinnasto.html"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "hiusmaailma-kamppi",
+    "name": "Hiusmaailma",
+    "area": "kamppi",
+    "address": "Eteläinen Rautatiekatu 14, 00100 Helsinki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.hiusmaailma.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "eur": 65,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri, föönaus lyhyet",
+        "eur": 85,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat, leikkaus",
+        "eur": 110,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hiusmaailma.fi/Hinnastot.html",
+    "sourceUrls": [
+      "https://www.hiusmaailma.fi",
+      "https://www.hiusmaailma.fi/Yhteystiedot.html",
+      "https://www.hiusmaailma.fi/Hinnastot.html"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "magnetic-hakaniemi",
+    "name": "Magnetic",
+    "area": "hakaniemi",
+    "address": "Hakaniemenranta 1, 00530 Helsinki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://magnetic.fi",
+    "bookingUrl": "https://magnetic.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "045 869 1406",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus, lyhyet",
+        "eur": 70,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus, lyhyet",
+        "eur": 155,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Express raidat 90 min",
+        "eur": 135,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://magnetic.fi/palvelut",
+    "sourceUrls": [
+      "https://magnetic.fi",
+      "https://magnetic.fi/palvelut",
+      "https://magnetic.fi/ajanvaraus"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "rh-hair-hakaniemi",
+    "name": "RH Hair & Beauty",
+    "area": "hakaniemi",
+    "address": "Hakaniemen torikatu 4, 00530 Helsinki",
+    "services": [
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "https://www.rh-hair.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "050 514 2322",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Pesu, leikkaus ja fön",
+        "eur": 56,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja fön",
+        "eur": 90,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri, leikkaus ja fön",
+        "eur": 119,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "eur": 45,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Iltameikki",
+        "eur": 60,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "eur": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.rh-hair.fi/",
+    "sourceUrls": [
+      "https://www.rh-hair.fi/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "hiusduetto-hakaniemi",
+    "name": "Hiusduetto",
+    "area": "hakaniemi",
+    "address": "Miina Sillanpään katu 4, 00530 Helsinki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.hiusduetto.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hiusduetto",
+    "bookingPlatform": "timma",
+    "phone": "050 581 5311",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusduetto.fi/",
+      "https://www.hiusduetto.fi/yhteystiedot/",
+      "https://www.hiusduetto.fi/hinnasto-parturi-kampaamo-ekokampaamo/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "hius-haka-hakaniemi",
+    "name": "Hius-Haka",
+    "area": "hakaniemi",
+    "address": "Hämeentie 4, 00530 Helsinki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.hiushaka.fi/",
+    "bookingUrl": "https://www.hiushaka.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "09 272 8225",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiushaka.fi/",
+      "https://www.hiushaka.fi/ajanvaraus"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "sarma-hiusstudio-hakaniemi",
+    "name": "Särmä Hiusstudio",
+    "area": "hakaniemi",
+    "address": "Toinen linja 1, 00530 Helsinki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.xn--srmhiusstudio-bfbc.fi/",
+    "bookingUrl": "https://www.xn--srmhiusstudio-bfbc.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus (sis. pesun)",
+        "eur": 44,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri / raidat",
+        "eur": 109,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus / Raidat ja leikkaus",
+        "eur": 125,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.xn--srmhiusstudio-bfbc.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.xn--srmhiusstudio-bfbc.fi/",
+      "https://www.xn--srmhiusstudio-bfbc.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "hius-helsinki-hakaniemi",
+    "name": "Hius.Helsinki",
+    "area": "hakaniemi",
+    "address": "Hämeentie 22, 00530 Helsinki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.hiuspistehelsinki.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hiuspistehelsinki",
+    "bookingPlatform": "timma",
+    "phone": "044 9842 383",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "eur": 68,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus, lyhyet",
+        "eur": 136,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat ja leikkaus, lyhyet (sis. sävytyksen)",
+        "eur": 145,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hiuspistehelsinki.fi/hinnastojapalvelut",
+    "sourceUrls": [
+      "https://www.hiuspistehelsinki.fi/",
+      "https://www.hiuspistehelsinki.fi/hinnastojapalvelut"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "kurvi-hair-premiere-sornainen",
+    "name": "Kurvi Hair Premiere",
+    "area": "sornainen",
+    "address": "Kulmavuorenkatu 6, 00500 Helsinki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.kurvihairpremiere.fi/",
+    "bookingUrl": "https://www.kurvihairpremiere.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "09 7019998",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "eur": 57,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri (lyhyet)",
+        "eur": 95,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat (lyhyet)",
+        "eur": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kurvihairpremiere.fi/palvelut",
+    "sourceUrls": [
+      "https://www.kurvihairpremiere.fi/",
+      "https://www.kurvihairpremiere.fi/yhteystiedot",
+      "https://www.kurvihairpremiere.fi/palvelut",
+      "https://www.kurvihairpremiere.fi/ajanvaraus"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "kaunishius-heleena-sornainen",
+    "name": "KaunisHius Heleena",
+    "area": "sornainen",
+    "address": "Vaasankatu 9 M 3, 00500 Helsinki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.kaunishiusheleena.fi/",
+    "bookingUrl": "https://www.kaunishiusheleena.fi/#varaaaika",
+    "bookingPlatform": "own",
+    "phone": "040 632 7303",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Naisten hiustenleikkaus",
+        "eur": 46,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Koko pään väri ja leikkaus, lyhyet",
+        "eur": 125,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Koko pään vaalennus ja leikkaus, lyhyet",
+        "eur": 145,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kaunishiusheleena.fi/kampaamo-helsinki-sornainen",
+    "sourceUrls": [
+      "https://www.kaunishiusheleena.fi/",
+      "https://www.kaunishiusheleena.fi/kampaamo-helsinki-sornainen"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "hiusstudio-nj-sornainen",
+    "name": "Hiusstudio N&J",
+    "area": "sornainen",
+    "address": "Hämeentie 15, 00500 Helsinki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.hiusstudionj.fi/",
+    "bookingUrl": "https://www.hiusstudionj.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "044 246 4604",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (sis. pesun)",
+        "eur": 56,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri (lyhyet)",
+        "eur": 127,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat ja leikkaus (lyhyet)",
+        "eur": 138,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hiusstudionj.fi/palvelut",
+    "sourceUrls": [
+      "https://www.hiusstudionj.fi/",
+      "https://www.hiusstudionj.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "hiusstudio-naava-sornainen",
+    "name": "Hiusstudio Naava",
+    "area": "sornainen",
+    "address": "Hämeentie 40, 00500 Helsinki",
+    "services": [
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "https://www.hiusstudionaava.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/hiusstudionaava",
+    "bookingPlatform": "timma",
+    "phone": "045 167 5772",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusstudionaava.fi/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "studio-backstage-sornainen",
+    "name": "Studio Backstage",
+    "area": "sornainen",
+    "address": "Vetehisenkuja 4, 00530 Helsinki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://studiobackstage.fi/",
+    "bookingUrl": "https://studiobackstage.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "044 361 9977",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaukset",
+        "eur": 40,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri",
+        "eur": 104,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat",
+        "eur": 143,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://studiobackstage.fi/palvelut/",
+    "sourceUrls": [
+      "https://studiobackstage.fi/",
+      "https://studiobackstage.fi/yhteystiedot/",
+      "https://studiobackstage.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "groom-classic-kamppi",
+    "name": "GROOM Classic",
+    "area": "kamppi",
+    "address": "Kalevankatu 46, 00180 Helsinki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://groom.fi/en/barbershops/barber-kamppi-classic/",
+    "bookingUrl": "https://groom.fi/en/book-an-appointment/?location_url=parturi_kalevankatu&fresh=1",
+    "bookingPlatform": "own",
+    "phone": "045 132 6469",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Basic haircut",
+        "eur": 39.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Beard and moustache trimming",
+        "eur": 22.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Maintenance package (Basic haircut + beard and moustache trimming)",
+        "eur": 50.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://groom.fi/en/services/",
+    "sourceUrls": [
+      "https://groom.fi/en/parturipaikkakunnat/helsinki",
+      "https://groom.fi/en/barbershops/barber-kamppi-classic/",
+      "https://groom.fi/en/services/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "groom-rock-kamppi",
+    "name": "GROOM Rock",
+    "area": "kamppi",
+    "address": "Ruoholahdenkatu 2, 00180 Helsinki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://groom.fi/en/barbershops/barber-kamppi-rock/",
+    "bookingUrl": "https://groom.fi/en/book-an-appointment/?location_url=parturi_kamppi_rock&fresh=1",
+    "bookingPlatform": "own",
+    "phone": "045 261 3380",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Basic haircut",
+        "eur": 39.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Beard and moustache trimming",
+        "eur": 22.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Maintenance package (Basic haircut + beard and moustache trimming)",
+        "eur": 50.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://groom.fi/en/services/",
+    "sourceUrls": [
+      "https://groom.fi/en/parturipaikkakunnat/helsinki",
+      "https://groom.fi/en/barbershops/barber-kamppi-rock/",
+      "https://groom.fi/en/services/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "groom-garage-kamppi",
+    "name": "GROOM Garage",
+    "area": "kamppi",
+    "address": "Eerikinkatu 33, 00180 Helsinki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://groom.fi/en/barbershops/groom-garage/",
+    "bookingUrl": "https://groom.fi/en/book-an-appointment/?location_url=garage&fresh=1",
+    "bookingPlatform": "own",
+    "phone": "045 1422 460",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Basic haircut",
+        "eur": 39.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Beard and moustache trimming",
+        "eur": 22.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Maintenance package (Basic haircut + beard and moustache trimming)",
+        "eur": 50.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://groom.fi/en/services/",
+    "sourceUrls": [
+      "https://groom.fi/en/parturipaikkakunnat/helsinki",
+      "https://groom.fi/en/barbershops/groom-garage/",
+      "https://groom.fi/en/services/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "m-room-kamppi",
+    "name": "M Room Barbershop Kamppi",
+    "area": "kamppi",
+    "address": "Urho Kekkosen katu 1, 00100 Helsinki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/en/shops/helsinki/kamppi/",
+    "bookingUrl": "https://my.mroom.com/barbershop/12",
+    "bookingPlatform": "own",
+    "phone": "0400 491 610",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "eur": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "eur": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/en/shops/helsinki/kamppi/",
+    "sourceUrls": [
+      "https://mroom.com/fi/en/shops/helsinki/",
+      "https://mroom.com/fi/en/shops/helsinki/kamppi/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "dick-johnson-barber-shop-kamppi",
+    "name": "Dick Johnson Barber Shop",
+    "area": "kamppi",
+    "address": "Ruoholahdenkatu 4, 00101 Helsinki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://dickjohnson.fi/pages/barbershop",
+    "bookingUrl": "https://www.fresha.com/book-now/greasy-fingers-oy-hhydfgg6/all-offer?share&pId=242123",
+    "bookingPlatform": "fresha",
+    "phone": "050 5530587",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hair Cut (Professional)",
+        "eur": 40,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Beard Trim (Professional)",
+        "eur": 38,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dickjohnson.fi/pages/hinnasto-barbershop",
+    "sourceUrls": [
+      "https://dickjohnson.fi/pages/barbershop",
+      "https://dickjohnson.fi/pages/hinnasto-barbershop"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "barber-shop-tea-kamppi",
+    "name": "Barber Shop Tea",
+    "area": "kamppi",
+    "address": "Eerikinkatu 25, 00180 Helsinki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://barbershoptea.fi/parturi-kamppi/",
+    "bookingUrl": "https://www.varaaheti.fi/barbershoptea/fi/barber_shop_tea/services",
+    "bookingPlatform": "varaaheti",
+    "phone": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "eur": 38,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran trimmaus",
+        "eur": 24,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus & parrantrimmaus",
+        "eur": 54,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://barbershoptea.fi/parturi-helsinki-hinnat/",
+    "sourceUrls": [
+      "https://barbershoptea.fi/parturi-kamppi/",
+      "https://barbershoptea.fi/parturi-helsinki-hinnat/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "groom-hideout-hakaniemi",
+    "name": "GROOM Hideout",
+    "area": "hakaniemi",
+    "address": "Näkinkuja 4, 00530 Helsinki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://groom.fi/en/barbershops/groom-hideout/",
+    "bookingUrl": "https://groom.fi/en/book-an-appointment/?location_url=parturi_hakaniemi&fresh=1",
+    "bookingPlatform": "own",
+    "phone": "0400 274 753",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Basic haircut",
+        "eur": 39.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Beard and moustache trimming",
+        "eur": 22.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Maintenance package (Basic haircut + beard and moustache trimming)",
+        "eur": 50.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://groom.fi/en/services/",
+    "sourceUrls": [
+      "https://groom.fi/en/parturipaikkakunnat/helsinki",
+      "https://groom.fi/en/barbershops/groom-hideout/",
+      "https://groom.fi/en/services/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "omar-prime-hakaniemi",
+    "name": "Omar Prime",
+    "area": "hakaniemi",
+    "address": "Hämeentie 12B, 00530 Helsinki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.omarprime.fi/",
+    "bookingUrl": "https://www.omarprime.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "050 433 8816",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "eur": 20,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran ja viiksien muotoilu",
+        "eur": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.omarprime.fi/palvelut",
+    "sourceUrls": [
+      "https://www.omarprime.fi/",
+      "https://www.omarprime.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "helsinki-barber-hakaniemi",
+    "name": "Helsinki Barber",
+    "area": "hakaniemi",
+    "address": "Porthaninkatu 5, 00530 Helsinki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.helsinkibarber.fi/",
+    "bookingUrl": "https://www.helsinkibarber.fi/#booking",
+    "bookingPlatform": "own",
+    "phone": "044 245 5573",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Haircut",
+        "eur": 20,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Beard Trim & Shaping",
+        "eur": 20,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Skin Fade",
+        "eur": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.helsinkibarber.fi/",
+    "sourceUrls": [
+      "https://www.helsinkibarber.fi/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "barbers-and-beer-kallio-hakaniemi",
+    "name": "Barbers & Beer Kallio",
+    "area": "hakaniemi",
+    "address": "Neljäs Linja 17–19, 00530 Helsinki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.barbersandbeer.fi/en/kallio/",
+    "bookingUrl": "https://www.phorest.com/salon/barbersandbeerkallio",
+    "bookingPlatform": "other",
+    "phone": "050 3556 331",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hair cutting service (less than 6 weeks)",
+        "eur": 45,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Beard trim",
+        "eur": 42,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Grooming package",
+        "eur": 88,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.barbersandbeer.fi/en/hinnasto/",
+    "sourceUrls": [
+      "https://www.barbersandbeer.fi/en/ajanvaraus/",
+      "https://www.barbersandbeer.fi/en/kallio/",
+      "https://www.barbersandbeer.fi/en/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "81barber-hakaniemi",
+    "name": "81barber",
+    "area": "hakaniemi",
+    "address": "Hämeentie 4, 00530 Helsinki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://81barber.fi/",
+    "bookingUrl": "https://timma.fi/yritys/81barber",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "eur": 30,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "eur": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://81barber.fi/#palvelut",
+    "sourceUrls": [
+      "https://81barber.fi/",
+      "https://81barber.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "hair-it-is-hakaniemi",
+    "name": "Hair it is",
+    "area": "hakaniemi",
+    "address": "Siltasaarenkatu 15, 00530 Helsinki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.hairitis.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "050 365 5200",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairitis.fi/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "paja-hakaniemi",
+    "name": "Paja",
+    "area": "hakaniemi",
+    "address": "Saariniemenkatu 4, 00530 Helsinki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.kampaamopaja.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Leikkaus, parturipalvelu (sis. pesun)",
+        "eur": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kampaamopaja.fi/#hinnasto",
+    "sourceUrls": [
+      "https://www.kampaamopaja.fi/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "damask-kallio-sornainen",
+    "name": "Damask Kallio",
+    "area": "sornainen",
+    "address": "Vaasankatu 4, 00500 Helsinki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://damask.fi/en/",
+    "bookingUrl": "https://varaa.timma.fi/damaskkallio",
+    "bookingPlatform": "timma",
+    "phone": "+358 40 3240039",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Haircut",
+        "eur": 25,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Beard Shaping",
+        "eur": 20,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Blade Shave",
+        "eur": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://damask.fi/en/services",
+    "sourceUrls": [
+      "https://damask.fi/en/",
+      "https://damask.fi/en/book",
+      "https://damask.fi/en/services"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "spiffy-barbershop-sornainen",
+    "name": "Spiffy Barbershop",
+    "area": "sornainen",
+    "address": "Hämeentie 36 A, 00530 Helsinki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.spiffybarbershop.fi/",
+    "bookingUrl": "https://timma.fi/yritys/spifftbarbershop",
+    "bookingPlatform": "timma",
+    "phone": "044 973 3325",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Barber Cut",
+        "eur": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Beard Trim",
+        "eur": 20,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Beard & Moustache Trim",
+        "eur": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.spiffybarbershop.fi/",
+    "sourceUrls": [
+      "https://www.spiffybarbershop.fi/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "groom-rysa-sornainen",
+    "name": "GROOM Rysä",
+    "area": "sornainen",
+    "address": "Työpajankatu 6, 00580 Helsinki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://groom.fi/en/barbershops/barber-kalasatama/",
+    "bookingUrl": "https://groom.fi/en/book-an-appointment/?location_url=parturi_kalasatama&fresh=1",
+    "bookingPlatform": "own",
+    "phone": "044 730 4406",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Basic haircut",
+        "eur": 39.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Beard and moustache trimming",
+        "eur": 22.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Maintenance package (Basic haircut + beard and moustache trimming)",
+        "eur": 50.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://groom.fi/en/services/",
+    "sourceUrls": [
+      "https://groom.fi/en/parturipaikkakunnat/helsinki",
+      "https://groom.fi/en/barbershops/barber-kalasatama/",
+      "https://groom.fi/en/services/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "m-room-redi-sornainen",
+    "name": "M Room Barbershop Redi",
+    "area": "sornainen",
+    "address": "Työpajankatu 17a, 00580 Helsinki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/en/shops/helsinki/redi/",
+    "bookingUrl": "https://my.mroom.com/barbershop/14",
+    "bookingPlatform": "own",
+    "phone": "0400 460 776",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "eur": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "eur": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/en/shops/helsinki/redi/",
+    "sourceUrls": [
+      "https://mroom.com/fi/en/shops/helsinki/",
+      "https://mroom.com/fi/en/shops/helsinki/redi/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "studio-kaunis-kamppi",
+    "name": "Studio Kaunis",
+    "area": "kamppi",
+    "address": "Uudenmaankatu 19-21, 00120 Helsinki",
+    "services": [
+      "meikkaus"
+    ],
+    "website": "https://www.studiokaunis.fi/",
+    "bookingUrl": "https://www.studiokaunis.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "044 974 4464",
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "eur": 69,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhla/iltameikki",
+        "eur": 90,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "eur": 125,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.studiokaunis.fi/palvelut",
+    "sourceUrls": [
+      "https://www.studiokaunis.fi/meista",
+      "https://www.studiokaunis.fi/palvelut",
+      "https://www.studiokaunis.fi/ajanvaraus"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "mohair-helsinki-kamppi",
+    "name": "Mohair Helsinki",
+    "area": "kamppi",
+    "address": "Yrjönkatu 10E, 00120 Helsinki",
+    "services": [
+      "meikkaus"
+    ],
+    "website": "https://www.mohairhelsinki.fi/",
+    "bookingUrl": "https://www.mohairhelsinki.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "044 989 9679",
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "eur": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mohairhelsinki.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.mohairhelsinki.fi/",
+      "https://www.mohairhelsinki.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "salon-beauty-by-eeva-kamppi",
+    "name": "Salon Beauty by Eeva",
+    "area": "kamppi",
+    "address": "Ruoholahdenkatu 10 a, 00180 Helsinki",
+    "services": [
+      "meikkaus"
+    ],
+    "website": "https://www.salonbeautybyeeva.fi/",
+    "bookingUrl": "https://timma.fi/yritys/salon-beauty-by-eeva",
+    "bookingPlatform": "timma",
+    "phone": "+358 40 821 5630",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonbeautybyeeva.fi/",
+      "https://www.salonbeautybyeeva.fi/ajanvaraus"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "studio-marilyn-kamppi",
+    "name": "Studio Marilyn",
+    "area": "kamppi",
+    "address": "Arkadiankatu 15, 00100 Helsinki",
+    "services": [
+      "meikkaus"
+    ],
+    "website": "https://marilyn.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 40 197 5122",
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Arkimeikki",
+        "eur": 90,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "eur": 115,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "eur": 220,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://marilyn.fi/",
+    "sourceUrls": [
+      "https://marilyn.fi/",
+      "https://marilyn.fi/?lang=en"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "salon-beauty-by-eeva-hakaniemi",
+    "name": "Salon Beauty by Eeva",
+    "area": "hakaniemi",
+    "address": "Suonionkatu 1, 00530 Helsinki",
+    "services": [
+      "meikkaus"
+    ],
+    "website": "https://www.salonbeautybyeeva.fi/",
+    "bookingUrl": "https://timma.fi/yritys/salon-beauty-by-eeva-bbe",
+    "bookingPlatform": "timma",
+    "phone": "+358 40 088 2116",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonbeautybyeeva.fi/",
+      "https://www.salonbeautybyeeva.fi/ajanvaraus"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "hohde-make-up-hair-hakaniemi",
+    "name": "Hohde Make-up & Hair",
+    "area": "hakaniemi",
+    "address": "Viherniemenkatu 7, 00530 Helsinki",
+    "services": [
+      "meikkaus"
+    ],
+    "website": "https://www.hohdemakeuphair.com/",
+    "bookingUrl": "https://varaa.timma.fi/hohdemakeuphair",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Meikkaus",
+        "eur": 125,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hohdemakeuphair.com/hinnasto.html",
+    "sourceUrls": [
+      "https://www.hohdemakeuphair.com/hinnasto.html",
+      "https://www.hohdemakeuphair.com/yhteystiedot.html"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "mustt-sornainen",
+    "name": "MUSTT",
+    "area": "sornainen",
+    "address": "Fleminginkatu 25, 00500 Helsinki",
+    "services": [
+      "meikkaus"
+    ],
+    "website": "https://mustt.fi/",
+    "bookingUrl": "https://mustt.fi/booknow/",
+    "bookingPlatform": "other",
+    "phone": "09 694 6169",
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "eur": 56,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "eur": 81,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "eur": 121,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mustt.fi/#prices",
+    "sourceUrls": [
+      "https://mustt.fi/"
     ],
     "checkedAt": "2026-12-02"
   }
