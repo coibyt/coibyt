@@ -1,3 +1,4 @@
+import { autoIssueLoyaltyCard } from "@/lib/loyalty-issue";
 import { NextResponse } from "next/server";
 import { cookies } from "next/headers";
 import bcrypt from "bcryptjs";
@@ -147,6 +148,9 @@ export async function POST(req: Request) {
       friendName: customerName,
       bookingId: booking.id,
     });
+
+    // The salon gives every customer a loyalty card? Then this one gets theirs.
+    void autoIssueLoyaltyCard(service.businessId, { name: customerName, email: customerEmail });
 
     return NextResponse.json({ bookingId: booking.id, redirectUrl, isNewAccount: !!newAccountEmail });
   } catch (err) {

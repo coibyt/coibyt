@@ -1,3 +1,4 @@
+import { autoIssueLoyaltyCard } from "@/lib/loyalty-issue";
 import { NextResponse } from "next/server";
 import { seesBookingContact } from "@/lib/contact-visibility";
 import { z } from "zod";
@@ -128,6 +129,7 @@ export async function POST(req: Request) {
     // Same-day booking for a staff member with a login: ring them so they can prepare.
     const session = await auth();
     if (session?.user?.id) await notifyStaffOfManualBooking(booking.id, session.user.id, siteUrl);
+    void autoIssueLoyaltyCard(businessId, { name: customer.name, email: customer.email });
     return NextResponse.json({ booking }, { status: 201 });
   } catch (err) {
     if (err instanceof SlotUnavailableError) {

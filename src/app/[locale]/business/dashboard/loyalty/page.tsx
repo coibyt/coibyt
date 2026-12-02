@@ -3,6 +3,8 @@ import { redirect } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
 import { getBusinessAccess } from "@/lib/current-business";
 import { LoyaltyManager } from "@/components/loyalty-manager";
+import { LoyaltyAutoToggle } from "@/components/loyalty-auto-toggle";
+import { prisma } from "@/lib/prisma";
 import { ReadOnlyBanner } from "@/components/read-only-banner";
 import { settleReferrals } from "@/lib/loyalty-referral";
 import { profileChecklist } from "@/lib/profile-completeness";
@@ -43,6 +45,7 @@ export default async function LoyaltyPage({
   }
   // Friends' visits since the last look earn their inviters bonus tickets.
   if (business) await settleReferrals({ businessId: business.id });
+  const program = await prisma.loyaltyProgram.findUnique({ where: { businessId: business.id }, select: { autoIssue: true } });
 
   return (
     <div className="space-y-6">
@@ -51,6 +54,7 @@ export default async function LoyaltyPage({
         <h1 className="text-xl font-bold text-ink-900">{t("loyalty.nav")}</h1>
         <p className="mt-1 text-sm text-ink-400">{t("loyalty.subtitle")}</p>
       </div>
+      <LoyaltyAutoToggle locale={locale} initial={program?.autoIssue ?? false} hasProgram={!!program} canEdit={access.isOwner} />
       <LoyaltyManager
         locale={locale}
         defaultCurrency={business?.defaultCurrency ?? "VND"}

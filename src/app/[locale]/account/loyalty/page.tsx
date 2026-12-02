@@ -19,6 +19,9 @@ export default async function MyLoyaltyPage({ params }: { params: Promise<{ loca
     orderBy: { createdAt: "desc" },
   });
 
+  // "Thẻ tích điểm" in the menu: a customer with one card goes straight to it.
+  if (cards.length === 1) redirect({ href: `/loyalty/${cards[0].token}`, locale });
+
   const rendered = await Promise.all(
     cards.map(async (c) => {
       const png = await loyaltyQrPng(c.token);
@@ -32,8 +35,8 @@ export default async function MyLoyaltyPage({ params }: { params: Promise<{ loca
       {rendered.length === 0 ? (
         <p className="text-sm text-ink-400">
           {vi
-            ? "Bạn chưa có thẻ thành viên nào. Salon sẽ kích hoạt thẻ cho bạn và gửi mã QR qua email."
-            : fi ? "Sinulla ei vielä ole kanta-asiakaskorttia. Salonki aktivoi sen ja lähettää QR-koodin sähköpostiisi." : "You don't have a loyalty card yet. The salon will activate one and email you the QR."}
+            ? "Bạn chưa có thẻ tích điểm nào. Khi bạn đặt lịch ở salon có chương trình tích điểm, thẻ sẽ được tạo và gửi qua email."
+            : fi ? "Sinulla ei vielä ole kanta-asiakaskorttia. Kun varaat ajan salongista, jolla on kanta-asiakasohjelma, saat kortin sähköpostiisi." : "You don't have a loyalty card yet. When you book at a salon with a loyalty program, your card is emailed to you."}
         </p>
       ) : (
         rendered.map((c) => {

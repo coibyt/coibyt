@@ -2,10 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { getBusinessAccess } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
-import { sendMail } from "@/lib/mailer";
-import { loyaltyCardEmail } from "@/lib/email/loyalty-card-email";
-import { formatMoney } from "@/lib/money";
-import { findOwnerCard, loyaltyQrPng, newLoyaltyToken } from "@/lib/loyalty";
+import { issueLoyaltyCard } from "@/lib/loyalty-issue";
 import { profileLockedError } from "@/lib/profile-completeness";
 
 export async function GET() {
@@ -56,47 +53,10 @@ export async function POST(req: Request) {
   const d = parsed.data;
   const email = d.customerEmail.toLowerCase();
 
-  const program = await prisma.loyaltyProgram.findUnique({
-    where: { businessId: owned.businessId },
-    include: { business: { select: { name: true, defaultLocale: true, logoUrl: true, city: true } } },
-  });
-  if (!program) return NextResponse.json({ error: "NO_PROGRAM" }, { status: 409 });
-
-  // A card from any of the owner's branches already works here.
-  const existing = await findOwnerCard(owned.businessId, email);
-  if (existing) return NextResponse.json({ error: "ALREADY_ACTIVE" }, { status: 409 });
-
-  const token = await newLoyaltyToken();
-  const card = await prisma.loyaltyCard.create({
-    data: {
-      businessId: owned.businessId,
-      customerName: d.customerName,
-      customerEmail: email,
-      customerPhone: d.customerPhone || null,
-      token,
-    },
-  });
-
-  const locale = program.business.defaultLocale;
-  const price =
-    program.priceCents > 0 ? formatMoney(program.priceCents, program.currency, locale) : null;
-  const qr = await loyaltyQrPng(token);
-  const mail = loyaltyCardEmail({
-    locale,
-    salon: { name: program.business.name, logoUrl: program.business.logoUrl, city: program.business.city },
-    customerName: d.customerName,
-    token,
-    pointsRequired: program.pointsRequired,
-    discountPercent: program.discountPercent,
-    price,
-  });
-  await sendMail({
-    to: email,
-    subject: mail.subject,
-    html: mail.html,
-    // A plain attachment (no cid) so the QR can be saved as a file too.
-    attachments: [{ filename: `${token}.png`, content: qr, contentType: "image/png" }],
-  });
-
-  return NextResponse.json({ id: card.id }, { status: 201 });
+  const r = await issueLoyaltyCard(owned.businessId, { name: d.customerName, email, phone: d.customerPhone });
+  if (!r.ok) {
+    const status = r.error === "NO_EMAIL" ? 400 : 409;
+    return NextResponse.json({ error: r.error === "NO_EMAIL" ? "INVALID" : r.error }, { status });
+  }
+  return NextResponse.json({ id: r.cardId }, { status: 201 });
 }

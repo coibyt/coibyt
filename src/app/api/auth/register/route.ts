@@ -3,6 +3,7 @@ import bcrypt from "bcryptjs";
 import { prisma } from "@/lib/prisma";
 import { registerSchema } from "@/lib/validations";
 import { sendMail, registrationSuccessEmail } from "@/lib/mailer";
+import { autoIssueForNewAccount } from "@/lib/loyalty-issue";
 
 export async function POST(req: Request) {
   const body = await req.json();
@@ -40,6 +41,9 @@ export async function POST(req: Request) {
   } catch (err) {
     console.error("[register welcome email]", err);
   }
+
+  // Salons this email booked at before, with "a card for every customer" on.
+  void autoIssueForNewAccount({ name: user.name, email: user.email, phone });
 
   return NextResponse.json({ user }, { status: 201 });
 }

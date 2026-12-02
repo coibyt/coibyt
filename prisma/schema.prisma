@@ -1818,6 +1818,9 @@ model LoyaltyProgram {
   discountPercent Int
   priceCents      Int
   currency        String
+  /// Give every customer a card (and the welcome email) by itself when they
+  /// book or create an account — src/lib/loyalty-issue.ts.
+  autoIssue       Boolean  @default(false)
   updatedAt       DateTime @updatedAt
 }
 
