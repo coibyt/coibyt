@@ -1,1 +1,3736 @@
-[]
+[
+  {
+    "id": "thao-eyelash-hai-chau",
+    "name": "Thao Eyelash",
+    "area": "hai-chau",
+    "address": "125 Trung Nu Vuong Street, Hai Chau District, Da Nang City",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://eyelashdanang.com",
+    "bookingUrl": "https://eyelashdanang.com/#book",
+    "bookingPlatform": "own",
+    "phone": "+84 904 595 094",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://eyelashdanang.com",
+      "https://www.instagram.com/eyelashdanang/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "tienmee-beauty-hai-chau",
+    "name": "TiênMee Beauty",
+    "area": "hai-chau",
+    "address": "54 Hoang Van Thu, Hai Chau, Da Nang 50000, Vietnam",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": "https://www.tienmee.com",
+    "bookingUrl": "https://booksalon.kiotviet.vn/f1a4e716",
+    "bookingPlatform": "other",
+    "phone": "+84 866 993 313",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tienmee.com",
+      "https://www.tienmee.com/services",
+      "https://www.tienmee.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "kieu-oanh-eyelash-hai-chau",
+    "name": "Kiều Oanh Eyelash",
+    "area": "hai-chau",
+    "address": "K42c/10 Nguyễn Thành Hãn - Hải Châu - Đà Nẵng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://sites.google.com/view/noimidepdannang-uonmi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0905 014 415",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sites.google.com/view/noimidepdannang-uonmi"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "nana-lashes-brows-hai-chau",
+    "name": "Nanalashes&brows",
+    "area": "hai-chau",
+    "address": "52 Mạc Thị Bưởi, Đà Nẵng (2nd floor)",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.instagram.com/na_na_eyelashes/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 707 902 758",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/na_na_eyelashes/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "m55-eyelash-studio-hai-chau",
+    "name": "M55 Eyelash Studio",
+    "area": "hai-chau",
+    "address": "55 Han Thuyen, Hai Chau, Da Nang",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.instagram.com/m55_noimidanang/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/m55_noimidanang/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "emmay-eyelash-hai-chau",
+    "name": "Emmay Eyelash",
+    "area": "hai-chau",
+    "address": "k356/87 Hoàng Diệu, Đà Nẵng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.instagram.com/emmay.eyelashdn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0348 396 835",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/emmay.eyelashdn/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "liti-nail-hair-yen-bai-hai-chau",
+    "name": "Liti Nail & Hair (Cơ sở 8)",
+    "area": "hai-chau",
+    "address": "93 Yen Bai, Hai Chau, Da Nang",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://litinailhair.vn",
+    "bookingUrl": "https://litinailhair.vn/booking",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "noi-mi",
+        "label": "Classic Lash Extensions – Synthetic",
+        "amount": 400000,
+        "from": true
+      },
+      {
+        "service": "noi-mi",
+        "label": "Volume Lash Extensions",
+        "amount": 500000,
+        "from": true
+      },
+      {
+        "service": "noi-mi",
+        "label": "Katun Lash Set",
+        "amount": 550000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://litinailhair.vn/service/",
+    "sourceUrls": [
+      "https://litinailhair.vn",
+      "https://litinailhair.vn/service/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "simply-elegant-nail-spa-loseby-son-tra",
+    "name": "Simply Elegant Nail and Spa",
+    "area": "son-tra",
+    "address": "82 Loseby, Son Tra, Da Nang",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.nailsindanang.com",
+    "bookingUrl": "https://zalo.me/0973004664",
+    "bookingPlatform": "zalo",
+    "phone": "+84 973 004 664",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nailsindanang.com",
+      "https://www.nailsindanang.com/eyelash-in-da-nang/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "simply-elegant-nail-spa-ho-nghinh-son-tra",
+    "name": "Simply Elegant Nail and Spa",
+    "area": "son-tra",
+    "address": "274 Đường Hồ Nghinh, An Hai, Da Nang",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.nailsindanang.com",
+    "bookingUrl": "https://zalo.me/0973004664",
+    "bookingPlatform": "zalo",
+    "phone": "+84 973 004 664",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nailsindanang.com",
+      "https://www.nailsindanang.com/eyelash-in-da-nang/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "tra-my-eyelash-son-tra",
+    "name": "Tra My Eyelash Da Nang",
+    "area": "son-tra",
+    "address": "74 Nguyễn Văn Siêu, An Hải Trung, Sơn Trà, Da Nang",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.instagram.com/tramyeyelash/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 398 931 702",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/tramyeyelash/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "liti-nail-hair-trieu-viet-vuong-son-tra",
+    "name": "Liti Nail & Hair (Cơ sở 1)",
+    "area": "son-tra",
+    "address": "22 Trieu Viet Vuong, Son Tra, Da Nang",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://litinailhair.vn",
+    "bookingUrl": "https://litinailhair.vn/booking",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "noi-mi",
+        "label": "Classic Lash Extensions – Synthetic",
+        "amount": 400000,
+        "from": true
+      },
+      {
+        "service": "noi-mi",
+        "label": "Volume Lash Extensions",
+        "amount": 500000,
+        "from": true
+      },
+      {
+        "service": "noi-mi",
+        "label": "Katun Lash Set",
+        "amount": 550000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://litinailhair.vn/service/",
+    "sourceUrls": [
+      "https://litinailhair.vn",
+      "https://litinailhair.vn/service/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "liti-nail-hair-duong-dinh-nghe-son-tra",
+    "name": "Liti Nail & Hair (Cơ sở 9)",
+    "area": "son-tra",
+    "address": "107A Duong Dinh Nghe, Son Tra, Da Nang",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://litinailhair.vn",
+    "bookingUrl": "https://litinailhair.vn/booking",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "noi-mi",
+        "label": "Classic Lash Extensions – Synthetic",
+        "amount": 400000,
+        "from": true
+      },
+      {
+        "service": "noi-mi",
+        "label": "Volume Lash Extensions",
+        "amount": 500000,
+        "from": true
+      },
+      {
+        "service": "noi-mi",
+        "label": "Katun Lash Set",
+        "amount": 550000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://litinailhair.vn/service/",
+    "sourceUrls": [
+      "https://litinailhair.vn",
+      "https://litinailhair.vn/service/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "liti-nail-hair-dang-vu-hy-son-tra",
+    "name": "Liti Nail & Hair (Cơ sở 10)",
+    "area": "son-tra",
+    "address": "184 Dang Vu Hy, An Hai, Da Nang",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://litinailhair.vn",
+    "bookingUrl": "https://litinailhair.vn/booking",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "noi-mi",
+        "label": "Classic Lash Extensions – Synthetic",
+        "amount": 400000,
+        "from": true
+      },
+      {
+        "service": "noi-mi",
+        "label": "Volume Lash Extensions",
+        "amount": 500000,
+        "from": true
+      },
+      {
+        "service": "noi-mi",
+        "label": "Katun Lash Set",
+        "amount": 550000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://litinailhair.vn/service/",
+    "sourceUrls": [
+      "https://litinailhair.vn",
+      "https://litinailhair.vn/service/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "leaf-nail-spa-ngu-hanh-son",
+    "name": "LEAF Nail & Spa",
+    "area": "ngu-hanh-son",
+    "address": "K20/12 Mỹ Đa Đông 12, Ngũ Hành Sơn, Đà Nẵng 550000",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": "https://leafnailspa.com",
+    "bookingUrl": "https://m.me/627976923726408",
+    "bookingPlatform": "facebook",
+    "phone": "+84 968 246 564",
+    "prices": [
+      {
+        "service": "noi-mi",
+        "label": "Eyelash Extension (Classic)",
+        "amount": 400000,
+        "from": false
+      },
+      {
+        "service": "noi-mi",
+        "label": "Eyelash Extension (Volume)",
+        "amount": 500000,
+        "from": false
+      },
+      {
+        "service": "noi-mi",
+        "label": "Eyelash Extension (Design)",
+        "amount": 550000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Gel polish",
+        "amount": 180000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Toe or hand cuticle care + gel polish",
+        "amount": 250000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Gel overlay",
+        "amount": 350000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://leafnailspa.com/prices",
+    "sourceUrls": [
+      "https://leafnailspa.com",
+      "https://leafnailspa.com/prices",
+      "https://leafnailspa.pages.dev/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "lani-spa-ngu-hanh-son",
+    "name": "Lani Spa",
+    "area": "ngu-hanh-son",
+    "address": "106 Đỗ Bá, Bắc Mỹ Phú Ngũ Hành Sơn, Đà Nẵng 55000 Vietnam",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://lanispabeauty.com",
+    "bookingUrl": "https://lanispabeauty.com/booking",
+    "bookingPlatform": "own",
+    "phone": "+84 964 333 646",
+    "prices": [
+      {
+        "service": "noi-mi",
+        "label": "Full Set Classic Nature",
+        "amount": 700000,
+        "from": false
+      },
+      {
+        "service": "noi-mi",
+        "label": "Full Set Designs",
+        "amount": 890000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lanispabeauty.com/services?category=eyelash",
+    "sourceUrls": [
+      "https://lanispabeauty.com",
+      "https://lanispabeauty.com/services?category=eyelash"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "shella-nails-lashes-ngu-hanh-son",
+    "name": "Shella Nails & Lashes",
+    "area": "ngu-hanh-son",
+    "address": "B2.8 08 Trần Thị Lý, Ngũ Hành Sơn, Đà Nẵng 550000, Vietnam",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://shellanails.com",
+    "bookingUrl": "https://shellanails.com/book",
+    "bookingPlatform": "own",
+    "phone": "+84 337 723 472",
+    "prices": [
+      {
+        "service": "noi-mi",
+        "label": "Classic Eyelash Extensions",
+        "amount": 300000,
+        "from": false
+      },
+      {
+        "service": "noi-mi",
+        "label": "Thai Style Eyelash Extensions",
+        "amount": 300000,
+        "from": false
+      },
+      {
+        "service": "noi-mi",
+        "label": "Natural Volume Eyelash Extensions",
+        "amount": 350000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://shellanails.com/lashes",
+    "sourceUrls": [
+      "https://shellanails.com/lashes"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "trang-mi-lashes-brows-ngu-hanh-son",
+    "name": "Trang Mi Lashes & Brows",
+    "area": "ngu-hanh-son",
+    "address": "40 Hoàng Kế Viêm, Ngũ Hành Sơn, Đà Nẵng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://trangmilashes.com",
+    "bookingUrl": "https://trangmilashes.com/en/booking",
+    "bookingPlatform": "own",
+    "phone": "+84 355 134 133",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://trangmilashes.com",
+      "https://trangmilashes.com/en/services"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "bee-honey-spa-ngu-hanh-son",
+    "name": "Bee Honey Spa",
+    "area": "ngu-hanh-son",
+    "address": "19 An Thuong 26, Bac My Phu, Ngu Hanh Son, Da Nang, Viet Nam",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.beehoneyspa.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0982 989 826",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beehoneyspa.com",
+      "https://beehoneyspa.com/eyelash-extension"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "ruby-spa-ngu-hanh-son",
+    "name": "Ruby Spa Da Nang",
+    "area": "ngu-hanh-son",
+    "address": "27 An Thuong 3, Da Nang",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://rubyspadanang.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0986 845 927",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rubyspadanang.com"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "luna-lashe-brows-ngu-hanh-son",
+    "name": "LUNA Lashe & Brows",
+    "area": "ngu-hanh-son",
+    "address": "Số 05, Mỹ Đa Đông 12, Ngũ Hành Sơn, Đà Nẵng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://lashebrows.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0899 088 491",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lashebrows.com"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "brandis-salon-ngu-hanh-son",
+    "name": "Brandis Salon",
+    "area": "ngu-hanh-son",
+    "address": "87 Ho Xuan Huong, Da Nang 550000, Vietnam",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://brandissalon.com",
+    "bookingUrl": "https://brandissalon.com/booking",
+    "bookingPlatform": "own",
+    "phone": "+84 336 517 430",
+    "prices": [
+      {
+        "service": "noi-mi",
+        "label": "Eyelash extensions (Classic, 2D, 3D, volume)",
+        "amount": 700000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://brandissalon.com/services?category=eyelash-extensions",
+    "sourceUrls": [
+      "https://brandissalon.com",
+      "https://brandissalon.com/services?category=eyelash-extensions"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "tamee-eyelash-thanh-khe",
+    "name": "TaMee.Eyelash",
+    "area": "thanh-khe",
+    "address": "358 Nguyễn Hoàng, Đà Nẵng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.instagram.com/tamee.eyelash/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/tamee.eyelash/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "zane-eyelash-thanh-khe",
+    "name": "Zane eyelash",
+    "area": "thanh-khe",
+    "address": "372 Nguyễn Hoàng (tầng 2), Đà Nẵng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.instagram.com/zane.lashroom/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0905 550 723",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/zane.lashroom/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "my-phan-beauty-lashes-thanh-khe",
+    "name": "My Phan Beauty Lashes",
+    "area": "thanh-khe",
+    "address": "09 Nguyễn Đức Trung, Đà Nẵng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.instagram.com/myphan_beautylashes/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0917 780 711",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/myphan_beautylashes/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "mei-noi-mi-thanh-khe",
+    "name": "Mei nối mi",
+    "area": "thanh-khe",
+    "address": "26 Hà Đông 2, Thanh Khê, Đà Nẵng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.instagram.com/mei._lashes/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 155 679",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/mei._lashes/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "hm-nail-thanh-khe",
+    "name": "HM.nail",
+    "area": "thanh-khe",
+    "address": "79 Đặng Thai Mai - p.Thạc Gián - q.Thanh Khê - ĐN",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/hmnailll/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 242 195",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/hmnailll/",
+      "https://www.instagram.com/p/DTUYs6wD6j9/",
+      "https://www.facebook.com/hmnailll/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "eira-nails-hai-chau",
+    "name": "Eira Nails Da Nang",
+    "area": "hai-chau",
+    "address": "117 Hùng Vương, Hải Châu, Đà Nẵng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "http://eiranailsdanang.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0906 068 768",
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Sơn Gel 1 Màu",
+        "amount": 100000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Nhặt Da - Sửa Móng",
+        "amount": 50000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Đắp Gel",
+        "amount": 200000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://eiranailsdanang.com/",
+    "sourceUrls": [
+      "http://eiranailsdanang.com/",
+      "https://www.facebook.com/eiranailsdanang"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "liti-nail-hair-8-hai-chau",
+    "name": "Liti Nail & Hair 8",
+    "area": "hai-chau",
+    "address": "93 Yen Bai, Hai Chau, Da Nang",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://litinailhair.vn/",
+    "bookingUrl": "https://litinailhair.vn/booking",
+    "bookingPlatform": "own",
+    "phone": "+84 931 928 550",
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Gel Manicure",
+        "amount": 200000,
+        "from": true
+      },
+      {
+        "service": "lam-nail",
+        "label": "BIAB Builder Gel, Natural Nails",
+        "amount": 400000,
+        "from": true
+      },
+      {
+        "service": "lam-nail",
+        "label": "Acrylic Nails, Natural Nails",
+        "amount": 500000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://litinailhair.vn/",
+    "sourceUrls": [
+      "https://litinailhair.vn/",
+      "https://litinailhair.com/menu.html"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "nail-room-mits-house-hai-chau",
+    "name": "Nail Room (Mit's House)",
+    "area": "hai-chau",
+    "address": "36 Nguyễn Thái Học, Q. Hải Châu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://nailroom.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "086 6679 795",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailroom.vn/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "sora-k-nail-studio-hai-chau",
+    "name": "Sora K-Nail Studio",
+    "area": "hai-chau",
+    "address": "76 Phan Châu trinh, Hải Châu 1, thành phố đà nẵng, Hải Châu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/SoraKnailStudio",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 90 651 88 82",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/SoraKnailStudio/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "thao-nails-hai-chau",
+    "name": "THẢO NAILS",
+    "area": "hai-chau",
+    "address": "253 Nguyễn Chí Thanh, Đà Nẵng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/thaonailsdanang",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 90 524 52 42",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/thaonailsdanang/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "suzy-nails-hai-chau",
+    "name": "Suzy Nails & Foot Massage",
+    "area": "hai-chau",
+    "address": "109 trần phú, Da Nang",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/suzynails.danang",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 36 562 8752",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/suzynails.danang/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "nail-san-hai-chau",
+    "name": "Nail San",
+    "area": "hai-chau",
+    "address": "189 Đống Đa, Thạch Thang, Hải Châu, Da Nang",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/nailsandn",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 90 509 93 22",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/nailsandn/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "liti-nail-hair-1-son-tra",
+    "name": "Liti Nail & Hair 1",
+    "area": "son-tra",
+    "address": "22 Trieu Viet Vuong, Son Tra, Da Nang",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://litinailhair.vn/",
+    "bookingUrl": "https://litinailhair.vn/booking",
+    "bookingPlatform": "own",
+    "phone": "+84 931 928 550",
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Gel Manicure",
+        "amount": 200000,
+        "from": true
+      },
+      {
+        "service": "lam-nail",
+        "label": "BIAB Builder Gel, Natural Nails",
+        "amount": 400000,
+        "from": true
+      },
+      {
+        "service": "lam-nail",
+        "label": "Acrylic Nails, Natural Nails",
+        "amount": 500000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://litinailhair.vn/",
+    "sourceUrls": [
+      "https://litinailhair.vn/",
+      "https://litinailhair.com/menu.html"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "liti-nail-hair-9-son-tra",
+    "name": "Liti Nail & Hair 9",
+    "area": "son-tra",
+    "address": "107A Duong Dinh Nghe, Son Tra, Da Nang",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://litinailhair.vn/",
+    "bookingUrl": "https://litinailhair.vn/booking",
+    "bookingPlatform": "own",
+    "phone": "+84 931 928 550",
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Gel Manicure",
+        "amount": 200000,
+        "from": true
+      },
+      {
+        "service": "lam-nail",
+        "label": "BIAB Builder Gel, Natural Nails",
+        "amount": 400000,
+        "from": true
+      },
+      {
+        "service": "lam-nail",
+        "label": "Acrylic Nails, Natural Nails",
+        "amount": 500000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://litinailhair.vn/",
+    "sourceUrls": [
+      "https://litinailhair.vn/",
+      "https://litinailhair.com/menu.html"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "lena-nails-beauty-son-tra",
+    "name": "LENA Nails & Beauty",
+    "area": "son-tra",
+    "address": "89 Pham Tu, An Hai, Son Tra, Da Nang",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://lenanailsdanang.com/",
+    "bookingUrl": "https://lenanailsdanang.com/booking",
+    "bookingPlatform": "own",
+    "phone": "+84 799 144 968",
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Manicure",
+        "amount": 100000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Manicure + Gel Polish",
+        "amount": 230000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Pedicure + Gel Polish",
+        "amount": 230000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lenanailsdanang.com/services",
+    "sourceUrls": [
+      "https://lenanailsdanang.com/",
+      "https://lenanailsdanang.com/services"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "thanh-thuy-nail-son-tra",
+    "name": "Thanh Thuy Nail Beauty & Academy",
+    "area": "son-tra",
+    "address": "74/1 Võ Văn Kiệt, An Hải, Đà Nẵng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://thanhthuynail.com/",
+    "bookingUrl": "https://zalo.me/0349294796",
+    "bookingPlatform": "zalo",
+    "phone": "+84 349 294 796",
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Solid colour gel",
+        "amount": 99000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "BIAB",
+        "amount": 120000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thanhthuynail.com/",
+    "sourceUrls": [
+      "https://thanhthuynail.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "1996-nail-studio-son-tra",
+    "name": "1996 Nail Studio (Branch 2)",
+    "area": "son-tra",
+    "address": "91 To Hien Thanh, An Hai, Da Nang",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://1996nailstudio.com/",
+    "bookingUrl": "https://1996nailstudio.com/en/booking",
+    "bookingPlatform": "own",
+    "phone": "+84 794 430 771",
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Gel Polish",
+        "amount": 200000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "BIAB Builder Gel Overlay",
+        "amount": 300000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Nail Filing & Cuticle Care",
+        "amount": 50000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://1996nailstudio.com/en/services",
+    "sourceUrls": [
+      "https://1996nailstudio.com/en/services"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "1996-nail-studio-ngu-hanh-son",
+    "name": "1996 Nail Studio (Branch 1)",
+    "area": "ngu-hanh-son",
+    "address": "3 Duong Tu Quan, Ngu Hanh Son, Da Nang",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://1996nailstudio.com/",
+    "bookingUrl": "https://1996nailstudio.com/en/booking",
+    "bookingPlatform": "own",
+    "phone": "+84 794 430 771",
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Gel Polish",
+        "amount": 200000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "BIAB Builder Gel Overlay",
+        "amount": 300000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Nail Filing & Cuticle Care",
+        "amount": 50000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://1996nailstudio.com/en/services",
+    "sourceUrls": [
+      "https://1996nailstudio.com/en/services"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "lena-nails-beauty-ngu-hanh-son",
+    "name": "LENA Nails & Beauty",
+    "area": "ngu-hanh-son",
+    "address": "34 An Thuong 3, An Thuong, Ngu Hanh Son, Da Nang",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://lenanailsdanang.com/",
+    "bookingUrl": "https://lenanailsdanang.com/booking",
+    "bookingPlatform": "own",
+    "phone": "+84 799 144 968",
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Manicure",
+        "amount": 100000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Manicure + Gel Polish",
+        "amount": 230000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Pedicure + Gel Polish",
+        "amount": 230000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lenanailsdanang.com/services",
+    "sourceUrls": [
+      "https://lenanailsdanang.com/",
+      "https://lenanailsdanang.com/services"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "lalla-nail-ngu-hanh-son",
+    "name": "Lalla Nail",
+    "area": "ngu-hanh-son",
+    "address": "08 An Thuong 29, Bac My Phu, Ngu Hanh Son, Da Nang",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://lallanaildanang.com/",
+    "bookingUrl": "https://lallanaildanang.com/booking/",
+    "bookingPlatform": "own",
+    "phone": "085 946 8777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lallanaildanang.com/contact-us/",
+      "https://lallanaildanang.com/services-pricing/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "ocean-spa-nail-ngu-hanh-son",
+    "name": "Ocean Spa Nail",
+    "area": "ngu-hanh-son",
+    "address": "26 An Thuong 1, Ngu Hanh Son, Da Nang",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://oceanspanail.com/",
+    "bookingUrl": "https://oceanspanail.com/book-now/",
+    "bookingPlatform": "own",
+    "phone": "+84 334793677",
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Manicure / Móng tay",
+        "amount": 70000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Pedicure / Móng chân",
+        "amount": 70000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Shellac / Sơn gel",
+        "amount": 220000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://oceanspanail.com/bang-gia/",
+    "sourceUrls": [
+      "https://oceanspanail.com/",
+      "https://oceanspanail.com/bang-gia/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "reborn-nails-retreat-ngu-hanh-son",
+    "name": "Reborn Nails & Retreat",
+    "area": "ngu-hanh-son",
+    "address": "56 Châu Thị Vĩnh Tế, Ngũ Hành Sơn, Da Nang",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://rebornnaildanang.com/",
+    "bookingUrl": "https://wa.me/84788668588",
+    "bookingPlatform": "other",
+    "phone": "+84 788 668 588",
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Gel polish (full colour)",
+        "amount": 200000,
+        "from": true
+      },
+      {
+        "service": "lam-nail",
+        "label": "BIAB",
+        "amount": 300000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Classic manicure",
+        "amount": 70000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rebornnaildanang.com/",
+    "sourceUrls": [
+      "https://rebornnaildanang.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "chiarra-nail-studio-ngu-hanh-son",
+    "name": "Chiarra Nail Studio",
+    "area": "ngu-hanh-son",
+    "address": "73 An Thuong 29, Ngu Hanh Son, Da Nang",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://chiarranailstudio.com/",
+    "bookingUrl": "https://booksalon.kiotviet.vn/f305ed23",
+    "bookingPlatform": "other",
+    "phone": "+84 962 320 389",
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Express Dry Manicure (no polish)",
+        "amount": 100000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Full Gel Manicure",
+        "amount": 250000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Builder Gel Fullset",
+        "amount": 590000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://chiarranailstudio.com/services",
+    "sourceUrls": [
+      "https://chiarranailstudio.com/",
+      "https://chiarranailstudio.com/services"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "posh-nails-spa-ngu-hanh-son",
+    "name": "Posh Nails & Spa",
+    "area": "ngu-hanh-son",
+    "address": "83 Phan Tôn, Ngũ Hành Sơn, Đà Nẵng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://poshnailsdanang.com/",
+    "bookingUrl": "https://wa.me/84799418887",
+    "bookingPlatform": "other",
+    "phone": "+84 799 418 887",
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Posh Manicure",
+        "amount": 120000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Gel color (manicure add-on)",
+        "amount": 120000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Basic Pedicure",
+        "amount": 200000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://poshnailsdanang.com/",
+    "sourceUrls": [
+      "https://poshnailsdanang.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "ka-ka-nails-salon-thanh-khe",
+    "name": "Ka Ka Nails Salon Academy",
+    "area": "thanh-khe",
+    "address": "392 Hùng Vương, Da Nang",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/kakanail.salon",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 36 281 7600",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/kakanail.salon/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "quynhs-nail-thanh-khe",
+    "name": "Quỳnh's Nail",
+    "area": "thanh-khe",
+    "address": "270 Nguyễn Hoàng, Da Nang",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/profile.php?id=100063517091890",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 90 584 22 28",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/profile.php?id=100063517091890&sk=about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "an-nhien-nails-thanh-khe",
+    "name": "An Nhiên Nails - Nối Mi & Phun Xăm Thẩm Mỹ Đà Nẵng",
+    "area": "thanh-khe",
+    "address": "234/5 đường điện biên phủ, Da Nang",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/profile.php?id=100092519426067",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 93 504 62 48",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/profile.php?id=100092519426067&sk=about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 16.067846,
+    "lng": 108.199086,
+    "embed": false
+  },
+  {
+    "id": "golden-lotus-spa-tran-phu-hai-chau",
+    "name": "Golden Lotus Oriental Organic Spa",
+    "area": "hai-chau",
+    "address": "209 Trần Phú, Phước Ninh, Hải Châu, Đà Nẵng",
+    "services": [
+      "massage"
+    ],
+    "website": "https://gloospa.com/",
+    "bookingUrl": "https://m.me/GoldenLotusSpaDaNang",
+    "bookingPlatform": "facebook",
+    "phone": "+84 236 3878 889",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Golden Lotus Massage (không dầu) 90 phút",
+        "amount": 490000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy Oil Massage 90 phút",
+        "amount": 530000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Golden Lotus Foot Massage 60 phút",
+        "amount": 430000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gloospa.com/",
+    "sourceUrls": [
+      "https://gloospa.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "golden-lotus-spa-hung-vuong-hai-chau",
+    "name": "Golden Lotus Oriental Organic Spa",
+    "area": "hai-chau",
+    "address": "76 Hùng Vương, Hải Châu 1, Hải Châu, Đà Nẵng",
+    "services": [
+      "massage"
+    ],
+    "website": "https://gloospa.com/",
+    "bookingUrl": "https://m.me/GoldenLotusSpaDaNang",
+    "bookingPlatform": "facebook",
+    "phone": "+84 236 3528 060",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Golden Lotus Massage (không dầu) 90 phút",
+        "amount": 490000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy Oil Massage 90 phút",
+        "amount": 530000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Golden Lotus Foot Massage 60 phút",
+        "amount": 430000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gloospa.com/",
+    "sourceUrls": [
+      "https://gloospa.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "oani-spa-hai-chau",
+    "name": "Oani Spa (Dragon Bridge)",
+    "area": "hai-chau",
+    "address": "61 Thai Phien, Hai Chau, Da Nang",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://oanispa.com/",
+    "bookingUrl": "https://oanispa.com/booking/group",
+    "bookingPlatform": "own",
+    "phone": "+84 899 888 700",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Therapy",
+        "amount": 770000,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Herbal Therapy",
+        "amount": 770000,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Foot Therapy",
+        "amount": 530000,
+        "from": true
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Balancing Facial Care for Normal Skin",
+        "amount": 650000,
+        "from": true
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Soothing & Calming Facial for Sensitive Skin",
+        "amount": 650000,
+        "from": true
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Advanced Anti-Aging Facial Care",
+        "amount": 990000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://oanispa.com/",
+    "sourceUrls": [
+      "https://oanispa.com/",
+      "https://oanispa.com",
+      "https://oanispa.com/services/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "bliss-spa-122-yen-bai-hai-chau",
+    "name": "Bliss Spa Đà Nẵng",
+    "area": "hai-chau",
+    "address": "122 Yên Bái, Hải Châu, Đà Nẵng",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://blissspadanang.com/",
+    "bookingUrl": "https://blissspadanang.com/lien-he/#dat-lich",
+    "bookingPlatform": "own",
+    "phone": "0932 587 597",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage Thụy Điển 60 phút",
+        "amount": 320000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage đá nóng 60 phút",
+        "amount": 450000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage thảo dược 60 phút",
+        "amount": 450000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Dưỡng ẩm da",
+        "amount": 310000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Tái tạo da",
+        "amount": 350000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://blissspadanang.com/",
+    "sourceUrls": [
+      "https://blissspadanang.com/",
+      "https://blissspadanang.com/bang-gia/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "bliss-spa-shampoo-95-yen-bai-hai-chau",
+    "name": "Bliss Spa & Shampoo",
+    "area": "hai-chau",
+    "address": "95 Yên Bái, Hải Châu, Đà Nẵng",
+    "services": [
+      "massage"
+    ],
+    "website": "https://blissspadanang.com/",
+    "bookingUrl": "https://blissspadanang.com/lien-he/#dat-lich",
+    "bookingPlatform": "own",
+    "phone": "0932 587 597",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage Thụy Điển 60 phút",
+        "amount": 320000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage đá nóng 60 phút",
+        "amount": 450000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage thảo dược 60 phút",
+        "amount": 450000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://blissspadanang.com/",
+    "sourceUrls": [
+      "https://blissspadanang.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "charm-spa-grand-thai-phien-hai-chau",
+    "name": "Charm Spa Grand Da Nang",
+    "area": "hai-chau",
+    "address": "36 Thái Phiên, Phước Ninh, Hải Châu, Đà Nẵng",
+    "services": [
+      "massage"
+    ],
+    "website": "https://charmspagrand.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 682 244",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://charmspagrand.com/",
+      "https://charmspagrand.com/bang-gia-massage-tri-lieu-tai-charm-spa-topspahangdaudanang.html"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "charm-spa-grand-nguyen-chi-thanh-hai-chau",
+    "name": "Charm Spa Grand Da Nang",
+    "area": "hai-chau",
+    "address": "283 Nguyễn Chí Thanh, Đà Nẵng",
+    "services": [
+      "massage"
+    ],
+    "website": "https://charmspagrand.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 682 244",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://charmspagrand.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "tigon-massa-hai-chau",
+    "name": "tigon massa - Spa & Massage Đà Nẵng",
+    "area": "hai-chau",
+    "address": "528 Đường 2/9, Hải Châu, Đà Nẵng",
+    "services": [
+      "massage"
+    ],
+    "website": "https://tigonmassa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0916 56 57 58",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage truyền thống thư giãn - Massage Dầu",
+        "amount": 650000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage Thái",
+        "amount": 750000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage chân bấm huyệt thư giãn",
+        "amount": 500000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tigonmassa.com/",
+    "sourceUrls": [
+      "https://tigonmassa.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 16.061892,
+    "lng": 108.222786,
+    "embed": false
+  },
+  {
+    "id": "herbal-spa-201-duong-dinh-nghe-son-tra",
+    "name": "Herbal Spa Da Nang",
+    "area": "son-tra",
+    "address": "201 Duong Dinh Nghe, An Hai, Da Nang 550000, Vietnam",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://herbalspa.vn/",
+    "bookingUrl": "https://herbalspa.vn/en/contact-us.html",
+    "bookingPlatform": "own",
+    "phone": "+84 901825789",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Herbal Aroma Journey 60 phút",
+        "amount": 630000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Dry Deep Bodywork 60 phút",
+        "amount": 680000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Foot Balance 60 phút",
+        "amount": 630000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da mặt chuyên sâu (70 phút)",
+        "amount": 800000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Four Hands Facial (90 phút)",
+        "amount": 1650000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://herbalspa.vn/en/herbal-spa-menu/herbal-spa-menu-56.html",
+    "sourceUrls": [
+      "https://herbalspa.vn/",
+      "https://herbalspa.vn/en/herbal-spa-menu/herbal-spa-menu-56.html",
+      "https://herbalspa.vn",
+      "https://herbalspa.vn/en/services/intensive-facial-care-5.html",
+      "https://herbalspa.vn/en/services/danang-four-hands-facial-55.html"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "herbal-spa-90-duong-dinh-nghe-son-tra",
+    "name": "Herbal Spa Da Nang",
+    "area": "son-tra",
+    "address": "90 Duong Dinh Nghe, An Hai, Da Nang 550000, Vietnam",
+    "services": [
+      "massage"
+    ],
+    "website": "https://herbalspa.vn/",
+    "bookingUrl": "https://herbalspa.vn/en/contact-us.html",
+    "bookingPlatform": "own",
+    "phone": "+84762347999",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Herbal Aroma Journey 60 phút",
+        "amount": 630000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Dry Deep Bodywork 60 phút",
+        "amount": 680000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Foot Balance 60 phút",
+        "amount": 630000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://herbalspa.vn/en/herbal-spa-menu/herbal-spa-menu-56.html",
+    "sourceUrls": [
+      "https://herbalspa.vn/",
+      "https://herbalspa.vn/en/herbal-spa-menu/herbal-spa-menu-56.html"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "queen-spa-son-tra",
+    "name": "Queen Spa Da Nang",
+    "area": "son-tra",
+    "address": "144 Pham Cu Luong, An Hai Ward, Da Nang City, Vietnam",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://www.queenspadanang.vn/",
+    "bookingUrl": "https://queenspa.vn/booking",
+    "bookingPlatform": "own",
+    "phone": "0932 429 429",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage body bằng tinh dầu thiên nhiên 60 phút",
+        "amount": 500000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage body bằng đá nóng 70 phút",
+        "amount": 550000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage body Thái 70 phút",
+        "amount": 650000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "OHUI Facial Treatment, Without Clay Mask (40 phút)",
+        "amount": 400000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "OHUI Facial Treatment, With Clay Mask (60 phút)",
+        "amount": 500000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.queenspadanang.vn/vn/dich-vu-1/body-massage/",
+    "sourceUrls": [
+      "https://queenspa.vn/",
+      "https://www.queenspadanang.vn/vn/dich-vu-1/body-massage/",
+      "https://queenspa.vn",
+      "https://queenspa.vn/service-price-list"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "golden-lotus-spa-ha-bong-son-tra",
+    "name": "Golden Lotus Oriental Organic Spa",
+    "area": "son-tra",
+    "address": "63 Hà Bổng, Phước Mỹ, Sơn Trà, Đà Nẵng",
+    "services": [
+      "massage"
+    ],
+    "website": "https://gloospa.com/",
+    "bookingUrl": "https://m.me/GoldenLotusSpaDaNang",
+    "bookingPlatform": "facebook",
+    "phone": "+84 236 6559 090",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Golden Lotus Massage (không dầu) 90 phút",
+        "amount": 490000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy Oil Massage 90 phút",
+        "amount": 530000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Golden Lotus Foot Massage 60 phút",
+        "amount": 430000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gloospa.com/",
+    "sourceUrls": [
+      "https://gloospa.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "panda-spa-229-son-tra",
+    "name": "Panda Spa",
+    "area": "son-tra",
+    "address": "229 Nguyễn Văn Thoại, Phường An Hải, Đà Nẵng",
+    "services": [
+      "massage"
+    ],
+    "website": "https://pandaspa.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 70 818 5397",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aroma Body Therapy 60 phút",
+        "amount": 550000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Traditional Thai Therapy 60 phút",
+        "amount": 600000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Foot Therapy on the chair 60 phút",
+        "amount": 500000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pandaspa.vn/price-list",
+    "sourceUrls": [
+      "https://pandaspa.vn/",
+      "https://pandaspa.vn/price-list"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "panda-relax-spa-225c-son-tra",
+    "name": "Panda Relax Spa",
+    "area": "son-tra",
+    "address": "225c Nguyễn Văn Thoại, Phường An Hải, Đà Nẵng",
+    "services": [
+      "massage"
+    ],
+    "website": "https://pandaspa.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "083 396 7775",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aroma Body Therapy 60 phút",
+        "amount": 550000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Traditional Thai Therapy 60 phút",
+        "amount": 600000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Foot Therapy on the chair 60 phút",
+        "amount": 500000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pandaspa.vn/price-list",
+    "sourceUrls": [
+      "https://pandaspa.vn/",
+      "https://pandaspa.vn/price-list"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "levenin-spa-son-tra",
+    "name": "Levenin Spa",
+    "area": "son-tra",
+    "address": "231 Dương Đình Nghệ, Đà Nẵng, Việt Nam",
+    "services": [
+      "massage"
+    ],
+    "website": "https://leveninspa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 794 510 520",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aromatherapy Massage 60 phút",
+        "amount": 400000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Traditional Thai Massage 60 phút",
+        "amount": 420000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Foot Massage 60 phút",
+        "amount": 400000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://leveninspa.com/services",
+    "sourceUrls": [
+      "https://leveninspa.com/",
+      "https://leveninspa.com/services"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "babylon-spa-ha-bong-son-tra",
+    "name": "Babylon Spa",
+    "area": "son-tra",
+    "address": "30 Ha Bong, Da Nang",
+    "services": [
+      "massage"
+    ],
+    "website": "https://babylonspa.vn/",
+    "bookingUrl": "https://babylonspa.vn/booking-en/",
+    "bookingPlatform": "own",
+    "phone": "(+84) 935 436 243",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://babylonspa.vn/",
+      "https://babylonspa.vn/menu-en/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "herbal-spa-phan-tu-ngu-hanh-son",
+    "name": "Herbal Spa Da Nang",
+    "area": "ngu-hanh-son",
+    "address": "99-101 Phan Tu, Ngu Hanh Son, Da Nang 550000, Vietnam",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://herbalspa.vn/",
+    "bookingUrl": "https://herbalspa.vn/en/contact-us.html",
+    "bookingPlatform": "own",
+    "phone": "+84901081188",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Herbal Aroma Journey 60 phút",
+        "amount": 630000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Dry Deep Bodywork 60 phút",
+        "amount": 680000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Foot Balance 60 phút",
+        "amount": 630000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da mặt chuyên sâu (70 phút)",
+        "amount": 800000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Four Hands Facial (90 phút)",
+        "amount": 1650000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://herbalspa.vn/en/herbal-spa-menu/herbal-spa-menu-56.html",
+    "sourceUrls": [
+      "https://herbalspa.vn/",
+      "https://herbalspa.vn/en/herbal-spa-menu/herbal-spa-menu-56.html",
+      "https://herbalspa.vn",
+      "https://herbalspa.vn/en/services/danang-four-hands-facial-55.html"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "oani-spa-ngu-hanh-son",
+    "name": "Oani Spa (My Khe Beach)",
+    "area": "ngu-hanh-son",
+    "address": "46 Phan Liem, Ngu Hanh Son, Da Nang",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://oanispa.com/",
+    "bookingUrl": "https://oanispa.com/booking/group",
+    "bookingPlatform": "own",
+    "phone": "+84 899 888 600",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Therapy",
+        "amount": 770000,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Herbal Therapy",
+        "amount": 770000,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Foot Therapy",
+        "amount": 530000,
+        "from": true
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Balancing Facial Care for Normal Skin",
+        "amount": 650000,
+        "from": true
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Soothing & Calming Facial for Sensitive Skin",
+        "amount": 650000,
+        "from": true
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Advanced Anti-Aging Facial Care",
+        "amount": 990000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://oanispa.com/",
+    "sourceUrls": [
+      "https://oanispa.com/",
+      "https://oanispa.com",
+      "https://oanispa.com/services/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "babylon-spa-hoang-ke-viem-ngu-hanh-son",
+    "name": "Babylon Spa",
+    "area": "ngu-hanh-son",
+    "address": "105 Hoang Ke Viem, Da Nang",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://babylonspa.vn/",
+    "bookingUrl": "https://babylonspa.vn/booking-en/",
+    "bookingPlatform": "own",
+    "phone": "(+84) 795 791 532",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://babylonspa.vn/",
+      "https://babylonspa.vn/menu-en/",
+      "https://babylonspa.vn"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "mhealthy-spa-ngu-hanh-son",
+    "name": "M'healthy Spa",
+    "area": "ngu-hanh-son",
+    "address": "52 đường Hoàng Kế Viêm, Phường Ngũ Hành Sơn, Tp. Đà Nẵng",
+    "services": [
+      "massage"
+    ],
+    "website": "https://mhealthyspadanang.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "070 816 6387",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mhealthyspadanang.com/bang-gia-dich-vu-spa-massage-da-nang.html"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "anh-spa-massage-ngu-hanh-son",
+    "name": "Ánh Spa & Massage Đà Nẵng",
+    "area": "ngu-hanh-son",
+    "address": "08 Trương Quyền, Đà Nẵng",
+    "services": [
+      "massage"
+    ],
+    "website": "https://anhspa.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978 515 677",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage body thư giãn 60 phút",
+        "amount": 350000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage body thư giãn 90 phút",
+        "amount": 490000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage body chuyên sâu 120 phút",
+        "amount": 590000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://anhspa.vn/pages/bang-gia-massage-da-nang",
+    "sourceUrls": [
+      "https://anhspa.vn/",
+      "https://anhspa.vn/pages/bang-gia-massage-da-nang"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "goi-dau-duong-sinh-thao-moc-me-ken-thanh-khe",
+    "name": "Gội Đầu Dưỡng Sinh Thảo Mộc (Mẹ Ken)",
+    "area": "thanh-khe",
+    "address": "46 Lê Đình Lý, Thanh Khê, Đà Nẵng",
+    "services": [
+      "massage"
+    ],
+    "website": "https://goidauduongsinhdanang.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0967 960 960",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage toàn thân 60 phút",
+        "amount": 350000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Gói Gội Dưỡng Sinh 60 phút",
+        "amount": 169000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Bấm huyệt trị liệu cổ, vai, gáy 20 phút",
+        "amount": 89000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://goidauduongsinhdanang.com/dich-vu/tri-lieu-va-massage-toan-than",
+    "sourceUrls": [
+      "https://goidauduongsinhdanang.com/",
+      "https://goidauduongsinhdanang.com/dich-vu/tri-lieu-va-massage-toan-than",
+      "https://goidauduongsinhdanang.com/dich-vu/dich-vu-goi-dau"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "belas-spa-hai-chau",
+    "name": "Belas Spa",
+    "area": "hai-chau",
+    "address": "60 Nguyễn Văn Linh, Tp. Đà Nẵng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://www.belasspa.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "(0236) 352 5638",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.belasspa.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 16.060435,
+    "lng": 108.215264,
+    "embed": false
+  },
+  {
+    "id": "soul-skin-spa-hai-chau",
+    "name": "SOUL Skin Medical Spa",
+    "area": "hai-chau",
+    "address": "71 Lý Thường Kiệt, P. Thạch Thang, Q. Hải Châu, Thành phố Đà Nẵng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://soulskindanang.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "093 779 6858",
+    "prices": [
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da cơ bản",
+        "amount": 399000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da chuyên sâu",
+        "amount": 799000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da mụn chuyên sâu",
+        "amount": 950000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://soulskindanang.com/bang-gia-dich-vu-spa/",
+    "sourceUrls": [
+      "https://soulskindanang.com",
+      "https://soulskindanang.com/bang-gia-dich-vu-spa/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "bliss-spa-95-yen-bai-hai-chau",
+    "name": "Bliss Spa Đà Nẵng (95 Yên Bái)",
+    "area": "hai-chau",
+    "address": "95 Yên Bái, Hải Châu, Đà Nẵng 550000",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://blissspadanang.com",
+    "bookingUrl": "https://blissspadanang.com/lien-he/#dat-lich",
+    "bookingPlatform": "own",
+    "phone": "0932 587 597",
+    "prices": [
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Dưỡng ẩm da",
+        "amount": 310000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Tái tạo da",
+        "amount": 350000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://blissspadanang.com/bang-gia/",
+    "sourceUrls": [
+      "https://blissspadanang.com/",
+      "https://blissspadanang.com/bang-gia/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "herbal-boutique-spa-son-tra",
+    "name": "Herbal Boutique Spa (Herbal Spa Da Nang Branch 3)",
+    "area": "son-tra",
+    "address": "90 Duong Dinh Nghe, An Hai, Da Nang 550000",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://herbalspa.vn",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 762347999",
+    "prices": [
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da mặt chuyên sâu (70 phút)",
+        "amount": 800000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Four Hands Facial (90 phút)",
+        "amount": 1650000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://herbalspa.vn/vi/dich-vu/cham-soc-da-mat-chuyen-sau-5.html",
+    "sourceUrls": [
+      "https://herbalspa.vn",
+      "https://herbalspa.vn/en/services/danang-four-hands-facial-55.html"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "babylon-garden-spa-son-tra",
+    "name": "Babylon Garden Spa (30 Hà Bổng)",
+    "area": "son-tra",
+    "address": "30 Ha Bong, Da Nang",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://babylonspa.vn",
+    "bookingUrl": "https://babylonspa.vn/booking-en/",
+    "bookingPlatform": "own",
+    "phone": "(+84) 935 436 243",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://babylonspa.vn",
+      "https://babylonspa.vn/menu-en/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "havi-beauty-and-spa-ngu-hanh-son",
+    "name": "Havi Beauty And Spa",
+    "area": "ngu-hanh-son",
+    "address": "86 Phan Ton Street, Ngu Hanh Son District, Da Nang, Vietnam",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://havispadanang.vn",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0866 141 497",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://havispadanang.vn",
+      "https://havispadanang.vn/lien-he"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "l-spa-ngu-hanh-son",
+    "name": "L Spa",
+    "area": "ngu-hanh-son",
+    "address": "05 An Thượng 4, Ngũ Hành Sơn, Đà Nẵng 50000",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://lspadanang.com",
+    "bookingUrl": "https://lspadanang.com/reservation/",
+    "bookingPlatform": "own",
+    "phone": "0905 017 047",
+    "prices": [
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Express Facials (45 phút)",
+        "amount": 590000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "L Spa Premium Facial Treatment (60 phút)",
+        "amount": 800000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Blemish Facials (70 phút)",
+        "amount": 990000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lspadanang.com/services-prices/",
+    "sourceUrls": [
+      "https://lspadanang.com",
+      "https://lspadanang.com/services-prices/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "moc-nhien-spa-ngu-hanh-son",
+    "name": "Mộc Nhiên Spa - Đà Nẵng",
+    "area": "ngu-hanh-son",
+    "address": "47 Đoàn Khuê, Phường Ngũ Hành Sơn, TP. Đà Nẵng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://mocnhienspa.vn",
+    "bookingUrl": "https://mocnhienspa.vn/dat-lich",
+    "bookingPlatform": "own",
+    "phone": "0779.519.179",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mocnhienspa.vn/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "v-senses-wellness-spa-ngu-hanh-son",
+    "name": "V-Senses Wellness & Spa",
+    "area": "ngu-hanh-son",
+    "address": "103 - 105 Vo Nguyen Giap Street, Ngu Hanh Son Ward, Danang City, Vietnam",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://vsensesvietnam.com",
+    "bookingUrl": "https://vsenses.myspa.vn/dat-hen?lang=en",
+    "bookingPlatform": "other",
+    "phone": "84-236-3847 333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://vsensesvietnam.com/vi/",
+      "https://vsensesvietnam.com/vi/treatment/facial-treatments/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "seoul-spa-thanh-khe",
+    "name": "Seoul Spa Đà Nẵng II",
+    "area": "thanh-khe",
+    "address": "266 Nguyễn Tri Phương, Phường Thanh Khê, Thành phố Đà Nẵng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://seoulspa.vn",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "1800 3333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://seoulspa.vn",
+      "https://seoulspa.vn/chi-nhanh"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "beauty-salon-loc-65-trung-nu-vuong-hai-chau",
+    "name": "Beauty Salon Lộc",
+    "area": "hai-chau",
+    "address": "65 Trưng Nữ Vương – Đà Nẵng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://beautysalonloc.vn/",
+    "bookingUrl": "https://beautysalonloc.vn/dat-lich/",
+    "bookingPlatform": "own",
+    "phone": "0945559990",
+    "prices": [
+      {
+        "service": "lam-toc",
+        "label": "Cắt tóc nữ (thợ chính)",
+        "amount": 200000,
+        "from": false
+      },
+      {
+        "service": "lam-toc",
+        "label": "Uốn lạnh",
+        "amount": 900000,
+        "from": true
+      },
+      {
+        "service": "lam-toc",
+        "label": "Duỗi hơi nước",
+        "amount": 950000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://beautysalonloc.vn/dich-vu/",
+    "sourceUrls": [
+      "https://beautysalonloc.vn/lien-he/",
+      "https://beautysalonloc.vn/dich-vu/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "beauty-salon-loc-234-trung-nu-vuong-hai-chau",
+    "name": "Beauty Salon Lộc",
+    "area": "hai-chau",
+    "address": "234 Trưng Nữ Vương – Đà Nẵng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://beautysalonloc.vn/",
+    "bookingUrl": "https://beautysalonloc.vn/dat-lich/",
+    "bookingPlatform": "own",
+    "phone": "0945559990",
+    "prices": [
+      {
+        "service": "lam-toc",
+        "label": "Cắt tóc nữ (thợ chính)",
+        "amount": 200000,
+        "from": false
+      },
+      {
+        "service": "lam-toc",
+        "label": "Uốn lạnh",
+        "amount": 900000,
+        "from": true
+      },
+      {
+        "service": "lam-toc",
+        "label": "Duỗi hơi nước",
+        "amount": 950000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://beautysalonloc.vn/dich-vu/",
+    "sourceUrls": [
+      "https://beautysalonloc.vn/lien-he/",
+      "https://beautysalonloc.vn/dich-vu/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "a-doan-hair-salon-hai-chau",
+    "name": "A Đoan Hair Salon & Spa",
+    "area": "hai-chau",
+    "address": "42 Pasteur, Da Nang",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/Adoandanang",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 236 3818 571",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/Adoandanang/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "eakar-hair-salon-hai-chau",
+    "name": "EAKAR HAIR SALON",
+    "area": "hai-chau",
+    "address": "201 Phan Đăng Lưu, Da Nang",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/EAKARHAIR",
+    "bookingUrl": "https://booking.easysalon.vn/eakarhairsalon",
+    "bookingPlatform": "other",
+    "phone": "+84 36 294 3356",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/EAKARHAIR/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "hair-salon-viet-paris-hai-chau",
+    "name": "Hair Salon Viet Paris",
+    "area": "hai-chau",
+    "address": "05 Trưng Nữ Vương, Hải Châu, Đà Nẵng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://vietparishairsalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0905233399",
+    "prices": [
+      {
+        "service": "lam-toc",
+        "label": "Cắt tóc nữ (hair stylist)",
+        "amount": 300000,
+        "from": false
+      },
+      {
+        "service": "lam-toc",
+        "label": "Uốn tóc (ngắn)",
+        "amount": 900000,
+        "from": true
+      },
+      {
+        "service": "lam-toc",
+        "label": "Nhuộm toàn đầu (ngắn)",
+        "amount": 900000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://vietparishairsalon.com/#price",
+    "sourceUrls": [
+      "https://www.facebook.com/hairsalon.vietparissalon/about",
+      "https://vietparishairsalon.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "hair-salon-trinh-saser-hai-chau",
+    "name": "Hair Salon Trịnh Saser",
+    "area": "hai-chau",
+    "address": "211 Hùng Vương, Hải Châu, Đà Nẵng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://hairsalontrinhsaserdanang.io.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934919992",
+    "prices": [
+      {
+        "service": "lam-toc",
+        "label": "Uốn lạnh Essential (tóc ngắn)",
+        "amount": 650000,
+        "from": true
+      },
+      {
+        "service": "lam-toc",
+        "label": "Nhuộm Essential (tóc ngắn)",
+        "amount": 750000,
+        "from": true
+      },
+      {
+        "service": "lam-toc",
+        "label": "Phục hồi 3 bước",
+        "amount": 550000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hairsalontrinhsaserdanang.io.vn/#services",
+    "sourceUrls": [
+      "https://www.facebook.com/beautysalonTRINHSASER/about",
+      "https://hairsalontrinhsaserdanang.io.vn/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "traky-hair-salon-hai-chau",
+    "name": "Traky Hair Salon",
+    "area": "hai-chau",
+    "address": "Số 9 Phan Đăng Lưu, Da Nang",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/trakydanang09",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "1900 636883",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/trakydanang09/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "beauty-salon-loc-tran-hung-dao-son-tra",
+    "name": "Beauty Salon Lộc",
+    "area": "son-tra",
+    "address": "222 Trần Hưng Đạo – Đà Nẵng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://beautysalonloc.vn/",
+    "bookingUrl": "https://beautysalonloc.vn/dat-lich/",
+    "bookingPlatform": "own",
+    "phone": "0945559990",
+    "prices": [
+      {
+        "service": "lam-toc",
+        "label": "Cắt tóc nữ (thợ chính)",
+        "amount": 200000,
+        "from": false
+      },
+      {
+        "service": "lam-toc",
+        "label": "Uốn lạnh",
+        "amount": 900000,
+        "from": true
+      },
+      {
+        "service": "lam-toc",
+        "label": "Duỗi hơi nước",
+        "amount": 950000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://beautysalonloc.vn/dich-vu/",
+    "sourceUrls": [
+      "https://beautysalonloc.vn/lien-he/",
+      "https://beautysalonloc.vn/dich-vu/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "salon-nhat-thanh-son-tra",
+    "name": "Salon Nhật Thanh",
+    "area": "son-tra",
+    "address": "43 Phạm Cự Lượng, Da Nang",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/salonnhatthanh",
+    "bookingUrl": "https://salonnhatthanhdanang.salonhero.vn/dat-lich",
+    "bookingPlatform": "other",
+    "phone": "+84 91 299 72 99",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/salonnhatthanh/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "hair-salon-nga-nguyen-son-tra",
+    "name": "Hair Salon Nga Nguyễn",
+    "area": "son-tra",
+    "address": "97A Tô Hiến Thành, Phường Phước Mỹ, Quận Sơn Trà, Đà Nẵng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/hairsalonnganguyen",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 93 563 77 08",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/hairsalonnganguyen/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "trung-hairsalon-son-tra",
+    "name": "Trung Hairsalon",
+    "area": "son-tra",
+    "address": "08 Trương Hán Siêu, phường An Hải Bắc, quận Sơn Trà, Đà Nẵng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/trunghairsalo",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/trunghairsalo/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "hair-salon-a-sau-ngu-hanh-son",
+    "name": "Hair Salon A.SÁU",
+    "area": "ngu-hanh-son",
+    "address": "78 Ngũ Hành Sơn (gần cầu Trần Thị Lý), Quận Ngũ Hành Sơn, Đà Nẵng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/hairsalonasau",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 39 365 2000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/hairsalonasau/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "lys-salon-ngu-hanh-son",
+    "name": "Ly's Salon",
+    "area": "ngu-hanh-son",
+    "address": "55 An Thượng 2, Bắc Mỹ An, Ngũ Hành Sơn, Đà Nẵng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/people/Lys-Salon/100063610119287/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 96 600 12 55",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/people/Lys-Salon/100063610119287/?sk=about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "hair-salon-tuan-thanh-ngu-hanh-son",
+    "name": "Hair Salon Tuấn Thanh",
+    "area": "ngu-hanh-son",
+    "address": "110 Nguyễn Văn Thoại, Da Nang",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/TuanThanhRoyal",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 90 522 44 33",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/TuanThanhRoyal/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "hair-salon-beo-vinh-hoang-thanh-khe",
+    "name": "Hair Salon Beo Vĩnh Hoàng",
+    "area": "thanh-khe",
+    "address": "224 Lê Duẩn, Đà Nẵng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/beovinhhoang",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 90 553 37 89",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/beovinhhoang/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "the-hair-house-thanh-khe",
+    "name": "The Hair House",
+    "area": "thanh-khe",
+    "address": "237/9 Điện Biên Phủ, Đà Nẵng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/TheHairHouse92",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 70 852 3523",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/TheHairHouse92/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 16.067846,
+    "lng": 108.199086,
+    "embed": false
+  },
+  {
+    "id": "hair-salon-anh-sai-gon-thanh-khe",
+    "name": "Hair Salon Ánh Sài Gòn",
+    "area": "thanh-khe",
+    "address": "408 Trần Cao Vân, Đà Nẵng, Quận Thanh Khê",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/HairsalonAnhsaigon",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 90 598 95 28",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/HairsalonAnhsaigon/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "lang-tu-hair-thanh-khe",
+    "name": "Lãng Tử Hair Academy (Tiệm Tóc Lãng Tử)",
+    "area": "thanh-khe",
+    "address": "K10/5 Phạm Văn Nghị, quận Thanh Khê, TP Đà Nẵng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/TIEMTOCLANGTUDANANG",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 90 579 89 92",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/TIEMTOCLANGTUDANANG/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "ha-beo-hair-salon-thanh-khe",
+    "name": "Nối Tóc Hà Beo",
+    "area": "thanh-khe",
+    "address": "258 Lê Duẩn, Đà Nẵng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/noitoc.SalonHaBeo",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 93 326 99 19",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/noitoc.SalonHaBeo/about"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "30shine-130-xo-viet-nghe-tinh-hai-chau",
+    "name": "30Shine - 130 Xô Viết Nghệ Tĩnh",
+    "area": "hai-chau",
+    "address": "130 Xô Viết Nghệ Tĩnh, Phường Hòa Cường, TP Đà Nẵng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://30shine.com/",
+    "bookingUrl": "https://30shine.com/booking?salonId=186&step=0&entry=salon_list_item",
+    "bookingPlatform": "own",
+    "phone": "1900272703",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Gói khởi đầu (Cắt xả tạo kiểu)",
+        "amount": 94000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 1",
+        "amount": 125000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn định hình / Thay đổi màu tóc",
+        "amount": 199000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://30shine.com/dich-vu-cat-toc",
+    "sourceUrls": [
+      "https://30shine.com/system-salon?province=60",
+      "https://30shine.com/dich-vu-cat-toc"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "viking-barbershop-trung-nu-vuong-hai-chau",
+    "name": "Viking Barber Shop - 572 Trưng Nữ Vương",
+    "area": "hai-chau",
+    "address": "572 Trưng Nữ Vương - Hải Châu - Đà Nẵng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://vikingbarber.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0866480170",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo Barber Truyền Thống",
+        "amount": 120000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn Side Part",
+        "amount": 250000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Nhuộm Màu Cơ Bản",
+        "amount": 250000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://vikingbarber.vn/",
+    "sourceUrls": [
+      "https://vikingbarber.vn/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "vuong-barber-shop-phan-dang-luu-hai-chau",
+    "name": "Vương Barber Shop - 97 Phan Đăng Lưu",
+    "area": "hai-chau",
+    "address": "97 Phan Đăng Lưu- Hải Châu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "http://vuongbarbershop.com/",
+    "bookingUrl": "https://booking.easysalon.vn/vuong-barbershop",
+    "bookingPlatform": "other",
+    "phone": "0961231957",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt tóc",
+        "amount": 60000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo Đế Vương 50 phút",
+        "amount": 120000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://vuongbarbershop.com/",
+    "sourceUrls": [
+      "http://vuongbarbershop.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "vuong-barber-shop-hai-phong-hai-chau",
+    "name": "Vương Barber Shop - 473 Hải Phòng",
+    "area": "hai-chau",
+    "address": "473 Hải Phòng- Hải Châu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "http://vuongbarbershop.com/",
+    "bookingUrl": "https://booking.easysalon.vn/vuong-barbershop",
+    "bookingPlatform": "other",
+    "phone": "0961231957",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt tóc",
+        "amount": 60000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo Đế Vương 50 phút",
+        "amount": 120000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://vuongbarbershop.com/",
+    "sourceUrls": [
+      "http://vuongbarbershop.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "nau-barber-shop-le-thanh-nghi-hai-chau",
+    "name": "Nâu Barber Shop - 202 Lê Thanh Nghị",
+    "area": "hai-chau",
+    "address": "202 Lê Thanh Nghị, Quận Hải Châu, Đà Nẵng City",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://naubarbershop.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935610030",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://naubarbershop.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "brothers-danang-hai-chau",
+    "name": "Brothers Danang",
+    "area": "hai-chau",
+    "address": "178 Tran Phu, Danang",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://brothersmenssalon.vn/danang",
+    "bookingUrl": "https://brothersmenssalon.vn/book-now",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Express cut",
+        "amount": 390000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Our signature cut",
+        "amount": 590000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Traditional Hot Towel Wet Shave",
+        "amount": 390000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://brothersmenssalon.vn/danang",
+    "sourceUrls": [
+      "https://brothersmenssalon.vn/danang"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "30shine-345-nguyen-van-linh-thanh-khe",
+    "name": "30Shine - 345 Nguyễn Văn Linh",
+    "area": "thanh-khe",
+    "address": "345 Nguyễn Văn Linh, Phường Thanh Khê, TP Đà Nẵng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://30shine.com/",
+    "bookingUrl": "https://30shine.com/booking?salonId=87&step=0&entry=salon_list_item",
+    "bookingPlatform": "own",
+    "phone": "1900272703",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Gói khởi đầu (Cắt xả tạo kiểu)",
+        "amount": 94000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 1",
+        "amount": 125000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn định hình / Thay đổi màu tóc",
+        "amount": 199000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://30shine.com/dich-vu-cat-toc",
+    "sourceUrls": [
+      "https://30shine.com/system-salon?province=60",
+      "https://30shine.com/dich-vu-cat-toc"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "viking-barbershop-hai-phong-thanh-khe",
+    "name": "Viking Barber Shop - 263 Hải Phòng",
+    "area": "thanh-khe",
+    "address": "263 Hải Phòng - Thanh Khê - Đà Nẵng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://vikingbarber.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0364855491",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo Barber Truyền Thống",
+        "amount": 120000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn Side Part",
+        "amount": 250000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Nhuộm Màu Cơ Bản",
+        "amount": 250000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://vikingbarber.vn/",
+    "sourceUrls": [
+      "https://vikingbarber.vn/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "vien-toc-luxury-man-thanh-khe",
+    "name": "Viện Tóc Luxury Man",
+    "area": "thanh-khe",
+    "address": "644 Điện Biên Phủ, phường Thanh Khê Tây, quận Thanh Khê, TP. Đà Nẵng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://luxuryman.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966679999",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt tóc",
+        "amount": 70000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt xả",
+        "amount": 80000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt xả, cạo mặt",
+        "amount": 90000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://luxuryman.vn/",
+    "sourceUrls": [
+      "https://luxuryman.vn/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 16.067846,
+    "lng": 108.199086,
+    "embed": false
+  },
+  {
+    "id": "vuong-barber-shop-tran-cao-van-thanh-khe",
+    "name": "Vương Barber Shop - 647 Trần Cao Vân",
+    "area": "thanh-khe",
+    "address": "647 Trần Cao Vân- Thanh Khê",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "http://vuongbarbershop.com/",
+    "bookingUrl": "https://booking.easysalon.vn/vuong-barbershop",
+    "bookingPlatform": "other",
+    "phone": "0961231957",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt tóc",
+        "amount": 60000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo Đế Vương 50 phút",
+        "amount": 120000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://vuongbarbershop.com/",
+    "sourceUrls": [
+      "http://vuongbarbershop.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "nau-barber-shop-tran-cao-van-thanh-khe",
+    "name": "Nâu Barber Shop - 694 Trần Cao Vân",
+    "area": "thanh-khe",
+    "address": "694 Trần Cao Vân, Quận Thanh Khê, Đà Nẵng City",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://naubarbershop.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935610030",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://naubarbershop.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "nau-barber-shop-duong-dinh-nghe-son-tra",
+    "name": "Nâu Barber Shop Da Nang - 140 Dương Đình Nghệ",
+    "area": "son-tra",
+    "address": "140 Duong Dinh Nghe, Da Nang",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://naubarber.com/",
+    "bookingUrl": "https://wa.me/+84968523969",
+    "bookingPlatform": "other",
+    "phone": "0935610030",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Haircut + Shampoo + Styling",
+        "amount": 150000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Hot Towel Shave",
+        "amount": 100000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Side Perm (Undercut / Ivy League)",
+        "amount": 250000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://naubarber.com/",
+    "sourceUrls": [
+      "https://naubarber.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "the-black-barbershop-an-hai-son-tra",
+    "name": "The Black Barbershop Da Nang - Branch 2 An Hải",
+    "area": "son-tra",
+    "address": "84 Chính Hữu, An Hải, Sơn Trà, Đà Nẵng, Vietnam",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://theblackbarbershop.site/",
+    "bookingUrl": "https://theblackbarbershop.site/contact",
+    "bookingPlatform": "own",
+    "phone": "0369692729",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Haircut (Haircut + Shampoo + Styling)",
+        "amount": 150000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shaving",
+        "amount": 80000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo (Haircut + Hot Towel Shave + Shampoo + Styling)",
+        "amount": 250000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://theblackbarbershop.site/",
+    "sourceUrls": [
+      "https://theblackbarbershop.site/",
+      "https://theblackbarbershop.site/contact"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "the-black-barbershop-an-thuong-ngu-hanh-son",
+    "name": "The Black Barbershop Da Nang - Branch 1 An Thượng",
+    "area": "ngu-hanh-son",
+    "address": "D29, An Thượng 34, Bắc Mỹ Phú, Ngũ Hành Sơn, Đà Nẵng, Vietnam",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://theblackbarbershop.site/",
+    "bookingUrl": "https://theblackbarbershop.site/contact",
+    "bookingPlatform": "own",
+    "phone": "0369692729",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Haircut (Haircut + Shampoo + Styling)",
+        "amount": 150000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shaving",
+        "amount": 80000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo (Haircut + Hot Towel Shave + Shampoo + Styling)",
+        "amount": 250000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://theblackbarbershop.site/",
+    "sourceUrls": [
+      "https://theblackbarbershop.site/",
+      "https://theblackbarbershop.site/contact"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  }
+]
