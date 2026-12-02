@@ -172,7 +172,13 @@ function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; servic
           ))}
         </ul>
       ) : (
-        <p className="mt-3 text-sm text-ink-500">{t.noPrices}</p>
+        <TrackLink
+          href={l.bookingUrl ? `${profile}#varaus` : profile}
+          event={`profile:${l.id}`}
+          className="mt-3 inline-flex items-center gap-1.5 rounded-xl bg-[#faf3e3] px-3 py-2 text-sm font-semibold text-[#8a6a2a] ring-1 ring-[#e8d3a6] hover:bg-[#f5e9cf]"
+        >
+          💰 {t.noPrices} →
+        </TrackLink>
       )}
       {prices.length > 0 && <p className="mt-2 text-[11px] leading-snug text-ink-400">{t.priceSource(fmtDate(l.checkedAt, lang))}</p>}
       <div className="mt-4 flex flex-wrap gap-2">
@@ -180,9 +186,11 @@ function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; servic
         <TrackLink
           href={l.bookingUrl ? `${profile}#varaus` : profile}
           event={`profile:${l.id}`}
-          className="rounded-full border border-primary-200 bg-white px-4 py-2 text-sm font-semibold text-primary-700 hover:bg-primary-50"
+          className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-primary-700 to-primary-900 px-6 py-3 text-base font-bold text-white shadow-[0_10px_24px_-10px_rgba(76,29,149,0.7)] ring-2 ring-[#e8d3a6]/60 transition hover:from-primary-800 hover:to-primary-900 sm:w-auto"
         >
-          {l.bookingUrl ? t.bookThere : t.details} →
+          <span aria-hidden>📅</span>
+          {l.bookingUrl ? t.bookThere : t.details}
+          <span aria-hidden className="text-[#e8d3a6]">→</span>
         </TrackLink>
         {l.website && l.website !== l.bookingUrl && (
           <TrackLink href={l.website} event={`out:${l.id}`} external className="rounded-full px-3 py-2 text-sm font-medium text-ink-600 hover:text-primary-700">
