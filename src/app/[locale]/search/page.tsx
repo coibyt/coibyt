@@ -9,7 +9,7 @@ import { searchSeo } from "@/lib/search-seo";
 import { categoryName } from "@/lib/category-names";
 import { formatMoney } from "@/lib/money";
 import { ogImage } from "@/lib/og-image";
-import { directoryPins } from "@/lib/listings";
+import { directoryPins, langOf } from "@/lib/listings";
 import { categoriesForTerm } from "@/lib/business-search";
 
 type Params = Promise<{ locale: string }>;
@@ -109,7 +109,7 @@ export default async function SearchPage({ params, searchParams }: { params: Par
   // its category; other free-text searches show VaraaAi salons only.
   const qCats = q ? [...new Set(q.split(/\s+/).flatMap((w) => categoriesForTerm(w)))] : [];
   const pinCategory = category?.slug ?? (qCats.length === 1 ? qCats[0] : null);
-  const directory = !q || pinCategory ? directoryPins({ country, city, category: pinCategory }) : null;
+  const directory = !q || pinCategory ? directoryPins({ country, city, category: pinCategory, lang: langOf(locale) }) : null;
 
   const jsonLd = [
     {

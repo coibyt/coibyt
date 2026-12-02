@@ -105,7 +105,7 @@ export const MARKETS: Record<MarketId, Market> = {
     profileBase: "/tiem",
     city: "ho-chi-minh",
     currency: "VND",
-    areas: ["quan-1", "quan-3", "phu-nhuan", "binh-thanh"],
+    areas: ["quan-1", "quan-3", "phu-nhuan", "binh-thanh", "quan-7", "quan-10", "tan-binh", "go-vap"],
     services: {
       "noi-mi": "ripsienpidennykset",
       "lam-nail": "geelikynnet",
@@ -125,6 +125,10 @@ export const MARKETS: Record<MarketId, Market> = {
       "quan-3": { vi: "Quận 3", en: "District 3", fi: "District 3" },
       "phu-nhuan": { vi: "Phú Nhuận", en: "Phu Nhuan", fi: "Phu Nhuan" },
       "binh-thanh": { vi: "Bình Thạnh", en: "Binh Thanh", fi: "Binh Thanh" },
+      "quan-7": { vi: "Quận 7", en: "District 7", fi: "District 7" },
+      "quan-10": { vi: "Quận 10", en: "District 10", fi: "District 10" },
+      "tan-binh": { vi: "Tân Bình", en: "Tan Binh", fi: "Tan Binh" },
+      "go-vap": { vi: "Gò Vấp", en: "Go Vap", fi: "Go Vap" },
     },
     cityTail: { vi: "TP.HCM", en: "Ho Chi Minh City", fi: "Ho Chi Minh City" },
     // Vietnamese names as people search them ("salon tóc quận 1", "spa chăm sóc da mặt quận 1").
@@ -289,6 +293,7 @@ export const LISTING_STRINGS = {
     claimCta: "Ota sivu haltuun",
     otherPlaces: "Muut alueet",
     otherServices: "Muut palvelut",
+    otherCities: "Muut kaupungit",
     ownerTitle: "Salongin omistaja?",
     ownerBody: "VaraaAi on ilmainen ajanvaraus salongeille: oma varaussivu, muistutukset ja kanta-asiakaskortti. Ei provisiota asiakkaista, jotka löytävät sinut täältä.",
     ownerCta: "Aloita ilmaiseksi",
@@ -320,6 +325,7 @@ export const LISTING_STRINGS = {
     claimCta: "Claim this page",
     otherPlaces: "Other areas",
     otherServices: "Other services",
+    otherCities: "Other cities",
     ownerTitle: "Own a salon?",
     ownerBody: "VaraaAi is free booking software for salons: your own booking page, reminders and a loyalty card. No commission on customers who find you here.",
     ownerCta: "Start free",
@@ -351,6 +357,7 @@ export const LISTING_STRINGS = {
     claimCta: "Nhận trang này",
     otherPlaces: "Khu vực khác",
     otherServices: "Dịch vụ khác",
+    otherCities: "Thành phố khác",
     ownerTitle: "Bạn là chủ tiệm?",
     ownerBody: "VaraaAi là phần mềm đặt lịch miễn phí cho salon: trang đặt lịch riêng, nhắc lịch và thẻ tích điểm. Không thu hoa hồng khách tìm thấy bạn ở đây.",
     ownerCta: "Bắt đầu miễn phí",
@@ -505,7 +512,8 @@ const CITY_MATCH: Record<MarketId, RegExp> = {
 /** Directory salons to show on the /search map for a visitor in `country`:
  * same city (when one is searched) and same category (when one is picked).
  * Null when there is no directory for that country, city or category. */
-export function directoryPins(opts: { country: string | null; city: string | null; category: string | null }) {
+export function directoryPins(opts: { country: string | null; city: string | null; category: string | null; lang?: Lang }) {
+  const lang = opts.lang ?? "vi";
   const m = opts.country === "FI" ? MARKETS.fi : opts.country === "VN" ? MARKETS.vn : null;
   if (!m) return null;
   if (opts.city && !CITY_MATCH[m.id].test(opts.city)) return null;
@@ -525,6 +533,7 @@ export function directoryPins(opts: { country: string | null; city: string | nul
       lng: l.lng,
       bookingUrl: null,
       infoHref: profilePath(m, l.id),
+      banner: bannerFor(m, l, lang, service),
     }));
   return { pins, directoryHref: pagePath(m, service ?? Object.keys(m.services)[0], m.city) };
 }
@@ -598,3 +607,28 @@ export const PROFILE_STRINGS = {
     openMaps: "Mở Google Maps",
   },
 } as const;
+
+/** The same kind of service in every other market's city ("Other cities"). */
+export function otherCityLinks(m: Market, service: string, lang: Lang) {
+  const kind = kindOf(m, service);
+  return Object.values(MARKETS)
+    .filter((o) => o.id !== m.id)
+    .map((o) => {
+      const s = Object.keys(o.services).find((x) => o.services[x] === kind) ?? Object.keys(o.services)[0];
+      return { href: pagePath(o, s, o.city), label: pageHeading(o, s, o.city, lang) };
+    });
+}
+
+export const FROM_LABEL: Record<Lang, string> = { fi: "alk.", en: "from", vi: "từ" };
+
+/** What the drawn salon banner shows: area, service names and the lowest
+ * price (of `service` when given, else of all its prices). */
+export function bannerFor(m: Market, l: Listing, lang: Lang, service?: string | null) {
+  const amounts = l.prices.filter((p) => !service || p.service === service).map((p) => p.amount);
+  return {
+    area: `${placeName(m, l.area, lang)}, ${m.cityTail[lang]}`,
+    services: l.services.map((s) => serviceName(m, s, lang)),
+    fromPrice: amounts.length ? fmtMoney(Math.min(...amounts), m.currency, lang) : null,
+    fromLabel: FROM_LABEL[lang],
+  };
+}

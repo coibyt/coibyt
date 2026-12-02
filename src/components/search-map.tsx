@@ -8,6 +8,7 @@ import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { formatMoney } from "@/lib/money";
 import { Star } from "lucide-react";
+import { SalonBanner } from "@/components/listings/salon-banner";
 
 export interface MapBusiness {
   id: string;
@@ -33,6 +34,8 @@ export interface MapPin {
   bookingUrl: string | null;
   /** Its page in the VaraaAi salon directory (site-relative). */
   infoHref: string | null;
+  /** Drawn banner for the popup. */
+  banner?: { area: string; services: string[]; fromPrice: string | null; fromLabel: string };
 }
 
 const PIN_TEXT = {
@@ -153,8 +156,12 @@ export function SearchMap({
         {pins.map((p) => (
           <Marker key={`pin-${p.id}`} position={[p.lat, p.lng]} icon={pinIcon()} eventHandlers={{ click: () => trackPin(`map:${p.id}`) }}>
             <Popup>
-              <div className="flex w-52 flex-col gap-1.5">
-                <span className="text-sm font-semibold text-ink-900">{p.name}</span>
+              <div className="flex w-60 flex-col gap-1.5">
+                {p.banner ? (
+                  <SalonBanner name={p.name} area={p.banner.area} services={p.banner.services} fromPrice={p.banner.fromPrice} fromLabel={p.banner.fromLabel} compact />
+                ) : (
+                  <span className="text-sm font-semibold text-ink-900">{p.name}</span>
+                )}
                 <span className="text-xs text-ink-500">{p.address}</span>
                 {p.infoHref && (
                   <Link href={p.infoHref} className="text-xs font-semibold text-primary-700 hover:underline">

@@ -8,6 +8,7 @@ import { alternatesFor, faqJsonLd, jsonLd, localizedUrl, metaDescription, SEO_LO
 import { ogImage } from "@/lib/og-image";
 import { TrackLink } from "@/components/listings/track-link";
 import { SalonMap } from "@/components/listings/salon-map";
+import { SalonBanner } from "@/components/listings/salon-banner";
 import { DirectoryMap } from "@/components/listings/directory-map";
 import { relatedGuides } from "@/lib/listings/guides";
 import {
@@ -24,6 +25,8 @@ import {
   langOf,
   listingFaq,
   listingsFor,
+  bannerFor,
+  otherCityLinks,
   pageHeading,
   pagePath,
   placeName,
@@ -142,13 +145,14 @@ function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; servic
   const platform = l.bookingPlatform ? PLATFORM_NAME[l.bookingPlatform] : null;
   return (
     <li className="rounded-2xl border border-ink-100 bg-white p-5 shadow-sm">
-      <div className="flex flex-wrap items-start justify-between gap-2">
-        <div>
-          <h3 className="text-lg font-bold text-ink-900">
-            <Link href={profilePath(m, l.id)} className="hover:text-primary-700">{l.name}</Link>
-          </h3>
-          <p className="mt-0.5 text-sm text-ink-500">{l.address}</p>
-        </div>
+      <Link href={profilePath(m, l.id)} className="block transition-opacity hover:opacity-95">
+        {(() => {
+          const b = bannerFor(m, l, lang, service);
+          return <SalonBanner name={l.name} area={b.area} services={b.services} fromPrice={b.fromPrice} fromLabel={b.fromLabel} heading />;
+        })()}
+      </Link>
+      <div className="mt-3 flex flex-wrap items-start justify-between gap-2">
+        <p className="text-sm text-ink-500">{l.address}</p>
         {platform && <span className="rounded-full bg-mist-100 px-2.5 py-0.5 text-xs font-medium text-ink-600">{t.bookVia(platform)}</span>}
       </div>
       {prices.length > 0 ? (
@@ -210,7 +214,9 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
   const faq = listingFaq(m, service, place, lang, range);
   const isCity = place === m.city;
   const pName = placeName(m, place, lang);
-  const otherPlaces = isCity ? m.areas : [m.city, ...m.areas.filter((a) => a !== place)];
+  // Only areas that have salons for this service (a new area may still be empty).
+  const filled = m.areas.filter((a) => listingsFor(m, service, a).length + varaaaiSlugsFor(m, a).length > 0);
+  const otherPlaces = isCity ? filled : [m.city, ...filled.filter((a) => a !== place)];
   const groups = isCity ? m.areas.map((a) => ({ area: a, items: others.filter((o) => o.area === a) })) : [{ area: place, items: others }];
   const path = (s: string, pl: string) => pagePath(m, s, pl);
   const guides = relatedGuides(kindOf(m, service), p.locale);
@@ -301,7 +307,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
             }))}
           pins={others
             .filter((l): l is Listing & { lat: number; lng: number } => typeof l.lat === "number" && typeof l.lng === "number")
-            .map((l) => ({ id: l.id, name: l.name, address: l.address, lat: l.lat, lng: l.lng, bookingUrl: null, infoHref: profilePath(m, l.id) }))}
+            .map((l) => ({ id: l.id, name: l.name, address: l.address, lat: l.lat, lng: l.lng, bookingUrl: null, infoHref: profilePath(m, l.id), banner: bannerFor(m, l, lang, service) }))}
         />
         {own.length > 0 && (
           <section>
@@ -410,7 +416,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
           </div>
         </section>
 
-        <nav className="grid gap-6 sm:grid-cols-2">
+        <nav className="grid gap-6 sm:grid-cols-3">
           <div>
             <h2 className="text-sm font-bold uppercase tracking-wide text-ink-400">{t.otherPlaces}</h2>
             <ul className="mt-2 space-y-1">
@@ -435,6 +441,18 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
                     </Link>
                   </li>
                 ))}
+            </ul>
+          </div>
+          <div>
+            <h2 className="text-sm font-bold uppercase tracking-wide text-ink-400">{t.otherCities}</h2>
+            <ul className="mt-2 space-y-1">
+              {otherCityLinks(m, service, lang).map((c) => (
+                <li key={c.href}>
+                  <Link href={c.href} className="text-sm font-medium text-primary-700 hover:underline">
+                    {c.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
         </nav>
