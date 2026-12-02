@@ -3452,5 +3452,2443 @@
     "lat": null,
     "lng": null,
     "embed": true
+  },
+  {
+    "id": "thuy-anh-mi-kim-nguu-hai-ba-trung",
+    "name": "Thùy Anh Mi",
+    "area": "hai-ba-trung",
+    "address": "262 Kim Ngưu - Hai Bà Trưng - Hà Nội",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://thuyanhmi.com",
+    "bookingUrl": "https://m.me/thuyanhmi",
+    "bookingPlatform": "facebook",
+    "phone": "0822418686",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thuyanhmi.com/lien-he",
+      "https://thuyanhmi.com/dich-vu"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 20.997878,
+    "lng": 105.862347,
+    "embed": false
+  },
+  {
+    "id": "thuy-anh-mi-nguyen-dinh-chieu-hai-ba-trung",
+    "name": "Thùy Anh Mi",
+    "area": "hai-ba-trung",
+    "address": "89 Nguyễn Đình Chiểu - Hai Bà Trưng Hà Nội",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://thuyanhmi.com",
+    "bookingUrl": "https://m.me/thuyanhmi",
+    "bookingPlatform": "facebook",
+    "phone": "0333333893",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thuyanhmi.com/lien-he"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "nguyen-mi-noi-mi-nail-hai-ba-trung",
+    "name": "Nguyên Mi Nối Mi & Nail",
+    "area": "hai-ba-trung",
+    "address": "Số 69 Nguyễn Cao, Lò Đúc, HN",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.instagram.com/nguyenminoimi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934455217",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/nguyenminoimi/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "chill-beauty-hai-ba-trung",
+    "name": "Chill Beauty",
+    "area": "hai-ba-trung",
+    "address": "48 Nguyễn Đình Chiểu, Hai Bà Trưng, Hà Nội",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.tiktok.com/@chillbeauty.room",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0763336616",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tiktok.com/@chillbeauty.room"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "halei-377-thuy-khue-tay-ho",
+    "name": "Halei Nails ♡ Eyelash ♡ Spa",
+    "area": "tay-ho",
+    "address": "377 Thuy Khue - Tay Ho - HN",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.instagram.com/halei.377thuykhue/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0888101238",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/halei.377thuykhue/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 21.046954,
+    "lng": 105.811672,
+    "embed": false
+  },
+  {
+    "id": "happil-nailroom-tay-ho",
+    "name": "Happil NailRoom",
+    "area": "tay-ho",
+    "address": "56B/175 Lạc Long Quân, Tây Hồ, HN",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.instagram.com/nail.happil__/",
+    "bookingUrl": null,
+    "bookingPlatform": "zalo",
+    "phone": "0367266928",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/nail.happil__/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "thuy-anh-mi-nguyen-trai-thanh-xuan",
+    "name": "Thùy Anh Mi",
+    "area": "thanh-xuan",
+    "address": "288 Nguyễn Trãi - Thanh Xuân - Hà Nội",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://thuyanhmi.com",
+    "bookingUrl": "https://m.me/thuyanhmi",
+    "bookingPlatform": "facebook",
+    "phone": "0368773688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thuyanhmi.com/lien-he"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "dao-huong-quynh-noi-mi-hoang-mai",
+    "name": "Đào Hương Quỳnh Nối Mi",
+    "area": "hoang-mai",
+    "address": "11A Sunrise B, The Manor Central Park, Nguyễn Xiển, Hoàng Mai, HN",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.instagram.com/lashes.by.daohuongquynh/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0779693333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/lashes.by.daohuongquynh/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "tropicana-nail-lab-tay-ho",
+    "name": "Tropicana Nail Lab",
+    "area": "tay-ho",
+    "address": "37D Ngõ 31 Xuân Diệu, Hanoi, Vietnam",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/tropicananaillab/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 88 995 21 93",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/tropicananaillab/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "nail-kitchen-tu-hoa-tay-ho",
+    "name": "Nailkitchen 1 (Westlake)",
+    "area": "tay-ho",
+    "address": "62 Tu Hoa, Tây Hồ, Hanoi",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "http://www.nailkitchen.vn/",
+    "bookingUrl": "https://www.picktime.com/nailkitchen",
+    "bookingPlatform": "other",
+    "phone": "0979 368 166",
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Sơn gel tay + cứng móng",
+        "amount": 310000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Sơn gel chân (không tẩy da chết)",
+        "amount": 295000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Manicure BIAB (không màu)",
+        "amount": 430000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.nailkitchen.vn/services-34257",
+    "sourceUrls": [
+      "http://www.nailkitchen.vn/",
+      "http://www.nailkitchen.vn/contact-34251",
+      "http://www.nailkitchen.vn/services-34257"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "nail-kitchen-trinh-cong-son-tay-ho",
+    "name": "Nailkitchen 2 (Westlake)",
+    "area": "tay-ho",
+    "address": "57 Trinh Cong Son, West Lake, Hanoi",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "http://www.nailkitchen.vn/",
+    "bookingUrl": "https://www.picktime.com/nailkitchen",
+    "bookingPlatform": "other",
+    "phone": "0979 368 166",
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Sơn gel tay + cứng móng",
+        "amount": 310000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Sơn gel chân (không tẩy da chết)",
+        "amount": 295000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Manicure BIAB (không màu)",
+        "amount": 430000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.nailkitchen.vn/services-34257",
+    "sourceUrls": [
+      "http://www.nailkitchen.vn/",
+      "http://www.nailkitchen.vn/contact-34251",
+      "http://www.nailkitchen.vn/services-34257"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "euro-nail-tay-ho",
+    "name": "EURO NAIL",
+    "area": "tay-ho",
+    "address": "51 Xuân Diệu, phường quảng an, quận Tây Hồ, Hanoi, Vietnam",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/euronail51xuandieu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0988596334",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/euronail51xuandieu/",
+      "https://sites.google.com/view/euronailspa/trang-chủ"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "nail-by-jin-tay-ho",
+    "name": "Nail By Jin",
+    "area": "tay-ho",
+    "address": "40 Phố Yên Phụ. Tây Hồ.Hà Nội",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/nailbyJinn",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0364441246",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/nailbyJinn"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 21.079173,
+    "lng": 105.815656,
+    "embed": false
+  },
+  {
+    "id": "na-nails-lab-tay-ho",
+    "name": "Na.nails lab",
+    "area": "tay-ho",
+    "address": "81 Âu Cơ, Tây Hồ, Hà Nội",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/blissnaildep/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0902110318",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/blissnaildep/",
+      "https://www.instagram.com/na.nails_lab/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "pomelo-beauty-tay-ho",
+    "name": "Pomelo Beauty (Nail • Eyelash)",
+    "area": "tay-ho",
+    "address": "Tầng 5, 35 Thuỵ Khuê, HN",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/pomelo.beauty.hanoi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978453286",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/pomelo.beauty.hanoi/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "lilac-nail-boutique-hai-ba-trung",
+    "name": "Lilac Nail Boutique",
+    "area": "hai-ba-trung",
+    "address": "23 Hàng Chuối, Hanoi, Vietnam",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/lilacnailboutique/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 98 557 99 00",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/lilacnailboutique/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "12-nail-studio-hai-ba-trung",
+    "name": "12 Nail Studio",
+    "area": "hai-ba-trung",
+    "address": "48 Đoàn Trần Nghiệp, Hà Nội, Việt Nam, Quận Hai Bà Trưng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/12nailstudio",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "038 8641212",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/12nailstudio"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "b-b-nail-hai-ba-trung",
+    "name": "B&B nail",
+    "area": "hai-ba-trung",
+    "address": "68 ngõ quỳnh ngõ cạnh 153 Bạch mai -Hai bà trưng -hà nội",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/people/BB-nail/100063464713534/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978933856",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/people/BB-nail/100063464713534/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "dear-peonia-hai-ba-trung",
+    "name": "Dear Peonia Nail & Academy",
+    "area": "hai-ba-trung",
+    "address": "Số 8 Tuệ Tĩnh, Hanoi, Vietnam",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/dearpeonia/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 98 414 24 93",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/dearpeonia/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "cam-nail-hai-ba-trung",
+    "name": "C.A.M Nail",
+    "area": "hai-ba-trung",
+    "address": "534 Minh Khai",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/c.a.m_nail/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0388018101",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/c.a.m_nail/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 20.995285,
+    "lng": 105.854244,
+    "embed": false
+  },
+  {
+    "id": "tiem-nail-cua-mii-hai-ba-trung",
+    "name": "Tiệm Nail Của Mii",
+    "area": "hai-ba-trung",
+    "address": "88 Phố Vân Hồ III - P. Lê Đại Hành - Q. HBT - HN",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/dearduonghamy/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "033.468.8866",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/dearduonghamy/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "miro-nail-thanh-xuan",
+    "name": "Miro Nail Hà Nội",
+    "area": "thanh-xuan",
+    "address": "170 Nguyễn Trãi, Thượng Đình, Thanh Xuân HN",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/mironailsalon/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943056486",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/mironailsalon/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "hinb-beauty-thanh-xuan",
+    "name": "HinB Beauty",
+    "area": "thanh-xuan",
+    "address": "Số 8 ngõ 80 Nguỵ Như Kon Tum, Thanh Xuân, HN",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/hinb_beauty/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/hinb_beauty/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "tiem-nha-mi-thanh-xuan",
+    "name": "Tiệm Nhà Mi",
+    "area": "thanh-xuan",
+    "address": "Số 5B ngõ 114 Vũ Trọng Phụng,Thanh Xuân",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/mina.99_nails/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 428 671",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/mina.99_nails/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "nail-room-thanh-xuan",
+    "name": "Nail Room",
+    "area": "thanh-xuan",
+    "address": "26M7B khu đô thị Trung Hoà Nhân Chính (Rẽ Ngõ 7 Hoàng Minh Giám)",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "036 8389 839",
+    "prices": [],
+    "priceSourceUrl": "https://nailroom.vn/dich-vu/",
+    "sourceUrls": [
+      "https://nailroom.vn/lien-he/",
+      "https://nailroom.vn/dich-vu/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "1998-nail-thanh-xuan",
+    "name": "1998.nail",
+    "area": "thanh-xuan",
+    "address": "số 31, ngõ 85 hạ đình , thanh xuân , hà nội",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/1998.nail/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/1998.nail/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "sen-tai-thu-tay-ho",
+    "name": "Sen Tài Thu Tây Hồ",
+    "area": "tay-ho",
+    "address": "Shophouse 03 & 04, Heritage West Lake, ngõ 677 Lạc Long Quân, P. Tây Hồ, TP. Hà Nội",
+    "services": [
+      "massage"
+    ],
+    "website": "https://sentaithu.com.vn",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0765 677 677",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sentaithu.com.vn"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "daos-care-tay-ho",
+    "name": "Dao's Care",
+    "area": "tay-ho",
+    "address": "8b alley 20 Quang Khanh, Tay Ho, HN",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://www.daoscare.com",
+    "bookingUrl": "https://www.fresha.com/book-now/dao-s-care-wsoneqln/services?pId=53731",
+    "bookingPlatform": "other",
+    "phone": "024.3203.8316",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Foot Massage 60'",
+        "amount": 350000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "The Dao Massage 60'",
+        "amount": 380000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Hot Stone Massage 75'",
+        "amount": 540000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.daoscare.com/menu",
+    "sourceUrls": [
+      "https://www.daoscare.com",
+      "https://www.daoscare.com/menu",
+      "https://www.daoscare.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "huong-sen-healthcare-tay-ho",
+    "name": "Hương Sen Healthcare - Tây Hồ",
+    "area": "tay-ho",
+    "address": "68 An Dương, Tây Hồ, Hà Nội",
+    "services": [
+      "massage"
+    ],
+    "website": "https://huongsenhealthcare.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "1800 646 818",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://huongsenhealthcare.com"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 21.068811,
+    "lng": 105.80999,
+    "embed": false
+  },
+  {
+    "id": "spa9-l7-west-lake-tay-ho",
+    "name": "Spa9 - L7 West Lake Hanoi by Lotte Hotels",
+    "area": "tay-ho",
+    "address": "3F, L7 West Lake Hanoi, Alley 683, Lac Long Quan Street, Tay Ho Ward, Hanoi",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://www.lottehotel.com/westlakehanoi-l7/en/facilities/spa9.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84-24-3333-9000",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Holistic massage 60'",
+        "amount": 800000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Foot relaxing 60'",
+        "amount": 800000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Hot stone massage 90'",
+        "amount": 1200000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Biologic Defense for all skin types",
+        "amount": 1000000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Moisture Boost & Hydrating Treatment (80 phút)",
+        "amount": 1000000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Acti-Biotic for acne-prone skin (80 phút)",
+        "amount": 1000000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lottehotel.com/cms/asset/2025/01/31/3165/Spa9_%20Menu_Eng.pdf",
+    "sourceUrls": [
+      "https://www.lottehotel.com/westlakehanoi-l7/en/facilities/spa9.html",
+      "https://www.lottehotel.com/cms/asset/2025/01/31/3165/Spa9_%20Menu_Eng.pdf"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "bloom-spa-mai-hac-de-hai-ba-trung",
+    "name": "Bloom Spa Mai Hắc Đế",
+    "area": "hai-ba-trung",
+    "address": "79 Mai Hắc Đế, Phường Hai Bà Trưng, Hà Nội",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://www.bloomspa.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0855 505 588",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bloomspa.vn/lien-he/",
+      "https://www.bloomspa.vn/dich-vu/",
+      "https://www.bloomspa.vn/",
+      "https://www.bloomspa.vn/cham-soc-da-mat-co-ban/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "amadora-wellness-spa-hai-ba-trung",
+    "name": "Amadora Wellness & Spa",
+    "area": "hai-ba-trung",
+    "address": "102 - 104 Mai Hắc Đế, P. Bùi Thị Xuân, Q. Hai Bà Trưng, Hà Nội",
+    "services": [
+      "massage"
+    ],
+    "website": "https://amadoraspa.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0437951251",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://amadoraspa.vn/",
+      "https://amadoraspa.vn/?page_id=291"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "amare-times-city-hai-ba-trung",
+    "name": "AMARE Times City",
+    "area": "hai-ba-trung",
+    "address": "TL13, Hầm B1, Trung tâm thương mại Times City, Phường Vĩnh Tuy, Hà Nội",
+    "services": [
+      "massage"
+    ],
+    "website": "https://amare.com.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0866 555 801",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Spa trị liệu (massage toàn thân đá nóng / kiểu Thái / chân, 50–100 phút)",
+        "amount": 451000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://amare.com.vn/en/spa-therapy/",
+    "sourceUrls": [
+      "https://amare.com.vn/tin-tuc/lieu-trinh-spa-amare-times-city/",
+      "https://amare.com.vn/en/spa-therapy/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "van-xuan-foot-massage-hai-ba-trung",
+    "name": "Vạn Xuân Foot Massage",
+    "area": "hai-ba-trung",
+    "address": "125 Triệu Việt Vương, Hai Bà Trưng, Hà Nội",
+    "services": [
+      "massage"
+    ],
+    "website": "https://vanxuanfootmassage.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0246 278 0767",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://vanxuanfootmassage.com",
+      "https://vanxuanfootmassage.com/dich-vu-6"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "huong-sen-healthcare-thanh-xuan",
+    "name": "Hương Sen Healthcare - Lê Văn Thiêm",
+    "area": "thanh-xuan",
+    "address": "5 Lê Văn Thiêm, Thanh Xuân, Hà Nội",
+    "services": [
+      "massage"
+    ],
+    "website": "https://huongsenhealthcare.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "1800 646 818",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Trị liệu 95 phút (ngâm bồn, xông hơi 30' + massage bấm huyệt 65')",
+        "amount": 450000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Trị liệu 105 phút (ngâm bồn, xông hơi 30' + massage bấm huyệt 75')",
+        "amount": 500000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Trị liệu 120 phút (ngâm bồn, xông hơi 30' + massage bấm huyệt 90', phòng riêng)",
+        "amount": 650000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://huongsenhealthcare.com/pages/bang-gia-huong-sen-healthcare-le-van-thiem",
+    "sourceUrls": [
+      "https://huongsenhealthcare.com",
+      "https://huongsenhealthcare.com/pages/bang-gia-huong-sen-healthcare-le-van-thiem"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "nha-spa-vinaconex-2-hoang-mai",
+    "name": "Nhà Spa - Vinaconex 2",
+    "area": "hoang-mai",
+    "address": "Kiot 10 tòa C vinaconex 2 khu đô thị Kim Văn Kim Lũ, Hà Nội",
+    "services": [
+      "massage"
+    ],
+    "website": "https://nhaspa.com.vn",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0359.000.468",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nhaspa.com.vn/top-5-spa-duong-sinh-tai-hoang-mai/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "vien-tri-lieu-andeva-hoang-mai",
+    "name": "Viện Trị Liệu Andeva",
+    "area": "hoang-mai",
+    "address": "435 Tam Trinh, Hoàng Mai Hanoi, Vietnam",
+    "services": [
+      "massage"
+    ],
+    "website": "https://andeva.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "091 318 10 16",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://andeva.vn/",
+      "https://andeva.vn/lieu-phap/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "shi-beauty-spa-hai-ba-trung",
+    "name": "Shi Beauty & Spa",
+    "area": "hai-ba-trung",
+    "address": "53B Lê Văn Hưu - Hai Bà Trưng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://shispa.vn/",
+    "bookingUrl": "https://shispa.vn/dat-lich",
+    "bookingPlatform": "own",
+    "phone": "0917.283.993",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://shispa.vn/",
+      "https://shispa.vn/dich-vu-cham-soc-da"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "sam-skinic-hai-ba-trung",
+    "name": "SAM SKINIC",
+    "area": "hai-ba-trung",
+    "address": "Số 78A phố Lạc Trung, phường Vĩnh Tuy, quận Hai Bà Trưng, thành phố Hà Nội, Việt Nam",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://chamsocdamat.com.vn/",
+    "bookingUrl": "https://chamsocdamat.com.vn/dat-lich/",
+    "bookingPlatform": "own",
+    "phone": "070.283.5555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://chamsocdamat.com.vn/",
+      "https://chamsocdamat.com.vn/spa-trong-phuong-bach-mai-dia-chi-cham-soc-da-uy-tin-va-chuyen-nghiep/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "skinlab-thuy-khue-tay-ho",
+    "name": "Dr.Spiller Skinlab",
+    "area": "tay-ho",
+    "address": "Tầng 2 – 69B – Thụy Khuê – Tây Hồ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://skinlab.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904644488",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://skinlab.vn/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "body-and-soul-spa-tay-ho",
+    "name": "Body & Soul Spa",
+    "area": "tay-ho",
+    "address": "53 To Ngoc Van, Tay Ho, Hanoi, Vietnam",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://bodyandsoul.com.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "(+84) 904 241 314",
+    "prices": [
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Facial Express (30 phút)",
+        "amount": 848000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Aroma Facial Care (45 phút)",
+        "amount": 1102000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Diamond Microdermabrasion Facial (60 phút)",
+        "amount": 2538000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bodyandsoul.com.vn/service-product-category/rejuvenating-facial/",
+    "sourceUrls": [
+      "https://bodyandsoul.com.vn/",
+      "https://bodyandsoul.com.vn/service-product-category/rejuvenating-facial/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "natalie-beauty-center-thanh-xuan",
+    "name": "Natalie Beauty Center",
+    "area": "thanh-xuan",
+    "address": "40 Hạ Đình, Thanh Xuân, Hà Nội",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://natalie.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0964593411",
+    "prices": [
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc - điều trị da",
+        "amount": 325000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://natalie.vn/",
+    "sourceUrls": [
+      "https://natalie.vn/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 20.991854,
+    "lng": 105.809477,
+    "embed": false
+  },
+  {
+    "id": "skinlab-royal-city-thanh-xuan",
+    "name": "Dr.Spiller Skinlab",
+    "area": "thanh-xuan",
+    "address": "Tầng 2 – R4 – Royal City",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://skinlab.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904644488",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://skinlab.vn/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "beauty5-le-trong-tan-thanh-xuan",
+    "name": "Beauty5 Lê Trọng Tấn",
+    "area": "thanh-xuan",
+    "address": "208E Lê Trọng Tấn, Thanh Xuân, Hà Nội",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://beauty5.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0923558388",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beauty5.vn/",
+      "https://beauty5.vn/branches"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "viva-spa-hoang-mai",
+    "name": "Viva Spa",
+    "area": "hoang-mai",
+    "address": "B21, Lô 12, Khu đô thị Định Công, Hà Nội",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://vivaspa.vn/",
+    "bookingUrl": "https://vivaspa.vn/dat-lich-online/",
+    "bookingPlatform": "own",
+    "phone": "0904 967 646",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://vivaspa.vn/",
+      "https://vivaspa.vn/dich-vu/g178/cham-soc-lam-dep-da.html"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "duong-tam-an-spa-hoang-mai",
+    "name": "Dưỡng Tâm An Spa",
+    "area": "hoang-mai",
+    "address": "A1 Lô TT2, Khu Đô Thị Bắc Linh Đàm, Phường Định Công, Hà Nội",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://duongtamanspa.com/",
+    "bookingUrl": "https://zalo.me/0768615982",
+    "bookingPlatform": "zalo",
+    "phone": "0768 615 982",
+    "prices": [
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da cơ bản",
+        "amount": 150000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da chuyên sâu",
+        "amount": 250000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://duongtamanspa.com/cham-soc-da-chi-tu-150k",
+    "sourceUrls": [
+      "https://duongtamanspa.com/cham-soc-da-chi-tu-150k"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "beauty5-kim-giang-hoang-mai",
+    "name": "Beauty5 Kim Giang",
+    "area": "hoang-mai",
+    "address": "310 Kim Giang, Hoàng Mai, Hà Nội",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://beauty5.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "092 355 8388",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beauty5.vn/",
+      "https://beauty5.vn/branches"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "oyster-hair-hai-ba-trung",
+    "name": "Oyster Hair 252.D Minh Khai - Hai Bà Trưng",
+    "area": "hai-ba-trung",
+    "address": "252.D Minh Khai, Hai Bà Trưng, Hà Nội",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/oysterhair252minhkhai/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934688685",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/oysterhair252minhkhai/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "bo-hoang-hair-salon-hai-ba-trung",
+    "name": "Bộ Hoàng Hair Salon - 124 Phố Minh Khai",
+    "area": "hai-ba-trung",
+    "address": "124 Phố Minh Khai - Hà Nội",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/tiemtocuytin/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0365611234",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/tiemtocuytin/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "salon-ha-lan-hai-ba-trung",
+    "name": "Salon Hà Lan",
+    "area": "hai-ba-trung",
+    "address": "176 Bạch Mai - Hai Bà Trưng - Hà Nội",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/halanhairsalon/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0913555482",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/halanhairsalon/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "swans-hair-salon-hai-ba-trung",
+    "name": "Swans Hair Salon",
+    "area": "hai-ba-trung",
+    "address": "139 Bùi Thị Xuân - Q.Hai Bà Trưng - Hà Nội",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://swanshairsalon.vn/",
+    "bookingUrl": "https://zalo.me/0868622212",
+    "bookingPlatform": "zalo",
+    "phone": "0868622212",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://swanshairsalon.vn/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "venus-hair-salon-hai-ba-trung",
+    "name": "VENUS Hair Salon",
+    "area": "hai-ba-trung",
+    "address": "410 Minh Khai - Hai Ba Trưng - Hà Nội",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.instagram.com/venus_hair_salon_hn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0915558555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/venus_hair_salon_hn/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "hana-hair-salon-hai-ba-trung",
+    "name": "Hana Hair Salon",
+    "area": "hai-ba-trung",
+    "address": "Số 05 Ngõ 84 Trần Đại Nghĩa",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://hanahairsalon.vn/",
+    "bookingUrl": "https://www.messenger.com/t/109766098083859",
+    "bookingPlatform": "facebook",
+    "phone": "0866186912",
+    "prices": [
+      {
+        "service": "lam-toc",
+        "label": "Cắt nữ & tạo kiểu",
+        "amount": 200000,
+        "from": false
+      },
+      {
+        "service": "lam-toc",
+        "label": "Combo uốn/duỗi/nhuộm Basic + tư vấn, cắt, gội, hấp nano",
+        "amount": 700000,
+        "from": true
+      },
+      {
+        "service": "lam-toc",
+        "label": "Combo phục hồi Basic + tư vấn, cắt, gội, hấp nano",
+        "amount": 500000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hanahairsalon.vn/",
+    "sourceUrls": [
+      "https://hanahairsalon.vn/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "gnight-hair-salon-hai-ba-trung",
+    "name": "GnighT Hair salon",
+    "area": "hai-ba-trung",
+    "address": "64 Phố Hồng Mai-Hai Bà Trưng Hà Nội",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.instagram.com/gnight.hairsalon/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0388806788",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/gnight.hairsalon/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "x-salon-cut-color-tay-ho",
+    "name": "X Salon Cut & Color",
+    "area": "tay-ho",
+    "address": "32 Quang An, Tay Ho, Hanoi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.instagram.com/xsalonhanoi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904556085",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/xsalonhanoi/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "salon-phong-kevin-tay-ho",
+    "name": "Salon Phong Kevin",
+    "area": "tay-ho",
+    "address": "79 Phú Xá , Tây Hồ , Hà Nội",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.instagram.com/kevinsalon_23/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0395946886",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/kevinsalon_23/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "tiem-toc-j-house-tay-ho",
+    "name": "Tiệm Tóc J-HOUSE.",
+    "area": "tay-ho",
+    "address": "8 ngõ 136 Âu Cơ, Hồng Hà, HN",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.instagram.com/j.househair/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0362784682",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/j.househair/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "la-hair-salon-tay-ho",
+    "name": "LA HAIR SALON",
+    "area": "tay-ho",
+    "address": "93 Thụy Khuê",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.instagram.com/l.ahairsalon93/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966501224",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/l.ahairsalon93/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "venus-hair-salon-thanh-xuan",
+    "name": "VENUS Hair Salon",
+    "area": "thanh-xuan",
+    "address": "344 Nguyễn Trãi - Thanh Xuân - Hà Nội (Cạnh Đại học Xã Hội Nhân Văn)",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.instagram.com/venus_hair_salon_hn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0915558555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/venus_hair_salon_hn/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "hana-hair-salon-thanh-xuan",
+    "name": "Hana Hair Salon",
+    "area": "thanh-xuan",
+    "address": "261 Giáp Nhất - Thanh Xuân",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://hanahairsalon.vn/",
+    "bookingUrl": "https://www.messenger.com/t/109766098083859",
+    "bookingPlatform": "facebook",
+    "phone": "0866186912",
+    "prices": [
+      {
+        "service": "lam-toc",
+        "label": "Cắt nữ & tạo kiểu",
+        "amount": 200000,
+        "from": false
+      },
+      {
+        "service": "lam-toc",
+        "label": "Combo uốn/duỗi/nhuộm Basic + tư vấn, cắt, gội, hấp nano",
+        "amount": 700000,
+        "from": true
+      },
+      {
+        "service": "lam-toc",
+        "label": "Combo phục hồi Basic + tư vấn, cắt, gội, hấp nano",
+        "amount": 500000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hanahairsalon.vn/",
+    "sourceUrls": [
+      "https://hanahairsalon.vn/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "aki-hair-salon-thanh-xuan",
+    "name": "Aki Hair Salon",
+    "area": "thanh-xuan",
+    "address": "108 Vũ Trọng Phụng, Thanh Xuân, HN",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.instagram.com/akihairsalon_vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0833208686",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/akihairsalon_vn/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "oh-hair-studio-thanh-xuan",
+    "name": "Uốn Nhuộm Thiết Kế ( OhHairStudio )",
+    "area": "thanh-xuan",
+    "address": "230 Nguyễn Huy Tưởng-Thanh Xuân-HN",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.instagram.com/oh.hair.studio/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0962112394",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/oh.hair.studio/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "bin-hair-salon-thanh-xuan",
+    "name": "Bin Hair Salon",
+    "area": "thanh-xuan",
+    "address": "88 Thượng Đình,Thanh Xuân,Hà Nội",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.instagram.com/bin.hairsalon/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0782133222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/bin.hairsalon/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "da-hair-studio-thanh-xuan",
+    "name": "DA.Hair Studio",
+    "area": "thanh-xuan",
+    "address": "28 Quan Nhân - Thanh Xuân - Hà Nội",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.instagram.com/duyanh_hairsalon/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0862797955",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/duyanh_hairsalon/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "3am-studio-thanh-xuan",
+    "name": "3AM-Studio",
+    "area": "thanh-xuan",
+    "address": "20 Hạ Đình-Thanh Xuân-Hà Nội",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.instagram.com/3am.studio_hanoi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0365921771",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/3am.studio_hanoi/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "la-hair-salon-thanh-xuan",
+    "name": "LA HAIR SALON",
+    "area": "thanh-xuan",
+    "address": "2 Lê Văn Thiêm",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.instagram.com/l.ahairsalon93/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966501224",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/l.ahairsalon93/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "atuka-hair-salon-hoang-mai",
+    "name": "Atuka Hair Salon Linh Đàm",
+    "area": "hoang-mai",
+    "address": "Kiốt 02 HH2B Linh Đàm, Hoàng Mai, Hà Nội",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://atukasalon.com/",
+    "bookingUrl": "https://atukasalon.com/dat-lich/",
+    "bookingPlatform": "own",
+    "phone": "0868168156",
+    "prices": [
+      {
+        "service": "lam-toc",
+        "label": "Cắt thiết kế nữ (Thợ Chính)",
+        "amount": 150000,
+        "from": false
+      },
+      {
+        "service": "lam-toc",
+        "label": "Uốn / Ép Gói Cao Cấp (tóc ngắn)",
+        "amount": 800000,
+        "from": true
+      },
+      {
+        "service": "lam-toc",
+        "label": "Nhuộm Gói Cao Cấp (tóc ngắn)",
+        "amount": 800000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://atukasalon.com/bang-gia-dich-vu/",
+    "sourceUrls": [
+      "https://atukasalon.com/",
+      "https://atukasalon.com/dich-vu",
+      "https://atukasalon.com/bang-gia-dich-vu/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "venus-hair-salon-hoang-mai",
+    "name": "VENUS Hair Salon",
+    "area": "hoang-mai",
+    "address": "134 Tân Mai - Hoàng Mai - Hà Nội (Đối diện trường cấp 1 Tân Mai)",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.instagram.com/venus_hair_salon_hn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0915558555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/venus_hair_salon_hn/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "quan-thai-hair-stylist-hoang-mai",
+    "name": "Quân Thái Hair Stylist",
+    "area": "hoang-mai",
+    "address": "58 Tân Mai,Hoàng Mai,Hà Nội",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.instagram.com/quan_thai_hair_stylist/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/quan_thai_hair_stylist/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "kt-hair-salon-hoang-mai",
+    "name": "K&T HAIR SALON",
+    "area": "hoang-mai",
+    "address": "738 Trương Định, Hoàng Mai, Hà Nội",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.instagram.com/kt_hairsalon/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0394791612",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/kt_hairsalon/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "30shine-148b-truong-dinh-hai-ba-trung",
+    "name": "30Shine - 148B Trương Định",
+    "area": "hai-ba-trung",
+    "address": "148B Trương Định, Phường Bạch Mai, Hà Nội",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://30shine.com/",
+    "bookingUrl": "https://30shine.com/booking?salonId=210&step=0&entry=salon_list_item",
+    "bookingPlatform": "own",
+    "phone": "1900272703",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt xả tạo kiểu",
+        "amount": 94000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 1 (cắt, gội, chăm da)",
+        "amount": 125000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 2",
+        "amount": 199000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://30shine.com/dich-vu-cat-toc",
+    "sourceUrls": [
+      "https://30shine.com/system-salon",
+      "https://30shine.com/dich-vu-cat-toc"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "30shine-173-thanh-nhan-hai-ba-trung",
+    "name": "30Shine - 173 Thanh Nhàn",
+    "area": "hai-ba-trung",
+    "address": "173 Thanh Nhàn, Phường Bạch Mai, Hà Nội",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://30shine.com/",
+    "bookingUrl": "https://30shine.com/booking?salonId=250&step=0&entry=salon_list_item",
+    "bookingPlatform": "own",
+    "phone": "1900272703",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt xả tạo kiểu",
+        "amount": 94000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 1 (cắt, gội, chăm da)",
+        "amount": 125000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 2",
+        "amount": 199000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://30shine.com/dich-vu-cat-toc",
+    "sourceUrls": [
+      "https://30shine.com/system-salon",
+      "https://30shine.com/dich-vu-cat-toc"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "30shine-times-city-hai-ba-trung",
+    "name": "30Shine - 30Shine TimesCity",
+    "area": "hai-ba-trung",
+    "address": "Lô 3 - Ngõ 622 Minh Khai, Phường Vĩnh Tuy, Hà Nội",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://30shine.com/",
+    "bookingUrl": "https://30shine.com/booking?salonId=309&step=0&entry=salon_list_item",
+    "bookingPlatform": "own",
+    "phone": "1900272703",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt xả tạo kiểu",
+        "amount": 94000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 1 (cắt, gội, chăm da)",
+        "amount": 125000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 2",
+        "amount": 199000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://30shine.com/dich-vu-cat-toc",
+    "sourceUrls": [
+      "https://30shine.com/system-salon",
+      "https://30shine.com/dich-vu-cat-toc"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "30shine-264-lac-long-quan-tay-ho",
+    "name": "30Shine - 264 Lạc Long Quân",
+    "area": "tay-ho",
+    "address": "264 Lạc Long Quân, Phường Tây Hồ, Hà Nội",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://30shine.com/",
+    "bookingUrl": "https://30shine.com/booking?salonId=192&step=0&entry=salon_list_item",
+    "bookingPlatform": "own",
+    "phone": "1900272703",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt xả tạo kiểu",
+        "amount": 94000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 1 (cắt, gội, chăm da)",
+        "amount": 125000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 2",
+        "amount": 199000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://30shine.com/dich-vu-cat-toc",
+    "sourceUrls": [
+      "https://30shine.com/system-salon",
+      "https://30shine.com/dich-vu-cat-toc"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "30shine-382-nguyen-trai-thanh-xuan",
+    "name": "30Shine - 382 Nguyễn Trãi",
+    "area": "thanh-xuan",
+    "address": "382 Nguyễn Trãi, Phường Thanh Xuân, Hà Nội",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://30shine.com/",
+    "bookingUrl": "https://30shine.com/booking?salonId=20&step=0&entry=salon_list_item",
+    "bookingPlatform": "own",
+    "phone": "1900272703",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt xả tạo kiểu",
+        "amount": 94000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 1 (cắt, gội, chăm da)",
+        "amount": 125000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 2",
+        "amount": 199000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://30shine.com/dich-vu-cat-toc",
+    "sourceUrls": [
+      "https://30shine.com/system-salon",
+      "https://30shine.com/dich-vu-cat-toc"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "30shine-royal-city-thanh-xuan",
+    "name": "30Shine - 30Shine Royal City",
+    "area": "thanh-xuan",
+    "address": "Royal City, 72 Nguyễn Trãi, Phường Thanh Xuân, Hà Nội",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://30shine.com/",
+    "bookingUrl": "https://30shine.com/booking?salonId=288&step=0&entry=salon_list_item",
+    "bookingPlatform": "own",
+    "phone": "1900272703",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt xả tạo kiểu",
+        "amount": 94000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 1 (cắt, gội, chăm da)",
+        "amount": 125000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 2",
+        "amount": 199000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://30shine.com/dich-vu-cat-toc",
+    "sourceUrls": [
+      "https://30shine.com/system-salon",
+      "https://30shine.com/dich-vu-cat-toc"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "30shine-nguyen-phan-chanh-hoang-mai",
+    "name": "30Shine - 50BT4 X2 Nguyễn Phan Chánh",
+    "area": "hoang-mai",
+    "address": "50BT4 X2 đường Nguyễn Phan Chánh, Phường Hoàng Liệt, Hà Nội",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://30shine.com/",
+    "bookingUrl": "https://30shine.com/booking?salonId=179&step=0&entry=salon_list_item",
+    "bookingPlatform": "own",
+    "phone": "1900272703",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt xả tạo kiểu",
+        "amount": 94000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 1 (cắt, gội, chăm da)",
+        "amount": 125000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 2",
+        "amount": 199000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://30shine.com/dich-vu-cat-toc",
+    "sourceUrls": [
+      "https://30shine.com/system-salon",
+      "https://30shine.com/dich-vu-cat-toc"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "phong-bvb-tran-dai-nghia-hai-ba-trung",
+    "name": "Phong BvB cơ sở Trần Đại Nghĩa",
+    "area": "hai-ba-trung",
+    "address": "20 Trần Đại Nghĩa - Hai Bà Trưng - Hà Nội.",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://phongbvb.com/",
+    "bookingUrl": "https://m.me/PhongVanBui",
+    "bookingPlatform": "facebook",
+    "phone": "0826941555",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo SWAG Đế Vương 5 bước (tư vấn, cắt, cạo, gội, vuốt)",
+        "amount": 90000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://phongbvb.com/",
+    "sourceUrls": [
+      "https://phongbvb.com/chuoi-cua-hang",
+      "https://phongbvb.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "phong-bvb-le-thanh-nghi-hai-ba-trung",
+    "name": "Phong BVB cơ sở Lê Thanh Nghị",
+    "area": "hai-ba-trung",
+    "address": "178 Lê Thanh Nghị - Hai Bà Trưng - Hà Nội",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://phongbvb.com/",
+    "bookingUrl": "https://m.me/PhongVanBui",
+    "bookingPlatform": "facebook",
+    "phone": "0816341555",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo SWAG Đế Vương 5 bước (tư vấn, cắt, cạo, gội, vuốt)",
+        "amount": 90000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://phongbvb.com/",
+    "sourceUrls": [
+      "https://phongbvb.com/chuoi-cua-hang",
+      "https://phongbvb.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "phong-bvb-kim-nguu-hai-ba-trung",
+    "name": "Phong BVB 441 Kim Ngưu",
+    "area": "hai-ba-trung",
+    "address": "441 Kim Ngưu - Vĩnh Tuy - Hai Bà Trưng - Hà Nội",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://phongbvb.com/",
+    "bookingUrl": "https://m.me/PhongVanBui",
+    "bookingPlatform": "facebook",
+    "phone": "0818401555",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo SWAG Đế Vương 5 bước (tư vấn, cắt, cạo, gội, vuốt)",
+        "amount": 90000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://phongbvb.com/",
+    "sourceUrls": [
+      "https://phongbvb.com/chuoi-cua-hang",
+      "https://phongbvb.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "phong-bvb-trieu-khuc-thanh-xuan",
+    "name": "Phong BvB cơ sở Triều Khúc",
+    "area": "thanh-xuan",
+    "address": "16 Triều Khúc - Thanh Xuân - Hà Nội",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://phongbvb.com/",
+    "bookingUrl": "https://m.me/PhongVanBui",
+    "bookingPlatform": "facebook",
+    "phone": "0823641555",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo SWAG Đế Vương 5 bước (tư vấn, cắt, cạo, gội, vuốt)",
+        "amount": 90000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://phongbvb.com/",
+    "sourceUrls": [
+      "https://phongbvb.com/chuoi-cua-hang",
+      "https://phongbvb.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "phong-bvb-nhan-hoa-thanh-xuan",
+    "name": "Phong BvB 58 Nhân Hòa",
+    "area": "thanh-xuan",
+    "address": "58 Nhân Hòa, Nhân Chính, Thanh Xuân, Hà Nội.",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://phongbvb.com/",
+    "bookingUrl": "https://m.me/PhongVanBui",
+    "bookingPlatform": "facebook",
+    "phone": "0837703555",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo SWAG Đế Vương 5 bước (tư vấn, cắt, cạo, gội, vuốt)",
+        "amount": 90000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://phongbvb.com/",
+    "sourceUrls": [
+      "https://phongbvb.com/chuoi-cua-hang",
+      "https://phongbvb.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "phong-bvb-luong-the-vinh-thanh-xuan",
+    "name": "Phong BVB cơ sở Lương Thế Vinh",
+    "area": "thanh-xuan",
+    "address": "152B Lương Thế Vinh - Thanh Xuân - Hà Nội",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://phongbvb.com/",
+    "bookingUrl": "https://m.me/PhongVanBui",
+    "bookingPlatform": "facebook",
+    "phone": "0856439555",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo SWAG Đế Vương 5 bước (tư vấn, cắt, cạo, gội, vuốt)",
+        "amount": 90000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://phongbvb.com/",
+    "sourceUrls": [
+      "https://phongbvb.com/chuoi-cua-hang",
+      "https://phongbvb.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "phong-bvb-nguyen-duc-canh-hoang-mai",
+    "name": "Phong BvB cơ sở Nguyễn Đức Cảnh",
+    "area": "hoang-mai",
+    "address": "59 Nguyễn Đức Cảnh - Hoàng Mai - Hà Nội",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://phongbvb.com/",
+    "bookingUrl": "https://m.me/PhongVanBui",
+    "bookingPlatform": "facebook",
+    "phone": "0826341555",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo SWAG Đế Vương 5 bước (tư vấn, cắt, cạo, gội, vuốt)",
+        "amount": 90000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://phongbvb.com/",
+    "sourceUrls": [
+      "https://phongbvb.com/chuoi-cua-hang",
+      "https://phongbvb.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "phong-bvb-dinh-cong-hoang-mai",
+    "name": "Phong BvB cơ sở Định Công",
+    "area": "hoang-mai",
+    "address": "265 Định Công - Hoàng Mai - Hà Nội",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://phongbvb.com/",
+    "bookingUrl": "https://m.me/PhongVanBui",
+    "bookingPlatform": "facebook",
+    "phone": "0816341555",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo SWAG Đế Vương 5 bước (tư vấn, cắt, cạo, gội, vuốt)",
+        "amount": 90000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://phongbvb.com/",
+    "sourceUrls": [
+      "https://phongbvb.com/chuoi-cua-hang",
+      "https://phongbvb.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "phong-bvb-bac-linh-dam-hoang-mai",
+    "name": "Phong BVB cơ sở Bắc Linh Đàm",
+    "area": "hoang-mai",
+    "address": "Kiot 5 - CT2 Bắc Linh Đàm - Hoàng Mai - Hà Nội",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://phongbvb.com/",
+    "bookingUrl": "https://m.me/PhongVanBui",
+    "bookingPlatform": "facebook",
+    "phone": "0826941555",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo SWAG Đế Vương 5 bước (tư vấn, cắt, cạo, gội, vuốt)",
+        "amount": 90000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://phongbvb.com/",
+    "sourceUrls": [
+      "https://phongbvb.com/chuoi-cua-hang",
+      "https://phongbvb.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "phong-bvb-vinh-hung-hoang-mai",
+    "name": "Phong BvB 230B Vĩnh Hưng - Hoàng Mai",
+    "area": "hoang-mai",
+    "address": "203B Vĩnh Hưng, Hoàng Mai, Hà Nội",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://phongbvb.com/",
+    "bookingUrl": "https://m.me/PhongVanBui",
+    "bookingPlatform": "facebook",
+    "phone": "0823848555",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo SWAG Đế Vương 5 bước (tư vấn, cắt, cạo, gội, vuốt)",
+        "amount": 90000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://phongbvb.com/",
+    "sourceUrls": [
+      "https://phongbvb.com/chuoi-cua-hang",
+      "https://phongbvb.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "ironcap-trich-sai-tay-ho",
+    "name": "IRONCAP Barbershop - Trích Sài",
+    "area": "tay-ho",
+    "address": "Số 21, Trích Sài, Phường Tây Hồ (Quận Tây Hồ)",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://ironcapbarbershop.com/",
+    "bookingUrl": "https://ironcapbarbershop.com/dat-lich",
+    "bookingPlatform": "own",
+    "phone": "0963861996",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ironcapbarbershop.com/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
+  },
+  {
+    "id": "than-barber-shop-hai-ba-trung",
+    "name": "Than Barber Shop",
+    "area": "hai-ba-trung",
+    "address": "152 Phố Chùa Quỳnh, Phường Bạch Mai, Thành Phố Hà Nội",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://thanbarbershop.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0965468555",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt tóc",
+        "amount": 60000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn lạnh",
+        "amount": 300000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thanbarbershop.com/bang-gia/",
+    "sourceUrls": [
+      "https://thanbarbershop.com/",
+      "https://thanbarbershop.com/bang-gia/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": false
   }
 ]
