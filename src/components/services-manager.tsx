@@ -32,7 +32,7 @@ import {
   X,
 } from "lucide-react";
 import { Link, useRouter } from "@/i18n/navigation";
-import { formatMoney, toSmallestUnit, fromSmallestUnit } from "@/lib/money";
+import { formatMoney, toSmallestUnit, fromSmallestUnit, SUPPORTED_CURRENCIES } from "@/lib/money";
 import { fill } from "@/lib/shop-strings";
 import { servicesStrings } from "@/lib/services-strings";
 import { adjustPrice } from "@/lib/service-price";
@@ -939,9 +939,9 @@ export function ServicesManager({
                 <div>
                   <label className={label}>{tDash("servicesForm.currency")}</label>
                   <select className={FIELD} value={formCurrency} onChange={(e) => setFormCurrency(e.target.value)}>
-                    <option value="VND">VND</option>
-                    <option value="USD">USD</option>
-                    <option value="EUR">EUR</option>
+                    {SUPPORTED_CURRENCIES.map((c) => (
+                      <option key={c} value={c}>{c}</option>
+                    ))}
                   </select>
                   {editingId && <p className="mt-1 text-[11px] text-ink-400">{tDash("servicesForm.currencyHint")}</p>}
                 </div>

@@ -3,6 +3,11 @@
  * currency) that just means the whole đồng amount, so 150_000 VND is
  * stored as priceCents = 150000, not 15000000.
  */
+
+/** Currencies a salon can price in. VND has no decimals; the others use cents. */
+export const SUPPORTED_CURRENCIES = ["VND", "USD", "EUR", "GBP", "AUD", "CAD", "NZD"] as const;
+export type SupportedCurrency = (typeof SUPPORTED_CURRENCIES)[number];
+
 export const INTL_LOCALES: Record<string, string> = {
   vi: "vi-VN",
   en: "en-US",

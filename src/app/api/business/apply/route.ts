@@ -5,7 +5,7 @@ import { ACTIVE_BUSINESS_COOKIE } from "@/lib/current-business";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { businessApplicationSchema, businessApplicationWithAccountSchema } from "@/lib/validations";
-import { timezoneForCountry } from "@/lib/countries";
+import { currencyForCountry, timezoneForCountry } from "@/lib/countries";
 import { slugify } from "@/lib/slugify";
 import { sendVerificationEmail } from "@/lib/email-verification";
 import { approveBusiness } from "@/lib/approve-business";
@@ -120,6 +120,7 @@ export async function POST(req: Request) {
       referredByAffiliateId: platformAffiliate?.id,
       referredByOwnerId,
       timezone: timezoneForCountry(businessInput.country) ?? "Asia/Ho_Chi_Minh",
+      defaultCurrency: currencyForCountry(businessInput.country),
       status: "PENDING",
       categories: { create: [{ categoryId: businessInput.categoryId }] },
     },

@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Loader2, Check } from "lucide-react";
 import { routing } from "@/i18n/routing";
+import { SUPPORTED_CURRENCIES } from "@/lib/money";
 
 const LOCALE_LABELS: Record<string, string> = {
   vi: "Vietnamese",
@@ -141,9 +142,9 @@ export function PreferencesCard({ preferences }: { preferences: BusinessPreferen
             value={form.defaultCurrency}
             onChange={(e) => setForm({ ...form, defaultCurrency: e.target.value })}
           >
-            <option value="VND">VND</option>
-            <option value="USD">USD</option>
-            <option value="EUR">EUR</option>
+            {SUPPORTED_CURRENCIES.map((c) => (
+              <option key={c} value={c}>{c}</option>
+            ))}
           </select>
         </div>
         <div>

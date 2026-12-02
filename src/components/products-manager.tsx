@@ -31,7 +31,7 @@ import {
 } from "lucide-react";
 import { Link, useRouter } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
-import { formatMoney, fromSmallestUnit, toSmallestUnit } from "@/lib/money";
+import { formatMoney, fromSmallestUnit, toSmallestUnit, SUPPORTED_CURRENCIES } from "@/lib/money";
 import { siteThemeStyle } from "@/lib/site-theme";
 import { siteSerif } from "@/lib/site-fonts";
 import { discountPct, fill, shopStrings } from "@/lib/shop-strings";
@@ -1016,9 +1016,9 @@ export function ProductsManager({
                         <div>
                           <label className="label">{S.currency}</label>
                           <select className="input" value={formCurrency} onChange={(e) => setFormCurrency(e.target.value)}>
-                            <option value="VND">VND</option>
-                            <option value="USD">USD</option>
-                            <option value="EUR">EUR</option>
+                            {SUPPORTED_CURRENCIES.map((c) => (
+                              <option key={c} value={c}>{c}</option>
+                            ))}
                           </select>
                         </div>
                         <div>

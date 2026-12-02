@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { SUPPORTED_CURRENCIES } from "@/lib/money";
 
 export const registerSchema = z
   .object({
@@ -59,7 +60,7 @@ export const serviceSchema = z.object({
   bufferMin: z.coerce.number().int().min(0).max(180).default(0),
   priceCents: z.coerce.number().int().min(0),
   depositCents: z.coerce.number().int().min(0).optional(),
-  currency: z.enum(["VND", "USD", "EUR"]).default("VND"),
+  currency: z.enum(SUPPORTED_CURRENCIES).default("VND"),
   videoUrl: z.string().url().max(300).optional().or(z.literal("")),
   staffAssignments: z
     .array(
@@ -242,7 +243,7 @@ export const productSchema = z.object({
   // Regular price while on sale; null/absent = not on sale.
   compareAtCents: z.coerce.number().int().min(0).nullable().optional(),
   brand: z.string().max(80).optional(),
-  currency: z.enum(["VND", "USD", "EUR"]).default("VND"),
+  currency: z.enum(SUPPORTED_CURRENCIES).default("VND"),
   videoUrl: z.string().url().max(300).optional().or(z.literal("")),
   featured: z.boolean().optional(),
   soldOut: z.boolean().optional(),
