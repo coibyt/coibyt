@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { SITE, alternatesFor, jsonLd, localizedUrl } from "@/lib/seo";
 import { prisma } from "@/lib/prisma";
 import { HomeHero } from "@/components/home-hero";
+import { siteSerif } from "@/lib/site-fonts";
 import { CategoryCard } from "@/components/category-card";
 import { FeaturedNearby } from "@/components/featured-nearby";
 import { Link } from "@/i18n/navigation";
@@ -10,7 +11,9 @@ import { OfferCountdown } from "@/components/offer-countdown";
 import { AcademyHomeBanner } from "@/components/academy/academy-home-banner";
 import { categoryName } from "@/lib/category-names";
 import { visitorCountry } from "@/lib/visitor-country";
-import { directoryHrefForCategory } from "@/lib/listings";
+import { MARKETS, directoryHrefForCategory, langOf, pagePath, placeName } from "@/lib/listings";
+import { HomeMap } from "@/components/listings/home-map";
+import { MARKET_COUNTRY } from "@/components/listings/location-picker";
 import { ArrowRight, CalendarCheck, Check, MessageCircle, ShieldCheck, Sparkles, Store } from "lucide-react";
 import { OpenSupportButton, SupportLauncher } from "@/components/support-launcher";
 import { businessLandingStrings } from "@/lib/business-landing/strings";
@@ -35,6 +38,12 @@ const PERKS: Record<"vi" | "en" | "fi", { icon: typeof CalendarCheck; title: str
   ],
 };
 
+const HOME_L = {
+  vi: { servicesEyebrow: "Dịch vụ", whyEyebrow: "Vì sao đặt lịch qua VaraaAi", salonCheck: "Kiểm tra miễn phí salon của bạn trên mạng", getApp: "Tải app" },
+  en: { servicesEyebrow: "Services", whyEyebrow: "Why book with VaraaAi", salonCheck: "Free check of your salon online", getApp: "Get the app" },
+  fi: { servicesEyebrow: "Palvelut", whyEyebrow: "Miksi varata VaraaAin kautta", salonCheck: "Ilmainen tarkistus salonkisi näkyvyydestä", getApp: "Lataa sovellus" },
+} as const;
+
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   return { alternates: alternatesFor("", locale) };
@@ -56,6 +65,7 @@ export default async function HomePage({
   // VaraaAi-only search.
   const categoryHref = (slug: string) => directoryHrefForCategory(slug, country);
   const perks = PERKS[(locale as "vi" | "en" | "fi")] ?? PERKS.en;
+  const L = HOME_L[(locale as "vi" | "en" | "fi")] ?? HOME_L.en;
   const promo = homePromoStrings(locale);
   const chat = businessLandingStrings(locale).chat;
   // For search engines and AI assistants: the organisation and the site search.
@@ -89,121 +99,109 @@ export default async function HomePage({
   ];
 
   return (
-    <div>
+    <div className={siteSerif.variable}>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(structured)} />
-      <HomeHero
-        locale={locale}
-        title={t("heroTitle")}
-        subtitle={t("heroSubtitle")}
-        categories={categories}
-        categoryHref={categoryHref}
-        promoPill={promo.pill}
-      />
+      <HomeHero locale={locale} title={t("heroTitle")} subtitle={t("heroSubtitle")} ownerLink={promo.pill} />
 
-      <section className="container py-14 sm:py-20">
-        <h2 className="mb-8 text-2xl font-bold tracking-tight text-ink-900 sm:text-3xl">
-          {t("categoriesTitle")}
-        </h2>
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4 lg:grid-cols-8">
-          {categories.map((c) => (
-            <CategoryCard
-              key={c.id}
-              slug={c.slug}
-              name={categoryName(locale, c)}
-              icon={c.icon}
-              href={categoryHref(c.slug)}
-            />
-          ))}
+      {/* Services: the categories, once (the hero no longer repeats them). */}
+      <section className="bg-white">
+        <div className="container py-16 sm:py-20">
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b08a3e]">{L.servicesEyebrow}</p>
+          <h2 className="mt-2 font-serif text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">{t("categoriesTitle")}</h2>
+          <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">
+            {categories.map((c) => (
+              <CategoryCard key={c.id} slug={c.slug} name={categoryName(locale, c)} icon={c.icon} href={categoryHref(c.slug)} />
+            ))}
+          </div>
         </div>
       </section>
 
       {/* The Academy, right after the categories so people find it (owner, 2026-11-25). */}
       <AcademyHomeBanner locale={locale} />
 
+      {/* VaraaAi's map of the directory salons: opens when scrolled to (owner, 2026-12-02). */}
+      <HomeMap
+        locale={locale}
+        initial={country === "FI" ? "fi" : "vn"}
+        country={country}
+        cities={Object.values(MARKETS)
+          .filter((mk) => mk.listings.length > 0)
+          .map((mk) => ({
+            market: mk.id,
+            name: placeName(mk, mk.city, langOf(locale)),
+            href: pagePath(mk, Object.keys(mk.services)[0], mk.city),
+            count: mk.listings.length,
+            center: mk.centers[mk.city],
+            country: MARKET_COUNTRY[mk.id],
+          }))}
+      />
+
       <FeaturedNearby locale={locale} title={t("featuredTitle")} />
 
-      <section className="container pb-14 sm:pb-20">
-        <div className="relative overflow-hidden rounded-[2rem] bg-[#1a1326] p-6 text-white sm:p-10 lg:p-12">
-          <div className="pointer-events-none absolute -left-24 -top-24 h-80 w-80 rounded-full bg-primary-500/40 blur-3xl" />
-          <div className="pointer-events-none absolute -bottom-32 right-0 h-80 w-80 rounded-full bg-coral-500/30 blur-3xl" />
-          <div className="relative grid items-center gap-8 lg:grid-cols-[1.2fr_1fr]">
-            <div>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-peach-200 ring-1 ring-white/15">
-                <Sparkles className="h-3.5 w-3.5" />
-                {promo.eyebrow}
-              </span>
-              <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">{promo.title}</h2>
-              <p className="mt-3 max-w-xl text-white/75">{promo.body}</p>
-              <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-                <Link
-                  href="/business"
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-coral-400 to-coral-500 px-7 py-3.5 text-base font-bold text-white shadow-[0_12px_32px_-8px_rgba(236,106,71,0.8)] transition-transform hover:scale-[1.02]"
-                >
-                  {promo.cta}
-                  <ArrowRight className="h-5 w-5" />
-                </Link>
-                <OpenSupportButton className="inline-flex items-center justify-center gap-2 rounded-full bg-white/10 px-6 py-3.5 font-semibold text-white ring-1 ring-white/25 transition-colors hover:bg-white/15">
-                  <MessageCircle className="h-5 w-5" />
-                  {promo.chat}
-                </OpenSupportButton>
+      {/* Why book with VaraaAi: three short promises. */}
+      <section className="border-y border-[#efe6d6] bg-white">
+        <div className="container py-14 sm:py-16">
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b08a3e]">{L.whyEyebrow}</p>
+          <div className="mt-6 grid gap-8 sm:grid-cols-3">
+            {perks.map((p) => (
+              <div key={p.title}>
+                <span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#e8d3a6] text-primary-700">
+                  <p.icon className="h-5 w-5" />
+                </span>
+                <h3 className="mt-4 font-serif text-xl font-semibold text-ink-900">{p.title}</h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-ink-500">{p.body}</p>
               </div>
-            </div>
-            <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-              {promo.points.map((p) => (
-                <li key={p} className="flex items-center gap-3 rounded-2xl bg-white/[0.07] p-4 ring-1 ring-white/10">
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-emerald-400/90">
-                    <Check className="h-4 w-4 text-primary-900" />
-                  </span>
-                  <span className="text-sm font-semibold">{p}</span>
-                </li>
-              ))}
-            </ul>
+            ))}
           </div>
         </div>
       </section>
 
-      <section className="bg-peach-50">
-        <div className="container grid gap-8 py-14 sm:grid-cols-3 sm:py-16">
-          {perks.map((p) => (
-            <div key={p.title} className="flex gap-4">
-              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white text-primary-600 shadow-sm">
-                <p.icon className="h-6 w-6" />
-              </span>
-              <div>
-                <h3 className="font-bold text-ink-900">{p.title}</h3>
-                <p className="mt-1 text-sm leading-relaxed text-ink-700">{p.body}</p>
-              </div>
+      {/* For salon owners: one section (was three on the page). */}
+      <section className="relative overflow-hidden bg-[#1c1228]">
+        <div className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-[#b08a3e]/20 blur-[120px]" />
+        <div className="container relative grid gap-10 py-16 sm:py-20 lg:grid-cols-[1.15fr_1fr] lg:items-center">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#e8d3a6]">{promo.eyebrow}</p>
+            <h2 className="mt-3 font-serif text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl">{promo.title}</h2>
+            <p className="mt-4 max-w-xl leading-relaxed text-white/65">{promo.body}</p>
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
+              <Link
+                href="/business/apply"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#e8d3a6] px-7 py-3.5 text-base font-bold text-[#1c1228] transition hover:bg-white"
+              >
+                {t("ctaBusinessButton")}
+                <ArrowRight className="h-5 w-5" />
+              </Link>
+              <Link href="/business" className="inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 font-semibold text-white ring-1 ring-white/25 transition hover:bg-white/10">
+                {promo.cta}
+              </Link>
             </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="relative overflow-hidden bg-primary-900">
-        <div className="pointer-events-none absolute -right-20 bottom-0 h-80 w-80 rounded-full bg-coral-500/25 blur-3xl" />
-        <div className="container relative flex flex-col items-start gap-6 py-16 sm:flex-row sm:items-center sm:justify-between sm:py-20">
-          <div className="max-w-xl">
-            <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-              {t("ctaBusinessTitle")}
-            </h2>
-            <p className="mt-3 text-base leading-relaxed text-primary-100">{t("ctaBusinessSubtitle")}</p>
-            <div className="mt-5">
+            <div className="mt-6">
               <OfferCountdown locale={locale} compact />
             </div>
+            <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+              <OpenSupportButton className="inline-flex items-center gap-1.5 font-medium text-[#e8d3a6] underline-offset-4 hover:underline">
+                <MessageCircle className="h-4 w-4" />
+                {promo.chat}
+              </OpenSupportButton>
+              <Link href="/salon-check" className="font-medium text-white/70 underline-offset-4 hover:text-white hover:underline">
+                {L.salonCheck}
+              </Link>
+              <Link href="/app" className="font-medium text-white/70 underline-offset-4 hover:text-white hover:underline">
+                {L.getApp}
+              </Link>
+            </div>
           </div>
-          <div className="flex flex-col items-start gap-3 sm:items-end">
-            <Link href="/business/apply" className="btn-accent !px-7 !py-3.5 text-base">
-              {t("ctaBusinessButton")}
-            </Link>
-            <Link href="/business" className="inline-flex items-center gap-1.5 text-sm font-bold text-white underline-offset-4 hover:underline">
-              {promo.cta}
-              <ArrowRight className="h-4 w-4" />
-            </Link>
-            <Link href="/salon-check" className="text-sm font-medium text-peach-200 underline-offset-4 hover:underline">
-              {locale === "vi"
-                ? "Hoặc kiểm tra miễn phí salon của bạn trông thế nào trên mạng"
-                : locale === "fi" ? "Tai tarkista ilmaiseksi, miltä salonkisi näyttää verkossa" : "Or get a free check of how your salon looks online"}
-            </Link>
-          </div>
+          <ul className="grid gap-3 sm:grid-cols-2">
+            {promo.points.map((pt) => (
+              <li key={pt} className="flex items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-4">
+                <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-[#e8d3a6] text-[#e8d3a6]">
+                  <Check className="h-3.5 w-3.5" />
+                </span>
+                <span className="text-sm font-medium leading-snug text-white/85">{pt}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

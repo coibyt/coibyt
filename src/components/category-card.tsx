@@ -20,12 +20,12 @@ export function CategoryCard({
   return (
     <Link
       href={href ?? `/search?category=${slug}`}
-      className="group flex flex-col items-center gap-3 rounded-3xl border border-ink-100 bg-white px-3 py-6 text-center transition-colors hover:border-primary-200 hover:bg-primary-50"
+      className="group flex flex-col items-center gap-3 rounded-2xl border border-[#efe6d6] bg-[#fdfbf7] px-3 py-6 text-center transition-colors hover:border-[#b08a3e] hover:bg-white"
     >
-      <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-peach-100 text-primary-600 transition-colors group-hover:bg-white">
-        <Icon className="h-6 w-6" />
+      <span className="flex h-12 w-12 items-center justify-center rounded-full border border-[#e8d3a6] text-primary-700 transition-colors group-hover:bg-[#faf3e3]">
+        <Icon className="h-5 w-5" />
       </span>
-      <span className="text-sm font-semibold text-ink-900">{name}</span>
+      <span className="text-sm font-semibold text-ink-800">{name}</span>
     </Link>
   );
 }

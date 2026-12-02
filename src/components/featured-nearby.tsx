@@ -44,7 +44,7 @@ export function FeaturedNearby({ locale, title }: { locale: string; title: strin
   return (
     <section className="container py-14">
       <div className="mb-6 flex items-center justify-between">
-        <h2 className="text-2xl font-bold text-ink-900">{title}</h2>
+        <h2 className="font-serif text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">{title}</h2>
       </div>
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {businesses.map((b) => (
