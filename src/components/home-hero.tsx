@@ -67,12 +67,15 @@ export async function HomeHero({
   title,
   subtitle,
   categories,
+  categoryHref,
   promoPill,
 }: {
   locale: string;
   title: string;
   subtitle: string;
   categories: Category[];
+  /** Where a category chip goes instead of its search page (null = search page). */
+  categoryHref?: (slug: string) => string | null;
   promoPill: string;
 }) {
   const H = homeHeroStrings(locale);
@@ -126,7 +129,7 @@ export async function HomeHero({
                 return (
                   <Link
                     key={c.id}
-                    href={`/search?category=${c.slug}`}
+                    href={categoryHref?.(c.slug) ?? `/search?category=${c.slug}`}
                     className="group inline-flex items-center gap-2 rounded-full bg-white/[0.07] py-2 pl-2 pr-4 text-sm font-medium text-white ring-1 ring-white/15 backdrop-blur transition hover:bg-white/15 hover:ring-white/30"
                   >
                     <span className="flex h-7 w-7 items-center justify-center rounded-full bg-white/10 text-peach-200 transition group-hover:bg-white group-hover:text-primary-600">

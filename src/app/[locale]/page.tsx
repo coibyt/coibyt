@@ -9,6 +9,8 @@ import { Link } from "@/i18n/navigation";
 import { OfferCountdown } from "@/components/offer-countdown";
 import { AcademyHomeBanner } from "@/components/academy/academy-home-banner";
 import { categoryName } from "@/lib/category-names";
+import { visitorCountry } from "@/lib/visitor-country";
+import { directoryHrefForCategory } from "@/lib/listings";
 import { ArrowRight, CalendarCheck, Check, MessageCircle, ShieldCheck, Sparkles, Store } from "lucide-react";
 import { OpenSupportButton, SupportLauncher } from "@/components/support-launcher";
 import { businessLandingStrings } from "@/lib/business-landing/strings";
@@ -44,10 +46,14 @@ export default async function HomePage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  const [t, categories] = await Promise.all([
+  const [t, categories, country] = await Promise.all([
     getTranslations("home"),
     prisma.category.findMany({ take: 8 }),
+    visitorCountry(),
   ]);
+  // Visitors in Finland go from a category to its Helsinki salon directory
+  // (/salongit/…), which lists far more salons than the VaraaAi-only search.
+  const categoryHref = (slug: string) => (country === "FI" ? directoryHrefForCategory(slug) : null);
   const perks = PERKS[(locale as "vi" | "en" | "fi")] ?? PERKS.en;
   const promo = homePromoStrings(locale);
   const chat = businessLandingStrings(locale).chat;
@@ -89,6 +95,7 @@ export default async function HomePage({
         title={t("heroTitle")}
         subtitle={t("heroSubtitle")}
         categories={categories}
+        categoryHref={categoryHref}
         promoPill={promo.pill}
       />
 
@@ -103,6 +110,7 @@ export default async function HomePage({
               slug={c.slug}
               name={categoryName(locale, c)}
               icon={c.icon}
+              href={categoryHref(c.slug)}
             />
           ))}
         </div>

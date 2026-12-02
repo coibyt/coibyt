@@ -374,3 +374,18 @@ const EXTRA_FAQ: Partial<Record<ServiceSlug, Record<Lang, [string, string][]>>> 
     ],
   },
 };
+
+/** Directory page for a VaraaAi category (home page tiles, for visitors in Finland). */
+const CATEGORY_DIRECTORY: Record<string, ServiceSlug> = {
+  "eyebrows-lashes": "ripsienpidennykset",
+  nails: "geelikynnet",
+  "spa-massage": "hieronta",
+  skincare: "kasvohoidot",
+  "hair-salon": "kampaamo",
+  barber: "parturi",
+  makeup: "meikkaus",
+};
+export function directoryHrefForCategory(categorySlug: string): string | null {
+  const s = CATEGORY_DIRECTORY[categorySlug];
+  return s ? `/salongit/${s}/helsinki` : null;
+}
