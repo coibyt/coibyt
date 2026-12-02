@@ -7,6 +7,7 @@ import { List, Map as MapIcon, LocateFixed, Loader2, SearchX, Globe2 } from "luc
 import { BusinessCard } from "@/components/business-card";
 import type { MapBusiness, MapPin } from "@/components/search-map";
 import { Link } from "@/i18n/navigation";
+import { SalonBanner } from "@/components/listings/salon-banner";
 import { getCachedCountry, rememberCountryCookie } from "@/lib/detect-country-client";
 
 const SearchMap = dynamic(
@@ -34,7 +35,7 @@ interface BusinessForCard {
 function useIsDesktop() {
   const [desktop, setDesktop] = useState(false);
   useEffect(() => {
-    const mq = window.matchMedia("(min-width: 1024px)");
+    const mq = window.matchMedia("(min-width: 768px)");
     const update = () => setDesktop(mq.matches);
     update();
     mq.addEventListener("change", update);
@@ -119,7 +120,13 @@ export function SearchResults({
   /** Directory salons (not on VaraaAi) of the same area and service, shown on the map and under the list. */
   pins?: MapPin[];
   /** All those directory salons, with or without coordinates, for the list. */
-  others?: { id: string; name: string; address: string; infoHref: string | null }[];
+  others?: {
+    id: string;
+    name: string;
+    address: string;
+    infoHref: string | null;
+    banner?: { area: string; services: string[]; fromPrice: string | null; fromLabel: string };
+  }[];
   /** The directory page these pins come from. */
   directoryHref?: string | null;
   locale: string;
@@ -228,7 +235,7 @@ export function SearchResults({
     <div
       className={
         hasResults
-          ? "lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[minmax(0,7fr)_minmax(0,6fr)]"
+          ? "md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:gap-6 lg:gap-8 xl:grid-cols-[minmax(0,7fr)_minmax(0,6fr)]"
           : ""
       }
     >
@@ -273,7 +280,7 @@ export function SearchResults({
               {L.near}
             </button>
             {/* Phones and tablets switch between list and map; desktops show both. */}
-            <div className="inline-flex rounded-full border border-ink-100 bg-white p-1 lg:hidden">
+            <div className="inline-flex rounded-full border border-ink-100 bg-white p-1 md:hidden">
               <button
                 onClick={() => setView("list")}
                 className={`flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold transition-colors ${
@@ -335,15 +342,21 @@ export function SearchResults({
               <div className="sm:col-span-2">
                 <p className="mt-2 text-lg font-bold text-ink-900">{L.more}</p>
                 <p className="mt-0.5 text-xs text-ink-500">{L.moreHint}</p>
-                <ul className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
-                  {listed.slice(0, 24).map((p) => (
-                    <li key={p.id}>
+                <ul className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-1 2xl:grid-cols-2">
+                  {listed.slice(0, 40).map((p) => (
+                    <li key={p.id} onMouseEnter={() => setActiveId(p.id)} onMouseLeave={() => setActiveId(null)}>
                       <Link
                         href={p.infoHref ?? directoryHref ?? "/search"}
-                        className="block rounded-2xl border border-ink-100 bg-white px-4 py-3 hover:border-primary-200"
+                        className={`block rounded-2xl bg-white p-2 shadow-sm ring-1 transition hover:ring-[#b08a3e] ${
+                          activeId === p.id ? "ring-2 ring-[#b08a3e]" : "ring-ink-100"
+                        }`}
                       >
-                        <span className="block text-sm font-semibold text-ink-900">{p.name}</span>
-                        <span className="block truncate text-xs text-ink-500">{p.address}</span>
+                        {p.banner ? (
+                          <SalonBanner name={p.name} area={p.banner.area} services={p.banner.services} fromPrice={p.banner.fromPrice} fromLabel={p.banner.fromLabel} />
+                        ) : (
+                          <span className="block px-2 pt-1 text-sm font-semibold text-ink-900">{p.name}</span>
+                        )}
+                        <span className="block truncate px-2 pb-1 pt-2 text-xs text-ink-500">{p.address}</span>
                       </Link>
                     </li>
                   ))}
@@ -362,7 +375,7 @@ export function SearchResults({
       {hasResults && (
         // Desktop only: the map stays pinned beside the list while it scrolls.
         // Its space is reserved with CSS, so nothing jumps when Leaflet loads.
-        <div className="hidden lg:block">
+        <div className="hidden md:block">
           <div className="sticky top-20 h-[calc(100vh-6rem)] overflow-hidden rounded-[28px] border border-ink-100 bg-mist-100">
             {isDesktop && (
               <SearchMap

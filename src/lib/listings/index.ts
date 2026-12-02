@@ -639,8 +639,11 @@ export function directoryPins(opts: { country: string | null; city: string | nul
   const lang = opts.lang ?? "vi";
   // A searched area ("Kamppi", "Quận 1", "Q1") picks its market and narrows to it.
   const hit = opts.city ? matchArea(opts.city) : null;
+  // A searched city name ("Helsinki", "Hà Nội") picks its market whatever the visitor's country.
+  const byCity = opts.city ? Object.values(MARKETS).find((mk) => CITY_MATCH[mk.id].test(opts.city as string)) : undefined;
   const m =
     hit?.market ??
+    byCity ??
     (opts.country === "FI"
       ? MARKETS.fi
       : opts.country === "VN"
@@ -659,7 +662,13 @@ export function directoryPins(opts: { country: string | null; city: string | nul
     if (!service) return null;
   }
   const list = service ? listingsFor(m, service, place) : m.listings.filter((l) => areasOf(m, place).includes(l.area));
-  const others = list.map((l) => ({ id: l.id, name: l.name, address: l.address, infoHref: profilePath(m, l.id) }));
+  const others = list.map((l) => ({
+    id: l.id,
+    name: l.name,
+    address: l.address,
+    infoHref: profilePath(m, l.id),
+    banner: bannerFor(m, l, lang, service),
+  }));
   const pins = list
     .filter((l): l is Listing & { lat: number; lng: number } => typeof l.lat === "number" && typeof l.lng === "number")
     .map((l) => ({
