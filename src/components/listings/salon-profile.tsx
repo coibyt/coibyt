@@ -10,11 +10,13 @@ import { Link } from "@/i18n/navigation";
 import { alternatesFor, jsonLd, localizedUrl, metaDescription, SEO_LOCALES } from "@/lib/seo";
 import { ogImage } from "@/lib/og-image";
 import { TrackLink } from "@/components/listings/track-link";
+import { ChatButton } from "@/components/listings/chat-button";
 import {
   LISTING_STRINGS,
   MARKETS,
   PLATFORM_NAME,
   PROFILE_STRINGS,
+  chatLink,
   findListing,
   fmtDate,
   fmtMoney,
@@ -109,6 +111,10 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
                 {t.bookTitle(l.name)} ↓
               </a>
             )}
+            {(() => {
+              const chat = chatLink(m, l);
+              return chat ? <ChatButton id={l.id} app={chat.app} href={chat.href} lang={lang} /> : null;
+            })()}
             {l.phone && (
               <a href={`tel:${l.phone.replace(/[^\d+]/g, "")}`} className="rounded-full border border-white/30 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/10">
                 {s.call} {l.phone}

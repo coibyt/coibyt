@@ -9,7 +9,7 @@ import { searchSeo } from "@/lib/search-seo";
 import { categoryName } from "@/lib/category-names";
 import { formatMoney } from "@/lib/money";
 import { ogImage } from "@/lib/og-image";
-import { directoryPins, langOf } from "@/lib/listings";
+import { directoryPins, langOf, matchArea, varaaaiSlugsFor } from "@/lib/listings";
 import { categoriesForTerm } from "@/lib/business-search";
 
 type Params = Promise<{ locale: string }>;
@@ -46,10 +46,14 @@ async function loadPage(locale: string, sp: Awaited<SearchQuery>) {
   const city = sp.city?.trim() || null;
   const categorySlug = sp.category?.trim() || null;
   const { country, chosen, available } = await resolveCountry(sp);
-  const [category, results] = await Promise.all([
+  // An area ("Kamppi", "Quận 1") rather than a city: salons' addresses don't
+  // name it, so take that area's VaraaAi salons by slug instead.
+  const area = city ? matchArea(city) : null;
+  const [category, found] = await Promise.all([
     categorySlug ? prisma.category.findUnique({ where: { slug: categorySlug } }) : null,
-    searchBusinesses({ q: q ?? undefined, city: city ?? undefined, category: categorySlug ?? undefined, country }),
+    searchBusinesses({ q: q ?? undefined, city: area ? undefined : (city ?? undefined), category: categorySlug ?? undefined, country: area ? null : country }),
   ]);
+  const results = area ? found.filter((r) => varaaaiSlugsFor(area.market, area.area).includes(r.slug)) : found;
   const priced = results.filter((r) => r.minPriceCents !== null);
   const cheapest = priced.sort((a, b) => a.minPriceCents! - b.minPriceCents!)[0];
   const seo = searchSeo({
@@ -207,6 +211,7 @@ export default async function SearchPage({ params, searchParams }: { params: Par
           country={country}
           countryChosen={!!chosen}
           pins={directory?.pins ?? []}
+          others={directory?.others ?? []}
           directoryHref={directory?.directoryHref ?? null}
           countries={countries}
         />

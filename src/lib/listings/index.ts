@@ -514,15 +514,19 @@ const CITY_MATCH: Record<MarketId, RegExp> = {
  * Null when there is no directory for that country, city or category. */
 export function directoryPins(opts: { country: string | null; city: string | null; category: string | null; lang?: Lang }) {
   const lang = opts.lang ?? "vi";
-  const m = opts.country === "FI" ? MARKETS.fi : opts.country === "VN" ? MARKETS.vn : null;
+  // A searched area ("Kamppi", "Quận 1", "Q1") picks its market and narrows to it.
+  const hit = opts.city ? matchArea(opts.city) : null;
+  const m = hit?.market ?? (opts.country === "FI" ? MARKETS.fi : opts.country === "VN" ? MARKETS.vn : null);
   if (!m) return null;
-  if (opts.city && !CITY_MATCH[m.id].test(opts.city)) return null;
+  if (opts.city && !hit && !CITY_MATCH[m.id].test(opts.city)) return null;
+  const place = hit?.area ?? m.city;
   let service: string | null = null;
   if (opts.category) {
     service = Object.keys(m.services).find((s) => SERVICE_CATEGORY[m.services[s]] === opts.category) ?? null;
     if (!service) return null;
   }
-  const list = service ? listingsFor(m, service, m.city) : m.listings;
+  const list = service ? listingsFor(m, service, place) : m.listings.filter((l) => areasOf(m, place).includes(l.area));
+  const others = list.map((l) => ({ id: l.id, name: l.name, address: l.address, infoHref: profilePath(m, l.id) }));
   const pins = list
     .filter((l): l is Listing & { lat: number; lng: number } => typeof l.lat === "number" && typeof l.lng === "number")
     .map((l) => ({
@@ -535,7 +539,13 @@ export function directoryPins(opts: { country: string | null; city: string | nul
       infoHref: profilePath(m, l.id),
       banner: bannerFor(m, l, lang, service),
     }));
-  return { pins, directoryHref: pagePath(m, service ?? Object.keys(m.services)[0], m.city) };
+  return {
+    pins,
+    others,
+    directoryHref: pagePath(m, service ?? Object.keys(m.services)[0], place),
+    // VaraaAi salons of a searched area (their addresses don't name the area).
+    varaaaiSlugs: hit ? varaaaiSlugsFor(m, hit.area) : [],
+  };
 }
 
 /** A directory salon's own page on VaraaAi (prices, map, its booking page). */
@@ -631,4 +641,48 @@ export function bannerFor(m: Market, l: Listing, lang: Lang, service?: string | 
     fromPrice: amounts.length ? fmtMoney(Math.min(...amounts), m.currency, lang) : null,
     fromLabel: FROM_LABEL[lang],
   };
+}
+
+function squash(s: string) {
+  return s
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/đ/gi, "d")
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, "");
+}
+
+/** An area typed in the search box ("Kamppi", "sörnäinen", "Quận 1", "Q.1",
+ * "quan 1", "District 1", "Phú Nhuận") → its market and area slug. */
+export function matchArea(text: string): { market: Market; area: string } | null {
+  const q = squash(text.replace(/,.*$/, ""));
+  if (!q) return null;
+  for (const m of Object.values(MARKETS)) {
+    for (const area of m.areas) {
+      const names = new Set([area, ...Object.values(m.placeNames[area] ?? {})].map(squash));
+      const n = /^quan-(\d+)$/.exec(area)?.[1];
+      if (n) ["q", "quan", "district", "d"].forEach((p) => names.add(`${p}${n}`));
+      if (names.has(q)) return { market: m, area };
+    }
+  }
+  return null;
+}
+
+/** "Message on Zalo" (Vietnam) / "Message on WhatsApp" (elsewhere) for a
+ * salon's mobile number, opening the app straight on that number. Landlines,
+ * hotlines and service numbers get none: they can't be on either app. */
+export function chatLink(m: Market, l: Listing): { app: "zalo" | "whatsapp"; href: string } | null {
+  if (m.id === "vn") {
+    if (l.bookingUrl && /^https?:\/\/(www\.)?zalo\.me\//i.test(l.bookingUrl)) return { app: "zalo", href: l.bookingUrl };
+    if (!l.phone) return null;
+    let d = l.phone.replace(/\D/g, "");
+    if (d.startsWith("84")) d = `0${d.slice(2)}`;
+    return /^0[35789]\d{8}$/.test(d) ? { app: "zalo", href: `https://zalo.me/${d}` } : null;
+  }
+  if (!l.phone) return null;
+  let d = l.phone.replace(/\D/g, "");
+  if (d.startsWith("00")) d = d.slice(2);
+  if (d.startsWith("0")) d = `358${d.slice(1)}`;
+  // Finnish mobiles: +358 4x… and +358 50…
+  return /^358(4\d|50)\d{5,8}$/.test(d) ? { app: "whatsapp", href: `https://wa.me/${d}` } : null;
 }

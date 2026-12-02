@@ -112,11 +112,14 @@ export function SearchResults({
   countryChosen = false,
   countries = [],
   pins = [],
+  others = [],
   directoryHref = null,
 }: {
   businesses: BusinessForCard[];
   /** Directory salons (not on VaraaAi) of the same area and service, shown on the map and under the list. */
   pins?: MapPin[];
+  /** All those directory salons, with or without coordinates, for the list. */
+  others?: { id: string; name: string; address: string; infoHref: string | null }[];
   /** The directory page these pins come from. */
   directoryHref?: string | null;
   locale: string;
@@ -217,7 +220,8 @@ export function SearchResults({
       avgRating: b.reviews.length > 0 ? b.reviews.reduce((s, r) => s + r.rating, 0) / b.reviews.length : null,
     }));
 
-  const hasResults = businesses.length > 0 || pins.length > 0;
+  const listed = others.length > 0 ? others : pins;
+  const hasResults = businesses.length > 0 || listed.length > 0;
   const countryName = countries.find((c) => c.code === country)?.name ?? null;
 
   return (
@@ -231,7 +235,7 @@ export function SearchResults({
       <div>
         <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
           <div>
-            <p className="text-lg font-bold text-ink-900">{L.count(businesses.length)}</p>
+            <p className="text-lg font-bold text-ink-900">{L.count(businesses.length + listed.length)}</p>
             {countryName && (
               <div className="mt-0.5 flex flex-wrap items-center gap-1.5 text-xs text-ink-400">
                 <Globe2 className="h-3.5 w-3.5" />
@@ -327,12 +331,12 @@ export function SearchResults({
                 />
               </div>
             ))}
-            {pins.length > 0 && (
+            {listed.length > 0 && (
               <div className="sm:col-span-2">
                 <p className="mt-2 text-lg font-bold text-ink-900">{L.more}</p>
                 <p className="mt-0.5 text-xs text-ink-500">{L.moreHint}</p>
                 <ul className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
-                  {pins.slice(0, 24).map((p) => (
+                  {listed.slice(0, 24).map((p) => (
                     <li key={p.id}>
                       <Link
                         href={p.infoHref ?? directoryHref ?? "/search"}

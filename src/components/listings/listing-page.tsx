@@ -9,6 +9,7 @@ import { ogImage } from "@/lib/og-image";
 import { TrackLink } from "@/components/listings/track-link";
 import { SalonMap } from "@/components/listings/salon-map";
 import { SalonBanner } from "@/components/listings/salon-banner";
+import { ChatButton } from "@/components/listings/chat-button";
 import { DirectoryMap } from "@/components/listings/directory-map";
 import { relatedGuides } from "@/lib/listings/guides";
 import {
@@ -26,6 +27,7 @@ import {
   listingFaq,
   listingsFor,
   bannerFor,
+  chatLink,
   otherCityLinks,
   pageHeading,
   pagePath,
@@ -185,6 +187,10 @@ function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; servic
             {t.website} ↗
           </TrackLink>
         )}
+        {(() => {
+          const chat = chatLink(m, l);
+          return chat ? <ChatButton id={l.id} app={chat.app} href={chat.href} lang={lang} /> : null;
+        })()}
         {l.phone && (
           <a href={`tel:${l.phone.replace(/[^\d+]/g, "")}`} className="rounded-full px-3 py-2 text-sm font-medium text-ink-600 hover:text-primary-700">
             {t.call} {l.phone}
