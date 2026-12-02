@@ -16,31 +16,31 @@
       {
         "service": "ripsienpidennykset",
         "label": "Ripsienpidennys klassinen",
-        "eur": 65,
+        "amount": 65,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Ripsienpidennys volyymi",
-        "eur": 75,
+        "amount": 75,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Ripsienpidennys hybridi",
-        "eur": 79,
+        "amount": 79,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Geelilakkaus uudet",
-        "eur": 35,
+        "amount": 35,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Rakennekynnet uudet",
-        "eur": 60,
+        "amount": 60,
         "from": false
       }
     ],
@@ -68,19 +68,19 @@
       {
         "service": "ripsienpidennykset",
         "label": "New lash extensions (2.5 h), 127–149 € depending on salon",
-        "eur": 127,
+        "amount": 127,
         "from": true
       },
       {
         "service": "geelikynnet",
         "label": "Gel polish (new & refills), 50–60 € depending on salon",
-        "eur": 50,
+        "amount": 50,
         "from": true
       },
       {
         "service": "geelikynnet",
         "label": "New gel and acrygel nails, 103–129 € depending on salon",
-        "eur": 103,
+        "amount": 103,
         "from": true
       }
     ],
@@ -111,13 +111,13 @@
       {
         "service": "ripsienpidennykset",
         "label": "Volyymiripset uudet (2,5 h)",
-        "eur": 139,
+        "amount": 139,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Geelilakkaus uudet",
-        "eur": 50,
+        "amount": 50,
         "from": false
       }
     ],
@@ -148,43 +148,43 @@
       {
         "service": "ripsienpidennykset",
         "label": "Klassiset ripsienpidennykset, ensilaitto",
-        "eur": 120,
+        "amount": 120,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Volyymiripset, ensilaitto",
-        "eur": 135,
+        "amount": 135,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Geelilakkaus (60 min)",
-        "eur": 60,
+        "amount": 60,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Rakennekynnet (150 min)",
-        "eur": 130,
+        "amount": 130,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Environ Vitamiinikasvohoito 60 min",
-        "eur": 99,
+        "amount": 99,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Derma SR happohoito 60 min",
-        "eur": 87,
+        "amount": 87,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Hydrafacial Signature Light 30 min",
-        "eur": 123,
+        "amount": 123,
         "from": false
       }
     ],
@@ -214,13 +214,13 @@
       {
         "service": "geelikynnet",
         "label": "Oman kynnen geelivahvistus ranskalainen tai väri",
-        "eur": 66,
+        "amount": 66,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Pidennykset",
-        "eur": 127,
+        "amount": 127,
         "from": false
       }
     ],
@@ -247,19 +247,19 @@
       {
         "service": "geelikynnet",
         "label": "Gel Manicure + Colour",
-        "eur": 80,
+        "amount": 80,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Gel Colour (no manicure)",
-        "eur": 70,
+        "amount": 70,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Nail Extensions (all inclusive)",
-        "eur": 140,
+        "amount": 140,
         "from": false
       }
     ],
@@ -287,37 +287,37 @@
       {
         "service": "ripsienpidennykset",
         "label": "Klassiset ripset, uudet",
-        "eur": 68,
+        "amount": 68,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Hybridiripset, uudet",
-        "eur": 71,
+        "amount": 71,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Volyymiripset, uudet",
-        "eur": 78,
+        "amount": 78,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Geelilakkaus, uudet (kädet)",
-        "eur": 30,
+        "amount": 30,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Rakennekynnet uudet",
-        "eur": 55,
+        "amount": 55,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Geelikynnet uudet",
-        "eur": 70,
+        "amount": 70,
         "from": false
       }
     ],
@@ -345,31 +345,31 @@
       {
         "service": "ripsienpidennykset",
         "label": "Klassiset ripsienpidennykset",
-        "eur": 60,
+        "amount": 60,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Hybridiripsienpidennykset",
-        "eur": 80,
+        "amount": 80,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Venäläiset volyymiripset",
-        "eur": 90,
+        "amount": 90,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Geelilakkaus, uudet",
-        "eur": 40,
+        "amount": 40,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Rakennekynnet uudet, lyhyet (geeli tai akryyli, yksivärinen geelilakkaus)",
-        "eur": 65,
+        "amount": 65,
         "from": false
       }
     ],
@@ -396,19 +396,19 @@
       {
         "service": "ripsienpidennykset",
         "label": "Ripsienpidennys Klassinen",
-        "eur": 80,
+        "amount": 80,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Hybridi-Ripsienpidennykset",
-        "eur": 85,
+        "amount": 85,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Ripsienpidennys Volyymi",
-        "eur": 95,
+        "amount": 95,
         "from": false
       }
     ],
@@ -436,31 +436,31 @@
       {
         "service": "ripsienpidennykset",
         "label": "Lash extensions classic",
-        "eur": 65,
+        "amount": 65,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Lash extensions volume",
-        "eur": 75,
+        "amount": 75,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Lash extensions hybrid",
-        "eur": 79,
+        "amount": 79,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "New gel polish",
-        "eur": 35,
+        "amount": 35,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Artificial nails new (gel or acrylic)",
-        "eur": 60,
+        "amount": 60,
         "from": false
       }
     ],
@@ -510,31 +510,31 @@
       {
         "service": "ripsienpidennykset",
         "label": "Klassiset ripsienpidennykset 1:1",
-        "eur": 55,
+        "amount": 55,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Klassiset YY-kuituripset, uudet",
-        "eur": 60,
+        "amount": 60,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Hybridiripset, uudet",
-        "eur": 65,
+        "amount": 65,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Geelilakkaus, uusi",
-        "eur": 27,
+        "amount": 27,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Rakennekynnet uudet",
-        "eur": 55,
+        "amount": 55,
         "from": false
       }
     ],
@@ -563,25 +563,25 @@
       {
         "service": "ripsienpidennykset",
         "label": "Ripsienpidennysten laitto",
-        "eur": 79,
+        "amount": 79,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Volyymiripsien laitto",
-        "eur": 89,
+        "amount": 89,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Geelilakkaus",
-        "eur": 40,
+        "amount": 40,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Uudet rakennekynnet akryylillä tai geelillä",
-        "eur": 75,
+        "amount": 75,
         "from": false
       }
     ],
@@ -609,19 +609,19 @@
       {
         "service": "ripsienpidennykset",
         "label": "Ripsienpidennykset klassiset",
-        "eur": 110,
+        "amount": 110,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Ripsienpidennykset hybridit",
-        "eur": 115,
+        "amount": 115,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Ripsienpidennykset volyymit",
-        "eur": 120,
+        "amount": 120,
         "from": false
       }
     ],
@@ -649,31 +649,31 @@
       {
         "service": "geelikynnet",
         "label": "Geelilakkaus, värilakkaus",
-        "eur": 55,
+        "amount": 55,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Geelilakkaus, ranskalainen lakkaus",
-        "eur": 68,
+        "amount": 68,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Ultraääni-ihonpuhdistus",
-        "eur": 89,
+        "amount": 89,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Neostrata Classic",
-        "eur": 95,
+        "amount": 95,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Fire & Ice -kasvohoito",
-        "eur": 96,
+        "amount": 96,
         "from": false
       }
     ],
@@ -702,31 +702,31 @@
       {
         "service": "ripsienpidennykset",
         "label": "Ripsienpidennys klassinen",
-        "eur": 75,
+        "amount": 75,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Ripsienpidennys volyymi",
-        "eur": 86,
+        "amount": 86,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Ripsienpidennys hybridi",
-        "eur": 86,
+        "amount": 86,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Geelilakkaus uudet",
-        "eur": 32,
+        "amount": 32,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Rakennekynnet uudet",
-        "eur": 61,
+        "amount": 61,
         "from": false
       }
     ],
@@ -754,31 +754,31 @@
       {
         "service": "ripsienpidennykset",
         "label": "Ripsienpidennys klassinen",
-        "eur": 115,
+        "amount": 115,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Ripsienpidennys volyymi",
-        "eur": 125,
+        "amount": 125,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Ripsienpidennys hybridi",
-        "eur": 125,
+        "amount": 125,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Geelilakkaus uudet",
-        "eur": 55,
+        "amount": 55,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Rakennekynnet uudet",
-        "eur": 85,
+        "amount": 85,
         "from": false
       }
     ],
@@ -806,37 +806,37 @@
       {
         "service": "ripsienpidennykset",
         "label": "Ripsipidennys Klassinen",
-        "eur": 110,
+        "amount": 110,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Ripsipidennys Hybridi / Volyymi",
-        "eur": 125,
+        "amount": 125,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Ripsipidennys Megavolyymi",
-        "eur": 140,
+        "amount": 140,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Kasvohoito 60 min",
-        "eur": 89,
+        "amount": 89,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Kasvohoito 90 min",
-        "eur": 109,
+        "amount": 109,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Nuorison ihonpuhdistus n. 50 min",
-        "eur": 73,
+        "amount": 73,
         "from": false
       }
     ],
@@ -866,43 +866,43 @@
       {
         "service": "ripsienpidennykset",
         "label": "Klassiset ripsienpidennykset (harjoitteluhinta)",
-        "eur": 40,
+        "amount": 40,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Hybridiripset (harjoitteluhinta)",
-        "eur": 40,
+        "amount": 40,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Kevyet volyymiripset 2D-4D (harjoitteluhinta)",
-        "eur": 45,
+        "amount": 45,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Täydellinen kasvohoito 75 min",
-        "eur": 120,
+        "amount": 120,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Mekaaninen ihonpuhdistus 60 min",
-        "eur": 85,
+        "amount": 85,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Timanttihionta 45 min",
-        "eur": 85,
+        "amount": 85,
         "from": false
       },
       {
         "service": "meikkaus",
         "label": "Juhlameikki (ilta- ja kuvausmeikki)",
-        "eur": 95,
+        "amount": 95,
         "from": false
       }
     ],
@@ -933,37 +933,37 @@
       {
         "service": "ripsienpidennykset",
         "label": "Classic lash extensions (new)",
-        "eur": 70,
+        "amount": 70,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Hybrid lash extensions (new)",
-        "eur": 79,
+        "amount": 79,
         "from": false
       },
       {
         "service": "ripsienpidennykset",
         "label": "Volume lash extensions (new)",
-        "eur": 89,
+        "amount": 89,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Gel polish (new)",
-        "eur": 35,
+        "amount": 35,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Acrylic nails (new)",
-        "eur": 60,
+        "amount": 60,
         "from": false
       },
       {
         "service": "geelikynnet",
         "label": "Gel nails (new)",
-        "eur": 75,
+        "amount": 75,
         "from": false
       }
     ],
@@ -990,19 +990,19 @@
       {
         "service": "hieronta",
         "label": "Klassinen hieronta 60 min",
-        "eur": 65,
+        "amount": 65,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Klassinen hieronta 90 min",
-        "eur": 95,
+        "amount": 95,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Urheiluhieronta 60 min",
-        "eur": 75,
+        "amount": 75,
         "from": false
       }
     ],
@@ -1030,19 +1030,19 @@
       {
         "service": "kasvohoidot",
         "label": "Kasvohoito räätälöitynä 60 min",
-        "eur": 99,
+        "amount": 99,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Kasvohoito Detox effect syväpuhdistava 70 min",
-        "eur": 115,
+        "amount": 115,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Signature Light Hydrafacial 30 min",
-        "eur": 125,
+        "amount": 125,
         "from": false
       }
     ],
@@ -1072,19 +1072,19 @@
       {
         "service": "hieronta",
         "label": "Klassinen kokovartalohieronta",
-        "eur": 130,
+        "amount": 130,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Aromaattinen vartalohieronta",
-        "eur": 110,
+        "amount": 110,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "LÄMPÖ Selkä-hartia-päähieronta 55 min",
-        "eur": 100,
+        "amount": 100,
         "from": false
       }
     ],
@@ -1113,19 +1113,19 @@
       {
         "service": "hieronta",
         "label": "Hieronta 45 min",
-        "eur": 57.5,
+        "amount": 57.5,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Hieronta 60 min",
-        "eur": 67.5,
+        "amount": 67.5,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Hieronta 90 min",
-        "eur": 92.5,
+        "amount": 92.5,
         "from": false
       }
     ],
@@ -1153,19 +1153,19 @@
       {
         "service": "hieronta",
         "label": "Klassinen- ja urheiluhieronta 45 min",
-        "eur": 65,
+        "amount": 65,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Klassinen- ja urheiluhieronta 60 min",
-        "eur": 75,
+        "amount": 75,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Klassinen- ja urheiluhieronta 90 min",
-        "eur": 100,
+        "amount": 100,
         "from": false
       }
     ],
@@ -1192,19 +1192,19 @@
       {
         "service": "hieronta",
         "label": "Klassinen hieronta 45 min",
-        "eur": 74,
+        "amount": 74,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Kokovartalohieronta 60 min",
-        "eur": 94,
+        "amount": 94,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Perinteinen thai-hieronta 60 min",
-        "eur": 94,
+        "amount": 94,
         "from": false
       }
     ],
@@ -1231,19 +1231,19 @@
       {
         "service": "hieronta",
         "label": "Hieronta 45 min",
-        "eur": 52,
+        "amount": 52,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Hieronta 60 min",
-        "eur": 64,
+        "amount": 64,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Hieronta 90 min",
-        "eur": 88,
+        "amount": 88,
         "from": false
       }
     ],
@@ -1291,7 +1291,7 @@
       {
         "service": "hieronta",
         "label": "Klassinen hieronta (alk. 45 min)",
-        "eur": 65,
+        "amount": 65,
         "from": true
       }
     ],
@@ -1318,19 +1318,19 @@
       {
         "service": "hieronta",
         "label": "Hieronta 50 min",
-        "eur": 53,
+        "amount": 53,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Hieronta 60 min",
-        "eur": 61,
+        "amount": 61,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Hieronta 90 min",
-        "eur": 87,
+        "amount": 87,
         "from": false
       }
     ],
@@ -1356,19 +1356,19 @@
       {
         "service": "hieronta",
         "label": "Hieronta 45 min",
-        "eur": 52,
+        "amount": 52,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Hieronta 60 min",
-        "eur": 64,
+        "amount": 64,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Hieronta 90 min",
-        "eur": 88,
+        "amount": 88,
         "from": false
       }
     ],
@@ -1395,19 +1395,19 @@
       {
         "service": "hieronta",
         "label": "Hieronta 45 min",
-        "eur": 57.5,
+        "amount": 57.5,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Hieronta 60 min",
-        "eur": 67.5,
+        "amount": 67.5,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Hieronta 90 min",
-        "eur": 92.5,
+        "amount": 92.5,
         "from": false
       }
     ],
@@ -1435,19 +1435,19 @@
       {
         "service": "hieronta",
         "label": "Klassinen- ja urheiluhieronta 45 min",
-        "eur": 50,
+        "amount": 50,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Klassinen- ja urheiluhieronta 60 min",
-        "eur": 60,
+        "amount": 60,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Klassinen- ja urheiluhieronta 90 min",
-        "eur": 90,
+        "amount": 90,
         "from": false
       }
     ],
@@ -1474,19 +1474,19 @@
       {
         "service": "hieronta",
         "label": "Klassinen hieronta / urheiluhieronta 45 min",
-        "eur": 57,
+        "amount": 57,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Klassinen hieronta / urheiluhieronta 60 min",
-        "eur": 67,
+        "amount": 67,
         "from": false
       },
       {
         "service": "hieronta",
         "label": "Klassinen hieronta / urheiluhieronta 90 min",
-        "eur": 87,
+        "amount": 87,
         "from": false
       }
     ],
@@ -1513,19 +1513,19 @@
       {
         "service": "hieronta",
         "label": "Hieronta 25 min",
-        "eur": 35,
+        "amount": 35,
         "from": true
       },
       {
         "service": "hieronta",
         "label": "Hieronta 50 min",
-        "eur": 68,
+        "amount": 68,
         "from": true
       },
       {
         "service": "hieronta",
         "label": "Hieronta 75 min",
-        "eur": 99,
+        "amount": 99,
         "from": true
       }
     ],
@@ -1553,13 +1553,13 @@
       {
         "service": "kasvohoidot",
         "label": "Ihonpuhdistus 90 min",
-        "eur": 89,
+        "amount": 89,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Nuorison ihonpuhdistus 75 min",
-        "eur": 78,
+        "amount": 78,
         "from": false
       }
     ],
@@ -1605,7 +1605,7 @@
       {
         "service": "kasvohoidot",
         "label": "Kasvohoidot",
-        "eur": 109,
+        "amount": 109,
         "from": true
       }
     ],
@@ -1633,19 +1633,19 @@
       {
         "service": "kasvohoidot",
         "label": "Le Grand Classique 90 min",
-        "eur": 110,
+        "amount": 110,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Hydralessence 60 min",
-        "eur": 102,
+        "amount": 102,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Purity Treatment 60 min",
-        "eur": 98,
+        "amount": 98,
         "from": false
       }
     ],
@@ -1672,19 +1672,19 @@
       {
         "service": "kasvohoidot",
         "label": "Täydellinen kasvohoito 90 min",
-        "eur": 100,
+        "amount": 100,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Ihonpuhdistus 70 min",
-        "eur": 80,
+        "amount": 80,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Hemmottelun hetki 60 min",
-        "eur": 75,
+        "amount": 75,
         "from": false
       }
     ],
@@ -1710,19 +1710,19 @@
       {
         "service": "kasvohoidot",
         "label": "Kasvohoito Lakshmi",
-        "eur": 85,
+        "amount": 85,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Kasvohoito Aloha",
-        "eur": 110,
+        "amount": 110,
         "from": false
       },
       {
         "service": "kasvohoidot",
         "label": "Kasvohoito Teineille",
-        "eur": 60,
+        "amount": 60,
         "from": false
       }
     ],
@@ -1748,13 +1748,13 @@
       {
         "service": "kampaamo",
         "label": "Hiustenleikkaus",
-        "eur": 74,
+        "amount": 74,
         "from": true
       },
       {
         "service": "kampaamo",
         "label": "Klassinen värjäys tai touch up -raidoitus",
-        "eur": 111,
+        "amount": 111,
         "from": true
       }
     ],
@@ -1782,19 +1782,19 @@
       {
         "service": "kampaamo",
         "label": "Naisten hiustenleikkaus",
-        "eur": 65,
+        "amount": 65,
         "from": true
       },
       {
         "service": "kampaamo",
         "label": "Tyviväri",
-        "eur": 80,
+        "amount": 80,
         "from": true
       },
       {
         "service": "kampaamo",
         "label": "Väri ja leikkaus, lyhyt",
-        "eur": 100,
+        "amount": 100,
         "from": true
       }
     ],
@@ -1820,13 +1820,13 @@
       {
         "service": "kampaamo",
         "label": "Leikkaus",
-        "eur": 49,
+        "amount": 49,
         "from": true
       },
       {
         "service": "kampaamo",
         "label": "Hiusten värjäys ja leikkaus, lyhyet",
-        "eur": 154,
+        "amount": 154,
         "from": true
       }
     ],
@@ -1854,19 +1854,19 @@
       {
         "service": "kampaamo",
         "label": "Leikkaukset",
-        "eur": 20,
+        "amount": 20,
         "from": true
       },
       {
         "service": "kampaamo",
         "label": "Värjäykset",
-        "eur": 60,
+        "amount": 60,
         "from": true
       },
       {
         "service": "kampaamo",
         "label": "Raidat & balayage",
-        "eur": 95,
+        "amount": 95,
         "from": true
       }
     ],
@@ -1892,19 +1892,19 @@
       {
         "service": "kampaamo",
         "label": "Hiustenleikkaus",
-        "eur": 87,
+        "amount": 87,
         "from": false
       },
       {
         "service": "kampaamo",
         "label": "Värjäys, lyhyet hiukset (ei sis. leikkausta)",
-        "eur": 138,
+        "amount": 138,
         "from": false
       },
       {
         "service": "kampaamo",
         "label": "Raidoitus ja moniväripaketti, lyhyet hiukset",
-        "eur": 188,
+        "amount": 188,
         "from": false
       }
     ],
@@ -1930,19 +1930,19 @@
       {
         "service": "kampaamo",
         "label": "Kampaamotyö (sis. pesu + föönaus)",
-        "eur": 56,
+        "amount": 56,
         "from": false
       },
       {
         "service": "kampaamo",
         "label": "Värjäys, lyhyet hiukset",
-        "eur": 98,
+        "amount": 98,
         "from": false
       },
       {
         "service": "kampaamo",
         "label": "Raidat, lyhyet hiukset",
-        "eur": 106,
+        "amount": 106,
         "from": false
       }
     ],
@@ -1970,19 +1970,19 @@
       {
         "service": "kampaamo",
         "label": "Hiustenleikkaus",
-        "eur": 65,
+        "amount": 65,
         "from": false
       },
       {
         "service": "kampaamo",
         "label": "Väri, föönaus lyhyet",
-        "eur": 85,
+        "amount": 85,
         "from": false
       },
       {
         "service": "kampaamo",
         "label": "Raidat, leikkaus",
-        "eur": 110,
+        "amount": 110,
         "from": true
       }
     ],
@@ -2010,19 +2010,19 @@
       {
         "service": "kampaamo",
         "label": "Kampaamoleikkaus, lyhyet",
-        "eur": 70,
+        "amount": 70,
         "from": false
       },
       {
         "service": "kampaamo",
         "label": "Väri ja leikkaus, lyhyet",
-        "eur": 155,
+        "amount": 155,
         "from": false
       },
       {
         "service": "kampaamo",
         "label": "Express raidat 90 min",
-        "eur": 135,
+        "amount": 135,
         "from": false
       }
     ],
@@ -2051,37 +2051,37 @@
       {
         "service": "kampaamo",
         "label": "Pesu, leikkaus ja fön",
-        "eur": 56,
+        "amount": 56,
         "from": false
       },
       {
         "service": "kampaamo",
         "label": "Väri ja fön",
-        "eur": 90,
+        "amount": 90,
         "from": true
       },
       {
         "service": "kampaamo",
         "label": "Väri, leikkaus ja fön",
-        "eur": 119,
+        "amount": 119,
         "from": true
       },
       {
         "service": "meikkaus",
         "label": "Päivämeikki",
-        "eur": 45,
+        "amount": 45,
         "from": true
       },
       {
         "service": "meikkaus",
         "label": "Iltameikki",
-        "eur": 60,
+        "amount": 60,
         "from": true
       },
       {
         "service": "meikkaus",
         "label": "Häämeikki",
-        "eur": 75,
+        "amount": 75,
         "from": true
       }
     ],
@@ -2148,19 +2148,19 @@
       {
         "service": "kampaamo",
         "label": "Hiustenleikkaus (sis. pesun)",
-        "eur": 44,
+        "amount": 44,
         "from": true
       },
       {
         "service": "kampaamo",
         "label": "Väri / raidat",
-        "eur": 109,
+        "amount": 109,
         "from": true
       },
       {
         "service": "kampaamo",
         "label": "Väri ja leikkaus / Raidat ja leikkaus",
-        "eur": 125,
+        "amount": 125,
         "from": true
       }
     ],
@@ -2187,19 +2187,19 @@
       {
         "service": "kampaamo",
         "label": "Kampaamoleikkaus",
-        "eur": 68,
+        "amount": 68,
         "from": false
       },
       {
         "service": "kampaamo",
         "label": "Väri ja leikkaus, lyhyet",
-        "eur": 136,
+        "amount": 136,
         "from": false
       },
       {
         "service": "kampaamo",
         "label": "Raidat ja leikkaus, lyhyet (sis. sävytyksen)",
-        "eur": 145,
+        "amount": 145,
         "from": false
       }
     ],
@@ -2226,19 +2226,19 @@
       {
         "service": "kampaamo",
         "label": "Kampaamoleikkaus",
-        "eur": 57,
+        "amount": 57,
         "from": false
       },
       {
         "service": "kampaamo",
         "label": "Väri (lyhyet)",
-        "eur": 95,
+        "amount": 95,
         "from": false
       },
       {
         "service": "kampaamo",
         "label": "Raidat (lyhyet)",
-        "eur": 115,
+        "amount": 115,
         "from": false
       }
     ],
@@ -2267,19 +2267,19 @@
       {
         "service": "kampaamo",
         "label": "Naisten hiustenleikkaus",
-        "eur": 46,
+        "amount": 46,
         "from": false
       },
       {
         "service": "kampaamo",
         "label": "Koko pään väri ja leikkaus, lyhyet",
-        "eur": 125,
+        "amount": 125,
         "from": false
       },
       {
         "service": "kampaamo",
         "label": "Koko pään vaalennus ja leikkaus, lyhyet",
-        "eur": 145,
+        "amount": 145,
         "from": false
       }
     ],
@@ -2306,19 +2306,19 @@
       {
         "service": "kampaamo",
         "label": "Kampaamoleikkaus (sis. pesun)",
-        "eur": 56,
+        "amount": 56,
         "from": false
       },
       {
         "service": "kampaamo",
         "label": "Väri (lyhyet)",
-        "eur": 127,
+        "amount": 127,
         "from": false
       },
       {
         "service": "kampaamo",
         "label": "Raidat ja leikkaus (lyhyet)",
-        "eur": 138,
+        "amount": 138,
         "from": false
       }
     ],
@@ -2365,19 +2365,19 @@
       {
         "service": "kampaamo",
         "label": "Leikkaukset",
-        "eur": 40,
+        "amount": 40,
         "from": true
       },
       {
         "service": "kampaamo",
         "label": "Väri",
-        "eur": 104,
+        "amount": 104,
         "from": true
       },
       {
         "service": "kampaamo",
         "label": "Raidat",
-        "eur": 143,
+        "amount": 143,
         "from": true
       }
     ],
@@ -2405,19 +2405,19 @@
       {
         "service": "parturi",
         "label": "Basic haircut",
-        "eur": 39.5,
+        "amount": 39.5,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Beard and moustache trimming",
-        "eur": 22.5,
+        "amount": 22.5,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Maintenance package (Basic haircut + beard and moustache trimming)",
-        "eur": 50.5,
+        "amount": 50.5,
         "from": false
       }
     ],
@@ -2445,19 +2445,19 @@
       {
         "service": "parturi",
         "label": "Basic haircut",
-        "eur": 39.5,
+        "amount": 39.5,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Beard and moustache trimming",
-        "eur": 22.5,
+        "amount": 22.5,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Maintenance package (Basic haircut + beard and moustache trimming)",
-        "eur": 50.5,
+        "amount": 50.5,
         "from": false
       }
     ],
@@ -2485,19 +2485,19 @@
       {
         "service": "parturi",
         "label": "Basic haircut",
-        "eur": 39.5,
+        "amount": 39.5,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Beard and moustache trimming",
-        "eur": 22.5,
+        "amount": 22.5,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Maintenance package (Basic haircut + beard and moustache trimming)",
-        "eur": 50.5,
+        "amount": 50.5,
         "from": false
       }
     ],
@@ -2525,13 +2525,13 @@
       {
         "service": "parturi",
         "label": "M Cut",
-        "eur": 36,
+        "amount": 36,
         "from": false
       },
       {
         "service": "parturi",
         "label": "M Beard",
-        "eur": 24,
+        "amount": 24,
         "from": false
       }
     ],
@@ -2558,13 +2558,13 @@
       {
         "service": "parturi",
         "label": "Hair Cut (Professional)",
-        "eur": 40,
+        "amount": 40,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Beard Trim (Professional)",
-        "eur": 38,
+        "amount": 38,
         "from": false
       }
     ],
@@ -2591,19 +2591,19 @@
       {
         "service": "parturi",
         "label": "Hiustenleikkaus",
-        "eur": 38,
+        "amount": 38,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Parran trimmaus",
-        "eur": 24,
+        "amount": 24,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Hiustenleikkaus & parrantrimmaus",
-        "eur": 54,
+        "amount": 54,
         "from": false
       }
     ],
@@ -2630,19 +2630,19 @@
       {
         "service": "parturi",
         "label": "Basic haircut",
-        "eur": 39.5,
+        "amount": 39.5,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Beard and moustache trimming",
-        "eur": 22.5,
+        "amount": 22.5,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Maintenance package (Basic haircut + beard and moustache trimming)",
-        "eur": 50.5,
+        "amount": 50.5,
         "from": false
       }
     ],
@@ -2670,13 +2670,13 @@
       {
         "service": "parturi",
         "label": "Parturileikkaus",
-        "eur": 20,
+        "amount": 20,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Parran ja viiksien muotoilu",
-        "eur": 15,
+        "amount": 15,
         "from": false
       }
     ],
@@ -2703,19 +2703,19 @@
       {
         "service": "parturi",
         "label": "Haircut",
-        "eur": 20,
+        "amount": 20,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Beard Trim & Shaping",
-        "eur": 20,
+        "amount": 20,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Skin Fade",
-        "eur": 30,
+        "amount": 30,
         "from": false
       }
     ],
@@ -2741,19 +2741,19 @@
       {
         "service": "parturi",
         "label": "Hair cutting service (less than 6 weeks)",
-        "eur": 45,
+        "amount": 45,
         "from": true
       },
       {
         "service": "parturi",
         "label": "Beard trim",
-        "eur": 42,
+        "amount": 42,
         "from": true
       },
       {
         "service": "parturi",
         "label": "Grooming package",
-        "eur": 88,
+        "amount": 88,
         "from": false
       }
     ],
@@ -2781,13 +2781,13 @@
       {
         "service": "parturi",
         "label": "Parturileikkaus",
-        "eur": 30,
+        "amount": 30,
         "from": true
       },
       {
         "service": "parturi",
         "label": "Parran muotoilu",
-        "eur": 15,
+        "amount": 15,
         "from": false
       }
     ],
@@ -2833,7 +2833,7 @@
       {
         "service": "parturi",
         "label": "Leikkaus, parturipalvelu (sis. pesun)",
-        "eur": 35,
+        "amount": 35,
         "from": false
       }
     ],
@@ -2859,19 +2859,19 @@
       {
         "service": "parturi",
         "label": "Haircut",
-        "eur": 25,
+        "amount": 25,
         "from": true
       },
       {
         "service": "parturi",
         "label": "Beard Shaping",
-        "eur": 20,
+        "amount": 20,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Blade Shave",
-        "eur": 15,
+        "amount": 15,
         "from": false
       }
     ],
@@ -2899,19 +2899,19 @@
       {
         "service": "parturi",
         "label": "Barber Cut",
-        "eur": 30,
+        "amount": 30,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Beard Trim",
-        "eur": 20,
+        "amount": 20,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Beard & Moustache Trim",
-        "eur": 25,
+        "amount": 25,
         "from": false
       }
     ],
@@ -2937,19 +2937,19 @@
       {
         "service": "parturi",
         "label": "Basic haircut",
-        "eur": 39.5,
+        "amount": 39.5,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Beard and moustache trimming",
-        "eur": 22.5,
+        "amount": 22.5,
         "from": false
       },
       {
         "service": "parturi",
         "label": "Maintenance package (Basic haircut + beard and moustache trimming)",
-        "eur": 50.5,
+        "amount": 50.5,
         "from": false
       }
     ],
@@ -2977,13 +2977,13 @@
       {
         "service": "parturi",
         "label": "M Cut",
-        "eur": 36,
+        "amount": 36,
         "from": false
       },
       {
         "service": "parturi",
         "label": "M Beard",
-        "eur": 24,
+        "amount": 24,
         "from": false
       }
     ],
@@ -3010,19 +3010,19 @@
       {
         "service": "meikkaus",
         "label": "Päivämeikki",
-        "eur": 69,
+        "amount": 69,
         "from": true
       },
       {
         "service": "meikkaus",
         "label": "Juhla/iltameikki",
-        "eur": 90,
+        "amount": 90,
         "from": true
       },
       {
         "service": "meikkaus",
         "label": "Häämeikki",
-        "eur": 125,
+        "amount": 125,
         "from": true
       }
     ],
@@ -3050,7 +3050,7 @@
       {
         "service": "meikkaus",
         "label": "Juhlameikki",
-        "eur": 130,
+        "amount": 130,
         "from": false
       }
     ],
@@ -3097,19 +3097,19 @@
       {
         "service": "meikkaus",
         "label": "Arkimeikki",
-        "eur": 90,
+        "amount": 90,
         "from": true
       },
       {
         "service": "meikkaus",
         "label": "Juhlameikki",
-        "eur": 115,
+        "amount": 115,
         "from": true
       },
       {
         "service": "meikkaus",
         "label": "Häämeikki (sis. koemeikin)",
-        "eur": 220,
+        "amount": 220,
         "from": true
       }
     ],
@@ -3156,7 +3156,7 @@
       {
         "service": "meikkaus",
         "label": "Meikkaus",
-        "eur": 125,
+        "amount": 125,
         "from": false
       }
     ],
@@ -3183,19 +3183,19 @@
       {
         "service": "meikkaus",
         "label": "Päivämeikki",
-        "eur": 56,
+        "amount": 56,
         "from": false
       },
       {
         "service": "meikkaus",
         "label": "Juhlameikki",
-        "eur": 81,
+        "amount": 81,
         "from": false
       },
       {
         "service": "meikkaus",
         "label": "Häämeikki",
-        "eur": 121,
+        "amount": 121,
         "from": false
       }
     ],

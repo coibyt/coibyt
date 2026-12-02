@@ -51,9 +51,10 @@ export default async function HomePage({
     prisma.category.findMany({ take: 8 }),
     visitorCountry(),
   ]);
-  // Visitors in Finland go from a category to its Helsinki salon directory
-  // (/salongit/…), which lists far more salons than the VaraaAi-only search.
-  const categoryHref = (slug: string) => (country === "FI" ? directoryHrefForCategory(slug) : null);
+  // Visitors in Finland / Vietnam go from a category to the salon directory
+  // of Helsinki / Ho Chi Minh City, which lists far more salons than the
+  // VaraaAi-only search.
+  const categoryHref = (slug: string) => directoryHrefForCategory(slug, country);
   const perks = PERKS[(locale as "vi" | "en" | "fi")] ?? PERKS.en;
   const promo = homePromoStrings(locale);
   const chat = businessLandingStrings(locale).chat;

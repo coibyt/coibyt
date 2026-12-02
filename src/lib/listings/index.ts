@@ -1,28 +1,35 @@
-// Salon directory pages: /salongit/<service>/<place> (e.g. /fi/salongit/ripsienpidennykset/kamppi).
+// Salon directory pages, one set per market:
+//   Finland: /salongit/<service>/<place>  (e.g. /fi/salongit/ripsienpidennykset/kamppi)
+//   Vietnam: /salon/<service>/<place>     (e.g. /salon/noi-mi/quan-1)
 // Each page puts the salons that take bookings on VaraaAi first, then the
 // other salons of the area from src/content/listings (facts and prices
-// copied from the salons' OWN websites, with source and date), each with a
-// link to the salon's own booking page and a "claim this page" link.
+// copied from the salons' OWN websites or official pages, with source and
+// date), each with a link to the salon's own booking page and a "claim this
+// page" link.
 import helsinki from "@/content/listings/helsinki.json";
+import hoChiMinh from "@/content/listings/ho-chi-minh.json";
 
+/** The kind of service; also the Finnish market's URL slug. */
 export type ServiceSlug = "ripsienpidennykset" | "geelikynnet" | "hieronta" | "kasvohoidot" | "kampaamo" | "parturi" | "meikkaus";
-export type AreaSlug = "kamppi" | "hakaniemi" | "sornainen";
-export type PlaceSlug = AreaSlug | "helsinki";
 export type Lang = "vi" | "en" | "fi";
+export type MarketId = "fi" | "vn";
+type L = Record<Lang, string>;
 
 export interface ListingPrice {
-  service: ServiceSlug;
+  /** The market's URL slug of the service. */
+  service: string;
   label: string;
-  eur: number;
+  amount: number;
   from?: boolean;
 }
 
 export interface Listing {
   id: string;
   name: string;
-  area: AreaSlug;
+  area: string;
   address: string;
-  services: ServiceSlug[];
+  /** The market's URL slugs of the services. */
+  services: string[];
   website: string | null;
   bookingUrl: string | null;
   bookingPlatform: string | null;
@@ -33,14 +40,94 @@ export interface Listing {
   checkedAt: string;
 }
 
-export const LISTINGS = helsinki as Listing[];
-export const LISTING_IDS = new Set(LISTINGS.map((l) => l.id));
+export interface Market {
+  id: MarketId;
+  /** Path prefix of the pages, e.g. "/salongit". */
+  base: string;
+  /** The city page's slug, e.g. "helsinki". */
+  city: string;
+  currency: "EUR" | "VND";
+  areas: string[];
+  /** URL slug → kind of service, in the order shown. */
+  services: Record<string, ServiceSlug>;
+  listings: Listing[];
+  /** VaraaAi salons (Business.slug) shown first in each area. */
+  varaaai: Record<string, string[]>;
+  placeNames: Record<string, L>;
+  /** What follows an area's name in an English/Vietnamese heading ("Kamppi, Helsinki"). */
+  cityTail: L;
+  /** Vietnamese-market wording that differs from the kind's default name. */
+  names?: Partial<Record<string, Partial<L>>>;
+  phrases?: Partial<Record<string, Partial<L>>>;
+}
 
-export const SERVICES: ServiceSlug[] = ["ripsienpidennykset", "geelikynnet", "hieronta", "kasvohoidot", "kampaamo", "parturi", "meikkaus"];
-export const AREAS: AreaSlug[] = ["kamppi", "hakaniemi", "sornainen"];
-export const PLACES: PlaceSlug[] = ["helsinki", ...AREAS];
+export const MARKETS: Record<MarketId, Market> = {
+  fi: {
+    id: "fi",
+    base: "/salongit",
+    city: "helsinki",
+    currency: "EUR",
+    areas: ["kamppi", "hakaniemi", "sornainen"],
+    services: {
+      ripsienpidennykset: "ripsienpidennykset",
+      geelikynnet: "geelikynnet",
+      hieronta: "hieronta",
+      kasvohoidot: "kasvohoidot",
+      kampaamo: "kampaamo",
+      parturi: "parturi",
+      meikkaus: "meikkaus",
+    },
+    listings: helsinki as Listing[],
+    varaaai: {
+      kamppi: ["moja-beauty"],
+      hakaniemi: ["moja-beauty-hakaniemi"],
+      sornainen: ["moja-beauty-sornainen"],
+    },
+    placeNames: {
+      helsinki: { fi: "Helsinki", en: "Helsinki", vi: "Helsinki" },
+      kamppi: { fi: "Kamppi", en: "Kamppi", vi: "Kamppi" },
+      hakaniemi: { fi: "Hakaniemi", en: "Hakaniemi", vi: "Hakaniemi" },
+      sornainen: { fi: "Sörnäinen", en: "Sörnäinen", vi: "Sörnäinen" },
+    },
+    cityTail: { fi: "Helsinki", en: "Helsinki", vi: "Helsinki" },
+  },
+  vn: {
+    id: "vn",
+    base: "/salon",
+    city: "ho-chi-minh",
+    currency: "VND",
+    areas: ["quan-1", "quan-3", "phu-nhuan", "binh-thanh"],
+    services: {
+      "noi-mi": "ripsienpidennykset",
+      "lam-nail": "geelikynnet",
+      massage: "hieronta",
+      "cham-soc-da-mat": "kasvohoidot",
+      "lam-toc": "kampaamo",
+      "cat-toc-nam": "parturi",
+    },
+    listings: hoChiMinh as Listing[],
+    // The VaraaAi salons in Vietnam are demo salons so far — none shown first.
+    varaaai: {},
+    // "trang-diem" (make-up) is left out: almost every studio shows its address
+    // only on Facebook, and too few could be checked (2026-12-02).
+    placeNames: {
+      "ho-chi-minh": { vi: "TP. Hồ Chí Minh", en: "Ho Chi Minh City", fi: "Ho Chi Minh City" },
+      "quan-1": { vi: "Quận 1", en: "District 1", fi: "District 1" },
+      "quan-3": { vi: "Quận 3", en: "District 3", fi: "District 3" },
+      "phu-nhuan": { vi: "Phú Nhuận", en: "Phu Nhuan", fi: "Phu Nhuan" },
+      "binh-thanh": { vi: "Bình Thạnh", en: "Binh Thanh", fi: "Binh Thanh" },
+    },
+    cityTail: { vi: "TP.HCM", en: "Ho Chi Minh City", fi: "Ho Chi Minh City" },
+    names: { "lam-nail": { vi: "Làm nail" } },
+    phrases: { "lam-nail": { vi: "làm nail" } },
+  },
+};
 
-/** VaraaAi category each directory service belongs to. */
+export const ALL_LISTINGS = Object.values(MARKETS).flatMap((m) => m.listings);
+export const LISTING_IDS = new Set(ALL_LISTINGS.map((l) => l.id));
+export const VARAAAI_SLUGS = new Set(Object.values(MARKETS).flatMap((m) => Object.values(m.varaaai).flat()));
+
+/** VaraaAi category each kind of service belongs to. */
 export const SERVICE_CATEGORY: Record<ServiceSlug, string> = {
   ripsienpidennykset: "eyebrows-lashes",
   geelikynnet: "nails",
@@ -51,7 +138,7 @@ export const SERVICE_CATEGORY: Record<ServiceSlug, string> = {
   meikkaus: "makeup",
 };
 
-/** Which of a salon's own VaraaAi services count as this directory service. */
+/** Which of a salon's own VaraaAi services count as this kind of service. */
 export const SERVICE_MATCH: Record<ServiceSlug, RegExp> = {
   ripsienpidennykset: /ripsienpidenn|ripset|ripsi|lash|nối mi|noi mi|\bmi\b/i,
   geelikynnet: /geeli|rakenne|kynn|kynsi|gel|nail|móng|mong|akryyli|acryl/i,
@@ -74,38 +161,42 @@ export const SERVICE_EXCLUDE: Record<ServiceSlug, RegExp> = {
   meikkaus: /poisto|removal|kestopigment|microblading/i,
 };
 
-/** VaraaAi salons (Business.slug) shown first in each area. */
-export const VARAAAI_SALONS: Record<AreaSlug, string[]> = {
-  kamppi: ["moja-beauty"],
-  hakaniemi: ["moja-beauty-hakaniemi"],
-  sornainen: ["moja-beauty-sornainen"],
-};
-
-export function isService(s: string): s is ServiceSlug {
-  return (SERVICES as string[]).includes(s);
+export function serviceSlugs(m: Market) {
+  return Object.keys(m.services);
 }
-export function isPlace(s: string): s is PlaceSlug {
-  return (PLACES as string[]).includes(s);
+export function places(m: Market) {
+  return [m.city, ...m.areas];
 }
-export function areasOf(place: PlaceSlug): AreaSlug[] {
-  return place === "helsinki" ? AREAS : [place];
+export function isService(m: Market, s: string) {
+  return Object.prototype.hasOwnProperty.call(m.services, s);
 }
-export function listingsFor(service: ServiceSlug, place: PlaceSlug) {
-  const areas = areasOf(place);
-  return LISTINGS.filter((l) => areas.includes(l.area) && l.services.includes(service));
+export function isPlace(m: Market, p: string) {
+  return places(m).includes(p);
+}
+export function kindOf(m: Market, s: string): ServiceSlug {
+  return m.services[s];
+}
+export function areasOf(m: Market, place: string): string[] {
+  return place === m.city ? m.areas : [place];
+}
+export function listingsFor(m: Market, service: string, place: string) {
+  const areas = areasOf(m, place);
+  return m.listings.filter((l) => areas.includes(l.area) && l.services.includes(service));
+}
+export function varaaaiSlugsFor(m: Market, place: string) {
+  return areasOf(m, place).flatMap((a) => m.varaaai[a] ?? []);
+}
+export function pagePath(m: Market, service: string, place: string) {
+  return `${m.base}/${service}/${place}`;
 }
 export function langOf(locale: string): Lang {
   return locale === "fi" || locale === "en" ? locale : "vi";
 }
+export function placeName(m: Market, place: string, lang: Lang) {
+  return m.placeNames[place]?.[lang] ?? place;
+}
 
-export const PLACE_NAME: Record<PlaceSlug, string> = {
-  helsinki: "Helsinki",
-  kamppi: "Kamppi",
-  hakaniemi: "Hakaniemi",
-  sornainen: "Sörnäinen",
-};
-
-const SERVICE_NAME: Record<ServiceSlug, Record<Lang, string>> = {
+const SERVICE_NAME: Record<ServiceSlug, L> = {
   ripsienpidennykset: { fi: "Ripsienpidennykset", en: "Eyelash extensions", vi: "Nối mi" },
   geelikynnet: { fi: "Geelikynnet", en: "Gel nails", vi: "Làm móng gel" },
   hieronta: { fi: "Hieronta", en: "Massage", vi: "Massage" },
@@ -114,12 +205,12 @@ const SERVICE_NAME: Record<ServiceSlug, Record<Lang, string>> = {
   parturi: { fi: "Parturi", en: "Barbers", vi: "Cắt tóc nam" },
   meikkaus: { fi: "Meikkaus", en: "Make-up", vi: "Trang điểm" },
 };
-export function serviceName(service: ServiceSlug, lang: Lang) {
-  return SERVICE_NAME[service][lang];
+export function serviceName(m: Market, service: string, lang: Lang) {
+  return m.names?.[service]?.[lang] ?? SERVICE_NAME[kindOf(m, service)][lang];
 }
 
 /** The service inside a sentence ("tekee ripsienpidennyksiä"). */
-const SERVICE_PHRASE: Record<ServiceSlug, Record<Lang, string>> = {
+const SERVICE_PHRASE: Record<ServiceSlug, L> = {
   ripsienpidennykset: { fi: "ripsienpidennyksiä", en: "eyelash extensions", vi: "nối mi" },
   geelikynnet: { fi: "geelilakkauksia ja rakennekynsiä", en: "gel polish and nail extensions", vi: "sơn gel và đắp móng" },
   hieronta: { fi: "hierontaa", en: "massage", vi: "massage" },
@@ -128,8 +219,8 @@ const SERVICE_PHRASE: Record<ServiceSlug, Record<Lang, string>> = {
   parturi: { fi: "parturipalveluja", en: "men's haircuts", vi: "cắt tóc nam" },
   meikkaus: { fi: "meikkauksia", en: "make-up", vi: "trang điểm" },
 };
-export function servicePhrase(service: ServiceSlug, lang: Lang) {
-  return SERVICE_PHRASE[service][lang];
+export function servicePhrase(m: Market, service: string, lang: Lang) {
+  return m.phrases?.[service]?.[lang] ?? SERVICE_PHRASE[kindOf(m, service)][lang];
 }
 
 export const PLATFORM_NAME: Record<string, string> = {
@@ -137,23 +228,25 @@ export const PLATFORM_NAME: Record<string, string> = {
   booksalon: "Booksalon",
   fresha: "Fresha",
   varaaheti: "Varaaheti",
+  facebook: "Facebook",
+  zalo: "Zalo",
 };
 
-/** "Ripsienpidennykset Kamppi" / "Eyelash extensions in Kamppi, Helsinki" / "Nối mi tại Kamppi, Helsinki". */
-export function pageHeading(service: ServiceSlug, place: PlaceSlug, lang: Lang) {
-  const s = serviceName(service, lang);
-  const p = PLACE_NAME[place];
-  const full = place === "helsinki" ? p : `${p}, Helsinki`;
+/** "Ripsienpidennykset Kamppi" / "Eyelash extensions in Kamppi, Helsinki" / "Nối mi Quận 1, TP.HCM". */
+export function pageHeading(m: Market, service: string, place: string, lang: Lang) {
+  const s = serviceName(m, service, lang);
+  const p = placeName(m, place, lang);
+  const full = place === m.city ? p : `${p}, ${m.cityTail[lang]}`;
   if (lang === "fi") return `${s} ${p}`;
   if (lang === "en") return `${s} in ${full}`;
-  return `${s} tại ${full}`;
+  return m.id === "vn" ? `${s} ${full}` : `${s} tại ${full}`;
 }
 
-export function fmtEur(n: number, lang: Lang) {
+export function fmtMoney(n: number, currency: Market["currency"], lang: Lang) {
   return new Intl.NumberFormat(lang === "fi" ? "fi-FI" : lang === "en" ? "en-IE" : "vi-VN", {
     style: "currency",
-    currency: "EUR",
-    maximumFractionDigits: n % 1 ? 2 : 0,
+    currency,
+    maximumFractionDigits: currency === "VND" || n % 1 === 0 ? 0 : 2,
   }).format(n);
 }
 
@@ -173,6 +266,7 @@ export const LISTING_STRINGS = {
     bookNow: "Varaa aika",
     rating: (avg: string, n: number) => `${avg} ★ (${n})`,
     othersTitle: (p: string) => `Muut salongit: ${p}`,
+    allTitle: (p: string) => `Salongit: ${p}`,
     othersSub: "Tiedot ja hinnat on koottu salonkien omilta verkkosivuilta. Varaus tehdään salongin omassa varausjärjestelmässä.",
     bookThere: "Varaa salongin sivulla",
     bookVia: (platform: string) => `Varaus: ${platform}`,
@@ -201,6 +295,7 @@ export const LISTING_STRINGS = {
     bookNow: "Book now",
     rating: (avg: string, n: number) => `${avg} ★ (${n})`,
     othersTitle: (p: string) => `More salons in ${p}`,
+    allTitle: (p: string) => `Salons in ${p}`,
     othersSub: "Details and prices come from each salon's own website. Booking happens in the salon's own booking system.",
     bookThere: "Book on the salon's page",
     bookVia: (platform: string) => `Booking: ${platform}`,
@@ -229,13 +324,14 @@ export const LISTING_STRINGS = {
     bookNow: "Đặt lịch",
     rating: (avg: string, n: number) => `${avg} ★ (${n})`,
     othersTitle: (p: string) => `Các tiệm khác ở ${p}`,
-    othersSub: "Thông tin và giá lấy từ website riêng của từng tiệm. Bạn đặt lịch trên hệ thống đặt lịch của chính tiệm đó.",
+    allTitle: (p: string) => `Các tiệm ở ${p}`,
+    othersSub: "Thông tin và giá lấy từ website hoặc trang chính thức của từng tiệm. Bạn đặt lịch trực tiếp với tiệm đó.",
     bookThere: "Đặt trên trang của tiệm",
     bookVia: (platform: string) => `Đặt qua: ${platform}`,
     website: "Website",
     call: "Gọi",
-    noPrices: "Xem giá trên website của tiệm",
-    priceSource: (date: string) => `Giá lấy từ website của tiệm, kiểm tra ngày ${date}. Hãy hỏi tiệm giá mới nhất.`,
+    noPrices: "Xem giá trên trang của tiệm",
+    priceSource: (date: string) => `Giá lấy từ trang riêng của tiệm, kiểm tra ngày ${date}. Hãy hỏi tiệm giá mới nhất.`,
     claim: "Đây là tiệm của bạn? Nhận trang miễn phí và nhận lịch hẹn trực tiếp, không mất hoa hồng.",
     claimCta: "Nhận trang này",
     otherPlaces: "Khu vực khác",
@@ -250,11 +346,12 @@ export const LISTING_STRINGS = {
 } as const;
 
 /** General, salon-independent answers — no prices claimed beyond the page's own data. */
-export function listingFaq(service: ServiceSlug, place: PlaceSlug, lang: Lang, range: { lo: string; hi: string } | null): [string, string][] {
-  const p = PLACE_NAME[place];
+export function listingFaq(m: Market, slug: string, place: string, lang: Lang, range: { lo: string; hi: string } | null): [string, string][] {
+  const service = kindOf(m, slug);
+  const p = placeName(m, place, lang);
   const extra = EXTRA_FAQ[service];
   if (extra) {
-    const name = serviceName(service, lang);
+    const name = serviceName(m, slug, lang);
     const price: [string, string] =
       lang === "fi"
         ? [`${name} ${p}: paljonko se maksaa?`, range ? `Tämän sivun salongeissa hinnat ovat noin ${range.lo}–${range.hi}. Tarkista ajantasainen hinta salongilta.` : "Katso salonkien hinnat yltä tai salongin omilta sivuilta."]
@@ -375,17 +472,11 @@ const EXTRA_FAQ: Partial<Record<ServiceSlug, Record<Lang, [string, string][]>>> 
   },
 };
 
-/** Directory page for a VaraaAi category (home page tiles, for visitors in Finland). */
-const CATEGORY_DIRECTORY: Record<string, ServiceSlug> = {
-  "eyebrows-lashes": "ripsienpidennykset",
-  nails: "geelikynnet",
-  "spa-massage": "hieronta",
-  skincare: "kasvohoidot",
-  "hair-salon": "kampaamo",
-  barber: "parturi",
-  makeup: "meikkaus",
-};
-export function directoryHrefForCategory(categorySlug: string): string | null {
-  const s = CATEGORY_DIRECTORY[categorySlug];
-  return s ? `/salongit/${s}/helsinki` : null;
+/** Directory city page for a VaraaAi category, for a visitor in `country`
+ * (home page tiles); null when that market has no directory or no such service. */
+export function directoryHrefForCategory(categorySlug: string, country: string | null): string | null {
+  const m = country === "FI" ? MARKETS.fi : country === "VN" ? MARKETS.vn : null;
+  if (!m) return null;
+  const slug = Object.keys(m.services).find((s) => SERVICE_CATEGORY[m.services[s]] === categorySlug);
+  return slug ? pagePath(m, slug, m.city) : null;
 }

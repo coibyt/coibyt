@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { clientIp, rateLimit } from "@/lib/rate-limit";
-import { LISTING_IDS, VARAAAI_SALONS } from "@/lib/listings";
+import { LISTING_IDS, VARAAAI_SLUGS } from "@/lib/listings";
 
 // Only these (tool, event) pairs are counted — anything else is ignored.
 const ALLOWED: Record<string, string[]> = {
@@ -19,7 +19,7 @@ const ALLOWED: Record<string, string[]> = {
 function listingEventOk(event: string) {
   const m = /^(out|claim|book):([a-z0-9-]{2,80})$/.exec(event);
   if (!m) return false;
-  return m[1] === "book" ? Object.values(VARAAAI_SALONS).flat().includes(m[2]) : LISTING_IDS.has(m[2]);
+  return m[1] === "book" ? VARAAAI_SLUGS.has(m[2]) : LISTING_IDS.has(m[2]);
 }
 
 /** Public — anonymous usage counters for the free marketing tools. */
