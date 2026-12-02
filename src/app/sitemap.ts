@@ -4,6 +4,7 @@ import { SEO_LOCALES, SITE, absoluteUrl, localizedUrl } from "@/lib/seo";
 import { coursePageSlugs, liveLessons } from "@/lib/academy";
 import { courseImage } from "@/lib/academy/course-media";
 import { wikiSitemap } from "@/lib/wiki/sitemap";
+import { PLACES, SERVICES, VARAAAI_SALONS, areasOf, listingsFor } from "@/lib/listings";
 
 // Built from the database on every request, so a new salon, product or
 // fanpage post is in the sitemap the moment it goes live — no rebuild.
@@ -143,6 +144,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...wikiSitemap().map((e) => ({ ...e, url: e.url.replace(/&/g, "&amp;") })),
     entry("/support", 0.4, "monthly"),
     entry("/directory", 0.3, "daily", newest),
+    // Salon directory (/salongit/<service>/<place>): only pages with enough salons to be indexed.
+    ...SERVICES.flatMap((s) => PLACES.map((pl) => ({ s, pl })))
+      .filter(({ s, pl }) => listingsFor(s, pl).length + areasOf(pl).flatMap((a) => VARAAAI_SALONS[a]).length >= 3)
+      .map(({ s, pl }) => entry(`/salongit/${s}/${pl}`, pl === "helsinki" ? 0.8 : 0.7, "weekly")),
     entry("/privacy", 0.2, "yearly"),
     entry("/terms", 0.2, "yearly"),
     ...categories.map((c) => entry(qs(c.slug), 0.8, "daily", byCategory.get(c.slug))),

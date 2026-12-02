@@ -1,0 +1,888 @@
+[
+  {
+    "id": "gaia-beauty-kamppi",
+    "name": "Gaia Beauty Kauneushoitola Kamppi",
+    "area": "kamppi",
+    "address": "Simonkatu 10 E 65, 00100 Helsinki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://gaiabeauty.fi/kauneushoitolat/kamppi/",
+    "bookingUrl": "https://gaiabeauty.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "+358 45 171 2368",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "eur": 65,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "eur": 75,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys hybridi",
+        "eur": 79,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "eur": 35,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet",
+        "eur": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gaiabeauty.fi/hinnasto-helsinki/",
+    "sourceUrls": [
+      "https://gaiabeauty.fi/kauneushoitolat/kamppi/",
+      "https://gaiabeauty.fi/hinnasto-helsinki/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "blue-lagoon-beauty-kamppi",
+    "name": "Blue Lagoon Beauty Kamppi",
+    "area": "kamppi",
+    "address": "Urho Kekkosen katu 1 (Kauppakeskus Kamppi, 5. krs), 00100 Helsinki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://bluelagoon.fi/",
+    "bookingUrl": "https://ajanvaraus.bluelagoonpos.com/",
+    "bookingPlatform": "other",
+    "phone": "010 5826 270",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "New lash extensions (2.5 h), 127–149 € depending on salon",
+        "eur": 127,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Gel polish (new & refills), 50–60 € depending on salon",
+        "eur": 50,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "New gel and acrygel nails, 103–129 € depending on salon",
+        "eur": 103,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://bluelagoon.fi/en/pricelist/",
+    "sourceUrls": [
+      "https://kamppihelsinki.fi/en/shops-and-services/beauty-and-health/blue-lagoon-beauty/-/f",
+      "https://bluelagoon.fi/en/salons/helsinki/",
+      "https://bluelagoon.fi/en/palvelut/nails/",
+      "https://bluelagoon.fi/en/palvelukuvaus/lash-extensions/",
+      "https://bluelagoon.fi/en/pricelist/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "kauneuskeskus-kristalli-kamppi",
+    "name": "Kauneuskeskus Kristalli Kamppi",
+    "area": "kamppi",
+    "address": "Kalevankatu 26, 00100 Helsinki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.kauneuskeskuskristalli.fi/",
+    "bookingUrl": "https://phorest.com/book/salons/kauneuskeskuskristalli",
+    "bookingPlatform": "other",
+    "phone": "+358 41 311 4379",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset uudet (2,5 h)",
+        "eur": 139,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "eur": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneuskeskuskristalli.fi/palvelut/volyymiripset/",
+    "sourceUrls": [
+      "https://www.kauneuskeskuskristalli.fi/",
+      "https://www.kauneuskeskuskristalli.fi/palvelut/volyymiripset/",
+      "https://www.kauneuskeskuskristalli.fi/palvelut/geelilakkaus-uudet/",
+      "https://www.kauneuskeskuskristalli.fi/palvelukategoriat/ripsienpidennykset/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "blushington-kamppi",
+    "name": "Blushington",
+    "area": "kamppi",
+    "address": "Ruoholahdenkatu 6, 00180 Helsinki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.blushington.fi/",
+    "bookingUrl": "https://blushington.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "+358 50 4645300",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset, ensilaitto",
+        "eur": 120,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset, ensilaitto",
+        "eur": 135,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus (60 min)",
+        "eur": 60,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet (150 min)",
+        "eur": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://blushington.fi/ripset-ja-kulmat/",
+    "sourceUrls": [
+      "https://www.blushington.fi/",
+      "https://blushington.fi/ripset-ja-kulmat/",
+      "https://blushington.fi/kadet-ja-kynnet/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "bio-sculpture-helsinki-kamppi",
+    "name": "Bio Sculpture Helsinki",
+    "area": "kamppi",
+    "address": "Lönnrotinkatu 30, 00180 Helsinki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.biosalonki.fi/",
+    "bookingUrl": "https://www.biosalonki.fi/varaa-aika/",
+    "bookingPlatform": "own",
+    "phone": "044 0100 726",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelivahvistus ranskalainen tai väri",
+        "eur": 66,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Pidennykset",
+        "eur": 127,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.biosalonki.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.biosalonki.fi/",
+      "https://www.biosalonki.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "inspire-nail-studio-kamppi",
+    "name": "Inspire Nail Studio",
+    "area": "kamppi",
+    "address": "Kalevankatu 38, 00180 Helsinki",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://www.inspiremanicure.fi/",
+    "bookingUrl": "https://www.inspiremanicure.fi/booking",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Gel Manicure + Colour",
+        "eur": 80,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Gel Colour (no manicure)",
+        "eur": 70,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Nail Extensions (all inclusive)",
+        "eur": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.inspiremanicure.fi/booking",
+    "sourceUrls": [
+      "https://www.inspiremanicure.fi/",
+      "https://www.inspiremanicure.fi/booking"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "sunny-glow-nail-lash-hakaniemi",
+    "name": "Sunny Glow Nail & Lash",
+    "area": "hakaniemi",
+    "address": "Toinen linja 15, 00530 Helsinki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.sunnyglow.fi/",
+    "bookingUrl": "https://www.sunnyglow.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "+358 45 173 9309",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripset, uudet",
+        "eur": 68,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridiripset, uudet",
+        "eur": 71,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset, uudet",
+        "eur": 78,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uudet (kädet)",
+        "eur": 30,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet",
+        "eur": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelikynnet uudet",
+        "eur": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sunnyglow.fi/palvelut",
+    "sourceUrls": [
+      "https://www.sunnyglow.fi/palvelut",
+      "https://www.sunnyglow.fi/ajanvaraus"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "california-nails-hakaniemi",
+    "name": "California Nails",
+    "area": "hakaniemi",
+    "address": "Siltasaarenkatu 12, 00530 Helsinki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.californianails.fi/",
+    "bookingUrl": "https://varaa.timma.fi/californianails",
+    "bookingPlatform": "timma",
+    "phone": "045 343 2700",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "eur": 60,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridiripsienpidennykset",
+        "eur": 80,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Venäläiset volyymiripset",
+        "eur": 90,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uudet",
+        "eur": 40,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet, lyhyet (geeli tai akryyli, yksivärinen geelilakkaus)",
+        "eur": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.californianails.fi/#hinnasto",
+    "sourceUrls": [
+      "https://www.californianails.fi/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "flash-lash-hakaniemi",
+    "name": "Flash Lash",
+    "area": "hakaniemi",
+    "address": "Hämeentie 28 LH2, 00530 Helsinki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.flashlash.fi/",
+    "bookingUrl": "https://timma.fi/flashlash",
+    "bookingPlatform": "timma",
+    "phone": "+358 45 884 3400",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys Klassinen",
+        "eur": 80,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridi-Ripsienpidennykset",
+        "eur": 85,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys Volyymi",
+        "eur": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.flashlash.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.flashlash.fi/",
+      "https://www.flashlash.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "gaia-beauty-kallio-hakaniemi",
+    "name": "Gaia Beauty Kallio",
+    "area": "hakaniemi",
+    "address": "Hämeentie 14, 00530 Helsinki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://gaiabeauty.fi/kauneushoitolat/kallio/",
+    "bookingUrl": "https://gaiabeauty.fi/ajanvaraus/",
+    "bookingPlatform": "other",
+    "phone": "+358 45 171 2368",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Lash extensions classic",
+        "eur": 65,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Lash extensions volume",
+        "eur": 75,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Lash extensions hybrid",
+        "eur": 79,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "New gel polish",
+        "eur": 35,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Artificial nails new (gel or acrylic)",
+        "eur": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gaiabeauty.fi/en/pricelist-helsinki/",
+    "sourceUrls": [
+      "https://gaiabeauty.fi/kauneushoitolat/kallio/",
+      "https://gaiabeauty.fi/en/nail-salon/",
+      "https://gaiabeauty.fi/en/lashes/",
+      "https://gaiabeauty.fi/en/pricelist-helsinki/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "mila-beauty-hakaniemi",
+    "name": "Mila Beauty",
+    "area": "hakaniemi",
+    "address": "Hämeentie 20, 00530 Helsinki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.milabeauty.fi/",
+    "bookingUrl": "https://varaa.timma.fi/milabeauty",
+    "bookingPlatform": "timma",
+    "phone": "045 899 2292",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.milabeauty.fi/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "lia-beauty-hakaniemi",
+    "name": "Lia Beauty Hakaniemi",
+    "area": "hakaniemi",
+    "address": "Porthaninkatu 6, 00530 Helsinki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://liabeauty.fi/fi/",
+    "bookingUrl": "https://liabeauty.fi/fi/booking/?location=hakaniemi",
+    "bookingPlatform": "timma",
+    "phone": "040 099 6741",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset 1:1",
+        "eur": 55,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset YY-kuituripset, uudet",
+        "eur": 60,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridiripset, uudet",
+        "eur": 65,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uusi",
+        "eur": 27,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet",
+        "eur": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://liabeauty.fi/fi/services/",
+    "sourceUrls": [
+      "https://liabeauty.fi/",
+      "https://liabeauty.fi/fi/services/",
+      "https://liabeauty.fi/fi/booking/?location=hakaniemi"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "ak-nailstudio-hakaniemi",
+    "name": "AK Nailstudio",
+    "area": "hakaniemi",
+    "address": "Viherniemenkatu 7, 00530 Helsinki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://rakennekynsi.net/",
+    "bookingUrl": "https://rakennekynsi.net/varaa-aika/",
+    "bookingPlatform": "other",
+    "phone": "044 077 5474",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennysten laitto",
+        "eur": 79,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsien laitto",
+        "eur": 89,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "eur": 40,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet akryylillä tai geelillä",
+        "eur": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rakennekynsi.net/hinnasto/",
+    "sourceUrls": [
+      "https://rakennekynsi.net/",
+      "https://rakennekynsi.net/yhteystiedot/",
+      "https://rakennekynsi.net/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "kauneushuone-sondag-hakaniemi",
+    "name": "Söndag",
+    "area": "hakaniemi",
+    "address": "Kolmas linja 5, 00530 Helsinki",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://sondag.fi/",
+    "bookingUrl": "https://varaa.timma.fi/kauneushuonesondag",
+    "bookingPlatform": "timma",
+    "phone": "041 319 5264",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennykset klassiset",
+        "eur": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennykset hybridit",
+        "eur": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennykset volyymit",
+        "eur": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sondag.fi/hinnasto",
+    "sourceUrls": [
+      "https://sondag.fi/",
+      "https://sondag.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "kosmetologi-lea-hakaniemi",
+    "name": "Kosmetologi Lea",
+    "area": "hakaniemi",
+    "address": "Vetehisenkuja 4, 00530 Helsinki",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://kosmetologilea.fi/",
+    "bookingUrl": "https://kosmetologilea.fi/ajanvaraus/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, värilakkaus",
+        "eur": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, ranskalainen lakkaus",
+        "eur": 68,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetologilea.fi/hinnasto/",
+    "sourceUrls": [
+      "https://kosmetologilea.fi/",
+      "https://kosmetologilea.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "yvy-beauty-sornainen",
+    "name": "Yvy Beauty",
+    "area": "sornainen",
+    "address": "Hämeentie 37 LH 108, 00500 Helsinki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.yvybeauty.fi/",
+    "bookingUrl": "https://www.yvybeauty.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "044 970 1354",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "eur": 75,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "eur": 86,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys hybridi",
+        "eur": 86,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "eur": 32,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet",
+        "eur": 61,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.yvybeauty.fi/palvelut",
+    "sourceUrls": [
+      "https://www.yvybeauty.fi/",
+      "https://www.yvybeauty.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "wanille-hair-sornainen",
+    "name": "Wanille Hair",
+    "area": "sornainen",
+    "address": "Helsinginkatu 14 lh 3, 00500 Helsinki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.wanillehair.com/",
+    "bookingUrl": "https://www.wanillehair.com/ajanvaraus",
+    "bookingPlatform": "other",
+    "phone": "09 753 0768",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "eur": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "eur": 125,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys hybridi",
+        "eur": 125,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "eur": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet",
+        "eur": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.wanillehair.com/hinnasto",
+    "sourceUrls": [
+      "https://www.wanillehair.com/",
+      "https://www.wanillehair.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "janinas-beauty-spa-sornainen",
+    "name": "Janinas Beauty & Spa",
+    "area": "sornainen",
+    "address": "Sörnäistenlaituri 5 L 1, 00540 Helsinki",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://www.janinas.fi/",
+    "bookingUrl": "https://www.janinas.fi/ajanvaraus",
+    "bookingPlatform": "other",
+    "phone": "050 355 6699",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennys Klassinen",
+        "eur": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennys Hybridi / Volyymi",
+        "eur": 125,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennys Megavolyymi",
+        "eur": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.janinas.fi/ripsipidennykset",
+    "sourceUrls": [
+      "https://www.janinas.fi/",
+      "https://www.janinas.fi/ripsipidennykset"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "dalyas-aesthetic-sornainen",
+    "name": "Dalya's Aesthetic",
+    "area": "sornainen",
+    "address": "Suvilahdenkatu 9, 00500 Helsinki",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://www.dalyasaesthetic.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/dalyasaesthetic",
+    "bookingPlatform": "timma",
+    "phone": "045 177 3002",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset (harjoitteluhinta)",
+        "eur": 40,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridiripset (harjoitteluhinta)",
+        "eur": 40,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Kevyet volyymiripset 2D-4D (harjoitteluhinta)",
+        "eur": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dalyasaesthetic.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.dalyasaesthetic.fi/",
+      "https://dalyasaesthetic.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "peony-beauty-sornainen",
+    "name": "Peony Beauty",
+    "area": "sornainen",
+    "address": "Kalasatamankatu 15 B, 00580 Helsinki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://peony.fi/",
+    "bookingUrl": "https://varaa.timma.fi/Kalasatamankatu%2015%20B",
+    "bookingPlatform": "timma",
+    "phone": "044 378 5555",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Classic lash extensions (new)",
+        "eur": 70,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybrid lash extensions (new)",
+        "eur": 79,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volume lash extensions (new)",
+        "eur": 89,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Gel polish (new)",
+        "eur": 35,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Acrylic nails (new)",
+        "eur": 60,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Gel nails (new)",
+        "eur": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://peony.fi/en/services",
+    "sourceUrls": [
+      "https://peony.fi/en/services",
+      "https://peony.fi/en/booking"
+    ],
+    "checkedAt": "2026-12-02"
+  }
+]
