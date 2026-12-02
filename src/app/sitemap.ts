@@ -4,7 +4,7 @@ import { SEO_LOCALES, SITE, absoluteUrl, localizedUrl } from "@/lib/seo";
 import { coursePageSlugs, liveLessons } from "@/lib/academy";
 import { courseImage } from "@/lib/academy/course-media";
 import { wikiSitemap } from "@/lib/wiki/sitemap";
-import { MARKETS, listingsFor, pagePath, places, serviceSlugs, varaaaiSlugsFor } from "@/lib/listings";
+import { MARKETS, listingsFor, pagePath, places, profilePath, serviceSlugs, varaaaiSlugsFor } from "@/lib/listings";
 
 // Built from the database on every request, so a new salon, product or
 // fanpage post is in the sitemap the moment it goes live — no rebuild.
@@ -160,6 +160,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           entry(pagePath(m, s, pl), pl === m.city ? 0.8 : 0.7, "weekly", latestCheck(listingsFor(m, s, pl).map((l) => l.checkedAt))),
         ),
     ),
+    // One page per directory salon (/salonki/…, /tiem/…).
+    ...Object.values(MARKETS).flatMap((m) => m.listings.map((l) => entry(profilePath(m, l.id), 0.5, "monthly", latestCheck([l.checkedAt])))),
     entry("/privacy", 0.2, "yearly"),
     entry("/terms", 0.2, "yearly"),
     ...categories.map((c) => entry(qs(c.slug), 0.8, "daily", byCategory.get(c.slug))),

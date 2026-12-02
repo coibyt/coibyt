@@ -1,0 +1,235 @@
+// A directory salon's own page on VaraaAi (/fi/salonki/<id>, /tiem/<id>):
+// details and prices from the salon's own pages, the map, and — when the
+// salon's booking page allows being framed — that booking page right here,
+// clearly labelled as the salon's own system, with "open in a new tab" always
+// next to it. Chat links (Zalo, Messenger) and pages that refuse framing get
+// a button instead.
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { Link } from "@/i18n/navigation";
+import { alternatesFor, jsonLd, localizedUrl, metaDescription, SEO_LOCALES } from "@/lib/seo";
+import { ogImage } from "@/lib/og-image";
+import { TrackLink } from "@/components/listings/track-link";
+import {
+  LISTING_STRINGS,
+  MARKETS,
+  PLATFORM_NAME,
+  PROFILE_STRINGS,
+  findListing,
+  fmtDate,
+  fmtMoney,
+  googleMapEmbedSrc,
+  googleMapsLink,
+  langOf,
+  nearbyListings,
+  pagePath,
+  placeName,
+  profilePath,
+  serviceName,
+  type MarketId,
+} from "@/lib/listings";
+
+export type ProfileParams = Promise<{ locale: string; id: string }>;
+
+function load(marketId: MarketId, p: { locale: string; id: string }) {
+  if (!(SEO_LOCALES as readonly string[]).includes(p.locale)) return null;
+  const m = MARKETS[marketId];
+  const l = findListing(m, p.id);
+  return l ? { m, l, lang: langOf(p.locale) } : null;
+}
+
+export async function profileMetadata(marketId: MarketId, params: ProfileParams): Promise<Metadata> {
+  const p = await params;
+  const d = load(marketId, p);
+  if (!d) return {};
+  const { m, l, lang } = d;
+  const title = PROFILE_STRINGS[lang].title(l.name);
+  const services = l.services.map((s) => serviceName(m, s, lang)).join(", ");
+  const amounts = l.prices.map((x) => x.amount);
+  const from = amounts.length ? ` ${lang === "fi" ? "Alk." : lang === "en" ? "From" : "Từ"} ${fmtMoney(Math.min(...amounts), m.currency, lang)}.` : "";
+  const description = metaDescription(`${l.name}, ${l.address}. ${services}.${from}`);
+  const path = profilePath(m, l.id);
+  return {
+    title: { absolute: title },
+    description,
+    alternates: alternatesFor(path, p.locale),
+    openGraph: { title, description, url: localizedUrl(p.locale, path), siteName: "VaraaAi", type: "website", images: [ogImage(p.locale)] },
+  };
+}
+
+export async function SalonProfile({ marketId, params }: { marketId: MarketId; params: ProfileParams }) {
+  const p = await params;
+  const d = load(marketId, p);
+  if (!d) notFound();
+  const { m, l, lang } = d;
+  const t = PROFILE_STRINGS[lang];
+  const s = LISTING_STRINGS[lang];
+  const platform = l.bookingPlatform && PLATFORM_NAME[l.bookingPlatform] ? PLATFORM_NAME[l.bookingPlatform] : null;
+  const nearby = nearbyListings(m, l);
+  const area = placeName(m, l.area, lang);
+  const firstService = l.services[0];
+
+  const structured = {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    name: l.name,
+    url: localizedUrl(p.locale, profilePath(m, l.id)),
+    ...(l.website ? { sameAs: [l.website] } : {}),
+    address: { "@type": "PostalAddress", streetAddress: l.address, addressCountry: m.id === "fi" ? "FI" : "VN" },
+    ...(typeof l.lat === "number" && typeof l.lng === "number" ? { geo: { "@type": "GeoCoordinates", latitude: l.lat, longitude: l.lng } } : {}),
+    ...(l.phone ? { telephone: l.phone } : {}),
+  };
+
+  return (
+    <div className="bg-mist-50">
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(structured)} />
+
+      <section className="relative overflow-hidden bg-primary-800">
+        <div className="pointer-events-none absolute -right-24 -top-32 h-96 w-96 rounded-full bg-coral-400/25 blur-3xl" />
+        <div className="container relative pb-10 pt-10 sm:pb-12 sm:pt-12">
+          <nav aria-label="Breadcrumb" className="mb-4 flex flex-wrap items-center gap-1.5 text-xs text-primary-100">
+            <Link href="/" className="hover:text-white">VaraaAi</Link>
+            <span aria-hidden>/</span>
+            <Link href={pagePath(m, firstService, l.area)} className="hover:text-white">
+              {serviceName(m, firstService, lang)} · {area}
+            </Link>
+          </nav>
+          <h1 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">{l.name}</h1>
+          <p className="mt-3 text-sm text-primary-100 sm:text-base">{l.address}</p>
+          <div className="mt-5 flex flex-wrap gap-2">
+            {l.services.map((sv) => (
+              <Link key={sv} href={pagePath(m, sv, l.area)} className="rounded-full border border-white/30 px-3.5 py-1.5 text-sm font-semibold text-white hover:bg-white/10">
+                {serviceName(m, sv, lang)}
+              </Link>
+            ))}
+          </div>
+          <div className="mt-5 flex flex-wrap gap-2">
+            {l.bookingUrl && (
+              <a href="#varaus" className="rounded-full bg-[#e8d3a6] px-5 py-2.5 text-sm font-bold text-primary-900 hover:bg-[#f0dfba]">
+                {t.bookTitle(l.name)} ↓
+              </a>
+            )}
+            {l.phone && (
+              <a href={`tel:${l.phone.replace(/[^\d+]/g, "")}`} className="rounded-full border border-white/30 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/10">
+                {s.call} {l.phone}
+              </a>
+            )}
+          </div>
+          <p className="mt-5 max-w-2xl text-xs leading-relaxed text-primary-100/80">{t.notOnVaraaai}</p>
+        </div>
+      </section>
+
+      <div className="container max-w-4xl space-y-10 py-10">
+        <section id="varaus" className="scroll-mt-20">
+          <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.bookTitle(l.name)}</h2>
+          {l.bookingUrl ? (
+            <>
+              <p className="mt-1 text-sm text-ink-500">{platform ? t.bookVia(platform) : t.bookViaOwn}</p>
+              {l.embed ? (
+                <div className="mt-4 overflow-hidden rounded-3xl border border-ink-100 bg-white shadow-sm">
+                  <iframe
+                    title={t.bookTitle(l.name)}
+                    src={l.bookingUrl}
+                    className="h-[80vh] min-h-[560px] w-full"
+                    loading="lazy"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                    // The salon's page may not take over this tab; a tap may still open a new one (payment, login).
+                    sandbox="allow-scripts allow-forms allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation"
+                  />
+                </div>
+              ) : null}
+              <TrackLink
+                href={l.bookingUrl}
+                event={`newtab:${l.id}`}
+                external
+                className={
+                  l.embed
+                    ? "mt-3 inline-flex text-sm font-semibold text-primary-700 hover:underline"
+                    : "mt-4 inline-flex rounded-full bg-primary-600 px-5 py-2.5 text-sm font-bold text-white shadow hover:bg-primary-700"
+                }
+              >
+                {l.embed ? t.openNewTab : t.openBooking} ↗
+              </TrackLink>
+            </>
+          ) : (
+            <p className="mt-2 text-sm text-ink-600">{t.noOnline}</p>
+          )}
+          <div className="mt-3 flex flex-wrap gap-3 text-sm">
+            {l.website && l.website !== l.bookingUrl && (
+              <TrackLink href={l.website} event={`out:${l.id}`} external className="font-medium text-ink-600 hover:text-primary-700">
+                {s.website} ↗
+              </TrackLink>
+            )}
+          </div>
+        </section>
+
+        {l.prices.length > 0 && (
+          <section>
+            <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.prices}</h2>
+            <div className="mt-4 space-y-5 rounded-3xl border border-ink-100 bg-white p-5">
+              {l.services
+                .filter((sv) => l.prices.some((x) => x.service === sv))
+                .map((sv) => (
+                  <div key={sv}>
+                    <h3 className="text-sm font-bold uppercase tracking-wide text-ink-400">{serviceName(m, sv, lang)}</h3>
+                    <ul className="mt-1 divide-y divide-ink-50 text-sm">
+                      {l.prices
+                        .filter((x) => x.service === sv)
+                        .map((x) => (
+                          <li key={x.label} className="flex items-center justify-between gap-3 py-1.5">
+                            <span className="text-ink-700">{x.label}</span>
+                            <span className="shrink-0 font-semibold text-ink-900">
+                              {x.from ? (lang === "fi" ? "alk. " : lang === "en" ? "from " : "từ ") : ""}
+                              {fmtMoney(x.amount, m.currency, lang)}
+                            </span>
+                          </li>
+                        ))}
+                    </ul>
+                  </div>
+                ))}
+              <p className="text-[11px] leading-snug text-ink-400">{s.priceSource(fmtDate(l.checkedAt, lang))}</p>
+            </div>
+          </section>
+        )}
+
+        <section>
+          <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.location}</h2>
+          <div className="mt-4 overflow-hidden rounded-3xl border border-ink-100 bg-white">
+            <iframe title={`${l.name} – Google Maps`} src={googleMapEmbedSrc(l.name, l.address, lang)} className="h-80 w-full" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+            <TrackLink href={googleMapsLink(l.name, l.address)} event={`gmaps:${l.id}`} external className="block px-4 py-2 text-right text-xs font-semibold text-primary-700 hover:underline">
+              {t.openMaps} ↗
+            </TrackLink>
+          </div>
+        </section>
+
+        {nearby.length > 0 && (
+          <section>
+            <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.nearby}</h2>
+            <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+              {nearby.map((n) => (
+                <li key={n.id}>
+                  <Link href={profilePath(m, n.id)} className="block h-full rounded-2xl border border-ink-100 bg-white px-4 py-3 hover:border-primary-200">
+                    <span className="block font-semibold text-ink-900">{n.name}</span>
+                    <span className="block truncate text-xs text-ink-500">{n.address}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        <section className="rounded-3xl bg-primary-800 p-6 text-white sm:p-8">
+          <h2 className="text-xl font-extrabold">{s.ownerTitle}</h2>
+          <p className="mt-2 max-w-2xl text-sm leading-relaxed text-primary-100">{s.claim}</p>
+          <TrackLink
+            href={`/${lang === "vi" ? "" : `${lang}/`}business?claim=${l.id}`}
+            event={`claim:${l.id}`}
+            className="mt-4 inline-flex rounded-full bg-[#e8d3a6] px-5 py-2.5 text-sm font-bold text-primary-900 hover:bg-[#f0dfba]"
+          >
+            {s.claimCta} →
+          </TrackLink>
+        </section>
+      </div>
+    </div>
+  );
+}

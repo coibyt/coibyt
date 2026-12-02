@@ -36,9 +36,9 @@ export interface MapPin {
 }
 
 const PIN_TEXT = {
-  vi: { book: "Đặt trên trang của tiệm", info: "Xem giá & thông tin" },
-  fi: { book: "Varaa salongin sivulla", info: "Katso hinnat ja tiedot" },
-  en: { book: "Book on the salon's page", info: "See prices & details" },
+  vi: { book: "Đặt trên trang của tiệm", info: "Xem giá & đặt lịch" },
+  fi: { book: "Varaa salongin sivulla", info: "Hinnat ja ajanvaraus" },
+  en: { book: "Book on the salon's page", info: "Prices & booking" },
 } as const;
 
 function pinIcon() {

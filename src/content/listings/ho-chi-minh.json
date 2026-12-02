@@ -18,7 +18,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": true
   },
   {
     "id": "nzim-beauty-room-quan-1",
@@ -60,7 +61,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.79237,
-    "lng": 106.699126
+    "lng": 106.699126,
+    "embed": false
   },
   {
     "id": "nail-room-mits-house-quan-1",
@@ -82,7 +84,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "wokeup-like-this-quan-1",
@@ -103,7 +106,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.769732,
-    "lng": 106.686144
+    "lng": 106.686144,
+    "embed": false
   },
   {
     "id": "sarah-mi-quan-1",
@@ -124,7 +128,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "nzim-beauty-room-quan-3",
@@ -166,7 +171,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.769242,
-    "lng": 106.678399
+    "lng": 106.678399,
+    "embed": false
   },
   {
     "id": "nail-room-mits-house-quan-3",
@@ -187,7 +193,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "meilash-quan-3",
@@ -208,7 +215,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "trang-eyeslash-quan-3",
@@ -229,7 +237,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.786136,
-    "lng": 106.672167
+    "lng": 106.672167,
+    "embed": false
   },
   {
     "id": "wings-lashes-phu-nhuan",
@@ -250,7 +259,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": true
   },
   {
     "id": "nail-room-mits-house-phu-nhuan",
@@ -271,7 +281,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.801744,
-    "lng": 106.667304
+    "lng": 106.667304,
+    "embed": false
   },
   {
     "id": "hani-beauty-phu-nhuan",
@@ -314,7 +325,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": true
   },
   {
     "id": "v3-nails-phu-nhuan",
@@ -335,7 +347,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.791871,
-    "lng": 106.677091
+    "lng": 106.677091,
+    "embed": false
   },
   {
     "id": "tien-casa-phu-nhuan",
@@ -356,7 +369,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "pe-nails-eyelash-phu-nhuan",
@@ -380,7 +394,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "little-beauty-phu-nhuan",
@@ -401,7 +416,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "muse-beauty-phu-nhuan",
@@ -422,7 +438,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "nail-room-mits-house-binh-thanh",
@@ -443,7 +460,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "kim-y-noi-mi-binh-thanh",
@@ -464,7 +482,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.799959,
-    "lng": 106.722708
+    "lng": 106.722708,
+    "embed": false
   },
   {
     "id": "noi-mi-be-uyen-binh-thanh",
@@ -485,7 +504,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "hang-lady-binh-thanh",
@@ -506,7 +526,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "len-beauty-binh-thanh",
@@ -527,7 +548,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.826291,
-    "lng": 106.693332
+    "lng": 106.693332,
+    "embed": false
   },
   {
     "id": "nail-mi-xinh-la-nails-binh-thanh",
@@ -548,7 +570,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.809742,
-    "lng": 106.7124
+    "lng": 106.7124,
+    "embed": false
   },
   {
     "id": "fame-nails-quan-1",
@@ -589,7 +612,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.775518,
-    "lng": 106.704927
+    "lng": 106.704927,
+    "embed": false
   },
   {
     "id": "zeni-nail-spa-quan-1",
@@ -610,7 +634,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "lisa-nail-spa-ben-thanh-quan-1",
@@ -631,7 +656,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.780309,
-    "lng": 106.705489
+    "lng": 106.705489,
+    "embed": true
   },
   {
     "id": "lisa-nail-spa-tan-dinh-quan-1",
@@ -662,7 +688,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": true
   },
   {
     "id": "mina-nails-beauty-quan-1",
@@ -697,7 +724,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "nail-room-quan-1",
@@ -718,7 +746,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "nail-room-quan-3",
@@ -739,7 +768,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "cherie-nail-beauty-quan-3",
@@ -780,7 +810,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.78884,
-    "lng": 106.676097
+    "lng": 106.676097,
+    "embed": true
   },
   {
     "id": "celine-nails-quan-3",
@@ -814,7 +845,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.78884,
-    "lng": 106.676097
+    "lng": 106.676097,
+    "embed": true
   },
   {
     "id": "kitu-nails-quan-3",
@@ -848,7 +880,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "nail-room-le-van-sy-phu-nhuan",
@@ -869,7 +902,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.801744,
-    "lng": 106.667304
+    "lng": 106.667304,
+    "embed": false
   },
   {
     "id": "nail-room-hoa-su-phu-nhuan",
@@ -890,7 +924,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "umee-nails-studio-phu-nhuan",
@@ -930,7 +965,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.793614,
-    "lng": 106.684794
+    "lng": 106.684794,
+    "embed": false
   },
   {
     "id": "smee-nail-bar-studio-phu-nhuan",
@@ -958,7 +994,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "nail-room-binh-thanh",
@@ -979,7 +1016,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "yuriko-nail-studio-binh-thanh",
@@ -1013,7 +1051,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.818049,
-    "lng": 106.698312
+    "lng": 106.698312,
+    "embed": true
   },
   {
     "id": "maile-nail-studio-binh-thanh",
@@ -1053,7 +1092,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.80782,
-    "lng": 106.703426
+    "lng": 106.703426,
+    "embed": false
   },
   {
     "id": "angel-nail-binh-thanh",
@@ -1075,7 +1115,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.809635,
-    "lng": 106.696352
+    "lng": 106.696352,
+    "embed": false
   },
   {
     "id": "miu-miu-spa-1-quan-1",
@@ -1117,7 +1158,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.781594,
-    "lng": 106.704975
+    "lng": 106.704975,
+    "embed": true
   },
   {
     "id": "miu-miu-spa-2-quan-1",
@@ -1159,7 +1201,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.781594,
-    "lng": 106.704975
+    "lng": 106.704975,
+    "embed": true
   },
   {
     "id": "temple-leaf-spa-quan-1",
@@ -1200,7 +1243,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.778008,
-    "lng": 106.70385
+    "lng": 106.70385,
+    "embed": true
   },
   {
     "id": "sen-spa-quan-1",
@@ -1264,7 +1308,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.779939,
-    "lng": 106.704139
+    "lng": 106.704139,
+    "embed": false
   },
   {
     "id": "la-tra-spa-nguyen-van-thu-quan-1",
@@ -1286,7 +1331,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.787983,
-    "lng": 106.697184
+    "lng": 106.697184,
+    "embed": false
   },
   {
     "id": "phaya-thai-spa-quan-1",
@@ -1327,7 +1373,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "bong-spa-quan-3",
@@ -1369,7 +1416,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.781287,
-    "lng": 106.685412
+    "lng": 106.685412,
+    "embed": true
   },
   {
     "id": "vuong-tron-spa-quan-3",
@@ -1392,7 +1440,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.78884,
-    "lng": 106.676097
+    "lng": 106.676097,
+    "embed": false
   },
   {
     "id": "an-mien-spa-quan-3",
@@ -1414,7 +1463,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.784892,
-    "lng": 106.689532
+    "lng": 106.689532,
+    "embed": false
   },
   {
     "id": "lua-spa-quan-3",
@@ -1435,7 +1485,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "tinh-thuc-spa-quan-3",
@@ -1457,7 +1508,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.784682,
-    "lng": 106.67847
+    "lng": 106.67847,
+    "embed": true
   },
   {
     "id": "an-mien-spa-phu-nhuan",
@@ -1479,7 +1531,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.798529,
-    "lng": 106.672845
+    "lng": 106.672845,
+    "embed": false
   },
   {
     "id": "lua-spa-phu-nhuan",
@@ -1500,7 +1553,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "coconut-spa-phu-nhuan",
@@ -1563,7 +1617,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.797362,
-    "lng": 106.664342
+    "lng": 106.664342,
+    "embed": false
   },
   {
     "id": "sieu-spa-phu-nhuan",
@@ -1604,7 +1659,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "la-tra-spa-phu-nhuan",
@@ -1626,7 +1682,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "moc-huong-wellness-saigon-pearl-binh-thanh",
@@ -1667,7 +1724,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "phaya-thai-spa-binh-thanh",
@@ -1708,7 +1766,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "midori-spa-binh-thanh",
@@ -1748,7 +1807,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "hi-spa-binh-thanh",
@@ -1770,7 +1830,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "sa-spa-onsen-quan-1",
@@ -1811,7 +1872,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.771831,
-    "lng": 106.689053
+    "lng": 106.689053,
+    "embed": false
   },
   {
     "id": "bong-spa-quan-1",
@@ -1853,7 +1915,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.758055,
-    "lng": 106.688777
+    "lng": 106.688777,
+    "embed": true
   },
   {
     "id": "kama-home-spa-quan-3",
@@ -1894,7 +1957,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.768925,
-    "lng": 106.683156
+    "lng": 106.683156,
+    "embed": false
   },
   {
     "id": "la-maison-de-lapothiquaire-quan-3",
@@ -1935,7 +1999,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.78296,
-    "lng": 106.693799
+    "lng": 106.693799,
+    "embed": true
   },
   {
     "id": "lapela-clinic-spa-quan-3",
@@ -1956,7 +2021,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "saigon-smile-spa-quan-3",
@@ -1979,7 +2045,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "shynh-house-center-phu-nhuan",
@@ -2000,7 +2067,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.798206,
-    "lng": 106.668569
+    "lng": 106.668569,
+    "embed": false
   },
   {
     "id": "mam-gao-spa-phu-nhuan",
@@ -2022,7 +2090,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "shi-beauty-spa-binh-thanh",
@@ -2063,7 +2132,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.809635,
-    "lng": 106.696352
+    "lng": 106.696352,
+    "embed": true
   },
   {
     "id": "aya-spa-binh-thanh",
@@ -2103,7 +2173,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "antay-spa-binh-thanh",
@@ -2144,7 +2215,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": true
   },
   {
     "id": "yb-spa-binh-thanh",
@@ -2165,7 +2237,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": true
   },
   {
     "id": "chi-tam-hair-salon-quan-1",
@@ -2187,7 +2260,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "le-hieu-hair-salon-quan-1",
@@ -2229,7 +2303,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": true
   },
   {
     "id": "g-ron-hair-salon-quan-1",
@@ -2251,7 +2326,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": true
   },
   {
     "id": "guchi-hair-salon-quan-1",
@@ -2274,7 +2350,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "traky-hair-salon-quan-1",
@@ -2315,7 +2392,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": true
   },
   {
     "id": "4am-hair-studio-quan-1",
@@ -2337,7 +2415,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.782744,
-    "lng": 106.701205
+    "lng": 106.701205,
+    "embed": false
   },
   {
     "id": "24h-hair-studio-quan-1",
@@ -2359,7 +2438,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "j-first-tokyo-quan-3",
@@ -2400,7 +2480,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": true
   },
   {
     "id": "le-hieu-hair-salon-quan-3",
@@ -2442,7 +2523,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": true
   },
   {
     "id": "guchi-hair-salon-quan-3",
@@ -2465,7 +2547,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "salon-toc-vip-quan-3",
@@ -2487,7 +2570,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "the-one-hair-salon-quan-3",
@@ -2509,7 +2593,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "tam-hair-salon-quan-3",
@@ -2530,7 +2615,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "ngan-toc-dep-phu-nhuan",
@@ -2552,7 +2638,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.794771,
-    "lng": 106.683529
+    "lng": 106.683529,
+    "embed": false
   },
   {
     "id": "traky-hair-salon-phu-nhuan",
@@ -2593,7 +2680,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": true
   },
   {
     "id": "4am-hair-studio-phu-nhuan",
@@ -2615,7 +2703,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "yooshi-hair-phu-nhuan",
@@ -2637,7 +2726,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.798052,
-    "lng": 106.670454
+    "lng": 106.670454,
+    "embed": false
   },
   {
     "id": "vip-hair-salon-nhat-nguyen-phu-nhuan",
@@ -2659,7 +2749,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "traky-hair-salon-binh-thanh",
@@ -2700,7 +2791,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": true
   },
   {
     "id": "the-one-hair-salon-binh-thanh",
@@ -2722,7 +2814,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "nam-anh-hair-salon-binh-thanh",
@@ -2743,7 +2836,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.803257,
-    "lng": 106.698044
+    "lng": 106.698044,
+    "embed": false
   },
   {
     "id": "30shine-pham-viet-chanh-quan-1",
@@ -2784,7 +2878,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.765716,
-    "lng": 106.682116
+    "lng": 106.682116,
+    "embed": true
   },
   {
     "id": "30shine-dinh-tien-hoang-quan-1",
@@ -2825,7 +2920,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.790601,
-    "lng": 106.697275
+    "lng": 106.697275,
+    "embed": true
   },
   {
     "id": "30shine-pho-quang-phu-nhuan",
@@ -2866,7 +2962,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.80765,
-    "lng": 106.668509
+    "lng": 106.668509,
+    "embed": true
   },
   {
     "id": "30shine-xo-viet-nghe-tinh-binh-thanh",
@@ -2907,7 +3004,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.807972,
-    "lng": 106.711643
+    "lng": 106.711643,
+    "embed": true
   },
   {
     "id": "30shine-le-quang-dinh-binh-thanh",
@@ -2948,7 +3046,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.810963,
-    "lng": 106.691458
+    "lng": 106.691458,
+    "embed": true
   },
   {
     "id": "barbershop-vu-tri-16-quan-1",
@@ -2969,7 +3068,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.767212,
-    "lng": 106.701074
+    "lng": 106.701074,
+    "embed": false
   },
   {
     "id": "barbershop-vu-tri-1-quan-3",
@@ -2990,7 +3090,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.775829,
-    "lng": 106.690858
+    "lng": 106.690858,
+    "embed": false
   },
   {
     "id": "barbershop-vu-tri-2-quan-3",
@@ -3011,7 +3112,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.775829,
-    "lng": 106.690858
+    "lng": 106.690858,
+    "embed": false
   },
   {
     "id": "barbershop-vu-tri-10-phu-nhuan",
@@ -3032,7 +3134,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "barbershop-vu-tri-5-binh-thanh",
@@ -3053,7 +3156,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.818717,
-    "lng": 106.706632
+    "lng": 106.706632,
+    "embed": false
   },
   {
     "id": "tony-barber-house-nguyen-trai-quan-1",
@@ -3075,7 +3179,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.759486,
-    "lng": 106.684007
+    "lng": 106.684007,
+    "embed": false
   },
   {
     "id": "tony-barber-house-hai-ba-trung-quan-3",
@@ -3097,7 +3202,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": false
   },
   {
     "id": "tony-barber-house-nguyen-trong-tuyen-phu-nhuan",
@@ -3119,7 +3225,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.797741,
-    "lng": 106.674837
+    "lng": 106.674837,
+    "embed": false
   },
   {
     "id": "4rau-barbershop-tan-dinh-quan-1",
@@ -3160,7 +3267,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": true
   },
   {
     "id": "4rau-barbershop-binh-thanh-binh-thanh",
@@ -3201,7 +3309,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.80782,
-    "lng": 106.703426
+    "lng": 106.703426,
+    "embed": true
   },
   {
     "id": "tiem-toc-cua-chu-tu-dong-du-quan-1",
@@ -3242,7 +3351,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "embed": true
   },
   {
     "id": "tiem-toc-cua-chu-tu-yersin-quan-1",
@@ -3283,7 +3393,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.781479,
-    "lng": 106.687689
+    "lng": 106.687689,
+    "embed": true
   },
   {
     "id": "tiem-toc-cua-chu-tu-quan-3",
@@ -3324,7 +3435,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.786278,
-    "lng": 106.693793
+    "lng": 106.693793,
+    "embed": true
   },
   {
     "id": "dong-tay-barbershop-rach-bung-binh-quan-3",
@@ -3359,7 +3471,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.783321,
-    "lng": 106.680274
+    "lng": 106.680274,
+    "embed": false
   },
   {
     "id": "dong-tay-barbershop-huynh-van-banh-phu-nhuan",
@@ -3394,7 +3507,8 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.791648,
-    "lng": 106.669738
+    "lng": 106.669738,
+    "embed": false
   },
   {
     "id": "dong-tay-barbershop-xo-viet-nghe-tinh-binh-thanh",
@@ -3429,6 +3543,7 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 10.802744,
-    "lng": 106.711398
+    "lng": 106.711398,
+    "embed": false
   }
 ]

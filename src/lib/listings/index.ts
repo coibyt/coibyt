@@ -41,12 +41,16 @@ export interface Listing {
   /** From OpenStreetMap (geocoded once); null when the address was not found. */
   lat?: number | null;
   lng?: number | null;
+  /** The booking page allows being shown in a frame (checked 2026-12-02); chat links never. */
+  embed?: boolean;
 }
 
 export interface Market {
   id: MarketId;
   /** Path prefix of the pages, e.g. "/salongit". */
   base: string;
+  /** Path prefix of a single salon's page, e.g. "/salonki". */
+  profileBase: string;
   /** The city page's slug, e.g. "helsinki". */
   city: string;
   currency: "EUR" | "VND";
@@ -68,6 +72,7 @@ export const MARKETS: Record<MarketId, Market> = {
   fi: {
     id: "fi",
     base: "/salongit",
+    profileBase: "/salonki",
     city: "helsinki",
     currency: "EUR",
     areas: ["kamppi", "hakaniemi", "sornainen"],
@@ -97,6 +102,7 @@ export const MARKETS: Record<MarketId, Market> = {
   vn: {
     id: "vn",
     base: "/salon",
+    profileBase: "/tiem",
     city: "ho-chi-minh",
     currency: "VND",
     areas: ["quan-1", "quan-3", "phu-nhuan", "binh-thanh"],
@@ -272,7 +278,8 @@ export const LISTING_STRINGS = {
     othersTitle: (p: string) => `Muut salongit: ${p}`,
     allTitle: (p: string) => `Salongit: ${p}`,
     othersSub: "Tiedot ja hinnat on koottu salonkien omilta verkkosivuilta. Varaus tehdään salongin omassa varausjärjestelmässä.",
-    bookThere: "Varaa salongin sivulla",
+    bookThere: "Varaa aika",
+    details: "Katso tiedot",
     bookVia: (platform: string) => `Varaus: ${platform}`,
     website: "Verkkosivut",
     call: "Soita",
@@ -302,7 +309,8 @@ export const LISTING_STRINGS = {
     othersTitle: (p: string) => `More salons in ${p}`,
     allTitle: (p: string) => `Salons in ${p}`,
     othersSub: "Details and prices come from each salon's own website. Booking happens in the salon's own booking system.",
-    bookThere: "Book on the salon's page",
+    bookThere: "Book",
+    details: "See details",
     bookVia: (platform: string) => `Booking: ${platform}`,
     website: "Website",
     call: "Call",
@@ -332,7 +340,8 @@ export const LISTING_STRINGS = {
     othersTitle: (p: string) => `Các tiệm khác ở ${p}`,
     allTitle: (p: string) => `Các tiệm ở ${p}`,
     othersSub: "Thông tin và giá lấy từ website hoặc trang chính thức của từng tiệm. Bạn đặt lịch trực tiếp với tiệm đó.",
-    bookThere: "Đặt trên trang của tiệm",
+    bookThere: "Đặt lịch",
+    details: "Xem thông tin",
     bookVia: (platform: string) => `Đặt qua: ${platform}`,
     website: "Website",
     call: "Gọi",
@@ -514,8 +523,78 @@ export function directoryPins(opts: { country: string | null; city: string | nul
       address: l.address,
       lat: l.lat,
       lng: l.lng,
-      bookingUrl: l.bookingUrl ?? l.website,
-      infoHref: pagePath(m, service ?? l.services[0], l.area),
+      bookingUrl: null,
+      infoHref: profilePath(m, l.id),
     }));
   return { pins, directoryHref: pagePath(m, service ?? Object.keys(m.services)[0], m.city) };
 }
+
+/** A directory salon's own page on VaraaAi (prices, map, its booking page). */
+export function profilePath(m: Market, id: string) {
+  return `${m.profileBase}/${id}`;
+}
+export function findListing(m: Market, id: string) {
+  return m.listings.find((l) => l.id === id) ?? null;
+}
+/** Other salons of the same area that share a service, for "nearby". */
+export function nearbyListings(m: Market, l: Listing, max = 6) {
+  return m.listings.filter((x) => x.id !== l.id && x.area === l.area && x.services.some((s) => l.services.includes(s))).slice(0, max);
+}
+/** Google's map of a place by name and address: the free Maps Embed API with
+ * NEXT_PUBLIC_GOOGLE_MAPS_EMBED_KEY, else Google's keyless embed. */
+export function googleMapEmbedSrc(name: string, address: string, lang: Lang) {
+  const key = process.env.NEXT_PUBLIC_GOOGLE_MAPS_EMBED_KEY;
+  const q = encodeURIComponent(`${name}, ${address}`);
+  return key ? `https://www.google.com/maps/embed/v1/place?key=${key}&q=${q}&language=${lang}` : `https://maps.google.com/maps?q=${q}&hl=${lang}&z=16&output=embed`;
+}
+export function googleMapsLink(name: string, address: string) {
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name}, ${address}`)}`;
+}
+
+export const PROFILE_STRINGS = {
+  fi: {
+    title: (n: string) => `${n} – hinnat ja ajanvaraus | VaraaAi`,
+    notOnVaraaai: "Tämä salonki ei vielä ota varauksia VaraaAin kautta. Tiedot on koottu salongin omilta sivuilta.",
+    bookTitle: (n: string) => `Varaa aika: ${n}`,
+    bookVia: (p: string) => `Varaus tehdään salongin omassa varausjärjestelmässä (${p}).`,
+    bookViaOwn: "Varaus tehdään salongin omalla varaussivulla.",
+    openNewTab: "Avaa uuteen välilehteen",
+    openBooking: "Avaa salongin varaussivu",
+    noOnline: "Salongilla ei ole verkkovarausta. Varaa soittamalla tai salongin verkkosivuilla.",
+    services: "Palvelut",
+    prices: "Hinnat",
+    location: "Sijainti",
+    nearby: "Muut salongit lähellä",
+    openMaps: "Avaa Google Mapsissa",
+  },
+  en: {
+    title: (n: string) => `${n} – prices & booking | VaraaAi`,
+    notOnVaraaai: "This salon doesn't take bookings through VaraaAi yet. The details come from the salon's own pages.",
+    bookTitle: (n: string) => `Book at ${n}`,
+    bookVia: (p: string) => `Booking happens in the salon's own booking system (${p}).`,
+    bookViaOwn: "Booking happens on the salon's own booking page.",
+    openNewTab: "Open in a new tab",
+    openBooking: "Open the salon's booking page",
+    noOnline: "The salon has no online booking. Book by phone or on its website.",
+    services: "Services",
+    prices: "Prices",
+    location: "Location",
+    nearby: "Other salons nearby",
+    openMaps: "Open in Google Maps",
+  },
+  vi: {
+    title: (n: string) => `${n} – bảng giá & đặt lịch | VaraaAi`,
+    notOnVaraaai: "Tiệm này chưa nhận lịch qua VaraaAi. Thông tin lấy từ trang riêng của tiệm.",
+    bookTitle: (n: string) => `Đặt lịch tại ${n}`,
+    bookVia: (p: string) => `Bạn đặt lịch trên hệ thống của chính tiệm (${p}).`,
+    bookViaOwn: "Bạn đặt lịch trên trang đặt lịch của chính tiệm.",
+    openNewTab: "Mở trong tab mới",
+    openBooking: "Mở trang đặt lịch của tiệm",
+    noOnline: "Tiệm chưa có đặt lịch online. Hãy gọi điện hoặc nhắn tin cho tiệm.",
+    services: "Dịch vụ",
+    prices: "Bảng giá",
+    location: "Vị trí",
+    nearby: "Tiệm khác gần đây",
+    openMaps: "Mở Google Maps",
+  },
+} as const;

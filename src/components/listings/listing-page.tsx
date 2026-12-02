@@ -27,6 +27,7 @@ import {
   pageHeading,
   pagePath,
   placeName,
+  profilePath,
   serviceName,
   servicePhrase,
   serviceSlugs,
@@ -136,13 +137,16 @@ function Stars({ avg, count, lang }: { avg: number | null; count: number; lang: 
 
 function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; service: string; lang: Lang }) {
   const t = LISTING_STRINGS[lang];
+  const profile = `${lang === "vi" ? "" : `/${lang}`}${profilePath(m, l.id)}`;
   const prices = l.prices.filter((x) => x.service === service);
   const platform = l.bookingPlatform ? PLATFORM_NAME[l.bookingPlatform] : null;
   return (
     <li className="rounded-2xl border border-ink-100 bg-white p-5 shadow-sm">
       <div className="flex flex-wrap items-start justify-between gap-2">
         <div>
-          <h3 className="text-lg font-bold text-ink-900">{l.name}</h3>
+          <h3 className="text-lg font-bold text-ink-900">
+            <Link href={profilePath(m, l.id)} className="hover:text-primary-700">{l.name}</Link>
+          </h3>
           <p className="mt-0.5 text-sm text-ink-500">{l.address}</p>
         </div>
         {platform && <span className="rounded-full bg-mist-100 px-2.5 py-0.5 text-xs font-medium text-ink-600">{t.bookVia(platform)}</span>}
@@ -164,16 +168,14 @@ function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; servic
       )}
       {prices.length > 0 && <p className="mt-2 text-[11px] leading-snug text-ink-400">{t.priceSource(fmtDate(l.checkedAt, lang))}</p>}
       <div className="mt-4 flex flex-wrap gap-2">
-        {l.bookingUrl && (
-          <TrackLink
-            href={l.bookingUrl}
-            event={`out:${l.id}`}
-            external
-            className="rounded-full border border-primary-200 bg-white px-4 py-2 text-sm font-semibold text-primary-700 hover:bg-primary-50"
-          >
-            {t.bookThere} ↗
-          </TrackLink>
-        )}
+        {/* Booking goes through the salon's page on VaraaAi, which shows its booking page. */}
+        <TrackLink
+          href={l.bookingUrl ? `${profile}#varaus` : profile}
+          event={`profile:${l.id}`}
+          className="rounded-full border border-primary-200 bg-white px-4 py-2 text-sm font-semibold text-primary-700 hover:bg-primary-50"
+        >
+          {l.bookingUrl ? t.bookThere : t.details} →
+        </TrackLink>
         {l.website && l.website !== l.bookingUrl && (
           <TrackLink href={l.website} event={`out:${l.id}`} external className="rounded-full px-3 py-2 text-sm font-medium text-ink-600 hover:text-primary-700">
             {t.website} ↗
@@ -299,7 +301,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
             }))}
           pins={others
             .filter((l): l is Listing & { lat: number; lng: number } => typeof l.lat === "number" && typeof l.lng === "number")
-            .map((l) => ({ id: l.id, name: l.name, address: l.address, lat: l.lat, lng: l.lng, bookingUrl: l.bookingUrl ?? l.website, infoHref: null }))}
+            .map((l) => ({ id: l.id, name: l.name, address: l.address, lat: l.lat, lng: l.lng, bookingUrl: null, infoHref: profilePath(m, l.id) }))}
         />
         {own.length > 0 && (
           <section>
