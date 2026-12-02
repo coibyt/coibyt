@@ -238,6 +238,7 @@ const STRINGS = {
       LOYAL: ["Khách thân thiết", "Đã đến từ 3 lần trở lên"],
       NEW: ["Khách mới", "Lần đầu đến trong 30 ngày qua"],
       MEMBERS: ["Thành viên thẻ", "Có thẻ thành viên của salon"],
+      NO_CARD: ["Chưa có thẻ tích điểm", "Gửi kèm thẻ tích điểm cho khách chưa có"],
       IMPORTED: ["Danh bạ của salon", "Khách nhập từ Excel hoặc thêm tay"],
     } as Record<Segment, [string, string]>,
     templates: [
@@ -548,6 +549,7 @@ const STRINGS = {
       LOYAL: ["Loyal customers", "Visited 3 times or more"],
       NEW: ["New customers", "First visit in the last 30 days"],
       MEMBERS: ["Card members", "Hold your member card"],
+      NO_CARD: ["No loyalty card yet", "Send them their loyalty card"],
       IMPORTED: ["Your contact list", "Imported from Excel or added by hand"],
     } as Record<Segment, [string, string]>,
     templates: [
@@ -858,6 +860,7 @@ const STRINGS = {
       LOYAL: ["Kanta-asiakkaat", "Käynyt vähintään 3 kertaa"],
       NEW: ["Uudet asiakkaat", "Ensikäynti viimeisen 30 päivän aikana"],
       MEMBERS: ["Kortin jäsenet", "Salongin jäsenkortti"],
+      NO_CARD: ["Ei vielä korttia", "Lähetä heille kanta-asiakaskortti"],
       IMPORTED: ["Omat yhteystiedot", "Tuotu Excelistä tai lisätty käsin"],
     } as Record<Segment, [string, string]>,
     templates: [

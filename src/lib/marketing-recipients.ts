@@ -1,5 +1,6 @@
 import { prisma } from "@/lib/prisma";
 import { SEGMENTS, type Segment } from "@/lib/marketing-segments";
+import { ownerBranchIds } from "@/lib/loyalty";
 
 export { SEGMENTS, EMAIL_SENT_POINTS, EMAIL_COOLDOWN_BYPASS_POINTS, type Segment } from "@/lib/marketing-segments";
 
@@ -12,6 +13,7 @@ export const EMAIL_COOLDOWN_HOURS = 72;
  * - LOYAL: 3 or more visits
  * - NEW: first visit within the last 30 days, only one visit so far
  * - MEMBERS: holds this salon's loyalty card
+ * - NO_CARD: holds no loyalty card at any of the owner's branches (send them one)
  * - IMPORTED: on the salon's contact list (added by hand or from Excel) */
 export function isSegment(s: unknown): s is Segment {
   return typeof s === "string" && (SEGMENTS as readonly string[]).includes(s);
@@ -128,7 +130,7 @@ async function customerStats(businessId: string): Promise<CustomerStats[]> {
   return out;
 }
 
-function inSegment(s: CustomerStats, segment: Segment, members: Set<string>) {
+function inSegment(s: CustomerStats, segment: Segment, members: Set<string>, ownerCards: Set<string>) {
   const now = Date.now();
   switch (segment) {
     case "ALL":
@@ -143,6 +145,8 @@ function inSegment(s: CustomerStats, segment: Segment, members: Set<string>) {
       return s.visits === 1 && s.firstVisit !== null && s.firstVisit >= now - 30 * DAY;
     case "MEMBERS":
       return members.has(s.customer.email.toLowerCase());
+    case "NO_CARD":
+      return !ownerCards.has(s.customer.email.toLowerCase());
     case "IMPORTED":
       return s.customer.kind === "contact";
   }
@@ -151,6 +155,17 @@ function inSegment(s: CustomerStats, segment: Segment, members: Set<string>) {
 async function loyaltyEmails(businessId: string) {
   const cards = await prisma.loyaltyCard.findMany({ where: { businessId }, select: { customerEmail: true } });
   return new Set(cards.map((c) => c.customerEmail.toLowerCase()));
+}
+
+/** Emails holding a card at any of the owner's branches (one card works at
+ * all of them), linked extra emails included. */
+async function ownerCardEmails(businessId: string) {
+  const ids = await ownerBranchIds(businessId);
+  const [cards, linked] = await Promise.all([
+    prisma.loyaltyCard.findMany({ where: { businessId: { in: ids } }, select: { customerEmail: true } }),
+    prisma.loyaltyCardEmail.findMany({ where: { businessId: { in: ids } }, select: { email: true } }),
+  ]);
+  return new Set([...cards.map((c) => c.customerEmail.toLowerCase()), ...linked.map((l) => l.email.toLowerCase())]);
 }
 
 async function splitByCooldown(businessId: string, list: CustomerStats[]): Promise<RecipientBreakdown> {
@@ -175,26 +190,28 @@ async function splitByCooldown(businessId: string, list: CustomerStats[]): Promi
 /** The customers in one segment, split by the 72-hour anti-spam cooldown
  * since their last marketing email from this same business. */
 export async function getMarketingRecipients(businessId: string, segment: Segment = "ALL"): Promise<RecipientBreakdown> {
-  const [stats, members] = await Promise.all([
+  const none = Promise.resolve(new Set<string>());
+  const [stats, members, ownerCards] = await Promise.all([
     customerStats(businessId),
-    segment === "MEMBERS" ? loyaltyEmails(businessId) : Promise.resolve(new Set<string>()),
+    segment === "MEMBERS" ? loyaltyEmails(businessId) : none,
+    segment === "NO_CARD" ? ownerCardEmails(businessId) : none,
   ]);
   return splitByCooldown(
     businessId,
-    stats.filter((s) => inSegment(s, segment, members))
+    stats.filter((s) => inSegment(s, segment, members, ownerCards))
   );
 }
 
 /** Eligible / cooldown counts for every segment at once, for the audience picker. */
 export async function segmentCounts(businessId: string) {
-  const [stats, members] = await Promise.all([customerStats(businessId), loyaltyEmails(businessId)]);
+  const [stats, members, ownerCards] = await Promise.all([customerStats(businessId), loyaltyEmails(businessId), ownerCardEmails(businessId)]);
   const all = await splitByCooldown(businessId, stats);
   const cooling = new Set(all.cooldown.map((c) => c.id));
   // withCard: how many already hold this salon's loyalty card (for campaigns
   // that hand cards out — the rest would get a new one).
   const out = {} as Record<Segment, { eligible: number; cooldown: number; withCard: number }>;
   for (const seg of SEGMENTS) {
-    const list = stats.filter((s) => inSegment(s, seg, members));
+    const list = stats.filter((s) => inSegment(s, seg, members, ownerCards));
     const cooldown = list.filter((s) => cooling.has(s.customer.id)).length;
     const withCard = list.filter((s) => members.has(s.customer.email.toLowerCase())).length;
     out[seg] = { eligible: list.length - cooldown, cooldown, withCard };

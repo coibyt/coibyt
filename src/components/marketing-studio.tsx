@@ -112,6 +112,7 @@ const SEGMENT_ICONS: Record<Segment, LucideIcon> = {
   LOYAL: Star,
   NEW: UserPlus,
   MEMBERS: UserRoundCheck,
+  NO_CARD: CreditCard,
   IMPORTED: BookUser,
 };
 
@@ -784,7 +785,8 @@ export function MarketingStudio({
                     <button
                       key={s}
                       type="button"
-                      onClick={() => setC((prev) => ({ ...prev, segment: s, includeCooldown: false }))}
+                      // Customers without a card: the email carries their new card.
+                      onClick={() => setC((prev) => ({ ...prev, segment: s, includeCooldown: false, ...(s === "NO_CARD" && loyaltyProgram ? { loyaltyCard: true } : {}) }))}
                       className={`group relative rounded-2xl border p-3.5 text-left transition ${
                         on
                           ? "border-primary-400 bg-gradient-to-br from-primary-100/70 to-white ring-2 ring-primary-200"
