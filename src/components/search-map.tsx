@@ -59,8 +59,21 @@ function pinIcon() {
 
 /** A directory salon's pin: its lowest price on a purple label with a gold
  * edge (VaraaAi salons keep the dark price label), a small dot without one. */
-function directoryIcon(label: string | null, active: boolean) {
+function directoryIcon(label: string | null, active: boolean, isName = false) {
   if (!label) return pinIcon();
+  if (isName && !active) {
+    // No published price: the salon's name on a white label, same gold edge.
+    return L.divIcon({
+      className: "",
+      html: `<div style="
+        background:#fff;color:#4a2a72;font-weight:700;font-size:11px;
+        padding:4px 8px;border-radius:999px;white-space:nowrap;max-width:140px;overflow:hidden;text-overflow:ellipsis;
+        box-shadow:0 2px 6px rgba(13,23,24,0.25);border:2px solid #e8d3a6;
+      ">${label.replace(/[<>&"]/g, "")}</div>`,
+      iconSize: undefined,
+      iconAnchor: [20, 13],
+    });
+  }
   return L.divIcon({
     className: "",
     html: `<div style="
@@ -200,10 +213,13 @@ export function SearchMap({
           <Marker
             key={`pin-${p.id}-${p.id === focusId ? "on" : "off"}-${zoom >= PRICE_ZOOM ? "price" : "dot"}`}
             position={[p.lat, p.lng]}
-            icon={directoryIcon(
-              p.banner?.fromPrice && (zoom >= PRICE_ZOOM || p.id === focusId) ? `${p.banner.fromLabel} ${p.banner.fromPrice}` : null,
-              p.id === focusId,
-            )}
+            icon={
+              zoom >= PRICE_ZOOM || p.id === focusId
+                ? p.banner?.fromPrice
+                  ? directoryIcon(`${p.banner.fromLabel} ${p.banner.fromPrice}`, p.id === focusId)
+                  : directoryIcon(p.name.length > 22 ? `${p.name.slice(0, 21)}…` : p.name, p.id === focusId, true)
+                : directoryIcon(null, false)
+            }
             zIndexOffset={p.id === focusId ? 1000 : 0}
             eventHandlers={{
               click: () => trackPin(`map:${p.id}`),
