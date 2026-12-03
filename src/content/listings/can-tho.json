@@ -1,0 +1,1261 @@
+[
+  {
+    "id": "tham-my-vien-nguyen-du-ninh-kieu",
+    "name": "Thẩm Mỹ Viện Nguyễn Du",
+    "area": "ninh-kieu",
+    "address": "48 Phan Văn Trị, P. Ninh Kiều, Cần Thơ",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://thammyviennguyendu.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909.6565.18",
+    "prices": [
+      {
+        "service": "noi-mi",
+        "label": "Nối mi tự nhiên",
+        "amount": 300000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thammyviennguyendu.vn/bang-bao-gia/",
+    "sourceUrls": [
+      "https://thammyviennguyendu.vn/noi-mi-can-tho-dep-tu-nhien/",
+      "https://thammyviennguyendu.vn/bang-bao-gia/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.032239,
+    "lng": 105.781031,
+    "approx": true
+  },
+  {
+    "id": "4t-truong-thi-beauty-binh-thuy",
+    "name": "4T Trương Thị Beauty",
+    "area": "binh-thuy",
+    "address": "360/31 Đường Cách Mạng Tháng 8, P. Bùi Hữu Nghĩa, Q. Bình Thủy, Cần Thơ",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://4ttruongthi.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0877 862 775",
+    "prices": [
+      {
+        "service": "noi-mi",
+        "label": "Nối mi Classic",
+        "amount": 400000,
+        "from": false
+      },
+      {
+        "service": "noi-mi",
+        "label": "Nối mi Volume (600.000–800.000đ)",
+        "amount": 600000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://4ttruongthi.com/noi-mi",
+    "sourceUrls": [
+      "https://4ttruongthi.com/noi-mi",
+      "https://4ttruongthi.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.060169,
+    "lng": 105.765339,
+    "approx": true
+  },
+  {
+    "id": "do-loan-aura-ninh-kieu",
+    "name": "Đỗ Loan AURA",
+    "area": "ninh-kieu",
+    "address": "237 Nguyễn Văn Cừ Nối Dài, Phường An Bình, Thành phố Cần Thơ",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": "https://doloanaura.com/",
+    "bookingUrl": "https://zalo.me/0763486131",
+    "bookingPlatform": "zalo",
+    "phone": "0763.486.131",
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Sơn gel cơ bản",
+        "amount": 80000,
+        "from": true
+      },
+      {
+        "service": "lam-nail",
+        "label": "Đắp gel – đắp bột",
+        "amount": 300000,
+        "from": true
+      },
+      {
+        "service": "lam-toc",
+        "label": "Cắt Thiết Kế Tóc Nữ Nghệ Thuật",
+        "amount": 100000,
+        "from": true
+      },
+      {
+        "service": "lam-toc",
+        "label": "Uốn Duỗi Tóc (thuốc Nhật)",
+        "amount": 600000,
+        "from": true
+      },
+      {
+        "service": "lam-toc",
+        "label": "Nhuộm Màu Cơ Bản",
+        "amount": 400000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://doloanaura.com/nail-cai-rang-can-tho",
+    "sourceUrls": [
+      "https://doloanaura.com/",
+      "https://doloanaura.com/nail",
+      "https://doloanaura.com/nail-cai-rang-can-tho",
+      "https://doloanaura.com/salon",
+      "https://doloanaura.com/salon-toc-can-tho"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.032366,
+    "lng": 105.753733,
+    "approx": true
+  },
+  {
+    "id": "changs-beauty-n-nails-dai-ngan-ninh-kieu",
+    "name": "Chang’s Beauty n. Nails",
+    "area": "ninh-kieu",
+    "address": "59 Đường số 2, KDC Đại Ngân, An Khánh, Ninh Kiều, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/changnails.official/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0977909050",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/changnails.official/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.021325,
+    "lng": 105.76009,
+    "approx": true
+  },
+  {
+    "id": "changs-beauty-n-nails-ly-chinh-thang-ninh-kieu",
+    "name": "Chang’s Beauty n. Nails",
+    "area": "ninh-kieu",
+    "address": "41 Lý Chính Thắng, Hưng Lợi, Ninh Kiều, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/changnails.official/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0977909050",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/changnails.official/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.021937,
+    "lng": 105.767499,
+    "approx": true
+  },
+  {
+    "id": "iu-nails-lounge-ninh-kieu",
+    "name": "IU Nails Lounge",
+    "area": "ninh-kieu",
+    "address": "96 Nguyễn Việt Hồng - TP.Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/iu_nails/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0704 575 898",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/iu_nails/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.030938,
+    "lng": 105.778322,
+    "approx": true
+  },
+  {
+    "id": "iu-nails-boutique-ninh-kieu",
+    "name": "IU Nails boutique",
+    "area": "ninh-kieu",
+    "address": "140B Nguyễn Văn Cừ nối dài - TP.Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/iu_nails/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 985 983",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/iu_nails/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.032366,
+    "lng": 105.754053,
+    "approx": true
+  },
+  {
+    "id": "hadi-nailroom-ninh-kieu",
+    "name": "Hadi Nailroom",
+    "area": "ninh-kieu",
+    "address": "Hẻm 4 Nguyễn Việt Hồng, Ninh Kiều, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.tiktok.com/@hadi.nailroom",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0793985859",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tiktok.com/@hadi.nailroom",
+      "https://www.tiktok.com/@hadi.nailroom/video/7621934876010253588"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.030938,
+    "lng": 105.778642,
+    "approx": true
+  },
+  {
+    "id": "luminous-nails-ninh-kieu",
+    "name": "Luminous Nails",
+    "area": "ninh-kieu",
+    "address": "84 Xuân Thủy, KDC Hồng Phát, An Bình, Ninh Kiều, Cần Thơ.",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/luminousnails.2020/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0916.599.660",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/luminousnails.2020/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.024474,
+    "lng": 105.747449,
+    "approx": true
+  },
+  {
+    "id": "lona-home-spa-ninh-kieu",
+    "name": "Lona Home Spa",
+    "area": "ninh-kieu",
+    "address": "T2 Đinh Công Tráng, P.Xuân Khánh Quận Ninh Kiều, TP.Cần Thơ",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://lonahomespa.com",
+    "bookingUrl": "https://lona.app/",
+    "bookingPlatform": "own",
+    "phone": "0777 679 902",
+    "prices": [
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Thắp Sáng Da Mặt (lẻ trải nghiệm)",
+        "amount": 550000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lonahomespa.com/lieu-trinh-spa/thap-sang-da-mat/",
+    "sourceUrls": [
+      "https://lonahomespa.com/dich-vu-lona-home-spa-can-tho/",
+      "https://lonahomespa.com/danh-muc/spa-can-tho-bang-gia-uu-dai/lieu-trinh-spa-thu-gian-can-tho/",
+      "https://lonahomespa.com/lieu-trinh-spa/thap-sang-da-mat/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": true,
+    "lat": 10.034907,
+    "lng": 105.771828,
+    "approx": true
+  },
+  {
+    "id": "tu-spa-ninh-kieu",
+    "name": "Tú Spa",
+    "area": "ninh-kieu",
+    "address": "77C Phạm Ngũ Lão, P. Ninh Kiều, TP. Cần Thơ",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://tuspacantho.com",
+    "bookingUrl": "https://zalo.me/0946937008",
+    "bookingPlatform": "zalo",
+    "phone": "0946 937 008",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage foot (30 phút)",
+        "amount": 149000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage cổ, vai, gáy (30 phút)",
+        "amount": 139000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Mặt thư giãn (60')",
+        "amount": 229000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Mặt thải độc",
+        "amount": 329000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Mặt đi C trắng sáng (70')",
+        "amount": 329000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tuspacantho.com/bang-gia",
+    "sourceUrls": [
+      "https://tuspacantho.com/",
+      "https://tuspacantho.com/bang-gia",
+      "https://tuspacantho.com/massage-foot-30-phut"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.044954,
+    "lng": 105.775008,
+    "approx": true
+  },
+  {
+    "id": "hy-beauty-spa-ninh-kieu",
+    "name": "Hy Beauty Spa",
+    "area": "ninh-kieu",
+    "address": "67/19A Hùng Vương, Ninh Kiều, TP. Cần Thơ",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://hyspa.vn",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0848 464 868",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hyspa.vn/",
+      "https://hyspa.vn/massage/",
+      "https://hyspa.vn/menu-dich-vu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.04347,
+    "lng": 105.778524,
+    "approx": true
+  },
+  {
+    "id": "kim-spa-beauty-relax-ninh-kieu",
+    "name": "Kim Spa Beauty Relax",
+    "area": "ninh-kieu",
+    "address": "Số 66-68, Đường B23, Khu Dân Cư 91B, Phường Ninh Kiều, Cần Thơ",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "http://kimspabeautyrelax.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 250 399",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Body dầu (60 phút)",
+        "amount": 190000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage cổ, vai, gáy (30 phút)",
+        "amount": 100000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage chân (30 phút)",
+        "amount": 100000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da mặt cơ bản",
+        "amount": 99000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da mặt chuyên sâu",
+        "amount": 199000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Lấy nhân mụn cơ bản",
+        "amount": 150000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://kimspabeautyrelax.com/",
+    "sourceUrls": [
+      "http://kimspabeautyrelax.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.021283,
+    "lng": 105.785045,
+    "approx": true
+  },
+  {
+    "id": "moc-hoa-spa-ninh-kieu",
+    "name": "Mộc Hoa Spa",
+    "area": "ninh-kieu",
+    "address": "1/50 Nguyễn Bỉnh Khiêm, Ninh Kiều, Cần Thơ",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://spamochoa.com",
+    "bookingUrl": "https://zalo.me/0938562133",
+    "bookingPlatform": "zalo",
+    "phone": "093 856 21 33",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage body bằng tinh dầu đá nóng (60 phút)",
+        "amount": 216000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage lưng - cổ - vai - gáy bằng đá nóng (45 phút)",
+        "amount": 156000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage foot (120 phút)",
+        "amount": 236000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Liệu trình cấy Vitamin C phục hồi tăng sinh căng bóng làn da",
+        "amount": 216000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Liệu trình cấy hồng sâm căng bóng da",
+        "amount": 216000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Lấy nhân mụn cơ bản - chuyên sâu",
+        "amount": 196000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://spamochoa.com/bang-gia",
+    "sourceUrls": [
+      "https://spamochoa.com/",
+      "https://spamochoa.com/bang-gia"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.042432,
+    "lng": 105.782947,
+    "approx": true
+  },
+  {
+    "id": "sen-viet-spa-ninh-kieu",
+    "name": "Sen Việt Spa",
+    "area": "ninh-kieu",
+    "address": "54 Huỳnh Cương, Ninh Kiều, Cần Thơ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://senvietspa.online",
+    "bookingUrl": "https://zalo.me/0348622639",
+    "bookingPlatform": "zalo",
+    "phone": "0348 622 639",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage Body 60 phút",
+        "amount": 269000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage Foot 60 phút",
+        "amount": 199000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage Body & Foot 90 phút",
+        "amount": 369000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://senvietspa.online",
+    "sourceUrls": [
+      "https://senvietspa.online"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.036853,
+    "lng": 105.779704,
+    "approx": true
+  },
+  {
+    "id": "pattaya-thai-spa-nguyen-hien-ninh-kieu",
+    "name": "Pattaya Thai Spa Nguyễn Hiền",
+    "area": "ninh-kieu",
+    "address": "197-199 Nguyễn Hiền, KDC 91B, An Khánh, Ninh Kiều, Cần Thơ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://pattayathaispa.com.vn/nguyen-hien",
+    "bookingUrl": "https://m.me/pattayathaispaduongsinh",
+    "bookingPlatform": "facebook",
+    "phone": "1900 8043",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Foot Relax 45 phút",
+        "amount": 229000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Trị liệu vai gáy 60 phút",
+        "amount": 329000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Trị liệu toàn thân Foot + Body 90 phút",
+        "amount": 399000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pattayathaispa.com.vn/nguyen-hien",
+    "sourceUrls": [
+      "https://pattayathaispa.com.vn",
+      "https://pattayathaispa.com.vn/nguyen-hien"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.023002,
+    "lng": 105.756063,
+    "approx": true
+  },
+  {
+    "id": "pattaya-thai-spa-ttc-ben-ninh-kieu-ninh-kieu",
+    "name": "Pattaya Thai Spa TTC Bến Ninh Kiều",
+    "area": "ninh-kieu",
+    "address": "Tầng 1 khách sạn TTC, số 2 Hai Bà Trưng, Ninh Kiều, Cần Thơ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://pattayathaispa.com.vn/ttc",
+    "bookingUrl": "https://m.me/100087440064081",
+    "bookingPlatform": "facebook",
+    "phone": "1900 8043",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Trị liệu vai gáy 60 phút",
+        "amount": 480000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Pattaya Thai Foot 90 phút",
+        "amount": 590000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Trị liệu Pattaya 90 phút",
+        "amount": 720000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pattayathaispa.com.vn/ttc",
+    "sourceUrls": [
+      "https://pattayathaispa.com.vn",
+      "https://pattayathaispa.com.vn/ttc"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.030658,
+    "lng": 105.787763
+  },
+  {
+    "id": "spa-kim-ngan-cai-rang",
+    "name": "Spa Kim Ngân",
+    "area": "cai-rang",
+    "address": "A3-25, Đường số 4, KDC Nam Long, Phường Cái Răng, Thành phố Cần Thơ",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "http://spakimngan.com",
+    "bookingUrl": "https://zalo.me/0964544822",
+    "bookingPlatform": "zalo",
+    "phone": "0964 544 822",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Shiatsu relaxation (60')",
+        "amount": 379000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Body đá nóng (60')",
+        "amount": 319000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Foot (30')",
+        "amount": 129000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da mụn",
+        "amount": 229000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Cấy trắng",
+        "amount": 319000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da massage mặt nâng cơ ngọc thạch (60P)",
+        "amount": 219000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://spakimngan.com/bang-gia",
+    "sourceUrls": [
+      "http://spakimngan.com/",
+      "http://spakimngan.com/bang-gia"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.007557,
+    "lng": 105.776888,
+    "approx": true
+  },
+  {
+    "id": "spa-nhu-dang-cai-rang",
+    "name": "Spa Như Đăng",
+    "area": "cai-rang",
+    "address": "C17-17 Đường số 6, KDC Hoàng Quân, P. Thường Thạnh, Q. Cái Răng, TP. Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://nhudangspa.com",
+    "bookingUrl": "https://nhudangspa.com/#booking",
+    "bookingPlatform": "own",
+    "phone": "0862 061 606",
+    "prices": [
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Liệu Trình Cấp Ẩm Căng Mịn",
+        "amount": 99000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm Sóc Da Mụn",
+        "amount": 159000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Cấp Ẩm Làm Sáng Da Đa Tầng (Triple Serum)",
+        "amount": 199000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nhudangspa.com/#services",
+    "sourceUrls": [
+      "https://nhudangspa.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "traky-hair-salon-tran-hung-dao-ninh-kieu",
+    "name": "Traky Hair Salon",
+    "area": "ninh-kieu",
+    "address": "133D Trần Hưng Đạo, phường An Phú, quận Ninh Kiều, Tp. Cần Thơ.",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://trakyhairsalon.com/",
+    "bookingUrl": "https://trakyhairsalon.com/dat-lich?id_list=8&id_cat=21&salon=50&stylist=0",
+    "bookingPlatform": "own",
+    "phone": "1900636883",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://trakyhairsalon.com/he-thong-salon?id_list=8",
+      "https://trakyhairsalon.com/traky-hair-salon-cap-nhat-bang-gia-dich-vu-2026-minh-bach-chuyen-nghiep-dang-tin-cay"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": true,
+    "lat": 10.032653,
+    "lng": 105.774506,
+    "approx": true
+  },
+  {
+    "id": "july-salon-mau-than-ninh-kieu",
+    "name": "JULY SALON CẦN THƠ",
+    "area": "ninh-kieu",
+    "address": "42 Mậu Thân , An Phú , Ninh Kiều , Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.tiktok.com/@july.hair.salon",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tiktok.com/@july.hair.salon"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.035475,
+    "lng": 105.772717,
+    "approx": true
+  },
+  {
+    "id": "hair-salon-2-anh-em-ninh-kieu",
+    "name": "Hair Salon 2 Anh Em Cần Thơ",
+    "area": "ninh-kieu",
+    "address": "31C1 Mậu Thân Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.tiktok.com/@hairsalon2anhem",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tiktok.com/@hairsalon2anhem"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.035475,
+    "lng": 105.773037,
+    "approx": true
+  },
+  {
+    "id": "tri-anh-hair-salon-cai-rang",
+    "name": "Trí Anh hair salon",
+    "area": "cai-rang",
+    "address": "15k trương vĩnh nguyên , cái răng , cần thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.tiktok.com/@hairsalon.cantho",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tiktok.com/@hairsalon.cantho"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 9.980768,
+    "lng": 105.776782,
+    "approx": true
+  },
+  {
+    "id": "30shine-205-duong-30-4-ninh-kieu",
+    "name": "30Shine - 205 Đường 30/4",
+    "area": "ninh-kieu",
+    "address": "205 đường 30 Tháng 4, Phường Ninh Kiều, TP Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://30shine.com/",
+    "bookingUrl": "https://30shine.com/booking?salonId=54&step=0&entry=salon_list_item",
+    "bookingPlatform": "own",
+    "phone": "1900272703",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt xả tạo kiểu (Gói khởi đầu)",
+        "amount": 94000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 1",
+        "amount": 125000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn định hình / Thay đổi màu tóc",
+        "amount": 199000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://30shine.com/dich-vu-cat-toc",
+    "sourceUrls": [
+      "https://30shine.com/system-salon",
+      "https://30shine.com/dich-vu-cat-toc"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": true,
+    "lat": 10.026188,
+    "lng": 105.776166
+  },
+  {
+    "id": "30shine-161-nguyen-van-cu-ninh-kieu",
+    "name": "30Shine - 161 Nguyễn Văn Cừ",
+    "area": "ninh-kieu",
+    "address": "161 Nguyễn Văn Cừ nối dài, Phường Tân An, TP Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://30shine.com/",
+    "bookingUrl": "https://30shine.com/booking?salonId=300&step=0&entry=salon_list_item",
+    "bookingPlatform": "own",
+    "phone": "1900272703",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt xả tạo kiểu (Gói khởi đầu)",
+        "amount": 94000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 1",
+        "amount": 125000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn định hình / Thay đổi màu tóc",
+        "amount": 199000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://30shine.com/dich-vu-cat-toc",
+    "sourceUrls": [
+      "https://30shine.com/system-salon",
+      "https://30shine.com/dich-vu-cat-toc"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": true,
+    "lat": 10.032643,
+    "lng": 105.753893,
+    "approx": true
+  },
+  {
+    "id": "dong-tay-barbershop-1-dinh-tien-hoang-ninh-kieu",
+    "name": "Đông Tây Barbershop - 1 Đinh Tiên Hoàng",
+    "area": "ninh-kieu",
+    "address": "1 Đinh Tiên Hoàng , Ninh Kiều , Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://dongtaybarbershop.com/",
+    "bookingUrl": "https://dongtaybarbershop.com/dat-lich?store=685ee35f251d93934d811ba4",
+    "bookingPlatform": "own",
+    "phone": "0901602902",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt tóc",
+        "amount": 80000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn tóc",
+        "amount": 350000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Nhuộm tóc",
+        "amount": 350000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dongtaybarbershop.com/cua-hang/1-dinh-tien-hoang-ninh-kieu-can-tho",
+    "sourceUrls": [
+      "https://dongtaybarbershop.com/cua-hang",
+      "https://dongtaybarbershop.com/cua-hang/1-dinh-tien-hoang-ninh-kieu-can-tho"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.041239,
+    "lng": 105.779818,
+    "approx": true
+  },
+  {
+    "id": "dong-tay-barbershop-182-duong-30-4-ninh-kieu",
+    "name": "Đông Tây Barbershop - 182 Đường 30/4",
+    "area": "ninh-kieu",
+    "address": "182 Đường 30/4 , Ninh Kiều , Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://dongtaybarbershop.com/",
+    "bookingUrl": "https://dongtaybarbershop.com/dat-lich?store=685ee35d251d93934d811b9b",
+    "bookingPlatform": "own",
+    "phone": "0901602902",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt tóc",
+        "amount": 90000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn tóc",
+        "amount": 350000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Nhuộm tóc",
+        "amount": 350000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dongtaybarbershop.com/cua-hang/182-duong-30-4-ninh-kieu-can-tho",
+    "sourceUrls": [
+      "https://dongtaybarbershop.com/cua-hang",
+      "https://dongtaybarbershop.com/cua-hang/182-duong-30-4-ninh-kieu-can-tho"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "dong-tay-barbershop-77-pham-ngu-lao-ninh-kieu",
+    "name": "Đông Tây Barbershop - 77 Phạm Ngũ Lão",
+    "area": "ninh-kieu",
+    "address": "77 Phạm Ngũ Lão , Ninh Kiều , Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://dongtaybarbershop.com/",
+    "bookingUrl": "https://dongtaybarbershop.com/dat-lich?store=685ee35c251d93934d811b92",
+    "bookingPlatform": "own",
+    "phone": "0901602902",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt tóc",
+        "amount": 80000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn tóc",
+        "amount": 350000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Nhuộm tóc",
+        "amount": 350000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dongtaybarbershop.com/cua-hang/77-pham-ngu-lao-ninh-kieu-can-tho",
+    "sourceUrls": [
+      "https://dongtaybarbershop.com/cua-hang",
+      "https://dongtaybarbershop.com/cua-hang/77-pham-ngu-lao-ninh-kieu-can-tho"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.044954,
+    "lng": 105.775328,
+    "approx": true
+  },
+  {
+    "id": "dong-tay-barbershop-25-le-hong-phong-binh-thuy",
+    "name": "Đông Tây Barbershop - 25 Lê Hồng Phong",
+    "area": "binh-thuy",
+    "address": "25 Lê Hồng Phong , Bình Thuỷ , Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://dongtaybarbershop.com/",
+    "bookingUrl": "https://dongtaybarbershop.com/dat-lich?store=685ee360251d93934d811bad",
+    "bookingPlatform": "own",
+    "phone": "0901602902",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt tóc",
+        "amount": 70000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn tóc",
+        "amount": 350000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Nhuộm tóc",
+        "amount": 350000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dongtaybarbershop.com/cua-hang/25-le-hong-phong-binh-thuy-can-tho",
+    "sourceUrls": [
+      "https://dongtaybarbershop.com/cua-hang",
+      "https://dongtaybarbershop.com/cua-hang/25-le-hong-phong-binh-thuy-can-tho"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.089553,
+    "lng": 105.728748,
+    "approx": true
+  },
+  {
+    "id": "huu-thanh-barber-shop-hem-51-duong-3-2-ninh-kieu",
+    "name": "Hửu Thành barber shop - Chi nhánh 1",
+    "area": "ninh-kieu",
+    "address": "47D Hẻm 51 đường 3/2 Phường Ninh Kiều TP Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://huuthanhbarbershop.com/",
+    "bookingUrl": "https://huuthanhbarbershop.com/booking/",
+    "bookingPlatform": "own",
+    "phone": "0797900039",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt tóc",
+        "amount": 50000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn tóc",
+        "amount": 145000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Nhộm tóc",
+        "amount": 160000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://huuthanhbarbershop.com/",
+    "sourceUrls": [
+      "https://huuthanhbarbershop.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": true,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "huu-thanh-barber-shop-mac-thien-tich-ninh-kieu",
+    "name": "Hửu Thành barber shop - Chi nhánh 2",
+    "area": "ninh-kieu",
+    "address": "168 Mạc Thiên Tích Phường Ninh Kiều TP Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://huuthanhbarbershop.com/",
+    "bookingUrl": "https://huuthanhbarbershop.com/booking/",
+    "bookingPlatform": "own",
+    "phone": "0797900039",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt tóc",
+        "amount": 50000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn tóc",
+        "amount": 145000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Nhộm tóc",
+        "amount": 160000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://huuthanhbarbershop.com/",
+    "sourceUrls": [
+      "https://huuthanhbarbershop.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": true,
+    "lat": 10.028972,
+    "lng": 105.777004,
+    "approx": true
+  },
+  {
+    "id": "hin-barbershop-ninh-kieu",
+    "name": "Hin Barbershop",
+    "area": "ninh-kieu",
+    "address": "02, đường 30/4, phường Xuân Khánh, quận Ninh Kiều, TP. Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://hinbarber.store/",
+    "bookingUrl": "https://hinbarber.store/dat-lich/",
+    "bookingPlatform": "own",
+    "phone": "0939284724",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hinbarber.store/",
+      "https://hinbarber.store/barber-30-4-can-tho/",
+      "https://www.tiktok.com/@hinbarber"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": true,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "bb-barber-shop-mac-thien-tich-ninh-kieu",
+    "name": "BB Barber Shop - CN1 Mạc Thiên Tích",
+    "area": "ninh-kieu",
+    "address": "10 Mạc Thiên Tích - TP Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://www.tiktok.com/@bbbarbercantho",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0333337274",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tiktok.com/@bbbarbercantho"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.028972,
+    "lng": 105.777324,
+    "approx": true
+  },
+  {
+    "id": "salon-titan-toc-nam-ninh-kieu",
+    "name": "Salon TITAN Tóc Nam Cần Thơ",
+    "area": "ninh-kieu",
+    "address": "443 đường 30/4, Ninh Kiều, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://www.tiktok.com/@salontitancantho",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907788215",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tiktok.com/@salontitancantho"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "crewbarber-binh-thuy",
+    "name": "CrewBarber Cần Thơ",
+    "area": "binh-thuy",
+    "address": "175 Đồng Văn Cống _An Thới _Bình Thuỷ _Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://www.tiktok.com/@crew_hnbarbershop",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tiktok.com/@crew_hnbarbershop"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.053997,
+    "lng": 105.758715,
+    "approx": true
+  }
+]

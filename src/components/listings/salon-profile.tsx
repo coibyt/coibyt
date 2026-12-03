@@ -33,6 +33,13 @@ import {
   type MarketId,
 } from "@/lib/listings";
 
+/** Shown when the map point isn't at the salon's door. */
+const APPROX = {
+  vi: { street: "Vị trí gần đúng trên đường này. Hãy xem số nhà ở địa chỉ.", area: "Chưa có vị trí của tiệm này trên bản đồ. Hãy xem địa chỉ." },
+  en: { street: "Approximate: the pin shows the street. See the address for the number.", area: "This salon isn't on the map yet. See the address." },
+  fi: { street: "Likimääräinen sijainti kadulla. Tarkista numero osoitteesta.", area: "Salonki ei ole vielä kartalla. Katso osoite." },
+} as const;
+
 export type ProfileParams = Promise<{ locale: string; id: string }>;
 
 function load(marketId: MarketId, p: { locale: string; id: string }) {
@@ -81,7 +88,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
     url: localizedUrl(p.locale, profilePath(m, l.id)),
     ...(l.website ? { sameAs: [l.website] } : {}),
     address: { "@type": "PostalAddress", streetAddress: l.address, addressCountry: m.currency === "EUR" ? "FI" : "VN" },
-    ...(typeof l.lat === "number" && typeof l.lng === "number" ? { geo: { "@type": "GeoCoordinates", latitude: l.lat, longitude: l.lng } } : {}),
+    ...(typeof l.lat === "number" && typeof l.lng === "number" && !l.approx ? { geo: { "@type": "GeoCoordinates", latitude: l.lat, longitude: l.lng } } : {}),
     ...(l.phone ? { telephone: l.phone } : {}),
   };
 
@@ -204,6 +211,9 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
         <section>
           <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.location}</h2>
           <p className="mt-1 text-sm text-ink-500">{t.mapHint}</p>
+          {(l.approx || typeof l.lat !== "number") && (
+            <p className="mt-1 text-sm font-medium text-[#8a6a2a]">{typeof l.lat === "number" ? APPROX[lang].street : APPROX[lang].area}</p>
+          )}
           {/* VaraaAi's own map: this salon and the others nearby, with prices. */}
           <div className="mt-4">
             <DirectoryMap

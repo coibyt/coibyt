@@ -1,0 +1,661 @@
+[
+  {
+    "id": "onails-luong-khanh-thien-ngo-quyen",
+    "name": "ONails - Cs1",
+    "area": "ngo-quyen",
+    "address": "66 Lương Khánh Thiện, Cầu Đất, Ngô Quyền, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/o.nails.spa/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/o.nails.spa/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 20.857947,
+    "lng": 106.688492,
+    "approx": true
+  },
+  {
+    "id": "onails-lach-tray-ngo-quyen",
+    "name": "ONails - Cs2",
+    "area": "ngo-quyen",
+    "address": "225 Lạch Tray, Ngô Quyền, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/o.nails.spa/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/o.nails.spa/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 20.841355,
+    "lng": 106.693703,
+    "approx": true
+  },
+  {
+    "id": "holiday-nails-beauty-le-chan",
+    "name": "Holiday Nails & Beauty",
+    "area": "le-chan",
+    "address": "304 Hai Bà Trưng, Lê Chân, Tp. Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/holidaynailsbeauty/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966676771",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/holidaynailsbeauty/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 20.852699,
+    "lng": 106.677889,
+    "approx": true
+  },
+  {
+    "id": "moc-nails-studio-le-chan",
+    "name": "Mốc Nails Studio",
+    "area": "le-chan",
+    "address": "184B Tran Nguyen Han, Le Chan, Hai Phong",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/mocnails.studio/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0812256561",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/mocnails.studio/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 20.84483,
+    "lng": 106.670307,
+    "approx": true
+  },
+  {
+    "id": "xink-nail-studio-le-chan",
+    "name": "xinknailstudio",
+    "area": "le-chan",
+    "address": "124 Chùa Hàng - Dư Hàng - Lê Chân - Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/xinknailstudio/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933.689.886",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/xinknailstudio/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 20.846505,
+    "lng": 106.67546,
+    "approx": true
+  },
+  {
+    "id": "fairy-nails-room-ngo-quyen",
+    "name": "Fairy Nails Room",
+    "area": "ngo-quyen",
+    "address": "Số 4 Ngõ 26 Lương Khánh Thiện, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/__fairynails/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0772202676",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/__fairynails/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 20.857947,
+    "lng": 106.688812,
+    "approx": true
+  },
+  {
+    "id": "meebeauty-hai-an",
+    "name": "meebeauty",
+    "area": "hai-an",
+    "address": "Số 352 Văn Cao - Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.instagram.com/meebeautyhp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 766 580",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.instagram.com/meebeautyhp/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 20.835367,
+    "lng": 106.701396,
+    "approx": true
+  },
+  {
+    "id": "truong-tho-spa-le-chan",
+    "name": "Trường Thọ Spa",
+    "area": "le-chan",
+    "address": "Số 56 Tô Hiệu – Lê Chân – Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": "https://truongthospa.vn/",
+    "bookingUrl": "https://truongthospa.vn/#booking",
+    "bookingPlatform": "own",
+    "phone": "02253.610.658",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Xoa bóp bấm huyệt truyền thống 75 phút (phòng chung)",
+        "amount": 290000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Xoa bóp bấm huyệt truyền thống 90 phút (phòng chung)",
+        "amount": 350000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Combo 90 phút",
+        "amount": 570000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://truongthospa.vn/dich-vu/",
+    "sourceUrls": [
+      "https://truongthospa.vn/",
+      "https://truongthospa.vn/dich-vu/",
+      "https://truongthospa.vn/wp-content/uploads/2026/02/bang-gia-dich-vu-2026-1.jpg"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 20.852349,
+    "lng": 106.683994
+  },
+  {
+    "id": "tham-my-moc-linh-ngo-quyen",
+    "name": "Thẩm Mỹ Mộc Linh",
+    "area": "ngo-quyen",
+    "address": "93 Máy Tơ, Ngô Quyền, Hải Phòng",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://thammyvienmoclinh.com/",
+    "bookingUrl": "https://m.me/100005730850057",
+    "bookingPlatform": "facebook",
+    "phone": "0969 891 925",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage dưỡng sinh trị liệu",
+        "amount": 249000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da mặt",
+        "amount": 250000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thammyvienmoclinh.com/dich-vu-tham-my-khac/massage-duong-sinh-tri-lieu-hai-phong/",
+    "sourceUrls": [
+      "https://thammyvienmoclinh.com/",
+      "https://thammyvienmoclinh.com/dich-vu-tham-my-khac/massage-duong-sinh-tri-lieu-hai-phong/",
+      "https://thammyvienmoclinh.com/cham-soc-da/cham-soc-da-mat-hai-phong/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 20.864166,
+    "lng": 106.695042,
+    "approx": true
+  },
+  {
+    "id": "sheraton-spa-hong-bang",
+    "name": "Sheraton Spa (Sheraton Hai Phong)",
+    "area": "hong-bang",
+    "address": "No. 1 Hanoi Street, Vinhomes Imperia, Hong Bang Ward, Hai Phong, Vietnam",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://www.marriott.com/en-us/hotels/hphsi-sheraton-hai-phong/experiences/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 225 3266888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.marriott.com/en-us/hotels/hphsi-sheraton-hai-phong/experiences/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "tham-my-moc-linh-hai-an",
+    "name": "Thẩm Mỹ Mộc Linh",
+    "area": "hai-an",
+    "address": "345 Ngô Gia Tự, Hải An, Hải Phòng",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://thammyvienmoclinh.com/",
+    "bookingUrl": "https://m.me/100005730850057",
+    "bookingPlatform": "facebook",
+    "phone": "0969 891 925",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage dưỡng sinh trị liệu",
+        "amount": 249000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da mặt",
+        "amount": 250000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thammyvienmoclinh.com/dich-vu-tham-my-khac/massage-duong-sinh-tri-lieu-hai-phong/",
+    "sourceUrls": [
+      "https://thammyvienmoclinh.com/",
+      "https://thammyvienmoclinh.com/dich-vu-tham-my-khac/massage-duong-sinh-tri-lieu-hai-phong/",
+      "https://thammyvienmoclinh.com/cham-soc-da/cham-soc-da-mat-hai-phong/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 20.82966,
+    "lng": 106.719462,
+    "approx": true
+  },
+  {
+    "id": "her-skincare-spa-le-chan",
+    "name": "HER Skincare & Spa Hải Phòng",
+    "area": "le-chan",
+    "address": "102 Đặng Ma La, Lê Chân, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://herskincare.vn/",
+    "bookingUrl": "https://m.me/herhaiphong",
+    "bookingPlatform": "facebook",
+    "phone": "024 7308 8779",
+    "prices": [
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Làm sạch kháng viêm",
+        "amount": 690000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Detox cơ bản",
+        "amount": 990000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Cấp ẩm",
+        "amount": 990000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://herskincare.vn/",
+    "sourceUrls": [
+      "https://herskincare.vn/",
+      "https://herskincare.vn/lien-he"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 20.832096,
+    "lng": 106.690044,
+    "approx": true
+  },
+  {
+    "id": "kangnam-hai-phong-le-chan",
+    "name": "Viện thẩm mỹ Kangnam Hải Phòng",
+    "area": "le-chan",
+    "address": "378 Tô Hiệu, P. Trần Nguyên Hãn, TP. Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://benhvienthammykangnam.com.vn/chi-nhanh/tham-my-vien-kangnam-hai-phong/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "1900.6466",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://benhvienthammykangnam.com.vn/chi-nhanh/tham-my-vien-kangnam-hai-phong/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 20.85111,
+    "lng": 106.680414,
+    "approx": true
+  },
+  {
+    "id": "ngoc-dung-hai-phong-ngo-quyen",
+    "name": "Thẩm mỹ viện Ngọc Dung Hải Phòng",
+    "area": "ngo-quyen",
+    "address": "Số 02, Khu B1, Lô 7B, Khu ĐTM Ngã 5 SBCB, Phường Gia Viên, TP. Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://thammyvienngocdung.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "18006377",
+    "prices": [
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da mặt",
+        "amount": 500000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://thammyvienngocdung.com/dich-vu-cham-soc-da-mat-laser/",
+    "sourceUrls": [
+      "https://thammyvienngocdung.com/chi-nhanh/",
+      "https://thammyvienngocdung.com/dich-vu-cham-soc-da-mat-laser/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "menard-vincom-ngo-quyen",
+    "name": "Menard Shop & Spa Vincom Hải Phòng",
+    "area": "ngo-quyen",
+    "address": "Shophouse Phú Gia, 01-12 vincom Lê Thánh Tông, Ngô Quyền, TP. Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://menard.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "091 185 33 95",
+    "prices": [
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Dịch vụ spa 85 phút sắc diện tươi hồng (giá gốc)",
+        "amount": 1575000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://menard.vn/pages/uudaimenardhaiphong299",
+    "sourceUrls": [
+      "https://menard.vn/pages/uudaimenardhaiphong299"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 20.866574,
+    "lng": 106.701566,
+    "approx": true
+  },
+  {
+    "id": "dr-spiller-skinlab-hong-bang",
+    "name": "Dr.Spiller Skinlab Hải Phòng",
+    "area": "hong-bang",
+    "address": "Cs8: 145 Quang Trung – Hồng Bàng, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://skinlab.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904644488",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://skinlab.vn/",
+      "https://skinlab.vn/lien-he/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 20.855861,
+    "lng": 106.676684,
+    "approx": true
+  },
+  {
+    "id": "menard-le-hong-phong-hai-an",
+    "name": "Menard Lê Hồng Phong Hải Phòng",
+    "area": "hai-an",
+    "address": "Tầng 1 Tòa EIC Buliding Số 10B Lê Hồng Phong, Hải An, Ngô Quyền, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://menard.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0225 3510188",
+    "prices": [
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Dịch vụ spa 85 phút sắc diện tươi hồng (giá gốc)",
+        "amount": 1575000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://menard.vn/pages/uudaimenardhaiphong299",
+    "sourceUrls": [
+      "https://menard.vn/pages/uudaimenardhaiphong299"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 20.842341,
+    "lng": 106.711277,
+    "approx": true
+  },
+  {
+    "id": "hana-hair-salon-hai-ba-trung-le-chan",
+    "name": "Hana Hair Salon - Hải Phòng",
+    "area": "le-chan",
+    "address": "51 Hai Bà Trưng, Lê Chân, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://hanahairsalon.vn/",
+    "bookingUrl": "https://www.facebook.com/profile.php?id=61574747708369",
+    "bookingPlatform": "facebook",
+    "phone": "0866186912",
+    "prices": [
+      {
+        "service": "lam-toc",
+        "label": "Cắt nữ & tạo kiểu",
+        "amount": 200000,
+        "from": false
+      },
+      {
+        "service": "lam-toc",
+        "label": "Combo uốn/duỗi/nhuộm Basic + tư vấn, cắt, gội, hấp nano",
+        "amount": 700000,
+        "from": true
+      },
+      {
+        "service": "lam-toc",
+        "label": "Combo phục hồi Basic + tư vấn, cắt, gội, hấp nano",
+        "amount": 500000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hanahairsalon.vn/wp-content/uploads/2026/07/2aOboQoC89SWSxQfJrfCcMz0yJfn8UvlUN4XtyAC.jpg",
+    "sourceUrls": [
+      "https://hanahairsalon.vn/",
+      "https://hanahairsalon.vn/wp-content/uploads/2026/07/2aOboQoC89SWSxQfJrfCcMz0yJfn8UvlUN4XtyAC.jpg",
+      "https://www.tiktok.com/@hana.hair/video/7506853127098846482"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 20.852699,
+    "lng": 106.678209,
+    "approx": true
+  },
+  {
+    "id": "nhat-tam-hair-salon-luong-khanh-thien-ngo-quyen",
+    "name": "Nhật Tâm Hair Salon - Hải Phòng",
+    "area": "ngo-quyen",
+    "address": "113 Lương Khánh Thiện, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://nhattamsalon.vn/chi-nhanh/hai-phong/",
+    "bookingUrl": "https://app.nhattamsalon.vn/dat-lich",
+    "bookingPlatform": "own",
+    "phone": "0826828262",
+    "prices": [
+      {
+        "service": "lam-toc",
+        "label": "Cắt nữ thiết kế",
+        "amount": 250000,
+        "from": false
+      },
+      {
+        "service": "lam-toc",
+        "label": "Uốn phồng (thường)",
+        "amount": 400000,
+        "from": false
+      },
+      {
+        "service": "lam-toc",
+        "label": "Nhuộm (thường)",
+        "amount": 650000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nhattamsalon.vn/bang-gia/",
+    "sourceUrls": [
+      "https://nhattamsalon.vn/chi-nhanh/hai-phong/",
+      "https://nhattamsalon.vn/bang-gia/",
+      "https://nhattamsalon.vn/salon-toc-ngo-quyen-hai-phong-2026/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": true,
+    "lat": 20.858224,
+    "lng": 106.688652,
+    "approx": true
+  },
+  {
+    "id": "30shine-205-lach-tray-ngo-quyen",
+    "name": "30Shine - 205 Lạch Tray",
+    "area": "ngo-quyen",
+    "address": "205 Lạch Tray, Phường Gia Viên, TP Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://30shine.com/",
+    "bookingUrl": "https://30shine.com/booking?salonId=225&step=0&entry=salon_list_item",
+    "bookingPlatform": "own",
+    "phone": "1900272703",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Gói khởi đầu (Cắt xả tạo kiểu)",
+        "amount": 94000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Shine Combo 1",
+        "amount": 125000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn định hình / Thay đổi màu tóc",
+        "amount": 199000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://30shine.com/dich-vu-cat-toc",
+    "sourceUrls": [
+      "https://30shine.com/system-salon",
+      "https://30shine.com/dich-vu-cat-toc"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": true,
+    "lat": 20.841355,
+    "lng": 106.694023,
+    "approx": true
+  },
+  {
+    "id": "thin-barber-shop-hai-ba-trung-le-chan",
+    "name": "THIN Barber Shop - Hải Phòng",
+    "area": "le-chan",
+    "address": "198 Hai Bà Trưng, Lê Chân, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://thinbabershop.com/",
+    "bookingUrl": "https://zalo.me/0774380277",
+    "bookingPlatform": "zalo",
+    "phone": "0774380277",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Hair Stylist Cut",
+        "amount": 120000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Designer Cut",
+        "amount": 150000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn Layer, Messy Fringe, Short Quiff",
+        "amount": 370000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://thinbabershop.com/bang-gia",
+    "sourceUrls": [
+      "https://thinbabershop.com/",
+      "https://thinbabershop.com/bang-gia"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 20.852976,
+    "lng": 106.678049,
+    "approx": true
+  }
+]

@@ -22,7 +22,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.02586,
     "lng": 105.854897,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "vanilla-the-beauty-hoan-kiem",
@@ -51,9 +52,10 @@
       "https://www.facebook.com/vanillathebeauty/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.032627,
-    "lng": 105.84692,
-    "embed": false
+    "lat": 21.032504,
+    "lng": 105.847604,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "nail-room-mits-house-hoan-kiem",
@@ -77,8 +79,8 @@
       "https://nailroom.vn/dich-vu/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.020732,
-    "lng": 105.849114,
+    "lat": 21.021334,
+    "lng": 105.848272,
     "embed": false
   },
   {
@@ -103,9 +105,10 @@
       "https://diorynailslab.com/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.022126,
-    "lng": 105.85146,
-    "embed": false
+    "lat": 21.022581,
+    "lng": 105.852581,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "tit-mi-ba-dinh",
@@ -148,7 +151,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.040314,
     "lng": 105.821972,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "thuy-anh-mi-ngoc-khanh-ba-dinh",
@@ -169,9 +173,10 @@
       "https://www.facebook.com/thuyanhmi/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.029505,
-    "lng": 105.812669,
-    "embed": false
+    "lat": 21.027219,
+    "lng": 105.817783,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "thuy-anh-mi-yen-ninh-ba-dinh",
@@ -193,7 +198,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.040522,
     "lng": 105.845617,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "nail-room-dao-tan-ba-dinh",
@@ -219,7 +225,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.034952,
     "lng": 105.809424,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "thuy-nguyen-beauty-dong-da",
@@ -241,7 +248,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.028135,
     "lng": 105.838589,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "dung-mi-nail-phun-xam-dong-da",
@@ -261,9 +269,10 @@
       "https://www.facebook.com/dung0978609694noimilammongphunxam/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.007693,
-    "lng": 105.816162,
-    "embed": false
+    "lat": 21.007605,
+    "lng": 105.816206,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "huong-my-noi-mi-dong-da",
@@ -287,7 +296,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.015917,
     "lng": 105.831715,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "thuy-anh-mi-truong-cong-giai-cau-giay",
@@ -307,9 +317,10 @@
       "https://thuyanhmi.com/tong-hop-cac-chi-nhanh-thuy-anh-mi"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.032573,
-    "lng": 105.789756,
-    "embed": false
+    "lat": 21.028833,
+    "lng": 105.789305,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "nail-room-hoang-ngan-cau-giay",
@@ -333,9 +344,10 @@
       "https://nailroom.vn/dich-vu/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.045731,
-    "lng": 105.781629,
-    "embed": false
+    "lat": 21.009979,
+    "lng": 105.804648,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "diory-nailslab-cau-giay",
@@ -357,9 +369,10 @@
       "https://www.facebook.com/diorynailslab/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.012577,
-    "lng": 105.795268,
-    "embed": false
+    "lat": 21.017287,
+    "lng": 105.793751,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "noi-mi-360-cau-giay",
@@ -379,9 +392,10 @@
       "https://www.facebook.com/noimi360HaNoi/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.041313,
-    "lng": 105.776657,
-    "embed": false
+    "lat": 21.041582,
+    "lng": 105.776744,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "lee-lee-nail-cau-giay",
@@ -401,9 +415,10 @@
       "https://www.facebook.com/leenail14b/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.040368,
-    "lng": 105.782197,
-    "embed": false
+    "lat": 21.014035,
+    "lng": 105.801507,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "cosmo-nail-spa-hoan-kiem",
@@ -425,7 +440,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.031116,
     "lng": 105.844449,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "plush-nail-cua-nam-hoan-kiem",
@@ -447,7 +463,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.031926,
     "lng": 105.844557,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "cosmo-nail-spa-ba-dinh",
@@ -468,8 +485,9 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 21.034952,
-    "lng": 105.809424,
-    "embed": false
+    "lng": 105.809744,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "plush-nail-quan-thanh-ba-dinh",
@@ -490,8 +508,8 @@
       "https://www.facebook.com/23QuanThanh"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.041223,
-    "lng": 105.844457,
+    "lat": 21.041187,
+    "lng": 105.844487,
     "embed": false
   },
   {
@@ -512,8 +530,8 @@
       "https://www.facebook.com/nailohmy"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.036704,
-    "lng": 105.814364,
+    "lat": 21.036497,
+    "lng": 105.814606,
     "embed": false
   },
   {
@@ -534,9 +552,10 @@
       "https://www.facebook.com/LAMIAbeautyboutique"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.009706,
-    "lng": 105.833629,
-    "embed": false
+    "lat": 21.011341,
+    "lng": 105.831111,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "oh-my-nails-dong-da",
@@ -556,9 +575,10 @@
       "https://www.facebook.com/nailohmy"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.016511,
-    "lng": 105.818956,
-    "embed": false
+    "lat": 21.01492,
+    "lng": 105.82064,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "80-beauty-dong-da",
@@ -578,8 +598,8 @@
       "https://www.facebook.com/80Beauty"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.021867,
-    "lng": 105.81955,
+    "lat": 21.021001,
+    "lng": 105.818385,
     "embed": false
   },
   {
@@ -600,8 +620,8 @@
       "https://www.facebook.com/kydunails"
     ],
     "checkedAt": "2026-12-02",
-    "lat": null,
-    "lng": null,
+    "lat": 21.02371,
+    "lng": 105.805738,
     "embed": false
   },
   {
@@ -622,9 +642,10 @@
       "https://www.facebook.com/kydunails"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.023705,
-    "lng": 105.805797,
-    "embed": false
+    "lat": 21.011341,
+    "lng": 105.831431,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "diory-nailslab-trung-kinh-cau-giay",
@@ -644,9 +665,10 @@
       "https://diorynailslab.com/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.012577,
-    "lng": 105.795268,
-    "embed": false
+    "lat": 21.017287,
+    "lng": 105.794071,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "diory-nailslab-ngo-88-trung-kinh-cau-giay",
@@ -666,9 +688,10 @@
       "https://diorynailslab.com/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.016053,
-    "lng": 105.79531,
-    "embed": false
+    "lat": 21.017564,
+    "lng": 105.793911,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "oh-my-nails-cau-giay",
@@ -688,8 +711,8 @@
       "https://www.facebook.com/nailohmy"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.042404,
-    "lng": 105.786511,
+    "lat": 21.042783,
+    "lng": 105.786091,
     "embed": false
   },
   {
@@ -710,9 +733,10 @@
       "https://www.facebook.com/GeminiNailsandBeauty/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.044695,
-    "lng": 105.778368,
-    "embed": false
+    "lat": 21.043839,
+    "lng": 105.778481,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "omamori-spa-hoan-kiem",
@@ -752,8 +776,8 @@
       "https://omamorispa.com/our-services/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.029258,
-    "lng": 105.848033,
+    "lat": 21.02953,
+    "lng": 105.84845,
     "embed": false
   },
   {
@@ -795,9 +819,10 @@
       "https://midorispa.org/foot-massage/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.012622,
-    "lng": 105.850541,
-    "embed": true
+    "lat": 21.029523,
+    "lng": 105.848613,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "mido-spa-hoan-kiem",
@@ -837,9 +862,10 @@
       "https://midospa.com/san-pham/massage-body.html"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.03112,
-    "lng": 105.848628,
-    "embed": false
+    "lat": 21.032069,
+    "lng": 105.848202,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "serene-spa-hoan-kiem",
@@ -879,9 +905,10 @@
       "https://serenespa.vn/index.php/58-services/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.035189,
-    "lng": 105.853415,
-    "embed": false
+    "lat": 21.035517,
+    "lng": 105.853383,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "nha-spa-hang-ma-hoan-kiem",
@@ -934,7 +961,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.021189,
     "lng": 105.85565,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "nha-spa-cua-dong-hoan-kiem",
@@ -985,8 +1013,8 @@
       "https://nhaspa.com.vn/sach-sau-cap-am-2/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.03446,
-    "lng": 105.846387,
+    "lat": null,
+    "lng": null,
     "embed": false
   },
   {
@@ -1009,8 +1037,9 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 21.031926,
-    "lng": 105.844557,
-    "embed": false
+    "lng": 105.844877,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "daos-care-ba-dinh",
@@ -1052,8 +1081,8 @@
       "https://daoscare.com/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.040314,
-    "lng": 105.821972,
+    "lat": 21.042015,
+    "lng": 105.817492,
     "embed": false
   },
   {
@@ -1075,9 +1104,10 @@
       "https://sentaithu.com.vn/bang-gia-sen-tai-thu-van-cao/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.041528,
-    "lng": 105.81624,
-    "embed": false
+    "lat": 21.041195,
+    "lng": 105.816345,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "fuji-spa-linh-lang-ba-dinh",
@@ -1119,9 +1149,10 @@
       "https://fujiwellnesscenter.com/en/fuji-premium-special-2/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.035035,
-    "lng": 105.810414,
-    "embed": false
+    "lat": 21.03484,
+    "lng": 105.810305,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "fuji-spa-phan-ke-binh-ba-dinh",
@@ -1141,9 +1172,10 @@
       "https://fujiwellnesscenter.com"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.034913,
-    "lng": 105.81013,
-    "embed": false
+    "lat": 21.035258,
+    "lng": 105.809434,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "perla-spa-van-phuc-ba-dinh",
@@ -1183,9 +1215,10 @@
       "https://perlaspa.com.vn/menu-combo-dich-vu-tai-perla-spa/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.025422,
-    "lng": 105.846509,
-    "embed": false
+    "lat": 21.033164,
+    "lng": 105.819088,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "perla-spa-hoang-cau-dong-da",
@@ -1227,7 +1260,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.018741,
     "lng": 105.824066,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "sen-1992-dong-da",
@@ -1248,8 +1282,8 @@
       "https://sentaithu.com.vn/bang-gia-sen-tai-thu-1992/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.03069,
-    "lng": 105.837046,
+    "lat": 21.008108,
+    "lng": 105.819411,
     "embed": false
   },
   {
@@ -1271,8 +1305,8 @@
       "https://sentaithu.com.vn/bang-gia-sen-tai-thu-thai-thinh/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.004347,
-    "lng": 105.805314,
+    "lat": 21.00989,
+    "lng": 105.819209,
     "embed": false
   },
   {
@@ -1314,8 +1348,8 @@
       "https://nhaspa.com.vn/massage-chan/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.004356,
-    "lng": 105.815912,
+    "lat": null,
+    "lng": null,
     "embed": false
   },
   {
@@ -1358,9 +1392,10 @@
       "https://fujiwellnesscenter.com/en/fuji-premium-special-2/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.035223,
-    "lng": 105.79341,
-    "embed": false
+    "lat": 21.03073,
+    "lng": 105.785088,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "hoa-moc-tam-an-cau-giay",
@@ -1397,7 +1432,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.040698,
     "lng": 105.775587,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "spa-dong-y-ngoc-ha-cau-giay",
@@ -1417,9 +1453,10 @@
       "https://www.spadongyngocha.vn"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.048426,
-    "lng": 105.784176,
-    "embed": false
+    "lat": 21.009352,
+    "lng": 105.801834,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "urban-oasis-spa-hoan-kiem",
@@ -1458,8 +1495,8 @@
       "https://urbanoasisspa.vn/en/blog/hanoi-facial-care"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.031518,
-    "lng": 105.850475,
+    "lat": null,
+    "lng": null,
     "embed": true
   },
   {
@@ -1500,9 +1537,10 @@
       "https://ngai.vn/en/services/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.031926,
-    "lng": 105.844557,
-    "embed": true
+    "lat": 21.032203,
+    "lng": 105.844717,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "may-healing-spa-hoan-kiem",
@@ -1542,9 +1580,10 @@
       "https://mayspahanoi.com/bang-gia.html"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.037634,
-    "lng": 105.84721,
-    "embed": false
+    "lat": 21.039243,
+    "lng": 105.847152,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "spashanoi-hang-bong-hoan-kiem",
@@ -1579,7 +1618,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.029529,
     "lng": 105.846438,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "dat-spa-hoan-kiem",
@@ -1618,9 +1658,10 @@
       "https://datspa.com/cham-soc-da-mat/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.031778,
-    "lng": 105.849095,
-    "embed": false
+    "lat": 21.03215,
+    "lng": 105.850415,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "sorella-beauty-spa-hoan-kiem",
@@ -1641,8 +1682,8 @@
       "https://sorellabeautyspa.com/en/professional-personal-peeling-program-service-of-sorella.html"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.027729,
-    "lng": 105.845111,
+    "lat": null,
+    "lng": null,
     "embed": true
   },
   {
@@ -1682,9 +1723,10 @@
       "https://ngai.vn/en/services/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.034913,
-    "lng": 105.81013,
-    "embed": true
+    "lat": 21.035258,
+    "lng": 105.809754,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "sorella-beauty-spa-ba-dinh",
@@ -1705,9 +1747,10 @@
       "https://sorellabeautyspa.com/en/professional-personal-peeling-program-service-of-sorella.html"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.027729,
-    "lng": 105.845111,
-    "embed": true
+    "lat": 21.029515,
+    "lng": 105.823197,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "bloom-spa-metropolis-ba-dinh",
@@ -1728,8 +1771,8 @@
       "https://www.bloomspa.vn/cham-soc-da-mat-co-ban/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.022193,
-    "lng": 105.830304,
+    "lat": 21.03115,
+    "lng": 105.81285,
     "embed": false
   },
   {
@@ -1769,9 +1812,10 @@
       "https://anmocspa.vn/bang-gia-dich-vu/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.008471,
-    "lng": 105.821144,
-    "embed": true
+    "lat": 21.009577,
+    "lng": 105.820159,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "de-lamour-beauty-spa-dong-da",
@@ -1810,9 +1854,10 @@
       "https://delamourspa.com/bang-gia/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.010464,
-    "lng": 105.822109,
-    "embed": false
+    "lat": 21.013129,
+    "lng": 105.819757,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "woo-korea-beauty-spa-dong-da",
@@ -1852,9 +1897,10 @@
       "https://wookorea.vn/vi/cham-soc-da-mat"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.008336,
-    "lng": 105.834159,
-    "embed": false
+    "lat": 21.019141,
+    "lng": 105.820736,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "asense-mipec-rubik-cau-giay",
@@ -1894,9 +1940,10 @@
       "https://asense.vn/dich-vu"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.014288,
-    "lng": 105.796459,
-    "embed": false
+    "lat": 21.036531,
+    "lng": 105.785562,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "asense-c3-dcapitale-cau-giay",
@@ -1936,8 +1983,8 @@
       "https://asense.vn/dich-vu"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.040077,
-    "lng": 105.79884,
+    "lat": 21.006765,
+    "lng": 105.796102,
     "embed": false
   },
   {
@@ -1978,8 +2025,8 @@
       "https://asense.vn/dich-vu"
     ],
     "checkedAt": "2026-12-02",
-    "lat": null,
-    "lng": null,
+    "lat": 21.047553,
+    "lng": 105.79678,
     "embed": false
   },
   {
@@ -2009,7 +2056,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.043325,
     "lng": 105.784256,
-    "embed": true
+    "embed": true,
+    "approx": true
   },
   {
     "id": "bloom-spa-xuan-thuy-cau-giay",
@@ -2030,8 +2078,8 @@
       "https://www.bloomspa.vn/cham-soc-da-mat-co-ban/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.040077,
-    "lng": 105.79884,
+    "lat": 21.035821,
+    "lng": 105.782986,
     "embed": false
   },
   {
@@ -2053,9 +2101,10 @@
       "https://saigonsmile.com.vn/lien-he/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.03881,
-    "lng": 105.78189,
-    "embed": false
+    "lat": 21.006623,
+    "lng": 105.802388,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "22-hairlab-hoan-kiem",
@@ -2075,8 +2124,8 @@
       "https://www.facebook.com/22hairlab/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.033899,
-    "lng": 105.846003,
+    "lat": null,
+    "lng": null,
     "embed": false
   },
   {
@@ -2099,7 +2148,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.024349,
     "lng": 105.846532,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "tiep-nguyen-hair-salon-hoan-kiem",
@@ -2119,9 +2169,10 @@
       "https://www.facebook.com/tiepnguyenhair"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.031926,
-    "lng": 105.844557,
-    "embed": false
+    "lat": 21.032203,
+    "lng": 105.844397,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "nguyen-hung-hair-salon-hoan-kiem",
@@ -2142,9 +2193,10 @@
       "https://www.facebook.com/NguyenHung.Hairsalon/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.034856,
-    "lng": 105.853274,
-    "embed": false
+    "lat": 21.034792,
+    "lng": 105.852708,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "hair-salon-thinh-hang-cot-hoan-kiem",
@@ -2164,9 +2216,10 @@
       "https://www.facebook.com/people/Hair-Salon-Th%E1%BB%8Bnh-H%C3%A0ng-C%C3%B3t/100064738476425/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.037634,
-    "lng": 105.84721,
-    "embed": false
+    "lat": 21.039243,
+    "lng": 105.847472,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "zio-hair-doi-can-ba-dinh",
@@ -2207,9 +2260,10 @@
       "https://www.facebook.com/Ziohair.vn/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.035449,
-    "lng": 105.818867,
-    "embed": true
+    "lat": 21.035338,
+    "lng": 105.819702,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "kim-loan-hair-salon-dao-tan-ba-dinh",
@@ -2249,9 +2303,10 @@
       "https://kimloanhairsalon.com/bang-gia/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.034952,
-    "lng": 105.809424,
-    "embed": false
+    "lat": 21.035229,
+    "lng": 105.809584,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "kim-loan-hair-salon-giang-van-minh-ba-dinh",
@@ -2291,9 +2346,10 @@
       "https://kimloanhairsalon.com/bang-gia/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": null,
-    "lng": null,
-    "embed": false
+    "lat": 21.03431,
+    "lng": 105.826743,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "salon-blonde-ba-dinh",
@@ -2313,9 +2369,10 @@
       "https://www.facebook.com/SalonBlondeHanoi/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.047016,
-    "lng": 105.841259,
-    "embed": false
+    "lat": 21.046678,
+    "lng": 105.841362,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "kien-hair-salon-ba-dinh",
@@ -2335,9 +2392,10 @@
       "https://www.facebook.com/mrkienhair/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.041437,
-    "lng": 105.840507,
-    "embed": false
+    "lat": 21.043243,
+    "lng": 105.842795,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "lvt-hair-salon-spa-ba-dinh",
@@ -2357,9 +2415,10 @@
       "https://www.facebook.com/LVT51A/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.041437,
-    "lng": 105.840507,
-    "embed": false
+    "lat": 21.043243,
+    "lng": 105.843115,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "hairsalon-thu-hoai-ba-dinh",
@@ -2379,9 +2438,10 @@
       "https://www.facebook.com/HairsalonThuHoai"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.03105,
-    "lng": 105.844747,
-    "embed": false
+    "lat": 21.042232,
+    "lng": 105.843303,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "zio-hair-nguyen-hy-quang-dong-da",
@@ -2421,9 +2481,10 @@
       "https://ziohair.vn"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.018896,
-    "lng": 105.827412,
-    "embed": true
+    "lat": 21.01871,
+    "lng": 105.827753,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "zio-hair-mai-anh-tuan-dong-da",
@@ -2462,8 +2523,8 @@
       "https://booking.ziohair.vn/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.01861,
-    "lng": 105.822617,
+    "lat": 21.019174,
+    "lng": 105.819555,
     "embed": true
   },
   {
@@ -2484,9 +2545,10 @@
       "https://www.facebook.com/jinhairsalondiemlamtocdep"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.012745,
-    "lng": 105.818686,
-    "embed": false
+    "lat": 21.013129,
+    "lng": 105.820077,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "cao-hung-hairstylist-dong-da",
@@ -2506,9 +2568,10 @@
       "https://www.facebook.com/saloncaohung/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.998243,
-    "lng": 105.813119,
-    "embed": false
+    "lat": 21.028778,
+    "lng": 105.831433,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "sinh-anh-hair-stylist-dong-da",
@@ -2528,9 +2591,10 @@
       "https://www.facebook.com/sinhanhnhu"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.025758,
-    "lng": 105.806003,
-    "embed": false
+    "lat": 21.023585,
+    "lng": 105.805173,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "nhu-thanh-hairsalon-dong-da",
@@ -2550,9 +2614,10 @@
       "https://www.facebook.com/nhuthanhhairsalon/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.010809,
-    "lng": 105.821568,
-    "embed": false
+    "lat": 21.011638,
+    "lng": 105.820753,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "me-ot-hair-salon-dong-da",
@@ -2572,9 +2637,10 @@
       "https://www.facebook.com/me.ot.hair.salon"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.014129,
-    "lng": 105.824644,
-    "embed": false
+    "lat": 21.015488,
+    "lng": 105.824465,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "zio-hair-dich-vong-hau-cau-giay",
@@ -2614,8 +2680,9 @@
     ],
     "checkedAt": "2026-12-02",
     "lat": 21.043325,
-    "lng": 105.784256,
-    "embed": true
+    "lng": 105.784576,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "zio-hair-do-quang-cau-giay",
@@ -2656,7 +2723,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.036158,
     "lng": 105.801551,
-    "embed": true
+    "embed": true,
+    "approx": true
   },
   {
     "id": "leas-hair-cau-giay",
@@ -2676,9 +2744,10 @@
       "https://www.facebook.com/tungleas/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.032573,
-    "lng": 105.789756,
-    "embed": false
+    "lat": 21.028833,
+    "lng": 105.789625,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "gu-hair-salon-cau-giay",
@@ -2698,9 +2767,10 @@
       "https://www.facebook.com/guhairdressing/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.033099,
-    "lng": 105.773626,
-    "embed": false
+    "lat": 21.02911,
+    "lng": 105.789465,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "khuong-minh-hairdressing-salon-cau-giay",
@@ -2720,9 +2790,10 @@
       "https://www.facebook.com/khuongminhhairdressingsalon/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.038316,
-    "lng": 105.797621,
-    "embed": false
+    "lat": 21.039279,
+    "lng": 105.79776,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "ankdungz-hair-salon-cau-giay",
@@ -2742,8 +2813,8 @@
       "https://www.facebook.com/people/AnkDungz-Hair-Salon/100067386104571/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.042521,
-    "lng": 105.787185,
+    "lat": 21.041801,
+    "lng": 105.786877,
     "embed": false
   },
   {
@@ -2764,9 +2835,10 @@
       "https://www.facebook.com/me.ot.hair.salon"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.036797,
-    "lng": 105.779946,
-    "embed": false
+    "lat": 21.037368,
+    "lng": 105.775645,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "30shine-39-hai-ba-trung-hoan-kiem",
@@ -2808,7 +2880,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.025658,
     "lng": 105.846037,
-    "embed": true
+    "embed": true,
+    "approx": true
   },
   {
     "id": "30shine-104-cua-bac-ba-dinh",
@@ -2848,9 +2921,10 @@
       "https://30shine.com/dich-vu-cat-toc"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.041437,
-    "lng": 105.840507,
-    "embed": true
+    "lat": 21.04352,
+    "lng": 105.842955,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "30shine-202-doi-can-ba-dinh",
@@ -2890,8 +2964,8 @@
       "https://30shine.com/dich-vu-cat-toc"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.034895,
-    "lng": 105.820351,
+    "lat": 21.035037,
+    "lng": 105.823353,
     "embed": true
   },
   {
@@ -2934,7 +3008,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.013161,
     "lng": 105.815044,
-    "embed": true
+    "embed": true,
+    "approx": true
   },
   {
     "id": "30shine-62-lang-ha-dong-da",
@@ -2976,7 +3051,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.021242,
     "lng": 105.81003,
-    "embed": true
+    "embed": true,
+    "approx": true
   },
   {
     "id": "30shine-63b-ton-duc-thang-dong-da",
@@ -3018,7 +3094,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.018175,
     "lng": 105.829785,
-    "embed": true
+    "embed": true,
+    "approx": true
   },
   {
     "id": "30shine-90-tran-duy-hung-cau-giay",
@@ -3058,9 +3135,10 @@
       "https://30shine.com/dich-vu-cat-toc"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.015039,
-    "lng": 105.804279,
-    "embed": true
+    "lat": 21.009602,
+    "lng": 105.798172,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "30shine-109-tran-quoc-hoan-cau-giay",
@@ -3102,7 +3180,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.041479,
     "lng": 105.7852,
-    "embed": true
+    "embed": true,
+    "approx": true
   },
   {
     "id": "30shine-chelsea-park-trung-kinh-cau-giay",
@@ -3142,8 +3221,8 @@
       "https://30shine.com/dich-vu-cat-toc"
     ],
     "checkedAt": "2026-12-02",
-    "lat": null,
-    "lng": null,
+    "lat": 21.018465,
+    "lng": 105.793236,
     "embed": true
   },
   {
@@ -3165,8 +3244,8 @@
       "https://ironcapbarbershop.com/dich-vu"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.034966,
-    "lng": 105.847828,
+    "lat": 21.035014,
+    "lng": 105.847741,
     "embed": false
   },
   {
@@ -3188,9 +3267,10 @@
       "https://ironcapbarbershop.com/dich-vu"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.022707,
-    "lng": 105.850295,
-    "embed": false
+    "lat": 21.020624,
+    "lng": 105.84997,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "ironcap-cua-bac-ba-dinh",
@@ -3211,9 +3291,10 @@
       "https://ironcapbarbershop.com/dich-vu"
     ],
     "checkedAt": "2026-12-02",
-    "lat": null,
-    "lng": null,
-    "embed": false
+    "lat": 21.043748,
+    "lng": 105.843372,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "ironcap-tran-huu-tuoc-dong-da",
@@ -3234,8 +3315,8 @@
       "https://ironcapbarbershop.com/dich-vu"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.013532,
-    "lng": 105.829493,
+    "lat": 21.014703,
+    "lng": 105.830072,
     "embed": false
   },
   {
@@ -3257,9 +3338,10 @@
       "https://ironcapbarbershop.com/dich-vu"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.023171,
-    "lng": 105.79834,
-    "embed": false
+    "lat": 21.022351,
+    "lng": 105.799377,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "phong-bvb-doi-can-ba-dinh",
@@ -3289,7 +3371,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.034895,
     "lng": 105.820351,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "phong-bvb-lang-dong-da",
@@ -3317,8 +3400,8 @@
       "https://phongbvb.com/chuoi-cua-hang"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.021242,
-    "lng": 105.81003,
+    "lat": 21.026923,
+    "lng": 105.799492,
     "embed": false
   },
   {
@@ -3347,8 +3430,8 @@
       "https://phongbvb.com/chuoi-cua-hang"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.018825,
-    "lng": 105.830026,
+    "lat": 21.016976,
+    "lng": 105.832007,
     "embed": false
   },
   {
@@ -3377,8 +3460,8 @@
       "https://phongbvb.com/chuoi-cua-hang"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.040814,
-    "lng": 105.786014,
+    "lat": 21.040819,
+    "lng": 105.786025,
     "embed": false
   },
   {
@@ -3407,7 +3490,7 @@
       "https://phongbvb.com/chuoi-cua-hang"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.041825,
+    "lat": 21.041802,
     "lng": 105.78677,
     "embed": false
   },
@@ -3449,8 +3532,8 @@
       "https://barbaard.com/locations"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.029737,
-    "lng": 105.818629,
+    "lat": 21.031076,
+    "lng": 105.830068,
     "embed": true
   },
   {
@@ -3474,7 +3557,8 @@
     "checkedAt": "2026-12-02",
     "lat": 20.997878,
     "lng": 105.862347,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "thuy-anh-mi-nguyen-dinh-chieu-hai-ba-trung",
@@ -3494,9 +3578,10 @@
       "https://thuyanhmi.com/lien-he"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.015268,
-    "lng": 105.847234,
-    "embed": false
+    "lat": 21.012015,
+    "lng": 105.846102,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "nguyen-mi-noi-mi-nail-hai-ba-trung",
@@ -3516,9 +3601,10 @@
       "https://www.instagram.com/nguyenminoimi/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.012035,
-    "lng": 105.860214,
-    "embed": false
+    "lat": 21.012236,
+    "lng": 105.8605,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "chill-beauty-hai-ba-trung",
@@ -3538,9 +3624,10 @@
       "https://www.tiktok.com/@chillbeauty.room"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.015268,
-    "lng": 105.847234,
-    "embed": false
+    "lat": 21.012015,
+    "lng": 105.846422,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "halei-377-thuy-khue-tay-ho",
@@ -3562,7 +3649,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.046954,
     "lng": 105.811672,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "happil-nailroom-tay-ho",
@@ -3582,9 +3670,10 @@
       "https://www.instagram.com/nail.happil__/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.069142,
-    "lng": 105.81203,
-    "embed": false
+    "lat": 21.063322,
+    "lng": 105.809533,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "thuy-anh-mi-nguyen-trai-thanh-xuan",
@@ -3604,9 +3693,10 @@
       "https://thuyanhmi.com/lien-he"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.984657,
-    "lng": 105.793362,
-    "embed": false
+    "lat": 20.995375,
+    "lng": 105.809214,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "dao-huong-quynh-noi-mi-hoang-mai",
@@ -3626,8 +3716,8 @@
       "https://www.instagram.com/lashes.by.daohuongquynh/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.983198,
-    "lng": 105.858818,
+    "lat": null,
+    "lng": null,
     "embed": false
   },
   {
@@ -3648,9 +3738,10 @@
       "https://www.facebook.com/tropicananaillab/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.062651,
-    "lng": 105.828406,
-    "embed": false
+    "lat": 21.063903,
+    "lng": 105.82848,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "nail-kitchen-tu-hoa-tay-ho",
@@ -3691,9 +3782,10 @@
       "http://www.nailkitchen.vn/services-34257"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.043187,
-    "lng": 105.835178,
-    "embed": true
+    "lat": 21.060104,
+    "lng": 105.83051,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "nail-kitchen-trinh-cong-son-tay-ho",
@@ -3734,9 +3826,10 @@
       "http://www.nailkitchen.vn/services-34257"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.07741,
-    "lng": 105.817345,
-    "embed": true
+    "lat": 21.077807,
+    "lng": 105.817778,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "euro-nail-tay-ho",
@@ -3757,8 +3850,8 @@
       "https://sites.google.com/view/euronailspa/trang-chủ"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.062908,
-    "lng": 105.829349,
+    "lat": 21.06394,
+    "lng": 105.828082,
     "embed": false
   },
   {
@@ -3781,7 +3874,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.079173,
     "lng": 105.815656,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "na-nails-lab-tay-ho",
@@ -3802,9 +3896,10 @@
       "https://www.instagram.com/na.nails_lab/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.077473,
-    "lng": 105.82251,
-    "embed": false
+    "lat": 21.070026,
+    "lng": 105.82625,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "pomelo-beauty-tay-ho",
@@ -3824,9 +3919,10 @@
       "https://www.instagram.com/pomelo.beauty.hanoi/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.048053,
-    "lng": 105.800795,
-    "embed": false
+    "lat": 21.043609,
+    "lng": 105.81941,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "lilac-nail-boutique-hai-ba-trung",
@@ -3846,9 +3942,10 @@
       "https://www.facebook.com/lilacnailboutique/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.018196,
-    "lng": 105.856805,
-    "embed": false
+    "lat": 21.017548,
+    "lng": 105.857096,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "12-nail-studio-hai-ba-trung",
@@ -3868,9 +3965,10 @@
       "https://www.facebook.com/12nailstudio"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.011883,
-    "lng": 105.848585,
-    "embed": false
+    "lat": 21.01184,
+    "lng": 105.849912,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "b-b-nail-hai-ba-trung",
@@ -3890,9 +3988,10 @@
       "https://www.facebook.com/people/BB-nail/100063464713534/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": null,
-    "lng": null,
-    "embed": false
+    "lat": 21.001791,
+    "lng": 105.855218,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "dear-peonia-hai-ba-trung",
@@ -3912,8 +4011,8 @@
       "https://www.facebook.com/dearpeonia/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.015186,
-    "lng": 105.850378,
+    "lat": 21.015251,
+    "lng": 105.851195,
     "embed": false
   },
   {
@@ -3936,7 +4035,8 @@
     "checkedAt": "2026-12-02",
     "lat": 20.995285,
     "lng": 105.854244,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "tiem-nail-cua-mii-hai-ba-trung",
@@ -3956,8 +4056,8 @@
       "https://www.instagram.com/dearduonghamy/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.010193,
-    "lng": 105.845991,
+    "lat": null,
+    "lng": null,
     "embed": false
   },
   {
@@ -3978,9 +4078,10 @@
       "https://www.instagram.com/mironailsalon/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.984657,
-    "lng": 105.793362,
-    "embed": false
+    "lat": 20.995375,
+    "lng": 105.809534,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "hinb-beauty-thanh-xuan",
@@ -4000,9 +4101,10 @@
       "https://www.instagram.com/hinb_beauty/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.999066,
-    "lng": 105.801298,
-    "embed": false
+    "lat": 21.000364,
+    "lng": 105.802606,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "tiem-nha-mi-thanh-xuan",
@@ -4022,9 +4124,10 @@
       "https://www.instagram.com/mina.99_nails/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.001178,
-    "lng": 105.807221,
-    "embed": false
+    "lat": 21.000281,
+    "lng": 105.807637,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "nail-room-thanh-xuan",
@@ -4045,8 +4148,8 @@
       "https://nailroom.vn/dich-vu/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.006268,
-    "lng": 105.803228,
+    "lat": null,
+    "lng": null,
     "embed": false
   },
   {
@@ -4067,9 +4170,10 @@
       "https://www.instagram.com/1998.nail/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.987105,
-    "lng": 105.810552,
-    "embed": false
+    "lat": 20.991515,
+    "lng": 105.809177,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "sen-tai-thu-tay-ho",
@@ -4089,9 +4193,10 @@
       "https://sentaithu.com.vn"
     ],
     "checkedAt": "2026-12-02",
-    "lat": null,
-    "lng": null,
-    "embed": false
+    "lat": 21.063322,
+    "lng": 105.809853,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "daos-care-tay-ho",
@@ -4133,9 +4238,10 @@
       "https://www.daoscare.com/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.055888,
-    "lng": 105.821114,
-    "embed": false
+    "lat": 21.058964,
+    "lng": 105.818596,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "huong-sen-healthcare-tay-ho",
@@ -4157,7 +4263,8 @@
     "checkedAt": "2026-12-02",
     "lat": 21.068811,
     "lng": 105.80999,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "spa9-l7-west-lake-tay-ho",
@@ -4216,9 +4323,10 @@
       "https://www.lottehotel.com/cms/asset/2025/01/31/3165/Spa9_%20Menu_Eng.pdf"
     ],
     "checkedAt": "2026-12-02",
-    "lat": null,
-    "lng": null,
-    "embed": false
+    "lat": 21.063599,
+    "lng": 105.809693,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "bloom-spa-mai-hac-de-hai-ba-trung",
@@ -4242,9 +4350,10 @@
       "https://www.bloomspa.vn/cham-soc-da-mat-co-ban/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.013705,
-    "lng": 105.851037,
-    "embed": false
+    "lat": 21.011873,
+    "lng": 105.850959,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "amadora-wellness-spa-hai-ba-trung",
@@ -4265,9 +4374,10 @@
       "https://amadoraspa.vn/?page_id=291"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.005035,
-    "lng": 105.860682,
-    "embed": false
+    "lat": 21.011873,
+    "lng": 105.851279,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "amare-times-city-hai-ba-trung",
@@ -4295,8 +4405,8 @@
       "https://amare.com.vn/en/spa-therapy/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.005527,
-    "lng": 105.843593,
+    "lat": null,
+    "lng": null,
     "embed": false
   },
   {
@@ -4318,8 +4428,8 @@
       "https://vanxuanfootmassage.com/dich-vu-6"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.01266,
-    "lng": 105.850432,
+    "lat": 21.013868,
+    "lng": 105.850589,
     "embed": false
   },
   {
@@ -4360,9 +4470,10 @@
       "https://huongsenhealthcare.com/pages/bang-gia-huong-sen-healthcare-le-van-thiem"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.000877,
-    "lng": 105.803814,
-    "embed": false
+    "lat": 21.001229,
+    "lng": 105.80353,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "nha-spa-vinaconex-2-hoang-mai",
@@ -4405,9 +4516,10 @@
       "https://andeva.vn/lieu-phap/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.988093,
-    "lng": 105.864275,
-    "embed": false
+    "lat": 20.980494,
+    "lng": 105.864514,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "shi-beauty-spa-hai-ba-trung",
@@ -4428,9 +4540,10 @@
       "https://shispa.vn/dich-vu-cham-soc-da"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.018009,
-    "lng": 105.853497,
-    "embed": true
+    "lat": 21.018072,
+    "lng": 105.853038,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "sam-skinic-hai-ba-trung",
@@ -4451,9 +4564,10 @@
       "https://chamsocdamat.com.vn/spa-trong-phuong-bach-mai-dia-chi-cham-soc-da-uy-tin-va-chuyen-nghiep/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.002982,
-    "lng": 105.864249,
-    "embed": true
+    "lat": 21.002987,
+    "lng": 105.865722,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "skinlab-thuy-khue-tay-ho",
@@ -4473,9 +4587,10 @@
       "https://skinlab.vn/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.070643,
-    "lng": 105.824496,
-    "embed": false
+    "lat": 21.043609,
+    "lng": 105.81973,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "body-and-soul-spa-tay-ho",
@@ -4515,9 +4630,10 @@
       "https://bodyandsoul.com.vn/service-product-category/rejuvenating-facial/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.067166,
-    "lng": 105.824906,
-    "embed": false
+    "lat": 21.068448,
+    "lng": 105.823531,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "natalie-beauty-center-thanh-xuan",
@@ -4546,7 +4662,8 @@
     "checkedAt": "2026-12-02",
     "lat": 20.991854,
     "lng": 105.809477,
-    "embed": false
+    "embed": false,
+    "approx": true
   },
   {
     "id": "skinlab-royal-city-thanh-xuan",
@@ -4566,9 +4683,10 @@
       "https://skinlab.vn/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.999541,
-    "lng": 105.829242,
-    "embed": false
+    "lat": 21.000871,
+    "lng": 105.816493,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "beauty5-le-trong-tan-thanh-xuan",
@@ -4589,9 +4707,10 @@
       "https://beauty5.vn/branches"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.997164,
-    "lng": 105.828571,
-    "embed": false
+    "lat": 20.993243,
+    "lng": 105.831912,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "viva-spa-hoang-mai",
@@ -4612,9 +4731,10 @@
       "https://vivaspa.vn/dich-vu/g178/cham-soc-lam-dep-da.html"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.964307,
-    "lng": 105.870641,
-    "embed": true
+    "lat": 20.983165,
+    "lng": 105.835481,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "duong-tam-an-spa-hoang-mai",
@@ -4647,9 +4767,10 @@
       "https://duongtamanspa.com/cham-soc-da-chi-tu-150k"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.975149,
-    "lng": 105.852324,
-    "embed": false
+    "lat": 20.970842,
+    "lng": 105.828177,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "beauty5-kim-giang-hoang-mai",
@@ -4670,8 +4791,8 @@
       "https://beauty5.vn/branches"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.982458,
-    "lng": 105.84796,
+    "lat": null,
+    "lng": null,
     "embed": false
   },
   {
@@ -4692,9 +4813,10 @@
       "https://www.facebook.com/oysterhair252minhkhai/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.005651,
-    "lng": 105.868902,
-    "embed": false
+    "lat": 20.996885,
+    "lng": 105.863503,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "bo-hoang-hair-salon-hai-ba-trung",
@@ -4714,9 +4836,10 @@
       "https://www.facebook.com/tiemtocuytin/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.996513,
-    "lng": 105.862398,
-    "embed": false
+    "lat": 20.996885,
+    "lng": 105.863823,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "salon-ha-lan-hai-ba-trung",
@@ -4736,9 +4859,10 @@
       "https://www.facebook.com/halanhairsalon/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.003133,
-    "lng": 105.850907,
-    "embed": false
+    "lat": 21.002202,
+    "lng": 105.850789,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "swans-hair-salon-hai-ba-trung",
@@ -4758,8 +4882,8 @@
       "https://swanshairsalon.vn/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.017792,
-    "lng": 105.849897,
+    "lat": 21.013835,
+    "lng": 105.849997,
     "embed": false
   },
   {
@@ -4780,9 +4904,10 @@
       "https://www.instagram.com/venus_hair_salon_hn/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.005651,
-    "lng": 105.868902,
-    "embed": false
+    "lat": 20.997162,
+    "lng": 105.863663,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "hana-hair-salon-hai-ba-trung",
@@ -4821,9 +4946,10 @@
       "https://hanahairsalon.vn/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.994819,
-    "lng": 105.846266,
-    "embed": false
+    "lat": 20.999662,
+    "lng": 105.845414,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "gnight-hair-salon-hai-ba-trung",
@@ -4843,9 +4969,10 @@
       "https://www.instagram.com/gnight.hairsalon/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.998283,
-    "lng": 105.855322,
-    "embed": false
+    "lat": 20.998773,
+    "lng": 105.85377,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "x-salon-cut-color-tay-ho",
@@ -4865,9 +4992,10 @@
       "https://www.instagram.com/xsalonhanoi/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.071513,
-    "lng": 105.830079,
-    "embed": false
+    "lat": 21.06221,
+    "lng": 105.82874,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "salon-phong-kevin-tay-ho",
@@ -4887,9 +5015,10 @@
       "https://www.instagram.com/kevinsalon_23/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.086669,
-    "lng": 105.813395,
-    "embed": false
+    "lat": 21.08798,
+    "lng": 105.811886,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "tiem-toc-j-house-tay-ho",
@@ -4909,9 +5038,10 @@
       "https://www.instagram.com/j.househair/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.063813,
-    "lng": 105.832122,
-    "embed": false
+    "lat": 21.070026,
+    "lng": 105.82657,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "la-hair-salon-tay-ho",
@@ -4931,9 +5061,10 @@
       "https://www.instagram.com/l.ahairsalon93/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.043341,
-    "lng": 105.819404,
-    "embed": false
+    "lat": 21.043886,
+    "lng": 105.81957,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "venus-hair-salon-thanh-xuan",
@@ -4953,9 +5084,10 @@
       "https://www.instagram.com/venus_hair_salon_hn/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.984657,
-    "lng": 105.793362,
-    "embed": false
+    "lat": 20.995652,
+    "lng": 105.809374,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "hana-hair-salon-thanh-xuan",
@@ -4994,9 +5126,10 @@
       "https://hanahairsalon.vn/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.005073,
-    "lng": 105.816673,
-    "embed": false
+    "lat": 21.005263,
+    "lng": 105.816303,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "aki-hair-salon-thanh-xuan",
@@ -5016,8 +5149,8 @@
       "https://www.instagram.com/akihairsalon_vn/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.998526,
-    "lng": 105.808958,
+    "lat": 21.000838,
+    "lng": 105.807355,
     "embed": false
   },
   {
@@ -5038,9 +5171,10 @@
       "https://www.instagram.com/oh.hair.studio/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.998057,
-    "lng": 105.806492,
-    "embed": false
+    "lat": 20.997395,
+    "lng": 105.804087,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "bin-hair-salon-thanh-xuan",
@@ -5060,9 +5194,10 @@
       "https://www.instagram.com/bin.hairsalon/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.997681,
-    "lng": 105.812249,
-    "embed": false
+    "lat": 20.998232,
+    "lng": 105.816642,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "da-hair-studio-thanh-xuan",
@@ -5082,9 +5217,10 @@
       "https://www.instagram.com/duyanh_hairsalon/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.003909,
-    "lng": 105.808405,
-    "embed": false
+    "lat": 21.004296,
+    "lng": 105.811248,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "3am-studio-thanh-xuan",
@@ -5104,9 +5240,10 @@
       "https://www.instagram.com/3am.studio_hanoi/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.982592,
-    "lng": 105.811497,
-    "embed": false
+    "lat": 20.98899,
+    "lng": 105.808359,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "la-hair-salon-thanh-xuan",
@@ -5126,8 +5263,8 @@
       "https://www.instagram.com/l.ahairsalon93/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.000877,
-    "lng": 105.803814,
+    "lat": 20.998919,
+    "lng": 105.805638,
     "embed": false
   },
   {
@@ -5169,9 +5306,10 @@
       "https://atukasalon.com/bang-gia-dich-vu/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.967499,
-    "lng": 105.836578,
-    "embed": true
+    "lat": 20.971446,
+    "lng": 105.828261,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "venus-hair-salon-hoang-mai",
@@ -5191,9 +5329,10 @@
       "https://www.instagram.com/venus_hair_salon_hn/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.984496,
-    "lng": 105.852516,
-    "embed": false
+    "lat": 20.983496,
+    "lng": 105.852986,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "quan-thai-hair-stylist-hoang-mai",
@@ -5213,9 +5352,10 @@
       "https://www.instagram.com/quan_thai_hair_stylist/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.984496,
-    "lng": 105.852516,
-    "embed": false
+    "lat": 20.983496,
+    "lng": 105.853306,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "kt-hair-salon-hoang-mai",
@@ -5235,9 +5375,10 @@
       "https://www.instagram.com/kt_hairsalon/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.988909,
-    "lng": 105.844812,
-    "embed": false
+    "lat": 20.98587,
+    "lng": 105.846522,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "30shine-148b-truong-dinh-hai-ba-trung",
@@ -5277,9 +5418,10 @@
       "https://30shine.com/dich-vu-cat-toc"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.991569,
-    "lng": 105.85121,
-    "embed": true
+    "lat": 20.992632,
+    "lng": 105.849507,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "30shine-173-thanh-nhan-hai-ba-trung",
@@ -5319,9 +5461,10 @@
       "https://30shine.com/dich-vu-cat-toc"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.007101,
-    "lng": 105.858904,
-    "embed": true
+    "lat": 21.002767,
+    "lng": 105.855964,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "30shine-times-city-hai-ba-trung",
@@ -5361,9 +5504,10 @@
       "https://30shine.com/dich-vu-cat-toc"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.996084,
-    "lng": 105.871206,
-    "embed": true
+    "lat": 20.997162,
+    "lng": 105.863343,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "30shine-264-lac-long-quan-tay-ho",
@@ -5403,9 +5547,10 @@
       "https://30shine.com/dich-vu-cat-toc"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.069142,
-    "lng": 105.81203,
-    "embed": true
+    "lat": 21.063599,
+    "lng": 105.809373,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "30shine-382-nguyen-trai-thanh-xuan",
@@ -5445,8 +5590,8 @@
       "https://30shine.com/dich-vu-cat-toc"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.984657,
-    "lng": 105.793362,
+    "lat": 20.993871,
+    "lng": 105.806051,
     "embed": true
   },
   {
@@ -5487,9 +5632,10 @@
       "https://30shine.com/dich-vu-cat-toc"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.000822,
-    "lng": 105.816526,
-    "embed": true
+    "lat": 20.995652,
+    "lng": 105.809054,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "30shine-nguyen-phan-chanh-hoang-mai",
@@ -5529,9 +5675,10 @@
       "https://30shine.com/dich-vu-cat-toc"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.965611,
-    "lng": 105.833706,
-    "embed": true
+    "lat": 20.965653,
+    "lng": 105.829728,
+    "embed": true,
+    "approx": true
   },
   {
     "id": "phong-bvb-tran-dai-nghia-hai-ba-trung",
@@ -5559,9 +5706,10 @@
       "https://phongbvb.com/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.006385,
-    "lng": 105.841979,
-    "embed": false
+    "lat": 20.999662,
+    "lng": 105.845734,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "phong-bvb-le-thanh-nghi-hai-ba-trung",
@@ -5589,9 +5737,10 @@
       "https://phongbvb.com/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.001798,
-    "lng": 105.842243,
-    "embed": false
+    "lat": 21.00251,
+    "lng": 105.847094,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "phong-bvb-kim-nguu-hai-ba-trung",
@@ -5619,9 +5768,10 @@
       "https://phongbvb.com/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.99138,
-    "lng": 105.862807,
-    "embed": false
+    "lat": 21.002031,
+    "lng": 105.861822,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "phong-bvb-trieu-khuc-thanh-xuan",
@@ -5649,9 +5799,10 @@
       "https://phongbvb.com/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.980933,
-    "lng": 105.80292,
-    "embed": false
+    "lat": 20.98358,
+    "lng": 105.800346,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "phong-bvb-nhan-hoa-thanh-xuan",
@@ -5679,9 +5830,10 @@
       "https://phongbvb.com/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.003853,
-    "lng": 105.806975,
-    "embed": false
+    "lat": 21.00209,
+    "lng": 105.808605,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "phong-bvb-luong-the-vinh-thanh-xuan",
@@ -5709,9 +5861,10 @@
       "https://phongbvb.com/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.99285,
-    "lng": 105.793861,
-    "embed": false
+    "lat": 20.994057,
+    "lng": 105.791431,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "phong-bvb-nguyen-duc-canh-hoang-mai",
@@ -5739,8 +5892,8 @@
       "https://phongbvb.com/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.986899,
-    "lng": 105.852804,
+    "lat": 20.987469,
+    "lng": 105.848912,
     "embed": false
   },
   {
@@ -5769,9 +5922,10 @@
       "https://phongbvb.com/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.981058,
-    "lng": 105.830343,
-    "embed": false
+    "lat": 20.983165,
+    "lng": 105.835801,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "phong-bvb-bac-linh-dam-hoang-mai",
@@ -5799,9 +5953,10 @@
       "https://phongbvb.com/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.964894,
-    "lng": 105.832091,
-    "embed": false
+    "lat": 20.970842,
+    "lng": 105.828497,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "phong-bvb-vinh-hung-hoang-mai",
@@ -5829,9 +5984,10 @@
       "https://phongbvb.com/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.991346,
-    "lng": 105.882693,
-    "embed": false
+    "lat": 20.989921,
+    "lng": 105.878393,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "ironcap-trich-sai-tay-ho",
@@ -5851,9 +6007,10 @@
       "https://ironcapbarbershop.com/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 21.07802,
-    "lng": 105.817847,
-    "embed": false
+    "lat": 21.051897,
+    "lng": 105.812783,
+    "embed": false,
+    "approx": true
   },
   {
     "id": "than-barber-shop-hai-ba-trung",
@@ -5887,8 +6044,9 @@
       "https://thanbarbershop.com/bang-gia/"
     ],
     "checkedAt": "2026-12-02",
-    "lat": 20.999543,
-    "lng": 105.856705,
-    "embed": false
+    "lat": 21.000014,
+    "lng": 105.856111,
+    "embed": false,
+    "approx": true
   }
 ]
