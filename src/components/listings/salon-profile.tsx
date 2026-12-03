@@ -14,6 +14,7 @@ import { ChatButton } from "@/components/listings/chat-button";
 import { SalonPages, type SalonPage } from "@/components/listings/salon-pages";
 import { ReportClosed } from "@/components/listings/report-closed";
 import siteEmbeds from "@/content/salon-site-embeds.json";
+import facebookEmbeds from "@/content/facebook-embeds.json";
 import { DirectoryMap } from "@/components/listings/directory-map";
 import { varaaaiMapBusinesses } from "@/lib/listings/varaaai-map";
 import {
@@ -39,6 +40,11 @@ import {
   serviceName,
   type MarketId,
 } from "@/lib/listings";
+
+// What Facebook lets each salon's page show in a frame (tools/fb_apply.py): its posts, or
+// only a blank box or a name card that leads away from here. Those get no tab.
+const FB_POSTS = new Set<string>(facebookEmbeds.posts);
+const FB_NONE = new Set<string>(facebookEmbeds.none);
 
 /** Shown when the map point isn't at the salon's door. */
 const APPROX = {
@@ -116,7 +122,9 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
   // The salon's own pages, shown in tabs. A website already shown above for booking isn't repeated.
   const site = ownWebsite(l);
   const pages: SalonPage[] = [
-    ...(l.facebook ? [{ app: "facebook" as const, href: l.facebook, compact: l.facebookCompact, headerOnly: l.openData }] : []),
+    ...(l.facebook && !FB_NONE.has(l.id) && !l.facebookCompact
+      ? [{ app: "facebook" as const, href: l.facebook, headerOnly: l.openData && !FB_POSTS.has(l.id) }]
+      : []),
     ...socialPages(l).map((x) => ({ app: x.app, href: x.href, src: x.embed })),
     ...(site && site !== l.bookingUrl ? [{ app: "website" as const, href: site, src: (siteEmbeds as Record<string, string>)[l.id] }] : []),
   ];

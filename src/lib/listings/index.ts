@@ -7,60 +7,62 @@
 // date), each with a link to the salon's own booking page and a "claim this
 // page" link.
 import activity from "@/content/listing-activity.json";
-import helsinki from "@/content/listings/helsinki.json";
-import hoChiMinh from "@/content/listings/ho-chi-minh.json";
-import haNoi from "@/content/listings/ha-noi.json";
-import espoo from "@/content/listings/espoo.json";
-import vantaa from "@/content/listings/vantaa.json";
-import tampere from "@/content/listings/tampere.json";
-import turku from "@/content/listings/turku.json";
-import oulu from "@/content/listings/oulu.json";
-import lahti from "@/content/listings/lahti.json";
-import kuopio from "@/content/listings/kuopio.json";
-import jyvaskyla from "@/content/listings/jyvaskyla.json";
-import pori from "@/content/listings/pori.json";
-import hameenlinna from "@/content/listings/hameenlinna.json";
-import rovaniemi from "@/content/listings/rovaniemi.json";
-import joensuu from "@/content/listings/joensuu.json";
-import seinajoki from "@/content/listings/seinajoki.json";
-import vaasa from "@/content/listings/vaasa.json";
-import kokkola from "@/content/listings/kokkola.json";
-import kouvola from "@/content/listings/kouvola.json";
-import porvoo from "@/content/listings/porvoo.json";
-import lappeenranta from "@/content/listings/lappeenranta.json";
-import jarvenpaa from "@/content/listings/jarvenpaa.json";
-import hyvinkaa from "@/content/listings/hyvinkaa.json";
-import lohja from "@/content/listings/lohja.json";
-import salo from "@/content/listings/salo.json";
-import rauma from "@/content/listings/rauma.json";
-import mikkeli from "@/content/listings/mikkeli.json";
-import kotka from "@/content/listings/kotka.json";
-import kerava from "@/content/listings/kerava.json";
-import kirkkonummi from "@/content/listings/kirkkonummi.json";
-import tuusula from "@/content/listings/tuusula.json";
-import nurmijarvi from "@/content/listings/nurmijarvi.json";
-import vihti from "@/content/listings/vihti.json";
-import riihimaki from "@/content/listings/riihimaki.json";
-import nokia from "@/content/listings/nokia.json";
-import ylojarvi from "@/content/listings/ylojarvi.json";
-import kangasala from "@/content/listings/kangasala.json";
-import sastamala from "@/content/listings/sastamala.json";
-import raisio from "@/content/listings/raisio.json";
-import forssa from "@/content/listings/forssa.json";
-import imatra from "@/content/listings/imatra.json";
-import savonlinna from "@/content/listings/savonlinna.json";
-import kajaani from "@/content/listings/kajaani.json";
-import iisalmi from "@/content/listings/iisalmi.json";
-import kemi from "@/content/listings/kemi.json";
-import tornio from "@/content/listings/tornio.json";
-import daNang from "@/content/listings/da-nang.json";
-import haiPhong from "@/content/listings/hai-phong.json";
-import canTho from "@/content/listings/can-tho.json";
-import hue from "@/content/listings/hue.json";
-import vungTau from "@/content/listings/vung-tau.json";
-import nhaTrang from "@/content/listings/nha-trang.json";
-import bienHoa from "@/content/listings/bien-hoa.json";
+import { loadCity } from "./load";
 import { ONE_PAGE_VN, VN_CITIES, type OnePageVn } from "./vn-cities";
+
+const helsinki = await loadCity("helsinki");
+const hoChiMinh = await loadCity("ho-chi-minh");
+const haNoi = await loadCity("ha-noi");
+const espoo = await loadCity("espoo");
+const vantaa = await loadCity("vantaa");
+const tampere = await loadCity("tampere");
+const turku = await loadCity("turku");
+const oulu = await loadCity("oulu");
+const lahti = await loadCity("lahti");
+const kuopio = await loadCity("kuopio");
+const jyvaskyla = await loadCity("jyvaskyla");
+const pori = await loadCity("pori");
+const hameenlinna = await loadCity("hameenlinna");
+const rovaniemi = await loadCity("rovaniemi");
+const joensuu = await loadCity("joensuu");
+const seinajoki = await loadCity("seinajoki");
+const vaasa = await loadCity("vaasa");
+const kokkola = await loadCity("kokkola");
+const kouvola = await loadCity("kouvola");
+const porvoo = await loadCity("porvoo");
+const lappeenranta = await loadCity("lappeenranta");
+const jarvenpaa = await loadCity("jarvenpaa");
+const hyvinkaa = await loadCity("hyvinkaa");
+const lohja = await loadCity("lohja");
+const salo = await loadCity("salo");
+const rauma = await loadCity("rauma");
+const mikkeli = await loadCity("mikkeli");
+const kotka = await loadCity("kotka");
+const kerava = await loadCity("kerava");
+const kirkkonummi = await loadCity("kirkkonummi");
+const tuusula = await loadCity("tuusula");
+const nurmijarvi = await loadCity("nurmijarvi");
+const vihti = await loadCity("vihti");
+const riihimaki = await loadCity("riihimaki");
+const nokia = await loadCity("nokia");
+const ylojarvi = await loadCity("ylojarvi");
+const kangasala = await loadCity("kangasala");
+const sastamala = await loadCity("sastamala");
+const raisio = await loadCity("raisio");
+const forssa = await loadCity("forssa");
+const imatra = await loadCity("imatra");
+const savonlinna = await loadCity("savonlinna");
+const kajaani = await loadCity("kajaani");
+const iisalmi = await loadCity("iisalmi");
+const kemi = await loadCity("kemi");
+const tornio = await loadCity("tornio");
+const daNang = await loadCity("da-nang");
+const haiPhong = await loadCity("hai-phong");
+const canTho = await loadCity("can-tho");
+const hue = await loadCity("hue");
+const vungTau = await loadCity("vung-tau");
+const nhaTrang = await loadCity("nha-trang");
+const bienHoa = await loadCity("bien-hoa");
 
 export { ONE_PAGE_VN, type OnePageVn };
 
@@ -202,7 +204,7 @@ export const MARKETS: Record<MarketId, Market> = {
     currency: "EUR",
     areas: ["kamppi", "hakaniemi", "sornainen", "kallio", "toolo", "itakeskus", "pasila"],
     services: FI_SERVICES,
-    listings: helsinki as Listing[],
+    listings: helsinki,
     varaaai: {
       kamppi: ["moja-beauty"],
       hakaniemi: ["moja-beauty-hakaniemi"],
@@ -241,7 +243,7 @@ export const MARKETS: Record<MarketId, Market> = {
     currency: "EUR",
     areas: ["tapiola", "leppavaara", "matinkyla"],
     services: FI_SERVICES,
-    listings: espoo as Listing[],
+    listings: espoo,
     varaaai: {},
     placeNames: {
       espoo: { fi: "Espoo", en: "Espoo", vi: "Espoo" },
@@ -265,7 +267,7 @@ export const MARKETS: Record<MarketId, Market> = {
     currency: "EUR",
     areas: ["tikkurila", "myyrmaki"],
     services: FI_SERVICES,
-    listings: vantaa as Listing[],
+    listings: vantaa,
     varaaai: {},
     placeNames: {
       vantaa: { fi: "Vantaa", en: "Vantaa", vi: "Vantaa" },
@@ -288,7 +290,7 @@ export const MARKETS: Record<MarketId, Market> = {
     currency: "EUR",
     areas: ["tampere-keskusta", "kaleva", "lielahti"],
     services: FI_SERVICES,
-    listings: tampere as Listing[],
+    listings: tampere,
     varaaai: {},
     placeNames: {
       tampere: { fi: "Tampere", en: "Tampere", vi: "Tampere" },
@@ -312,7 +314,7 @@ export const MARKETS: Record<MarketId, Market> = {
     currency: "EUR",
     areas: ["turku-keskusta", "kupittaa"],
     services: FI_SERVICES,
-    listings: turku as Listing[],
+    listings: turku,
     varaaai: {},
     placeNames: {
       turku: { fi: "Turku", en: "Turku", vi: "Turku" },
@@ -334,7 +336,7 @@ export const MARKETS: Record<MarketId, Market> = {
     currency: "EUR",
     areas: ["oulu-keskusta", "haukipudas"],
     services: FI_SERVICES,
-    listings: oulu as Listing[],
+    listings: oulu,
     varaaai: {},
     placeNames: {
       oulu: { fi: "Oulu", en: "Oulu", vi: "Oulu" },
@@ -348,44 +350,44 @@ export const MARKETS: Record<MarketId, Market> = {
       haukipudas: [65.1765, 25.3525],
     },
   },
-  lahti: onePageCity("lahti", "Lahti", lahti as Listing[], [60.9834, 25.6561]),
-  kuopio: onePageCity("kuopio", "Kuopio", kuopio as Listing[], [62.8924, 27.6783]),
-  jyvaskyla: onePageCity("jyvaskyla", "Jyväskylä", jyvaskyla as Listing[], [62.2415, 25.7482]),
-  pori: onePageCity("pori", "Pori", pori as Listing[], [61.4851, 21.7974]),
-  hameenlinna: onePageCity("hameenlinna", "Hämeenlinna", hameenlinna as Listing[], [60.9957, 24.4643]),
-  rovaniemi: onePageCity("rovaniemi", "Rovaniemi", rovaniemi as Listing[], [66.5025, 25.7312]),
-  joensuu: onePageCity("joensuu", "Joensuu", joensuu as Listing[], [62.6011, 29.7632]),
-  seinajoki: onePageCity("seinajoki", "Seinäjoki", seinajoki as Listing[], [62.7903, 22.8403]),
-  vaasa: onePageCity("vaasa", "Vaasa", vaasa as Listing[], [63.0951, 21.6165]),
-  kokkola: onePageCity("kokkola", "Kokkola", kokkola as Listing[], [63.8378, 23.1305]),
-  kouvola: onePageCity("kouvola", "Kouvola", kouvola as Listing[], [60.8681, 26.7042]),
-  porvoo: onePageCity("porvoo", "Porvoo", porvoo as Listing[], [60.3947, 25.6642]),
-  lappeenranta: onePageCity("lappeenranta", "Lappeenranta", lappeenranta as Listing[], [61.0583, 28.1887]),
-  jarvenpaa: onePageCity("jarvenpaa", "Järvenpää", jarvenpaa as Listing[], [60.4737, 25.0899]),
-  hyvinkaa: onePageCity("hyvinkaa", "Hyvinkää", hyvinkaa as Listing[], [60.6307, 24.8597]),
-  lohja: onePageCity("lohja", "Lohja", lohja as Listing[], [60.2487, 24.0654]),
-  salo: onePageCity("salo", "Salo", salo as Listing[], [60.3843, 23.1263]),
-  rauma: onePageCity("rauma", "Rauma", rauma as Listing[], [61.1272, 21.5113]),
-  mikkeli: onePageCity("mikkeli", "Mikkeli", mikkeli as Listing[], [61.6886, 27.2723]),
-  kotka: onePageCity("kotka", "Kotka", kotka as Listing[], [60.4664, 26.9458]),
-  kerava: onePageCity("kerava", "Kerava", kerava as Listing[], [60.4034, 25.105]),
-  kirkkonummi: onePageCity("kirkkonummi", "Kirkkonummi", kirkkonummi as Listing[], [60.1236, 24.4384]),
-  tuusula: onePageCity("tuusula", "Tuusula", tuusula as Listing[], [60.4036, 25.0292]),
-  nurmijarvi: onePageCity("nurmijarvi", "Nurmijärvi", nurmijarvi as Listing[], [60.4642, 24.8073]),
-  vihti: onePageCity("vihti", "Vihti", vihti as Listing[], [60.3331, 24.3316]),
-  riihimaki: onePageCity("riihimaki", "Riihimäki", riihimaki as Listing[], [60.7385, 24.7727]),
-  nokia: onePageCity("nokia", "Nokia", nokia as Listing[], [61.478, 23.5085]),
-  ylojarvi: onePageCity("ylojarvi", "Ylöjärvi", ylojarvi as Listing[], [61.5563, 23.5961]),
-  kangasala: onePageCity("kangasala", "Kangasala", kangasala as Listing[], [61.4633, 24.0723]),
-  sastamala: onePageCity("sastamala", "Sastamala", sastamala as Listing[], [61.3403, 22.9088]),
-  raisio: onePageCity("raisio", "Raisio", raisio as Listing[], [60.4859, 22.169]),
-  forssa: onePageCity("forssa", "Forssa", forssa as Listing[], [60.8146, 23.6215]),
-  imatra: onePageCity("imatra", "Imatra", imatra as Listing[], [61.1909, 28.768]),
-  savonlinna: onePageCity("savonlinna", "Savonlinna", savonlinna as Listing[], [61.8688, 28.8794]),
-  kajaani: onePageCity("kajaani", "Kajaani", kajaani as Listing[], [64.225, 27.7333]),
-  iisalmi: onePageCity("iisalmi", "Iisalmi", iisalmi as Listing[], [63.557, 27.189]),
-  kemi: onePageCity("kemi", "Kemi", kemi as Listing[], [65.7364, 24.5637]),
-  tornio: onePageCity("tornio", "Tornio", tornio as Listing[], [65.8481, 24.1466]),
+  lahti: onePageCity("lahti", "Lahti", lahti, [60.9834, 25.6561]),
+  kuopio: onePageCity("kuopio", "Kuopio", kuopio, [62.8924, 27.6783]),
+  jyvaskyla: onePageCity("jyvaskyla", "Jyväskylä", jyvaskyla, [62.2415, 25.7482]),
+  pori: onePageCity("pori", "Pori", pori, [61.4851, 21.7974]),
+  hameenlinna: onePageCity("hameenlinna", "Hämeenlinna", hameenlinna, [60.9957, 24.4643]),
+  rovaniemi: onePageCity("rovaniemi", "Rovaniemi", rovaniemi, [66.5025, 25.7312]),
+  joensuu: onePageCity("joensuu", "Joensuu", joensuu, [62.6011, 29.7632]),
+  seinajoki: onePageCity("seinajoki", "Seinäjoki", seinajoki, [62.7903, 22.8403]),
+  vaasa: onePageCity("vaasa", "Vaasa", vaasa, [63.0951, 21.6165]),
+  kokkola: onePageCity("kokkola", "Kokkola", kokkola, [63.8378, 23.1305]),
+  kouvola: onePageCity("kouvola", "Kouvola", kouvola, [60.8681, 26.7042]),
+  porvoo: onePageCity("porvoo", "Porvoo", porvoo, [60.3947, 25.6642]),
+  lappeenranta: onePageCity("lappeenranta", "Lappeenranta", lappeenranta, [61.0583, 28.1887]),
+  jarvenpaa: onePageCity("jarvenpaa", "Järvenpää", jarvenpaa, [60.4737, 25.0899]),
+  hyvinkaa: onePageCity("hyvinkaa", "Hyvinkää", hyvinkaa, [60.6307, 24.8597]),
+  lohja: onePageCity("lohja", "Lohja", lohja, [60.2487, 24.0654]),
+  salo: onePageCity("salo", "Salo", salo, [60.3843, 23.1263]),
+  rauma: onePageCity("rauma", "Rauma", rauma, [61.1272, 21.5113]),
+  mikkeli: onePageCity("mikkeli", "Mikkeli", mikkeli, [61.6886, 27.2723]),
+  kotka: onePageCity("kotka", "Kotka", kotka, [60.4664, 26.9458]),
+  kerava: onePageCity("kerava", "Kerava", kerava, [60.4034, 25.105]),
+  kirkkonummi: onePageCity("kirkkonummi", "Kirkkonummi", kirkkonummi, [60.1236, 24.4384]),
+  tuusula: onePageCity("tuusula", "Tuusula", tuusula, [60.4036, 25.0292]),
+  nurmijarvi: onePageCity("nurmijarvi", "Nurmijärvi", nurmijarvi, [60.4642, 24.8073]),
+  vihti: onePageCity("vihti", "Vihti", vihti, [60.3331, 24.3316]),
+  riihimaki: onePageCity("riihimaki", "Riihimäki", riihimaki, [60.7385, 24.7727]),
+  nokia: onePageCity("nokia", "Nokia", nokia, [61.478, 23.5085]),
+  ylojarvi: onePageCity("ylojarvi", "Ylöjärvi", ylojarvi, [61.5563, 23.5961]),
+  kangasala: onePageCity("kangasala", "Kangasala", kangasala, [61.4633, 24.0723]),
+  sastamala: onePageCity("sastamala", "Sastamala", sastamala, [61.3403, 22.9088]),
+  raisio: onePageCity("raisio", "Raisio", raisio, [60.4859, 22.169]),
+  forssa: onePageCity("forssa", "Forssa", forssa, [60.8146, 23.6215]),
+  imatra: onePageCity("imatra", "Imatra", imatra, [61.1909, 28.768]),
+  savonlinna: onePageCity("savonlinna", "Savonlinna", savonlinna, [61.8688, 28.8794]),
+  kajaani: onePageCity("kajaani", "Kajaani", kajaani, [64.225, 27.7333]),
+  iisalmi: onePageCity("iisalmi", "Iisalmi", iisalmi, [63.557, 27.189]),
+  kemi: onePageCity("kemi", "Kemi", kemi, [65.7364, 24.5637]),
+  tornio: onePageCity("tornio", "Tornio", tornio, [65.8481, 24.1466]),
   vn: {
     id: "vn",
     base: "/salon",
@@ -401,7 +403,7 @@ export const MARKETS: Record<MarketId, Market> = {
       "lam-toc": "kampaamo",
       "cat-toc-nam": "parturi",
     },
-    listings: hoChiMinh as Listing[],
+    listings: hoChiMinh,
     // The VaraaAi salons in Vietnam are demo salons so far — none shown first.
     varaaai: {},
     // "trang-diem" (make-up) is left out: almost every studio shows its address
@@ -458,7 +460,7 @@ export const MARKETS: Record<MarketId, Market> = {
       "lam-toc": "kampaamo",
       "cat-toc-nam": "parturi",
     },
-    listings: haNoi as Listing[],
+    listings: haNoi,
     // The VaraaAi salon in Hà Nội is a demo salon — none shown first.
     varaaai: {},
     placeNames: {
@@ -503,7 +505,7 @@ export const MARKETS: Record<MarketId, Market> = {
       "lam-toc": "kampaamo",
       "cat-toc-nam": "parturi",
     },
-    listings: daNang as Listing[],
+    listings: daNang,
     // The VaraaAi salon in Đà Nẵng is a demo salon — none shown first.
     varaaai: {},
     placeNames: {
@@ -540,7 +542,7 @@ export const MARKETS: Record<MarketId, Market> = {
       "lam-toc": "kampaamo",
       "cat-toc-nam": "parturi",
     },
-    listings: haiPhong as Listing[],
+    listings: haiPhong,
     varaaai: {},
     placeNames: {
       "hai-phong": { vi: "Hải Phòng", en: "Hai Phong", fi: "Hai Phong" },
@@ -576,7 +578,7 @@ export const MARKETS: Record<MarketId, Market> = {
       "lam-toc": "kampaamo",
       "cat-toc-nam": "parturi",
     },
-    listings: hue as Listing[],
+    listings: hue,
     varaaai: {},
     placeNames: {
       hue: { vi: "Huế", en: "Hue", fi: "Hue" },
@@ -607,7 +609,7 @@ export const MARKETS: Record<MarketId, Market> = {
       "lam-toc": "kampaamo",
       "cat-toc-nam": "parturi",
     },
-    listings: vungTau as Listing[],
+    listings: vungTau,
     varaaai: {},
     placeNames: {
       "vung-tau": { vi: "Vũng Tàu", en: "Vung Tau", fi: "Vung Tau" },
@@ -641,7 +643,7 @@ export const MARKETS: Record<MarketId, Market> = {
       "lam-toc": "kampaamo",
       "cat-toc-nam": "parturi",
     },
-    listings: nhaTrang as Listing[],
+    listings: nhaTrang,
     varaaai: {},
     placeNames: {
       "nha-trang": { vi: "Nha Trang", en: "Nha Trang", fi: "Nha Trang" },
@@ -677,7 +679,7 @@ export const MARKETS: Record<MarketId, Market> = {
       "lam-toc": "kampaamo",
       "cat-toc-nam": "parturi",
     },
-    listings: bienHoa as Listing[],
+    listings: bienHoa,
     varaaai: {},
     placeNames: {
       "bien-hoa": { vi: "Biên Hòa", en: "Bien Hoa", fi: "Bien Hoa" },
@@ -713,7 +715,7 @@ export const MARKETS: Record<MarketId, Market> = {
       "lam-toc": "kampaamo",
       "cat-toc-nam": "parturi",
     },
-    listings: canTho as Listing[],
+    listings: canTho,
     varaaai: {},
     placeNames: {
       "can-tho": { vi: "Cần Thơ", en: "Can Tho", fi: "Can Tho" },
