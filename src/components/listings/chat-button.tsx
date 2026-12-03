@@ -37,7 +37,7 @@ export function QuietIcon({ id, app, profile, chatHref, lang }: { id: string; ap
       href={chatHref ?? `${profile}#xem-${app}`}
       event={chatHref && (app === "zalo" || app === "whatsapp") ? `${EVENT[app]}:${id}` : `profile:${id}`}
       external={!!chatHref}
-      className="inline-flex h-11 w-11 items-center justify-center rounded-full text-ink-500 transition-colors hover:bg-mist-100 hover:text-ink-700"
+      className="inline-flex h-11 w-11 items-center justify-center rounded-full text-[#8a8794] transition-colors hover:bg-mist-100 hover:text-ink-700"
     >
       <span className="sr-only">{label}</span>
       {app === "website" ? (
