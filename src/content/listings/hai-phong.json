@@ -691,7 +691,8 @@
     "embed": false,
     "facebook": "https://www.facebook.com/ChangChicEyelash",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "facebookCompact": true
   },
   {
     "id": "hami-eyelash-noi-mi-dep-hai-phong-ngo-quyen",
@@ -860,6 +861,7 @@
     "facebook": "https://www.facebook.com/vanuyhairsalonhaiphong",
     "lat": 20.853791,
     "lng": 106.713422,
-    "approx": true
+    "approx": true,
+    "facebookCompact": true
   }
 ]

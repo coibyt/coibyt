@@ -31,7 +31,7 @@ import {
   bannerFor,
   mapFocus,
   chatLink,
-  messengerLink,
+  ownWebsite,
   otherCityLinks,
   pageHeading,
   pagePath,
@@ -195,8 +195,8 @@ function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; servic
           {l.bookingUrl ? t.bookThere : t.details}
           <ArrowRight className="h-4 w-4 text-[#e8d3a6] transition-transform group-hover:translate-x-0.5" aria-hidden />
         </TrackLink>
-        {l.website && l.website !== l.bookingUrl && (
-          <TrackLink href={l.website} event={`out:${l.id}`} external className="rounded-full px-3 py-2 text-sm font-medium text-ink-600 hover:text-primary-700">
+        {ownWebsite(l) && l.website !== l.bookingUrl && (
+          <TrackLink href={ownWebsite(l)!} event={`out:${l.id}`} external className="rounded-full px-3 py-2 text-sm font-medium text-ink-600 hover:text-primary-700">
             {t.website} ↗
           </TrackLink>
         )}
@@ -204,7 +204,7 @@ function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; servic
           const chat = chatLink(m, l);
           return chat ? <ChatButton id={l.id} app={chat.app} href={chat.href} lang={lang} /> : null;
         })()}
-        {l.facebook && <ChatButton id={l.id} app="messenger" href={messengerLink(l) ?? l.facebook} lang={lang} />}
+        {l.facebook && <ChatButton id={l.id} app="facebook" href={l.facebook} lang={lang} />}
         {l.phone && (
           <a href={`tel:${l.phone.replace(/[^\d+]/g, "")}`} className="rounded-full px-3 py-2 text-sm font-medium text-ink-600 hover:text-primary-700">
             {t.call} {l.phone}

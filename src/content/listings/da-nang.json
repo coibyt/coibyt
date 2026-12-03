@@ -960,7 +960,8 @@
     "lat": 16.068912,
     "lng": 108.224046,
     "embed": false,
-    "facebook": "https://www.facebook.com/suzynails.danang"
+    "facebook": "https://www.facebook.com/suzynails.danang",
+    "facebookCompact": true
   },
   {
     "id": "nail-san-hai-chau",
@@ -1525,7 +1526,8 @@
     "lat": 16.058073,
     "lng": 108.213099,
     "embed": false,
-    "facebook": "https://www.facebook.com/profile.php?id=100063517091890"
+    "facebook": "https://www.facebook.com/profile.php?id=100063517091890",
+    "facebookCompact": true
   },
   {
     "id": "an-nhien-nails-thanh-khe",
@@ -1549,7 +1551,8 @@
     "lng": 108.199086,
     "embed": false,
     "facebook": "https://www.facebook.com/profile.php?id=100092519426067",
-    "approx": true
+    "approx": true,
+    "facebookCompact": true
   },
   {
     "id": "golden-lotus-spa-tran-phu-hai-chau",
@@ -3136,7 +3139,8 @@
     "lng": 108.236459,
     "embed": true,
     "facebook": "https://www.facebook.com/salonnhatthanh",
-    "approx": true
+    "approx": true,
+    "facebookCompact": true
   },
   {
     "id": "hair-salon-nga-nguyen-son-tra",
@@ -3184,7 +3188,8 @@
     "lng": 108.230825,
     "embed": false,
     "facebook": "https://www.facebook.com/trunghairsalo",
-    "approx": true
+    "approx": true,
+    "facebookCompact": true
   },
   {
     "id": "hair-salon-a-sau-ngu-hanh-son",
@@ -3280,7 +3285,8 @@
     "lng": 108.211136,
     "embed": false,
     "facebook": "https://www.facebook.com/beovinhhoang",
-    "approx": true
+    "approx": true,
+    "facebookCompact": true
   },
   {
     "id": "the-hair-house-thanh-khe",
@@ -3304,7 +3310,8 @@
     "lng": 108.199406,
     "embed": false,
     "facebook": "https://www.facebook.com/TheHairHouse92",
-    "approx": true
+    "approx": true,
+    "facebookCompact": true
   },
   {
     "id": "hair-salon-anh-sai-gon-thanh-khe",
@@ -3328,7 +3335,8 @@
     "lng": 108.198272,
     "embed": false,
     "facebook": "https://www.facebook.com/HairsalonAnhsaigon",
-    "approx": true
+    "approx": true,
+    "facebookCompact": true
   },
   {
     "id": "lang-tu-hair-thanh-khe",

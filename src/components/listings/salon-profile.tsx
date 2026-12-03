@@ -11,6 +11,7 @@ import { alternatesFor, jsonLd, localizedUrl, metaDescription, SEO_LOCALES } fro
 import { ogImage } from "@/lib/og-image";
 import { TrackLink } from "@/components/listings/track-link";
 import { ChatButton } from "@/components/listings/chat-button";
+import { FacebookPage } from "@/components/listings/facebook-page";
 import { DirectoryMap } from "@/components/listings/directory-map";
 import { varaaaiMapBusinesses } from "@/lib/listings/varaaai-map";
 import {
@@ -19,7 +20,7 @@ import {
   PLATFORM_NAME,
   PROFILE_STRINGS,
   chatLink,
-  messengerLink,
+  ownWebsite,
   findListing,
   fmtDate,
   fmtMoney,
@@ -68,6 +69,13 @@ export async function profileMetadata(marketId: MarketId, params: ProfileParams)
     openGraph: { title, description, url: localizedUrl(p.locale, path), siteName: "VaraaAi", type: "website", images: [ogImage(p.locale)] },
   };
 }
+
+// For a salon whose only page is on Facebook.
+const FACEBOOK_ONLY = {
+  vi: "Tiệm chưa có đặt lịch online. Hãy nhắn tin cho tiệm trên Facebook.",
+  en: "The salon has no online booking. Message it on Facebook.",
+  fi: "Salongilla ei ole verkkovarausta. Lähetä salongille viesti Facebookissa.",
+} as const;
 
 export async function SalonProfile({ marketId, params }: { marketId: MarketId; params: ProfileParams }) {
   const p = await params;
@@ -126,7 +134,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
               const chat = chatLink(m, l);
               return chat ? <ChatButton id={l.id} app={chat.app} href={chat.href} lang={lang} /> : null;
             })()}
-            {l.facebook && <ChatButton id={l.id} app="messenger" href={messengerLink(l) ?? l.facebook} lang={lang} />}
+            {l.facebook && <ChatButton id={l.id} app="facebook" href={l.facebook} lang={lang} />}
             {l.phone && (
               <a href={`tel:${l.phone.replace(/[^\d+]/g, "")}`} className="rounded-full border border-white/30 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/10">
                 {s.call} {l.phone}
@@ -170,15 +178,16 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
               </TrackLink>
             </>
           ) : (
-            <p className="mt-2 text-sm text-ink-600">{t.noOnline}</p>
+            <p className="mt-2 text-sm text-ink-600">{l.facebook && !ownWebsite(l) ? FACEBOOK_ONLY[lang] : t.noOnline}</p>
           )}
           <div className="mt-3 flex flex-wrap gap-3 text-sm">
-            {l.website && l.website !== l.bookingUrl && (
-              <TrackLink href={l.website} event={`out:${l.id}`} external className="font-medium text-ink-600 hover:text-primary-700">
+            {ownWebsite(l) && l.website !== l.bookingUrl && (
+              <TrackLink href={ownWebsite(l)!} event={`out:${l.id}`} external className="font-medium text-ink-600 hover:text-primary-700">
                 {s.website} ↗
               </TrackLink>
             )}
           </div>
+          {l.facebook && !ownWebsite(l) && <FacebookPage id={l.id} name={l.name} href={l.facebook} compact={l.facebookCompact} lang={lang} />}
         </section>
 
         {l.prices.length > 0 && (

@@ -392,7 +392,8 @@
     "lat": 10.952256,
     "lng": 106.818187,
     "approx": true,
-    "facebook": "https://www.facebook.com/profile.php?id=100063989165499"
+    "facebook": "https://www.facebook.com/profile.php?id=100063989165499",
+    "facebookCompact": true
   },
   {
     "id": "liem-barbershop-trang-dai",
@@ -440,6 +441,7 @@
     "lat": 10.953358,
     "lng": 106.821502,
     "approx": true,
-    "facebook": "https://www.facebook.com/rocbienhoa"
+    "facebook": "https://www.facebook.com/rocbienhoa",
+    "facebookCompact": true
   }
 ]

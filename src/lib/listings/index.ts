@@ -58,6 +58,8 @@ export interface Listing {
   approx?: boolean;
   /** The salon's own Facebook page. */
   facebook?: string;
+  /** Facebook embeds only this page's name card, not its posts (checked 2026-12-03). */
+  facebookCompact?: boolean;
   /** The booking page allows being shown in a frame (checked 2026-12-02); chat links never. */
   embed?: boolean;
 }
@@ -1179,12 +1181,9 @@ export function chatLink(m: Market, l: Listing): { app: "zalo" | "whatsapp"; hre
   return /^358(4\d|50)\d{5,8}$/.test(d) ? { app: "whatsapp", href: `https://wa.me/${d}` } : null;
 }
 
-/** Opens a Messenger chat with the salon's Facebook page. */
-export function messengerLink(l: Listing): string | null {
-  if (!l.facebook) return null;
-  const u = new URL(l.facebook);
-  const page = u.searchParams.get("id") ?? u.pathname.split("/")[1];
-  return page ? `https://m.me/${page}` : null;
+/** The salon's own website; a Facebook page isn't one (it has its own button). */
+export function ownWebsite(l: Listing): string | null {
+  return l.website && !/^https?:\/\/([a-z-]+\.)?(facebook|fb)\.com\//i.test(l.website) ? l.website : null;
 }
 
 /** Where a map opened for this salon should center: the salon itself, else its area. */
