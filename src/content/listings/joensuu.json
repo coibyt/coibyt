@@ -1,0 +1,1061 @@
+[
+  {
+    "id": "ecobeauty-joensuu",
+    "name": "EcoBeauty",
+    "area": "joensuu",
+    "address": "Koskikatu 7 (Carelicumin sisäpiha), 80100 Joensuu",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.ecobeauty.fi/",
+    "bookingUrl": "https://www.ecobeauty.fi/varaa-aika/",
+    "bookingPlatform": "own",
+    "phone": "040 043 3643",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Esse Experience kasvohoito 1 h",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Nuorten kasvohoito 1 h",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraääni-ihonpuhdistus 1 h",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ecobeauty.fi/palvelut-ja-hinnasto/kasvohoidot/",
+    "sourceUrls": [
+      "https://www.ecobeauty.fi/palvelut-ja-hinnasto/kasvohoidot/",
+      "https://www.ecobeauty.fi/ripsipidennykset/",
+      "https://www.ecobeauty.fi/palvelut-ja-hinnasto/hieronnat-ja-vartalohoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/ecobeauty.fi",
+    "lat": 62.599621,
+    "lng": 29.761064,
+    "embed": true
+  },
+  {
+    "id": "beauty-on-joensuu",
+    "name": "Kauneushoitola Beauty On",
+    "area": "joensuu",
+    "address": "Kauppakatu 33A (Leinikin talo), 80100 Joensuu",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://beautyon.fi/",
+    "bookingUrl": "https://booksalon.fi/beautyon",
+    "bookingPlatform": "booksalon",
+    "phone": "040 144 8100",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus luonnonkynnelle, yksivärinen",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelivahvistus",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelirakennekynnet, uudet",
+        "amount": 87,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito ihonpuhdistuksella",
+        "amount": 76,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 87,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 88,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyon.fi/hinnasto",
+    "sourceUrls": [
+      "https://beautyon.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/61554497961106",
+    "lat": 62.603665,
+    "lng": 29.763317,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-jaana-joensuu",
+    "name": "Kauneushoitola Jaana",
+    "area": "joensuu",
+    "address": "Kauppakatu 35, 3krs, 80100 Joensuu",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneushoitolajaana.com/",
+    "bookingUrl": "https://timma.fi/reservation/kauneushoitolajaana",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset, uudet",
+        "amount": 128,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennykset, uudet",
+        "amount": 132,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Shellac-geelilakkaus, yksivärinen",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelivahvistus, yksivärinen",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet yksiväriset",
+        "amount": 92,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Dermalogica ProSkin30",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Dermalogica ProSkin60",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneushoitolajaana.com/hinnasto/",
+    "sourceUrls": [
+      "https://kauneushoitolajaana.com/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/KauneushoitolaJaana",
+    "lat": 62.603905,
+    "lng": 29.76351,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-mb-joensuu",
+    "name": "Kauneushoitola MB",
+    "area": "joensuu",
+    "address": "Torikatu 14, 80100 Joensuu",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneushoitolamb.fi/",
+    "bookingUrl": "https://www.kauneushoitolamb.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "050 3515520",
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhla- tai iltameikki",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushoitolamb.fi/meikit/",
+    "sourceUrls": [
+      "https://www.kauneushoitolamb.fi/meikit/",
+      "https://www.kauneushoitolamb.fi/kasvohoidot",
+      "https://www.kauneushoitolamb.fi/manikyyri-pedikyyri",
+      "https://www.kauneushoitolamb.fi/vartalohoidot"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/235021846560817",
+    "lat": 62.598569,
+    "lng": 29.761642,
+    "embed": true
+  },
+  {
+    "id": "joenkimallus-joensuu",
+    "name": "Joenkimallus",
+    "area": "joensuu",
+    "address": "Penttilänkulma 8 A LT1, 80220 Joensuu",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "https://www.joenkimallus.com/",
+    "bookingUrl": "https://booksalon.fi/joenkimallus-or-esteettinen-klinikka",
+    "bookingPlatform": "booksalon",
+    "phone": "050 4351354",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsienpidennys",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridi ripsienpidennys",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymi ripsienpidennys",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.joenkimallus.com/ripsienpidennykset/",
+    "sourceUrls": [
+      "https://www.joenkimallus.com/ripsienpidennykset/",
+      "https://www.joenkimallus.com/ihonhoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/joenkimallus",
+    "lat": 62.592278,
+    "lng": 29.757091,
+    "embed": true
+  },
+  {
+    "id": "orchidee-joensuu",
+    "name": "Orchidee Kauneushoitola",
+    "area": "joensuu",
+    "address": "Suvantokatu 1, Joensuu (huone 106)",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.orchideebeauty.org/",
+    "bookingUrl": "https://booksalon.fi/kauneushoitola-orchidee",
+    "bookingPlatform": "booksalon",
+    "phone": "044 363 9992",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsienpidennys",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennys",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus / vahvistus geelillä",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mekaaninen ihonpuhdistus",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänipuhdistus",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 88,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Niska- ja hartiahieronta 30 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 45 min",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.orchideebeauty.org/treatments",
+    "sourceUrls": [
+      "https://www.orchideebeauty.org/treatments",
+      "https://www.orchideebeauty.org/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.598114,
+    "lng": 29.76238,
+    "embed": true
+  },
+  {
+    "id": "piece-of-beauty-joensuu",
+    "name": "Piece of Beauty",
+    "area": "joensuu",
+    "address": "Nuottaniementie 2, 80140 Joensuu",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://pieceofbeauty.fi/",
+    "bookingUrl": "https://booksalon.fi/piece-of-beauty/step/1",
+    "bookingPlatform": "booksalon",
+    "phone": "044 0506523",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsienpidennys",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennys",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Luonnonkynnen geelivahvistus, uusi",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet lyhyet",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet pitkät",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pieceofbeauty.fi/hinnasto/",
+    "sourceUrls": [
+      "https://pieceofbeauty.fi/hinnasto/",
+      "https://pieceofbeauty.fi/yhteystiedot/",
+      "https://pieceofbeauty.fi/tervetuloa/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/100060832850679",
+    "lat": 62.618864,
+    "lng": 29.709429,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-eine-joensuu",
+    "name": "Parturi-Kampaamo Eine",
+    "area": "joensuu",
+    "address": "Yläsatamakatu 19, 80100 Joensuu",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.eine.fi/",
+    "bookingUrl": "https://booksalon.fi/beauty-and-hair-taru",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 35–60 min",
+        "amount": 44,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutos",
+        "amount": 56,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri, lyhyet hiukset",
+        "amount": 95,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus max. 30 min",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 8,
+        "from": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 92,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "2D-ripsienpidennykset",
+        "amount": 97,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennykset",
+        "amount": 102,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.eine.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.eine.fi/hinnasto",
+      "https://www.eine.fi/yhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.605071,
+    "lng": 29.758372,
+    "embed": true
+  },
+  {
+    "id": "style-heaven-joensuu",
+    "name": "Style Heaven",
+    "area": "joensuu",
+    "address": "Siltakatu 22, 80100 Joensuu",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://styleheaven.fi/",
+    "bookingUrl": "https://varaa.timma.fi/styleheaven",
+    "bookingPlatform": "timma",
+    "phone": "050 374 7745",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus ja muotoonkuivaus, max. 45 min",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus ja muotoonkuivaus, max. 60 min",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri + leikkaus, lyhyet hiukset",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Leikkaus ja muotoonkuivaus, max. 30 min",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikki",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://styleheaven.fi/",
+    "sourceUrls": [
+      "https://styleheaven.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/styleheavenjoensuu",
+    "lat": 62.602543,
+    "lng": 29.756949,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-trend-joensuu",
+    "name": "Parturi-Kampaamo Trend",
+    "area": "joensuu",
+    "address": "Koskikatu 7, 2.kerros, 80110 Joensuu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://trendjoensuu.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "(013) 220 188",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://trendjoensuu.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/parturikampaamotrend",
+    "lat": 62.599621,
+    "lng": 29.761064,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-paananen-joensuu",
+    "name": "Parturi-Kampaamo Paananen",
+    "area": "joensuu",
+    "address": "Siltakatu 18, Joensuu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.parturikampaamopaananen.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "(013) 122 061",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 60 min",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri, lyhyet hiukset",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri, pitkät hiukset",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus 30 min",
+        "amount": 29.9,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus + parran muotoilu",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.parturikampaamopaananen.com/fi/hinnasto",
+    "sourceUrls": [
+      "https://www.parturikampaamopaananen.com/fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/ParturiKampaamoPaananen",
+    "lat": 62.602127,
+    "lng": 29.758829,
+    "embed": false
+  },
+  {
+    "id": "imake-look-joensuu",
+    "name": "Imake Look",
+    "area": "joensuu",
+    "address": "Kauppakeskus Plaza Centrum, 2. kerros, Kauppakatu 29, 80100 Joensuu",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.imakelook.fi/",
+    "bookingUrl": "https://www.imakelook.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "040 124 3844",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus S",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus M",
+        "amount": 58,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väripaketti, lyhyet hiukset",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus XS",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiusten ajelu koneella",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Pikameikki",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.imakelook.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.imakelook.fi/hinnasto",
+      "https://www.imakelook.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.603179,
+    "lng": 29.762168,
+    "embed": false
+  },
+  {
+    "id": "ykkospaikka-joensuu",
+    "name": "Parturi-kampaamo Ykköspaikka",
+    "area": "joensuu",
+    "address": "Kauppakatu 20, 80100 Joensuu",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.ykkospaikka.fi/",
+    "bookingUrl": "https://www.slotti.fi/booking/parturi-kampaamoykkospaikka/",
+    "bookingPlatform": "other",
+    "phone": "(013) 123 955",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ykkospaikka.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/ykkospaikka",
+    "lat": 62.599777,
+    "lng": 29.759753,
+    "embed": true
+  },
+  {
+    "id": "s-parturi-kampaamo-sokos-joensuu",
+    "name": "S-Parturi-kampaamo Sokos Joensuu",
+    "area": "joensuu",
+    "address": "Siltakatu 6, 80100 Joensuu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://s-parturikampaamot.fi/",
+    "bookingUrl": "https://s-parturikampaamo-sokos.phorest.me/locations/",
+    "bookingPlatform": "other",
+    "phone": "010 762 2202",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus, max. 35 min",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Muotoleikkaus, max. 45 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Yksivärinen värjäys, lyhyet hiukset",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus, alle 30 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus ja parran siistiminen koneella",
+        "amount": 43,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://s-parturikampaamot.fi/hinnastot/parturi-kampaamo-hinnasto",
+    "sourceUrls": [
+      "https://s-parturikampaamot.fi/hinnastot/parturi-kampaamo-hinnasto",
+      "https://s-parturikampaamot.fi/s-parturi-kampaamo"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/sparturikampaamosokos",
+    "lat": 62.601091,
+    "lng": 29.765035,
+    "embed": false
+  },
+  {
+    "id": "s-parturi-kampaamo-prisma-joensuu",
+    "name": "S-Parturi-kampaamo Prisma Joensuu",
+    "area": "joensuu",
+    "address": "Voimatie 2, 80100 Joensuu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://s-parturikampaamot.fi/",
+    "bookingUrl": "https://s-parturikampaamo-sokos.phorest.me/locations/",
+    "bookingPlatform": "other",
+    "phone": "010 762 2202",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus, max. 35 min",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Muotoleikkaus, max. 45 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Yksivärinen värjäys, lyhyet hiukset",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus, alle 30 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus ja parran siistiminen koneella",
+        "amount": 43,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://s-parturikampaamot.fi/hinnastot/parturi-kampaamo-hinnasto",
+    "sourceUrls": [
+      "https://s-parturikampaamot.fi/hinnastot/parturi-kampaamo-hinnasto",
+      "https://s-parturikampaamot.fi/s-parturi-kampaamo"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/sparturikampaamoprisma",
+    "lat": 62.617234,
+    "lng": 29.777599,
+    "embed": false
+  },
+  {
+    "id": "mm-parturi-joensuu",
+    "name": "MM Parturi",
+    "area": "joensuu",
+    "address": "Siltakatu 12B, 80100 Joensuu",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.mmparturi.fi/",
+    "bookingUrl": "https://www.mmparturi.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran ja viiksien muotoilu",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus ja parranmuotoilu",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mmparturi.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.mmparturi.fi/hinnasto/",
+      "https://www.mmparturi.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Mmparturi",
+    "lat": 62.60152,
+    "lng": 29.762418,
+    "embed": true
+  },
+  {
+    "id": "ammar-parturi-joensuu",
+    "name": "Ammar Parturi",
+    "area": "joensuu",
+    "address": "Kauppakatu 19, 80100 Joensuu",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://ammarparturi.fi/",
+    "bookingUrl": "http://ammar-parturi.appointedd.com",
+    "bookingPlatform": "other",
+    "phone": "044 249 4474",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus, mies",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus ja parta",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ammarparturi.fi/",
+    "sourceUrls": [
+      "https://ammarparturi.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61550565520416",
+    "lat": 62.599126,
+    "lng": 29.759131,
+    "embed": false
+  },
+  {
+    "id": "tuukan-hieronta-joensuu",
+    "name": "Tuukan Hieronta",
+    "area": "joensuu",
+    "address": "Kirkkokatu 11, huone 115, 80100 Joensuu",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.tuukanhieronta.fi/",
+    "bookingUrl": "https://varaa.tuukanhieronta.fi/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Osahieronta 30 min",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Puolihieronta 60 min",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokohieronta 90 min",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tuukanhieronta.fi/palvelut",
+    "sourceUrls": [
+      "https://www.tuukanhieronta.fi/palvelut",
+      "https://www.tuukanhieronta.fi/hieronta-joensuu"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/TuukanhieronaJNS",
+    "lat": 62.598257,
+    "lng": 29.755732,
+    "embed": false
+  },
+  {
+    "id": "joensuun-hierojakoulu-joensuu",
+    "name": "Joensuun Hierojakoulu",
+    "area": "joensuu",
+    "address": "Kauppakatu 23A, 80100 Joensuu",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hierojakoulu.net/toimipiste-joensuu/",
+    "bookingUrl": "https://hierojakoulu.net/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "040 1815 222",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 25 min, koulutettu hieroja",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min, koulutettu hieroja",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Opiskelijahieronta 50 min",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hierojakoulu.net/hinnastot/",
+    "sourceUrls": [
+      "https://hierojakoulu.net/hinnastot/",
+      "https://hierojakoulu.net/toimipiste-joensuu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.600642,
+    "lng": 29.759885,
+    "embed": true
+  },
+  {
+    "id": "hairlekiini-iso-myy-joensuu",
+    "name": "Hairlekiini Joensuu Iso Myy",
+    "area": "joensuu",
+    "address": "Torikatu 25, Iso Myy, 80100 Joensuu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hairlekiini.fi/parturi-kampaamot/joensuu-iso-myy/",
+    "bookingUrl": "https://www.varaaheti.fi/hairlekiini/fi/joensuu_isomyy/",
+    "bookingPlatform": "varaaheti",
+    "phone": "010 327 2071",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairlekiini.fi/parturi-kampaamot/joensuu-iso-myy/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.60245,
+    "lng": 29.763287,
+    "embed": true,
+    "facebook": "https://www.facebook.com/Hairlekiini"
+  }
+]

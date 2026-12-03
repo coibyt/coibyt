@@ -1,0 +1,855 @@
+[
+  {
+    "id": "hiusassat-sokos-lappeenranta",
+    "name": "Hiusässät Sokos Lappeenranta",
+    "area": "lappeenranta",
+    "address": "Brahenkatu 5, 53100 Lappeenranta",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://hiusassat.fi/hinnastot/hiusassat-sokos-lappeenranta",
+    "bookingUrl": "https://phorest.com/book/salons/sokoshyvaololappeenranta",
+    "bookingPlatform": "other",
+    "phone": "010 762 0931",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus max. 45 min",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus max. 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäyspaketti, yksi väri, lyhyet hiukset",
+        "amount": 116,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo tai otsahiukset max. 15 min",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parranajo/muotoilu koneella",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet hybridit",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymit",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mekaaninen ihonpuhdistus 45 min",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Phytomer kasvohoito 1 h",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hyvän olon kasvohoito 75 min",
+        "amount": 87,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikkaus 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikkaus 60 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 25 min",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 80 min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hiusassat.fi/hinnastot/hiusassat-sokos-lappeenranta",
+    "sourceUrls": [
+      "https://hiusassat.fi/",
+      "https://hiusassat.fi/hinnastot/hiusassat-sokos-lappeenranta"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hiusassatlappeenranta",
+    "lat": 61.056968,
+    "lng": 28.194419,
+    "embed": true
+  },
+  {
+    "id": "hiusassat-prisma-lappeenranta",
+    "name": "Hiusässät Prisma Lappeenranta",
+    "area": "lappeenranta",
+    "address": "Puhakankatu 9-11, 53600 Lappeenranta",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://hiusassat.fi/hinnastot/hiusassat-prisma-lappeenranta",
+    "bookingUrl": "https://phorest.com/book/salons/hiusassatlappeenranta",
+    "bookingPlatform": "other",
+    "phone": "010 762 0126",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus max. 30 min",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus max. 45 min",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäyspaketti, yksi väri, lyhyet hiukset",
+        "amount": 116,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus tai otsahiukset 15 min",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parranajo/muotoilu koneella",
+        "amount": 18,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hiusassat.fi/hinnastot/hiusassat-prisma-lappeenranta",
+    "sourceUrls": [
+      "https://hiusassat.fi/",
+      "https://hiusassat.fi/hinnastot/hiusassat-prisma-lappeenranta"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hiusassatlappeenranta",
+    "lat": 61.050402,
+    "lng": 28.179104,
+    "embed": true
+  },
+  {
+    "id": "kauneusstudio-nikol-lappeenranta",
+    "name": "Kauneusstudio Nikol",
+    "area": "lappeenranta",
+    "address": "Kauppakatu 53, 53100 Lappeenranta",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://nikolkauneusstudio.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "040 571 1160",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nikolkauneusstudio.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.055911,
+    "lng": 28.187882,
+    "embed": false
+  },
+  {
+    "id": "kauneuskammari-helmi-lappeenranta",
+    "name": "Kauneuskammari Helmi",
+    "area": "lappeenranta",
+    "address": "Valtakatu 26, 53100 Lappeenranta",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://kauneuskammarihelmi.fi/",
+    "bookingUrl": "https://booksalon.fi/kauneuskammari-helmi-1",
+    "bookingPlatform": "booksalon",
+    "phone": "050 511 7001",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset pidennykset 2 h",
+        "amount": 102,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymi-/hybridiripset 2,5 h",
+        "amount": 117,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito 1 h",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Nuorten ihonpuhdistus 50 min",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hemmottelukasvohoito 1,5 h",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneuskammarihelmi.fi/hinnasto/",
+    "sourceUrls": [
+      "https://kauneuskammarihelmi.fi/",
+      "https://kauneuskammarihelmi.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneuskammarihelmi",
+    "lat": 61.058066,
+    "lng": 28.18336,
+    "embed": true
+  },
+  {
+    "id": "iho-ja-kauneushoitola-lumo-lappeenranta",
+    "name": "Iho- ja kauneushoitola Lumo",
+    "area": "lappeenranta",
+    "address": "Valtakatu 26, liikehuoneisto 4, 53100 Lappeenranta",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneuslumo.fi/",
+    "bookingUrl": "https://www.kauneuslumo.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "050 560 4770",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "BD Medical perushoito",
+        "amount": 94,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Koko vartalon kuumakivihieronta",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneuslumo.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.kauneuslumo.fi/",
+      "https://www.kauneuslumo.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneuslumo",
+    "lat": 61.058066,
+    "lng": 28.18336,
+    "embed": true
+  },
+  {
+    "id": "albina-rasanen-aesthetics-lappeenranta",
+    "name": "Albina Räsänen Aesthetics",
+    "area": "lappeenranta",
+    "address": "Villimiehenkatu 10, 53100 Lappeenranta",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.ar-studio.fi/",
+    "bookingUrl": "https://varaa.timma.fi/albinarasanenstudio",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Omien kynsien vahvistus geelillä",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus / geelilakkaus",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ar-studio.fi/kynsien-hoito",
+    "sourceUrls": [
+      "https://www.ar-studio.fi/kynsien-hoito",
+      "https://www.ar-studio.fi/palvelut/kasvohoidot",
+      "https://www.ar-studio.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/albinarasanenstudio",
+    "lat": 61.058068,
+    "lng": 28.195317,
+    "embed": true
+  },
+  {
+    "id": "kauneus-unelma-lappeenranta",
+    "name": "Kauneus Unelma",
+    "area": "lappeenranta",
+    "address": "Valtakatu 60, 53100 Lappeenranta",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneusunelma.fi/",
+    "bookingUrl": "https://booksalon.fi/kauneus-unelma/step/1",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneusunelma.fi/",
+      "https://www.kauneusunelma.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneusunelma",
+    "lat": 61.059645,
+    "lng": 28.19462,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-bellasofi-lappeenranta",
+    "name": "Kauneushoitola BellaSofi",
+    "area": "lappeenranta",
+    "address": "Kauppakatu 47, 53100 Lappeenranta",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.bellasofi.fi/",
+    "bookingUrl": "https://www.bellasofi.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "045 861 8383",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Rentouttava kasvohoito",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 78,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bellasofi.fi/services/eyelashes/",
+    "sourceUrls": [
+      "https://www.bellasofi.fi/",
+      "https://www.bellasofi.fi/services/eyelashes/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneushoitolabellasofi",
+    "lat": 61.056506,
+    "lng": 28.187227,
+    "embed": true
+  },
+  {
+    "id": "dibi-center-lappeenranta",
+    "name": "Dibi Center Lappeenranta",
+    "area": "lappeenranta",
+    "address": "Standertskjöldinkatu 1 (Toritalo), 53200 Lappeenranta",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.dibicenterlpr.com/",
+    "bookingUrl": "https://varaa.timma.fi/dibicenterlappeenranta",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dibicenterlpr.com/palvelut/",
+      "https://www.dibicenterlpr.com/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.065088,
+    "lng": 28.230703,
+    "embed": true,
+    "facebook": "https://www.facebook.com/dibicenterlappeenranta"
+  },
+  {
+    "id": "sarianna-galleria-lappeenranta",
+    "name": "Parturi-kampaamo Sarianna, Galleria",
+    "area": "lappeenranta",
+    "address": "Kauppakatu 40, 53100 Lappeenranta",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://sarianna.fi/",
+    "bookingUrl": "https://sarianna.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "050 331 1330",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus (n. 30 min)",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Muotoonleikkaus (n. 60 min)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri",
+        "amount": 83,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sarianna.fi/hinnasto",
+    "sourceUrls": [
+      "https://sarianna.fi/",
+      "https://sarianna.fi/hinnasto",
+      "https://sarianna.fi/ota-yhteytta"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/parturikampaamosarianna",
+    "lat": 61.05524,
+    "lng": 28.190579,
+    "embed": true
+  },
+  {
+    "id": "sarianna-oksasenkatu-lappeenranta",
+    "name": "Parturi-kampaamo Sarianna, Oksasenkatu",
+    "area": "lappeenranta",
+    "address": "Oksasenkatu 8, 53100 Lappeenranta",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://sarianna.fi/",
+    "bookingUrl": "https://sarianna.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "05 453 0648",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus (n. 30 min)",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Muotoonleikkaus (n. 60 min)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri",
+        "amount": 83,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sarianna.fi/hinnasto",
+    "sourceUrls": [
+      "https://sarianna.fi/",
+      "https://sarianna.fi/hinnasto",
+      "https://sarianna.fi/ota-yhteytta"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/parturikampaamosarianna",
+    "lat": 61.057207,
+    "lng": 28.185944,
+    "embed": true
+  },
+  {
+    "id": "hs-salonki-lappeenranta",
+    "name": "HS-Salonki",
+    "area": "lappeenranta",
+    "address": "Valtakatu 45, 53100 Lappeenranta",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://hs-salonki.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/hssalonki",
+    "bookingPlatform": "other",
+    "phone": "05 451 3724",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 32.4,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Pitkien hiusten tasaus",
+        "amount": 39.5,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 50.6,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hs-salonki.fi/palvelut/hinnasto/",
+    "sourceUrls": [
+      "https://hs-salonki.fi/",
+      "https://hs-salonki.fi/palvelut/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/HSSalonki",
+    "lat": 61.059029,
+    "lng": 28.192354,
+    "embed": true
+  },
+  {
+    "id": "hiusstudio9-lappeenranta",
+    "name": "Hiusstudio9",
+    "area": "lappeenranta",
+    "address": "Koulukatu 9, 53100 Lappeenranta",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://hiusstudio9.fi/",
+    "bookingUrl": "https://booksalon.fi/hiusstudio9",
+    "bookingPlatform": "booksalon",
+    "phone": "05 453 1731",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Muotoonleikkaus, lyhyet hiukset",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Muotoonleikkaus, pitkät hiukset/mallinmuutos",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri, lyhyet hiukset",
+        "amount": 71,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Muotoonleikkaus",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneella ajo",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hiusstudio9.fi/hinnasto/",
+    "sourceUrls": [
+      "https://hiusstudio9.fi/",
+      "https://hiusstudio9.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hiusstudio9",
+    "lat": 61.058964,
+    "lng": 28.185436,
+    "embed": true
+  },
+  {
+    "id": "hiushuone-27-lappeenranta",
+    "name": "HiusHuone 27",
+    "area": "lappeenranta",
+    "address": "Kauppakatu 49, 53100 Lappeenranta",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiushuone27.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hiushuone27",
+    "bookingPlatform": "timma",
+    "phone": "050 515 1255",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiushuone27.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.056291,
+    "lng": 28.187493,
+    "embed": true
+  },
+  {
+    "id": "hiusmaa-lappeenranta",
+    "name": "Parturi-kampaamo Hiusmaa",
+    "area": "lappeenranta",
+    "address": "Valtakatu 50 lh 5, 53100 Lappeenranta",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiusmaa.fi/",
+    "bookingUrl": "https://www.hiusmaa.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "040 966 6059",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusmaa.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.059192,
+    "lng": 28.191431,
+    "embed": true
+  },
+  {
+    "id": "paaasia-mylly-lappeenranta",
+    "name": "PääAsia Mylly",
+    "area": "lappeenranta",
+    "address": "Kaakkoiskaari 22, 53500 Lappeenranta",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://paaasia.fi/mylly/",
+    "bookingUrl": "https://paaasia.asioi.fi/ajanvaraus?language=fi&pob_id=3",
+    "bookingPlatform": "other",
+    "phone": "045 295 0500",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus, fade / mallinmuutos",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Muotoonleikkaus",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Muotoonsiistiminen",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri 1 h 30 min",
+        "amount": 103,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://paaasia.fi/hinnasto/",
+    "sourceUrls": [
+      "https://paaasia.fi/",
+      "https://paaasia.fi/mylly/",
+      "https://paaasia.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/pkpaaasia",
+    "lat": 61.046256,
+    "lng": 28.20903,
+    "embed": true
+  },
+  {
+    "id": "priimahieronta-lappeenranta",
+    "name": "Priimahieronta",
+    "area": "lappeenranta",
+    "address": "Leipurinkatu 13, 53100 Lappeenranta",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://priimahieronta.fi/",
+    "bookingUrl": "https://priimahieronta.fi/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://priimahieronta.fi/",
+    "sourceUrls": [
+      "https://priimahieronta.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.054448,
+    "lng": 28.186064,
+    "embed": true
+  },
+  {
+    "id": "m-room-brahenkatu-lappeenranta",
+    "name": "M Room Barbershop Brahenkatu",
+    "area": "lappeenranta",
+    "address": "Brahenkatu 4, 53100 Lappeenranta",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/en/shops/lappeenranta/brahenkatu/",
+    "bookingUrl": "https://my.mroom.com/barbershop/59",
+    "bookingPlatform": "own",
+    "phone": "044 733 9821",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Buzz Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/en/shops/lappeenranta/brahenkatu/",
+    "sourceUrls": [
+      "https://mroom.com/fi/en/shops/lappeenranta/",
+      "https://mroom.com/fi/en/shops/lappeenranta/brahenkatu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.056816,
+    "lng": 28.192082,
+    "embed": true
+  }
+]

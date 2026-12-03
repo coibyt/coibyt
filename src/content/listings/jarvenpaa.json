@@ -1,0 +1,774 @@
+[
+  {
+    "id": "kauneushuone-valentina-jarvenpaa",
+    "name": "Kauneushuone Valentina",
+    "area": "jarvenpaa",
+    "address": "Sibeliuksenkatu 3, 04400 Järvenpää",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://khvalentina.fi/kauneushoitola-jarvenpaa/",
+    "bookingUrl": "https://khvalentina.fi/varaa-aika/",
+    "bookingPlatform": "own",
+    "phone": "050 306 7101",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennykset, uudet",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaukset",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet",
+        "amount": 86,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoidot",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaukset",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri + leikkaus",
+        "amount": 125,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://khvalentina.fi/kauneushoitola-jarvenpaa/",
+    "sourceUrls": [
+      "https://khvalentina.fi/kauneushoitola-jarvenpaa/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneushuonevalentina",
+    "lat": 60.473851,
+    "lng": 25.088503,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "eden-day-spa-jarvenpaa",
+    "name": "Eden Day Spa",
+    "area": "jarvenpaa",
+    "address": "Myllytie 2, 04410 Järvenpää",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.edendayspa.fi/",
+    "bookingUrl": "https://varaa.timma.fi/beautyteresahjarvenpaa",
+    "bookingPlatform": "timma",
+    "phone": "09 273 1040",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset pidennykset",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymiripset",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus (Shellac)",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Eden-peruskasvohoito",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Iltameikki",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.edendayspa.fi/ripset-ja-kynnet",
+    "sourceUrls": [
+      "https://www.edendayspa.fi/",
+      "https://www.edendayspa.fi/ripset-ja-kynnet",
+      "https://www.edendayspa.fi/hierontapalvelu",
+      "https://www.edendayspa.fi/kasvot-ja-meikkaus"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.475507,
+    "lng": 25.089489,
+    "embed": true
+  },
+  {
+    "id": "kauneushuone-rilla-jarvenpaa",
+    "name": "Kauneushuone Rilla",
+    "area": "jarvenpaa",
+    "address": "Järnefeltinkatu 11 LH 2, 04400 Järvenpää",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneushuonerilla.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358504131006",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneushuonerilla.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.471288,
+    "lng": 25.083886,
+    "embed": false
+  },
+  {
+    "id": "your-neighbourhood-jarvenpaa",
+    "name": "Your Neighbourhood",
+    "area": "jarvenpaa",
+    "address": "Vuoritie 7, 04400 Järvenpää",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta"
+    ],
+    "website": "https://www.yournbh.fi/",
+    "bookingUrl": "https://www.yournbh.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "040 7020766",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.yournbh.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/YourNeighbourhood",
+    "lat": 60.475615,
+    "lng": 25.08191,
+    "embed": true
+  },
+  {
+    "id": "linnails-jarvenpaa",
+    "name": "Linnails",
+    "area": "jarvenpaa",
+    "address": "Helsingintie 10, 04400 Järvenpää",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://www.linnails.fi/",
+    "bookingUrl": "https://www.linnails.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "045 783 251 36",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uusi",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelivahvistus, uusi",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.linnails.fi/palvelut-ja-hinnasto",
+    "sourceUrls": [
+      "https://www.linnails.fi/palvelut-ja-hinnasto",
+      "https://www.linnails.fi/yhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/linnails.fi",
+    "lat": 60.470812,
+    "lng": 25.087762,
+    "embed": true
+  },
+  {
+    "id": "your-beauty-artist-jarvenpaa",
+    "name": "Your Beauty Artist",
+    "area": "jarvenpaa",
+    "address": "Järnefeltinkatu 9, 04400 Järvenpää",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://yourbeautyartist.fi/",
+    "bookingUrl": "https://yourbeautyartist.fi/nettiajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "+358 445 055 533",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet",
+        "amount": 83,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripset, uudet",
+        "amount": 83,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset, uudet",
+        "amount": 103,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikki",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://yourbeautyartist.fi/hinnasto/",
+    "sourceUrls": [
+      "https://yourbeautyartist.fi/hinnasto/",
+      "https://yourbeautyartist.fi/ripsienpidennykset/",
+      "https://yourbeautyartist.fi/hius-ja-meikkipalvelut/",
+      "https://yourbeautyartist.fi/hiukset-ja-meikkaus-jarvenpaa/",
+      "https://yourbeautyartist.fi/geelikynnet-rakennekynnet-jarvenpaa/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/yourbeautyartist",
+    "lat": 60.471333,
+    "lng": 25.084725,
+    "embed": false
+  },
+  {
+    "id": "studio-groovy-jarvenpaa",
+    "name": "Studio Groovy",
+    "area": "jarvenpaa",
+    "address": "Postikatu 10, 04400 Järvenpää",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://groovy.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 45 612 7855",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 41,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://groovy.fi/hinnasto",
+    "sourceUrls": [
+      "https://groovy.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/studiogroovyFI",
+    "lat": 60.474327,
+    "lng": 25.086157,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "hairhouse-jarvenpaa",
+    "name": "Hairhouse Järvenpää",
+    "area": "jarvenpaa",
+    "address": "Mannilantie 31, 04400 Järvenpää",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.hairhousejarvenpaa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0503014507",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus, kampaamo",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus, parturi",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uudet",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet lyhyet",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Delux-kasvohoito 75 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairhousejarvenpaa.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.hairhousejarvenpaa.fi/",
+      "https://www.hairhousejarvenpaa.fi/hinnasto/",
+      "https://www.hairhousejarvenpaa.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/CafeHairhouse",
+    "lat": 60.471356,
+    "lng": 25.091739,
+    "embed": false
+  },
+  {
+    "id": "salon-klipsi-rantakatu-jarvenpaa",
+    "name": "Salon Klipsi Järvenpää (Rantakatu)",
+    "area": "jarvenpaa",
+    "address": "Rantakatu 3, 04400 Järvenpää",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://salonklipsi.fi/salon/jarvenpaa-emotion/",
+    "bookingUrl": "http://klipsijarvenpaa.phorest.me/book",
+    "bookingPlatform": "other",
+    "phone": "+3584577345290",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus, kampaamotyö",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten värjäys, yksivärinen",
+        "amount": 133,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus, parturityö",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonklipsi.fi/salon/jarvenpaa-emotion/",
+    "sourceUrls": [
+      "https://salonklipsi.fi/salon/jarvenpaa-emotion/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/salonklipsi",
+    "lat": 60.469693,
+    "lng": 25.085444,
+    "embed": true
+  },
+  {
+    "id": "jasmin-kauneushoitola-jarvenpaa",
+    "name": "Jasmin Kauneushoitola",
+    "area": "jarvenpaa",
+    "address": "Mannilantie 37, 04400 Järvenpää",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://jasminkauneushoitola.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/jasminkauneushoitola",
+    "bookingPlatform": "timma",
+    "phone": "040 848 0698",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Jasmin Basics -kasvohoito",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, yksi väri",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Luonnonkynnen geelivahvistus",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://jasminkauneushoitola.fi/hoidot",
+    "sourceUrls": [
+      "https://jasminkauneushoitola.fi/hoidot"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/189225791098886",
+    "lat": 60.47229,
+    "lng": 25.09023,
+    "embed": true
+  },
+  {
+    "id": "spoil-me-jarvenpaa",
+    "name": "Spoil me",
+    "area": "jarvenpaa",
+    "address": "Rantakatu 1b, 04400 Järvenpää",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.spoilme.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/spoilme",
+    "bookingPlatform": "timma",
+    "phone": "044-2977012",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys, klassinen",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys, volyymi",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus, yksivärinen",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. kokeen)",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.spoilme.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.spoilme.fi/",
+      "https://www.spoilme.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/spoilmebeautiful.fi",
+    "lat": 60.469512,
+    "lng": 25.086212,
+    "embed": true
+  },
+  {
+    "id": "hyvinvointikeskus-rauha-jarvenpaa",
+    "name": "Hyvinvointikeskus Rauha",
+    "area": "jarvenpaa",
+    "address": "Mannilantie 19, 04400 Järvenpää",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://rauhaan.fi/",
+    "bookingUrl": "https://rauhaan.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rauhaan.fi/",
+      "https://rauhaan.fi/hieronta/",
+      "https://rauhaan.fi/kynsipalvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/HierontaRauha",
+    "lat": 60.468392,
+    "lng": 25.094918,
+    "embed": true
+  },
+  {
+    "id": "hiusbuumi-jarvenpaa",
+    "name": "Hiusbuumi",
+    "area": "jarvenpaa",
+    "address": "Emalitehtaankatu 7D LH 5, 04410 Järvenpää",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.hiusbuumi.fi/",
+    "bookingUrl": "https://booksalon.fi/parturi-kampaamo-hiusbuumi",
+    "bookingPlatform": "booksalon",
+    "phone": "050 511 7147",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusbuumi.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/284513114892117",
+    "lat": 60.476137,
+    "lng": 25.089441,
+    "embed": true
+  },
+  {
+    "id": "hieronta-elegia-jarvenpaa",
+    "name": "Hieronta Elegia",
+    "area": "jarvenpaa",
+    "address": "Alankotie 2, 04400 Järvenpää",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hierontaelegia.fi/toimipaikat/jarvenpaa/",
+    "bookingUrl": "https://varaa.timma.fi/hierontaelegiajarvenpaa",
+    "bookingPlatform": "timma",
+    "phone": "045 608 0560",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hierontaelegia.fi/toimipaikat/jarvenpaa/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.474836,
+    "lng": 25.086292,
+    "embed": true
+  },
+  {
+    "id": "liljan-lash-studio-jarvenpaa",
+    "name": "Liljan Lash Studio",
+    "area": "jarvenpaa",
+    "address": "Kartanontie 19 LT 1, 04410 Järvenpää",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta"
+    ],
+    "website": "https://www.liljanlashsstudio.fi/",
+    "bookingUrl": "https://www.liljanlashsstudio.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "0451750630",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.liljanlashsstudio.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100068195775604",
+    "lat": 60.475761,
+    "lng": 25.096321,
+    "embed": true
+  },
+  {
+    "id": "prima-hius-jarvenpaa",
+    "name": "Prima-Hius",
+    "area": "jarvenpaa",
+    "address": "Sibeliuksenkatu 7, 04400 Järvenpää",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.prima-hius.fi/",
+    "bookingUrl": "https://varaa.timma.fi/primahius",
+    "bookingPlatform": "timma",
+    "phone": "09-2715 221",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamopalvelut, leikkaus",
+        "amount": 58,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys ja leikkaus, lyhyet",
+        "amount": 135,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturipalvelut, leikkaus",
+        "amount": 39,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.prima-hius.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.prima-hius.fi/",
+      "https://www.prima-hius.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.473706,
+    "lng": 25.088101,
+    "embed": true
+  },
+  {
+    "id": "one-hair-jarvenpaa",
+    "name": "One Hair",
+    "area": "jarvenpaa",
+    "address": "Järnefeltinkatu 7, 04400 Järvenpää",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.onehair.fi/",
+    "bookingUrl": "https://onehair.asioi.fi/ajanvaraus?language=fi&pob_id=2",
+    "bookingPlatform": "other",
+    "phone": "050 566 2111",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus (kampaaja)",
+        "amount": 58,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus (parturi)",
+        "amount": 39,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.onehair.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.onehair.fi/",
+      "https://www.onehair.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.470909,
+    "lng": 25.084865,
+    "embed": true
+  }
+]

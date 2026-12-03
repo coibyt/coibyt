@@ -1,0 +1,716 @@
+[
+  {
+    "id": "hiushuone-clever-porvoo",
+    "name": "Hiushuone Clever",
+    "area": "porvoo",
+    "address": "Raatihuoneenkatu 3, 06100 Porvoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiushuoneclever.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "040 5765526",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri + leikkaus",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 34,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hiushuoneclever.fi/hinnasto-palvelut/",
+    "sourceUrls": [
+      "https://www.hiushuoneclever.fi/",
+      "https://www.hiushuoneclever.fi/hinnasto-palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.391457,
+    "lng": 25.662417,
+    "embed": false,
+    "facebook": "https://www.facebook.com/HiushuoneClever"
+  },
+  {
+    "id": "hiusstudio-mansku-porvoo",
+    "name": "Hiusstudio Mansku",
+    "area": "porvoo",
+    "address": "Piispankatu 22, 06100 Porvoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiusstudiomansku.fi",
+    "bookingUrl": "https://www.hiusstudiomansku.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "019585658",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Muotoon leikkaus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri ja leikkaus",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hiusstudiomansku.fi/palvelut",
+    "sourceUrls": [
+      "https://www.hiusstudiomansku.fi",
+      "https://www.hiusstudiomansku.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hiusstudiomansku",
+    "lat": 60.391156,
+    "lng": 25.664837,
+    "embed": true
+  },
+  {
+    "id": "m-room-porvoo",
+    "name": "M Room Barbershop Porvoo",
+    "area": "porvoo",
+    "address": "Piispankatu 34, 06100 Porvoo",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/?p=756",
+    "bookingUrl": "https://my.mroom.com/barbershop/80",
+    "bookingPlatform": "own",
+    "phone": "050 442 1265",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "M Buzz Cut",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "amount": 24,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/?p=756",
+    "sourceUrls": [
+      "https://mroom.com/fi/?p=756"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.393738,
+    "lng": 25.662431,
+    "embed": true
+  },
+  {
+    "id": "trend-studio-porvoo",
+    "name": "Trend Studio",
+    "area": "porvoo",
+    "address": "Lundinkatu 20, 06100 Porvoo",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://trendstudio.fi/",
+    "bookingUrl": "https://trendstudio.fi/nettiajanvaraus/",
+    "bookingPlatform": "other",
+    "phone": "050 5599123",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennykset, uudet",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsihuolto 1 h",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Klassinen kasvohoito 75 min",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://trendstudio.fi/hinnasto/",
+    "sourceUrls": [
+      "https://trendstudio.fi/",
+      "https://trendstudio.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/TrendStudioPorvoo",
+    "lat": 60.394623,
+    "lng": 25.667767,
+    "embed": false
+  },
+  {
+    "id": "sl-beauty-porvoo",
+    "name": "SL Beauty",
+    "area": "porvoo",
+    "address": "Lundinkatu 20, Porvoo 06100",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneushoitolaslbeauty.fi/",
+    "bookingUrl": "https://varaa.timma.fi/slbeauty",
+    "bookingPlatform": "timma",
+    "phone": "041 311 1665",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneushoitolaslbeauty.fi/",
+      "https://www.kauneushoitolaslbeauty.fi/ajanvaraus-ja-hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/KauneushoitolaSL",
+    "lat": 60.394623,
+    "lng": 25.667767,
+    "embed": true
+  },
+  {
+    "id": "fiini-beauty-porvoo",
+    "name": "FIINI beauty",
+    "area": "porvoo",
+    "address": "Rauhankatu 25, 06100 Porvoo",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://fiinibeauty.fi/",
+    "bookingUrl": "https://fiinibeauty.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "045 7833 4229",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet + manikyyri",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet, lyhyet (beginner)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fiinibeauty.fi/beauty/hieronta-porvoo/",
+    "sourceUrls": [
+      "https://fiinibeauty.fi/",
+      "https://fiinibeauty.fi/beauty/kynnet-porvoo/",
+      "https://fiinibeauty.fi/beauty/hieronta-porvoo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61562882744211",
+    "lat": 60.39234,
+    "lng": 25.666361,
+    "embed": true
+  },
+  {
+    "id": "fiini-day-spa-porvoo",
+    "name": "FIINI day spa",
+    "area": "porvoo",
+    "address": "Mannerheiminkatu 4, 06100 Porvoo",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://fiinibeauty.fi/dayspa/",
+    "bookingUrl": "https://fiinibeauty.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "045 783 92449",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fiinibeauty.fi/dayspa/hieronta-porvoo/",
+      "https://fiinibeauty.fi/dayspa/kasvohoidot-porvoo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61562882744211",
+    "lat": 60.393787,
+    "lng": 25.658348,
+    "embed": true
+  },
+  {
+    "id": "happy-nails-porvoo",
+    "name": "Happy Nails Porvoo",
+    "area": "porvoo",
+    "address": "Pormestarinkatu 14, Liiketila 2, 06100 Porvoo",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://happynailsporvoo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 40 701 9666",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://happynailsporvoo.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.389076,
+    "lng": 25.6514,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "ihana-beauty-studio-porvoo",
+    "name": "IHANA Beauty Studio",
+    "area": "porvoo",
+    "address": "Jokikatu 53, 06100 Porvoo",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.ihanabeautystudio.fi/",
+    "bookingUrl": "https://varaa.timma.fi/ihanabeautystudio",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripset, uudet",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset, uudet",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uudet",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, lyhyt pituus",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ihanabeautystudio.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.ihanabeautystudio.fi/",
+      "https://www.ihanabeautystudio.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/ihanaporvoo",
+    "lat": 60.396485,
+    "lng": 25.656398,
+    "embed": true
+  },
+  {
+    "id": "cht-porvoo",
+    "name": "City Hairteam & City Helen",
+    "area": "porvoo",
+    "address": "Lundinkatu 16, 06100 Porvoo",
+    "services": [
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.chtporvoo.fi/",
+    "bookingUrl": "https://www.chtporvoo.fi/varaa-aika/",
+    "bookingPlatform": "timma",
+    "phone": "0400 919 190",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus, kampaamohinta",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys ja leikkaus, lyhyet",
+        "amount": 145,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus, parturihinta",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 195,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.chtporvoo.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.chtporvoo.fi/hinnasto/",
+      "https://www.chtporvoo.fi/kampaamo/meikkaukset/",
+      "https://www.chtporvoo.fi/varaa-aika/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.394255,
+    "lng": 25.666064,
+    "embed": true
+  },
+  {
+    "id": "maiste-porvoo",
+    "name": "Maiste",
+    "area": "porvoo",
+    "address": "Linnankoskenkatu 16B, 06100 Porvoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.maiste.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 40 809 9616",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.maiste.fi"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.391429,
+    "lng": 25.670723,
+    "embed": false
+  },
+  {
+    "id": "salon-grand-style-porvoo",
+    "name": "Salon Grand Style",
+    "area": "porvoo",
+    "address": "Raatihuoneenkatu 8 C, 06100 Porvoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.salongrandstyle.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 40 176 2020",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Perusvärjäys, sis. leikkauksen",
+        "amount": 109,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 34,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salongrandstyle.fi/palvelut-ja-hinnasto",
+    "sourceUrls": [
+      "https://www.salongrandstyle.fi",
+      "https://www.salongrandstyle.fi/palvelut-ja-hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/SalonGrandStyle",
+    "lat": 60.39214,
+    "lng": 25.663916,
+    "embed": false
+  },
+  {
+    "id": "salon-33-porvoo",
+    "name": "Salon 33",
+    "area": "porvoo",
+    "address": "Mannerheiminkatu 9-11, 06100 Porvoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.salon33.fi/",
+    "bookingUrl": "https://varaa.timma.fi/salon33",
+    "bookingPlatform": "timma",
+    "phone": "019-580733",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salon33.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.salon33.fi/",
+      "https://www.salon33.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/parturikampaamosalon33",
+    "lat": 60.394247,
+    "lng": 25.662394,
+    "embed": true
+  },
+  {
+    "id": "hype-zone-porvoo",
+    "name": "Hype Zone",
+    "area": "porvoo",
+    "address": "Sannaistenkatu 8, 06100 Porvoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hypecenter.fi/hieronta/",
+    "bookingUrl": "https://www.varaaheti.fi/hypecenter/fi/locations",
+    "bookingPlatform": "varaaheti",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 90 min",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hypecenter.fi/hieronta-hinnasto/",
+    "sourceUrls": [
+      "https://hypecenter.fi/hieronta/",
+      "https://hypecenter.fi/hieronta-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hyvinvointikeskushypecenter",
+    "lat": 60.39781,
+    "lng": 25.683116,
+    "embed": true
+  },
+  {
+    "id": "ecoskin-porvoo",
+    "name": "Ecoskin Dayspa Porvoo",
+    "area": "porvoo",
+    "address": "Mannerheiminkatu 1, 06100 Porvoo",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://ecoskin.fi/",
+    "bookingUrl": "https://ecoskin.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "0407633697",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Ihollesi räätälöity kasvohoito 60 min",
+        "amount": 91,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Mix-hieronta 60 min",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ecoskin.fi/hinnasto/",
+    "sourceUrls": [
+      "https://ecoskin.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.393428,
+    "lng": 25.659091,
+    "embed": true
+  },
+  {
+    "id": "hoitohuone-bellis-porvoo",
+    "name": "Hoitohuone Bellis",
+    "area": "porvoo",
+    "address": "Rauhankatu 27 B, 06100 Porvoo",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.hoitohuonebellis.fi/",
+    "bookingUrl": "https://booksalon.fi/hoitohuone-bellis",
+    "bookingPlatform": "booksalon",
+    "phone": "0408200487",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Unna Nordic kasvohoito 60 min",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Unna Nordic vartalohieronta 60 min",
+        "amount": 73,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikki)",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hoitohuonebellis.fi/palvelut-hinnasto/",
+    "sourceUrls": [
+      "https://www.hoitohuonebellis.fi/palvelut-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61555791654416",
+    "lat": 60.393517,
+    "lng": 25.665141,
+    "embed": true
+  },
+  {
+    "id": "kunto-werner-porvoo",
+    "name": "Kunto-Werner",
+    "area": "porvoo",
+    "address": "Mannerheiminkatu 20k 2krs., 06100 Porvoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.kuntowerner.fi/",
+    "bookingUrl": "https://www.kuntowerner.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "010 271 2370",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 88,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kuntowerner.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.kuntowerner.fi/hieronta",
+      "https://www.kuntowerner.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.395949,
+    "lng": 25.665716,
+    "embed": true
+  }
+]

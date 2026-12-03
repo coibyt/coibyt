@@ -1,0 +1,990 @@
+[
+  {
+    "id": "hius-keskusta-jyvaskyla",
+    "name": "HIUS Keskusta",
+    "area": "jyvaskyla",
+    "address": "Vapaudenkatu 38, 40100 Jyväskylä",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.hius.me/",
+    "bookingUrl": "https://www.hius.me/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "014 617 188",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (45-60 min)",
+        "amount": 56,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus (30 min)",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys, klassinen uudet",
+        "amount": 125,
+        "from": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys, volyymi uudet",
+        "amount": 125,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus, uudet",
+        "amount": 59,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Unna Nordic -kasvohoito 60 min",
+        "amount": 89,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 69,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 125,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hius.me/hinnasto/",
+    "sourceUrls": [
+      "https://www.hius.me/kauneushoitola-hius-jyvaskylan-keskusta/",
+      "https://www.hius.me/kauneus/meikkaus-ja-ehostuspalvelut/",
+      "https://www.hius.me/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hiusparturikampaamo",
+    "lat": 62.24032,
+    "lng": 25.74824,
+    "embed": true
+  },
+  {
+    "id": "salon-glow-jyvaskyla",
+    "name": "Salon Glow Jyväskylä",
+    "area": "jyvaskyla",
+    "address": "Voionmaankatu 30, 40700 Jyväskylä",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://glowjkl.fi/",
+    "bookingUrl": "https://phorest.com/book/salons/glow",
+    "bookingPlatform": "other",
+    "phone": "040 6857200",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 22,
+        "from": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsipidennykset",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsipidennykset",
+        "amount": 143,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus yhdellä värillä (sis. manikyyrin)",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Cleansing-kasvohoito",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikki 60 min",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 162,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://glowjkl.fi/hinnasto/",
+    "sourceUrls": [
+      "https://glowjkl.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/salonglowjkl",
+    "lat": 62.240587,
+    "lng": 25.721541,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-sinun-kauneus-jyvaskyla",
+    "name": "Kauneushoitola Sinun Kauneus",
+    "area": "jyvaskyla",
+    "address": "Gummeruksenkatu 6, 40100 Jyväskylä",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://sinunkauneus.com/",
+    "bookingUrl": "https://sinunkauneus.com/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "050 502 0140",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennykset, klassinen täysi",
+        "amount": 108,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennykset, volyymi/hybridi",
+        "amount": 127,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Shellac-geelilakkaus",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Klassinen ihonpuhdistus 45-60 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Niska-hartiaseudun hieronta 45 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60 min",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sinunkauneus.com/hinnasto/",
+    "sourceUrls": [
+      "https://sinunkauneus.com/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/131427173579846",
+    "lat": 62.240704,
+    "lng": 25.742356,
+    "embed": true
+  },
+  {
+    "id": "beauty-moon-jyvaskyla",
+    "name": "Beauty Moon",
+    "area": "jyvaskyla",
+    "address": "Jontikka 2, 40100 Jyväskylä",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://beautymoon.fi/",
+    "bookingUrl": "https://beautymoon.fi/varaa-aika/",
+    "bookingPlatform": "own",
+    "phone": "044 750 5776",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys, klassinen",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys, volyymi",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uudet",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Berry Glow -kasvohoito 25 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Tyrni Firming & Lifting 60 min",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautymoon.fi/palvelut/",
+    "sourceUrls": [
+      "https://beautymoon.fi/",
+      "https://beautymoon.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/beautymoonjyvaskyla",
+    "lat": 62.237393,
+    "lng": 25.759926,
+    "embed": true
+  },
+  {
+    "id": "koo-hair-beauty-jyvaskyla",
+    "name": "Koo Hair & Beauty",
+    "area": "jyvaskyla",
+    "address": "Gummeruksenkatu 9, 40100 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://koohairandbeauty.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/koohairbeauty/book/service-selection",
+    "bookingPlatform": "other",
+    "phone": "045 173 1998",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri",
+        "amount": 99,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://koohairandbeauty.fi/",
+    "sourceUrls": [
+      "https://koohairandbeauty.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61551045417227",
+    "lat": 62.240077,
+    "lng": 25.742877,
+    "embed": true
+  },
+  {
+    "id": "kampaamo-kauneus-lux-jyvaskyla",
+    "name": "Kampaamo & Kauneus LUX",
+    "area": "jyvaskyla",
+    "address": "Yliopistonkatu 44, 40100 Jyväskylä",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.luxjkl.com/",
+    "bookingUrl": "https://www.luxjkl.com/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "050 472 7184",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (sis. pesun)",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volumeripset",
+        "amount": 137,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Niska-hartia-selkähieronta",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Koko vartalon hieronta",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.luxjkl.com/hinnasto/",
+    "sourceUrls": [
+      "https://www.luxjkl.com/",
+      "https://www.luxjkl.com/hinnasto-kauneus/",
+      "https://www.luxjkl.com/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/luxjkl",
+    "lat": 62.2454,
+    "lng": 25.749108,
+    "embed": true
+  },
+  {
+    "id": "hiusstudio-blomstedt-jyvaskyla",
+    "name": "HiusStudio Blomstedt",
+    "area": "jyvaskyla",
+    "address": "Tourukatu 8, 40100 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://parturijyvaskyla.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hiusstudioblomstedt",
+    "bookingPlatform": "timma",
+    "phone": "040 159 2228",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenvärjäys, lyhyt",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://parturijyvaskyla.fi/hinnasto/",
+    "sourceUrls": [
+      "https://parturijyvaskyla.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/118189154924541",
+    "lat": 62.246741,
+    "lng": 25.757019,
+    "embed": true
+  },
+  {
+    "id": "kampaamo-liiteri-jyvaskyla",
+    "name": "Kampaamo Liiteri",
+    "area": "jyvaskyla",
+    "address": "Voionmaankatu 6, 40100 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://kampaamoliiteri.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/kampaamoliiteri",
+    "bookingPlatform": "timma",
+    "phone": "040 353 1176",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 61,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väripaketti, lyhyet hiukset (sis. leikkauksen)",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kampaamoliiteri.fi/",
+    "sourceUrls": [
+      "https://kampaamoliiteri.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.239836,
+    "lng": 25.73277,
+    "embed": true
+  },
+  {
+    "id": "teos-jyvaskyla",
+    "name": "Teos Jyväskylä",
+    "area": "jyvaskyla",
+    "address": "Väinönkatu 7, 40100 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://kampaamoteos.fi/jyvaskyla/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/teosjyvaskyla",
+    "bookingPlatform": "timma",
+    "phone": "+358 44 762 8040",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (sis. pesun)",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikit, tuntiveloitus",
+        "amount": 67,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kampaamoteos.fi/jyvaskyla/",
+    "sourceUrls": [
+      "https://kampaamoteos.fi/jyvaskyla/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.243133,
+    "lng": 25.750214,
+    "embed": true
+  },
+  {
+    "id": "prof-jyvaskyla",
+    "name": "Prof Jyväskylä",
+    "area": "jyvaskyla",
+    "address": "Yliopistonkatu 19, 40100 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "https://prof.fi/jyvaskyla/",
+    "bookingUrl": "https://prof.fi/varaa-aika-jyvaskyla/",
+    "bookingPlatform": "own",
+    "phone": "010 235 1070",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus 45 min",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://prof.fi/jyvaskyla/",
+    "sourceUrls": [
+      "https://prof.fi/jyvaskyla/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/ProfJyvaskyla",
+    "lat": 62.245328,
+    "lng": 25.747776,
+    "embed": true
+  },
+  {
+    "id": "studio-divona-jyvaskyla",
+    "name": "Studio Divona",
+    "area": "jyvaskyla",
+    "address": "Polttolinja 27, 40520 Jyväskylä",
+    "services": [
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.studiodivona.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "041 3174448",
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvojen hemmotteluhoito",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "BDR-kasvohoito",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiodivona.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.studiodivona.fi/juhlameikki-kampaus-jyvaskyla/",
+      "https://www.studiodivona.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61558455776898",
+    "lat": 62.226152,
+    "lng": 25.770488,
+    "embed": false
+  },
+  {
+    "id": "bloom-jyvaskyla",
+    "name": "Bloom Jyväskylä",
+    "area": "jyvaskyla",
+    "address": "Ilmarisenkatu 17, 40100 Jyväskylä",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.bloomjyvaskyla.fi/",
+    "bookingUrl": "https://www.bloomjyvaskyla.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "040 834 1990",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus M, 45 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus S, 30 min",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset ripsienpidennykset",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymiripsienpidennykset",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uusi geelilakkaus",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet S",
+        "amount": 92,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bloomjyvaskyla.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.bloomjyvaskyla.fi/",
+      "https://www.bloomjyvaskyla.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/bloomjyvaskyla",
+    "lat": 62.2468,
+    "lng": 25.755695,
+    "embed": true
+  },
+  {
+    "id": "studio-valkyria-jyvaskyla",
+    "name": "Studio Valkyria",
+    "area": "jyvaskyla",
+    "address": "Ahjokatu 12, 40320 Jyväskylä",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://studiovalkyria.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiovalkyria.fi/en"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/studiovalkyria",
+    "lat": 62.257328,
+    "lng": 25.779211,
+    "embed": false
+  },
+  {
+    "id": "jyvaskylan-hierontapower-jyvaskyla",
+    "name": "Jyväskylän HierontaPower",
+    "area": "jyvaskyla",
+    "address": "Puistokatu 18, 40100 Jyväskylä",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.jyvaskylanhierontapower.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 40 7683623",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jyvaskylanhierontapower.fi/en"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.248599,
+    "lng": 25.750234,
+    "embed": false
+  },
+  {
+    "id": "hierontakeskus-jaaskelainen-jyvaskyla",
+    "name": "Hierontakeskus Jääskeläinen",
+    "area": "jyvaskyla",
+    "address": "Väinönkatu 36 (katutaso), Jyväskylä",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hierontakeskusjaaskelainen.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60 min",
+        "amount": 68,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hierontakeskusjaaskelainen.com/hieronta_jyvaskyla.html",
+    "sourceUrls": [
+      "https://hierontakeskusjaaskelainen.com/hieronta_jyvaskyla.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.245291,
+    "lng": 25.74637,
+    "embed": false
+  },
+  {
+    "id": "studio-nordic-sense-jyvaskyla",
+    "name": "Studio Nordic Sense",
+    "area": "jyvaskyla",
+    "address": "Kauppalaispiha 3, 40100 Jyväskylä",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://studionordicsense.fi/",
+    "bookingUrl": "https://varaa.timma.fi/studionordicsense",
+    "bookingPlatform": "timma",
+    "phone": "044 260 8684",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 45 min",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60 min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studionordicsense.fi/hieronta-jyvaskyla/",
+    "sourceUrls": [
+      "https://studionordicsense.fi/hieronta-jyvaskyla/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.243787,
+    "lng": 25.747012,
+    "embed": true
+  },
+  {
+    "id": "kuokkalan-kuntoklinikka-jyvaskyla",
+    "name": "Kuokkalan Kuntoklinikka",
+    "area": "jyvaskyla",
+    "address": "Polttolinja 1, 2. krs, 40520 Jyväskylä",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://kuntoklinikka.fi/",
+    "bookingUrl": "https://kuntoklinikka.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "+358 45 8967 366",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kuntoklinikka.fi/hinnasto/",
+    "sourceUrls": [
+      "https://kuntoklinikka.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kuntoklinikka",
+    "lat": 62.228668,
+    "lng": 25.771314,
+    "embed": false
+  },
+  {
+    "id": "kauneushoitola-luonnonlumo-jyvaskyla",
+    "name": "Kauneushoitola Luonnonlumo",
+    "area": "jyvaskyla",
+    "address": "Kilpisenkatu 9, 40100 Jyväskylä",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://luonnonlumo.fi/",
+    "bookingUrl": "https://varaa.timma.fi/kauneushoitolaluonnonlumo",
+    "bookingPlatform": "timma",
+    "phone": "040 1816330",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uudet",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Rentouttava kasvohoito 1 h",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kosteuttava vadelma-kasvohoito 1 h",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Aromaattinen vartalohieronta n. 1 h",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta (selkä, hartiat, kädet) 1 h",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://luonnonlumo.fi/",
+    "sourceUrls": [
+      "https://luonnonlumo.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/luonnonlumojkl",
+    "lat": 62.242348,
+    "lng": 25.742907,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-elmi-jyvaskyla",
+    "name": "Parturi-kampaamo Elmi",
+    "area": "jyvaskyla",
+    "address": "Polttolinja 21, 40520 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://parturikampaamoelmi.fi/",
+    "bookingUrl": "https://varaa.timma.fi/parturikampaamoelmioy",
+    "bookingPlatform": "timma",
+    "phone": "+358 44 2704 241",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://parturikampaamoelmi.fi/hinnasto/",
+    "sourceUrls": [
+      "https://parturikampaamoelmi.fi/meikkaukset/",
+      "https://parturikampaamoelmi.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/parturikampaamoelmi",
+    "lat": 62.22627,
+    "lng": 25.769442,
+    "embed": true
+  },
+  {
+    "id": "m-room-barbershop-yliopistonkatu-jyvaskyla",
+    "name": "M Room Barbershop Yliopistonkatu",
+    "area": "jyvaskyla",
+    "address": "Yliopistonkatu 40, 40100 Jyväskylä",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/en/shops/jyvaskyla/yliopistonkatu/",
+    "bookingUrl": "https://my.mroom.com/barbershop/78",
+    "bookingPlatform": "own",
+    "phone": "044 705 9999",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Cut XL",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/en/shops/jyvaskyla/yliopistonkatu/",
+    "sourceUrls": [
+      "https://mroom.com/fi/en/shops/jyvaskyla/yliopistonkatu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.244855,
+    "lng": 25.748465,
+    "embed": true
+  }
+]

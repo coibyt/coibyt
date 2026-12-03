@@ -1,0 +1,1048 @@
+[
+  {
+    "id": "stooli-lahti",
+    "name": "Stooli",
+    "area": "lahti",
+    "address": "Kirkkokatu 6, 15140 Lahti",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://stooli.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/stooli",
+    "bookingPlatform": "other",
+    "phone": "050 434 7377",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 45 min",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 60 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus 30 min",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta",
+        "amount": 34,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Deluxe-kasvohoito 60 min",
+        "amount": 86,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet",
+        "amount": 105,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 69,
+        "from": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymi- tai hybridiripset",
+        "amount": 79,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki 60 min",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://stooli.fi/hinnasto/",
+    "sourceUrls": [
+      "https://stooli.fi/",
+      "https://stooli.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/STOOLISSA",
+    "lat": 60.984716,
+    "lng": 25.66355,
+    "embed": true
+  },
+  {
+    "id": "artmax-studio-lahti",
+    "name": "ArtMax Studio",
+    "area": "lahti",
+    "address": "Paasikivenkatu 1, 15110 Lahti",
+    "services": [
+      "geelikynnet",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://artmax.fi/",
+    "bookingUrl": "https://varaa.timma.fi/artmaxstudio",
+    "bookingPlatform": "timma",
+    "phone": "050 3288 586",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Muotoon leikkaus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Latvojen tasaus",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus (sis. pesun)",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus ja manikyyri",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet",
+        "amount": 95,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 76,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki ja koemeikki",
+        "amount": 155,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://artmax.fi/hinnasto/",
+    "sourceUrls": [
+      "https://artmax.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Artmaxlahti",
+    "lat": 60.984126,
+    "lng": 25.649193,
+    "embed": true
+  },
+  {
+    "id": "savage-hair-lahti",
+    "name": "Savage Hair",
+    "area": "lahti",
+    "address": "Rautatienkatu 10, 15100 Lahti",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.savagehair.fi/",
+    "bookingUrl": "https://www.savagehair.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "044 714 0133",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 45 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 60 min",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus 30 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.savagehair.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.savagehair.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/savagehairlahti",
+    "lat": 60.979363,
+    "lng": 25.657121,
+    "embed": false
+  },
+  {
+    "id": "hair-by-sipulish-lahti",
+    "name": "Hair By Sipulish",
+    "area": "lahti",
+    "address": "Vesijärvenkatu 24, 15150 Lahti",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://sipulish.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "040 551 2622",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Naisten hiusten värjäys",
+        "amount": 99,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://sipulish.fi/",
+    "sourceUrls": [
+      "https://sipulish.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100078506754656",
+    "lat": 60.983896,
+    "lng": 25.66136,
+    "embed": false
+  },
+  {
+    "id": "kauneushuone-valentina-lahti",
+    "name": "Kauneushuone Valentina Lahti",
+    "area": "lahti",
+    "address": "Rauhankatu 20, 15110 Lahti",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://khvalentina.fi/kauneushoitola-lahti/",
+    "bookingUrl": "https://khvalentina.fi/varaa-aika/",
+    "bookingPlatform": "own",
+    "phone": "050 3799290",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet ripsienpidennykset",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 49,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet",
+        "amount": 86,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Niska-hartiahieronta",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://khvalentina.fi/kauneushoitola-lahti/",
+    "sourceUrls": [
+      "https://khvalentina.fi/kauneushoitola-lahti/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneushuonevalentina",
+    "lat": 60.984973,
+    "lng": 25.653965,
+    "embed": true
+  },
+  {
+    "id": "lelux-lahti",
+    "name": "Le'Lux Lahti",
+    "area": "lahti",
+    "address": "Vuorikatu 5B, 15100 Lahti",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.leluxlahti.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "044 980 6888",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset ripsienpidennykset",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet hybridiripset",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uusi geelilakkaus",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.leluxlahti.com/hinnasto.html",
+    "sourceUrls": [
+      "https://www.leluxlahti.com/",
+      "https://www.leluxlahti.com/yhteystiedot.html",
+      "https://www.leluxlahti.com/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.981851,
+    "lng": 25.646744,
+    "embed": false
+  },
+  {
+    "id": "kide-estetic-room-lahti",
+    "name": "KIDE Estetic Room",
+    "area": "lahti",
+    "address": "Kymintie 5 B, 15140 Lahti",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kideesteticroom.fi/",
+    "bookingUrl": "https://www.kideesteticroom.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "045 185 0551",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridiripset",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Classic-kasvohoito",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Relax-kasvohoito",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kideesteticroom.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.kideesteticroom.fi/",
+      "https://www.kideesteticroom.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kideesteticroom",
+    "lat": 60.981801,
+    "lng": 25.669559,
+    "embed": false
+  },
+  {
+    "id": "kauneushoitola-beauty-bistro-lahti",
+    "name": "Kauneushoitola Beauty Bistro",
+    "area": "lahti",
+    "address": "Saksalankatu 6, 15100 Lahti",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://beautybistro.fi/",
+    "bookingUrl": "https://beautybistro.fi/#ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "044 3066 326",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Fresh-kasvohoito 45 min",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Luonnonkynnen geelaus",
+        "amount": 79,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://beautybistro.fi/",
+    "sourceUrls": [
+      "https://beautybistro.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.968272,
+    "lng": 25.65827,
+    "embed": false
+  },
+  {
+    "id": "kauneushoitola-bellamar-lahti",
+    "name": "Kauneushoitola Bellamar",
+    "area": "lahti",
+    "address": "Vesijärvenkatu 30, 15140 Lahti",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneushoitolabellamar.fi/",
+    "bookingUrl": "https://www.kauneushoitolabellamar.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "044 5095058",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Lämmin öljyhieronta",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Bambuhieronta",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushoitolabellamar.fi/palvelut",
+    "sourceUrls": [
+      "https://www.kauneushoitolabellamar.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.985434,
+    "lng": 25.662095,
+    "embed": true,
+    "facebook": "https://www.facebook.com/KauneushoitolaBellamar.fi"
+  },
+  {
+    "id": "skole-kauneushoitola-lahti",
+    "name": "Skole Kauneushoitola",
+    "area": "lahti",
+    "address": "Aleksanterinkatu 29, 15140 Lahti",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.skole.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/skole",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Lupa hengähtää -kasvohoito",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "CND Shellac -geelilakkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "CND-geelivahvistus",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsipidennykset, uudet",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset, uudet",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Niska-hartiahieronta",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.skole.fi/hinnasto/ammattilaiset",
+    "sourceUrls": [
+      "https://www.skole.fi/",
+      "https://www.skole.fi/palvelut",
+      "https://www.skole.fi/hinnasto/ammattilaiset"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/skolekauneus",
+    "lat": 60.982095,
+    "lng": 25.665806,
+    "embed": true
+  },
+  {
+    "id": "the-place-lahti",
+    "name": "The Place",
+    "area": "lahti",
+    "address": "Aleksanterinkatu 31, 15140 Lahti",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.theplace.fi/",
+    "bookingUrl": "https://varaa.timma.fi/theplace",
+    "bookingPlatform": "timma",
+    "phone": "037 827 589",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus 45 min",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus 60 min (mallin muutos)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Leikkaus 30 min",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 88,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsipidennykset",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridiripset",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito 60 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 56,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theplace.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.theplace.fi/",
+      "https://www.theplace.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Theplace.fi",
+    "lat": 60.981933,
+    "lng": 25.666299,
+    "embed": true
+  },
+  {
+    "id": "studio-fika-lahti",
+    "name": "Studio FIKA",
+    "area": "lahti",
+    "address": "Vesijärvenkatu 32, 15140 Lahti",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.studiofika.fi/",
+    "bookingUrl": "https://www.studiofika.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "041 3118130",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 48.5,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tasausleikkaus",
+        "amount": 36,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 21,
+        "from": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsienpidennys",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridi ripsienpidennys",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymi ripsienpidennys",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.studiofika.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.studiofika.fi/",
+      "https://www.studiofika.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/102839872150205",
+    "lat": 60.985779,
+    "lng": 25.661839,
+    "embed": true
+  },
+  {
+    "id": "fluffy-lashes-club-lahti",
+    "name": "Fluffy Lashes Club",
+    "area": "lahti",
+    "address": "Harjukatu 32, 15110 Lahti",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://fluffylashesclub.com/",
+    "bookingUrl": "https://fluffylashesclub.com/pages/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsienpidennys",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "2D-volyymi ripsienpidennys",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymi ripsienpidennys",
+        "amount": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fluffylashesclub.com/pages/palvelut",
+    "sourceUrls": [
+      "https://fluffylashesclub.com/",
+      "https://fluffylashesclub.com/pages/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/fluffy.lashes.club",
+    "lat": 60.980656,
+    "lng": 25.654533,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-liike-lahti",
+    "name": "Parturi-kampaamo Liike",
+    "area": "lahti",
+    "address": "Rautatienkatu 26, 15110 Lahti",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://kampaamoliike.fi/",
+    "bookingUrl": "https://kampaamoliike.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "03 881 0081",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamotyö",
+        "amount": 43,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturityö",
+        "amount": 33,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Koneella ajo",
+        "amount": 23,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kampaamoliike.fi/hinnasto/",
+    "sourceUrls": [
+      "https://kampaamoliike.fi/",
+      "https://kampaamoliike.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kampaamoLIIKE",
+    "lat": 60.983749,
+    "lng": 25.658781,
+    "embed": true
+  },
+  {
+    "id": "duvet-kauneus-lahti",
+    "name": "Duvet Kauneus",
+    "area": "lahti",
+    "address": "Aleksanterinkatu 37, 15140 Lahti",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.duvetkauneus.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito 1 h",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus ja hieronta",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsipidennys",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.duvetkauneus.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.duvetkauneus.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/564711583560795",
+    "lat": 60.980983,
+    "lng": 25.668435,
+    "embed": false
+  },
+  {
+    "id": "the-parturi-lahti",
+    "name": "The Parturi Lahti",
+    "area": "lahti",
+    "address": "Hämeenkatu 7, 15110 Lahti",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.theparturi.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0400 990 749",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 29.9,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Leikkaus ja parta",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Konetyöt",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theparturi.com/",
+    "sourceUrls": [
+      "https://www.theparturi.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.982073,
+    "lng": 25.653902,
+    "embed": false
+  },
+  {
+    "id": "fysio-up-lahti",
+    "name": "Fysio Up",
+    "area": "lahti",
+    "address": "Rautatienkatu 11, 15110 Lahti",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.fysioup.fi/",
+    "bookingUrl": "https://www.fysioup.fi/#varaa",
+    "bookingPlatform": "own",
+    "phone": "050 326 3230",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fysioup.fi/",
+    "sourceUrls": [
+      "https://www.fysioup.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/fysioup",
+    "lat": 60.981253,
+    "lng": 25.658378,
+    "embed": true
+  },
+  {
+    "id": "hyvinvointikeskus-trapeza-lahti",
+    "name": "Hyvinvointikeskus Trapeza",
+    "area": "lahti",
+    "address": "Saimaankatu 5 A, 15140 Lahti",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://trapeza.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0400 762102",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://trapeza.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.981125,
+    "lng": 25.666948,
+    "embed": false
+  },
+  {
+    "id": "lahden-hierojakoulu-lahti",
+    "name": "Lahden Hierojakoulu",
+    "area": "lahti",
+    "address": "Karjalankatu 45, 15150 Lahti",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hierojakoulu.net/toimipiste-lahti/",
+    "bookingUrl": "https://hierojakoulu.net/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "0400 930 529",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 25 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 80 min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hierojakoulu.net/toimipiste-lahti/",
+    "sourceUrls": [
+      "https://hierojakoulu.net/toimipiste-lahti/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.978668,
+    "lng": 25.683264,
+    "embed": true
+  }
+]

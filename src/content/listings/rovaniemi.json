@@ -1,0 +1,727 @@
+[
+  {
+    "id": "sannas-style-rovaniemi",
+    "name": "Sanna's Style",
+    "area": "rovaniemi",
+    "address": "Rovakatu 8, 96100 Rovaniemi",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.sannastyle.fi/",
+    "bookingUrl": "https://www.sannastyle.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "040 704 0700",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "dermalogica Pro Skin 30",
+        "amount": 87,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "dermalogica Pro Skin 60",
+        "amount": 149,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 124,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokovartalohieronta",
+        "amount": 92,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sannastyle.fi/hinnastomme/",
+    "sourceUrls": [
+      "https://www.sannastyle.fi/i/myymala/13/",
+      "https://www.sannastyle.fi/hinnastomme/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/SannaStyle",
+    "lat": 66.498478,
+    "lng": 25.726301,
+    "embed": false
+  },
+  {
+    "id": "nordic-blush-rovaniemi",
+    "name": "Nordic Blush Beauty Lounge",
+    "area": "rovaniemi",
+    "address": "Rovakatu 16 L1, 96100 Rovaniemi",
+    "services": [
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.nordicblush.com",
+    "bookingUrl": "https://www.phorest.com/salon/nordicblush",
+    "bookingPlatform": "other",
+    "phone": "044 343 7797",
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikki)",
+        "amount": 169,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nordicblush.com/hinnasto",
+    "sourceUrls": [
+      "https://www.nordicblush.com",
+      "https://www.nordicblush.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/nordicblush",
+    "lat": 66.499839,
+    "lng": 25.727242,
+    "embed": true
+  },
+  {
+    "id": "kajo-beauty-rovaniemi",
+    "name": "KAJO beauty",
+    "area": "rovaniemi",
+    "address": "Kansankatu 12, 96100 Rovaniemi",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kajobeauty.fi",
+    "bookingUrl": "https://www.kajobeauty.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "045 7839 8150",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kajobeauty.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.499444,
+    "lng": 25.724505,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-suloinen-rovaniemi",
+    "name": "Kauneushoitola Suloinen",
+    "area": "rovaniemi",
+    "address": "Rovakatu 7, 96100 Rovaniemi",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://www.kauneushoitolasuloinen.fi",
+    "bookingUrl": "https://www.kauneushoitolasuloinen.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "050 381 0005",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneushoitolasuloinen.fi"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.498512,
+    "lng": 25.725483,
+    "embed": true
+  },
+  {
+    "id": "studio-nice-rovaniemi",
+    "name": "Studio NICE",
+    "area": "rovaniemi",
+    "address": "Rovakatu 5, 96100 Rovaniemi",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.studionice.net/",
+    "bookingUrl": null,
+    "bookingPlatform": "booksalon",
+    "phone": "045 614 5731",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studionice.net/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.498186,
+    "lng": 25.725172,
+    "embed": false
+  },
+  {
+    "id": "kuurankaunis-rovaniemi",
+    "name": "Kuurankaunis",
+    "area": "rovaniemi",
+    "address": "Rovakatu 7, 96100 Rovaniemi",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.kuurankaunis.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": "booksalon",
+    "phone": "050 431 9318",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kuurankaunis.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61553892940011",
+    "lat": 66.498512,
+    "lng": 25.725483,
+    "embed": false
+  },
+  {
+    "id": "studio-niina-rovaniemi",
+    "name": "Studio Niina",
+    "area": "rovaniemi",
+    "address": "Aallonkatu 2, 96200 Rovaniemi",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://www.studioniina.fi/",
+    "bookingUrl": "https://www.studioniina.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studioniina.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.501273,
+    "lng": 25.735581,
+    "embed": true
+  },
+  {
+    "id": "bella-vida-rovaniemi",
+    "name": "Bella Vida",
+    "area": "rovaniemi",
+    "address": "Maakuntakatu 16, 96200 Rovaniemi",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://bellavida.fi/",
+    "bookingUrl": "https://bellavida.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "050 526 7051",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripset",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet (tipeillä)",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultrakosteuttava kasvohoito",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mekaaninen ihonpuhdistus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 45 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60 min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bellavida.fi/hinnasto/",
+    "sourceUrls": [
+      "https://bellavida.fi/",
+      "https://bellavida.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.500443,
+    "lng": 25.729181,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "sonjan-salonki-rovaniemi",
+    "name": "Sonjan Salonki",
+    "area": "rovaniemi",
+    "address": "Pulkamontie 8, 96900 Saarenkylä, Rovaniemi",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://sonjansalonki.fi/",
+    "bookingUrl": "https://varaa.timma.fi/sonjansalonki",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sonjansalonki.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61564657021037",
+    "lat": 66.519297,
+    "lng": 25.75563,
+    "embed": true
+  },
+  {
+    "id": "lapin-kauneus-rovaniemi",
+    "name": "Lapin Kauneus",
+    "area": "rovaniemi",
+    "address": "Koskikatu 28, 96200 Rovaniemi",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://lapinkauneus.fi/",
+    "bookingUrl": "https://booksalon.fi/lappi-aesthetics-oy-biz",
+    "bookingPlatform": "booksalon",
+    "phone": "044 974 6300",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Perinteinen kasvohoito 60 min",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Erikoiskasvohoito hieronnalla 90 min",
+        "amount": 122,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen, kokopidennys",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset/hybridi, kokopidennys",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hartia-, pää- ja kasvohieronta 50 min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lapinkauneus.fi/hinnasto/",
+    "sourceUrls": [
+      "https://lapinkauneus.fi/",
+      "https://lapinkauneus.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/lapinkauneus",
+    "lat": 66.504216,
+    "lng": 25.723653,
+    "embed": true
+  },
+  {
+    "id": "kauneussalonki-lea-rovaniemi",
+    "name": "Kauneussalonki Lea",
+    "area": "rovaniemi",
+    "address": "Pekankatu 3 A, 1. krs, 96200 Rovaniemi",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneussalonkilea.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "040 765 2107",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Puolihieronta",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokovartalohieronta",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Shellac-kestolakkaus",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneussalonkilea.fi/kauneussalonki-lea/hinnasto/",
+    "sourceUrls": [
+      "https://www.kauneussalonkilea.fi/",
+      "https://www.kauneussalonkilea.fi/kauneussalonki-lea/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/KauneussalonkiLea",
+    "lat": 66.500884,
+    "lng": 25.732359,
+    "embed": false
+  },
+  {
+    "id": "sagatar-rovaniemi",
+    "name": "Sagatar Beauty & Wellness",
+    "area": "rovaniemi",
+    "address": "Rovakatu 28, 96200 Rovaniemi",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.sagatar.fi/",
+    "bookingUrl": "https://www.sagatar.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "040 161 8806",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "ESSE Express 30 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "ESSE Experience 1 h",
+        "amount": 94,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 1 h",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 1 h 30 min",
+        "amount": 94,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sagatar.fi/hoitomenu/",
+    "sourceUrls": [
+      "https://www.sagatar.fi/",
+      "https://www.sagatar.fi/hoitomenu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/sagatarhoitola",
+    "lat": 66.50209,
+    "lng": 25.728057,
+    "embed": true
+  },
+  {
+    "id": "hierontaykkoset-rovaniemi",
+    "name": "Hierontaykköset",
+    "area": "rovaniemi",
+    "address": "Rovakatu 17, 96100 Rovaniemi",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hierontaykkoset.fi/",
+    "bookingUrl": "https://www.sunsun.fi/ajanvaraus/hierontaykkoset/",
+    "bookingPlatform": "other",
+    "phone": "010 279 1777",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Osahieronta 30 min",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Puolihieronta 60 min",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokohieronta 90 min",
+        "amount": 76,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hierontaykkoset.fi/hinnasto/",
+    "sourceUrls": [
+      "https://hierontaykkoset.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hierontaykkoset",
+    "lat": 66.5002,
+    "lng": 25.726404,
+    "embed": true
+  },
+  {
+    "id": "kampaamo-vaula-rovaniemi",
+    "name": "Parturi-Kampaamo Vaula",
+    "area": "rovaniemi",
+    "address": "Pekankatu 13, 96200 Rovaniemi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://kampaamovaula.fi/",
+    "bookingUrl": "https://varaa.timma.fi/kauneushiussalivaula",
+    "bookingPlatform": "timma",
+    "phone": "016 311 250",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Muotoiluleikkaus 60 min (sis. pesu ja kuivaus)",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri alle 2 cm",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus (alle 30 min)",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kampaamovaula.fi/kampaamo-hinnasto/",
+    "sourceUrls": [
+      "https://kampaamovaula.fi/",
+      "https://kampaamovaula.fi/kampaamo-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100063832801492",
+    "lat": 66.50177,
+    "lng": 25.72827,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-aurora-rovaniemi",
+    "name": "Parturi-kampaamo Aurora",
+    "area": "rovaniemi",
+    "address": "Maakuntakatu 21 L 18, 96200 Rovaniemi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.parturikampaamoaurora.fi/",
+    "bookingUrl": "https://www.parturikampaamoaurora.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "046 644 4792",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.parturikampaamoaurora.fi/",
+      "https://www.parturikampaamoaurora.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.500874,
+    "lng": 25.729029,
+    "embed": true
+  },
+  {
+    "id": "beauty4you-rovaniemi",
+    "name": "Parturi-Kampaamo Beauty4You",
+    "area": "rovaniemi",
+    "address": "Aallonkatu 2, 96200 Rovaniemi",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://kampaamo-rovaniemi.fi/",
+    "bookingUrl": "https://varaa.timma.fi/beauty4you",
+    "bookingPlatform": "timma",
+    "phone": "050 431 3338",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://kampaamo-rovaniemi.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/157073170995836",
+    "lat": 66.501273,
+    "lng": 25.735581,
+    "embed": true
+  },
+  {
+    "id": "the-kampaamo-rovaniemi",
+    "name": "The Kampaamo Rovaniemi",
+    "area": "rovaniemi",
+    "address": "Rovakatu 9, 96100 Rovaniemi",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.thekampaamo.fi/rovaniemi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "050 592 9250",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thekampaamo.fi/rovaniemi",
+      "https://www.thekampaamo.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/thekampaamo",
+    "lat": 66.498815,
+    "lng": 25.725666,
+    "embed": false
+  },
+  {
+    "id": "us-haircompany-rovaniemi",
+    "name": "US Haircompany",
+    "area": "rovaniemi",
+    "address": "Korkalonkatu 31, Rovaniemi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.ushaircompany.com/",
+    "bookingUrl": "https://www.ushaircompany.com/varaa-aikasi/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus (kampaamo)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Muotoonleikkaus",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus (parturi)",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ushaircompany.com/hinnasto/",
+    "sourceUrls": [
+      "https://www.ushaircompany.com/",
+      "https://www.ushaircompany.com/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100063636873827",
+    "lat": 66.50254,
+    "lng": 25.732608,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "m-room-rovaniemi",
+    "name": "M Room Rovaniemi",
+    "area": "rovaniemi",
+    "address": "Rovakatu 19, 96200 Rovaniemi",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/parturit/rovaniemi/",
+    "bookingUrl": "https://my.mroom.com",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut (hiustenleikkaus)",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Buzz Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/palvelut/",
+    "sourceUrls": [
+      "https://mroom.com/fi/parturit/rovaniemi/",
+      "https://mroom.com/fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.50067,
+    "lng": 25.726654,
+    "embed": true,
+    "facebook": "https://www.facebook.com/MRoomFinland"
+  }
+]

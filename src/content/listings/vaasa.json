@@ -1,0 +1,957 @@
+[
+  {
+    "id": "salonki14-vaasa",
+    "name": "Salonki14",
+    "area": "vaasa",
+    "address": "Rantakatu 14, 65100 Vaasa",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.salonki14.fi/",
+    "bookingUrl": "http://booking.salonki14.fi",
+    "bookingPlatform": "own",
+    "phone": "010 322 4240",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 30-60 min",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väripaketti Small",
+        "amount": 122,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus 15 min",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki 1 h",
+        "amount": 111.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonki14.fi/",
+    "sourceUrls": [
+      "https://www.salonki14.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Salonki14",
+    "lat": 63.091949,
+    "lng": 21.606677,
+    "embed": true
+  },
+  {
+    "id": "day-to-day-vaasa",
+    "name": "Day to Day Vaasa",
+    "area": "vaasa",
+    "address": "Kirkkopuistikko 22, Vaasa",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://daytoday.fi/",
+    "bookingUrl": "https://phorest.com/book/salons/daytodayredkenloft",
+    "bookingPlatform": "other",
+    "phone": "06 3200 289",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus (sis. pesun ja kuivauksen)",
+        "amount": 34,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väripaketti",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki + koemeikki",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://daytoday.fi/",
+    "sourceUrls": [
+      "https://daytoday.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.095795,
+    "lng": 21.60886,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "studios-vaasa",
+    "name": "Studios",
+    "area": "vaasa",
+    "address": "Urheilukatu 1, Palosaari, 65200 Vaasa",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://studios.fi/",
+    "bookingUrl": "https://slotti.fi/booking/studios/",
+    "bookingPlatform": "other",
+    "phone": "050 449 4786",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus & väri, lyhyet hiukset",
+        "amount": 129,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Kauneusmeikki",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Pikameikki 45 min",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studios.fi/",
+    "sourceUrls": [
+      "https://studios.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/studiosvaasa",
+    "lat": 63.114104,
+    "lng": 21.600399,
+    "embed": true
+  },
+  {
+    "id": "stage51-vaasa",
+    "name": "STAGE51",
+    "area": "vaasa",
+    "address": "Pitkäkatu 51, 65100 Vaasa",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.stage51.fi/",
+    "bookingUrl": "https://www.stage51.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "050 308 6457",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.stage51.fi/",
+      "https://www.stage51.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.094853,
+    "lng": 21.620401,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-manner-vaasa",
+    "name": "Parturi-kampaamo Manner",
+    "area": "vaasa",
+    "address": "Hovioikeudenpuistikko 20, 65100 Vaasa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://parturi-manner.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "06 317 7705",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus ja parran muotoilu",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus, lyhyet hiukset",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://parturi-manner.fi/hinnasto/",
+    "sourceUrls": [
+      "https://parturi-manner.fi/",
+      "https://parturi-manner.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/mannervaasa",
+    "lat": 63.097049,
+    "lng": 21.620293,
+    "embed": false
+  },
+  {
+    "id": "style-vaasa",
+    "name": "Parturi-kampaamo Style",
+    "area": "vaasa",
+    "address": "Pitkäkatu 50, 65100 Vaasa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://stylevaasa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "06 312 2268",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Muotoonleikkaus",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys, lyhyet hiukset",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Konetyö",
+        "amount": 16,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus ja parranmuotoilu",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://stylevaasa.fi/palvelut/",
+    "sourceUrls": [
+      "https://stylevaasa.fi/",
+      "https://stylevaasa.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/100052005914692",
+    "lat": 63.099603,
+    "lng": 21.615933,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "clippoteque-vaasa",
+    "name": "Clippoteque",
+    "area": "vaasa",
+    "address": "Raastuvankatu 20, 65100 Vaasa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.clippoteque.fi/",
+    "bookingUrl": "https://slotti.fi/booking/clippoteque/#/",
+    "bookingPlatform": "other",
+    "phone": "0505588515",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kestoväri tai raidat, leikkaus ja viimeistely",
+        "amount": 115.5,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 23,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.clippoteque.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.clippoteque.fi/",
+      "https://www.clippoteque.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/clippoteque",
+    "lat": 63.096753,
+    "lng": 21.611096,
+    "embed": true
+  },
+  {
+    "id": "basement-barbers-vaasa",
+    "name": "Basement Barbers",
+    "area": "vaasa",
+    "address": "Raastuvankatu 15, 65100 Vaasa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.basementbarbers.fi/",
+    "bookingUrl": "https://slotti.fi/booking/basementbarbers/",
+    "bookingPlatform": "other",
+    "phone": "0400 550 955",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 44.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 33.8,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus ja parran muotoilu",
+        "amount": 62.2,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus kampaamon puolella",
+        "amount": 44.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.basementbarbers.fi/",
+    "sourceUrls": [
+      "https://www.basementbarbers.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/basementbarberswasa",
+    "lat": 63.096282,
+    "lng": 21.612343,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-fanny-vaasa",
+    "name": "Parturi-kampaamo Fanny",
+    "area": "vaasa",
+    "address": "Kauppakeskus Rewell 100, Sokos Keskusta, 65100 Vaasa",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.kampaamofanny.fi/",
+    "bookingUrl": "https://www.kampaamofanny.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "0449741037",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kampaamofanny.fi/",
+      "https://www.kampaamofanny.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kampaamofanny",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "kauneussalonki-momonoki-vaasa",
+    "name": "Kauneussalonki Momonoki",
+    "area": "vaasa",
+    "address": "Pitkäkatu 59 – 61, 65100 Vaasa",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://momonoki.fi/",
+    "bookingUrl": "https://momonoki.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "050 575 4473",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset, uudet",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridiripset, uudet",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset, uudet",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet yksivärinen",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynsien huolto, yksivärinen",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hemmotteleva kasvohoito",
+        "amount": 73,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Puhdistava kasvohoito",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Pikakasvohoito",
+        "amount": 53,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://momonoki.fi/",
+    "sourceUrls": [
+      "https://momonoki.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/KauneussalonkiMomonoki",
+    "lat": 63.093271,
+    "lng": 21.621801,
+    "embed": true
+  },
+  {
+    "id": "beauty-salon-hanna-kalliola-vaasa",
+    "name": "Beauty Salon Hanna Kalliola",
+    "area": "vaasa",
+    "address": "Hovioikeudenpuistikko 16, 4. krs, 65100 Vaasa",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.hannakalliola.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennykset 2 h",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito 90 min",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Ilta- tai juhlameikki",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 98,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hannakalliola.fi/hoidot/",
+    "sourceUrls": [
+      "https://www.hannakalliola.fi/",
+      "https://www.hannakalliola.fi/hoidot/",
+      "https://www.hannakalliola.fi/ota-yhteytta/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Beautysalonhannakalliola",
+    "lat": 63.096146,
+    "lng": 21.617752,
+    "embed": false
+  },
+  {
+    "id": "beauty-bay-vaasa",
+    "name": "Beauty Bay",
+    "area": "vaasa",
+    "address": "Kirkkopuistikko 18, 65100 Vaasa",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta"
+    ],
+    "website": "https://www.beautybayvaasa.fi/",
+    "bookingUrl": "https://slotti.fi/booking/beautybay/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennykset, uudet",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennysten huolto",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelaus",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautybayvaasa.fi/fi/hinnasto2/",
+    "sourceUrls": [
+      "https://www.beautybayvaasa.fi/",
+      "https://www.beautybayvaasa.fi/fi/hinnasto2/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/BeautyBayVaasa",
+    "lat": 63.09651,
+    "lng": 21.607964,
+    "embed": true
+  },
+  {
+    "id": "comfort-salon-vaasa",
+    "name": "Comfort Salon",
+    "area": "vaasa",
+    "address": "Pitkäkatu 15, 65100 Vaasa",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://comfortsalon.fi/",
+    "bookingUrl": "https://comfortsalon.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "06 312 0700",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 90 min",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://comfortsalon.fi/klassinen-hieronta/",
+    "sourceUrls": [
+      "https://comfortsalon.fi/",
+      "https://comfortsalon.fi/klassinen-hieronta/",
+      "https://comfortsalon.fi/kasvohoidot/",
+      "https://comfortsalon.fi/kasihoidot-ja-jalkahoidot/",
+      "https://comfortsalon.fi/ripsienpidennys/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.091917,
+    "lng": 21.622664,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-kreetta-vaasa",
+    "name": "Kauneushoitola Kreetta",
+    "area": "vaasa",
+    "address": "Ratakatu 13, 65100 Vaasa",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://kreetta.fi/",
+    "bookingUrl": "https://varaa.timma.fi/customergroupsite/kauneushoitolakreettavaasa",
+    "bookingPlatform": "timma",
+    "phone": "050 5499 510",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Hemmotteleva kasvohoito",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Lifting-kasvohoito",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus, mekaaninen",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikkaus",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Iltameikkaus",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki: koe + morsiusmeikki",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kreetta.fi/?page_id=19",
+    "sourceUrls": [
+      "https://kreetta.fi/",
+      "https://kreetta.fi/?page_id=19"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/242460462561973",
+    "lat": 63.097565,
+    "lng": 21.621626,
+    "embed": true
+  },
+  {
+    "id": "via-beauty-vaasa",
+    "name": "Via beauty",
+    "area": "vaasa",
+    "address": "Bouchtinkuja, Kauppapuistikko 10, 65100 Vaasa",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.viabeauty.fi/",
+    "bookingUrl": "https://slotti.fi/booking/viabeauty/",
+    "bookingPlatform": "other",
+    "phone": "044 0673 753",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Klassinen kasvohoito",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.viabeauty.fi/",
+    "sourceUrls": [
+      "https://www.viabeauty.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/viabeautyfi",
+    "lat": 63.097183,
+    "lng": 21.614086,
+    "embed": true
+  },
+  {
+    "id": "cava-hair-make-up-vaasa",
+    "name": "CAVA Hair & Make-Up",
+    "area": "vaasa",
+    "address": "Vaasanpuistikko 14, 65100 Vaasa",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.cava.fi/",
+    "bookingUrl": "https://slotti.fi/booking/cavahairmake-up/",
+    "bookingPlatform": "other",
+    "phone": "06 3120 091",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus 60 min",
+        "amount": 59,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väripaketti XS",
+        "amount": 118,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus 45 min",
+        "amount": 44.25,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus 15 min",
+        "amount": 16,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 73.75,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 132.75,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Klassinen kasvohoito",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Puhdistava kasvohoito",
+        "amount": 83,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus-manikyyri",
+        "amount": 47.6,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cava.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.cava.fi/hinnasto/",
+      "https://www.cava.fi/kampaus-ja-meikkauspalvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/cavahairmakeup",
+    "lat": 63.094541,
+    "lng": 21.615058,
+    "embed": true
+  },
+  {
+    "id": "salon-lagune-vaasa",
+    "name": "Parturi-Kampaamo Salon Lagune",
+    "area": "vaasa",
+    "address": "Palosaarentie 14, 65200 Vaasa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.salonlagune.fi/",
+    "bookingUrl": "https://phorest.com/book/salons/salonlagune",
+    "bookingPlatform": "other",
+    "phone": "050 560 1946",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus 45 min",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus, lyhyet hiukset",
+        "amount": 135,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus alle 30 min",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus alle 45 min",
+        "amount": 47,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonlagune.fi/parturi-kampaamo",
+    "sourceUrls": [
+      "https://www.salonlagune.fi/parturi-kampaamo"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/salonlagune",
+    "lat": 63.115393,
+    "lng": 21.610087,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "hieronta-jyrki-niemela-vaasa",
+    "name": "Hieronta Jyrki Niemelä",
+    "area": "vaasa",
+    "address": "Korsholmanpuistikko 23 A, 65100 Vaasa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hierojajyrkiniemela.fi/",
+    "bookingUrl": "https://www.hierojajyrkiniemela.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Niska-hartiahieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kohdennettu puolihieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokovartalohieronta 90 min",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hierojajyrkiniemela.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.hierojajyrkiniemela.fi/",
+      "https://www.hierojajyrkiniemela.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.09158,
+    "lng": 21.624151,
+    "embed": true
+  }
+]

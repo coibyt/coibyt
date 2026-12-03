@@ -177,13 +177,13 @@ export function HomeMap({
           </button>
         </div>
 
-        <div className="mt-6 flex flex-wrap gap-2">
+        <div className="mt-6 flex gap-2 overflow-x-auto pb-2 sm:flex-wrap sm:overflow-visible sm:pb-0">
           {shownCities.map((c) => (
             <button
               key={c.market}
               type="button"
               onClick={() => setCity(c.market)}
-              className={`rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
+              className={`shrink-0 rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
                 c.market === city ? "bg-primary-800 text-white" : "border border-[#e8d3a6] bg-white text-ink-700 hover:border-[#b08a3e]"
               }`}
             >
@@ -194,7 +194,7 @@ export function HomeMap({
             <button
               type="button"
               onClick={() => setShowAll(true)}
-              className="rounded-full px-3 py-2 text-sm font-semibold text-primary-700 hover:underline"
+              className="shrink-0 rounded-full px-3 py-2 text-sm font-semibold text-primary-700 hover:underline"
             >
               🌍 {t.other}
             </button>

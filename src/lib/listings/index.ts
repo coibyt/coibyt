@@ -14,6 +14,22 @@ import vantaa from "@/content/listings/vantaa.json";
 import tampere from "@/content/listings/tampere.json";
 import turku from "@/content/listings/turku.json";
 import oulu from "@/content/listings/oulu.json";
+import lahti from "@/content/listings/lahti.json";
+import kuopio from "@/content/listings/kuopio.json";
+import jyvaskyla from "@/content/listings/jyvaskyla.json";
+import pori from "@/content/listings/pori.json";
+import hameenlinna from "@/content/listings/hameenlinna.json";
+import rovaniemi from "@/content/listings/rovaniemi.json";
+import joensuu from "@/content/listings/joensuu.json";
+import seinajoki from "@/content/listings/seinajoki.json";
+import vaasa from "@/content/listings/vaasa.json";
+import kokkola from "@/content/listings/kokkola.json";
+import kouvola from "@/content/listings/kouvola.json";
+import porvoo from "@/content/listings/porvoo.json";
+import lappeenranta from "@/content/listings/lappeenranta.json";
+import jarvenpaa from "@/content/listings/jarvenpaa.json";
+import hyvinkaa from "@/content/listings/hyvinkaa.json";
+import lohja from "@/content/listings/lohja.json";
 import daNang from "@/content/listings/da-nang.json";
 import haiPhong from "@/content/listings/hai-phong.json";
 import canTho from "@/content/listings/can-tho.json";
@@ -25,7 +41,10 @@ import bienHoa from "@/content/listings/bien-hoa.json";
 /** The kind of service; also the Finnish market's URL slug. */
 export type ServiceSlug = "ripsienpidennykset" | "geelikynnet" | "hieronta" | "kasvohoidot" | "kampaamo" | "parturi" | "meikkaus";
 export type Lang = "vi" | "en" | "fi";
-export type MarketId = "fi" | "vn" | "hn" | "dn" | "hp" | "ct" | "hue" | "vt" | "nt" | "bh" | "espoo" | "vantaa" | "tampere" | "turku" | "oulu";
+export type MarketId = "fi" | "vn" | "hn" | "dn" | "hp" | "ct" | "hue" | "vt" | "nt" | "bh" | "espoo" | "vantaa" | "tampere" | "turku" | "oulu" | OnePageFi;
+/** Finnish cities with one page per service for the whole city, no areas. */
+export const ONE_PAGE_FI = ["lahti", "kuopio", "jyvaskyla", "pori", "hameenlinna", "rovaniemi", "joensuu", "seinajoki", "vaasa", "kokkola", "kouvola", "porvoo", "lappeenranta", "jarvenpaa", "hyvinkaa", "lohja"] as const;
+export type OnePageFi = (typeof ONE_PAGE_FI)[number];
 type L = Record<Lang, string>;
 
 export interface ListingPrice {
@@ -99,6 +118,24 @@ const FI_SERVICES: Record<string, ServiceSlug> = {
   parturi: "parturi",
   meikkaus: "meikkaus",
 };
+
+function onePageCity(id: OnePageFi, name: string, listings: Listing[], center: [number, number]): Market {
+  const names = { fi: name, en: name, vi: name };
+  return {
+    id,
+    base: "/salongit",
+    profileBase: "/salonki",
+    city: id,
+    currency: "EUR",
+    areas: [],
+    services: FI_SERVICES,
+    listings,
+    varaaai: {},
+    placeNames: { [id]: names },
+    cityTail: names,
+    centers: { [id]: center },
+  };
+}
 
 export const MARKETS: Record<MarketId, Market> = {
   fi: {
@@ -255,6 +292,22 @@ export const MARKETS: Record<MarketId, Market> = {
       haukipudas: [65.1765, 25.3525],
     },
   },
+  lahti: onePageCity("lahti", "Lahti", lahti as Listing[], [60.9834, 25.6561]),
+  kuopio: onePageCity("kuopio", "Kuopio", kuopio as Listing[], [62.8924, 27.6783]),
+  jyvaskyla: onePageCity("jyvaskyla", "Jyväskylä", jyvaskyla as Listing[], [62.2415, 25.7482]),
+  pori: onePageCity("pori", "Pori", pori as Listing[], [61.4851, 21.7974]),
+  hameenlinna: onePageCity("hameenlinna", "Hämeenlinna", hameenlinna as Listing[], [60.9957, 24.4643]),
+  rovaniemi: onePageCity("rovaniemi", "Rovaniemi", rovaniemi as Listing[], [66.5025, 25.7312]),
+  joensuu: onePageCity("joensuu", "Joensuu", joensuu as Listing[], [62.6011, 29.7632]),
+  seinajoki: onePageCity("seinajoki", "Seinäjoki", seinajoki as Listing[], [62.7903, 22.8403]),
+  vaasa: onePageCity("vaasa", "Vaasa", vaasa as Listing[], [63.0951, 21.6165]),
+  kokkola: onePageCity("kokkola", "Kokkola", kokkola as Listing[], [63.8378, 23.1305]),
+  kouvola: onePageCity("kouvola", "Kouvola", kouvola as Listing[], [60.8681, 26.7042]),
+  porvoo: onePageCity("porvoo", "Porvoo", porvoo as Listing[], [60.3947, 25.6642]),
+  lappeenranta: onePageCity("lappeenranta", "Lappeenranta", lappeenranta as Listing[], [61.0583, 28.1887]),
+  jarvenpaa: onePageCity("jarvenpaa", "Järvenpää", jarvenpaa as Listing[], [60.4737, 25.0899]),
+  hyvinkaa: onePageCity("hyvinkaa", "Hyvinkää", hyvinkaa as Listing[], [60.6307, 24.8597]),
+  lohja: onePageCity("lohja", "Lohja", lohja as Listing[], [60.2487, 24.0654]),
   vn: {
     id: "vn",
     base: "/salon",
@@ -656,7 +709,7 @@ export function kindOf(m: Market, s: string): ServiceSlug {
   return m.services[s];
 }
 export function areasOf(m: Market, place: string): string[] {
-  return place === m.city ? m.areas : [place];
+  return place === m.city && m.areas.length > 0 ? m.areas : [place];
 }
 export function listingsFor(m: Market, service: string, place: string) {
   const areas = areasOf(m, place);
@@ -981,6 +1034,22 @@ const CITY_MATCH: Record<MarketId, RegExp> = {
   tampere: /tampere|tammerfors/i,
   turku: /turku|^åbo/i,
   oulu: /\boulu\b|uleåborg/i,
+  lahti: /\blahti\b|lahtis/i,
+  kuopio: /kuopio/i,
+  jyvaskyla: /jyv[aä]skyl[aä]/i,
+  pori: /\bpori\b|bj[oö]rneborg/i,
+  hameenlinna: /h[aä]meenlinna|tavastehus/i,
+  rovaniemi: /rovaniemi/i,
+  joensuu: /joensuu/i,
+  seinajoki: /sein[aä]joki/i,
+  vaasa: /\bvaasa\b|\bvasa\b/i,
+  kokkola: /kokkola|karleby/i,
+  kouvola: /kouvola/i,
+  porvoo: /porvoo|borg[aå]/i,
+  lappeenranta: /lappeenranta|villmanstrand/i,
+  jarvenpaa: /j[aä]rvenp[aä][aä]|tr[aä]skända/i,
+  hyvinkaa: /hyvink[aä][aä]|hyvinge/i,
+  lohja: /lohja|\blojo\b/i,
   hn: /h[aà]\s*n[oộ]i|hanoi/i,
   dn: /[dđ][aà]\s*n[aẵ]ng/i,
   hp: /h[aả]i\s*ph[oò]ng/i,
@@ -1112,11 +1181,11 @@ export const PROFILE_STRINGS = {
   },
 } as const;
 
-/** The same kind of service in every other market's city ("Other cities"). */
+/** The same kind of service in the other cities of the same country ("Other cities"). */
 export function otherCityLinks(m: Market, service: string, lang: Lang) {
   const kind = kindOf(m, service);
   return Object.values(MARKETS)
-    .filter((o) => o.id !== m.id)
+    .filter((o) => o.id !== m.id && o.currency === m.currency)
     .map((o) => {
       const s = Object.keys(o.services).find((x) => o.services[x] === kind) ?? Object.keys(o.services)[0];
       return { href: pagePath(o, s, o.city), label: pageHeading(o, s, o.city, lang) };
@@ -1192,7 +1261,7 @@ export function mapFocus(m: Market, l: Listing): [number, number] {
 }
 
 /** The Finnish cities besides Helsinki ("fi"). */
-const OTHER_FI = ["espoo", "vantaa", "tampere", "turku", "oulu"] as const;
+const OTHER_FI = ["espoo", "vantaa", "tampere", "turku", "oulu", ...ONE_PAGE_FI] as const;
 type FiMarketId = "fi" | (typeof OTHER_FI)[number];
 
 /** Which Finnish city a /salongit/… place slug belongs to. */

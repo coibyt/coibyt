@@ -80,7 +80,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.502777,
     "lng": 23.76833,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/kahdeksasaisti"
   },
   {
     "id": "sculpt-tampere-keskusta",
@@ -280,7 +281,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.49675,
     "lng": 23.759568,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/seitsemastaivas"
   },
   {
     "id": "zense-tampere-keskusta",
@@ -368,7 +370,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.497318,
     "lng": 23.796188,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/100057157942662"
   },
   {
     "id": "ihon-pieni-hoitola-kaleva",
@@ -424,7 +427,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.495607,
     "lng": 23.808622,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/ihonpienihoitola"
   },
   {
     "id": "blue-lagoon-kaleva",
@@ -459,7 +463,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.493611,
     "lng": 23.821016,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/bluelagoonbeauty"
   },
   {
     "id": "jadeia-lielahti",
@@ -562,7 +567,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.517329,
     "lng": 23.664013,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/kauneushoitolajadeia"
   },
   {
     "id": "fade-tampere-keskusta",
@@ -666,7 +672,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.494894,
     "lng": 23.757418,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/profile.php?id=61567493692871"
   },
   {
     "id": "beauty-bakery-tampere-keskusta",
@@ -740,7 +747,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.500708,
     "lng": 23.751698,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/kauneushoitolabeautybakery"
   },
   {
     "id": "mystic-beauty-tampere-keskusta",
@@ -763,7 +771,8 @@
     "lat": 61.501041,
     "lng": 23.779623,
     "approx": true,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/maibeautyshopfin"
   },
   {
     "id": "lumottu-kauneus-tampere-keskusta",
@@ -824,7 +833,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.519954,
     "lng": 23.669283,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/Hiusvinkki"
   },
   {
     "id": "moverest-kaleva",
@@ -865,7 +875,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.493158,
     "lng": 23.817346,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/MoverestTampere"
   },
   {
     "id": "moverest-tampere-keskusta",
@@ -906,7 +917,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.496136,
     "lng": 23.77928,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/MoverestTampere"
   },
   {
     "id": "e-staili-tampere-keskusta",
@@ -988,7 +1000,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.498032,
     "lng": 23.770488,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/jaanajaplin"
   },
   {
     "id": "fysioavain-lielahti",
@@ -1030,7 +1043,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.519954,
     "lng": 23.669283,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/fysioavain"
   },
   {
     "id": "asko-vuorela-kaleva",
@@ -1107,7 +1121,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.497831,
     "lng": 23.755263,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/roomrelaxhieronta"
   },
   {
     "id": "fokus-hyvinvointiin-tampere-keskusta",
@@ -1462,7 +1477,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.497653,
     "lng": 23.754857,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/aurinkolintu"
   },
   {
     "id": "kauneushuone-omenankukka-kaleva",
@@ -1565,7 +1581,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.496141,
     "lng": 23.806719,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/176910322397952"
   },
   {
     "id": "messukylan-hius-ja-kauneuspiste-kaleva",
@@ -1587,7 +1604,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.493608,
     "lng": 23.815207,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/100063029811359"
   },
   {
     "id": "tahtitorni-lielahti",
@@ -1633,7 +1651,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.499644,
     "lng": 23.770198,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/lofthairtampere"
   },
   {
     "id": "studio-cava-tampere-keskusta",
@@ -1656,7 +1675,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.500044,
     "lng": 23.756659,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/studiocavaoy"
   },
   {
     "id": "esce-hair-look-tampere-keskusta",
@@ -1716,7 +1736,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.498764,
     "lng": 23.768187,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/ESCE.hair.and.look"
   },
   {
     "id": "koreus-tampere-keskusta",
@@ -1758,7 +1779,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.499178,
     "lng": 23.767276,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/koreusdesignhair"
   },
   {
     "id": "unique-hairdressing-tampere-keskusta",
@@ -1794,7 +1816,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.496556,
     "lng": 23.767943,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/uniquehairdressing.fi"
   },
   {
     "id": "hiusstudio-kristiina-kaleva",
@@ -1897,7 +1920,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.497318,
     "lng": 23.796188,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/factoryhairandbeauty"
   },
   {
     "id": "tukkasampo-kaleva",
@@ -1919,7 +1943,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.497774,
     "lng": 23.793409,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/tukkasampo"
   },
   {
     "id": "prisma-kaleva-parturi-kampaamo",
@@ -1956,7 +1981,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.490982,
     "lng": 23.821676,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/POKParturiKampaamo"
   },
   {
     "id": "prisma-lielahti-parturi-kampaamo",
@@ -1993,7 +2019,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.519852,
     "lng": 23.666147,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/POKParturiKampaamo"
   },
   {
     "id": "parturi-kampaamo-diva-lielahti",
@@ -2054,7 +2081,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.518036,
     "lng": 23.6622,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/parturikampaamodiva"
   },
   {
     "id": "hiustalo-tampere-lielahti",
@@ -2145,7 +2173,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.523595,
     "lng": 23.702218,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/hiusagabysatulahdeaho"
   },
   {
     "id": "brothers-barber-tampere-keskusta",
@@ -2250,7 +2279,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.497461,
     "lng": 23.754384,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/groomparturit"
   },
   {
     "id": "groom-tulli-tampere-keskusta",
@@ -2292,7 +2322,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.495089,
     "lng": 23.778547,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/groomparturit"
   },
   {
     "id": "m-room-hallituskatu-tampere-keskusta",
@@ -2450,7 +2481,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.495901,
     "lng": 23.804276,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/398183633612734"
   },
   {
     "id": "brothers-barber-lielahti",
@@ -2616,7 +2648,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.497005,
     "lng": 23.755171,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/glohairofficial"
   },
   {
     "id": "glohair-tampella-tampere-keskusta",
@@ -2658,7 +2691,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.504162,
     "lng": 23.763776,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/glohairofficial"
   },
   {
     "id": "studio-minola-kaleva",

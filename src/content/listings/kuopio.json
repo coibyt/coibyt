@@ -1,0 +1,913 @@
+[
+  {
+    "id": "parturi-kampaamo-hair-design-kuopio",
+    "name": "Parturi-Kampaamo Hair & Design",
+    "area": "kuopio",
+    "address": "Haapaniemenkatu 12, 70100 Kuopio",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.kampaamokuopio.fi/",
+    "bookingUrl": "https://booksalon.fi/parturi-kampaamo-hair-and-design",
+    "bookingPlatform": "booksalon",
+    "phone": "040 504 4397",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamo perusleikkaus",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Muotoonleikkaus/mallinmuutos",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturointi leikkaus",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kampaamokuopio.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.kampaamokuopio.fi/",
+      "https://www.kampaamokuopio.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kampaamoKuopio",
+    "lat": 62.890068,
+    "lng": 27.677386,
+    "embed": true
+  },
+  {
+    "id": "style-in-room-kuopio",
+    "name": "Style in Room",
+    "area": "kuopio",
+    "address": "Torikatu 13, 70110 Kuopio",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://styleinroom.net/",
+    "bookingUrl": "https://www.varaaheti.fi/styleinroom/fi",
+    "bookingPlatform": "varaaheti",
+    "phone": "017 262 8088",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamotyö",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamotyö, mallinmuutos",
+        "amount": 73,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturityö",
+        "amount": 36.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturityö, mallinmuutos",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://styleinroom.net/hinnasto/",
+    "sourceUrls": [
+      "https://styleinroom.net/",
+      "https://styleinroom.net/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.89231,
+    "lng": 27.673122,
+    "embed": true
+  },
+  {
+    "id": "mm-kauneusstudio-kuopio",
+    "name": "MM Kauneusstudio",
+    "area": "kuopio",
+    "address": "Puijonkatu 35, Kuopio",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://mmkauneusstudio.fi/",
+    "bookingUrl": "https://mmkauneusstudio.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "050 4795770",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uudet",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Aromahieronta",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mmkauneusstudio.fi/hinnasto/",
+    "sourceUrls": [
+      "https://mmkauneusstudio.fi/",
+      "https://mmkauneusstudio.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61554146184651",
+    "lat": 62.895206,
+    "lng": 27.679293,
+    "embed": true
+  },
+  {
+    "id": "design-foga-kuopio",
+    "name": "Design Foga",
+    "area": "kuopio",
+    "address": "Puijonkatu 16, 70100 Kuopio",
+    "services": [
+      "geelikynnet",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://foga.fi/",
+    "bookingUrl": "https://varaa.timma.fi/designfoga",
+    "bookingPlatform": "timma",
+    "phone": "044 799 7100",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamotyöt",
+        "amount": 69,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturityöt",
+        "amount": 47,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelikynnet, uudet",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelikynnet, luonnolliset",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kynsien kestolakkaus",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikki",
+        "amount": 72,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 168,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://foga.fi/#hinnasto",
+    "sourceUrls": [
+      "https://foga.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100046931336240",
+    "lat": 62.890939,
+    "lng": 27.6798,
+    "embed": true
+  },
+  {
+    "id": "be-beauty-kuopio",
+    "name": "Be Beauty Kuopio",
+    "area": "kuopio",
+    "address": "Puijonkatu 12, 70100 Kuopio",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.be-beauty.fi/",
+    "bookingUrl": "https://www.be-beauty.fi/#varaa",
+    "bookingPlatform": "own",
+    "phone": "044 2485584",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsienpidennys",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridiripsienpidennys",
+        "amount": 109,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennys",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uusi geelilakkaus",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uusi geelilakkaus ja kevyt vahvistus",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.be-beauty.fi/",
+    "sourceUrls": [
+      "https://www.be-beauty.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/BeBeautyKuopio",
+    "lat": 62.890246,
+    "lng": 27.679855,
+    "embed": true
+  },
+  {
+    "id": "kuopion-kauneustalo-kuopio",
+    "name": "Kuopion Kauneustalo",
+    "area": "kuopio",
+    "address": "Minna Canthin katu 58, 70100 Kuopio",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.kauneustalo.fi/",
+    "bookingUrl": "http://www.kauneustalo.fi/fi/Ajanvaraus.html",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Muotoonleikkaus (sis. pesun)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus (sis. pesun)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus (sis. pesun)",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset, uudet",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset, uudet",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelikynnet, uudet",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneustalo.fi/fi/Hinnasto.html",
+    "sourceUrls": [
+      "https://www.kauneustalo.fi/fi/Hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kuopionkauneustalo",
+    "lat": 62.890011,
+    "lng": 27.674036,
+    "embed": true
+  },
+  {
+    "id": "studio-sabelie-kuopio",
+    "name": "Studio Sabelie",
+    "area": "kuopio",
+    "address": "Ajurinkatu 29, 70110 Kuopio",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.studiosabelie.com/",
+    "bookingUrl": "https://varaa.timma.fi/studiosabelie",
+    "bookingPlatform": "timma",
+    "phone": "050 4924821",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsienpidennys",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridi ripsienpidennys",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Valmisviuhka volyymiripset",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.studiosabelie.com/hinnasto",
+    "sourceUrls": [
+      "https://www.studiosabelie.com/",
+      "https://www.studiosabelie.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/studiosabelie",
+    "lat": 62.888121,
+    "lng": 27.677193,
+    "embed": true
+  },
+  {
+    "id": "sopo-salonki-kuopio",
+    "name": "Söpö Salonki",
+    "area": "kuopio",
+    "address": "Savonkatu 25, 70110 Kuopio",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.soposalonki.fi/",
+    "bookingUrl": "https://www.soposalonki.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "050 5579940",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys luonnollinen",
+        "amount": 121,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys näyttävä",
+        "amount": 131,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uudet",
+        "amount": 63.5,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet",
+        "amount": 117,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kiinteyttävä kasvohoito",
+        "amount": 96.9,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.soposalonki.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.soposalonki.fi/",
+      "https://www.soposalonki.fi/hinnasto/",
+      "https://www.soposalonki.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.892505,
+    "lng": 27.674642,
+    "embed": true
+  },
+  {
+    "id": "beauty-rockers-kuopio",
+    "name": "Beauty Rockers",
+    "area": "kuopio",
+    "address": "Kalevalankatu 14, 70500 Kuopio",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "https://www.beautyrockers.com/",
+    "bookingUrl": "https://phorest.com/book/salons/beautyrockers",
+    "bookingPlatform": "other",
+    "phone": "040 1476332",
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Classic Facial -kasvohoito",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Deep Cleaning -kasvohoito",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta",
+        "amount": 86,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyrockers.com/kauneushoitola/",
+    "sourceUrls": [
+      "https://www.beautyrockers.com/kauneushoitola/",
+      "https://www.beautyrockers.com/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/beautyrockers",
+    "lat": 62.901149,
+    "lng": 27.692868,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "beautify-kuopio",
+    "name": "BEAUTIFY",
+    "area": "kuopio",
+    "address": "Torikatu 18, 70110 Kuopio",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.beautifykuopio.fi/",
+    "bookingUrl": "https://booksalon.fi/beautifykuopio",
+    "bookingPlatform": "booksalon",
+    "phone": "044 202 4250",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Valmisviuhka volyymiripset",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridi ripsienpidennykset",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito uudelle asiakkaalle 75 min",
+        "amount": 89,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Glow-kasvohoito",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 90 min",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautifykuopio.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.beautifykuopio.fi/hinnasto/",
+      "https://www.beautifykuopio.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100063579791231",
+    "lat": 62.891908,
+    "lng": 27.672851,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-mytkaniemi-kuopio",
+    "name": "Kauneushoitola Mytkäniemi",
+    "area": "kuopio",
+    "address": "Haapaniemenkatu 18, Kuopio",
+    "services": [
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://kauneushoitolamytkaniemi.fi/",
+    "bookingUrl": "https://kauneushoitolamytkaniemi.fi/ajanvaraus.html",
+    "bookingPlatform": "own",
+    "phone": "050 3734643",
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Meikki 1 h",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Koemeikki ja juhlameikki",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kuorinta, ihonpuhdistus ja naamio 1,5 h",
+        "amount": 102,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito 2 h",
+        "amount": 148,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneushoitolamytkaniemi.fi/hinnasto.html",
+    "sourceUrls": [
+      "https://kauneushoitolamytkaniemi.fi/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneushoitolamytkaniemi",
+    "lat": 62.890571,
+    "lng": 27.676761,
+    "embed": true
+  },
+  {
+    "id": "elegance-parturi-kuopio",
+    "name": "Elegance Parturi",
+    "area": "kuopio",
+    "address": "Tulliportinkatu 33, 70110 Kuopio",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://eleganceparturi.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "041 4865160",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus ja parran muotoilu",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://eleganceparturi.fi/",
+    "sourceUrls": [
+      "https://eleganceparturi.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.893282,
+    "lng": 27.67611,
+    "embed": false
+  },
+  {
+    "id": "golden-hair-kuopio",
+    "name": "Golden Hair",
+    "area": "kuopio",
+    "address": "Haapaniemenkatu 32b, 70110 Kuopio",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://goldenhair.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "046 9393811",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Miesten hiustenleikkaus",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus ja parran muotoilu",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Naisten hiustenleikkaus",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten värjäys, lyhyet hiukset",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://goldenhair.fi/",
+    "sourceUrls": [
+      "https://goldenhair.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61556193202319",
+    "lat": 62.893652,
+    "lng": 27.675954,
+    "embed": false
+  },
+  {
+    "id": "hyvinvointikeskus-taika-kuopio",
+    "name": "Hyvinvointikeskus TAIKA",
+    "area": "kuopio",
+    "address": "Kauppakatu 18, 70100 Kuopio",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hyvinvointikeskustaika.fi/",
+    "bookingUrl": "https://www.hyvinvointikeskustaika.fi/Ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "0400 517766",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hyvinvointikeskustaika.fi/Hinnasto/",
+    "sourceUrls": [
+      "https://www.hyvinvointikeskustaika.fi/Hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/HyvinvointikeskusTAIKA",
+    "lat": 62.891557,
+    "lng": 27.681429,
+    "embed": true
+  },
+  {
+    "id": "kuopion-fysioterapia-kuopio",
+    "name": "Kuopion Fysioterapia",
+    "area": "kuopio",
+    "address": "Käsityökatu 41, 70100 Kuopio",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://kuopionfysioterapia.fi/",
+    "bookingUrl": "https://nettiaika.fi/KuopionFysioterapia",
+    "bookingPlatform": "other",
+    "phone": "044 2094257",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 67,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kuopionfysioterapia.fi/hinnasto/",
+    "sourceUrls": [
+      "https://kuopionfysioterapia.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kuopionfysioterapia",
+    "lat": 62.895772,
+    "lng": 27.680218,
+    "embed": true
+  },
+  {
+    "id": "hemmottelupysakki-kuopio",
+    "name": "HemmotteluPysäkki",
+    "area": "kuopio",
+    "address": "Microkatu 1, 70210 Kuopio",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://hemmottelupysakki.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 90 min",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hoitava kasvohoito ja laitehoito 90 min",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hemmottelupysakki.fi/",
+    "sourceUrls": [
+      "https://hemmottelupysakki.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.88854,
+    "lng": 27.629985,
+    "embed": false
+  }
+]

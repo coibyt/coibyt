@@ -1,0 +1,610 @@
+[
+  {
+    "id": "celinails-lohja",
+    "name": "Celinails",
+    "area": "lohja",
+    "address": "Laurinkatu 57, A rappu 3. krs, Lohja",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.celinails.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset ripset",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet hybridiripset",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymiripset",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen vahvistus, uudet",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Lyhyet rakennekynnet, uudet",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.celinails.fi/",
+    "sourceUrls": [
+      "https://www.celinails.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.250596,
+    "lng": 24.065959,
+    "embed": false
+  },
+  {
+    "id": "kauneuskeskus-bella-lohja",
+    "name": "Kauneuskeskus Bella",
+    "area": "lohja",
+    "address": "Kalevankatu 5, 08100 Lohja",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneuskeskusbella.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0451430168",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Yksivärinen kestolakkaus",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelivahvistus",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokovartalohieronta 1 h",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 1 h",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "BTB13 Skin therapy",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneuskeskusbella.fi/kasvohoidot/",
+    "sourceUrls": [
+      "https://www.kauneuskeskusbella.fi/yhteystiedot/",
+      "https://www.kauneuskeskusbella.fi/kasvohoidot/",
+      "https://www.kauneuskeskusbella.fi/kynnet/",
+      "https://www.kauneuskeskusbella.fi/vartalohoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneuskeskusbella",
+    "lat": 60.249327,
+    "lng": 24.067127,
+    "embed": false
+  },
+  {
+    "id": "kauneushoitola-satumaa-lohja",
+    "name": "Kauneushoitola Satumaa",
+    "area": "lohja",
+    "address": "Suurlohjankatu 29, 08100 Lohja",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneushoitola-satumaa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "040 511 6552",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsien istutukset",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus luonnonkynnelle",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "LCN-rakennekynnet",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito 1 h",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus 1 h 30 min",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki (kevyt)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 125,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushoitola-satumaa.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.kauneushoitola-satumaa.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneushoitolasatumaa",
+    "lat": 60.25004,
+    "lng": 24.075781,
+    "embed": false
+  },
+  {
+    "id": "pkbenetik-lohja",
+    "name": "PKBenetik",
+    "area": "lohja",
+    "address": "Laurinkatu 49 a4, 08100 Lohja",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://benetik.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358415056953",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://benetik.fi/en"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.249487,
+    "lng": 24.064083,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-tunne-lohja",
+    "name": "Parturi-kampaamo Tunne",
+    "area": "lohja",
+    "address": "Kauppakatu 5 – 9, 08100 Lohja",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://parturikampaamotunne.fi/",
+    "bookingUrl": "https://varaa.timma.fi/parturikampaamotunne",
+    "bookingPlatform": "timma",
+    "phone": "045 1571 251",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 49,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://parturikampaamotunne.fi/hinnasto/",
+    "sourceUrls": [
+      "https://parturikampaamotunne.fi/",
+      "https://parturikampaamotunne.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/pkTunne",
+    "lat": 60.249748,
+    "lng": 24.066508,
+    "embed": true
+  },
+  {
+    "id": "parturi-torma-lohja",
+    "name": "Parturi Törmä",
+    "area": "lohja",
+    "address": "Suurlohjankatu 15, 08100 Lohja",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.parturitorma.fi/",
+    "bookingUrl": "https://www.varaaheti.fi/parturitorma",
+    "bookingPlatform": "varaaheti",
+    "phone": "050-4321910",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Siistimisleikkaus 30 min",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus 45 min",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parranmuotoilu 30 min",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.parturitorma.fi/palvelutjahinnasto",
+    "sourceUrls": [
+      "https://www.parturitorma.fi/",
+      "https://www.parturitorma.fi/palvelutjahinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/parturitorma",
+    "lat": 60.25055,
+    "lng": 24.071357,
+    "embed": true
+  },
+  {
+    "id": "well-street-parturi-lohja",
+    "name": "Well Street",
+    "area": "lohja",
+    "address": "Laurinkatu 43, 08100 Lohja",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://sites.google.com/view/well-street/etusivu",
+    "bookingUrl": "https://booksalon.fi/well-street",
+    "bookingPlatform": "booksalon",
+    "phone": "0453511127",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sites.google.com/view/well-street/etusivu",
+      "https://sites.google.com/view/well-street/yhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/wellstreetpk",
+    "lat": 60.249116,
+    "lng": 24.063075,
+    "embed": true
+  },
+  {
+    "id": "salon-klipsi-kauppakeskus-lohi-lohja",
+    "name": "Salon Klipsi Lohja Kauppakeskus Lohi",
+    "area": "lohja",
+    "address": "Suurlohjankatu 9-13, 08100 Lohja",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://salonklipsi.fi/salon/lohja-kauppakeskus-lohi/",
+    "bookingUrl": "http://klipsilohjaprisma1.phorest.me/book",
+    "bookingPlatform": "other",
+    "phone": "019 312870",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamotyö",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturityö",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonklipsi.fi/salon/lohja-kauppakeskus-lohi/",
+    "sourceUrls": [
+      "https://salonklipsi.fi/salon/lohja-kauppakeskus-lohi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/salonklipsi",
+    "lat": 60.250554,
+    "lng": 24.069821,
+    "embed": true
+  },
+  {
+    "id": "vox-lohja",
+    "name": "VOX Lohja",
+    "area": "lohja",
+    "address": "Laurinkatu 40, 08100 Lohja",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://voxlohja.fi/",
+    "bookingUrl": "https://varaa.timma.fi/parturikampaamovox",
+    "bookingPlatform": "timma",
+    "phone": "040 515 1307",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://voxlohja.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/VOXlohja",
+    "lat": 60.249707,
+    "lng": 24.062966,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-hair-trend-lohja",
+    "name": "Parturi-Kampaamo Hair Trend",
+    "area": "lohja",
+    "address": "Suurlohjankatu 12, 08100 Lohja",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hairtrend.fi/",
+    "bookingUrl": "https://varaa.timma.fi/customergroup/hairtrend",
+    "bookingPlatform": "timma",
+    "phone": "019 318 117",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 27,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutos",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairtrend.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.hairtrend.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/149953335091389",
+    "lat": 60.251291,
+    "lng": 24.069878,
+    "embed": true
+  },
+  {
+    "id": "ako-hieronta-ja-kehonhuolto-lohja",
+    "name": "AKO Hieronta ja Kehonhuolto",
+    "area": "lohja",
+    "address": "Laurinkatu 57 A, 08100 Lohja",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.akohieronta.fi/",
+    "bookingUrl": "https://timma.fi/yritys/hieronta-ja-kehonhuolto-ako",
+    "bookingPlatform": "timma",
+    "phone": "0403583535",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.akohieronta.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.250596,
+    "lng": 24.065959,
+    "embed": true
+  },
+  {
+    "id": "urheiluhieroja-lohja-lohja",
+    "name": "Urheiluhieroja Lohja Oy",
+    "area": "lohja",
+    "address": "Laurinkatu 57, 08100 Lohja",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://urheiluhierojalohja.fi/",
+    "bookingUrl": "https://vello.fi/urheiluhieroja-lohja-oy",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 81,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://urheiluhierojalohja.fi/palvelut-hinnasto/",
+    "sourceUrls": [
+      "https://urheiluhierojalohja.fi/",
+      "https://urheiluhierojalohja.fi/palvelut-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/232585783481385",
+    "lat": 60.250596,
+    "lng": 24.065959,
+    "embed": true
+  },
+  {
+    "id": "hh-hieronta-lohja",
+    "name": "HH-hieronta",
+    "area": "lohja",
+    "address": "Laurinkatu 51A, 2. krs, 08100 Lohja",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hh-hieronta.net/",
+    "bookingUrl": "https://www.hh-hieronta.net/ajanvaraus.html",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 90 min",
+        "amount": 74,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hh-hieronta.net/hinnasto.html",
+    "sourceUrls": [
+      "https://www.hh-hieronta.net/",
+      "https://www.hh-hieronta.net/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.249855,
+    "lng": 24.064017,
+    "embed": true
+  },
+  {
+    "id": "milla-hyvinvointi-lohja",
+    "name": "Milla Hyvinvointi",
+    "area": "lohja",
+    "address": "Laurinkatu 1, 08100 Lohja",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.hyvinvointimilla.fi/",
+    "bookingUrl": "https://www.hyvinvointimilla.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Ihon mekaaninen syväpuhdistus 50 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Rentouttava kasvohoito 75 min",
+        "amount": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hyvinvointimilla.fi/kauneushoitola--hinnasto.html",
+    "sourceUrls": [
+      "https://www.hyvinvointimilla.fi/kauneushoitola--hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/millakauneusjahyvinvointi",
+    "lat": 60.243238,
+    "lng": 24.054309,
+    "embed": false
+  },
+  {
+    "id": "marenki-lounge-lohja",
+    "name": "Marenki Lounge Lohja",
+    "area": "lohja",
+    "address": "Suurlohjankatu 2, Puu-Anttila 2. krs, Lohja",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.marenkilounge.fi/",
+    "bookingUrl": "https://booksalon.fi/marenki-lounge",
+    "bookingPlatform": "booksalon",
+    "phone": "045 197 3663",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.marenkilounge.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.251582,
+    "lng": 24.066716,
+    "embed": true
+  }
+]

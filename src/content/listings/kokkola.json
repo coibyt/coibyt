@@ -1,0 +1,676 @@
+[
+  {
+    "id": "kauneushoitola-femi-kokkola",
+    "name": "Kauneushoitola Femi",
+    "area": "kokkola",
+    "address": "Pitkänsillankatu 20 B, 67100 Kokkola",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.femi.fi/",
+    "bookingUrl": "https://www.femi.fi/ajanvaraus",
+    "bookingPlatform": "other",
+    "phone": "044 2357444",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.femi.fi/",
+      "https://www.femi.fi/palvelut/ripsienpidennys-kokkola",
+      "https://www.femi.fi/palvelut/kynnet-kokkola",
+      "https://www.femi.fi/palvelut/kasvohoidot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.837606,
+    "lng": 23.133449,
+    "embed": true
+  },
+  {
+    "id": "nice-face-body-kokkola",
+    "name": "Nice. Face&Body",
+    "area": "kokkola",
+    "address": "Ristirannankatu 7, 67100 Kokkola",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://nicepiste.fi/",
+    "bookingUrl": "https://www.varaaheti.fi/nicepiste/fi/ristirannankatu/services",
+    "bookingPlatform": "varaaheti",
+    "phone": "050 367 3376",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kosteuttava kasvohoito",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hemmotteleva kasvohoito",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Rentouttava kasvohoito",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nicepiste.fi/kasvohoidot/",
+    "sourceUrls": [
+      "https://nicepiste.fi/",
+      "https://nicepiste.fi/kasvohoidot/",
+      "https://nicepiste.fi/pidennys-tuuhennus/",
+      "https://nicepiste.fi/hoidot/hieronnat",
+      "https://nicepiste.fi/meikkaukset/",
+      "https://nicepiste.fi/ota-yhteytta/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Nicepiste.kosmetologit",
+    "lat": 63.836722,
+    "lng": 23.134313,
+    "embed": true
+  },
+  {
+    "id": "lks-beauty-kokkola",
+    "name": "LK's Beauty",
+    "area": "kokkola",
+    "address": "Isokatu 7, 67100 Kokkola",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://lksbeauty.fi/",
+    "bookingUrl": "https://phorest.com/book/salons/lksbeauty",
+    "bookingPlatform": "other",
+    "phone": "0401649414",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus, lyhyet hiukset",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus 45 min",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lksbeauty.fi/kampaamohinnasto/",
+    "sourceUrls": [
+      "https://lksbeauty.fi/",
+      "https://lksbeauty.fi/kampaamohinnasto/",
+      "https://lksbeauty.fi/kasvohoidot/",
+      "https://lksbeauty.fi/ditelle-hoidot/",
+      "https://lksbeauty.fi/kynsipalvelut/",
+      "https://lksbeauty.fi/spa-hieronnat-ja-vartalohoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/103226331344062",
+    "lat": 63.83671,
+    "lng": 23.131048,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "vip-kauneushoitola-kokkola",
+    "name": "V.I.P. Kauneushoitola",
+    "area": "kokkola",
+    "address": "Torikatu 35, 67100 Kokkola",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://viphoitola.fi/",
+    "bookingUrl": "https://www.varaaheti.fi/vipkauneushoitola/fi/vip_kauneushoitola/services",
+    "bookingPlatform": "varaaheti",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kosteuttava kasvohoito",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://viphoitola.fi/",
+    "sourceUrls": [
+      "https://viphoitola.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.838305,
+    "lng": 23.129606,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-fiore-kokkola",
+    "name": "Kauneushoitola Fiore",
+    "area": "kokkola",
+    "address": "Pitkänsillankatu 20 A, 67100 Kokkola",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://kauneushoitolafiore.fi/",
+    "bookingUrl": "http://fiore.bowsville.fi",
+    "bookingPlatform": "other",
+    "phone": "045 1246114",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito 1,5 h",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus 1 h",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys, koko setti",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennysten huolto 60 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "CND Shellac -geelilakkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "CND Shellac -geelilakkaus manikyyrillä",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Aromaattinen hieronta, ylävartalo 1 h",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Aromaattinen hieronta, koko vartalo 1,5 h",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneushoitolafiore.fi/hinnasto/",
+    "sourceUrls": [
+      "https://kauneushoitolafiore.fi/",
+      "https://kauneushoitolafiore.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.837606,
+    "lng": 23.133449,
+    "embed": true
+  },
+  {
+    "id": "hiuspiste-sp-kokkola",
+    "name": "Parturi-Kampaamo Hiuspiste SP",
+    "area": "kokkola",
+    "address": "Pitkänsillankatu 20 A, 67100 Kokkola",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://hiuspiste.fi/",
+    "bookingUrl": "http://hiuspistesp.bowsville.fi/",
+    "bookingPlatform": "other",
+    "phone": "040 519 1930",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaukset",
+        "amount": 18,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värikäsittelyt",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaukset",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hiuspiste.fi/",
+    "sourceUrls": [
+      "https://hiuspiste.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/801501173309418",
+    "lat": 63.837606,
+    "lng": 23.133449,
+    "embed": true
+  },
+  {
+    "id": "ressbarber-kokkola",
+    "name": "Parturi-Kampaamo Ressbarber",
+    "area": "kokkola",
+    "address": "Laivanvarustajankatu 5, Kokkola",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://ressbarber.fi/",
+    "bookingUrl": "https://ressbarber.fi/yhteystiedot/",
+    "bookingPlatform": "own",
+    "phone": "050 540 7422",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ressbarber.fi/",
+      "https://ressbarber.fi/palvelut/hiustenleikkaus-kokkola/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/61581725072223",
+    "lat": 63.836657,
+    "lng": 23.109231,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "studio-tomi-yrjana-kokkola",
+    "name": "Studio Tomi Yrjänä",
+    "area": "kokkola",
+    "address": "Isokatu 11, 67100 Kokkola",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.studiotomiyrjana.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/studiotomiyrjana",
+    "bookingPlatform": "other",
+    "phone": "050 443 3106",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 45 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri + leikkaus, lyhyet hiukset",
+        "amount": 149,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parranmuotoilu koneella 15 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus 30 min + parranmuotoilu 15 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsienpidennys",
+        "amount": 118,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridiripsienpidennys",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennys",
+        "amount": 137,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Cleansing-kasvohoito",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Syväpuhdistava ultraäänikasvohoito",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Niska- ja hartiahieronta 30 min",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiotomiyrjana.fi/palvelut-hinnasto",
+    "sourceUrls": [
+      "https://www.studiotomiyrjana.fi/palvelut-hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.837504,
+    "lng": 23.130641,
+    "embed": true,
+    "facebook": "https://www.facebook.com/105848282783839"
+  },
+  {
+    "id": "hairlekiini-chydenia-kokkola",
+    "name": "Hairlekiini Kokkola Chydenia",
+    "area": "kokkola",
+    "address": "Rantakatu 2-4, 67100 Kokkola",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hairlekiini.fi/parturi-kampaamot/kokkola/",
+    "bookingUrl": "https://www.varaaheti.fi/hairlekiini/fi/kokkola",
+    "bookingPlatform": "varaaheti",
+    "phone": "010 327 2042",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairlekiini.fi/parturi-kampaamot/kokkola/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Hairlekiini",
+    "lat": 63.83542,
+    "lng": 23.133247,
+    "embed": true
+  },
+  {
+    "id": "parturi-blanco-kokkola",
+    "name": "Parturi Blanco",
+    "area": "kokkola",
+    "address": "Pitkänsillankatu 20B, Kokkola",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://parturiblanco.fi/miesten-parturi-kokkola/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "050 433 6734",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus, miehet",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parranajo koneella",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://parturiblanco.fi/miesten-parturi-kokkola/",
+    "sourceUrls": [
+      "https://parturiblanco.fi/miesten-parturi-kokkola/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Ibo.parturi",
+    "lat": 63.837606,
+    "lng": 23.133449,
+    "embed": false
+  },
+  {
+    "id": "salon-marjo-ahola-kokkola",
+    "name": "Salon Marjo Ahola",
+    "area": "kokkola",
+    "address": "Ristirannankatu 9, 67100 Kokkola",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://salonmarjoahola.fi/",
+    "bookingUrl": "https://marjoahola.asioi.fi/ajanvaraus/",
+    "bookingPlatform": "other",
+    "phone": "06 831 6666",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys + leikkaus, lyhyet hiukset",
+        "amount": 145,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajelu",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Mallinmuutosleikkaus parturityönä",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsienpidennys",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennys",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikkaus",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 71,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonmarjoahola.fi/palveluhinnasto",
+    "sourceUrls": [
+      "https://salonmarjoahola.fi/palveluhinnasto",
+      "https://salonmarjoahola.fi/toimipisteet"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/salonmarjoahola",
+    "lat": 63.837156,
+    "lng": 23.134305,
+    "embed": true
+  },
+  {
+    "id": "my-moveon-kokkola",
+    "name": "My Moveon",
+    "area": "kokkola",
+    "address": "Pitkänsillankatu 10, 67100 Kokkola",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hierontamoveon.fi/",
+    "bookingUrl": "https://slotti.fi/booking/mymoveon/",
+    "bookingPlatform": "other",
+    "phone": "040 0153593",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 90 min",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hierontamoveon.fi/hieroja-hinnasto-kokkola/",
+    "sourceUrls": [
+      "https://www.hierontamoveon.fi/hieroja-hinnasto-kokkola/",
+      "https://www.hierontamoveon.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hierontamoveon",
+    "lat": 63.838308,
+    "lng": 23.141059,
+    "embed": true
+  },
+  {
+    "id": "tuijan-terveyshoitola-kokkola",
+    "name": "Tuijan terveyshoitola",
+    "area": "kokkola",
+    "address": "Kauppatori 2, 67100 Kokkola",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hierojakokkola.fi/",
+    "bookingUrl": "https://vello.fi/tuijan-terveyshoitola/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Osahieronta",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Puolihieronta",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokohieronta 1,5 h",
+        "amount": 88,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hierojakokkola.fi/hinnasto/",
+    "sourceUrls": [
+      "https://hierojakokkola.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/tuijanterveyshoitolacambridgevalmentajatuija",
+    "lat": 63.839068,
+    "lng": 23.135122,
+    "embed": true
+  },
+  {
+    "id": "m-room-kokkola",
+    "name": "M Room Kokkola",
+    "area": "kokkola",
+    "address": "Isokatu 10, 67100 Kokkola",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/parturit/kokkola/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mroom.com/fi/parturit/kokkola/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/MRoomFinland",
+    "lat": 63.837302,
+    "lng": 23.131273,
+    "embed": false
+  }
+]

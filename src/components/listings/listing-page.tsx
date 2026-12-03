@@ -237,7 +237,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
   // Only areas that have salons for this service (a new area may still be empty).
   const filled = m.areas.filter((a) => listingsFor(m, service, a).length + varaaaiSlugsFor(m, a).length > 0);
   const otherPlaces = isCity ? filled : [m.city, ...filled.filter((a) => a !== place)];
-  const groups = isCity ? m.areas.map((a) => ({ area: a, items: others.filter((o) => o.area === a) })) : [{ area: place, items: others }];
+  const groups = isCity && m.areas.length > 0 ? m.areas.map((a) => ({ area: a, items: others.filter((o) => o.area === a) })) : [{ area: place, items: others }];
   const path = (s: string, pl: string) => pagePath(m, s, pl);
   const guides = relatedGuides(kindOf(m, service), p.locale);
   const mapOwn = await varaaaiMapBusinesses(m, service);
@@ -370,7 +370,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
           {groups.map((g) =>
             g.items.length === 0 ? null : (
               <div key={g.area} className="mt-5">
-                {isCity && (
+                {isCity && m.areas.length > 0 && (
                   <h3 className="mb-3 flex items-baseline justify-between text-lg font-bold text-ink-800">
                     <Link href={path(service, g.area)} className="hover:text-primary-700">{placeName(m, g.area, lang)} →</Link>
                     <span className="text-xs font-medium text-ink-400">{t.areaCount(g.items.length)}</span>
@@ -427,7 +427,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
         </section>
 
         <nav className="grid gap-6 sm:grid-cols-3">
-          <div>
+          <div className={otherPlaces.length === 0 ? "hidden" : undefined}>
             <h2 className="text-sm font-bold uppercase tracking-wide text-ink-400">{t.otherPlaces}</h2>
             <ul className="mt-2 space-y-1">
               {otherPlaces.map((a) => (

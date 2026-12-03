@@ -1,0 +1,788 @@
+[
+  {
+    "id": "studio-cendre-kouvola",
+    "name": "Studio Cendre",
+    "area": "kouvola",
+    "address": "Keskikatu 13, 45100 Kouvola",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://cendre.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/lehtomaenhiuspiste",
+    "bookingPlatform": "other",
+    "phone": "05 378 1480",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri max. 2 cm",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Skinfade pesulla 45 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet hybridit",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymit",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakenne-/geelikynnet",
+        "amount": 94,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uusi kestolakkaus sormiin",
+        "amount": 53,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Klassinen kasvohoito 60 min",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Morsiusmeikki (sis. koemeikin)",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cendre.fi/palvelut/",
+    "sourceUrls": [
+      "https://cendre.fi/",
+      "https://cendre.fi/parturikampaamopalvelut/",
+      "https://cendre.fi/kosmetologipalvelut/",
+      "https://cendre.fi/kynsipalvelut/",
+      "https://cendre.fi/ripsijakulmapalvelut/",
+      "https://cendre.fi/morsiuspalvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/studiocendre",
+    "lat": 60.868643,
+    "lng": 26.705835,
+    "embed": true
+  },
+  {
+    "id": "studio-taika-kouvola",
+    "name": "Studio Taika",
+    "area": "kouvola",
+    "address": "Kouvolankatu 10, 45100 Kouvola",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.studiotaika.fi/",
+    "bookingUrl": "https://www.studiotaika.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "050 3639 329",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiotaika.fi/",
+      "https://www.studiotaika.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61557559113266",
+    "lat": 60.867981,
+    "lng": 26.700559,
+    "embed": true
+  },
+  {
+    "id": "salon-evira-kouvola",
+    "name": "Parturi-Kampaamo Salon Evira",
+    "area": "kouvola",
+    "address": "Salpausselänkatu 31, 45100 Kouvola",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.parturikampaamosalonevira.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "05 311 6207",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.parturikampaamosalonevira.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/SalonEvira",
+    "lat": 60.87026,
+    "lng": 26.707294,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-soolo-kouvola",
+    "name": "Parturi-Kampaamo Soolo",
+    "area": "kouvola",
+    "address": "Salpausselänkatu 34, 45100 Kouvola",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.pksoolo.fi/",
+    "bookingUrl": "https://www.pksoolo.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "050 387 0600",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.pksoolo.fi/",
+      "https://www.pksoolo.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kampaamosoolo",
+    "lat": 60.87084,
+    "lng": 26.707028,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-boost-kouvola",
+    "name": "Parturi-kampaamo BOOST",
+    "area": "kouvola",
+    "address": "Hallituskatu 8, 45100 Kouvola",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.boostkouvola.fi/",
+    "bookingUrl": "https://www.boostkouvola.fi/hinnasto-ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "050 369 2890",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.boostkouvola.fi/",
+      "https://www.boostkouvola.fi/hinnasto-ajanvaraus/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/boostkouvola",
+    "lat": 60.866917,
+    "lng": 26.702585,
+    "embed": true
+  },
+  {
+    "id": "studio-black-beauty-kouvola",
+    "name": "Studio Black Beauty",
+    "area": "kouvola",
+    "address": "Kappelikatu 11, 45130 Kouvola",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://studioblackbeauty.fi/",
+    "bookingUrl": "https://studioblackbeauty.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "044 927 2955",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelikynnet (oman kynnen pituudella)",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelirakennekynnet (lisäpituudella)",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet (yksivärinen)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripset",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset tai hybridit",
+        "amount": 129,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studioblackbeauty.fi/palvelut/",
+    "sourceUrls": [
+      "https://studioblackbeauty.fi/palvelut/",
+      "https://studioblackbeauty.fi/yhteystiedot/",
+      "https://studioblackbeauty.fi/palvelut/ripsienpidennys-2/",
+      "https://studioblackbeauty.fi/palvelut/microblading-2/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/blackbeautyAnna",
+    "lat": 60.869265,
+    "lng": 26.685423,
+    "embed": true
+  },
+  {
+    "id": "janinas-beauty-kouvola",
+    "name": "Janina's Beauty",
+    "area": "kouvola",
+    "address": "Kappelikatu 8, 45130 Kouvola",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://janinasbeauty.com/",
+    "bookingUrl": "https://varaa.timma.fi/janinasbeauty",
+    "bookingPlatform": "timma",
+    "phone": "040 726 1996",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito mekaanisella ihonpuhdistuksella",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridiripsienpidennykset",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennykset",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus uudet",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Luonnonkynnen geelaus uudet",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 45 min",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://janinasbeauty.com/hinnasto/",
+    "sourceUrls": [
+      "https://janinasbeauty.com/",
+      "https://janinasbeauty.com/yhteystiedot-2/",
+      "https://janinasbeauty.com/hinnasto/",
+      "https://janinasbeauty.com/ajanvaraus/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/1458817114431914",
+    "lat": 60.868644,
+    "lng": 26.68384,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "kauneus-ja-lymfahoitola-taru-asikainen-kouvola",
+    "name": "Kauneus- ja Lymfahoitola Taru Asikainen",
+    "area": "kouvola",
+    "address": "Kauppalankatu 15 B, 1. krs., 45100 Kouvola",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneusjalymfataruasikainen.fi/",
+    "bookingUrl": "https://www.kauneusjalymfataruasikainen.fi/yhteydenotto",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus (kuorinta, puhdistus, naamio)",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito (kuorinta, pitkä hieronta, naamio)",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikki",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Shellac-kestolakkaus",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivi-kokovartalohieronta",
+        "amount": 68,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneusjalymfataruasikainen.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.kauneusjalymfataruasikainen.fi/palvelut",
+      "https://www.kauneusjalymfataruasikainen.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/175765882502893",
+    "lat": 60.87038,
+    "lng": 26.704325,
+    "embed": false
+  },
+  {
+    "id": "beauty-anniina-kouvola",
+    "name": "Beauty Anniina",
+    "area": "kouvola",
+    "address": "Salpausselänkatu 47, 45100 Kouvola",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "https://beautyanniinakouvola.fi/",
+    "bookingUrl": "https://varaa.timma.fi/beautyanniinakouvola",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennykset, uudet",
+        "amount": 107,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyanniinakouvola.fi/kasvohoidot-kouvola",
+    "sourceUrls": [
+      "https://beautyanniinakouvola.fi/",
+      "https://beautyanniinakouvola.fi/kasvohoidot-kouvola",
+      "https://beautyanniinakouvola.fi/ripsienpidennykset-kouvola"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/BeautyAnniina",
+    "lat": 60.870262,
+    "lng": 26.710504,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "hiuspalvelu-prisma-kouvola",
+    "name": "Hiuspalvelu Prisma Kouvola",
+    "area": "kouvola",
+    "address": "Tommolankatu 9, 45130 Kouvola",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://ksohiuspalvelu.fi/toimipaikat/prisma-kouvola",
+    "bookingUrl": "https://www.phorest.com/salon/ksohiuspalveluprismakouvola/account/login?onLogin=account",
+    "bookingPlatform": "other",
+    "phone": "010 763 5305",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 40.9,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri",
+        "amount": 84.9,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ksohiuspalvelu.fi/hinnasto",
+    "sourceUrls": [
+      "https://ksohiuspalvelu.fi/toimipaikat/prisma-kouvola",
+      "https://ksohiuspalvelu.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hiuspalvelukouvola",
+    "lat": 60.871898,
+    "lng": 26.655366,
+    "embed": true
+  },
+  {
+    "id": "hiuspalvelu-manski-kouvola",
+    "name": "Hiuspalvelu Manski",
+    "area": "kouvola",
+    "address": "Kauppalankatu 3, 45100 Kouvola",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://ksohiuspalvelu.fi/toimipaikat/manski",
+    "bookingUrl": "https://www.phorest.com/salon/ksohiuspalvelumanski/account/login?onLogin=account",
+    "bookingPlatform": "other",
+    "phone": "010 762 4285",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 40.9,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri",
+        "amount": 84.9,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ksohiuspalvelu.fi/hinnasto",
+    "sourceUrls": [
+      "https://ksohiuspalvelu.fi/toimipaikat/manski",
+      "https://ksohiuspalvelu.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hiuspalvelukouvola",
+    "lat": 60.868387,
+    "lng": 26.704621,
+    "embed": true
+  },
+  {
+    "id": "m-room-kouvolankatu-kouvola",
+    "name": "M Room Barbershop Kouvolankatu",
+    "area": "kouvola",
+    "address": "Kouvolankatu 20, 45100 Kouvola",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/en/shops/kouvola/kouvolankatu/",
+    "bookingUrl": "https://my.mroom.com/barbershop/17",
+    "bookingPlatform": "own",
+    "phone": "044 734 0029",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Buzz Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/en/shops/kouvola/kouvolankatu/",
+    "sourceUrls": [
+      "https://mroom.com/fi/en/shops/kouvola/kouvolankatu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.868197,
+    "lng": 26.704288,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-sari-karhu-kouvola",
+    "name": "Parturi-kampaamo Sari Karhu",
+    "area": "kouvola",
+    "address": "Utinkatu 14, 45200 Kouvola",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.parturikampaamosarikarhu.fi/",
+    "bookingUrl": "https://www.parturikampaamosarikarhu.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.parturikampaamosarikarhu.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.87289,
+    "lng": 26.733805,
+    "embed": true
+  },
+  {
+    "id": "koulutettu-hieroja-tiinamaija-kouvola",
+    "name": "Koulutettu hieroja Tiinamaija",
+    "area": "kouvola",
+    "address": "Salpausselänkatu 22 C, 45100 Kouvola",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.tiinamaija.com/",
+    "bookingUrl": "https://vello.fi/tiinamaija",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 25 min",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 80 min",
+        "amount": 77,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tiinamaija.com/",
+    "sourceUrls": [
+      "https://www.tiinamaija.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.870956,
+    "lng": 26.700812,
+    "embed": true
+  },
+  {
+    "id": "rela-hierojat-kouvola",
+    "name": "Rela-hierojat Kouvola",
+    "area": "kouvola",
+    "address": "Ilmarinkuja 3, 45100 Kouvola",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.relahierojat.fi/hieronta/kouvola/hieronta-kouvola/",
+    "bookingUrl": "https://www.relahierojat.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.relahierojat.fi/hieronta/kouvola/hieronta-kouvola/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/relahierojat1",
+    "lat": 60.870927,
+    "lng": 26.712696,
+    "embed": false
+  },
+  {
+    "id": "hierontaoj-kouvola",
+    "name": "HierontaOJ",
+    "area": "kouvola",
+    "address": "Hallituskatu 5, 45100 Kouvola",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hierontaoj.com/",
+    "bookingUrl": "https://www.nettiaika.fi/hierontaOJ",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hierontaoj.com/hinnoittelu/",
+    "sourceUrls": [
+      "https://www.hierontaoj.com/",
+      "https://www.hierontaoj.com/hinnoittelu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.866701,
+    "lng": 26.705759,
+    "embed": true
+  },
+  {
+    "id": "urheiluhieroja-elina-kouvola",
+    "name": "Urheiluhieroja Elina",
+    "area": "kouvola",
+    "address": "Keskikatu 13, 45100 Kouvola",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.urheiluhierojaelina.fi/",
+    "bookingUrl": "https://slotti.fi/booking/urheiluhierojaelina/#/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 63,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.urheiluhierojaelina.fi/Hinnasto/",
+    "sourceUrls": [
+      "https://www.urheiluhierojaelina.fi/",
+      "https://www.urheiluhierojaelina.fi/Hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/61555020519343",
+    "lat": 60.868643,
+    "lng": 26.705835,
+    "embed": true
+  }
+]

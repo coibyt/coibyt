@@ -1,0 +1,924 @@
+[
+  {
+    "id": "kauneuskeskus-pinjami-hameenlinna",
+    "name": "Kauneuskeskus Pinjami",
+    "area": "hameenlinna",
+    "address": "Eteläkatu 9 (sisäpiha), 13100 Hämeenlinna",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://pinjami.fi",
+    "bookingUrl": "https://pinjami.fi/pages/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "03 612 5000",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 111,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Shellac-kestolakkaus (yksivärinen)",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60 min",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Aromahieronta 75 min",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pinjami.fi/pages/kasvohoidot",
+    "sourceUrls": [
+      "https://pinjami.fi",
+      "https://pinjami.fi/pages/kasvohoidot",
+      "https://pinjami.fi/pages/kasihoidot-ja-kynnet",
+      "https://pinjami.fi/pages/vartalohoidot"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/pinjami.fi",
+    "lat": 60.993784,
+    "lng": 24.462014,
+    "embed": false
+  },
+  {
+    "id": "hiusstudio-muoto-hameenlinna",
+    "name": "HiusStudio Muoto",
+    "area": "hameenlinna",
+    "address": "Kaivokatu 1, Paasiaukio, 13100 Hämeenlinna",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.muotokampaamo.fi",
+    "bookingUrl": "https://www.muotokampaamo.fi/varaa-aika",
+    "bookingPlatform": "own",
+    "phone": "03 682 8154",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.muotokampaamo.fi",
+      "https://www.muotokampaamo.fi/hiusstudio-muoto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hiusstudiomuoto",
+    "lat": 60.993288,
+    "lng": 24.458235,
+    "embed": true
+  },
+  {
+    "id": "m-room-hameenlinna",
+    "name": "M Room Hämeenlinna",
+    "area": "hameenlinna",
+    "address": "Hallituskatu 22, 13100 Hämeenlinna",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/?p=806",
+    "bookingUrl": "https://my.mroom.com",
+    "bookingPlatform": "own",
+    "phone": "050 599 6802",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut (hiustenleikkaus)",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Buzz Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/?p=806",
+    "sourceUrls": [
+      "https://mroom.com/fi/?p=806"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.996721,
+    "lng": 24.462365,
+    "embed": true
+  },
+  {
+    "id": "kauneushuone-valentina-hameenlinna",
+    "name": "Kauneushuone Valentina",
+    "area": "hameenlinna",
+    "address": "Arvi Kariston katu 13, 13100 Hämeenlinna",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://khvalentina.fi/kauneushoitola-hameenlinna/",
+    "bookingUrl": "https://khvalentina.fi/varaa-aika/",
+    "bookingPlatform": "own",
+    "phone": "050 320 1020",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet ripsienpidennykset",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsihuolto",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uudet",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet",
+        "amount": 91,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus (kampaamo)",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus",
+        "amount": 105,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus (parturi)",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://khvalentina.fi/kauneushoitola-hameenlinna/",
+    "sourceUrls": [
+      "https://khvalentina.fi/kauneushoitola-hameenlinna/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneushuonevalentina",
+    "lat": 60.998773,
+    "lng": 24.469745,
+    "embed": true
+  },
+  {
+    "id": "kasarmi-14-hameenlinna",
+    "name": "Kasarmi 14",
+    "area": "hameenlinna",
+    "address": "Kasarmi 14, 13100 Hämeenlinna",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.kasarmi14.fi/",
+    "bookingUrl": "https://www.kasarmi14.fi/ajanvaraus/ajanvaraus-parturi-kampaamoon",
+    "bookingPlatform": "own",
+    "phone": "045 7730 3103",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus/mallinmuutos (sis. pesu)",
+        "amount": 56,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus (sis. pesu)",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito 75 min",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Shellac-kestolakkaus",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet ripsienpidennykset",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsihuolto 60 min",
+        "amount": 71,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kasarmi14.fi/parturi-kampaamon-hinnasto-",
+    "sourceUrls": [
+      "https://www.kasarmi14.fi/parturi-kampaamon-hinnasto-",
+      "https://www.kasarmi14.fi/kosmetologin-hinnasto",
+      "https://www.kasarmi14.fi/hierojien-hinnastot",
+      "https://www.kasarmi14.fi/ripsienpidennysten-hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kasarmi14",
+    "lat": 60.992721,
+    "lng": 24.454414,
+    "embed": true
+  },
+  {
+    "id": "glow-lounge-hameenlinna",
+    "name": "Glow Lounge",
+    "area": "hameenlinna",
+    "address": "Palokunnankatu 6, 13100 Hämeenlinna",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://www.glowlounge.fi/",
+    "bookingUrl": "https://www.glowlounge.fi/varaa-aika",
+    "bookingPlatform": "own",
+    "phone": "045 270 4335",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsihuolto volyymi 60 min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.glowlounge.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.glowlounge.fi/palvelut/ripsienpidennykset",
+      "https://www.glowlounge.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.996346,
+    "lng": 24.470106,
+    "embed": true
+  },
+  {
+    "id": "artemis-hameenlinna",
+    "name": "Artemis City Spa",
+    "area": "hameenlinna",
+    "address": "Palokunnankatu 15 F, 13100 Hämeenlinna",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://artemishoitola.fi/",
+    "bookingUrl": "https://varaa.timma.fi/artemis",
+    "bookingPlatform": "timma",
+    "phone": "050 433 4000",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Yksilöllinen kasvohoito 60 min",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Syväpuhdistava kasvohoito 60 min",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uusi",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://artemishoitola.fi/palvelusivu/",
+    "sourceUrls": [
+      "https://artemishoitola.fi/",
+      "https://artemishoitola.fi/palvelusivu/",
+      "https://artemishoitola.fi/klassinen-hieronta/",
+      "https://artemishoitola.fi/kasihoidot-ja-kynnet/",
+      "https://artemishoitola.fi/ripsienpidennykset/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/artemishoitola",
+    "lat": 60.994761,
+    "lng": 24.46373,
+    "embed": true
+  },
+  {
+    "id": "dali-silver-star-hameenlinna",
+    "name": "Dali Silver Star",
+    "area": "hameenlinna",
+    "address": "Palokunnankatu 10, Hämeenlinna",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://dalisilverstar.webnode.fi/",
+    "bookingUrl": "https://dalisilverstar.webnode.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "03 653 3644",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus (sis. föönaus)",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus (parturi)",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Yhdistelmähieronta 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Yhdistelmähieronta 60 min",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dalisilverstar.webnode.fi/hinnasto/",
+    "sourceUrls": [
+      "https://dalisilverstar.webnode.fi/yhteystiedot/",
+      "https://dalisilverstar.webnode.fi/hinnasto/",
+      "https://dalisilverstar.webnode.fi/kynsiteknikon-palvelut3/",
+      "https://dalisilverstar.webnode.fi/hierontapalvelut2/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/dalisilverstar",
+    "lat": 60.996189,
+    "lng": 24.469237,
+    "embed": false
+  },
+  {
+    "id": "salon-violet-hameenlinna",
+    "name": "Salon Violet",
+    "area": "hameenlinna",
+    "address": "Sibeliuksenkatu 1, 13100 Hämeenlinna",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.salonviolet.fi/",
+    "bookingUrl": "https://www.salonviolet.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "044 747 4090",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset ripset",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymiripset",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uudet",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito ihosi tarpeiden mukaan 60 min",
+        "amount": 91,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonviolet.fi/",
+    "sourceUrls": [
+      "https://www.salonviolet.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/393800410706386",
+    "lat": 60.994762,
+    "lng": 24.465018,
+    "embed": false
+  },
+  {
+    "id": "bella-primavera-hameenlinna",
+    "name": "Bella Primavera",
+    "area": "hameenlinna",
+    "address": "Palokunnankatu 10, 13100 Hämeenlinna",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.bellaprimavera.net/",
+    "bookingUrl": "https://varaa.timma.fi/bellaprimavera",
+    "bookingPlatform": "timma",
+    "phone": "050 326 1271",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bellaprimavera.net/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/bellaprimavera.jaana",
+    "lat": 60.996189,
+    "lng": 24.469237,
+    "embed": true
+  },
+  {
+    "id": "martzan-hiusmesta-hameenlinna",
+    "name": "Martzan Hiusmesta",
+    "area": "hameenlinna",
+    "address": "Palokunnankatu 7, 13100 Hämeenlinna",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.martzanhiusmesta.fi/",
+    "bookingUrl": "https://www.martzanhiusmesta.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "03 716 0021",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.martzanhiusmesta.fi/",
+      "https://www.martzanhiusmesta.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/martzanhiusmesta",
+    "lat": 60.995772,
+    "lng": 24.469206,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-sibe-hameenlinna",
+    "name": "Parturi-kampaamo Sibe",
+    "area": "hameenlinna",
+    "address": "Hallituskatu 24, 13100 Hämeenlinna",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.parturikampaamosibe.fi/",
+    "bookingUrl": "https://www.parturikampaamosibe.fi/varaa",
+    "bookingPlatform": "booksalon",
+    "phone": "044 065 3222",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (sis. pesun)",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus (sis. pesun)",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripset, uudet",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset, uudet",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.parturikampaamosibe.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.parturikampaamosibe.fi/",
+      "https://www.parturikampaamosibe.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/pakasibe",
+    "lat": 60.996555,
+    "lng": 24.461611,
+    "embed": true
+  },
+  {
+    "id": "promen-barbers-hameenlinna",
+    "name": "ProMen Barbers",
+    "area": "hameenlinna",
+    "address": "Eteläkatu 14, Tavastila Kauppakeskus, 13300 Hämeenlinna",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.promenbarbers.fi/",
+    "bookingUrl": "https://www.promenbarbers.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "040 632 5655",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.promenbarbers.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.993719,
+    "lng": 24.459761,
+    "embed": true
+  },
+  {
+    "id": "blomma-day-spa-hameenlinna",
+    "name": "Blomma Day Spa",
+    "area": "hameenlinna",
+    "address": "Kasarmikatu 9 LH 3, 13100 Hämeenlinna",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://blommadayspa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "040 159 8212",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Esse Express 30 min",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Esse Experience 75 min",
+        "amount": 106.5,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 37.5,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta koko vartalolle 75 min",
+        "amount": 74,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://blommadayspa.fi/",
+    "sourceUrls": [
+      "https://blommadayspa.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/338842583552230",
+    "lat": 60.996013,
+    "lng": 24.461424,
+    "embed": false
+  },
+  {
+    "id": "kauneushoitola-magic-hameenlinna",
+    "name": "Kauneushoitola Magic",
+    "area": "hameenlinna",
+    "address": "Raatihuoneenkatu 4, 13100 Hämeenlinna",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneushoitolamagic.fi/",
+    "bookingUrl": "https://nettiaika.fi/KauneushoitolaMagic#/",
+    "bookingPlatform": "other",
+    "phone": "040 188 1321",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Beaute Aromatique -kasvohoito 1 h",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Age Firming -kasvohoito 1 h",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushoitolamagic.fi/kasvohoito-hameenlinna",
+    "sourceUrls": [
+      "https://www.kauneushoitolamagic.fi/kasvohoito-hameenlinna"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneushoitolamagic",
+    "lat": 60.997396,
+    "lng": 24.469852,
+    "embed": true
+  },
+  {
+    "id": "hemma-hameenlinna",
+    "name": "Hemma Hair Salon & Lifestyle Café",
+    "area": "hameenlinna",
+    "address": "Raatihuoneenkatu 29, 13100 Hämeenlinna",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hemmahml.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hemma",
+    "bookingPlatform": "timma",
+    "phone": "010 311 3551",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 45 min",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Juhlakampaus",
+        "amount": 92,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus 30 min",
+        "amount": 34,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hemmahml.fi/",
+    "sourceUrls": [
+      "https://www.hemmahml.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hemmahairsalonandlifestylecafe",
+    "lat": 60.995061,
+    "lng": 24.460825,
+    "embed": true
+  },
+  {
+    "id": "hius-ja-kauneushuone-kristalli-hameenlinna",
+    "name": "Hius- ja Kauneushuone Kristalli",
+    "area": "hameenlinna",
+    "address": "Raatihuoneenkatu 31, 13100 Hämeenlinna",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://khkristalli.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/hiusjakauneushuonekristalli",
+    "bookingPlatform": "timma",
+    "phone": "040 548 2345",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 36,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Klassinen kasvohoito",
+        "amount": 82,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 95,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen, uudet",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi, uudet",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Ilta-/juhlameikki",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 205,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://khkristalli.fi/hinnasto",
+    "sourceUrls": [
+      "https://khkristalli.fi/",
+      "https://khkristalli.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hiusjakauneushuonekristalli",
+    "lat": 60.994813,
+    "lng": 24.459482,
+    "embed": true
+  },
+  {
+    "id": "beauty-luvie-hameenlinna",
+    "name": "Beauty Luvie",
+    "area": "hameenlinna",
+    "address": "Kaivokatu 1, 13100 Hämeenlinna",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo"
+    ],
+    "website": "https://www.beautyluvie.fi/",
+    "bookingUrl": "https://varaa.timma.fi/beautyluvie",
+    "bookingPlatform": "timma",
+    "phone": "044 249 0535",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyluvie.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.993288,
+    "lng": 24.458235,
+    "embed": true
+  }
+]

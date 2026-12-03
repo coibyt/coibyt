@@ -1,0 +1,742 @@
+[
+  {
+    "id": "salon-amelie-pori",
+    "name": "Salon Amelie",
+    "area": "pori",
+    "address": "Eteläpuisto 17, Pori",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://salonamelie.fi/",
+    "bookingUrl": "https://varaa.timma.fi/salonamelie",
+    "bookingPlatform": "timma",
+    "phone": "02 633 2696",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri (enintään 3 cm)",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Leikkaus",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripset, uudet",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhla-/iltameikki",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Morsiusmeikki (sis. harjoitusmeikin)",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonamelie.fi/",
+    "sourceUrls": [
+      "https://salonamelie.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/salonamelie1",
+    "lat": 61.483336,
+    "lng": 21.790214,
+    "embed": true
+  },
+  {
+    "id": "pramea-hair-design-pori",
+    "name": "Pramea Hair Design",
+    "area": "pori",
+    "address": "Yrjönkatu 5, 28100 Pori",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.prameahairdesign.fi/",
+    "bookingUrl": "https://varaa.timma.fi/prameahairdesign",
+    "bookingPlatform": "timma",
+    "phone": "044 245 3122",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus 45 min",
+        "amount": 52,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus 30 min",
+        "amount": 35.5,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 66,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 148,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.prameahairdesign.fi/",
+    "sourceUrls": [
+      "https://www.prameahairdesign.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/100964728016729",
+    "lat": 61.488514,
+    "lng": 21.798862,
+    "embed": true
+  },
+  {
+    "id": "profile-hair-beauty-pori",
+    "name": "Profile Hair & Beauty",
+    "area": "pori",
+    "address": "Yrjönkatu 24, 28100 Pori",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.profilehair.fi/",
+    "bookingUrl": "https://profilehair.asioi.fi/ajanvaraus/phase-one/pob_id/1",
+    "bookingPlatform": "other",
+    "phone": "02 632 6665",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsipidennys",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsipidennys",
+        "amount": 138,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikki 60 min",
+        "amount": 71,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki 75 min",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.profilehair.fi/kauneuspalvelut",
+    "sourceUrls": [
+      "https://www.profilehair.fi/",
+      "https://www.profilehair.fi/kauneuspalvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profilehair.fi",
+    "lat": 61.481986,
+    "lng": 21.796268,
+    "embed": true
+  },
+  {
+    "id": "wehair-pori",
+    "name": "WeHair Pori",
+    "area": "pori",
+    "address": "Hevoshaankatu 7 C, 28600 Pori",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.wehairpori.fi/",
+    "bookingUrl": "https://www.wehairpori.fi/index.php/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "044 788 0808",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus 45 min",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiusten leikkaus 30 min",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymiripset",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uudet",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet",
+        "amount": 76,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito 60 min",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.wehairpori.fi/index.php/palvelut-hinnasto/",
+    "sourceUrls": [
+      "https://www.wehairpori.fi/",
+      "https://www.wehairpori.fi/index.php/palvelut-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/wehairpori",
+    "lat": 61.493409,
+    "lng": 21.743378,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "porin-hius-ja-kauneusklinikka-pori",
+    "name": "Porin Hius- ja Kauneusklinikka",
+    "area": "pori",
+    "address": "Valtakatu 6, 28100 Pori",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.porinhiusklinikka.fi/",
+    "bookingUrl": "https://booksalon.fi/porin-hius-ja-kauneusklinikka/step/1",
+    "bookingPlatform": "booksalon",
+    "phone": "02 632 5301",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.porinhiusklinikka.fi/",
+      "https://www.porinhiusklinikka.fi/hyvinvointipalvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hiusjakauneus",
+    "lat": 61.487637,
+    "lng": 21.798073,
+    "embed": true
+  },
+  {
+    "id": "kauneushuone-valotar-pori",
+    "name": "Kauneushuone Valotar",
+    "area": "pori",
+    "address": "Pohjoispuisto 3, 28100 Pori",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneushuonevalotar.fi/",
+    "bookingUrl": "https://phorest.com/book/salons/kauneushuonevalotar",
+    "bookingPlatform": "other",
+    "phone": "+358 44 770 0773",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Esse Experience -kasvohoito 60 min",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Intialainen päänhieronta 45 min",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki 60 min",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 139,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushuonevalotar.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.kauneushuonevalotar.fi/",
+      "https://www.kauneushuonevalotar.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneushuonevalotar",
+    "lat": 61.487614,
+    "lng": 21.792354,
+    "embed": true
+  },
+  {
+    "id": "wiilaus-pori",
+    "name": "WiilaUs",
+    "area": "pori",
+    "address": "Yrjönkatu 10, 28100 Pori",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://wiilaus.fi/",
+    "bookingUrl": "https://booksalon.fi/wiilaus",
+    "bookingPlatform": "booksalon",
+    "phone": "040 179 5677",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://wiilaus.fi/",
+      "https://wiilaus.fi/ripsienpidennys/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.48611,
+    "lng": 21.798149,
+    "embed": true
+  },
+  {
+    "id": "hoitola-kauneuspiste-pori",
+    "name": "Hoitola Kauneuspiste",
+    "area": "pori",
+    "address": "Mikonkatu 24, 28100 Pori",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.hoitolakauneuspiste.fi/",
+    "bookingUrl": "https://www.varaaheti.fi/hoitolakauneuspiste/fi",
+    "bookingPlatform": "varaaheti",
+    "phone": "02 641 6445",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hoitolakauneuspiste.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/1776874029297144",
+    "lat": 61.484002,
+    "lng": 21.785953,
+    "embed": true
+  },
+  {
+    "id": "nailsbydanny-pori",
+    "name": "Nailsbydanny",
+    "area": "pori",
+    "address": "Antinkatu 13, 28100 Pori",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://nailsbydanny.fi/",
+    "bookingUrl": "https://booksalon.fi/nailsbydanny-1",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uudet",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nailsbydanny.fi/",
+    "sourceUrls": [
+      "https://nailsbydanny.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.486519,
+    "lng": 21.795447,
+    "embed": true
+  },
+  {
+    "id": "studio-6-0-pori",
+    "name": "Studio 6.0",
+    "area": "pori",
+    "address": "Yrjönkatu 25, Pori",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://studiopori.fi/",
+    "bookingUrl": "https://booksalon.fi/studio-60",
+    "bookingPlatform": "booksalon",
+    "phone": "045 203 8558",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiopori.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/61555319453731",
+    "lat": 61.482477,
+    "lng": 21.796138,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "hiusstudio-roslen-pori",
+    "name": "HiusStudio Roslen",
+    "area": "pori",
+    "address": "Kalevanpuisto 51, 28120 Pori",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://hiusstudioroslen.com/",
+    "bookingUrl": "https://timma.fi/hiusstudioroslen",
+    "bookingPlatform": "timma",
+    "phone": "02 6410260",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 32,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 46,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hiusstudioroslen.com/kynnetripset",
+    "sourceUrls": [
+      "https://hiusstudioroslen.com/",
+      "https://hiusstudioroslen.com/kampaamopalvelut",
+      "https://hiusstudioroslen.com/kynnetripset"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.483183,
+    "lng": 21.763033,
+    "embed": true
+  },
+  {
+    "id": "hyvinvointicenter-pori",
+    "name": "Hyvinvointicenter",
+    "area": "pori",
+    "address": "Yrjönkatu 8, 28100 Pori",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://hyvinvointicenter.fi/",
+    "bookingUrl": "https://www.varaaheti.fi/hyvinvointicenter/fi",
+    "bookingPlatform": "varaaheti",
+    "phone": "040 505 5640",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 45 min",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hyvinvointicenter.fi/hieronta/",
+    "sourceUrls": [
+      "https://hyvinvointicenter.fi/kosmetologin-palvelut/",
+      "https://hyvinvointicenter.fi/hieronta/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.486829,
+    "lng": 21.798477,
+    "embed": true
+  },
+  {
+    "id": "liikunta-ja-hyvinvointipalvelu-movena-pori",
+    "name": "Liikunta- ja hyvinvointipalvelu Movena",
+    "area": "pori",
+    "address": "Pohjoispuisto 3, 28100 Pori",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.movena.fi/",
+    "bookingUrl": "https://timma.fi/fiini?category=2050",
+    "bookingPlatform": "timma",
+    "phone": "044 051 7942",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 54,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.movena.fi/hieronta",
+    "sourceUrls": [
+      "https://www.movena.fi/hieronta"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/liikuntajahyvinvointipalvelumovena",
+    "lat": 61.487614,
+    "lng": 21.792354,
+    "embed": true
+  },
+  {
+    "id": "sun-aika-pori",
+    "name": "Sun Aika",
+    "area": "pori",
+    "address": "Yrjönkatu 20, Pori",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.sunaika.fi/",
+    "bookingUrl": "https://varaa.timma.fi/sunaika",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kosteuttava Pihla -kasvohoito 1 h",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (sis. pesun)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus (sis. pesun)",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sunaika.fi/hinnasto/hinnat-hieronta/",
+    "sourceUrls": [
+      "https://www.sunaika.fi/yhteystiedot/",
+      "https://www.sunaika.fi/hinnasto/kosmetologin-hinnasto/",
+      "https://www.sunaika.fi/hinnasto/parturi-kampaajan-hinnasto/",
+      "https://www.sunaika.fi/hinnasto/hinnat-hieronta/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/sunaikapori",
+    "lat": 61.483364,
+    "lng": 21.796855,
+    "embed": true
+  },
+  {
+    "id": "ihair-pori",
+    "name": "iHair",
+    "area": "pori",
+    "address": "Yrjönkatu 19, 28100 Pori",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.ihair.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "044 750 6500",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ihair.fi/en"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/ihairpori",
+    "lat": 61.483188,
+    "lng": 21.796046,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-cata-pori",
+    "name": "Parturi-Kampaamo Cata",
+    "area": "pori",
+    "address": "Tasavallankatu 3A, 28100 Pori",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.pkcata.fi/",
+    "bookingUrl": "https://www.pkcata.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "02 632 5622",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus 45 min",
+        "amount": 47,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiusten leikkaus 30 min",
+        "amount": 33,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.pkcata.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.pkcata.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61559311101898",
+    "lat": 61.480275,
+    "lng": 21.78938,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-johanna-pori",
+    "name": "Parturi-kampaamo Johanna",
+    "area": "pori",
+    "address": "Yrjönkatu 22, kauppakäytävä 2.krs, 28100 Pori",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.kampaajapori.fi/",
+    "bookingUrl": "https://booksalon.fi/parturi-kampaamo-johanna/step/1",
+    "bookingPlatform": "booksalon",
+    "phone": "02 632 5706",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus 45 min",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri",
+        "amount": 84.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Leikkaus 30 min",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kampaajapori.fi/hinnasto.html",
+    "sourceUrls": [
+      "https://www.kampaajapori.fi/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.482738,
+    "lng": 21.79673,
+    "embed": true
+  }
+]

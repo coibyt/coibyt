@@ -1,0 +1,768 @@
+[
+  {
+    "id": "xaly-kauneushoitola-hyvinkaa",
+    "name": "Xaly Kauneushoitola",
+    "area": "hyvinkaa",
+    "address": "Hämeenkatu 20, LH 3, 05800 Hyvinkää",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.xalykauneushoitola.fi/",
+    "bookingUrl": "https://booksalon.fi/salon/xaly-kauneushoitola",
+    "bookingPlatform": "booksalon",
+    "phone": "040-1647778",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset ripsienpidennykset",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymiripset",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kynsien geelilakkaus (yksivärinen)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet, lyhyet",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito, ultraäänipuhdistus",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.xalykauneushoitola.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.xalykauneushoitola.fi/",
+      "https://www.xalykauneushoitola.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.63423,
+    "lng": 24.8653,
+    "embed": true
+  },
+  {
+    "id": "hyvinkaan-hoitola-hyvinkaa",
+    "name": "Hyvinkään hoitola (Kehonhuolto Jumissa)",
+    "area": "hyvinkaa",
+    "address": "Torikatu 6-8, 05800 Hyvinkää",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://jumissa.fi/hyvinkaa/",
+    "bookingUrl": "https://jumissa.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "044 970 5192",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridi ripsienpidennys",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymi ripsienpidennykset",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kynsien kestolakkaus",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokohieronta 90 min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvojen ihon puhdistus",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito ihotyypin mukaan",
+        "amount": 88,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://jumissa.fi/hyvinkaa/",
+    "sourceUrls": [
+      "https://jumissa.fi/hyvinkaa/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kehonhuoltojumissa",
+    "lat": 60.631998,
+    "lng": 24.86659,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-pioni-hyvinkaa",
+    "name": "Parturi-Kampaamo Pioni",
+    "area": "hyvinkaa",
+    "address": "Uudenmaankatu 12, 05800 Hyvinkää",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.parturikampaamopioni.fi/",
+    "bookingUrl": "https://booksalon.fi/parturikampaamopioni",
+    "bookingPlatform": "booksalon",
+    "phone": "050 537 4547",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus 45 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus 30 min",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.parturikampaamopioni.fi/",
+    "sourceUrls": [
+      "https://www.parturikampaamopioni.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61577124360212",
+    "lat": 60.628085,
+    "lng": 24.856718,
+    "embed": true
+  },
+  {
+    "id": "hius-kauneus-tahtitaivas-hyvinkaa",
+    "name": "Hius & Kauneus Tähtitaivas Oy",
+    "area": "hyvinkaa",
+    "address": "Uudenmaankatu 14-16, 05800 Hyvinkää",
+    "services": [
+      "geelikynnet",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://tahtitaivas.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0503402280",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tahtitaivas.fi/en"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hiusjakauneustahtitaivas",
+    "lat": 60.627603,
+    "lng": 24.856185,
+    "embed": false
+  },
+  {
+    "id": "salon-klipsi-emotion-hyvinkaa",
+    "name": "Salon Klipsi Hyvinkää (Emotion)",
+    "area": "hyvinkaa",
+    "address": "Torikatu 9, 05800 Hyvinkää",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://salonklipsi.fi/salon/hyvinkaa-emotion/",
+    "bookingUrl": "http://klipsihyvinkaa.phorest.me/book",
+    "bookingPlatform": "other",
+    "phone": "+358505642442",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamotyö",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturityö",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonklipsi.fi/salon/hyvinkaa-emotion/",
+    "sourceUrls": [
+      "https://salonklipsi.fi/salon/hyvinkaa-emotion/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/salonklipsi",
+    "lat": 60.630257,
+    "lng": 24.86608,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-almond-hyvinkaa",
+    "name": "Kauneushoitola Almond",
+    "area": "hyvinkaa",
+    "address": "Hämeenkatu 13-17, 05800 Hyvinkää",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneushoitola-almond.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/kauneushoitolaalmond",
+    "bookingPlatform": "timma",
+    "phone": "0400 379 119",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymipidennykset, uudet",
+        "amount": 170.5,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus",
+        "amount": 54.5,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hemmotteluhieronta",
+        "amount": 94.6,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Peruspuhdistus kasvoille",
+        "amount": 92.9,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 126.9,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 77.9,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 89.4,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 142.3,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushoitola-almond.fi/kasvohoidot",
+    "sourceUrls": [
+      "https://www.kauneushoitola-almond.fi/meikkaukset",
+      "https://www.kauneushoitola-almond.fi/kasvohoidot",
+      "https://www.kauneushoitola-almond.fi/ripsienpidennykset",
+      "https://www.kauneushoitola-almond.fi/hieronnat",
+      "https://www.kauneushoitola-almond.fi/kynsihoidot"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/386322668088282",
+    "lat": 60.633705,
+    "lng": 24.865684,
+    "embed": true
+  },
+  {
+    "id": "worktrain-hyrina-hyvinkaa",
+    "name": "Work&Train Hyrinä, Hyvinkää",
+    "area": "hyvinkaa",
+    "address": "Hämeenkatu 4, Hyvinkää",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "https://www.hyria.fi/worktrain-hyrina-hyvinkaa",
+    "bookingUrl": "https://varaa.timma.fi/hyrinahyvinkaa",
+    "bookingPlatform": "timma",
+    "phone": "050 566 6175",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus (opiskelijatyö)",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokovartalohieronta (opiskelijatyö)",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus (opiskelijatyö)",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito (opiskelijatyö)",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus (opiskelijatyö)",
+        "amount": 12,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus (ammattilainen)",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki (opiskelijatyö)",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki (ammattilainen)",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hyria.fi/worktrain-hyrina-hyvinkaa",
+    "sourceUrls": [
+      "https://www.hyria.fi/worktrain-hyrina-hyvinkaa"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hyvinvointiklinikkahyrina",
+    "lat": 60.631723,
+    "lng": 24.860218,
+    "embed": true
+  },
+  {
+    "id": "baldan-hyvinkaa",
+    "name": "BALDÁN",
+    "area": "hyvinkaa",
+    "address": "Hämeenkatu 20, 05800 Hyvinkää",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.baldan.fi/",
+    "bookingUrl": "https://booksalon.fi/baldán",
+    "bookingPlatform": "booksalon",
+    "phone": "045 228 3037",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset ripset",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymiripset",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet",
+        "amount": 120.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.baldan.fi/hinnasto.html",
+    "sourceUrls": [
+      "https://www.baldan.fi/hinnasto.html",
+      "https://www.baldan.fi/rakennekynnet.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.63423,
+    "lng": 24.8653,
+    "embed": false
+  },
+  {
+    "id": "elixir-physique-hyvinkaa",
+    "name": "Elixir Physique",
+    "area": "hyvinkaa",
+    "address": "Sillankorvankatu 19, 05810 Hyvinkää",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://elixirphysique.fi/",
+    "bookingUrl": "https://slotti.fi/booking/elixirphysique/#/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 77,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://elixirphysique.fi/hieronta/",
+    "sourceUrls": [
+      "https://elixirphysique.fi/hieronta/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Elixirphysique",
+    "lat": 60.62254,
+    "lng": 24.87324,
+    "embed": true
+  },
+  {
+    "id": "ole-fit-hyvinkaa",
+    "name": "Ole.Fit Hyvinkää",
+    "area": "hyvinkaa",
+    "address": "Hämeenkatu 4, 05800 Hyvinkää",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hyvinkaa.ole.fit/",
+    "bookingUrl": "https://slotti.fi/booking/locofitoy/#/",
+    "bookingPlatform": "other",
+    "phone": "0400470809",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hyvinkaa.ole.fit/palvelut/hieronta-ja-fysioterapia/",
+    "sourceUrls": [
+      "https://www.hyvinkaa.ole.fit/palvelut/hieronta-ja-fysioterapia/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/fithyvinkaa",
+    "lat": 60.631723,
+    "lng": 24.860218,
+    "embed": true
+  },
+  {
+    "id": "pure-med-esthetics-hyvinkaa",
+    "name": "Pure Med Esthetics",
+    "area": "hyvinkaa",
+    "address": "Hämeenkatu 31 Lk 2, 05800 Hyvinkää",
+    "services": [
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.puremedesthetics.fi/",
+    "bookingUrl": "https://phorest.com/salon/puremedesthetics",
+    "bookingPlatform": "other",
+    "phone": "04578375968",
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.puremedesthetics.fi/meikit",
+    "sourceUrls": [
+      "https://www.puremedesthetics.fi/meikit",
+      "https://www.puremedesthetics.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61556731245234",
+    "lat": 60.636037,
+    "lng": 24.868503,
+    "embed": true
+  },
+  {
+    "id": "my-day-spa-hyvinkaa",
+    "name": "My Day Spa",
+    "area": "hyvinkaa",
+    "address": "Hämeenkatu 3, Jussintori, 05800 Hyvinkää",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.mydayspa.fi/",
+    "bookingUrl": "https://slotti.fi/booking/mydayspa/",
+    "bookingPlatform": "other",
+    "phone": "044 5000 466",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen täyspidennys",
+        "amount": 128,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymi täyspidennys",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Purentalihashieronta 45 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Purentalihashieronta 60 min",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Rentouttava kasvohoito",
+        "amount": 86,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 86,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikki",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (ei sis. koemeikkiä)",
+        "amount": 91,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mydayspa.fi/kasvohoidot-hinnasto",
+    "sourceUrls": [
+      "https://www.mydayspa.fi/meikit",
+      "https://www.mydayspa.fi/kasvohoidot-hinnasto",
+      "https://www.mydayspa.fi/meikit-hinnasto",
+      "https://www.mydayspa.fi/ripsipidennykset-hinnasto",
+      "https://www.mydayspa.fi/vartalohoidot-hieronta-hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/mydayspa.fi",
+    "lat": 60.631026,
+    "lng": 24.861237,
+    "embed": true
+  },
+  {
+    "id": "mikail-turkkilainen-parturi-hyvinkaa",
+    "name": "Mikail Turkkilainen Parturi",
+    "area": "hyvinkaa",
+    "address": "Hämeenkatu 21-23, 05800 Hyvinkää",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.mikailparturi.fi/",
+    "bookingUrl": "https://timma.fi/yritys/mikail-parturi-oy",
+    "bookingPlatform": "timma",
+    "phone": "0449364168",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mikailparturi.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.635078,
+    "lng": 24.867505,
+    "embed": true
+  },
+  {
+    "id": "fade-by-amra-hyvinkaa",
+    "name": "Fade by Amra",
+    "area": "hyvinkaa",
+    "address": "Kauppalankatu 2, 05800 Hyvinkää",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.fadebyamra.fi/",
+    "bookingUrl": "https://timma.fi/yritys/fade-by-amra",
+    "bookingPlatform": "timma",
+    "phone": "+358 44 240 4107",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus ja parta",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fadebyamra.fi/",
+    "sourceUrls": [
+      "https://www.fadebyamra.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61589509076649",
+    "lat": 60.632295,
+    "lng": 24.861223,
+    "embed": true
+  },
+  {
+    "id": "m-room-uudenmaankatu-hyvinkaa",
+    "name": "M Room Parturi Uudenmaankatu",
+    "area": "hyvinkaa",
+    "address": "Uudenmaankatu 5-9, Hyvinkää",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/en/shops/hyvinkaa/uudenmaankatu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0504776516",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Cut XL",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Buzz Cut",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/en/shops/hyvinkaa/uudenmaankatu/",
+    "sourceUrls": [
+      "https://mroom.com/fi/en/shops/hyvinkaa/uudenmaankatu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.628626,
+    "lng": 24.856148,
+    "embed": false
+  }
+]

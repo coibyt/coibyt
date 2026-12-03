@@ -1,0 +1,889 @@
+[
+  {
+    "id": "hair-beauty-spa-seinajoki",
+    "name": "Hair & Beauty Spa",
+    "area": "seinajoki",
+    "address": "Keskuskatu 15, 60100 Seinäjoki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.hbspa.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hairbeautyspa",
+    "bookingPlatform": "timma",
+    "phone": "044-330 8984",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennykset",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelaus, perus",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelaus, huolto",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Intialainen päähieronta 40 min",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60 min",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Aromahieronta 60 min",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Detox-kasvohoito",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "ICON TIME -kasvohoito",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 45 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 60 min",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus ja väri, lyhyet hiukset",
+        "amount": 145,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturipalvelu 30 min",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Ilta-/juhlameikki 1 h",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 210,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hbspa.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.hbspa.fi/hinnasto/",
+      "https://www.hbspa.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hairbeautyspaseinajoki",
+    "lat": 62.790607,
+    "lng": 22.836526,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "kaamos-kauneus-seinajoki",
+    "name": "Kaamos Kauneus",
+    "area": "seinajoki",
+    "address": "Valtionkatu 2, 60100 Seinäjoki",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.kaamoskauneus.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/kaamoskauneus",
+    "bookingPlatform": "other",
+    "phone": "06 414 8000",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus 45 min",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus 60 min",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus 30 min",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 21,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kaamoskauneus.fi/palvelut/kampaamopalvelut",
+    "sourceUrls": [
+      "https://www.kaamoskauneus.fi/palvelut/kampaamopalvelut",
+      "https://www.kaamoskauneus.fi/",
+      "https://www.kaamoskauneus.fi/palvelut/kynsipalvelut",
+      "https://www.kaamoskauneus.fi/palvelut/kasvohoidot",
+      "https://www.kaamoskauneus.fi/palvelut/ehostuspalvelut",
+      "https://www.kaamoskauneus.fi/palvelut/hemmotteluhoidot"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61556638139583",
+    "lat": 62.79104,
+    "lng": 22.8415,
+    "embed": true
+  },
+  {
+    "id": "s-hair-piercing-seinajoki",
+    "name": "S-Hair & Piercing",
+    "area": "seinajoki",
+    "address": "Koulukatu 13, 60100 Seinäjoki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.shair.fi/",
+    "bookingUrl": "https://www.shair.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "050 5111378",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.shair.fi/palvelut",
+      "https://www.shair.fi/yhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.787714,
+    "lng": 22.842074,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "elamyshoitola-usva-seinajoki",
+    "name": "Elämyshoitola Usva",
+    "area": "seinajoki",
+    "address": "Väinölänkatu 20, 60120 Seinäjoki",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://elamyshoitolausva.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/elamyshoitolausva",
+    "bookingPlatform": "other",
+    "phone": "050 307 8904",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Usvan kasvohoito 60 min",
+        "amount": 87,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Usvan Esse Express 30 min",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 50 min",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 80 min",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60 min",
+        "amount": 83,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uudet",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelivahvistus, uudet",
+        "amount": 84,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://elamyshoitolausva.fi/hinnasto/",
+    "sourceUrls": [
+      "https://elamyshoitolausva.fi/hinnasto/",
+      "https://elamyshoitolausva.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.793971,
+    "lng": 22.861085,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "inkauneus-seinajoki",
+    "name": "InKauneus",
+    "area": "seinajoki",
+    "address": "Rengastie 2, Seinäjoki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://inkauneus.fi/",
+    "bookingUrl": "https://varaa.timma.fi/customergroup/inkauneus",
+    "bookingPlatform": "timma",
+    "phone": "041 314 9139",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridiripsienpidennykset",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennykset",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelivahvistus",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänikasvohoito",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://inkauneus.fi/hinnasto/",
+    "sourceUrls": [
+      "https://inkauneus.fi/hinnasto/",
+      "https://inkauneus.fi/yhteystiedot-2/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/inkauneus",
+    "lat": 62.799811,
+    "lng": 22.845302,
+    "embed": true
+  },
+  {
+    "id": "kauneushetkemme-seinajoki",
+    "name": "Kauneushetkemme",
+    "area": "seinajoki",
+    "address": "Torikatu 1 A 6, 60100 Seinäjoki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneushetkemme.fi/",
+    "bookingUrl": "https://www.kauneushetkemme.fi/varaa-aika/",
+    "bookingPlatform": "timma",
+    "phone": "050 5500 678",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneushetkemme.fi/",
+      "https://www.kauneushetkemme.fi/yhteystiedot/",
+      "https://www.kauneushetkemme.fi/palvelut/",
+      "https://www.kauneushetkemme.fi/yritys/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneushetkemme",
+    "lat": 62.788779,
+    "lng": 22.845888,
+    "embed": true
+  },
+  {
+    "id": "seesday-seinajoki",
+    "name": "Seesday",
+    "area": "seinajoki",
+    "address": "Vapaudentie 41, Seinäjoki",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.seesday.fi/",
+    "bookingUrl": "https://booksalon.fi/seesday",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen kokovartalohieronta",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Ayurvedinen pää- ja kasvohieronta",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Ayurvedinen kokovartalohieronta",
+        "amount": 92,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.seesday.fi/hieronta",
+    "sourceUrls": [
+      "https://www.seesday.fi/hieronta",
+      "https://www.seesday.fi/kasvohoidot"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100089634906963",
+    "lat": 62.784133,
+    "lng": 22.83774,
+    "embed": true
+  },
+  {
+    "id": "tuomas-rintamaki-seinajoki",
+    "name": "Urheiluhieroja Tuomas Rintamäki",
+    "area": "seinajoki",
+    "address": "Törnäväntie 27, 60200, Seinäjoki (Fenix Fitness, Sorsanpesä)",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.tuomasrintamaki.fi/",
+    "bookingUrl": "https://nettivaraus6.ajas.fi/fi/e47aa2fb6944?offices=1&employees=2",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 25 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 75 min",
+        "amount": 66,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tuomasrintamaki.fi/",
+    "sourceUrls": [
+      "https://www.tuomasrintamaki.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.757606,
+    "lng": 22.843344,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "vip-hius-seinajoki",
+    "name": "Vip-Hius",
+    "area": "seinajoki",
+    "address": "Kauppakatu 21 A 1, 60100 Seinäjoki",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://viphius.fi/",
+    "bookingUrl": "https://varaa.timma.fi/viphius",
+    "bookingPlatform": "timma",
+    "phone": "06 4231 385",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys, lyhyet hiukset",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys, pitkät hiukset",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Leikkaus",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://viphius.fi/",
+    "sourceUrls": [
+      "https://viphius.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100057495457926",
+    "lat": 62.788602,
+    "lng": 22.835052,
+    "embed": true
+  },
+  {
+    "id": "pink2-seinajoki",
+    "name": "PINK2",
+    "area": "seinajoki",
+    "address": "Koulukatu 22, 60100 Seinäjoki",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.pink2.fi/",
+    "bookingUrl": "https://avoinna24.fi/pink2/reservation",
+    "bookingPlatform": "other",
+    "phone": "06-4123 223",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus kampaamopalveluna",
+        "amount": 58,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väripaketti, lyhyet hiukset",
+        "amount": 127,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väripaketti, pitkät hiukset",
+        "amount": 156,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus parturipalveluna",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 67,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.pink2.fi/",
+    "sourceUrls": [
+      "https://www.pink2.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/pinkseinajoki",
+    "lat": 62.787714,
+    "lng": 22.842074,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "sweet-n-fab-seinajoki",
+    "name": "Sweet'n FAB Hair & Make-Up",
+    "area": "seinajoki",
+    "address": "Kauppaneliö 13, 60120 Seinäjoki",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://sweetandfabhair.fi/",
+    "bookingUrl": "https://sweetandfabhair.fi/#ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "044 237 1163",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sweetandfabhair.fi/",
+    "sourceUrls": [
+      "https://sweetandfabhair.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.792075,
+    "lng": 22.867959,
+    "embed": false
+  },
+  {
+    "id": "hair-house-seinajoki",
+    "name": "Hair House Seinäjoki Oy",
+    "area": "seinajoki",
+    "address": "Kalevankatu 3, 60100 Seinäjoki",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hairhouse.net/",
+    "bookingUrl": "https://hairhouse.phorest.me/book",
+    "bookingPlatform": "other",
+    "phone": "050 326 2975",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus 45 min",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 60 min / mallinmuutos",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri, lyhyet hiukset",
+        "amount": 93,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiusten leikkaus 30 min",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 21,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairhouse.net/hinnasto/",
+    "sourceUrls": [
+      "https://www.hairhouse.net/hinnasto/",
+      "https://www.hairhouse.net/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hairhouseseinajoki",
+    "lat": 62.791228,
+    "lng": 22.841625,
+    "embed": true
+  },
+  {
+    "id": "hairlekiini-epstori-seinajoki",
+    "name": "Hairlekiini Seinäjoki Epstori",
+    "area": "seinajoki",
+    "address": "Kauppakatu 5, 60100 Seinäjoki",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hairlekiini.fi/parturi-kampaamot/seinajoki-epstori/",
+    "bookingUrl": "https://www.varaaheti.fi/hairlekiini/fi/seinajoki",
+    "bookingPlatform": "varaaheti",
+    "phone": "010 327 2036",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairlekiini.fi/parturi-kampaamot/seinajoki-epstori/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.789914,
+    "lng": 22.84214,
+    "embed": true,
+    "facebook": "https://www.facebook.com/Hairlekiini"
+  },
+  {
+    "id": "parturi-kampaamo-marja-alanko-seinajoki",
+    "name": "Parturi-kampaamo Marja Alanko",
+    "area": "seinajoki",
+    "address": "Rengastie 21, 60120 Seinäjoki",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.parturi-kampaamomarjaalanko.com/",
+    "bookingUrl": "https://booksalon.fi/parturikampaamo-marja-alanko",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus (ilman pesua)",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallileikkaus 45 min",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri, lyhyet hiukset",
+        "amount": 83,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Miesten hiustenleikkaus ja parranmuotoilu",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.parturi-kampaamomarjaalanko.com/hinnasto",
+    "sourceUrls": [
+      "https://www.parturi-kampaamomarjaalanko.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.799815,
+    "lng": 22.838521,
+    "embed": true,
+    "facebook": "https://www.facebook.com/138627699597530"
+  },
+  {
+    "id": "renma-barber-club-seinajoki",
+    "name": "RENMA Barber Club",
+    "area": "seinajoki",
+    "address": "Maakunnankatu 3 A6, 60100 Seinäjoki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.renmabarberclub.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "046 589 9942",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus + parta",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.renmabarberclub.fi/",
+    "sourceUrls": [
+      "https://www.renmabarberclub.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.793637,
+    "lng": 22.836138,
+    "embed": false
+  },
+  {
+    "id": "finncut-barbershop-seinajoki",
+    "name": "Finncut Barbershop",
+    "area": "seinajoki",
+    "address": "Suupohjantie 57, 60320 Seinäjoki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.finncut.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 44 955 9247",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parranajo",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiukset ja parta",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.finncut.com/",
+    "sourceUrls": [
+      "https://www.finncut.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.792915,
+    "lng": 22.795809,
+    "embed": false
+  },
+  {
+    "id": "cutters-ideapark-seinajoki",
+    "name": "Cutters Ideapark Seinäjoki",
+    "area": "seinajoki",
+    "address": "Suupohjantie 57, 60320 Seinäjoki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://cutters.fi/salonki/ideapark-seinajoki",
+    "bookingUrl": "https://cutters.fi/fi/checkout/haircut",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus ilman ajanvarausta",
+        "amount": 34.99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cutters.fi/salonki/ideapark-seinajoki",
+    "sourceUrls": [
+      "https://cutters.fi/salonki/ideapark-seinajoki"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.792915,
+    "lng": 22.795809,
+    "embed": true
+  }
+]
