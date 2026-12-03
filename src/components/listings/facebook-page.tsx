@@ -17,10 +17,13 @@ const SITE = {
   fi: { show: "Näytä salongin verkkosivut", note: "Sisältö ladataan salongin verkkosivuilta, jotka voivat käyttää evästeitä." },
 } as const;
 
+const LOADING = { vi: "Đang tải trang của tiệm…", en: "Loading the salon's page…", fi: "Ladataan salongin sivua…" } as const;
+
 export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang }: { id: string; name: string; href: string; compact?: boolean; headerOnly?: boolean; embed?: { app: "tiktok" | "instagram" | "website"; src: string }; lang: keyof typeof S }) {
   const box = useRef<HTMLDivElement>(null);
   const [width, setWidth] = useState(0);
   const [asked, setAsked] = useState(false);
+  const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
     // Facebook draws the page between 180 and 500 px wide.
@@ -53,7 +56,14 @@ export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang 
   return (
     <div ref={box} className={`mt-5 w-full ${site ? "" : "max-w-[500px]"}`}>
       {asked && width > 0 ? (
+        <div className="relative">
+        {!loaded && (
+          <p role="status" className="pointer-events-none absolute inset-x-0 top-16 z-10 animate-pulse text-center text-sm font-medium text-ink-500">
+            {LOADING[lang]}
+          </p>
+        )}
         <iframe
+          onLoad={() => setLoaded(true)}
           title={`${name} – ${app}`}
           src={embed ? embed.src : `https://www.facebook.com/plugins/page.php?${q}`}
           width={site ? "100%" : width}
@@ -64,6 +74,7 @@ export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang 
           className={`block max-w-full rounded-3xl border-0 ${headerOnly ? "" : "bg-white shadow-sm"}`}
           allow="encrypted-media; picture-in-picture; web-share"
         />
+        </div>
       ) : (
         <div className="rounded-3xl border border-ink-100 bg-white p-5 text-center shadow-sm">
           <button
