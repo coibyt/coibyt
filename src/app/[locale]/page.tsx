@@ -24,17 +24,17 @@ const PERKS: Record<"vi" | "en" | "fi", { icon: typeof CalendarCheck; title: str
   vi: [
     { icon: CalendarCheck, title: "Đặt lịch 24/7", body: "Xem giờ trống thật của salon và giữ chỗ ngay, kể cả lúc salon đã đóng cửa." },
     { icon: MessageCircle, title: "Hỏi salon trực tiếp", body: "Nhắn tin với salon ngay trên trang, không cần gọi điện." },
-    { icon: ShieldCheck, title: "Đánh giá từ khách thật", body: "Chỉ khách đã đặt lịch mới được viết đánh giá." },
+    { icon: ShieldCheck, title: "Đánh giá từ khách thật", body: "Ở salon nhận đặt lịch qua VaraaAi, chỉ khách đã đặt lịch mới được viết đánh giá." },
   ],
   en: [
     { icon: CalendarCheck, title: "Book any time", body: "See the salon's real free times and grab a slot, even after closing hours." },
     { icon: MessageCircle, title: "Ask the salon directly", body: "Message the salon right on its page — no phone call needed." },
-    { icon: ShieldCheck, title: "Reviews from real clients", body: "Only people who actually booked can leave a review." },
+    { icon: ShieldCheck, title: "Reviews from real clients", body: "At salons that take bookings through VaraaAi, only people who booked can leave a review." },
   ],
   fi: [
     { icon: CalendarCheck, title: "Varaa milloin vain", body: "Näet salongin todelliset vapaat ajat ja varaat heti, myös aukioloaikojen ulkopuolella." },
     { icon: MessageCircle, title: "Kysy salongilta suoraan", body: "Lähetä viesti salongille sen omalla sivulla — ei tarvitse soittaa." },
-    { icon: ShieldCheck, title: "Arvostelut oikeilta asiakkailta", body: "Vain varauksen tehneet voivat jättää arvostelun." },
+    { icon: ShieldCheck, title: "Arvostelut oikeilta asiakkailta", body: "Salongeissa, joihin varataan VaraaAin kautta, vain varauksen tehneet voivat jättää arvostelun." },
   ],
 };
 

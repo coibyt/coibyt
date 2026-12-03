@@ -3,8 +3,8 @@ import { cookies } from "next/headers";
 import { prisma } from "@/lib/prisma";
 import { Link } from "@/i18n/navigation";
 import { categoryName } from "@/lib/category-names";
-import { fill } from "@/lib/shop-strings";
 import { homeHeroStrings } from "@/lib/home-hero-strings";
+import { ALL_LISTINGS } from "@/lib/listings";
 import { SearchBarHero } from "@/components/search-bar";
 
 
@@ -41,25 +41,15 @@ async function featuredSalons() {
   });
 }
 
-async function platformStats() {
-  const [salons, bookings, reviews] = await Promise.all([
-    prisma.business.count({ where: { status: "APPROVED" } }),
-    prisma.booking.count({ where: { status: { not: "CANCELLED" } } }),
-    prisma.review.aggregate({ where: { status: "APPROVED" }, _avg: { rating: true }, _count: { _all: true } }),
-  ]);
-  return { salons, bookings, rating: reviews._avg.rating, reviews: reviews._count._all };
-}
-
-/** Rounds a count down to a friendly "1,200+" style figure. */
-function roundDown(n: number) {
-  if (n < 20) return String(n);
-  const step = n < 100 ? 10 : n < 1000 ? 50 : 100;
-  return `${Math.floor(n / step) * step}+`;
+/** Every salon on the site: VaraaAi's own and the directory's, rounded down to a hundred. */
+async function salonCount() {
+  const own = await prisma.business.count({ where: { status: "APPROVED" } });
+  return Math.floor((own + ALL_LISTINGS.length) / 100) * 100;
 }
 
 /** The homepage hero (redesigned 2026-12-02 for a calmer, more premium
- * look): a serif headline, the search bar, one line of real platform
- * numbers and a quiet link for salon owners; on large screens a featured
+ * look): a serif headline, the search bar, the number of salons on
+ * the site and a quiet link for salon owners; on large screens a featured
  * salon with one floating booking confirmation. Category shortcuts live in
  * the "Services" section right below. */
 export async function HomeHero({
@@ -75,7 +65,8 @@ export async function HomeHero({
   ownerLink: string;
 }) {
   const H = homeHeroStrings(locale);
-  const [stats, salons] = await Promise.all([platformStats(), featuredSalons()]);
+  const [count, salons] = await Promise.all([salonCount(), featuredSalons()]);
+  const salonTotal = count.toLocaleString(locale);
   const [firstLine, ...rest] = title.split("\n");
   const secondLine = rest.join(" ");
   const main = salons[0];
@@ -105,27 +96,9 @@ export async function HomeHero({
             <SearchBarHero />
           </div>
 
-          {(stats.salons > 0 || stats.reviews > 0) && (
-            <div className="mt-7 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-white/60 lg:justify-start">
-              {stats.salons > 0 && (
-                <span>
-                  <span className="font-semibold text-white">{roundDown(stats.salons)}</span> {H.salons}
-                </span>
-              )}
-              {stats.bookings > 0 && (
-                <span>
-                  <span className="font-semibold text-white">{roundDown(stats.bookings)}</span> {H.bookings}
-                </span>
-              )}
-              {stats.reviews > 0 && stats.rating && (
-                <span className="inline-flex items-center gap-1.5">
-                  <Star className="h-3.5 w-3.5 fill-[#e8d3a6] text-[#e8d3a6]" />
-                  <span className="font-semibold text-white">{stats.rating.toFixed(1)}</span>
-                  {fill(H.reviewsFrom, { n: stats.reviews })}
-                </span>
-              )}
-            </div>
-          )}
+          <p className="mt-7 flex flex-wrap items-baseline justify-center gap-x-2.5 text-base text-white/75 lg:justify-start">
+            <span className="font-serif text-4xl font-semibold text-[#e8d3a6]">{salonTotal}+</span> {H.salonsIn}
+          </p>
 
           <Link
             href="/business"
