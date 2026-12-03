@@ -19,11 +19,13 @@ import haiPhong from "@/content/listings/hai-phong.json";
 import canTho from "@/content/listings/can-tho.json";
 import hue from "@/content/listings/hue.json";
 import vungTau from "@/content/listings/vung-tau.json";
+import nhaTrang from "@/content/listings/nha-trang.json";
+import bienHoa from "@/content/listings/bien-hoa.json";
 
 /** The kind of service; also the Finnish market's URL slug. */
 export type ServiceSlug = "ripsienpidennykset" | "geelikynnet" | "hieronta" | "kasvohoidot" | "kampaamo" | "parturi" | "meikkaus";
 export type Lang = "vi" | "en" | "fi";
-export type MarketId = "fi" | "vn" | "hn" | "dn" | "hp" | "ct" | "hue" | "vt" | "espoo" | "vantaa" | "tampere" | "turku" | "oulu";
+export type MarketId = "fi" | "vn" | "hn" | "dn" | "hp" | "ct" | "hue" | "vt" | "nt" | "bh" | "espoo" | "vantaa" | "tampere" | "turku" | "oulu";
 type L = Record<Lang, string>;
 
 export interface ListingPrice {
@@ -490,6 +492,78 @@ export const MARKETS: Record<MarketId, Market> = {
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
     phrases: { "lam-nail": { vi: "nail" } },
   },
+  // Nha Trang.
+  nt: {
+    id: "nt",
+    base: "/salon",
+    profileBase: "/tiem",
+    city: "nha-trang",
+    currency: "VND",
+    areas: ["trung-tam-nha-trang", "bac-nha-trang", "tay-nha-trang", "nam-nha-trang"],
+    services: {
+      "noi-mi": "ripsienpidennykset",
+      "lam-nail": "geelikynnet",
+      massage: "hieronta",
+      "cham-soc-da-mat": "kasvohoidot",
+      "lam-toc": "kampaamo",
+      "cat-toc-nam": "parturi",
+    },
+    listings: nhaTrang as Listing[],
+    varaaai: {},
+    placeNames: {
+      "nha-trang": { vi: "Nha Trang", en: "Nha Trang", fi: "Nha Trang" },
+      "trung-tam-nha-trang": { vi: "Trung tâm Nha Trang", en: "Nha Trang centre", fi: "Nha Trang centre" },
+      "bac-nha-trang": { vi: "Bắc Nha Trang", en: "North Nha Trang", fi: "North Nha Trang" },
+      "tay-nha-trang": { vi: "Tây Nha Trang", en: "West Nha Trang", fi: "West Nha Trang" },
+      "nam-nha-trang": { vi: "Nam Nha Trang", en: "South Nha Trang", fi: "South Nha Trang" },
+    },
+    centers: {
+      "nha-trang": [12.248, 109.19],
+      "trung-tam-nha-trang": [12.243, 109.19],
+      "bac-nha-trang": [12.278, 109.198],
+      "tay-nha-trang": [12.263, 109.178],
+      "nam-nha-trang": [12.236, 109.18],
+    },
+    cityTail: { vi: "Nha Trang", en: "Nha Trang", fi: "Nha Trang" },
+    names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
+    phrases: { "lam-nail": { vi: "nail" } },
+  },
+  // Biên Hòa.
+  bh: {
+    id: "bh",
+    base: "/salon",
+    profileBase: "/tiem",
+    city: "bien-hoa",
+    currency: "VND",
+    areas: ["tran-bien", "tam-hiep", "long-binh", "trang-dai"],
+    services: {
+      "noi-mi": "ripsienpidennykset",
+      "lam-nail": "geelikynnet",
+      massage: "hieronta",
+      "cham-soc-da-mat": "kasvohoidot",
+      "lam-toc": "kampaamo",
+      "cat-toc-nam": "parturi",
+    },
+    listings: bienHoa as Listing[],
+    varaaai: {},
+    placeNames: {
+      "bien-hoa": { vi: "Biên Hòa", en: "Bien Hoa", fi: "Bien Hoa" },
+      "tran-bien": { vi: "Trấn Biên", en: "Tran Bien", fi: "Tran Bien" },
+      "tam-hiep": { vi: "Tam Hiệp", en: "Tam Hiep", fi: "Tam Hiep" },
+      "long-binh": { vi: "Long Bình", en: "Long Binh", fi: "Long Binh" },
+      "trang-dai": { vi: "Trảng Dài", en: "Trang Dai", fi: "Trang Dai" },
+    },
+    centers: {
+      "bien-hoa": [10.957, 106.843],
+      "tran-bien": [10.953, 106.82],
+      "tam-hiep": [10.948, 106.857],
+      "long-binh": [10.95, 106.89],
+      "trang-dai": [10.985, 106.855],
+    },
+    cityTail: { vi: "Biên Hòa", en: "Bien Hoa", fi: "Bien Hoa" },
+    names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
+    phrases: { "lam-nail": { vi: "nail" } },
+  },
   // Cần Thơ.
   ct: {
     id: "ct",
@@ -911,6 +985,8 @@ const CITY_MATCH: Record<MarketId, RegExp> = {
   ct: /c[aầ]n\s*th[oơ]/i,
   hue: /(^|[\s,])hu[eế](?=$|[\s,])/i,
   vt: /v[uũ]ng\s*t[aà]u/i,
+  nt: /nha\s*trang/i,
+  bh: /bi[eê]n\s*h(òa|oà|oa)/i,
   vn: /h[oồ]\s*ch[ií]\s*minh|hcm|s[aà]i\s*g[oò]n/i,
 };
 
@@ -1130,7 +1206,7 @@ export function fiMarketForListing(listingId: string): FiMarketId {
 }
 
 /** The Vietnamese cities besides Ho Chi Minh City ("vn"). */
-const OTHER_VN = ["hn", "dn", "hp", "ct", "hue", "vt"] as const;
+const OTHER_VN = ["hn", "dn", "hp", "ct", "hue", "vt", "nt", "bh"] as const;
 type VnMarketId = "vn" | (typeof OTHER_VN)[number];
 
 /** Which Vietnamese city a /salon/… place slug belongs to. */

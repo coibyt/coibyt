@@ -1,0 +1,445 @@
+[
+  {
+    "id": "i-am-beauty-long-binh",
+    "name": "I AM BEAUTY Biên Hòa (CS2)",
+    "area": "long-binh",
+    "address": "Số 439 Nguyễn Ái Quốc, Khu Phố 7, Phường Long Bình, Tỉnh Đồng Nai",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://iambeautybienhoa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939906879",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage body 60 phút",
+        "amount": 495000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage cổ vai gáy 45 phút",
+        "amount": 395000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da thường, da khô mất nước 75 phút",
+        "amount": 495000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://iambeautybienhoa.com/bang-gia-dich-vu-tai-i-am-beauty/",
+    "sourceUrls": [
+      "https://iambeautybienhoa.com/dich-vu-cham-soc-co-the/",
+      "https://iambeautybienhoa.com/bang-gia-dich-vu-tai-i-am-beauty/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.962147,
+    "lng": 106.835438,
+    "approx": true,
+    "facebook": "https://www.facebook.com/iambeautybienhoa"
+  },
+  {
+    "id": "lavie-spa-tran-bien",
+    "name": "Lavie Spa Biên Hòa",
+    "area": "tran-bien",
+    "address": "R133, Đường N2, Phường Trấn Biên, TP Đồng Nai",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://laviespa.com.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0971454505",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage body Thái 110 phút (giá lẻ)",
+        "amount": 400000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage chân thư giãn 60 phút (giá lẻ)",
+        "amount": 250000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc thư giãn làm trắng sáng da 60 phút (giá lẻ)",
+        "amount": 299000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://laviespa.com.vn/dieu-tri-da/cham-soc-thu-gian-lam-trang-sang-lan-da.html",
+    "sourceUrls": [
+      "https://laviespa.com.vn/dieu-tri-da/cham-soc-thu-gian-lam-trang-sang-lan-da.html",
+      "https://laviespa.com.vn/massage-body/massage-body-thai.html",
+      "https://laviespa.com.vn/massage-body/massage-chan-thu-gian.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": null,
+    "lng": null,
+    "facebook": "https://www.facebook.com/112955770438429"
+  },
+  {
+    "id": "2th-barber-house-long-binh",
+    "name": "2TH Barber House",
+    "area": "long-binh",
+    "address": "16/58, khu phố 9, phường Long Bình, Biên Hòa, Đồng Nai",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://2thbarberhouse.com/",
+    "bookingUrl": "https://m.me/61571980512546",
+    "bookingPlatform": "facebook",
+    "phone": "0364792579",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo Cơ Bản",
+        "amount": 120000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo Thượng Hạng",
+        "amount": 340000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo VIP",
+        "amount": 550000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://2thbarberhouse.com/",
+    "sourceUrls": [
+      "https://2thbarberhouse.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": null,
+    "lng": null,
+    "facebook": "https://www.facebook.com/61571980512546"
+  },
+  {
+    "id": "noi-mi-bien-hoa-my-may-man-tam-hiep",
+    "name": "Nối mi Biên Hòa My May Mắn",
+    "area": "tam-hiep",
+    "address": "136/135 Đồng Khởi, Tam Hiệp, Biên Hòa",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.facebook.com/profile.php?id=61585045940206",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/profile.php?id=61585045940206"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.971508,
+    "lng": 106.853033,
+    "approx": true,
+    "facebook": "https://www.facebook.com/profile.php?id=61585045940206"
+  },
+  {
+    "id": "noi-mi-bien-hoa-nguyen-ngoc-tran-bien",
+    "name": "Nối mi Biên Hòa - Nguyên Ngọc",
+    "area": "tran-bien",
+    "address": "21/33 Nguyễn Thành Đồng, Biên Hòa",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.facebook.com/HelianBenShop",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/HelianBenShop"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.94075,
+    "lng": 106.827643,
+    "approx": true,
+    "facebook": "https://www.facebook.com/HelianBenShop"
+  },
+  {
+    "id": "noi-mi-bien-hoa-0412-tam-hiep",
+    "name": "Nối Mi Biên Hoà 0412",
+    "area": "tam-hiep",
+    "address": "1084 Xa Lộ Hà Nội, khu phố 5, phường An Bình, Biên Hòa",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.facebook.com/profile.php?id=100064057664310",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/profile.php?id=100064057664310"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.917645,
+    "lng": 106.86057,
+    "approx": true,
+    "facebook": "https://www.facebook.com/profile.php?id=100064057664310"
+  },
+  {
+    "id": "nail-bien-hoa-tran-bien",
+    "name": "Nail Biên Hoà",
+    "area": "tran-bien",
+    "address": "32D7 khu dân cư Bửu Long, Biên Hòa",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/hiennoimibienhoa",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/hiennoimibienhoa"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": null,
+    "lng": null,
+    "facebook": "https://www.facebook.com/hiennoimibienhoa"
+  },
+  {
+    "id": "lamer-nail-tam-hiep",
+    "name": "Làmer Nail",
+    "area": "tam-hiep",
+    "address": "1801 Nguyễn Ái Quốc, P. Tam Hiệp (Tân Tiến cũ), Biên Hòa",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/lamernail.bienhoa",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/lamernail.bienhoa"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.962147,
+    "lng": 106.835758,
+    "approx": true,
+    "facebook": "https://www.facebook.com/lamernail.bienhoa"
+  },
+  {
+    "id": "nail-bien-hoa-ho-nai-long-binh",
+    "name": "Nail Bien Hoa - Hố Nai",
+    "area": "long-binh",
+    "address": "684 Nguyễn Ái Quốc, khu phố 3, Hố Nai 1, Biên Hòa",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/profile.php?id=100063572411355",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/profile.php?id=100063572411355"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.962424,
+    "lng": 106.835598,
+    "approx": true,
+    "facebook": "https://www.facebook.com/profile.php?id=100063572411355"
+  },
+  {
+    "id": "bich-tram-beauty-spa-nail-tran-bien",
+    "name": "Bích Trâm Beauty Spa & Nail",
+    "area": "tran-bien",
+    "address": "F230 Võ Thị Sáu, KP7, Phường Thống Nhất, Biên Hòa",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/bichtramspa.bienhoa",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/bichtramspa.bienhoa"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.948458,
+    "lng": 106.83439,
+    "approx": true,
+    "facebook": "https://www.facebook.com/bichtramspa.bienhoa"
+  },
+  {
+    "id": "oran-hair-salon-tran-bien",
+    "name": "Oran' Hair Salon",
+    "area": "tran-bien",
+    "address": "1603 Phạm Văn Thuận, Biên Hòa",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/oran.bienhoa",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/oran.bienhoa"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.951721,
+    "lng": 106.854159,
+    "approx": true,
+    "facebook": "https://www.facebook.com/oran.bienhoa"
+  },
+  {
+    "id": "1994-hair-salon-tam-hiep",
+    "name": "1994 Hair Salon",
+    "area": "tam-hiep",
+    "address": "126 Phan Trung, Biên Hòa",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/profile.php?id=100066587843460",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/profile.php?id=100066587843460"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.960141,
+    "lng": 106.846943,
+    "approx": true,
+    "facebook": "https://www.facebook.com/profile.php?id=100066587843460"
+  },
+  {
+    "id": "chastar-hair-salon-trang-dai",
+    "name": "ChaStar Hair Salon",
+    "area": "trang-dai",
+    "address": "1330 Nguyễn Ái Quốc, P. Tân Phong, Biên Hòa",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/ChastarHairSalon.BienHoa",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/ChastarHairSalon.BienHoa"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.962424,
+    "lng": 106.835278,
+    "approx": true,
+    "facebook": "https://www.facebook.com/ChastarHairSalon.BienHoa"
+  },
+  {
+    "id": "le-hien-barbershop-tran-bien",
+    "name": "Lê Hiền BarberShop",
+    "area": "tran-bien",
+    "address": "32 Phan Đình Phùng, KP2, P. Quang Vinh, Biên Hòa",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://www.facebook.com/profile.php?id=100063989165499",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/profile.php?id=100063989165499"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.952256,
+    "lng": 106.818187,
+    "approx": true,
+    "facebook": "https://www.facebook.com/profile.php?id=100063989165499"
+  },
+  {
+    "id": "liem-barbershop-trang-dai",
+    "name": "Liêm BarberShop",
+    "area": "trang-dai",
+    "address": "11 Nguyễn Ái Quốc, Phường Tân Phong, Biên Hòa",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://www.facebook.com/profile.php?id=100044346286431",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/profile.php?id=100044346286431"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.962147,
+    "lng": 106.835118,
+    "approx": true,
+    "facebook": "https://www.facebook.com/profile.php?id=100044346286431"
+  },
+  {
+    "id": "roc-barber-shop-tran-bien",
+    "name": "ROC Barber Shop",
+    "area": "tran-bien",
+    "address": "34 Trịnh Hoài Đức, phường Trung Dũng, Biên Hòa",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://www.facebook.com/rocbienhoa",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/rocbienhoa"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.953358,
+    "lng": 106.821502,
+    "approx": true,
+    "facebook": "https://www.facebook.com/rocbienhoa"
+  }
+]
