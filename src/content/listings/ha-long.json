@@ -1,0 +1,2453 @@
+[
+  {
+    "id": "hugo-barber-shop-ha-long",
+    "name": "Hugo Barber Shop",
+    "area": "ha-long",
+    "address": "226 Nguyễn Chí Thanh, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0962 209 195",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/559424507786941"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.952328,
+    "lng": 107.100128,
+    "facebook": "https://www.facebook.com/559424507786941",
+    "openData": true
+  },
+  {
+    "id": "hoang-long-hair-salon-ha-long",
+    "name": "Hoang Long hair salon",
+    "area": "ha-long",
+    "address": "21 Phố Kim Hoàn, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0852 312 222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/637531266299346"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.950476,
+    "lng": 107.080643,
+    "facebook": "https://www.facebook.com/637531266299346",
+    "openData": true
+  },
+  {
+    "id": "milano-hair-salon-ha-long",
+    "name": "Milano Hair Salon",
+    "area": "ha-long",
+    "address": "645 Đường Lê Thánh Tông, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0962 305 558",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1951459515121875"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.959421,
+    "lng": 107.024216,
+    "facebook": "https://www.facebook.com/1951459515121875",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-andy-nguyen-ha-long",
+    "name": "Salon Tóc Andy Nguyễn",
+    "area": "ha-long",
+    "address": "372 - Đường Nguyễn Văn Cừ, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 035 781",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/247633555366420"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.9505,
+    "lng": 107.106041,
+    "facebook": "https://www.facebook.com/247633555366420",
+    "openData": true
+  },
+  {
+    "id": "a-dong-hair-salon-ha-long",
+    "name": "Á Đông Hair Salon",
+    "area": "ha-long",
+    "address": "44 Lê Lai đường Tô Hiến Thành, Trần Hưng Đạo, tp, Trần Hưng Đạo, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0973 728 689",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/622679574550417"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.957952,
+    "lng": 107.082855,
+    "facebook": "https://www.facebook.com/622679574550417",
+    "openData": true
+  },
+  {
+    "id": "dong-hair-salon-ha-long",
+    "name": "Đông Hair Salon",
+    "area": "ha-long",
+    "address": "34 Phố 3 Hải Long, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0369 929 366",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/381181818945011"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.950701,
+    "lng": 107.099136,
+    "facebook": "https://www.facebook.com/381181818945011",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tran-que-ha-long",
+    "name": "Hair Salon Trần Quế",
+    "area": "ha-long",
+    "address": "Hải Phúc/8 Cột 3, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0856 689 688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110173803951271"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.952406,
+    "lng": 107.104546,
+    "facebook": "https://www.facebook.com/110173803951271",
+    "openData": true
+  },
+  {
+    "id": "salon-minh-giap-ha-long",
+    "name": "Salon Minh Giáp",
+    "area": "ha-long",
+    "address": "381 Đ. Cao Thắng, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0988 243 133",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/315214132603808"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.96249,
+    "lng": 107.095589,
+    "facebook": "https://www.facebook.com/315214132603808",
+    "openData": true
+  },
+  {
+    "id": "tuan-thanh-hair-saloon-ha-long",
+    "name": "Tuấn Thanh Hair Saloon",
+    "area": "ha-long",
+    "address": "41 Phố Hải Long, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0383 801 699",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2026629760967441"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.953751,
+    "lng": 107.101646,
+    "facebook": "https://www.facebook.com/2026629760967441",
+    "openData": true
+  },
+  {
+    "id": "salon-duy-tran-ha-longy-ha-long",
+    "name": "Salon Duy Trần Hạ Longy",
+    "area": "ha-long",
+    "address": "16 Đường Hà Phong, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0384 932 111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1510034882615301"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.966818,
+    "lng": 107.160614,
+    "facebook": "https://www.facebook.com/1510034882615301",
+    "openData": true
+  },
+  {
+    "id": "tuan-tu-barber-shop-ha-long",
+    "name": "Tuấn Tú Barber Shop",
+    "area": "ha-long",
+    "address": "389 Lê Thánh Tông, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0972 982 822",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106961167941642"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.951494,
+    "lng": 107.080719,
+    "facebook": "https://www.facebook.com/106961167941642",
+    "openData": true
+  },
+  {
+    "id": "1993-hair-salon-ha-long",
+    "name": "1993 Hair Salon",
+    "area": "ha-long",
+    "address": "46 Anh Đào, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0971 166 998",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1627922637247826"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.959158,
+    "lng": 107.05088,
+    "facebook": "https://www.facebook.com/1627922637247826",
+    "openData": true
+  },
+  {
+    "id": "av-hair-salon-ha-long-ha-long",
+    "name": "AV Hair Salon Hạ Long",
+    "area": "ha-long",
+    "address": "757 Lê Thánh Tông, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0368 666 757",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107380285281521"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.95516,
+    "lng": 107.092377,
+    "facebook": "https://www.facebook.com/107380285281521",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-bao-ha-long",
+    "name": "Hair Salon Bảo",
+    "area": "ha-long",
+    "address": "526 Hà Lầm, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0963 826 912",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1547679942190829"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.966589,
+    "lng": 107.112679,
+    "facebook": "https://www.facebook.com/1547679942190829",
+    "openData": true
+  },
+  {
+    "id": "sen-vang-massage-and-spa-ha-long",
+    "name": "Sen Vang Massage and Spa",
+    "area": "ha-long",
+    "address": "Số 26 Đường Phan Chu Trinh, Hạ Long",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "http://senvanghalong.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0203 369 3999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107753447748139"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.959579,
+    "lng": 107.01902,
+    "facebook": "https://www.facebook.com/107753447748139",
+    "openData": true
+  },
+  {
+    "id": "hieu-tran-hair-salon-ha-long",
+    "name": "Hiếu Trần Hair Salon",
+    "area": "ha-long",
+    "address": "Đường Hồng/Số 82 Hải Phượng, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0327 292 338",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108672555384161"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.951895,
+    "lng": 107.102043,
+    "facebook": "https://www.facebook.com/108672555384161",
+    "openData": true
+  },
+  {
+    "id": "co-hair-spa-ha-long",
+    "name": "Cọ Hair Spa",
+    "area": "ha-long",
+    "address": "39 Phố Hoàng Diệu, Hạ Long",
+    "services": [
+      "lam-toc",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0828 148 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/195546393859678"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.955305,
+    "lng": 107.097054,
+    "facebook": "https://www.facebook.com/195546393859678",
+    "openData": true
+  },
+  {
+    "id": "hung-hair-salon-ha-long",
+    "name": "HÙNg Hair Salon",
+    "area": "ha-long",
+    "address": "12 Phố Long Tiên, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 906 688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/447032055471721"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.950939,
+    "lng": 107.079666,
+    "facebook": "https://www.facebook.com/447032055471721",
+    "openData": true
+  },
+  {
+    "id": "than-barber-shop-ha-long",
+    "name": "Thân Barber shop",
+    "area": "ha-long",
+    "address": "279 Hữu Nghị, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0865 645 118",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106091195114053"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 21.006174,
+    "lng": 106.985214,
+    "facebook": "https://www.facebook.com/106091195114053",
+    "openData": true
+  },
+  {
+    "id": "thu-phuong-spa-ha-long",
+    "name": "Thu Phương Spa",
+    "area": "ha-long",
+    "address": "Lô A1/05 Monbay đường Trần quốc nghiễn , Hạ Long , QN",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0812 035 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1935178246726635"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.950577,
+    "lng": 107.083832,
+    "facebook": "https://www.facebook.com/1935178246726635",
+    "openData": true
+  },
+  {
+    "id": "ha-noi-xinh-spa-co-so-6-ha-long-ha-long",
+    "name": "Hà Nội - Xinh Spa Cơ sở 6 Hạ Long",
+    "area": "ha-long",
+    "address": "76 Đường Lê Thánh Tông, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0981 536 916",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/493852250825023"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.949934,
+    "lng": 107.076874,
+    "facebook": "https://www.facebook.com/493852250825023",
+    "openData": true
+  },
+  {
+    "id": "cao-cuong-hair-salon-so-6-pho-thanh-cong-ha-long",
+    "name": "Cao Cường Hair salon số 6 phố thành công",
+    "area": "ha-long",
+    "address": "6 Phố Thành Công, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0983 382 025",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/140068526693413"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.967808,
+    "lng": 107.082581,
+    "facebook": "https://www.facebook.com/140068526693413",
+    "openData": true
+  },
+  {
+    "id": "salon-quyen-linh-ha-long",
+    "name": "Salon Quyền Linh",
+    "area": "ha-long",
+    "address": "8 Đ. Tiên Ông, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0338 589 778",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109832708446715"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.954203,
+    "lng": 107.022949,
+    "facebook": "https://www.facebook.com/109832708446715",
+    "openData": true
+  },
+  {
+    "id": "pham-thang-hairsalon-ha-long",
+    "name": "Phạm Thắng HairSalon",
+    "area": "ha-long",
+    "address": "5 Đường Cao Thắng, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0397 821 305",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105468907696566"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.959349,
+    "lng": 107.086418,
+    "facebook": "https://www.facebook.com/105468907696566",
+    "openData": true
+  },
+  {
+    "id": "noi-toc-ha-long-ha-long",
+    "name": "Nối Tóc Hạ Long",
+    "area": "ha-long",
+    "address": "292 Phố Giếng Đồn, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0326 808 159",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103723695389728"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.961037,
+    "lng": 107.085571,
+    "facebook": "https://www.facebook.com/103723695389728",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-nam-rio-ha-long",
+    "name": "Hair Salon Nam Rio",
+    "area": "ha-long",
+    "address": "Chợ Hà Khẩu, 37 Đường Tiêu Giao, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0989 375 889",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/419955398132219"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.950378,
+    "lng": 107.078468,
+    "facebook": "https://www.facebook.com/419955398132219",
+    "openData": true
+  },
+  {
+    "id": "spa-hong-hanh-ha-long",
+    "name": "Spa Hồng Hạnh",
+    "area": "ha-long",
+    "address": "53 Ngõ 1 Hải Lộc, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0972 416 899",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/578398035512968"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.946398,
+    "lng": 107.107941,
+    "facebook": "https://www.facebook.com/578398035512968",
+    "openData": true
+  },
+  {
+    "id": "massage-hai-trang-ha-long",
+    "name": "Massage Hai Trang",
+    "area": "ha-long",
+    "address": "43 Vườn Đào, Hạ Long",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 615 660",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103841034480565"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.95771,
+    "lng": 107.050392,
+    "facebook": "https://www.facebook.com/103841034480565",
+    "openData": true
+  },
+  {
+    "id": "chac-hair-salon-ha-long",
+    "name": "Chắc hair salon",
+    "area": "ha-long",
+    "address": "86 Phố Kênh Liêm, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0967 093 668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/869581323161955"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.958324,
+    "lng": 107.091919,
+    "facebook": "https://www.facebook.com/869581323161955",
+    "openData": true
+  },
+  {
+    "id": "phuong-phuong-hairdressing-salon-ha-long",
+    "name": "Phương Phương Hairdressing Salon",
+    "area": "ha-long",
+    "address": "02 Phố Đặng Bá Hát, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0979 121 621",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/947911031905626"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.954374,
+    "lng": 107.083191,
+    "facebook": "https://www.facebook.com/947911031905626",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-bui-vien-ha-long",
+    "name": "Hair Salon Bùi Viện",
+    "area": "ha-long",
+    "address": "số 104, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0347 756 267",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104135118496056"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.979555,
+    "lng": 107.003609,
+    "facebook": "https://www.facebook.com/104135118496056",
+    "openData": true
+  },
+  {
+    "id": "hang-beauty-spa-ha-long",
+    "name": "Hằng Beauty Spa",
+    "area": "ha-long",
+    "address": "110 Trần Quang Diệu, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0389 981 388",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1928371490596382"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.955307,
+    "lng": 107.024048,
+    "facebook": "https://www.facebook.com/1928371490596382",
+    "openData": true
+  },
+  {
+    "id": "valen-hair-studio-ha-long",
+    "name": "VALEN Hair Studio",
+    "area": "ha-long",
+    "address": "1 Phố Long Tiên, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0985 858 886",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/241381749683152"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.950787,
+    "lng": 107.082069,
+    "facebook": "https://www.facebook.com/241381749683152",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-toni-thuong-toc-dep-ha-long-ha-long",
+    "name": "Hair Salon Toni Thưởng - Tóc đẹp Hạ Long",
+    "area": "ha-long",
+    "address": "1 Đường Điện Biên Phủ, Hạ Long",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 381 102",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/651678418272176"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.941713,
+    "lng": 107.115524,
+    "facebook": "https://www.facebook.com/651678418272176",
+    "openData": true
+  },
+  {
+    "id": "qt-barber-ha-long",
+    "name": "QT Barber",
+    "area": "ha-long",
+    "address": "Số nhà 468 - Tổ 3 Khu 2 - TT.Trới - Hoành Bồ - Quảng Ninh, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0833 821 812",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/757340777809179"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 21.02709,
+    "lng": 106.983475,
+    "facebook": "https://www.facebook.com/757340777809179",
+    "openData": true
+  },
+  {
+    "id": "nguyen-thanh-barber-shop-co-so-2-ha-long",
+    "name": "Nguyễn Thành Barber Shop Cơ Sở 2",
+    "area": "ha-long",
+    "address": "643 Đường Lê Thánh Tông, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0975 923 993",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103850632481182"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.951777,
+    "lng": 107.088371,
+    "facebook": "https://www.facebook.com/103850632481182",
+    "openData": true
+  },
+  {
+    "id": "snail-s-hair-salon-ha-long",
+    "name": "Snail's Hair Salon",
+    "area": "ha-long",
+    "address": "94A Hàng Nồi, Hạ Long",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978 750 001",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/801105623267417"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.950396,
+    "lng": 107.078941,
+    "facebook": "https://www.facebook.com/801105623267417",
+    "openData": true
+  },
+  {
+    "id": "gold-beauty-spa-ha-long",
+    "name": "Gold Beauty Spa",
+    "area": "ha-long",
+    "address": "24 Phố Tô Hiến Thành, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0357 095 021",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1557879807649507"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.960388,
+    "lng": 107.086517,
+    "facebook": "https://www.facebook.com/1557879807649507",
+    "openData": true
+  },
+  {
+    "id": "tung-nguyen-barbershop-ha-long",
+    "name": "Tùng Nguyễn BarberShop",
+    "area": "ha-long",
+    "address": "52 Tôn Thất Thuyết, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0866 528 838",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108645577391257"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.954002,
+    "lng": 107.097359,
+    "facebook": "https://www.facebook.com/108645577391257",
+    "openData": true
+  },
+  {
+    "id": "noi-toc-hung-hip-co-so-mong-cai-ha-long",
+    "name": "Nối Tóc Hùng Híp Cơ Sở Móng Cái",
+    "area": "ha-long",
+    "address": "48 Đường Trần Quốc Tảng, Hạ Long",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0876 582 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102640624766859"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.960999,
+    "lng": 107.085587,
+    "facebook": "https://www.facebook.com/102640624766859",
+    "openData": true
+  },
+  {
+    "id": "men-s-barber-shop-ha-long",
+    "name": "Men's Barber Shop",
+    "area": "ha-long",
+    "address": "297 QL279, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0377 525 642",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105162268892246"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.977798,
+    "lng": 107.010437,
+    "facebook": "https://www.facebook.com/105162268892246",
+    "openData": true
+  },
+  {
+    "id": "an-an-spa-ha-long",
+    "name": "An An Spa",
+    "area": "ha-long",
+    "address": "16 Đường Tổ 3 Khu 3, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0965 412 519",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109884200934560"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.95689,
+    "lng": 107.085297,
+    "facebook": "https://www.facebook.com/109884200934560",
+    "openData": true
+  },
+  {
+    "id": "an-pham-barbershop-ha-long",
+    "name": "An Phạm BarberShop",
+    "area": "ha-long",
+    "address": "259 Đ. Cao Thắng, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0768 157 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/447531005100646"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.960222,
+    "lng": 107.092522,
+    "facebook": "https://www.facebook.com/447531005100646",
+    "openData": true
+  },
+  {
+    "id": "bat-men-barbershop-cat-toc-nam-ha-long",
+    "name": "BAT MEN Barbershop - Cắt Tóc Nam",
+    "area": "ha-long",
+    "address": "37 Đường Lê Lợi, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0985 541 093",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1651137528463866"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 21.026997,
+    "lng": 106.992241,
+    "facebook": "https://www.facebook.com/1651137528463866",
+    "openData": true
+  },
+  {
+    "id": "nail-mi-goi-dau-hang-mi-xinh-ha-long",
+    "name": "Nail - Mi - Gội Đầu Hằng Mi Xinh",
+    "area": "ha-long",
+    "address": "637 Nguyễn Văn Cừ, Hạ Long",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0973 333 976",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100910948336243"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.95093,
+    "lng": 107.132454,
+    "facebook": "https://www.facebook.com/100910948336243",
+    "openData": true
+  },
+  {
+    "id": "ha-barber-shop-ha-long",
+    "name": "Hà barber Shop",
+    "area": "ha-long",
+    "address": "434 Hà Lầm, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0985 998 966",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100736162651579"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.966677,
+    "lng": 107.115204,
+    "facebook": "https://www.facebook.com/100736162651579",
+    "openData": true
+  },
+  {
+    "id": "mai-nail-ha-long-ha-long",
+    "name": "Mai Nail Hạ Long",
+    "area": "ha-long",
+    "address": "450 Vũ Văn Hiếu, Hạ Long",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0989 837 988",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/625344884626939"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.954304,
+    "lng": 107.148361,
+    "facebook": "https://www.facebook.com/625344884626939",
+    "openData": true
+  },
+  {
+    "id": "minh-nhat-barbershop-ha-long",
+    "name": "Minh Nhật Barbershop",
+    "area": "ha-long",
+    "address": "58 Đường Tổ 3 Khu 6, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0366 002 551",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100192105681200"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.953199,
+    "lng": 107.026726,
+    "facebook": "https://www.facebook.com/100192105681200",
+    "openData": true
+  },
+  {
+    "id": "sunny-nail-ha-long",
+    "name": "Sunny Nail",
+    "area": "ha-long",
+    "address": "68 Hải Nam, Hạ Long",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0815 193 588",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101253661319042"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.944092,
+    "lng": 107.107666,
+    "facebook": "https://www.facebook.com/101253661319042",
+    "openData": true
+  },
+  {
+    "id": "barbershop-65-anh-dao-bai-chay-ha-long-ha-long",
+    "name": "Barbershop 65 Anh Đào - Bãi Cháy - Hạ Long",
+    "area": "ha-long",
+    "address": "65 Phố Anh Đào, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0347 988 567",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103657899271326"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.959917,
+    "lng": 107.049866,
+    "facebook": "https://www.facebook.com/103657899271326",
+    "openData": true
+  },
+  {
+    "id": "trang-nail-36-long-tien-ha-long-ha-long",
+    "name": "Trang Nail - 36 Long Tiên - Hạ Long",
+    "area": "ha-long",
+    "address": "36 Phố Long Tiên, Hạ Long",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0387 718 889",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110923713807549"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.950047,
+    "lng": 107.080147,
+    "facebook": "https://www.facebook.com/110923713807549",
+    "openData": true
+  },
+  {
+    "id": "hue-nhi-spa-ha-long",
+    "name": "Huệ Nhi Spa",
+    "area": "ha-long",
+    "address": "77 Đường Nguyễn Văn Cừ, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0931 717 666",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107937702119894"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.956257,
+    "lng": 107.095757,
+    "facebook": "https://www.facebook.com/107937702119894",
+    "openData": true
+  },
+  {
+    "id": "excellence-spa-ha-long-ha-long",
+    "name": "Excellence Spa Ha Long",
+    "area": "ha-long",
+    "address": "Mỹ Gia 1-23 - Vinhomes Dragon Bay, 1 Bến Đoan, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0968 609 088",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/583522942005211"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.948095,
+    "lng": 107.072945,
+    "facebook": "https://www.facebook.com/583522942005211",
+    "openData": true
+  },
+  {
+    "id": "lucenva-spa-chong-lao-hoa-ha-long",
+    "name": "Lucenva Spa Chống Lão Hoá",
+    "area": "ha-long",
+    "address": "Số 563A Đường Hà Lầm Phường Hà Trung, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0776 590 777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1495895667290491"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.959396,
+    "lng": 107.120857,
+    "facebook": "https://www.facebook.com/1495895667290491",
+    "openData": true
+  },
+  {
+    "id": "aroma-spa-ha-long",
+    "name": "Aroma Spa",
+    "area": "ha-long",
+    "address": "7 Đường Thương Mại, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0915 501 886",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/395555844114620"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.951263,
+    "lng": 107.105263,
+    "facebook": "https://www.facebook.com/395555844114620",
+    "openData": true
+  },
+  {
+    "id": "ae-barbershop-ha-long",
+    "name": "Ae Barbershop",
+    "area": "ha-long",
+    "address": "338 Đ. Cao Thắng, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0334 147 995",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106067445342268"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.963028,
+    "lng": 107.100555,
+    "facebook": "https://www.facebook.com/106067445342268",
+    "openData": true
+  },
+  {
+    "id": "alita-spa-ha-long",
+    "name": "Alita Spa",
+    "area": "ha-long",
+    "address": "A10-03 MONBAY, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0974 405 061",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/192023841442781"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.948647,
+    "lng": 107.100044,
+    "facebook": "https://www.facebook.com/192023841442781",
+    "openData": true
+  },
+  {
+    "id": "bich-lien-beauty-and-spa-ha-long",
+    "name": "Bich Lien Beauty and Spa",
+    "area": "ha-long",
+    "address": "Tổ 13 khu 3a, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0972 754 039",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109502221669181"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.976828,
+    "lng": 107.016716,
+    "facebook": "https://www.facebook.com/109502221669181",
+    "openData": true
+  },
+  {
+    "id": "huong-vy-beauty-spa-ha-long-qn-ha-long",
+    "name": "Hương Vy Beauty & Spa Hạ Long Qn",
+    "area": "ha-long",
+    "address": "268 Đường Nguyễn Văn Cừ, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 369 688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101614168462434"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.94121,
+    "lng": 107.12159,
+    "facebook": "https://www.facebook.com/101614168462434",
+    "openData": true
+  },
+  {
+    "id": "spa-tham-my-ha-trang-ha-long",
+    "name": "Spa Thẩm Mỹ Hà Trang",
+    "area": "ha-long",
+    "address": "Số 30 Phố Mới Phường Trần Hưng Đạo , TP Hạ Long, Quảng Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978 885 222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/231138050637491"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.959728,
+    "lng": 107.019661,
+    "facebook": "https://www.facebook.com/231138050637491",
+    "openData": true
+  },
+  {
+    "id": "yun-spa-ha-long-ha-long",
+    "name": "YUN SPA Hạ Long",
+    "area": "ha-long",
+    "address": "69 Giếng Đồn, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0203 370 6706",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110585385088372"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.956955,
+    "lng": 107.086342,
+    "facebook": "https://www.facebook.com/110585385088372",
+    "openData": true
+  },
+  {
+    "id": "ruby-spa-cham-soc-da-toan-dien-ha-long",
+    "name": "Ruby Spa - Chăm sóc da toàn diện",
+    "area": "ha-long",
+    "address": "123 Bãi Muối, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0372 114 170",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109538121213868"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.96479,
+    "lng": 107.097694,
+    "facebook": "https://www.facebook.com/109538121213868",
+    "openData": true
+  },
+  {
+    "id": "tung-barber-house-ha-long",
+    "name": "Tùng BarBer House",
+    "area": "ha-long",
+    "address": "464 Đường Cao Thắng, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0383 990 822",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/501352249724861"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.962217,
+    "lng": 107.09568,
+    "facebook": "https://www.facebook.com/501352249724861",
+    "openData": true
+  },
+  {
+    "id": "nguyen-thang-barbershop-ha-long",
+    "name": "Nguyễn Thắng BarberShop",
+    "area": "ha-long",
+    "address": "223 Giếng Đáy, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0988 546 385",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100723852152159"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.977671,
+    "lng": 107.012321,
+    "facebook": "https://www.facebook.com/100723852152159",
+    "openData": true
+  },
+  {
+    "id": "th-barber-shop-ha-long",
+    "name": "Th Barber Shop",
+    "area": "ha-long",
+    "address": "Số 1 Ngã, Ngô Gia Tự, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0789 352 111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111439344532470"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.972889,
+    "lng": 107.015038,
+    "facebook": "https://www.facebook.com/111439344532470",
+    "openData": true
+  },
+  {
+    "id": "spa-july-dubai-ha-long-ha-long",
+    "name": "Spa JuLy DuBai Hạ Long",
+    "area": "ha-long",
+    "address": "4 Đường Cao Thắng, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0815 094 798",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100397128394476"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.95546,
+    "lng": 107.095116,
+    "facebook": "https://www.facebook.com/100397128394476",
+    "openData": true
+  },
+  {
+    "id": "charis-beauty-and-spa-ha-long",
+    "name": "Charis Beauty and Spa",
+    "area": "ha-long",
+    "address": "793 Nguyễn Văn Cừ, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0965 387 944",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112254475286236"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.945311,
+    "lng": 107.109497,
+    "facebook": "https://www.facebook.com/112254475286236",
+    "openData": true
+  },
+  {
+    "id": "anh-huyen-spa-ha-long",
+    "name": "Ánh Huyền Spa",
+    "area": "ha-long",
+    "address": "79 Lương Văn Can, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0386 820 666",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/355765051801601"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.976597,
+    "lng": 107.01844,
+    "facebook": "https://www.facebook.com/355765051801601",
+    "openData": true
+  },
+  {
+    "id": "spa-muoi-himalaya-ha-long-ha-long",
+    "name": "Spa Muối Himalaya Hạ Long",
+    "area": "ha-long",
+    "address": "A5-08 Monbay - Hạ Long -Quảng Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 938 386",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1865895133642087"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.953199,
+    "lng": 107.08577,
+    "facebook": "https://www.facebook.com/1865895133642087",
+    "openData": true
+  },
+  {
+    "id": "thuy-hang-spa-ha-long",
+    "name": "Thuý Hằng SPA",
+    "area": "ha-long",
+    "address": "6 Đường Bạch Đằng, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0902 088 880",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/595094267325676"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.952099,
+    "lng": 107.080017,
+    "facebook": "https://www.facebook.com/595094267325676",
+    "openData": true
+  },
+  {
+    "id": "lobeo-barbershop-ha-long",
+    "name": "Lobeo BarberShop",
+    "area": "ha-long",
+    "address": "5 Đ. Phố ẩm Thực, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966 251 298",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110603607533614"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.954323,
+    "lng": 107.08596,
+    "facebook": "https://www.facebook.com/110603607533614",
+    "openData": true
+  },
+  {
+    "id": "cheesenail-beautyroom-ha-long",
+    "name": "Cheesenail Beautyroom",
+    "area": "ha-long",
+    "address": "29 Phố Thương Mại, Hạ Long",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0393 756 786",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100266336141909"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.951275,
+    "lng": 107.078323,
+    "facebook": "https://www.facebook.com/100266336141909",
+    "openData": true
+  },
+  {
+    "id": "new-spa-monbay-ha-long-ha-long",
+    "name": "New Spa Monbay Hạ Long",
+    "area": "ha-long",
+    "address": "A15 -02 KDT Mon Bay, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0967 218 869",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113631290491956"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.94833,
+    "lng": 107.101082,
+    "facebook": "https://www.facebook.com/113631290491956",
+    "openData": true
+  },
+  {
+    "id": "lavender-spa-beauty-ha-long",
+    "name": "Lavender Spa & Beauty",
+    "area": "ha-long",
+    "address": "21 văn lang, Hạ Long",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0937 211 996",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102352631120300"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.948751,
+    "lng": 107.036781,
+    "facebook": "https://www.facebook.com/102352631120300",
+    "openData": true
+  },
+  {
+    "id": "ghost-barber-ha-long",
+    "name": "Ghost Barber",
+    "area": "ha-long",
+    "address": "90 Giếng Đồn, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966 647 723",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/427218057854380"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.953636,
+    "lng": 107.086342,
+    "facebook": "https://www.facebook.com/427218057854380",
+    "openData": true
+  },
+  {
+    "id": "c-velvet-beauty-nail-spa-ha-long",
+    "name": "C.Velvet Beauty Nail & Spa",
+    "area": "ha-long",
+    "address": "53 Ngõ 1 Hải Phong, Hạ Long",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0899 252 988",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/173740406877217"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.950087,
+    "lng": 107.081238,
+    "facebook": "https://www.facebook.com/173740406877217",
+    "openData": true
+  },
+  {
+    "id": "le-trong-barbershop-ha-long",
+    "name": "Lê Trọng BarBerShop",
+    "area": "ha-long",
+    "address": "17 Vạ Cháy, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0979 452 055",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/563116176893170"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.959702,
+    "lng": 107.022552,
+    "facebook": "https://www.facebook.com/563116176893170",
+    "openData": true
+  },
+  {
+    "id": "cat-toc-nam-quan-barber-shop-ha-long",
+    "name": "Cắt Tóc Nam Quan Barber Shop",
+    "area": "ha-long",
+    "address": "71 Tuệ Tĩnh, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0974 978 112",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1415570995328721"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.95373,
+    "lng": 107.087486,
+    "facebook": "https://www.facebook.com/1415570995328721",
+    "openData": true
+  },
+  {
+    "id": "nhatlinh-nail-ha-long",
+    "name": "NhatLinh.nail",
+    "area": "ha-long",
+    "address": "77 Phố Thành Công, Hạ Long",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0982 276 054",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103735769466769"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.96767,
+    "lng": 107.080994,
+    "facebook": "https://www.facebook.com/103735769466769",
+    "openData": true
+  },
+  {
+    "id": "em-xinh-spa-goi-dau-duong-sinh-nail-mi-ha-long",
+    "name": "Em Xinh Spa Gội Đầu Dưỡng Sinh Nail Mi",
+    "area": "ha-long",
+    "address": "328 Đường Hạ Long",
+    "services": [
+      "noi-mi",
+      "lam-nail",
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0396 664 529",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/714355201760614"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.95999,
+    "lng": 107.021248,
+    "facebook": "https://www.facebook.com/714355201760614",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-nam-2s-hair-studio-ha-long",
+    "name": "Tiệm tóc nam 2S Hair Studio",
+    "area": "ha-long",
+    "address": "418 Nguyễn Văn Cừ, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0339 716 628",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/385325254665692"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.949411,
+    "lng": 107.106522,
+    "facebook": "https://www.facebook.com/385325254665692",
+    "openData": true
+  },
+  {
+    "id": "duong-sinh-hau-hoang-ha-long",
+    "name": "Dưỡng Sinh Hậu Hoàng",
+    "area": "ha-long",
+    "address": "50 Kim Đồng, Hạ Long",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0964 904 502",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104858019200230"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.941833,
+    "lng": 107.114532,
+    "facebook": "https://www.facebook.com/104858019200230",
+    "openData": true
+  },
+  {
+    "id": "mico-de-barber-ha-long",
+    "name": "Mico de Barber",
+    "area": "ha-long",
+    "address": "184 Đường Cao Xanh, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0333 362 674",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107653502359166"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.972292,
+    "lng": 107.083534,
+    "facebook": "https://www.facebook.com/107653502359166",
+    "openData": true
+  },
+  {
+    "id": "duong-sinh-moc-mien-ha-long",
+    "name": "Dưỡng Sinh Mộc Miên",
+    "area": "ha-long",
+    "address": "5 Phố Trần Quang Diệu, Hạ Long",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0383 233 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2230851280346619"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.96612,
+    "lng": 107.019997,
+    "facebook": "https://www.facebook.com/2230851280346619",
+    "openData": true
+  },
+  {
+    "id": "choe-nail-ha-long",
+    "name": "Chóe Nail",
+    "area": "ha-long",
+    "address": "41, Cao Xanh, Thành Phố Hạ Long, Tỉnh Quảng Ninh, 233 Trần Phú",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0974 327 577",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/974111276056864"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.967276,
+    "lng": 107.083054,
+    "facebook": "https://www.facebook.com/974111276056864",
+    "openData": true
+  },
+  {
+    "id": "galaxyclub-nails-ha-long",
+    "name": "Galaxyclub nails",
+    "area": "ha-long",
+    "address": "a11 monbay, Hạ Long",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0964 915 536",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101596035853552"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.948771,
+    "lng": 107.101006,
+    "facebook": "https://www.facebook.com/101596035853552",
+    "openData": true
+  },
+  {
+    "id": "duong-nail-san-vuon-cai-dam-ha-long",
+    "name": "Dương Nail-Sân Vườn Cái Dăm",
+    "area": "ha-long",
+    "address": "5 Đường Bãi Cháy, Hạ Long",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0567 884 444",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103748256034592"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.959707,
+    "lng": 107.023819,
+    "facebook": "https://www.facebook.com/103748256034592",
+    "openData": true
+  },
+  {
+    "id": "goi-dau-duong-sinh-and-massage-ha-long-ha-long",
+    "name": "Gội Đầu Dưỡng Sinh and Massage Hạ Long",
+    "area": "ha-long",
+    "address": "183 Đường Trần Phú, Hạ Long",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0367 888 169",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/119610927908485"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.966444,
+    "lng": 107.08358,
+    "facebook": "https://www.facebook.com/119610927908485",
+    "openData": true
+  },
+  {
+    "id": "ha-khau-barbershop-ha-long",
+    "name": "Hà Khẩu Barbershop",
+    "area": "ha-long",
+    "address": "số nhà 198, tổ 40 khu 4 phường Hà Khẩu, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0989 688 616",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/370247546170950"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.980858,
+    "lng": 106.998962,
+    "facebook": "https://www.facebook.com/370247546170950",
+    "openData": true
+  },
+  {
+    "id": "phoenix-piercing-nail-gemstone-on-tooth-ha-long",
+    "name": "Phoenix Piercing - Nail - Gemstone on Tooth",
+    "area": "ha-long",
+    "address": "484 Đường Cao Thắng, Hạ Long",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0702 266 626",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/934512869752007"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.962959,
+    "lng": 107.096436,
+    "facebook": "https://www.facebook.com/934512869752007",
+    "openData": true
+  },
+  {
+    "id": "nguyen-tuan-barbershop-ha-long",
+    "name": "Nguyễn Tuấn Barbershop",
+    "area": "ha-long",
+    "address": "322 Đường Trần Phú, Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0865 695 318",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1080841868442249"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.970497,
+    "lng": 107.082397,
+    "facebook": "https://www.facebook.com/1080841868442249",
+    "openData": true
+  },
+  {
+    "id": "gangnam-barber-shop-ha-long-ha-long",
+    "name": "Gangnam Barber Shop Hạ Long",
+    "area": "ha-long",
+    "address": "470 Đường Hạ Long",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0368 880 123",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/202623269594151"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.95525,
+    "lng": 107.024055,
+    "facebook": "https://www.facebook.com/202623269594151",
+    "openData": true
+  },
+  {
+    "id": "massage-xong-hoi-flowers-ha-long-ha-long",
+    "name": "Massage Xông hơi Flowers Hạ Long",
+    "area": "ha-long",
+    "address": "N/2 Đường Vạ Cháy, Hạ Long",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0377 700 558",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109049060663201"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.952871,
+    "lng": 107.045219,
+    "facebook": "https://www.facebook.com/109049060663201",
+    "openData": true
+  },
+  {
+    "id": "dep-spa-xong-hoi-da-muoi-thai-doc-co-the-duong-sin-ha-long",
+    "name": "Đẹp + Spa xông hơi đá muối, thải độc cơ thể & dưỡng sinh",
+    "area": "ha-long",
+    "address": "165 Phố Nguyễn Thượng Hiền, Hạ Long",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 184 285",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/249992502399738"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.939127,
+    "lng": 107.11422,
+    "facebook": "https://www.facebook.com/249992502399738",
+    "openData": true
+  },
+  {
+    "id": "aqua-lotus-massage-spa-ha-long",
+    "name": "AQua Lotus Massage & Spa",
+    "area": "ha-long",
+    "address": "Căn TH 7, 08, Đường Đỗ Sĩ Họa, Hạ Long",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0856 133 669",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/840731779128006"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.947714,
+    "lng": 107.027473,
+    "facebook": "https://www.facebook.com/840731779128006",
+    "openData": true
+  },
+  {
+    "id": "glamour-nail-studio-ha-long",
+    "name": "Glamour Nail Studio",
+    "area": "ha-long",
+    "address": "65G Nguyễn Văn Cừ, Hạ Long",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0903 454 857",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/306734300208169"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.941612,
+    "lng": 107.115555,
+    "facebook": "https://www.facebook.com/306734300208169",
+    "openData": true
+  },
+  {
+    "id": "nhi-nhi-nail-ha-long",
+    "name": "Nhi Nhi Nail",
+    "area": "ha-long",
+    "address": "2 phố Hoàng Diệu, Hạ Long",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0348 504 157",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104934198869004"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.955996,
+    "lng": 107.097023,
+    "facebook": "https://www.facebook.com/104934198869004",
+    "openData": true
+  },
+  {
+    "id": "casmara-massage-tri-lieu-ha-long-ha-long",
+    "name": "Casmara massage trị liệu Hạ Long",
+    "area": "ha-long",
+    "address": "30 Phố Phan Chu Trinh, Hạ Long",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0368 494 328",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105172518109793"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.959894,
+    "lng": 107.019554,
+    "facebook": "https://www.facebook.com/105172518109793",
+    "openData": true
+  },
+  {
+    "id": "moca-nail-beautyfull-ha-long",
+    "name": "MoCa Nail - Beautyfull",
+    "area": "ha-long",
+    "address": "1 Đường San Hô 1, Hạ Long",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0967 664 824",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101227678972986"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.952921,
+    "lng": 107.025665,
+    "facebook": "https://www.facebook.com/101227678972986",
+    "openData": true
+  },
+  {
+    "id": "nail-halong-alli-beauty-ha-long",
+    "name": "Nail halong alli beauty",
+    "area": "ha-long",
+    "address": "2 Đường Trần Hưng Đạo, Hạ Long",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 800 002",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1405867236408521"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.958429,
+    "lng": 107.085739,
+    "facebook": "https://www.facebook.com/1405867236408521",
+    "openData": true
+  },
+  {
+    "id": "massage-chan-mtv-2-ha-long",
+    "name": "Massage Chan MTV 2",
+    "area": "ha-long",
+    "address": "40 Hạ Long",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0203 384 8205",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1834169143570553"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.957371,
+    "lng": 107.02327,
+    "facebook": "https://www.facebook.com/1834169143570553",
+    "openData": true
+  },
+  {
+    "id": "massage-dien-loan-hoa-sen-ha-long",
+    "name": "Massage Diễn Loan Hoa Sen",
+    "area": "ha-long",
+    "address": "9 Đường Cái Dăm, Hạ Long",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0203 364 0428",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/301386024005303"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.957609,
+    "lng": 107.023209,
+    "facebook": "https://www.facebook.com/301386024005303",
+    "openData": true
+  },
+  {
+    "id": "massage-lotus-ha-long",
+    "name": "Massage Lotus",
+    "area": "ha-long",
+    "address": "lô 10 Phố Lư Hương, Hạ Long",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0338 102 155",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108778271942990"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.960348,
+    "lng": 107.020477,
+    "facebook": "https://www.facebook.com/108778271942990",
+    "openData": true
+  },
+  {
+    "id": "team-barbershop-cheese-nail-ha-long",
+    "name": "Team BarberShop & Cheese Nail",
+    "area": "ha-long",
+    "address": "397 Lê Thánh Tông, Hạ Long",
+    "services": [
+      "lam-nail",
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0388 248 932",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102235617825942"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.951485,
+    "lng": 107.081024,
+    "facebook": "https://www.facebook.com/102235617825942",
+    "openData": true
+  },
+  {
+    "id": "oanh-nail-ha-long",
+    "name": "Oanh Nail",
+    "area": "ha-long",
+    "address": "Tô Hiến Thành/6 Trần Hưng Đạo, Hạ Long",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0906 017 614",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/126614574154077"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.95772,
+    "lng": 107.084549,
+    "facebook": "https://www.facebook.com/126614574154077",
+    "openData": true
+  },
+  {
+    "id": "1990-nails-foot-massage-ha-long",
+    "name": "1990 Nails Foot Massage",
+    "area": "ha-long",
+    "address": "5 Vạ Cháy, Hạ Long",
+    "services": [
+      "lam-nail",
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0346 711 990",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107461475370776"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.959513,
+    "lng": 107.022263,
+    "facebook": "https://www.facebook.com/107461475370776",
+    "openData": true
+  }
+]

@@ -6,6 +6,7 @@ import { Link } from "@/i18n/navigation";
 import {
   MARKETS,
   ONE_PAGE_FI,
+  ONE_PAGE_VN,
   kindOf,
   listingsFor,
   pagePath,
@@ -14,11 +15,17 @@ import {
   type Lang,
   type Market,
   type OnePageFi,
+  type OnePageVn,
 } from "@/lib/listings";
 
 /** The same value for every one-page Finnish city. */
 function forOnePageFi<V>(v: V) {
   return Object.fromEntries(ONE_PAGE_FI.map((id) => [id, v])) as Record<OnePageFi, V>;
+}
+
+/** The same value for every one-page Vietnamese city. */
+function forOnePageVn<V>(v: V) {
+  return Object.fromEntries(ONE_PAGE_VN.map((id) => [id, v])) as Record<OnePageVn, V>;
 }
 
 const COUNTRY: Record<Market["id"], Record<Lang, string>> = {
@@ -38,6 +45,7 @@ const COUNTRY: Record<Market["id"], Record<Lang, string>> = {
   vt: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam" },
   nt: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam" },
   bh: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam" },
+  ...forOnePageVn({ fi: "Vietnam", en: "Vietnam", vi: "Việt Nam" }),
 };
 
 const T = {
@@ -47,7 +55,7 @@ const T = {
 } as const;
 
 /** Which country a market is in (Ho Chi Minh City and Hà Nội are both Vietnam). */
-export const MARKET_COUNTRY: Record<Market["id"], string> = { fi: "FI", espoo: "FI", vantaa: "FI", tampere: "FI", turku: "FI", oulu: "FI", ...forOnePageFi("FI"), vn: "VN", hn: "VN", dn: "VN", hp: "VN", ct: "VN", hue: "VN", vt: "VN", nt: "VN", bh: "VN" };
+export const MARKET_COUNTRY: Record<Market["id"], string> = { fi: "FI", espoo: "FI", vantaa: "FI", tampere: "FI", turku: "FI", oulu: "FI", ...forOnePageFi("FI"), vn: "VN", hn: "VN", dn: "VN", hp: "VN", ct: "VN", hue: "VN", vt: "VN", nt: "VN", bh: "VN", ...forOnePageVn("VN") };
 
 export function LocationPicker({ m, service, place, lang }: { m: Market; service: string; place: string; lang: Lang }) {
   const t = T[lang];

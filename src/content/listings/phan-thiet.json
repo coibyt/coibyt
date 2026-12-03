@@ -1,0 +1,2530 @@
+[
+  {
+    "id": "sun-barber-shop-phan-thiet",
+    "name": "Sun Barber Shop",
+    "area": "phan-thiet",
+    "address": "108 Nguyễn Phúc Nguyên, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0977 800 970",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102315954857038"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.941053,
+    "lng": 108.107239,
+    "facebook": "https://www.facebook.com/102315954857038",
+    "openData": true
+  },
+  {
+    "id": "tuan-tran-barbershop-phan-thiet",
+    "name": "Tuấn Trần Barbershop",
+    "area": "phan-thiet",
+    "address": "325 Thủ Khoa Huân, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0365 447 597",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113109964480293"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.933025,
+    "lng": 108.114494,
+    "facebook": "https://www.facebook.com/113109964480293",
+    "openData": true
+  },
+  {
+    "id": "bo-barber-shop-phan-thiet",
+    "name": "Bo Barber Shop",
+    "area": "phan-thiet",
+    "address": "22 Lâm Đình Trúc, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0967 686 922",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106807166598106"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.935823,
+    "lng": 108.111794,
+    "facebook": "https://www.facebook.com/106807166598106",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-nhat-tokyo-phan-thiet",
+    "name": "Hair Salon Nhat Tokyo",
+    "area": "phan-thiet",
+    "address": "351 Thủ Khoa Huân, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0973 171 709",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/242248852910416"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.933628,
+    "lng": 108.117371,
+    "facebook": "https://www.facebook.com/242248852910416",
+    "openData": true
+  },
+  {
+    "id": "2n-barber-shop-phan-thiet",
+    "name": "2N Barber Shop",
+    "area": "phan-thiet",
+    "address": "57 Cao Hành, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 229 194",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2297457916995669"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.936408,
+    "lng": 108.100395,
+    "facebook": "https://www.facebook.com/2297457916995669",
+    "openData": true
+  },
+  {
+    "id": "n-black-barbershop-phan-thiet",
+    "name": "N'Black BarberShop",
+    "area": "phan-thiet",
+    "address": "35 Cao Thắng, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0962 860 403",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/226463288294678"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.928507,
+    "lng": 108.103905,
+    "facebook": "https://www.facebook.com/226463288294678",
+    "openData": true
+  },
+  {
+    "id": "quoc-the-barber-shop-phan-thiet",
+    "name": "Quoc The Barber Shop",
+    "area": "phan-thiet",
+    "address": "343 Thủ Khoa Huân, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0337 287 549",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108883568551877"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.933355,
+    "lng": 108.115967,
+    "facebook": "https://www.facebook.com/108883568551877",
+    "openData": true
+  },
+  {
+    "id": "thai-bam-hair-salon-phan-thiet",
+    "name": "Thái Băm Hair Salon",
+    "area": "phan-thiet",
+    "address": "F54 Hùng Vương, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 969 196",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110936648251489"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.938091,
+    "lng": 108.10685,
+    "facebook": "https://www.facebook.com/110936648251489",
+    "openData": true
+  },
+  {
+    "id": "liem-hair-salon-phan-thiet",
+    "name": "Liêm Hair Salon",
+    "area": "phan-thiet",
+    "address": "73 Đường Hải Thượng Lãn Ông, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 553 347",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/138559390181297"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.932235,
+    "lng": 108.096474,
+    "facebook": "https://www.facebook.com/138559390181297",
+    "openData": true
+  },
+  {
+    "id": "viet-hair-salon-phan-thiet",
+    "name": "Việt Hair Salon",
+    "area": "phan-thiet",
+    "address": "103 Lê Duẩn, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 903 330",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101863797974873"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.936952,
+    "lng": 108.092438,
+    "facebook": "https://www.facebook.com/101863797974873",
+    "openData": true
+  },
+  {
+    "id": "za-khanh-hair-salon-phan-thiet",
+    "name": "Za. Khánh Hair Salon",
+    "area": "phan-thiet",
+    "address": "203 Đường Tôn Đức Thắng, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 449 788",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1051816181533685"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.935658,
+    "lng": 108.111107,
+    "facebook": "https://www.facebook.com/1051816181533685",
+    "openData": true
+  },
+  {
+    "id": "spa-nhi-tay-phan-thiet",
+    "name": "Spa Nhi Tây",
+    "area": "phan-thiet",
+    "address": "120 Từ Văn Tư, Phan Thiết",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0778 857 919",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1887207108212501"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.937732,
+    "lng": 108.098488,
+    "facebook": "https://www.facebook.com/1887207108212501",
+    "openData": true
+  },
+  {
+    "id": "louis-spa-trung-tam-tham-my-cong-nghe-cao-phan-thiet",
+    "name": "Louis Spa - Trung Tâm Thẩm Mỹ Công Nghệ Cao",
+    "area": "phan-thiet",
+    "address": "96 Đường Nguyễn Hội, Phan Thiết",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://spaphanthiet.com.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0888 411 115",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2197404880271456"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.936809,
+    "lng": 108.097672,
+    "facebook": "https://www.facebook.com/2197404880271456",
+    "openData": true
+  },
+  {
+    "id": "botanica-spa-phan-thiet",
+    "name": "Botanica Spa",
+    "area": "phan-thiet",
+    "address": "93 Nguyễn Đình Chiểu, Phan Thiết",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "http://botanicaspa.ru",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 877 203",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/780216428997421"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.949219,
+    "lng": 108.203461,
+    "facebook": "https://www.facebook.com/780216428997421",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-khanh-cay-keo-vang-phan-thiet",
+    "name": "Hair Salon Khánh Cây Kéo Vàng",
+    "area": "phan-thiet",
+    "address": "160 Thủ Khoa Huân, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0968 683 968",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/239176166235527"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.932639,
+    "lng": 108.109268,
+    "facebook": "https://www.facebook.com/239176166235527",
+    "openData": true
+  },
+  {
+    "id": "balu-barbershop-phan-thiet",
+    "name": "Balu Barbershop",
+    "area": "phan-thiet",
+    "address": "10 Tuyên Quang, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 170 123",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2258423087705677"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.929962,
+    "lng": 108.108078,
+    "facebook": "https://www.facebook.com/2258423087705677",
+    "openData": true
+  },
+  {
+    "id": "salon-nhu-hue-phan-thiet",
+    "name": "Salon Như Huệ",
+    "area": "phan-thiet",
+    "address": "237 Đường Nguyễn Hội, Tổ Dân Phố Xuân An 2, Phường Hàm Thắng, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0388 428 946",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/604940176504951"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.944874,
+    "lng": 108.099701,
+    "facebook": "https://www.facebook.com/604940176504951",
+    "openData": true
+  },
+  {
+    "id": "tiez-barbershop-phan-thiet-phan-thiet",
+    "name": "Tiez Barbershop - Phan thiết",
+    "area": "phan-thiet",
+    "address": "40 Đường Cù Chính Lan, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0354 677 967",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104996912001447"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.92878,
+    "lng": 108.087502,
+    "facebook": "https://www.facebook.com/104996912001447",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-nam-kt-phan-thiet",
+    "name": "Tiệm Tóc Nam KT",
+    "area": "phan-thiet",
+    "address": "152 Đỗ Hành, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 903 075",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/420509312037585"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.938741,
+    "lng": 108.1082,
+    "facebook": "https://www.facebook.com/420509312037585",
+    "openData": true
+  },
+  {
+    "id": "lady-spa-phan-thiet",
+    "name": "LADY SPA",
+    "area": "phan-thiet",
+    "address": "13 Hoàng Ngọc Phách, Phan Thiết",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0974 242 297",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/778497985693708"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.944205,
+    "lng": 108.102081,
+    "facebook": "https://www.facebook.com/778497985693708",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-192-phan-thiet",
+    "name": "Tiệm Tóc 192",
+    "area": "phan-thiet",
+    "address": "192 Võ Thị Sáu, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0797 247 384",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/245589352922322"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.922913,
+    "lng": 108.107536,
+    "facebook": "https://www.facebook.com/245589352922322",
+    "openData": true
+  },
+  {
+    "id": "hot-toc-nam-dinh-quang-phan-thiet",
+    "name": "Hớt Tóc Nam Đình Quang",
+    "area": "phan-thiet",
+    "address": "753 Trần Hưng Đạo, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0337 479 979",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/952543678266550"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.919631,
+    "lng": 108.089485,
+    "facebook": "https://www.facebook.com/952543678266550",
+    "openData": true
+  },
+  {
+    "id": "mom-s-day-spa-phan-thiet",
+    "name": "Mom'S Day Spa",
+    "area": "phan-thiet",
+    "address": "38 Nguyên Hồng, Phan Thiết",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 952 968",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111159224138416"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.941354,
+    "lng": 108.111969,
+    "facebook": "https://www.facebook.com/111159224138416",
+    "openData": true
+  },
+  {
+    "id": "payaso-barber-phan-thiet",
+    "name": "Payaso Barber",
+    "area": "phan-thiet",
+    "address": "24 Lê Quý Đôn, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 548 689",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104582230919596"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.936623,
+    "lng": 108.104553,
+    "facebook": "https://www.facebook.com/104582230919596",
+    "openData": true
+  },
+  {
+    "id": "trung-hair-studio-phan-thiet",
+    "name": "Trung Hair Studio",
+    "area": "phan-thiet",
+    "address": "219 Thủ Khoa Huân, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0818 616 499",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101935746339663"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.932813,
+    "lng": 108.110016,
+    "facebook": "https://www.facebook.com/101935746339663",
+    "openData": true
+  },
+  {
+    "id": "t-anh-barbershop-phan-thiet",
+    "name": "T.ANH BarberShop",
+    "area": "phan-thiet",
+    "address": "91 KP Phú Trường ,TT Phú Long , Gần Chợ Phú Long, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0389 090 767",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113127814154005"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.97732,
+    "lng": 108.146645,
+    "facebook": "https://www.facebook.com/113127814154005",
+    "openData": true
+  },
+  {
+    "id": "spa-merry-tran-phan-thiet",
+    "name": "Spa Merry Trần",
+    "area": "phan-thiet",
+    "address": "26 Nguyễn Khuyến, Phan Thiết",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0916 240 592",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/116394713565506"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.931646,
+    "lng": 108.124962,
+    "facebook": "https://www.facebook.com/116394713565506",
+    "openData": true
+  },
+  {
+    "id": "hair-tuan-ha-noi-phan-thiet",
+    "name": "Hair Tuấn Hà Nội",
+    "area": "phan-thiet",
+    "address": "102 Hải Thượng Lãn Ông, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0975 839 694",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1597523633702703"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.932205,
+    "lng": 108.096764,
+    "facebook": "https://www.facebook.com/1597523633702703",
+    "openData": true
+  },
+  {
+    "id": "traky-hair-salon-phan-thiet-phan-thiet",
+    "name": "TRAKY Hair Salon Phan Thiết",
+    "area": "phan-thiet",
+    "address": "165 Đường Tôn Đức Thắng, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0928 516 666",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102488715846436"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.93359,
+    "lng": 108.111038,
+    "facebook": "https://www.facebook.com/102488715846436",
+    "openData": true
+  },
+  {
+    "id": "salon-ngoc-han-phan-thiet",
+    "name": "Salon Ngọc Hân",
+    "area": "phan-thiet",
+    "address": "217 Nguyễn Hội, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0838 593 969",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/341908279578163"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.943439,
+    "lng": 108.098976,
+    "facebook": "https://www.facebook.com/341908279578163",
+    "openData": true
+  },
+  {
+    "id": "salon-khoi-tran-phan-thiet",
+    "name": "Salon khôi trần",
+    "area": "phan-thiet",
+    "address": "114b Trần Phú, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0354 410 312",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/322853814951996"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.927827,
+    "lng": 108.096672,
+    "facebook": "https://www.facebook.com/322853814951996",
+    "openData": true
+  },
+  {
+    "id": "nail-goi-dau-thu-gian-cham-soc-da-pi-dong-phan-thiet",
+    "name": "Nail - Gội đầu thư giãn - Chăm sóc da: Pi Đông",
+    "area": "phan-thiet",
+    "address": "45 Đường Mậu Thân, Phan Thiết",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0372 452 605",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102837132619039"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.930383,
+    "lng": 108.106041,
+    "facebook": "https://www.facebook.com/102837132619039",
+    "openData": true
+  },
+  {
+    "id": "cao-nail-art-and-beauty-room-phan-thiet",
+    "name": "Cáo Nail Art and Beauty Room",
+    "area": "phan-thiet",
+    "address": "56 Lê Quý Đôn, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0855 441 258",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103225079117031"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.936692,
+    "lng": 108.105637,
+    "facebook": "https://www.facebook.com/103225079117031",
+    "openData": true
+  },
+  {
+    "id": "lee-hoang-barbershop-phan-thiet",
+    "name": "Lee Hoàng Barbershop",
+    "area": "phan-thiet",
+    "address": "182 Trần Phú, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0384 223 963",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/400621710146107"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.932645,
+    "lng": 108.098213,
+    "facebook": "https://www.facebook.com/400621710146107",
+    "openData": true
+  },
+  {
+    "id": "toni-nghia-hair-salon-47-tran-hung-dao-tp-phan-thi-phan-thiet",
+    "name": "Toni Nghĩa Hair Salon - 47 Trần Hưng Đạo TP Phan Thiết",
+    "area": "phan-thiet",
+    "address": "47 Đường Trần Phú, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0946 654 299",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/383008365197700"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.940083,
+    "lng": 108.103737,
+    "facebook": "https://www.facebook.com/383008365197700",
+    "openData": true
+  },
+  {
+    "id": "hair-spa-tina-phan-thiet",
+    "name": "Hair & Spa Tina",
+    "area": "phan-thiet",
+    "address": "58 Lâm Đình Trúc, Phan Thiết",
+    "services": [
+      "lam-toc",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 443 107",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/620723701429247"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.935859,
+    "lng": 108.113106,
+    "facebook": "https://www.facebook.com/620723701429247",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-my-chau-phan-thiet",
+    "name": "Salon Tóc Mỹ Châu",
+    "area": "phan-thiet",
+    "address": "26 Lê Hồng Phong, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 032 947",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2006697999551671"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.932087,
+    "lng": 108.101677,
+    "facebook": "https://www.facebook.com/2006697999551671",
+    "openData": true
+  },
+  {
+    "id": "phun-xam-tham-my-spa-oanh-lisa-phan-thiet",
+    "name": "Phun Xăm Thẩm Mỹ & Spa Oanh Lisa",
+    "area": "phan-thiet",
+    "address": "36 Nguyễn Tương, Phan Thiết",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0816 779 487",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102042248169881"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.9353,
+    "lng": 108.109879,
+    "facebook": "https://www.facebook.com/102042248169881",
+    "openData": true
+  },
+  {
+    "id": "spa-salon-toc-nam-khong-gian-sach-phan-thiet",
+    "name": "Spa & Salon tóc nam - Không Gian Sạch",
+    "area": "phan-thiet",
+    "address": "42-44 Lê Trọng Tấn, Phan Thiết",
+    "services": [
+      "cat-toc-nam",
+      "lam-toc",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0834 070 390",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102701895695774"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.942055,
+    "lng": 108.109985,
+    "facebook": "https://www.facebook.com/102701895695774",
+    "openData": true
+  },
+  {
+    "id": "mai-beauty-nail-phan-thiet-phan-thiet",
+    "name": "Mai Beauty & Nail Phan Thiết",
+    "area": "phan-thiet",
+    "address": "16 Đường Phan Huy Ích, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 128 001",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1424382011138688"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.934739,
+    "lng": 108.091286,
+    "facebook": "https://www.facebook.com/1424382011138688",
+    "openData": true
+  },
+  {
+    "id": "style-hair-world-phan-thiet",
+    "name": "Style Hair World",
+    "area": "phan-thiet",
+    "address": "38a Lê Quý Đôn, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 708 271",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112470522769378"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.936867,
+    "lng": 108.108841,
+    "facebook": "https://www.facebook.com/112470522769378",
+    "openData": true
+  },
+  {
+    "id": "tiemnailcuanho-phan-thiet",
+    "name": "TiemnailcuaNho",
+    "area": "phan-thiet",
+    "address": "173/2A Thủ Khoa Huân, Phú Thuỷ, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0827 029 023",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104650074418659"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.931415,
+    "lng": 108.10994,
+    "facebook": "https://www.facebook.com/104650074418659",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-trung-da-nang-phan-thiet",
+    "name": "Hair Salon Trung Đà Nẵng",
+    "area": "phan-thiet",
+    "address": "93 Tuyên Quang, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 252 215",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1433894836829213"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.933187,
+    "lng": 108.108391,
+    "facebook": "https://www.facebook.com/1433894836829213",
+    "openData": true
+  },
+  {
+    "id": "2t-hair-salon-phan-thiet",
+    "name": "2T Hair Salon",
+    "area": "phan-thiet",
+    "address": "56 Thủ Khoa Huân, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0899 994 610",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107478552398833"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.931722,
+    "lng": 108.104012,
+    "facebook": "https://www.facebook.com/107478552398833",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-le-my-phan-thiet",
+    "name": "Salon Tóc Lê Mỹ",
+    "area": "phan-thiet",
+    "address": "14 Nguyễn Tương, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 488 804",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103707651456790"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.935287,
+    "lng": 108.109314,
+    "facebook": "https://www.facebook.com/103707651456790",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-haza-phan-thiet",
+    "name": "Hair salon HaZa",
+    "area": "phan-thiet",
+    "address": "215 Thủ Khoa Huân, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0911 369 091",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106267805108852"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.932878,
+    "lng": 108.109825,
+    "facebook": "https://www.facebook.com/106267805108852",
+    "openData": true
+  },
+  {
+    "id": "huynh-james-hair-care-phan-thiet",
+    "name": "Huỳnh James Hair Care",
+    "area": "phan-thiet",
+    "address": "187 Đường Thủ Khoa Huân, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0357 612 615",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105280895088281"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.93269,
+    "lng": 108.108368,
+    "facebook": "https://www.facebook.com/105280895088281",
+    "openData": true
+  },
+  {
+    "id": "hoa-oai-huong-spa-phan-thiet-phan-thiet",
+    "name": "Hoa Oải Hương Spa Phan Thiết",
+    "area": "phan-thiet",
+    "address": "2 Đường Hùng Vương, Phan Thiết",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0917 061 399",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/420325261649255"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.938383,
+    "lng": 108.122696,
+    "facebook": "https://www.facebook.com/420325261649255",
+    "openData": true
+  },
+  {
+    "id": "tiem-nails-nyna-phan-thiet",
+    "name": "Tiệm Nails Nyna",
+    "area": "phan-thiet",
+    "address": "244 Thủ Khoa Huân, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0817 565 984",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/295332330969292"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.932594,
+    "lng": 108.113503,
+    "facebook": "https://www.facebook.com/295332330969292",
+    "openData": true
+  },
+  {
+    "id": "m-nail-eyelash-tan-tam-chu-dao-phan-thiet",
+    "name": "M.Nail & Eyelash - tận tâm chu đáo",
+    "area": "phan-thiet",
+    "address": "H500 Trần Hưng Đạo, Phan Thiết\\n",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0392 986 476",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101129908024873"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.921748,
+    "lng": 108.091881,
+    "facebook": "https://www.facebook.com/101129908024873",
+    "openData": true
+  },
+  {
+    "id": "spa-lan-da-viet-phan-thiet",
+    "name": "Spa Làn da Việt",
+    "area": "phan-thiet",
+    "address": "54 Đường Tôn Đức Thắng, Phan Thiết",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 217 418",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/429257367272866"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.924209,
+    "lng": 108.108765,
+    "facebook": "https://www.facebook.com/429257367272866",
+    "openData": true
+  },
+  {
+    "id": "salon-tram-kun-phan-thiet",
+    "name": "Salon Trầm Kun",
+    "area": "phan-thiet",
+    "address": "127 Võ Văn Tần, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0869 853 848",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107674262303990"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.93548,
+    "lng": 108.091202,
+    "facebook": "https://www.facebook.com/107674262303990",
+    "openData": true
+  },
+  {
+    "id": "chang-spa-duong-sinh-beauty-phan-thiet-phan-thiet",
+    "name": "CHANG Spa Dưỡng Sinh Beauty Phan Thiết",
+    "area": "phan-thiet",
+    "address": "89 Đường Từ Văn Tư, Phan Thiết",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 200 017",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111054556954024"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.940873,
+    "lng": 108.100517,
+    "facebook": "https://www.facebook.com/111054556954024",
+    "openData": true
+  },
+  {
+    "id": "nail-bar-beauty-salon-in-muine-hcmc-vietnam-phan-thiet",
+    "name": "Nail Bar-beauty salon in Muine & HCMC, Vietnam",
+    "area": "phan-thiet",
+    "address": "117 Đường Nguyễn Minh Châu, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0797 945 516",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1435039790068796"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.950024,
+    "lng": 108.206985,
+    "facebook": "https://www.facebook.com/1435039790068796",
+    "openData": true
+  },
+  {
+    "id": "nghe-sy-barber-shop-phan-thiet",
+    "name": "Nghệ Sỹ Barber Shop",
+    "area": "phan-thiet",
+    "address": "17 Hàn Thuyên, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 561 270",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102559965924725"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.921983,
+    "lng": 108.095306,
+    "facebook": "https://www.facebook.com/102559965924725",
+    "openData": true
+  },
+  {
+    "id": "tiem-hot-toc-hoang-hao-phan-thiet",
+    "name": "Tiệm Hớt Tóc Hoàng Hảo",
+    "area": "phan-thiet",
+    "address": "312 Nguyễn Hội, Phan Thiết",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0834 725 360",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/179693099458086"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.948992,
+    "lng": 108.101822,
+    "facebook": "https://www.facebook.com/179693099458086",
+    "openData": true
+  },
+  {
+    "id": "chanh-spa-massage-so-3-pham-huy-thong-phan-thiet",
+    "name": "Chanh Spa & Massage - số 3 Phạm Huy Thông",
+    "area": "phan-thiet",
+    "address": "03 Phạm Huy Thông, Phan Thiết",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0779 756 555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106116152547384"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.938087,
+    "lng": 108.093895,
+    "facebook": "https://www.facebook.com/106116152547384",
+    "openData": true
+  },
+  {
+    "id": "huong-beauty-spa-phan-thiet",
+    "name": "Hương Beauty - Spa",
+    "area": "phan-thiet",
+    "address": "49 Đường Dương Đình Nghệ, Phan Thiết",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0364 820 780",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2089283547782301"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.939692,
+    "lng": 108.101479,
+    "facebook": "https://www.facebook.com/2089283547782301",
+    "openData": true
+  },
+  {
+    "id": "mui-ne-johnny-spa-phan-thiet",
+    "name": "Mui Ne Johnny Spa",
+    "area": "phan-thiet",
+    "address": "Mui Ne Johnny Spa - Chi nhánh 1: 57 Nguyễn Đình Chiểu - Mũi Né. Chi nhánh 2: 77 Nguyễn Đình Chiểu - Mũi Né., Phan Thiết",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0368 183 059",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/162034474360778"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.946084,
+    "lng": 108.198387,
+    "facebook": "https://www.facebook.com/162034474360778",
+    "openData": true
+  },
+  {
+    "id": "an-phuoc-spa-phan-thiet",
+    "name": "An Phuoc Spa",
+    "area": "phan-thiet",
+    "address": "9 Hải Thượng Lãn Ông, Phan Thiết",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "http://anphuochospital.com/the-loai/spa-an-phuoc-86.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0252 382 1310",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1876624029307966"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.93091,
+    "lng": 108.098129,
+    "facebook": "https://www.facebook.com/1876624029307966",
+    "openData": true
+  },
+  {
+    "id": "bong-nail-phan-thiet",
+    "name": "Bông nail",
+    "area": "phan-thiet",
+    "address": "18 Nguyễn Tương, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 606 875",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102226919160455"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.935336,
+    "lng": 108.109421,
+    "facebook": "https://www.facebook.com/102226919160455",
+    "openData": true
+  },
+  {
+    "id": "moc-lan-spa-goi-dau-duong-sinh-massage-khoe-phan-t-phan-thiet",
+    "name": "Mộc Lan Spa - Gội Đầu Dưỡng Sinh & Massage Khoẻ Phan Thiết",
+    "area": "phan-thiet",
+    "address": "327 Thủ Khoa Huân, Phan Thiết",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 367 150",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/813896098641810"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.933111,
+    "lng": 108.11451,
+    "facebook": "https://www.facebook.com/813896098641810",
+    "openData": true
+  },
+  {
+    "id": "30shine-f33-hung-vuong-phan-thiet-toc-nam-barber-phan-thiet",
+    "name": "30Shine F33 Hùng Vương Phan Thiết Tóc Nam Barber",
+    "area": "phan-thiet",
+    "address": "F33 Đ, Hùng Vương, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 484 879",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/478673378652817"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.938076,
+    "lng": 108.105827,
+    "facebook": "https://www.facebook.com/478673378652817",
+    "openData": true
+  },
+  {
+    "id": "massage-hoa-thuan-thien-phan-thiet",
+    "name": "Massage Hoà Thuận Thiên",
+    "area": "phan-thiet",
+    "address": "50 Đường Trần Hưng Đạo, Phan Thiết",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 464 842",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100600132378627"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.92225,
+    "lng": 108.099808,
+    "facebook": "https://www.facebook.com/100600132378627",
+    "openData": true
+  },
+  {
+    "id": "mie-beauty-and-spa-phan-thiet",
+    "name": "MiE Beauty and Spa",
+    "area": "phan-thiet",
+    "address": "22 Hoàng Quốc Việt, Phan Thiết",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0356 562 698",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107895461829198"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.949578,
+    "lng": 108.11451,
+    "facebook": "https://www.facebook.com/107895461829198",
+    "openData": true
+  },
+  {
+    "id": "spa-ngoc-tram-km-11-ham-kiem-phan-thiet",
+    "name": "Spa Ngoc Trâm km 11 hàm kiệm",
+    "area": "phan-thiet",
+    "address": "42 Quốc Lộ 1A, Phan Thiết",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 002 605",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/208881456634167"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.936505,
+    "lng": 108.087265,
+    "facebook": "https://www.facebook.com/208881456634167",
+    "openData": true
+  },
+  {
+    "id": "thao-spa-73-tuyen-quang-phan-thiet",
+    "name": "Thảo spa 73 tuyên Quang",
+    "area": "phan-thiet",
+    "address": "139/5/1 hùng vương, Phan Thiết",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 757 913",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104598995403211"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.933424,
+    "lng": 108.109596,
+    "facebook": "https://www.facebook.com/104598995403211",
+    "openData": true
+  },
+  {
+    "id": "khoi-barber-phan-thiet",
+    "name": "Khói Barber",
+    "area": "phan-thiet",
+    "address": "A94 Võ Văn Tần, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0917 305 579",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102670134774337"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.928116,
+    "lng": 108.090004,
+    "facebook": "https://www.facebook.com/102670134774337",
+    "openData": true
+  },
+  {
+    "id": "duyen-spa-massage-goi-dau-duong-sinh-phan-thiet-phan-thiet",
+    "name": "Duyên Spa - Massage & Gội đầu dưỡng sinh Phan Thiết",
+    "area": "phan-thiet",
+    "address": "196 Đỗ Hành - Phú Thủy - Phan Thiết",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 684 878",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108862605170664"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.937938,
+    "lng": 108.098755,
+    "facebook": "https://www.facebook.com/108862605170664",
+    "openData": true
+  },
+  {
+    "id": "thien-phu-my-spa-phan-thiet",
+    "name": "Thiên Phú Mỹ spa",
+    "area": "phan-thiet",
+    "address": "347 Trần Hưng Đạo, Phan Thiết",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0918 194 221",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/552262194940892"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.930235,
+    "lng": 108.104927,
+    "facebook": "https://www.facebook.com/552262194940892",
+    "openData": true
+  },
+  {
+    "id": "nail-studio-phan-thiet",
+    "name": "Nail Studio",
+    "area": "phan-thiet",
+    "address": "24 Lê Trọng Tấn, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0973 659 860",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/924103634603631"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.940059,
+    "lng": 108.109879,
+    "facebook": "https://www.facebook.com/924103634603631",
+    "openData": true
+  },
+  {
+    "id": "helen-spa-phan-thiet-phan-thiet",
+    "name": "Helen Spa Phan Thiết",
+    "area": "phan-thiet",
+    "address": "96 Trương Hán Siêu, Phan Thiết",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0906 275 447",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101371745622436"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.939332,
+    "lng": 108.106834,
+    "facebook": "https://www.facebook.com/101371745622436",
+    "openData": true
+  },
+  {
+    "id": "nail-ha-truong-phan-thiet",
+    "name": "Nail Hà Trương",
+    "area": "phan-thiet",
+    "address": "3 Đường Lê Duẩn, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0941 412 376",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/222503199045174"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.941178,
+    "lng": 108.08268,
+    "facebook": "https://www.facebook.com/222503199045174",
+    "openData": true
+  },
+  {
+    "id": "nguyen-nail-phan-thiet",
+    "name": "Nguyên Nail",
+    "area": "phan-thiet",
+    "address": "107 Đường Từ Văn Tư, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0902 752 239",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1235831096430194"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.937222,
+    "lng": 108.098167,
+    "facebook": "https://www.facebook.com/1235831096430194",
+    "openData": true
+  },
+  {
+    "id": "min-hair-nail-km-8-binh-an-ham-liem-phan-thiet",
+    "name": "Min Hair.Nail - km 8,Bình An,Hàm liêm",
+    "area": "phan-thiet",
+    "address": "Km 8, Hàm Liêm, Phan Thiết",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0386 838 755",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111926931271803"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.995669,
+    "lng": 108.118568,
+    "facebook": "https://www.facebook.com/111926931271803",
+    "openData": true
+  },
+  {
+    "id": "gung-spa-phan-thiet-chuyen-co-vai-gay-goi-dau-duon-phan-thiet",
+    "name": "GỪNG SPA PHAN THIẾT - Chuyên Cổ Vai Gáy, Gội Đầu Dưỡng Sinh",
+    "area": "phan-thiet",
+    "address": "27a Thủ Khoa Huân, Phan Thiết",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0963 751 441",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1516031965191090"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.931466,
+    "lng": 108.102806,
+    "facebook": "https://www.facebook.com/1516031965191090",
+    "openData": true
+  },
+  {
+    "id": "quyen-spa-pika-nailroom-phan-thiet",
+    "name": "Quyên Spa & Pika Nailroom",
+    "area": "phan-thiet",
+    "address": "Q35 Tôn Đức Thắng, Phan Thiết",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0906 373 097",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104074241879909"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.941012,
+    "lng": 108.111259,
+    "facebook": "https://www.facebook.com/104074241879909",
+    "openData": true
+  },
+  {
+    "id": "muoi-goi-dau-duong-sinh-phan-thiet",
+    "name": "Muối Gội Đầu Dưỡng Sinh",
+    "area": "phan-thiet",
+    "address": "109/21B Từ Văn Tư, Phan Thiết",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0989 342 030",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/692368127766900"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.936547,
+    "lng": 108.09861,
+    "facebook": "https://www.facebook.com/692368127766900",
+    "openData": true
+  },
+  {
+    "id": "noi-mi-phan-thiet-phan-thiet",
+    "name": "Nối Mi Phan Thiết",
+    "area": "phan-thiet",
+    "address": "45/ Nguyễn văn trỗi/ phan thiết( 304 Trần Hưng đạo “điện máy Eden\"rẽ 2m tới tiệm )\\n����������",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966 007 018",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/199531657475598"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.923456,
+    "lng": 108.107674,
+    "facebook": "https://www.facebook.com/199531657475598",
+    "openData": true
+  },
+  {
+    "id": "nails-alexi-phan-thiet-phan-thiet",
+    "name": "Nails Alexi - Phan Thiết",
+    "area": "phan-thiet",
+    "address": "109 Đường Tuyên Quang, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0979 239 935",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108832257421344"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.93388,
+    "lng": 108.108398,
+    "facebook": "https://www.facebook.com/108832257421344",
+    "openData": true
+  },
+  {
+    "id": "quan-barber-shop-phan-thiet-phan-thiet",
+    "name": "Quắn Barber Shop - Phan Thiết",
+    "area": "phan-thiet",
+    "address": "7 Đường Lạc Long Quân, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0836 390 339",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108029858611580"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.8476,
+    "lng": 108.042755,
+    "facebook": "https://www.facebook.com/108029858611580",
+    "openData": true
+  },
+  {
+    "id": "goi-dau-duong-sinh-phan-thiet-tam-spa-phan-thiet",
+    "name": "Gội đầu dưỡng sinh Phan Thiết - Tấm Spa",
+    "area": "phan-thiet",
+    "address": "399 Thủ Khoa Huân, Phan Thiết",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://tamspaphanthiet.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0917 402 988",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105775704425145"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.934062,
+    "lng": 108.12104,
+    "facebook": "https://www.facebook.com/105775704425145",
+    "openData": true
+  },
+  {
+    "id": "massage-nguoi-mu-toan-thang-phan-thiet",
+    "name": "Massage Người Mù Toàn Thắng",
+    "area": "phan-thiet",
+    "address": "27 Bùi Thị Xuân, Phan Thiết",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0335 093 541",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105382711288982"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.943915,
+    "lng": 108.105858,
+    "facebook": "https://www.facebook.com/105382711288982",
+    "openData": true
+  },
+  {
+    "id": "yen-a-beauty-spa-goi-dau-duong-sinh-phan-thiet-phan-thiet",
+    "name": "Yên Ả Beauty & Spa - Gội Đầu Dưỡng Sinh Phan Thiết",
+    "area": "phan-thiet",
+    "address": "54B Nguyễn Văn Cừ, Phan Thiết",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0984 919 780",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/255291290997195"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.92655,
+    "lng": 108.094627,
+    "facebook": "https://www.facebook.com/255291290997195",
+    "openData": true
+  },
+  {
+    "id": "noi-mi-chuyen-nghiep-bn-phan-thiet",
+    "name": "Nối Mi Chuyên Nghiệp BN",
+    "area": "phan-thiet",
+    "address": "607/1 Trần Hưng Đạo, Phan Thiết",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 850 133",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/268938220515499"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.921733,
+    "lng": 108.093811,
+    "facebook": "https://www.facebook.com/268938220515499",
+    "openData": true
+  },
+  {
+    "id": "tiem-nail-hair-thu-nguyen-phan-thiet",
+    "name": "Tiệm nail & hair Thu Nguyễn",
+    "area": "phan-thiet",
+    "address": "12 Bùi Viện, Phan Thiết",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0333 303 638",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1025713187284775"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.935895,
+    "lng": 108.110268,
+    "facebook": "https://www.facebook.com/1025713187284775",
+    "openData": true
+  },
+  {
+    "id": "bling-nails-phan-thiet",
+    "name": "Bling Nails",
+    "area": "phan-thiet",
+    "address": "148 Trương Hán Siêu, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0354 007 561",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101700857970020"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.939313,
+    "lng": 108.107964,
+    "facebook": "https://www.facebook.com/101700857970020",
+    "openData": true
+  },
+  {
+    "id": "the-cut-barber-house-phan-thiet",
+    "name": "The Cut Barber House",
+    "area": "phan-thiet",
+    "address": "92 Đường Tuyên Quang, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0374 220 051",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1016402198232732"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.933148,
+    "lng": 108.108597,
+    "facebook": "https://www.facebook.com/1016402198232732",
+    "openData": true
+  },
+  {
+    "id": "salon-nail-mong-xinh-phan-thiet",
+    "name": "Salon nail Móng Xinh",
+    "area": "phan-thiet",
+    "address": "156 Đường Trần Hưng Đạo, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0984 268 530",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/151820401862670"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.930022,
+    "lng": 108.108223,
+    "facebook": "https://www.facebook.com/151820401862670",
+    "openData": true
+  },
+  {
+    "id": "sugar-barber-shop-phan-thiet",
+    "name": "Sugar Barber SHOP",
+    "area": "phan-thiet",
+    "address": "75 Mậu Thân, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0568 551 995",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/664153183458249"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.930172,
+    "lng": 108.106903,
+    "facebook": "https://www.facebook.com/664153183458249",
+    "openData": true
+  },
+  {
+    "id": "barber-shop-boss-86-phan-thiet",
+    "name": "Barber Shop - Boss 86",
+    "area": "phan-thiet",
+    "address": "115 Võ Văn Tần, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0345 656 237",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/411204652071778"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.935101,
+    "lng": 108.091118,
+    "facebook": "https://www.facebook.com/411204652071778",
+    "openData": true
+  },
+  {
+    "id": "riha-beauty-spa-goi-dau-massage-thu-gian-phan-thiet",
+    "name": "Riha Beauty Spa - Gội đầu & Massage thư giãn",
+    "area": "phan-thiet",
+    "address": "45 Mậu Thân, Phan Thiết",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0584 206 217",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/603439849529624"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.930352,
+    "lng": 108.106071,
+    "facebook": "https://www.facebook.com/603439849529624",
+    "openData": true
+  },
+  {
+    "id": "hai-hi-barber-shop-phan-thiet",
+    "name": "Hải Hí Barber Shop",
+    "area": "phan-thiet",
+    "address": "186 Trương Hán Siêu, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 781 995",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1168097996686239"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.939293,
+    "lng": 108.109123,
+    "facebook": "https://www.facebook.com/1168097996686239",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-nam-1998-phan-thiet",
+    "name": "Tiệm Tóc Nam 1998",
+    "area": "phan-thiet",
+    "address": "A14 Nguyễn Văn Linh, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0345 057 063",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/642822415584888"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.939261,
+    "lng": 108.09079,
+    "facebook": "https://www.facebook.com/642822415584888",
+    "openData": true
+  },
+  {
+    "id": "nail-sunny-12-bui-vien-phan-thiet",
+    "name": "Nail Sunny-12 Bùi Viện",
+    "area": "phan-thiet",
+    "address": "12 Đường Bùi Viện, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0905 616 579",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102187301500066"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.935726,
+    "lng": 108.110306,
+    "facebook": "https://www.facebook.com/102187301500066",
+    "openData": true
+  },
+  {
+    "id": "bong-spa-goi-dau-duong-sinh-phan-thiet-phan-thiet",
+    "name": "Bông spa - Gội Đầu Dưỡng Sinh - Phan Thiết",
+    "area": "phan-thiet",
+    "address": "466 Thủ Khoa Huân, Phan Thiết",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0813 515 009",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/614941455030052"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.934108,
+    "lng": 108.126373,
+    "facebook": "https://www.facebook.com/614941455030052",
+    "openData": true
+  },
+  {
+    "id": "ruby-nails-phan-thiet-phan-thiet",
+    "name": "Ruby Nails - Phan Thiết",
+    "area": "phan-thiet",
+    "address": "144 Đường Tuyên Quang, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0979 908 911",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101125171944046"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.935916,
+    "lng": 108.111984,
+    "facebook": "https://www.facebook.com/101125171944046",
+    "openData": true
+  },
+  {
+    "id": "hot-toc-nam-ngan-pham-phan-thiet",
+    "name": "Hớt Tóc Nam Ngân Phạm",
+    "area": "phan-thiet",
+    "address": "130B Thủ Khoa Huân, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0822 311 139",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/974683529067607"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.932433,
+    "lng": 108.108017,
+    "facebook": "https://www.facebook.com/974683529067607",
+    "openData": true
+  },
+  {
+    "id": "sang-barber-shop-phan-thiet",
+    "name": "Sang Barber Shop",
+    "area": "phan-thiet",
+    "address": "88 Phạm Ngọc Thạch, Phan Thiết",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 455 775",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/652949684566732"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.94224,
+    "lng": 108.099945,
+    "facebook": "https://www.facebook.com/652949684566732",
+    "openData": true
+  },
+  {
+    "id": "spa-duong-sinh-hanh-phuc-phan-thiet",
+    "name": "Spa Dưỡng Sinh Hạnh Phúc",
+    "area": "phan-thiet",
+    "address": "166/6 Thủ Khoa Huân, Phan Thiết",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 606 823",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/308081055728209"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.932553,
+    "lng": 108.109474,
+    "facebook": "https://www.facebook.com/308081055728209",
+    "openData": true
+  },
+  {
+    "id": "cooce-nail-lab-phan-thiet",
+    "name": "Cooce Nail Lab",
+    "area": "phan-thiet",
+    "address": "A21 Hùng Vương, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0857 668 855",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/772862462579263"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.938401,
+    "lng": 108.105316,
+    "facebook": "https://www.facebook.com/772862462579263",
+    "openData": true
+  },
+  {
+    "id": "suu-spa-goi-dau-duong-sinh-phan-thiet",
+    "name": "Suu Spa - Gội Đầu Dưỡng Sinh",
+    "area": "phan-thiet",
+    "address": "115/8A Võ Thị Sáu, Phan Thiết",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0813 348 680",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102938268804678"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.922238,
+    "lng": 108.108521,
+    "facebook": "https://www.facebook.com/102938268804678",
+    "openData": true
+  },
+  {
+    "id": "tina-nail-phan-thiet-phan-thiet",
+    "name": "Tina Nail Phan Thiết",
+    "area": "phan-thiet",
+    "address": "12 Mậu Thân, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0981 757 051",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104262432486351"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.930058,
+    "lng": 108.106606,
+    "facebook": "https://www.facebook.com/104262432486351",
+    "openData": true
+  },
+  {
+    "id": "ta-nails-eyelash-phan-thiet",
+    "name": "TA Nails & Eyelash",
+    "area": "phan-thiet",
+    "address": "68 Võ Hữu, Phan Thiết",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0353 210 339",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101680515313906"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.93512,
+    "lng": 108.107101,
+    "facebook": "https://www.facebook.com/101680515313906",
+    "openData": true
+  },
+  {
+    "id": "massage-khiem-thi-hoan-thien-phan-thiet",
+    "name": "Massage Khiếm thị Hoàn Thiện",
+    "area": "phan-thiet",
+    "address": "57 Nguyễn Tương, Phan Thiết",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0906 973 705",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/177330172122196"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.935492,
+    "lng": 108.110786,
+    "facebook": "https://www.facebook.com/177330172122196",
+    "openData": true
+  },
+  {
+    "id": "nail-mi-xinh-phan-thiet-phan-thiet",
+    "name": "Nail Mi Xinh Phan Thiết",
+    "area": "phan-thiet",
+    "address": "12 Đường Võ Hữu, Phan Thiết",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0974 560 218",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108935052143295"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.934713,
+    "lng": 108.104469,
+    "facebook": "https://www.facebook.com/108935052143295",
+    "openData": true
+  },
+  {
+    "id": "bo-nail-goi-dau-phan-thiet",
+    "name": "Bơ Nail - Gội Đầu",
+    "area": "phan-thiet",
+    "address": "54 Mậu Thân, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 325 463",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1393645877573153"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.9295,
+    "lng": 108.109398,
+    "facebook": "https://www.facebook.com/1393645877573153",
+    "openData": true
+  },
+  {
+    "id": "nail-ut-ruby-phan-thiet",
+    "name": "Nail ÚT RUBY",
+    "area": "phan-thiet",
+    "address": "05 Phạm Thị Ngư, Phan Thiết",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0974 824 841",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102391668833750"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.945902,
+    "lng": 108.091316,
+    "facebook": "https://www.facebook.com/102391668833750",
+    "openData": true
+  },
+  {
+    "id": "massage-trieu-chau-phan-thiet",
+    "name": "Massage Triều Châu",
+    "area": "phan-thiet",
+    "address": "50 Đường Trần Phú, Phan Thiết",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0937 135 777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/141726736683526"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.924668,
+    "lng": 108.095726,
+    "facebook": "https://www.facebook.com/141726736683526",
+    "openData": true
+  }
+]

@@ -12,7 +12,7 @@ const S = {
   fi: { show: "Näytä salongin Facebook-sivu", note: "Sisältö ladataan Facebookista, joka voi käyttää evästeitä." },
 } as const;
 
-export function FacebookPage({ id, name, href, compact, lang }: { id: string; name: string; href: string; compact?: boolean; lang: keyof typeof S }) {
+export function FacebookPage({ id, name, href, compact, headerOnly, lang }: { id: string; name: string; href: string; compact?: boolean; headerOnly?: boolean; lang: keyof typeof S }) {
   const box = useRef<HTMLDivElement>(null);
   const [width, setWidth] = useState(0);
   const [asked, setAsked] = useState(false);
@@ -27,10 +27,11 @@ export function FacebookPage({ id, name, href, compact, lang }: { id: string; na
     return () => window.removeEventListener("resize", measure);
   }, []);
 
-  const height = compact ? 132 : 640;
+  // headerOnly: photo, phone and follow button without the posts, for pages not checked one by one.
+  const height = compact ? 132 : headerOnly ? 300 : 640;
   const q = new URLSearchParams({
     href,
-    tabs: compact ? "" : "timeline",
+    tabs: compact || headerOnly ? "" : "timeline",
     width: String(width),
     height: String(height),
     adapt_container_width: "true",
@@ -46,7 +47,7 @@ export function FacebookPage({ id, name, href, compact, lang }: { id: string; na
           width={width}
           height={height}
           loading="lazy"
-          className="block max-w-full rounded-3xl border-0 bg-white shadow-sm"
+          className={`block max-w-full rounded-3xl border-0 ${headerOnly ? "" : "bg-white shadow-sm"}`}
           allow="encrypted-media; picture-in-picture; web-share"
         />
       ) : (

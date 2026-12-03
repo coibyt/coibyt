@@ -1,0 +1,2356 @@
+[
+  {
+    "id": "salon-louis-nguyen-rach-gia",
+    "name": "Salon Louis Nguyễn",
+    "area": "rach-gia",
+    "address": "366 Nguyễn Trung Trực, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://salonlouisnguyen.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 234 424",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1182275461805608"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.997864,
+    "lng": 105.091675,
+    "facebook": "https://www.facebook.com/1182275461805608",
+    "openData": true
+  },
+  {
+    "id": "vu-anh-barber-rach-gia",
+    "name": "Vũ Anh Barber",
+    "area": "rach-gia",
+    "address": "213 Lâm Quang Ky, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0945 566 621",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/742344755962379"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.000272,
+    "lng": 105.086975,
+    "facebook": "https://www.facebook.com/742344755962379",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-thanh-tuan-rach-gia-rach-gia",
+    "name": "Hair Salon Thanh Tuấn - Rạch Giá",
+    "area": "rach-gia",
+    "address": "416 Đường Nguyễn Trung Trực, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0982 045 253",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/167923236902935"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.995384,
+    "lng": 105.09346,
+    "facebook": "https://www.facebook.com/167923236902935",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-nguyen-binh-rach-gia",
+    "name": "Hair Salon Nguyễn Bình",
+    "area": "rach-gia",
+    "address": "272 Nguyễn Bỉnh Khiêm, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 775 738",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106501534158154"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.016627,
+    "lng": 105.080093,
+    "facebook": "https://www.facebook.com/106501534158154",
+    "openData": true
+  },
+  {
+    "id": "t-home-barber-shop-rach-gia",
+    "name": "T'Home Barber Shop",
+    "area": "rach-gia",
+    "address": "6 Nguyễn Chí Thanh, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 654 838",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106263697819127"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.953451,
+    "lng": 105.117973,
+    "facebook": "https://www.facebook.com/106263697819127",
+    "openData": true
+  },
+  {
+    "id": "thao-dan-spa-beauty-rach-gia",
+    "name": "Thảo Đan Spa & Beauty",
+    "area": "rach-gia",
+    "address": "25 Đường Lạc Long Quân, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0857 590 058",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/264869587535321"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.999739,
+    "lng": 105.091591,
+    "facebook": "https://www.facebook.com/264869587535321",
+    "openData": true
+  },
+  {
+    "id": "thanh-nam-hair-stylist-rach-gia",
+    "name": "Thanh Nam Hair Stylist",
+    "area": "rach-gia",
+    "address": "529 Nguyễn Trung Trực, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0918 615 148",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/565365593614117"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.987253,
+    "lng": 105.099838,
+    "facebook": "https://www.facebook.com/565365593614117",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-dep-venus-rach-gia",
+    "name": "Salon Tóc Đẹp VENUS",
+    "area": "rach-gia",
+    "address": "3A Cô Bắc, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 006 263",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/714576368626832"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.005777,
+    "lng": 105.085632,
+    "facebook": "https://www.facebook.com/714576368626832",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-trang-nhung-730-nguyen-trung-truc-rach-rach-gia",
+    "name": "Hair salon TRANG NHUNG 730 - Nguyễn Trung Trực - Rạch Giá",
+    "area": "rach-gia",
+    "address": "730 Đường Nguyễn Trung Trực, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0914 852 495",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105120684297475"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.986754,
+    "lng": 105.099998,
+    "facebook": "https://www.facebook.com/105120684297475",
+    "openData": true
+  },
+  {
+    "id": "rose-barber-shop-rach-gia",
+    "name": "ROSE Barber Shop",
+    "area": "rach-gia",
+    "address": "4 Đường Phan Đình Phùng, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0357 117 350",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/572840739877856"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.003467,
+    "lng": 105.087578,
+    "facebook": "https://www.facebook.com/572840739877856",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-hibi-rach-gia",
+    "name": "Hair Salon HiBi",
+    "area": "rach-gia",
+    "address": "1140 Nguyễn Trung Trực, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0343 684 930",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112521230939702"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.967921,
+    "lng": 105.112495,
+    "facebook": "https://www.facebook.com/112521230939702",
+    "openData": true
+  },
+  {
+    "id": "bast-barber-rach-gia",
+    "name": "Bast barber",
+    "area": "rach-gia",
+    "address": "63 Đống Đa, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 898 908",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111617364521943"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.993914,
+    "lng": 105.093842,
+    "facebook": "https://www.facebook.com/111617364521943",
+    "openData": true
+  },
+  {
+    "id": "huy-trong-tao-mau-toc-rach-gia",
+    "name": "HUY TRỌNG Tạo mẫu tóc",
+    "area": "rach-gia",
+    "address": "W24, Lê Hồng Phong, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0333 034 201",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105371001248742"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.978151,
+    "lng": 105.100014,
+    "facebook": "https://www.facebook.com/105371001248742",
+    "openData": true
+  },
+  {
+    "id": "salon-ngoc-duy-197-nguyen-chi-thanh-rach-soi-rg-rach-gia",
+    "name": "Salon Ngọc Duy 197 nguyễn chí thanh,rạch soi,rg",
+    "area": "rach-gia",
+    "address": "197 Đường Nguyễn Chí Thanh, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 482 158",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/283511309204747"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.952201,
+    "lng": 105.115852,
+    "facebook": "https://www.facebook.com/283511309204747",
+    "openData": true
+  },
+  {
+    "id": "toc-dep-hair-salon-new-look-rach-gia",
+    "name": "Tóc Đẹp Hair Salon New Look",
+    "area": "rach-gia",
+    "address": "187 Lâm Quang Ky, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0946 344 822",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/589970127697921"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.001215,
+    "lng": 105.086433,
+    "facebook": "https://www.facebook.com/589970127697921",
+    "openData": true
+  },
+  {
+    "id": "new-hair-studio-108-lac-hong-rach-gia-rach-gia",
+    "name": "New Hair Studio - 108 Lạc Hồng , Rạch Giá",
+    "area": "rach-gia",
+    "address": "108 Đường Lạc Hồng, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 085 969",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107109628825064"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.998348,
+    "lng": 105.093895,
+    "facebook": "https://www.facebook.com/107109628825064",
+    "openData": true
+  },
+  {
+    "id": "quy-barbershop-rach-gia",
+    "name": "Quý Barbershop",
+    "area": "rach-gia",
+    "address": "64 Phạm Hùng, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 936 500",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/117099203024914"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.002891,
+    "lng": 105.084396,
+    "facebook": "https://www.facebook.com/117099203024914",
+    "openData": true
+  },
+  {
+    "id": "nail-elbi-rach-gia",
+    "name": "NAIL ELBI",
+    "area": "rach-gia",
+    "address": "32 Lê Quí Đôn, Rạch Giá",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 292 729",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/361140477601312"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.957391,
+    "lng": 105.118217,
+    "facebook": "https://www.facebook.com/361140477601312",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-a-hua-rach-gia",
+    "name": "Hair salon A Húa",
+    "area": "rach-gia",
+    "address": "395 Lâm Quang Ky, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0979 688 250",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/616375785206048"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.989463,
+    "lng": 105.093086,
+    "facebook": "https://www.facebook.com/616375785206048",
+    "openData": true
+  },
+  {
+    "id": "salon-t-dung-hair-rach-gia",
+    "name": "Salon T.Dung Hair",
+    "area": "rach-gia",
+    "address": "272 Mạc Cửu, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0899 686 856",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1728884847176809"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.018351,
+    "lng": 105.091354,
+    "facebook": "https://www.facebook.com/1728884847176809",
+    "openData": true
+  },
+  {
+    "id": "the68-barbershop-rach-gia",
+    "name": "The68 Barbershop",
+    "area": "rach-gia",
+    "address": "204 Đ. Lâm Quang Ky, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0833 884 480",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106636737341495"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.000574,
+    "lng": 105.086548,
+    "facebook": "https://www.facebook.com/106636737341495",
+    "openData": true
+  },
+  {
+    "id": "beauty-spa-rach-gia",
+    "name": "Beauty Spa",
+    "area": "rach-gia",
+    "address": "21 Hàm Nghi, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0775 851 617",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/137511766652892"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.010439,
+    "lng": 105.082428,
+    "facebook": "https://www.facebook.com/137511766652892",
+    "openData": true
+  },
+  {
+    "id": "cuong-barber-place-rach-gia",
+    "name": "Cường Barber Place",
+    "area": "rach-gia",
+    "address": "H13 Huỳnh Thúc Kháng, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 779 948",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103071615906897"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.018367,
+    "lng": 105.082504,
+    "facebook": "https://www.facebook.com/103071615906897",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-olich-rach-gia",
+    "name": "Hair Salon OLich",
+    "area": "rach-gia",
+    "address": "33 Đường Lạc Hồng, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 643 846",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107894310672978"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.996066,
+    "lng": 105.09053,
+    "facebook": "https://www.facebook.com/107894310672978",
+    "openData": true
+  },
+  {
+    "id": "spa-tam-an-rach-gia",
+    "name": "Spa Tâm An",
+    "area": "rach-gia",
+    "address": "17 Đường Phạm Hùng, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 250 171",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111187711767506"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.001849,
+    "lng": 105.084778,
+    "facebook": "https://www.facebook.com/111187711767506",
+    "openData": true
+  },
+  {
+    "id": "lam-truong-hair-salon-91-pham-hung-rach-gia",
+    "name": "Lâm Trường Hair Salon - 91 Phạm Hùng",
+    "area": "rach-gia",
+    "address": "93 Đường Phạm Hùng, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0916 505 553",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2312261465758584"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.001483,
+    "lng": 105.08625,
+    "facebook": "https://www.facebook.com/2312261465758584",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-duy-tuong-rach-gia",
+    "name": "Hair Salon Duy Tường",
+    "area": "rach-gia",
+    "address": "C11 Đ. Phan Thị Ràng, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 966 199",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107029333975229"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.96875,
+    "lng": 105.103874,
+    "facebook": "https://www.facebook.com/107029333975229",
+    "openData": true
+  },
+  {
+    "id": "rcl-nail-bar-rach-gia",
+    "name": "RCL Nail Bar",
+    "area": "rach-gia",
+    "address": "B8-01 Phùng Khắc Khoan, Rạch Giá",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0373 541 775",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/122372160037448"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.99888,
+    "lng": 105.084282,
+    "facebook": "https://www.facebook.com/122372160037448",
+    "openData": true
+  },
+  {
+    "id": "dinh-anh-hair-salon-rach-gia",
+    "name": "Đình Anh Hair Salon",
+    "area": "rach-gia",
+    "address": "289b Lâm Quang Ky, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 498 384",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104211184652788"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.993895,
+    "lng": 105.090408,
+    "facebook": "https://www.facebook.com/104211184652788",
+    "openData": true
+  },
+  {
+    "id": "tom-homespa-men-spa-rach-gia",
+    "name": "TOM HOMESPA ( Men Spa)",
+    "area": "rach-gia",
+    "address": "90 Nguyễn An Ninh, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0396 298 886",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/458491494504348"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.000197,
+    "lng": 105.089401,
+    "facebook": "https://www.facebook.com/458491494504348",
+    "openData": true
+  },
+  {
+    "id": "s-cut-barber-rach-gia",
+    "name": "S cut barber",
+    "area": "rach-gia",
+    "address": "B11 Lê Văn Hưu, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0946 336 463",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107638770635385"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.000198,
+    "lng": 105.084335,
+    "facebook": "https://www.facebook.com/107638770635385",
+    "openData": true
+  },
+  {
+    "id": "ngoc-ly-spa-rach-gia",
+    "name": "Ngọc Ly Spa",
+    "area": "rach-gia",
+    "address": "2 Đường Tú Xương, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 199 140",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101986232278678"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.020125,
+    "lng": 105.076561,
+    "facebook": "https://www.facebook.com/101986232278678",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-t-l-rach-gia",
+    "name": "Salon Tóc T&L",
+    "area": "rach-gia",
+    "address": "8 Đường Số 4, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 475 563",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/329852197375707"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.01126,
+    "lng": 105.08567,
+    "facebook": "https://www.facebook.com/329852197375707",
+    "openData": true
+  },
+  {
+    "id": "nha-duong-spa-rach-gia",
+    "name": "Nhã Dương Spa",
+    "area": "rach-gia",
+    "address": "F6 Ngô Gia Tự, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0399 860 086",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100457393069930"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.980708,
+    "lng": 105.100502,
+    "facebook": "https://www.facebook.com/100457393069930",
+    "openData": true
+  },
+  {
+    "id": "da-lab-spa-beauty-rach-gia",
+    "name": "DA LAB Spa & Beauty",
+    "area": "rach-gia",
+    "address": "25 Đường Trần Bạch Đằng, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 667 118",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101210127944748"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.995298,
+    "lng": 105.093567,
+    "facebook": "https://www.facebook.com/101210127944748",
+    "openData": true
+  },
+  {
+    "id": "khang-s-barber-shop-rach-gia",
+    "name": "Khang's Barber Shop",
+    "area": "rach-gia",
+    "address": "367 Ngô Quyền, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0817 711 669",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111806120960740"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.001784,
+    "lng": 105.092659,
+    "facebook": "https://www.facebook.com/111806120960740",
+    "openData": true
+  },
+  {
+    "id": "lenoir-nail-tiem-ga-lam-mong-rach-gia",
+    "name": "LENOIR NAIL ( Tiệm gã làm móng )",
+    "area": "rach-gia",
+    "address": "222a Lâm Quang Ky, Rạch Giá",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 727 366",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110336115112591"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.99976,
+    "lng": 105.086884,
+    "facebook": "https://www.facebook.com/110336115112591",
+    "openData": true
+  },
+  {
+    "id": "thu-beauty-spa-rach-gia",
+    "name": "THU Beauty & Spa",
+    "area": "rach-gia",
+    "address": "354 Đường Mạc Cửu, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 000 506",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108027041870034"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.018076,
+    "lng": 105.091217,
+    "facebook": "https://www.facebook.com/108027041870034",
+    "openData": true
+  },
+  {
+    "id": "sinh-anh-hair-salon-468-nguyen-trung-truc-rach-gia",
+    "name": "Sinh Anh Hair Salon 468 Nguyễn Trung Trực",
+    "area": "rach-gia",
+    "address": "468 Đường Nguyễn Trung Trực, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0989 678 386",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/241457790139524"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.99348,
+    "lng": 105.094902,
+    "facebook": "https://www.facebook.com/241457790139524",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-minh-kieu-rach-gia",
+    "name": "Hair Salon Minh Kiều",
+    "area": "rach-gia",
+    "address": "12 Đ. Phan Thị Ràng, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0916 636 520",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109548329747051"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.969477,
+    "lng": 105.105888,
+    "facebook": "https://www.facebook.com/109548329747051",
+    "openData": true
+  },
+  {
+    "id": "van-barbershop-design-rach-gia",
+    "name": "Vạn Barbershop Design",
+    "area": "rach-gia",
+    "address": "97 Nguyễn Chí Thanh, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0382 090 952",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111725877373529"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.953392,
+    "lng": 105.11824,
+    "facebook": "https://www.facebook.com/111725877373529",
+    "openData": true
+  },
+  {
+    "id": "mai-mini-hair-spa-rach-gia",
+    "name": "Mai Mini Hair Spa",
+    "area": "rach-gia",
+    "address": "1077 Lâm Quang Ky, Rạch Giá",
+    "services": [
+      "lam-toc",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0937 998 453",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102279568626739"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.966941,
+    "lng": 105.102722,
+    "facebook": "https://www.facebook.com/102279568626739",
+    "openData": true
+  },
+  {
+    "id": "canh-barber-shop-rach-gia",
+    "name": "Cảnh Barber Shop",
+    "area": "rach-gia",
+    "address": "109 Chi Lăng, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0916 382 161",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106094230727688"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.001476,
+    "lng": 105.085335,
+    "facebook": "https://www.facebook.com/106094230727688",
+    "openData": true
+  },
+  {
+    "id": "dream-spa-rach-gia-rach-gia",
+    "name": "Dream Spa- Rạch Giá",
+    "area": "rach-gia",
+    "address": "1037B Lâm Quang Ky, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0387 254 256",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103960085668905"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.981825,
+    "lng": 105.097198,
+    "facebook": "https://www.facebook.com/103960085668905",
+    "openData": true
+  },
+  {
+    "id": "wuan-barber-studio-rach-gia",
+    "name": "Wuân Barber Studio",
+    "area": "rach-gia",
+    "address": "23 Sư Thiện Ân, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0968 628 020",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/322688624251690"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.004321,
+    "lng": 105.08754,
+    "facebook": "https://www.facebook.com/322688624251690",
+    "openData": true
+  },
+  {
+    "id": "doly-hair-studio-rach-gia",
+    "name": "Doly Hair Studio",
+    "area": "rach-gia",
+    "address": "459 Nguyễn Trung Trực, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0946 804 806",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107820490750964"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.993053,
+    "lng": 105.095604,
+    "facebook": "https://www.facebook.com/107820490750964",
+    "openData": true
+  },
+  {
+    "id": "nhut-barber-shop-rach-gia",
+    "name": "NhỰT Barber Shop",
+    "area": "rach-gia",
+    "address": "13 Đ. Phan Thị Ràng, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0398 280 449",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/261671017022697"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.968992,
+    "lng": 105.105965,
+    "facebook": "https://www.facebook.com/261671017022697",
+    "openData": true
+  },
+  {
+    "id": "blue-sea-spa-beauty-thu-nguyen-rach-gia",
+    "name": "Blue Sea Spa & Beauty - Thu Nguyễn",
+    "area": "rach-gia",
+    "address": "P10-29 Lê Quang Đạo, (cách 1 căn phòng khám nhân hậu), Khu đô thị phú Cường, Tp. Rạch Giá, Kiên Giang",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0918 444 504",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109725818309714"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.968737,
+    "lng": 105.09951,
+    "facebook": "https://www.facebook.com/109725818309714",
+    "openData": true
+  },
+  {
+    "id": "duong-huy-chuyen-noi-toc-so-1-rach-gia-rach-gia",
+    "name": "Đường Huy - Chuyên Nối Tóc số 1 Rạch Giá",
+    "area": "rach-gia",
+    "address": "101 Đường Phạm Hùng, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0819 125 080",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101669864552799"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.002756,
+    "lng": 105.084442,
+    "facebook": "https://www.facebook.com/101669864552799",
+    "openData": true
+  },
+  {
+    "id": "hao-barber-rach-gia",
+    "name": "Hào Barber",
+    "area": "rach-gia",
+    "address": "18 Nguyễn Bỉnh Khiêm, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 121 572",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100704319343800"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.021699,
+    "lng": 105.090813,
+    "facebook": "https://www.facebook.com/100704319343800",
+    "openData": true
+  },
+  {
+    "id": "spa-hanny-beauty-rach-gia",
+    "name": "Spa Hanny Beauty",
+    "area": "rach-gia",
+    "address": "404 Đường Lâm Quang Ky, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0977 881 528",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102382848678499"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.991482,
+    "lng": 105.091713,
+    "facebook": "https://www.facebook.com/102382848678499",
+    "openData": true
+  },
+  {
+    "id": "diamond-barber-house-rach-gia",
+    "name": "Diamond barber house",
+    "area": "rach-gia",
+    "address": "184 Mạc Cửu, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0353 550 977",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/470771106124064"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.016354,
+    "lng": 105.089012,
+    "facebook": "https://www.facebook.com/470771106124064",
+    "openData": true
+  },
+  {
+    "id": "duong-sinh-thien-kim-masage-gia-dinh-rach-gia-rach-gia",
+    "name": "Dưỡng sinh Thiên Kim _ masage gia đình rạch giá",
+    "area": "rach-gia",
+    "address": "8 Phan Huy Ích, Rạch Giá",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0918 772 752",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/482789404921590"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.992587,
+    "lng": 105.086533,
+    "facebook": "https://www.facebook.com/482789404921590",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tri-rach-gia",
+    "name": "Hair Salon Trí",
+    "area": "rach-gia",
+    "address": "116 Trần Phú, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 299 556",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104455644493361"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.011646,
+    "lng": 105.084389,
+    "facebook": "https://www.facebook.com/104455644493361",
+    "openData": true
+  },
+  {
+    "id": "hami-spa-rach-gia",
+    "name": "Hami Spa",
+    "area": "rach-gia",
+    "address": "90 Ngô Quyền, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 366 599",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112934027174343"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.007207,
+    "lng": 105.087967,
+    "facebook": "https://www.facebook.com/112934027174343",
+    "openData": true
+  },
+  {
+    "id": "thanh-nha-it-s-barber-rach-gia",
+    "name": "Thanh Nhã It's Barber",
+    "area": "rach-gia",
+    "address": "31 Nam Cao, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0888 011 810",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/160027718155788"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.02048,
+    "lng": 105.080391,
+    "facebook": "https://www.facebook.com/160027718155788",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-phong-tuan-rach-gia",
+    "name": "Hair Salon Phong Tuấn",
+    "area": "rach-gia",
+    "address": "762 Đường Nguyễn Trung Trực, Rạch Giá",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 690 466",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109401530503340"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.98572,
+    "lng": 105.100746,
+    "facebook": "https://www.facebook.com/109401530503340",
+    "openData": true
+  },
+  {
+    "id": "tham-my-queen-spa-kieng-giang-rach-gia",
+    "name": "Thẩm Mỹ Queen Spa Kiêng Giang",
+    "area": "rach-gia",
+    "address": "328 Nguyễn Trung Trực, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0297 357 7999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/318574555253693"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.998839,
+    "lng": 105.090767,
+    "facebook": "https://www.facebook.com/318574555253693",
+    "openData": true
+  },
+  {
+    "id": "spa-thanh-ngan-rach-gia-rach-gia",
+    "name": "Spa Thanh Ngân Rạch Giá",
+    "area": "rach-gia",
+    "address": "20 Đường Chi Lăng, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 854 027",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/378968151962249"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.00038,
+    "lng": 105.082809,
+    "facebook": "https://www.facebook.com/378968151962249",
+    "openData": true
+  },
+  {
+    "id": "spa-ngoc-tram-rach-gia",
+    "name": "Spa NgỌC TrÂM",
+    "area": "rach-gia",
+    "address": "109 Trần Hưng Đạo, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0389 211 422",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100393504739886"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.010825,
+    "lng": 105.087868,
+    "facebook": "https://www.facebook.com/100393504739886",
+    "openData": true
+  },
+  {
+    "id": "d3-34-dong-da-naby-nail-rach-gia",
+    "name": "D3-34 ĐỐNg ĐA (Naby Nail)",
+    "area": "rach-gia",
+    "address": "34 Đống Đa, Rạch Giá",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0946 800 305",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/340054669954326"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.991474,
+    "lng": 105.089455,
+    "facebook": "https://www.facebook.com/340054669954326",
+    "openData": true
+  },
+  {
+    "id": "nhung-spa-rach-gia",
+    "name": "NHUNG Spa",
+    "area": "rach-gia",
+    "address": "3 Đường Số 6, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 261 191",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/318699282184040"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.017097,
+    "lng": 105.089661,
+    "facebook": "https://www.facebook.com/318699282184040",
+    "openData": true
+  },
+  {
+    "id": "spa-thien-kim-rach-gia",
+    "name": "Spa Thiên Kim",
+    "area": "rach-gia",
+    "address": "Lô A3 _ Căn 21\\nKhu Đô Thị Nam An Hoà.TP Rạch Giá,Kiên Giang\\n",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 528 749",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2284182728510429"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.977279,
+    "lng": 105.102699,
+    "facebook": "https://www.facebook.com/2284182728510429",
+    "openData": true
+  },
+  {
+    "id": "spa-an-hanh-rach-gia",
+    "name": "Spa An Hạnh",
+    "area": "rach-gia",
+    "address": "291 Đường Ngô Quyền, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0853 031 119",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110294858254776"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.00305,
+    "lng": 105.091446,
+    "facebook": "https://www.facebook.com/110294858254776",
+    "openData": true
+  },
+  {
+    "id": "duong-tam-relax-spa-rach-gia",
+    "name": "Dưỡng Tâm Relax & Spa",
+    "area": "rach-gia",
+    "address": "34 Đường Hồ Thiện Phó, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0859 478 748",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107852218374321"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.988519,
+    "lng": 105.09066,
+    "facebook": "https://www.facebook.com/107852218374321",
+    "openData": true
+  },
+  {
+    "id": "han-nail-eyelash-beauty-rach-gia",
+    "name": "Hân Nail Eyelash Beauty",
+    "area": "rach-gia",
+    "address": "174/10 Nguyễn Bỉnh Khiêm, Rạch Giá",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0912 797 205",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/246399611896892"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.020435,
+    "lng": 105.086243,
+    "facebook": "https://www.facebook.com/246399611896892",
+    "openData": true
+  },
+  {
+    "id": "hair-nail-mai-nguyen-rach-gia",
+    "name": "Hair & Nail Mai Nguyên",
+    "area": "rach-gia",
+    "address": "74 Đường Mạc Cửu, Rạch Giá",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0914 499 544",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/245899082412692"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.014752,
+    "lng": 105.085663,
+    "facebook": "https://www.facebook.com/245899082412692",
+    "openData": true
+  },
+  {
+    "id": "ngan-le-phun-xam-tham-my-spa-rach-gia",
+    "name": "Ngân Lê Phun Xăm Thẩm Mỹ - Spa",
+    "area": "rach-gia",
+    "address": "264 Đường Ngô Quyền, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0563 459 459",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112655690537686"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.002119,
+    "lng": 105.091873,
+    "facebook": "https://www.facebook.com/112655690537686",
+    "openData": true
+  },
+  {
+    "id": "spa-thuy-oanh-rach-gia",
+    "name": "Spa Thúy Oanh",
+    "area": "rach-gia",
+    "address": "84 Lâm Quang Ky, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0918 672 720",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/881132202022793"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.004496,
+    "lng": 105.084755,
+    "facebook": "https://www.facebook.com/881132202022793",
+    "openData": true
+  },
+  {
+    "id": "noi-mi-rach-gia-rach-gia",
+    "name": "Nối Mi Rạch Giá",
+    "area": "rach-gia",
+    "address": "20 Đường Trần Bạch Đằng, Rạch Giá",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0946 505 688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/770349723106808"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.984188,
+    "lng": 105.092903,
+    "facebook": "https://www.facebook.com/770349723106808",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-spa-chi-em-rach-gia",
+    "name": "Hair Salon & Spa CHỊ EM",
+    "area": "rach-gia",
+    "address": "54 Đường Cao Thắng, Rạch Giá",
+    "services": [
+      "lam-toc",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0856 659 199",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/364065776786370"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.017408,
+    "lng": 105.082138,
+    "facebook": "https://www.facebook.com/364065776786370",
+    "openData": true
+  },
+  {
+    "id": "long-duong-barber-shop-rach-gia",
+    "name": "Long Dương Barber Shop",
+    "area": "rach-gia",
+    "address": "119 Nguyễn An Ninh, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0918 864 697",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104652315925472"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.999353,
+    "lng": 105.088547,
+    "facebook": "https://www.facebook.com/104652315925472",
+    "openData": true
+  },
+  {
+    "id": "hanna-mom-and-baby-spa-rach-gia",
+    "name": "Hanna Mom and Baby Spa",
+    "area": "rach-gia",
+    "address": "46 Đ. 3 Tháng 2, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0787 728 728",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108500474130554"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.972059,
+    "lng": 105.09642,
+    "facebook": "https://www.facebook.com/108500474130554",
+    "openData": true
+  },
+  {
+    "id": "dong-barber-shop-rach-gia",
+    "name": "Đông Barber Shop",
+    "area": "rach-gia",
+    "address": "73 Ngô Quyền, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0941 222 924",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107349448240169"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.007204,
+    "lng": 105.087967,
+    "facebook": "https://www.facebook.com/107349448240169",
+    "openData": true
+  },
+  {
+    "id": "bap-nail-room-rach-gia-rach-gia",
+    "name": "BẮP Nail room Rạch Giá",
+    "area": "rach-gia",
+    "address": "13 Đường Nguyễn An Ninh, Rạch Giá",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0961 484 619",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/678871819191852"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.001499,
+    "lng": 105.091438,
+    "facebook": "https://www.facebook.com/678871819191852",
+    "openData": true
+  },
+  {
+    "id": "spa-truc-linh-rach-gia",
+    "name": "Spa Trúc Linh",
+    "area": "rach-gia",
+    "address": "74 Đống Đa, Rạch Giá",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0702 960 296",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110090500718952"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.99489,
+    "lng": 105.094864,
+    "facebook": "https://www.facebook.com/110090500718952",
+    "openData": true
+  },
+  {
+    "id": "linh-nails-rach-gia-rach-gia",
+    "name": "Linh Nails Rạch Giá",
+    "area": "rach-gia",
+    "address": "289 Đường Lâm Quang Ky, Rạch Giá",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0979 073 565",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/172900510025459"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.993979,
+    "lng": 105.090347,
+    "facebook": "https://www.facebook.com/172900510025459",
+    "openData": true
+  },
+  {
+    "id": "tm-barber-shop-rach-gia",
+    "name": "TM Barber Shop",
+    "area": "rach-gia",
+    "address": "337 Nguyễn Bỉnh Khiêm, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0911 145 259",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/287133644479426"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.015484,
+    "lng": 105.077988,
+    "facebook": "https://www.facebook.com/287133644479426",
+    "openData": true
+  },
+  {
+    "id": "massage-spa-yen-rach-gia",
+    "name": "Massage SPA YẾN",
+    "area": "rach-gia",
+    "address": "696 Đường Phạm Hùng, Rạch Giá",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 151 097",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105440098323312"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.002567,
+    "lng": 105.084953,
+    "facebook": "https://www.facebook.com/105440098323312",
+    "openData": true
+  },
+  {
+    "id": "nguyen-xuan-barbershop-rach-gia",
+    "name": "Nguyễn Xuân BarberShop",
+    "area": "rach-gia",
+    "address": "1188 Nguyễn Trung Trực, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 655 612",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/664593503414554"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.966103,
+    "lng": 105.113754,
+    "facebook": "https://www.facebook.com/664593503414554",
+    "openData": true
+  },
+  {
+    "id": "classic-barber-shop-rach-gia",
+    "name": "Classic Barber Shop",
+    "area": "rach-gia",
+    "address": "75 Nguyễn Bỉnh Khiêm, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0856 094 420",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102015681579110"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.020096,
+    "lng": 105.08812,
+    "facebook": "https://www.facebook.com/102015681579110",
+    "openData": true
+  },
+  {
+    "id": "qd-barber-shop-rach-gia",
+    "name": "QĐ Barber Shop",
+    "area": "rach-gia",
+    "address": "367 Nguyễn Bỉnh Khiêm, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0914 701 470",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/264054687814090"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.015239,
+    "lng": 105.077271,
+    "facebook": "https://www.facebook.com/264054687814090",
+    "openData": true
+  },
+  {
+    "id": "cat-toc-nam-nguyen-vu-rach-gia",
+    "name": "Cắt Tóc Nam Nguyễn Vũ",
+    "area": "rach-gia",
+    "address": "235 Quang Trung, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0888 091 118",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101778328368730"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.026792,
+    "lng": 105.073448,
+    "facebook": "https://www.facebook.com/101778328368730",
+    "openData": true
+  },
+  {
+    "id": "barber-shop-5-pm-rach-gia",
+    "name": "Barber Shop 5.PM",
+    "area": "rach-gia",
+    "address": "515 Đường Nguyễn Trung Trực, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0396 973 728",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109586491904293"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.986307,
+    "lng": 105.100296,
+    "facebook": "https://www.facebook.com/109586491904293",
+    "openData": true
+  },
+  {
+    "id": "sua-house-tiem-goi-dau-duong-sinh-chi-nhanh-2-rach-gia",
+    "name": "Sữa House - Tiệm gội đầu dưỡng sinh chi nhánh 2",
+    "area": "rach-gia",
+    "address": "1067 LÂM QUANG KY, Rạch Giá",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 350 334",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/115355288142279"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.972541,
+    "lng": 105.100624,
+    "facebook": "https://www.facebook.com/115355288142279",
+    "openData": true
+  },
+  {
+    "id": "tiem-nail-tien-ngan-rach-gia",
+    "name": "Tiệm Nail Tiền Ngân",
+    "area": "rach-gia",
+    "address": "196 Chi Lăng, Rạch Giá",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0355 500 104",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/635878126463567"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.000749,
+    "lng": 105.083786,
+    "facebook": "https://www.facebook.com/635878126463567",
+    "openData": true
+  },
+  {
+    "id": "bao-khanh-design-nails-rach-gia",
+    "name": "Bảo Khánh Design Nails",
+    "area": "rach-gia",
+    "address": "83 Đống Đa, Rạch Giá",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0968 850 270",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109137125494847"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.993323,
+    "lng": 105.093224,
+    "facebook": "https://www.facebook.com/109137125494847",
+    "openData": true
+  },
+  {
+    "id": "an-my-spa-goi-dau-duong-sinh-cham-soc-da-rach-gia",
+    "name": "AN MY Spa - Gội Đầu Dưỡng Sinh - Chăm Sóc Da",
+    "area": "rach-gia",
+    "address": "42 Tôn Thất Tùng, Rạch Giá",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0773 621 120",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/999710546562658"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.991129,
+    "lng": 105.088295,
+    "facebook": "https://www.facebook.com/999710546562658",
+    "openData": true
+  },
+  {
+    "id": "linh-nails-kiengiang-rach-gia",
+    "name": "Linh Nails Kiêngiang",
+    "area": "rach-gia",
+    "address": "44 Đường Trần Khánh Dư, Rạch Giá",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 677 058",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/487447668085121"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.969242,
+    "lng": 105.109528,
+    "facebook": "https://www.facebook.com/487447668085121",
+    "openData": true
+  },
+  {
+    "id": "97-barber-shop-rach-gia",
+    "name": "97 Barber Shop",
+    "area": "rach-gia",
+    "address": "666 Mạc Cửu, Rạch Giá",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0359 919 816",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/339790342541809"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.029424,
+    "lng": 105.088791,
+    "facebook": "https://www.facebook.com/339790342541809",
+    "openData": true
+  },
+  {
+    "id": "bap-nail-ba-di-rach-gia",
+    "name": "Bắp Nail ( bà dì)",
+    "area": "rach-gia",
+    "address": "209 Phạm Hùng, Rạch Giá",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0911 645 911",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/246383545233497"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.999804,
+    "lng": 105.086021,
+    "facebook": "https://www.facebook.com/246383545233497",
+    "openData": true
+  },
+  {
+    "id": "nail-kim-lam-rach-gia",
+    "name": "Nail Kim Lâm",
+    "area": "rach-gia",
+    "address": "P4 Căn 10, Đ. Trần Bạch Đằng, Rạch Giá",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0766 363 638",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/253793821968688"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.974987,
+    "lng": 105.094498,
+    "facebook": "https://www.facebook.com/253793821968688",
+    "openData": true
+  },
+  {
+    "id": "moc-tra-spa-beauty-goi-dau-duong-sinh-rach-gia",
+    "name": "MỘC TRÀ SPA - Beauty gội đầu dưỡng sinh",
+    "area": "rach-gia",
+    "address": "D11-2 Đường Số 19, Rạch Giá",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 592 459",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107413417855628"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.019746,
+    "lng": 105.061867,
+    "facebook": "https://www.facebook.com/107413417855628",
+    "openData": true
+  },
+  {
+    "id": "duong-sinh-tam-viet-rach-gia",
+    "name": "Dưỡng Sinh Tâm Việt",
+    "area": "rach-gia",
+    "address": "52 Đường Sư Thiện Ân, Rạch Giá",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 523 528",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100689039499114"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.994898,
+    "lng": 105.087997,
+    "facebook": "https://www.facebook.com/100689039499114",
+    "openData": true
+  },
+  {
+    "id": "92-nail-rach-gia",
+    "name": "92 Nail",
+    "area": "rach-gia",
+    "address": "736 Nguyễn Trung Trực, Rạch Giá",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 190 192",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110203255374931"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.986509,
+    "lng": 105.100098,
+    "facebook": "https://www.facebook.com/110203255374931",
+    "openData": true
+  },
+  {
+    "id": "duyen-nails-rach-gia",
+    "name": "Duyên Nails",
+    "area": "rach-gia",
+    "address": "68 Đường Nguyễn Văn Cừ, Rạch Giá",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0337 714 123",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/370326923710288"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.012899,
+    "lng": 105.087761,
+    "facebook": "https://www.facebook.com/370326923710288",
+    "openData": true
+  },
+  {
+    "id": "beauty-nails-kim-cuc-rach-gia",
+    "name": "Beauty Nails Kim Cúc",
+    "area": "rach-gia",
+    "address": "677 Mạc Cửu, Rạch Giá",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0945 559 077",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103161511671683"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.029926,
+    "lng": 105.088364,
+    "facebook": "https://www.facebook.com/103161511671683",
+    "openData": true
+  },
+  {
+    "id": "xuan-anh-nail-beauty-rach-gia",
+    "name": "XUÂN ANH Nail & Beauty",
+    "area": "rach-gia",
+    "address": "231 Đường Ngô Quyền, Rạch Giá",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 727 041",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106272327446470"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.004279,
+    "lng": 105.090523,
+    "facebook": "https://www.facebook.com/106272327446470",
+    "openData": true
+  },
+  {
+    "id": "cam-nail-rach-gia",
+    "name": "Cấm nail",
+    "area": "rach-gia",
+    "address": "7 Đường Cô Bắc, Rạch Giá",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0946 902 209",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/454845248644082"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.005609,
+    "lng": 105.085457,
+    "facebook": "https://www.facebook.com/454845248644082",
+    "openData": true
+  },
+  {
+    "id": "huyen-nail-rach-gia",
+    "name": "Huyền Nail",
+    "area": "rach-gia",
+    "address": "233 Phạm Hùng, Rạch Giá",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 434 414",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/127776457092288"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.999135,
+    "lng": 105.08625,
+    "facebook": "https://www.facebook.com/127776457092288",
+    "openData": true
+  },
+  {
+    "id": "huyen-tran-nail-mi-rach-gia",
+    "name": "Huyền Trân Nail Mi",
+    "area": "rach-gia",
+    "address": "538E Đường Lâm Quang Ky, Rạch Giá",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 292 971",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104368998156169"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.980359,
+    "lng": 105.097618,
+    "facebook": "https://www.facebook.com/104368998156169",
+    "openData": true
+  },
+  {
+    "id": "massage-gia-dinh-gia-khang-rach-gia",
+    "name": "Massage Gia Đình Gia Khang",
+    "area": "rach-gia",
+    "address": "30 3 Tháng 2, Rạch Giá",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0795 407 879",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101875698741622"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.970071,
+    "lng": 105.097282,
+    "facebook": "https://www.facebook.com/101875698741622",
+    "openData": true
+  }
+]

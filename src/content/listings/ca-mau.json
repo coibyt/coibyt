@@ -1,0 +1,2008 @@
+[
+  {
+    "id": "thinh-barber-shop-ca-mau",
+    "name": "Thịnh Barber Shop",
+    "area": "ca-mau",
+    "address": "126 Bùi Thị Trường, Cà Mau",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0914 402 030",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104566900949378"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.179865,
+    "lng": 105.155251,
+    "facebook": "https://www.facebook.com/104566900949378",
+    "openData": true
+  },
+  {
+    "id": "men-s-barber-shop-ca-mau",
+    "name": "Men's Barber Shop",
+    "area": "ca-mau",
+    "address": "137 Tôn Đức Thắng, Cà Mau",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 791 352",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/181235666045096"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.181947,
+    "lng": 105.16111,
+    "facebook": "https://www.facebook.com/181235666045096",
+    "openData": true
+  },
+  {
+    "id": "beauty-salon-ky-anh-ca-mau",
+    "name": "Beauty Salon Ky Anh",
+    "area": "ca-mau",
+    "address": "139 Lý Thường Kiệt, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 000 017",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1521822431448571"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.173579,
+    "lng": 105.156631,
+    "facebook": "https://www.facebook.com/1521822431448571",
+    "openData": true
+  },
+  {
+    "id": "cong-ben-hair-salon-19a-chung-thanh-chau-p5-ca-mau-ca-mau",
+    "name": "Công Ben Hair Salon - 19A, Chung Thành Châu, P5. Cà Mau",
+    "area": "ca-mau",
+    "address": "16 Đường Hồ Trung Thành, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0987 777 138",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/234271497076829"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.182274,
+    "lng": 105.159111,
+    "facebook": "https://www.facebook.com/234271497076829",
+    "openData": true
+  },
+  {
+    "id": "salon-nail-t-t-ca-mau",
+    "name": "Salon Nail T & T",
+    "area": "ca-mau",
+    "address": "313 Lê Anh Xuân, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 409 389",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/787143794768213"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.165543,
+    "lng": 105.148499,
+    "facebook": "https://www.facebook.com/787143794768213",
+    "openData": true
+  },
+  {
+    "id": "quach-duy-barber-shop-ca-mau",
+    "name": "Quách Duy Barber Shop",
+    "area": "ca-mau",
+    "address": "45 Lý Bôn, Cà Mau",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 615 670",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100390575927298"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.182076,
+    "lng": 105.149223,
+    "facebook": "https://www.facebook.com/100390575927298",
+    "openData": true
+  },
+  {
+    "id": "beauty-salon-vinh-phu-ca-mau",
+    "name": "Beauty Salon VĨNH PHÚ",
+    "area": "ca-mau",
+    "address": "224D Đường Nguyễn Đình Chiểu, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 901 090",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/357921580977648"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.16262,
+    "lng": 105.145515,
+    "facebook": "https://www.facebook.com/357921580977648",
+    "openData": true
+  },
+  {
+    "id": "kim-tien-spa-ca-mau",
+    "name": "Kim Tiền Spa",
+    "area": "ca-mau",
+    "address": "20A Đường Lý Bôn, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 525 525",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/564739283634111"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.179882,
+    "lng": 105.147141,
+    "facebook": "https://www.facebook.com/564739283634111",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-phat-pro-ql1-tac-van-ca-mau",
+    "name": "Hair Salon Phát Pro - QL1 - Tắc Vân",
+    "area": "ca-mau",
+    "address": "435B Đường Nguyễn Trãi, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0912 153 531",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/459221247824033"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.179285,
+    "lng": 105.143631,
+    "facebook": "https://www.facebook.com/459221247824033",
+    "openData": true
+  },
+  {
+    "id": "noi-mi-ngoc-minh-tam-ca-mau-ca-mau",
+    "name": "Nối Mi Ngọc Minh Tâm - Cà Mau",
+    "area": "ca-mau",
+    "address": "106 Đường Phạm Hồng Thám, Cà Mau",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0945 523 852",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/255688908130898"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.184051,
+    "lng": 105.150795,
+    "facebook": "https://www.facebook.com/255688908130898",
+    "openData": true
+  },
+  {
+    "id": "pc-hair-ca-mau",
+    "name": "PC Hair",
+    "area": "ca-mau",
+    "address": "TP, 88 Huỳnh Ngọc Điệp, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 334 889",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105297200867780"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.183401,
+    "lng": 105.158173,
+    "facebook": "https://www.facebook.com/105297200867780",
+    "openData": true
+  },
+  {
+    "id": "spa-kim-tien-2-ca-mau",
+    "name": "Spa Kim Tiền 2",
+    "area": "ca-mau",
+    "address": "154 Đường Trần Hưng Đạo, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0906 336 633",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/761533833965712"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.183076,
+    "lng": 105.160576,
+    "facebook": "https://www.facebook.com/761533833965712",
+    "openData": true
+  },
+  {
+    "id": "thao-eva-spa-ca-mau",
+    "name": "Thảo Eva Spa",
+    "area": "ca-mau",
+    "address": "60 Đường Nguyễn Du, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0374 283 868",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102953088699272"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.18409,
+    "lng": 105.158096,
+    "facebook": "https://www.facebook.com/102953088699272",
+    "openData": true
+  },
+  {
+    "id": "chee-nails-ca-mau-ca-mau",
+    "name": "Chee Nails Cà Mau",
+    "area": "ca-mau",
+    "address": "80b Lý Thái Tôn, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 454 505",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104873541413559"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.183315,
+    "lng": 105.147011,
+    "facebook": "https://www.facebook.com/104873541413559",
+    "openData": true
+  },
+  {
+    "id": "salon-khanh-tuyen-ca-mau",
+    "name": "Salon Khanh Tuyền",
+    "area": "ca-mau",
+    "address": "4 Đường Nguyễn Trãi, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0915 004 064",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/319502148417880"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.198771,
+    "lng": 105.159523,
+    "facebook": "https://www.facebook.com/319502148417880",
+    "openData": true
+  },
+  {
+    "id": "chanchan-nails-ca-mau",
+    "name": "ChanChan Nails",
+    "area": "ca-mau",
+    "address": "14 Đường Phan Đình Phùng, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0914 678 332",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101877995317007"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.178597,
+    "lng": 105.145081,
+    "facebook": "https://www.facebook.com/101877995317007",
+    "openData": true
+  },
+  {
+    "id": "beauty-salon-phi-nga-ca-mau",
+    "name": "Beauty Salon Phi Nga",
+    "area": "ca-mau",
+    "address": "116 Bùi Thị Trường, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 300 332",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100393408403451"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.180181,
+    "lng": 105.155037,
+    "facebook": "https://www.facebook.com/100393408403451",
+    "openData": true
+  },
+  {
+    "id": "spa-quynh-van-ca-mau",
+    "name": "Spa Quynh Van",
+    "area": "ca-mau",
+    "address": "265 Lý Thái Tôn, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 801 801",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103471164380657"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.183156,
+    "lng": 105.147057,
+    "facebook": "https://www.facebook.com/103471164380657",
+    "openData": true
+  },
+  {
+    "id": "salon-nhat-minh-ca-mau",
+    "name": "Salon NHẬT MINH",
+    "area": "ca-mau",
+    "address": "101 Đường Phan Đình Phùng, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0834 545 245",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1057206730972951"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.181025,
+    "lng": 105.146393,
+    "facebook": "https://www.facebook.com/1057206730972951",
+    "openData": true
+  },
+  {
+    "id": "salon-truong-boy-ca-mau",
+    "name": "Salon Trường Boy",
+    "area": "ca-mau",
+    "address": "336c Lê Anh Xuân, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 652 252",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/4431412506920837"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.165953,
+    "lng": 105.148438,
+    "facebook": "https://www.facebook.com/4431412506920837",
+    "openData": true
+  },
+  {
+    "id": "saigon-nail-ca-mau",
+    "name": "Saigon Nail",
+    "area": "ca-mau",
+    "address": "130/3 Phạm Hồng Thắm, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 799 890",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/822511737876113"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.18444,
+    "lng": 105.150116,
+    "facebook": "https://www.facebook.com/822511737876113",
+    "openData": true
+  },
+  {
+    "id": "trung-ha-barber-shop-ca-mau",
+    "name": "Trung Hà Barber Shop",
+    "area": "ca-mau",
+    "address": "50 Đường Nguyễn Tất Thành, Cà Mau",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0916 331 839",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108418414112318"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.169247,
+    "lng": 105.141182,
+    "facebook": "https://www.facebook.com/108418414112318",
+    "openData": true
+  },
+  {
+    "id": "1993-hair-salon-ca-mau",
+    "name": "1993 Hair Salon",
+    "area": "ca-mau",
+    "address": "91 Ba Tháng Hai, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0981 599 638",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101943561684563"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.185499,
+    "lng": 105.162086,
+    "facebook": "https://www.facebook.com/101943561684563",
+    "openData": true
+  },
+  {
+    "id": "ngoc-mai-spa-ca-mau",
+    "name": "Ngọc Mai Spa",
+    "area": "ca-mau",
+    "address": "316 Đường Lý Thường Kiệt, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0827 999 152",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110045548500734"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.175186,
+    "lng": 105.158371,
+    "facebook": "https://www.facebook.com/110045548500734",
+    "openData": true
+  },
+  {
+    "id": "cham-soc-da-linh-anh-ca-mau",
+    "name": "Chăm sóc da Linh Anh",
+    "area": "ca-mau",
+    "address": "86 Quang Trung, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 565 626",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/117487843455068"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.178687,
+    "lng": 105.149162,
+    "facebook": "https://www.facebook.com/117487843455068",
+    "openData": true
+  },
+  {
+    "id": "tiem-nail-hoa-sen-ca-mau",
+    "name": "Tiệm Nail Hoa Sen",
+    "area": "ca-mau",
+    "address": "319 Nguyễn Trãi, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0941 595 949",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1090739797602759"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.187522,
+    "lng": 105.149353,
+    "facebook": "https://www.facebook.com/1090739797602759",
+    "openData": true
+  },
+  {
+    "id": "salon-dang-tram-ca-mau",
+    "name": "Salon Đăng Trâm",
+    "area": "ca-mau",
+    "address": "411 Nguyễn Trãi, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0843 487 377",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/776731339081047"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.18881,
+    "lng": 105.14949,
+    "facebook": "https://www.facebook.com/776731339081047",
+    "openData": true
+  },
+  {
+    "id": "tony-khanh-hair-salon-ca-mau-ca-mau",
+    "name": "Tony Khánh Hair Salon - Cà Mau",
+    "area": "ca-mau",
+    "address": "41 Đường Nguyễn Du, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 288 287",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100775886187976"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.184179,
+    "lng": 105.158188,
+    "facebook": "https://www.facebook.com/100775886187976",
+    "openData": true
+  },
+  {
+    "id": "spa-tu-kieu-ca-mau",
+    "name": "Spa Tú Kiều",
+    "area": "ca-mau",
+    "address": "353 Nguyễn Trãi, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0917 696 676",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/490754144416133"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.186809,
+    "lng": 105.148605,
+    "facebook": "https://www.facebook.com/490754144416133",
+    "openData": true
+  },
+  {
+    "id": "thuan-toc-dep-ca-mau",
+    "name": "Thuận Tóc Đẹp",
+    "area": "ca-mau",
+    "address": "348A Đường Nguyễn Trãi, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 979 755",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1271252879592806"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.190509,
+    "lng": 105.150108,
+    "facebook": "https://www.facebook.com/1271252879592806",
+    "openData": true
+  },
+  {
+    "id": "barbershop-gia-phat-ca-mau-ca-mau",
+    "name": "Barbershop Gia Phát - Cà Mau",
+    "area": "ca-mau",
+    "address": "Đường Huỳnh Thúc Kháng, P.7, Tp.Cà Mau",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0837 987 789",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109924267123170"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.149776,
+    "lng": 105.162697,
+    "facebook": "https://www.facebook.com/109924267123170",
+    "openData": true
+  },
+  {
+    "id": "lan-ruby-spa-cm-ca-mau",
+    "name": "Lan Ruby Spa Cm",
+    "area": "ca-mau",
+    "address": "4 Đường Số 4, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 279 001",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103710848050884"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.186481,
+    "lng": 105.154793,
+    "facebook": "https://www.facebook.com/103710848050884",
+    "openData": true
+  },
+  {
+    "id": "spa-goi-dau-duong-sinh-massage-tri-lieu-bach-lac-y-ca-mau",
+    "name": "Spa gội đầu dưỡng sinh & massage trị liệu Bách Lạc Y Viên",
+    "area": "ca-mau",
+    "address": "26 Nguyễn Thái Bình, Cà Mau",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0785 882 268",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112133670449624"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.182689,
+    "lng": 105.158295,
+    "facebook": "https://www.facebook.com/112133670449624",
+    "openData": true
+  },
+  {
+    "id": "phuong-lam-beauty-spa-ca-mau",
+    "name": "Phương Lam Beauty & Spa",
+    "area": "ca-mau",
+    "address": "Phường 5,Thành Phố Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 865 986",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100231974758988"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.166282,
+    "lng": 105.148491,
+    "facebook": "https://www.facebook.com/100231974758988",
+    "openData": true
+  },
+  {
+    "id": "jade-phan-nail-ca-mau",
+    "name": "Jade Phan Nail",
+    "area": "ca-mau",
+    "address": "127 Phạm Hồng Thắm, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0916 115 630",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109765128315343"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.184406,
+    "lng": 105.149612,
+    "facebook": "https://www.facebook.com/109765128315343",
+    "openData": true
+  },
+  {
+    "id": "hairsalon-chien-pro-ca-mau",
+    "name": "HairSalon Chiến Pro",
+    "area": "ca-mau",
+    "address": "5 Đường Lý Văn Lâm, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0972 079 599",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1944487755768286"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.159247,
+    "lng": 105.144638,
+    "facebook": "https://www.facebook.com/1944487755768286",
+    "openData": true
+  },
+  {
+    "id": "gia-nguyen-barbershop-ca-mau",
+    "name": "Gia Nguyễn barbershop",
+    "area": "ca-mau",
+    "address": "486 Lê Khắc Xương, Cà Mau",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0911 549 269",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106514535302839"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.176548,
+    "lng": 105.163757,
+    "facebook": "https://www.facebook.com/106514535302839",
+    "openData": true
+  },
+  {
+    "id": "tuan-barber-shop-ca-mau",
+    "name": "Tuấn Barber Shop",
+    "area": "ca-mau",
+    "address": "62 Đường Ngô Gia Tự, Cà Mau",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0917 290 533",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/653350618450698"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.184918,
+    "lng": 105.159187,
+    "facebook": "https://www.facebook.com/653350618450698",
+    "openData": true
+  },
+  {
+    "id": "spa-hong-yen-ca-mau",
+    "name": "Spa Hồng Yến",
+    "area": "ca-mau",
+    "address": "14 Đường Phan Đình Phùng, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 016 186",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1956544061336219"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.178831,
+    "lng": 105.153046,
+    "facebook": "https://www.facebook.com/1956544061336219",
+    "openData": true
+  },
+  {
+    "id": "spa-nam-can-spa-nguyen-huyen-ca-mau",
+    "name": "Spa Năm Căn - Spa Nguyễn Huyền",
+    "area": "ca-mau",
+    "address": "303 Đường Nguyễn Tất Thành, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 492 959",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106350521135419"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.16363,
+    "lng": 105.14344,
+    "facebook": "https://www.facebook.com/106350521135419",
+    "openData": true
+  },
+  {
+    "id": "gold-spa-ca-mau",
+    "name": "Gold Spa",
+    "area": "ca-mau",
+    "address": "158 Nguyễn Tất Thành, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0946 460 463",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111737774336292"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.162562,
+    "lng": 105.142563,
+    "facebook": "https://www.facebook.com/111737774336292",
+    "openData": true
+  },
+  {
+    "id": "salon-linh-mini-ca-mau",
+    "name": "Salon LINH mini",
+    "area": "ca-mau",
+    "address": "2 Đường 6A, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0824 566 265",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/114258557088692"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.180984,
+    "lng": 105.162697,
+    "facebook": "https://www.facebook.com/114258557088692",
+    "openData": true
+  },
+  {
+    "id": "bil-hair-salon-ca-mau",
+    "name": "Bil Hair Salon",
+    "area": "ca-mau",
+    "address": "Bùi Thị Trường/123 K4 P5, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 225 330",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108840172227203"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.179988,
+    "lng": 105.155258,
+    "facebook": "https://www.facebook.com/108840172227203",
+    "openData": true
+  },
+  {
+    "id": "salon-tony-dat-ca-mau",
+    "name": "Salon Tony Đạt",
+    "area": "ca-mau",
+    "address": "99 Đường Phan Đình Phùng, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0945 442 217",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/363548393846037"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.181498,
+    "lng": 105.146828,
+    "facebook": "https://www.facebook.com/363548393846037",
+    "openData": true
+  },
+  {
+    "id": "new-hair-studio-60-ly-thuong-kiet-ca-mau-ca-mau",
+    "name": "New Hair Studio - 60 Lý Thường Kiệt Cà Mau",
+    "area": "ca-mau",
+    "address": "155C Đường Nguyễn Công Trứ, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0981 452 198",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109526121529601"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.16673,
+    "lng": 105.147087,
+    "facebook": "https://www.facebook.com/109526121529601",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-kim-chuc-ca-mau",
+    "name": "Hair Salon Kim Chúc",
+    "area": "ca-mau",
+    "address": "22 Hoàng Diệu, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 233 261",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1398536480409080"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.178545,
+    "lng": 105.146797,
+    "facebook": "https://www.facebook.com/1398536480409080",
+    "openData": true
+  },
+  {
+    "id": "ngoc-nails-ca-mau",
+    "name": "Ngọc Nails",
+    "area": "ca-mau",
+    "address": "2 Đường Nguyễn Ngọc Sanh, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 131 303",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105753972250284"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.176,
+    "lng": 105.156731,
+    "facebook": "https://www.facebook.com/105753972250284",
+    "openData": true
+  },
+  {
+    "id": "dang-phan-barber-shop-ca-mau",
+    "name": "Đăng Phan Barber Shop",
+    "area": "ca-mau",
+    "address": "15 Đường Lý Thường Kiệt, Cà Mau",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0818 355 466",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/391109130759516"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.17731,
+    "lng": 105.149498,
+    "facebook": "https://www.facebook.com/391109130759516",
+    "openData": true
+  },
+  {
+    "id": "salon-chuc-thinh-ca-mau",
+    "name": "Salon ChÚC ThỊNh",
+    "area": "ca-mau",
+    "address": "326 Đường Lý Thường Kiệt, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 304 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1825836811012471"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.175378,
+    "lng": 105.172157,
+    "facebook": "https://www.facebook.com/1825836811012471",
+    "openData": true
+  },
+  {
+    "id": "salon-duc-thuan-ca-mau",
+    "name": "Salon ĐỨC ThuẬN",
+    "area": "ca-mau",
+    "address": "40 Đường Tô Hiến Thành, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0389 735 875",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107664284769366"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.182469,
+    "lng": 105.162575,
+    "facebook": "https://www.facebook.com/107664284769366",
+    "openData": true
+  },
+  {
+    "id": "salon-nghia-ca-mau",
+    "name": "Salon Nghĩa",
+    "area": "ca-mau",
+    "address": "22 Đ. Hùng Vương, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 930 425",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/143475156241262"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.179113,
+    "lng": 105.152855,
+    "facebook": "https://www.facebook.com/143475156241262",
+    "openData": true
+  },
+  {
+    "id": "annhi-beauty-spa-ca-mau",
+    "name": "AnNhi Beauty Spa",
+    "area": "ca-mau",
+    "address": "Số 02 đường số 06 khu tái định cư Tp Cà mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 581 711",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2063360243920004"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.18493,
+    "lng": 105.150887,
+    "facebook": "https://www.facebook.com/2063360243920004",
+    "openData": true
+  },
+  {
+    "id": "le-ha-spa-ca-mau",
+    "name": "Lê Hà Spa",
+    "area": "ca-mau",
+    "address": "102 Đường Tôn Đức Thắng, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0945 867 555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101233917945403"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.182972,
+    "lng": 105.159393,
+    "facebook": "https://www.facebook.com/101233917945403",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-lan-nguyen-ca-mau",
+    "name": "Hair Salon Lan Nguyễn",
+    "area": "ca-mau",
+    "address": "20 Đường Phan Ngọc Hiển, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 266 499",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/115514155838764"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.174552,
+    "lng": 105.157631,
+    "facebook": "https://www.facebook.com/115514155838764",
+    "openData": true
+  },
+  {
+    "id": "tiem-goi-dau-lam-nail-diem-thu-ca-mau",
+    "name": "Tiệm Gội Đầu Làm Nail Diễm Thu",
+    "area": "ca-mau",
+    "address": "5 Nguyễn Du, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0843 445 455",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111994175336281"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.185116,
+    "lng": 105.157593,
+    "facebook": "https://www.facebook.com/111994175336281",
+    "openData": true
+  },
+  {
+    "id": "spa-rose-ca-mau",
+    "name": "Spa Rose",
+    "area": "ca-mau",
+    "address": "17 Nguyễn Ngọc Sanh, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 778 771",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/263303357517922"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.17659,
+    "lng": 105.157387,
+    "facebook": "https://www.facebook.com/263303357517922",
+    "openData": true
+  },
+  {
+    "id": "spa-duyen-beauty-ca-mau",
+    "name": "Spa Duyên Beauty",
+    "area": "ca-mau",
+    "address": "104 Đ. 19/5, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0852 612 622",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100277191584742"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.17171,
+    "lng": 105.145134,
+    "facebook": "https://www.facebook.com/100277191584742",
+    "openData": true
+  },
+  {
+    "id": "lori-beauty-spa-ca-mau",
+    "name": "LORI Beauty Spa",
+    "area": "ca-mau",
+    "address": "5 Đường Lý Thường Kiệt, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0945 277 045",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112717210578487"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.17435,
+    "lng": 105.180557,
+    "facebook": "https://www.facebook.com/112717210578487",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tony-dat-hung-vuong-phuong-5-ca-mau",
+    "name": "Hair Salon Tony Đạt Hùng Vương Phường 5",
+    "area": "ca-mau",
+    "address": "44 Đường Hùng Vương Phường 5 Tp. Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 433 317",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/413715748726497"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.178861,
+    "lng": 105.152969,
+    "facebook": "https://www.facebook.com/413715748726497",
+    "openData": true
+  },
+  {
+    "id": "nail-xinh-ca-mau",
+    "name": "Nail Xinh",
+    "area": "ca-mau",
+    "address": "59a Đ. Hùng Vương, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 362 229",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1449990985274780"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.18168,
+    "lng": 105.155945,
+    "facebook": "https://www.facebook.com/1449990985274780",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-yen-huynh-ca-mau",
+    "name": "Hair Salon Yến Huỳnh",
+    "area": "ca-mau",
+    "address": "Đ. 19/5, Cà Mau",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 272 737",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1313278912116633"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.171143,
+    "lng": 105.144371,
+    "facebook": "https://www.facebook.com/1313278912116633",
+    "openData": true
+  },
+  {
+    "id": "massage-tri-lieu-hoang-oanh-ca-mau",
+    "name": "Massage Trị Liệu Hoàng Oanh",
+    "area": "ca-mau",
+    "address": "133/2 Nguyễn Du, Cà Mau",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0848 570 571",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103875225860416"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.181763,
+    "lng": 105.159599,
+    "facebook": "https://www.facebook.com/103875225860416",
+    "openData": true
+  },
+  {
+    "id": "ngan-spa-ca-mau",
+    "name": "Ngân Spa",
+    "area": "ca-mau",
+    "address": "144, P5 Đường Ngô Gia Tự, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0843 277 869",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104080291732009"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.185695,
+    "lng": 105.160461,
+    "facebook": "https://www.facebook.com/104080291732009",
+    "openData": true
+  },
+  {
+    "id": "mi-s-spa-ca-mau",
+    "name": "Mi's Spa",
+    "area": "ca-mau",
+    "address": "105 Đ. Trần Văn Bỉnh, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 616 816",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2004021253228131"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.181033,
+    "lng": 105.155296,
+    "facebook": "https://www.facebook.com/2004021253228131",
+    "openData": true
+  },
+  {
+    "id": "spa-thanh-nuong-ca-mau",
+    "name": "Spa Thanh Nương",
+    "area": "ca-mau",
+    "address": "36 Đường Bà Triệu, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 639 818",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2033617560094652"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.183964,
+    "lng": 105.163475,
+    "facebook": "https://www.facebook.com/2033617560094652",
+    "openData": true
+  },
+  {
+    "id": "nails-phung-tran-ca-mau",
+    "name": "Nails Phụng Trần",
+    "area": "ca-mau",
+    "address": "21B Đ. Trần Văn Bỉnh, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 442 901",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/390421017493498"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.178481,
+    "lng": 105.157623,
+    "facebook": "https://www.facebook.com/390421017493498",
+    "openData": true
+  },
+  {
+    "id": "bui-thao-linh-nail-ca-mau-ca-mau",
+    "name": "Bui Thao Linh - Nail Cà Mau",
+    "area": "ca-mau",
+    "address": "2 Đường Mạc Đĩnh Chi, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0812 650 926",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106181431866817"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.186371,
+    "lng": 105.162697,
+    "facebook": "https://www.facebook.com/106181431866817",
+    "openData": true
+  },
+  {
+    "id": "spa-nu-hoang-ca-mau",
+    "name": "Spa Nữ Hoàng",
+    "area": "ca-mau",
+    "address": "150 Đường Quang Trung, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0916 723 455",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1179702088846017"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.18012,
+    "lng": 105.149635,
+    "facebook": "https://www.facebook.com/1179702088846017",
+    "openData": true
+  },
+  {
+    "id": "mini-spa-ca-mau",
+    "name": "Mini spa",
+    "area": "ca-mau",
+    "address": "36c Đ. Trần Văn Bỉnh, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 792 286",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/652054704659495"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.178945,
+    "lng": 105.157455,
+    "facebook": "https://www.facebook.com/652054704659495",
+    "openData": true
+  },
+  {
+    "id": "lavie-beauty-spa-ca-mau-ca-mau",
+    "name": "LaVie Beauty & Spa - Cà Mau",
+    "area": "ca-mau",
+    "address": "107 Đường Lý Văn Lâm, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 412 452",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/487571861097663"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.178169,
+    "lng": 105.141197,
+    "facebook": "https://www.facebook.com/487571861097663",
+    "openData": true
+  },
+  {
+    "id": "spa-shin-ca-mau",
+    "name": "Spa Shin",
+    "area": "ca-mau",
+    "address": "Đường Số 8, Cà Mau",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0888 933 400",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113939451736195"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.1856,
+    "lng": 105.155151,
+    "facebook": "https://www.facebook.com/113939451736195",
+    "openData": true
+  },
+  {
+    "id": "tiem-cat-toc-nam-baro-baro-barber-ca-mau-ca-mau",
+    "name": "TiỆM CẮT TÓC Nam Baro ( Baro Barber ) CÀ Mau",
+    "area": "ca-mau",
+    "address": "Lê Lợi/4 Nguyễn Trãi, Cà Mau",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0849 777 754",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/601845109689804"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.180665,
+    "lng": 105.143158,
+    "facebook": "https://www.facebook.com/601845109689804",
+    "openData": true
+  },
+  {
+    "id": "spa-bo-ket-goi-dau-duong-sinh-nail-ca-mau-ca-mau",
+    "name": "Spa Bồ Kết - Gội đầu dưỡng sinh - Nail Cà Mau",
+    "area": "ca-mau",
+    "address": "05 Lý Thái Tôn, Cà Mau",
+    "services": [
+      "lam-nail",
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 278 789",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/119458564499834"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.179167,
+    "lng": 105.143974,
+    "facebook": "https://www.facebook.com/119458564499834",
+    "openData": true
+  },
+  {
+    "id": "nail-khanh-bang-ca-mau",
+    "name": "Nail Khánh Băng",
+    "area": "ca-mau",
+    "address": "123 Đường Nguyễn Du, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 322 411",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/256315571243438"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.182619,
+    "lng": 105.158844,
+    "facebook": "https://www.facebook.com/256315571243438",
+    "openData": true
+  },
+  {
+    "id": "nguyen-nail-ca-mau-ca-mau",
+    "name": "Nguyên Nail Cà Mau",
+    "area": "ca-mau",
+    "address": "Số 66, Đường Phan Văn Xoàn, Phường An Xuyên, Tỉnh Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 236 260",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113832190742943"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.190148,
+    "lng": 105.149864,
+    "facebook": "https://www.facebook.com/113832190742943",
+    "openData": true
+  },
+  {
+    "id": "cat-toc-nam-luc-barber-shop-ca-mau",
+    "name": "Cắt Tóc Nam Lực Barber Shop",
+    "area": "ca-mau",
+    "address": "2 Đường 3 Tháng 2, Cà Mau",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0969 107 307",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103816747753390"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.17732,
+    "lng": 105.161057,
+    "facebook": "https://www.facebook.com/103816747753390",
+    "openData": true
+  },
+  {
+    "id": "charlie-ngo-nails-ca-mau",
+    "name": "Charlie Ngo Nails",
+    "area": "ca-mau",
+    "address": "44 Đường Lý Thường Kiệt, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0836 094 969",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2256527424672767"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.17423,
+    "lng": 105.181808,
+    "facebook": "https://www.facebook.com/2256527424672767",
+    "openData": true
+  },
+  {
+    "id": "nails-loan-ca-mau",
+    "name": "Nails Loán",
+    "area": "ca-mau",
+    "address": "115 Nguyễn Trãi, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 492 678",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/140890149612760"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.181035,
+    "lng": 105.144875,
+    "facebook": "https://www.facebook.com/140890149612760",
+    "openData": true
+  },
+  {
+    "id": "nails-ca-mau-ca-mau",
+    "name": "Nails CÀ MAU",
+    "area": "ca-mau",
+    "address": "23/ 3A Lâm Thành Mậu , p4 _ Cách Cống Cà Mau 200m ( Gần kho Nhựa Như Tiến )",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 603 306",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/700426993349117"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.179596,
+    "lng": 105.156868,
+    "facebook": "https://www.facebook.com/700426993349117",
+    "openData": true
+  },
+  {
+    "id": "thanh-barber-shop-ca-mau",
+    "name": "Thành Barber Shop",
+    "area": "ca-mau",
+    "address": "109A Nguyễn Du, Cà Mau",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0917 375 282",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1046500145203916"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.182344,
+    "lng": 105.158897,
+    "facebook": "https://www.facebook.com/1046500145203916",
+    "openData": true
+  },
+  {
+    "id": "tran-tran-nail-ca-mau",
+    "name": "Trân Trân Nail",
+    "area": "ca-mau",
+    "address": "Đường số 2 khóm 4 phường an xuyên, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0911 630 942",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/317835501406998"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.184358,
+    "lng": 105.149506,
+    "facebook": "https://www.facebook.com/317835501406998",
+    "openData": true
+  },
+  {
+    "id": "tiem-nail-nho-ca-mau",
+    "name": "Tiệm Nail Nhỏ",
+    "area": "ca-mau",
+    "address": "135 Nguyễn Trãi, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0829 123 124",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101504578852990"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.182373,
+    "lng": 105.145958,
+    "facebook": "https://www.facebook.com/101504578852990",
+    "openData": true
+  },
+  {
+    "id": "k-h-nails-ca-mau",
+    "name": "K.H Nails",
+    "area": "ca-mau",
+    "address": "5 Đường Trần Văn Thời, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 940 750",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100185996399388"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.176721,
+    "lng": 105.159782,
+    "facebook": "https://www.facebook.com/100185996399388",
+    "openData": true
+  },
+  {
+    "id": "gao-nails-ca-mau",
+    "name": "Gạo Nails",
+    "area": "ca-mau",
+    "address": "Quán Triều Phát, 14 Đường Bùi Thị Xuân, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0329 921 454",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112574770607884"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.176428,
+    "lng": 105.165947,
+    "facebook": "https://www.facebook.com/112574770607884",
+    "openData": true
+  },
+  {
+    "id": "spa-jt-cham-soc-da-goi-dau-noi-mi-ca-mau",
+    "name": "Spa Jt - ChĂM SÓC Da - GỘI ĐẦU - NỐI Mi",
+    "area": "ca-mau",
+    "address": "59 Nguyễn Ngọc Sanh, Cà Mau",
+    "services": [
+      "noi-mi",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 885 997",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/734221666930123"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.177999,
+    "lng": 105.158188,
+    "facebook": "https://www.facebook.com/734221666930123",
+    "openData": true
+  },
+  {
+    "id": "spa-duong-sinh-bach-lac-y-vien-ca-mau",
+    "name": "Spa dưỡng sinh Bách Lạc Y Viên",
+    "area": "ca-mau",
+    "address": "100b Ngô Quyền, Cà Mau",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0785 862 268",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105240432331586"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.181641,
+    "lng": 105.143372,
+    "facebook": "https://www.facebook.com/105240432331586",
+    "openData": true
+  },
+  {
+    "id": "camie-nail-studio-tiem-nails-goi-dau-ca-mau-ca-mau",
+    "name": "Camie Nail Studio | Tiệm Nails & Gội Đầu Cà Mau",
+    "area": "ca-mau",
+    "address": "60 Lý Thái Tôn, Cà Mau",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0888 518 718",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/310113415519320"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.183732,
+    "lng": 105.147728,
+    "facebook": "https://www.facebook.com/310113415519320",
+    "openData": true
+  }
+]

@@ -23,7 +23,7 @@ const ALLOWED: Record<string, string[]> = {
  * "book:<VaraaAi salon slug>", "map:<id>" / "gmaps:<id>" (opened the
  * Google map / Google Maps) — only ids that exist are counted. */
 function listingEventOk(event: string) {
-  const m = /^(out|claim|book|map|gmaps|profile|newtab|zalo|wa):([a-z0-9-]{2,80})$/.exec(event);
+  const m = /^(out|claim|book|map|gmaps|profile|newtab|zalo|wa|fb|fbshow):([a-z0-9-]{2,80})$/.exec(event);
   if (!m) return false;
   if (m[1] === "map" && DIRECTORY_PAGES.has(m[2])) return true; // a directory page's map
   if (m[1] === "map" && m[2].startsWith("home-") && m[2].slice(5) in MARKETS) return true; // the home page map

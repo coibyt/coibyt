@@ -37,11 +37,14 @@ import hue from "@/content/listings/hue.json";
 import vungTau from "@/content/listings/vung-tau.json";
 import nhaTrang from "@/content/listings/nha-trang.json";
 import bienHoa from "@/content/listings/bien-hoa.json";
+import { ONE_PAGE_VN, VN_CITIES, type OnePageVn } from "./vn-cities";
+
+export { ONE_PAGE_VN, type OnePageVn };
 
 /** The kind of service; also the Finnish market's URL slug. */
 export type ServiceSlug = "ripsienpidennykset" | "geelikynnet" | "hieronta" | "kasvohoidot" | "kampaamo" | "parturi" | "meikkaus";
 export type Lang = "vi" | "en" | "fi";
-export type MarketId = "fi" | "vn" | "hn" | "dn" | "hp" | "ct" | "hue" | "vt" | "nt" | "bh" | "espoo" | "vantaa" | "tampere" | "turku" | "oulu" | OnePageFi;
+export type MarketId = "fi" | "vn" | "hn" | "dn" | "hp" | "ct" | "hue" | "vt" | "nt" | "bh" | "espoo" | "vantaa" | "tampere" | "turku" | "oulu" | OnePageFi | OnePageVn;
 /** Finnish cities with one page per service for the whole city, no areas. */
 export const ONE_PAGE_FI = ["lahti", "kuopio", "jyvaskyla", "pori", "hameenlinna", "rovaniemi", "joensuu", "seinajoki", "vaasa", "kokkola", "kouvola", "porvoo", "lappeenranta", "jarvenpaa", "hyvinkaa", "lohja"] as const;
 export type OnePageFi = (typeof ONE_PAGE_FI)[number];
@@ -79,6 +82,8 @@ export interface Listing {
   facebook?: string;
   /** Facebook embeds only this page's name card, not its posts (checked 2026-12-03). */
   facebookCompact?: boolean;
+  /** From Overture Maps open data, not read from the salon's own pages. */
+  openData?: boolean;
   /** The booking page allows being shown in a frame (checked 2026-12-02); chat links never. */
   embed?: boolean;
 }
@@ -134,6 +139,34 @@ function onePageCity(id: OnePageFi, name: string, listings: Listing[], center: [
     placeNames: { [id]: names },
     cityTail: names,
     centers: { [id]: center },
+  };
+}
+
+function onePageVnCity(id: OnePageVn): Market {
+  const c = VN_CITIES[id];
+  const names = { fi: c.en, en: c.en, vi: c.vi };
+  return {
+    id,
+    base: "/salon",
+    profileBase: "/tiem",
+    city: id,
+    currency: "VND",
+    areas: [],
+    services: {
+      "lam-toc": "kampaamo",
+      "lam-nail": "geelikynnet",
+      "noi-mi": "ripsienpidennykset",
+      "cham-soc-da-mat": "kasvohoidot",
+      massage: "hieronta",
+      "cat-toc-nam": "parturi",
+    },
+    listings: c.listings,
+    varaaai: {},
+    placeNames: { [id]: names },
+    cityTail: names,
+    centers: { [id]: c.center },
+    names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
+    phrases: { "lam-nail": { vi: "nail" } },
   };
 }
 
@@ -653,6 +686,7 @@ export const MARKETS: Record<MarketId, Market> = {
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
     phrases: { "lam-nail": { vi: "nail" } },
   },
+  ...(Object.fromEntries(ONE_PAGE_VN.map((id) => [id, onePageVnCity(id)])) as Record<OnePageVn, Market>),
 };
 
 export const ALL_LISTINGS = Object.values(MARKETS).flatMap((m) => m.listings);
@@ -804,7 +838,7 @@ export const LISTING_STRINGS = {
     rating: (avg: string, n: number) => `${avg} ★ (${n})`,
     othersTitle: (p: string) => `Muut salongit: ${p}`,
     allTitle: (p: string) => `Salongit: ${p}`,
-    othersSub: "Tiedot ja hinnat on koottu salonkien omilta verkkosivuilta. Varaus tehdään salongin omassa varausjärjestelmässä.",
+    othersSub: "Tiedot ja hinnat on koottu salonkien omilta sivuilta ja avoimesta Overture Maps -aineistosta. Varaus tehdään salongin omassa varausjärjestelmässä.",
     bookThere: "Varaa aika",
     details: "Katso tiedot",
     bookVia: (platform: string) => `Varaus: ${platform}`,
@@ -836,7 +870,7 @@ export const LISTING_STRINGS = {
     rating: (avg: string, n: number) => `${avg} ★ (${n})`,
     othersTitle: (p: string) => `More salons in ${p}`,
     allTitle: (p: string) => `Salons in ${p}`,
-    othersSub: "Details and prices come from each salon's own website. Booking happens in the salon's own booking system.",
+    othersSub: "Details and prices come from the salons' own pages and Overture Maps open data. Booking happens in the salon's own booking system.",
     bookThere: "Book",
     details: "See details",
     bookVia: (platform: string) => `Booking: ${platform}`,
@@ -868,7 +902,7 @@ export const LISTING_STRINGS = {
     rating: (avg: string, n: number) => `${avg} ★ (${n})`,
     othersTitle: (p: string) => `Các tiệm khác ở ${p}`,
     allTitle: (p: string) => `Các tiệm ở ${p}`,
-    othersSub: "Thông tin và giá lấy từ website hoặc trang chính thức của từng tiệm. Bạn đặt lịch trực tiếp với tiệm đó.",
+    othersSub: "Thông tin và giá lấy từ trang chính thức của từng tiệm và dữ liệu mở Overture Maps. Bạn đặt lịch trực tiếp với tiệm đó.",
     bookThere: "Đặt lịch",
     details: "Xem thông tin",
     bookVia: (platform: string) => `Đặt qua: ${platform}`,
@@ -1058,6 +1092,7 @@ const CITY_MATCH: Record<MarketId, RegExp> = {
   vt: /v[uũ]ng\s*t[aà]u/i,
   nt: /nha\s*trang/i,
   bh: /bi[eê]n\s*h(òa|oà|oa)/i,
+  ...(Object.fromEntries(ONE_PAGE_VN.map((id) => [id, VN_CITIES[id].match])) as Record<OnePageVn, RegExp>),
   vn: /h[oồ]\s*ch[ií]\s*minh|hcm|s[aà]i\s*g[oò]n/i,
 };
 
@@ -1255,6 +1290,33 @@ export function ownWebsite(l: Listing): string | null {
   return l.website && !/^https?:\/\/([a-z-]+\.)?(facebook|fb)\.com\//i.test(l.website) ? l.website : null;
 }
 
+const referenceCache = new Map<string, [number, number] | null>();
+/** A typical price for a service where the salon's own isn't known: the middle
+ * 60 % of the lowest prices of the country's salons that publish theirs. */
+export function referencePrice(m: Market, service: string, lang: Lang): string | null {
+  const kind = kindOf(m, service);
+  const key = `${m.currency}-${kind}`;
+  let range = referenceCache.get(key);
+  if (range === undefined) {
+    const lowest = Object.values(MARKETS)
+      .filter((o) => o.currency === m.currency)
+      .flatMap((o) => o.listings.map((l) => l.prices.filter((p) => kindOf(o, p.service) === kind).map((p) => p.amount)))
+      .filter((a) => a.length > 0)
+      .map((a) => Math.min(...a))
+      .sort((a, b) => a - b);
+    const step = m.currency === "VND" ? 10000 : 5;
+    const at = (q: number) => Math.round(lowest[Math.floor(lowest.length * q)] / step) * step;
+    range = lowest.length >= 10 ? [at(0.2), at(0.8)] : null;
+    referenceCache.set(key, range);
+  }
+  return range && range[0] < range[1] ? `${fmtMoney(range[0], m.currency, lang)} – ${fmtMoney(range[1], m.currency, lang)}` : null;
+}
+export const REFERENCE_STRINGS: Record<Lang, { title: string; short: string; note: string }> = {
+  vi: { title: "Giá tham khảo", short: "Giá tham khảo:", note: "Mức giá thường gặp của các tiệm có công bố giá trên VaraaAi, không phải giá của tiệm này. Hãy hỏi tiệm để biết giá chính xác." },
+  en: { title: "Typical prices", short: "Typical price:", note: "What salons that publish their prices usually charge, not this salon's own prices. Ask the salon for the exact price." },
+  fi: { title: "Tyypilliset hinnat", short: "Tyypillinen hinta:", note: "Hintansa julkaisseiden salonkien tavallinen hintataso, ei tämän salongin omat hinnat. Kysy tarkka hinta salongilta." },
+};
+
 /** Where a map opened for this salon should center: the salon itself, else its area. */
 export function mapFocus(m: Market, l: Listing): [number, number] {
   return typeof l.lat === "number" && typeof l.lng === "number" ? [l.lat, l.lng] : (m.centers[l.area] ?? m.centers[m.city]);
@@ -1274,7 +1336,7 @@ export function fiMarketForListing(listingId: string): FiMarketId {
 }
 
 /** The Vietnamese cities besides Ho Chi Minh City ("vn"). */
-const OTHER_VN = ["hn", "dn", "hp", "ct", "hue", "vt", "nt", "bh"] as const;
+const OTHER_VN = ["hn", "dn", "hp", "ct", "hue", "vt", "nt", "bh", ...ONE_PAGE_VN] as const;
 type VnMarketId = "vn" | (typeof OTHER_VN)[number];
 
 /** Which Vietnamese city a /salon/… place slug belongs to. */

@@ -32,6 +32,8 @@ import {
   mapFocus,
   chatLink,
   ownWebsite,
+  referencePrice,
+  REFERENCE_STRINGS,
   otherCityLinks,
   pageHeading,
   pagePath,
@@ -179,7 +181,7 @@ function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; servic
           event={`profile:${l.id}`}
           className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-[#8a6a2a] underline decoration-[#e8d3a6] decoration-2 underline-offset-4 hover:text-primary-700"
         >
-          {t.noPrices}
+          {referencePrice(m, service, lang) ? `${REFERENCE_STRINGS[lang].short} ${referencePrice(m, service, lang)}` : t.noPrices}
           <ArrowRight className="h-3.5 w-3.5" aria-hidden />
         </TrackLink>
       )}

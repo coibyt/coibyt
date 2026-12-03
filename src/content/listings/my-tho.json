@@ -1,0 +1,2282 @@
+[
+  {
+    "id": "hair-salon-nguyen-my-tho",
+    "name": "Hair Salon Nguyên",
+    "area": "my-tho",
+    "address": "156 Đinh Bộ Lĩnh, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0902 675 376",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/797502170324024"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.354723,
+    "lng": 106.372925,
+    "facebook": "https://www.facebook.com/797502170324024",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-ba-le-my-tho",
+    "name": "Hair Salon Ba Lê",
+    "area": "my-tho",
+    "address": "69 Nguyễn Trãi, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 675 771",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/665174953660802"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.361294,
+    "lng": 106.364174,
+    "facebook": "https://www.facebook.com/665174953660802",
+    "openData": true
+  },
+  {
+    "id": "salon-tony-tai-my-tho",
+    "name": "Salon Tony Tài",
+    "area": "my-tho",
+    "address": "275 Đường Nguyễn Thị Thập, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0972 252 379",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1572527886109956"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.363786,
+    "lng": 106.383301,
+    "facebook": "https://www.facebook.com/1572527886109956",
+    "openData": true
+  },
+  {
+    "id": "ruby-beauty-spa-my-tho",
+    "name": "RUBY Beauty Spa",
+    "area": "my-tho",
+    "address": "102A Đ. Đoàn Thị Nghiệp, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0396 366 768",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100680551404499"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.364569,
+    "lng": 106.348183,
+    "facebook": "https://www.facebook.com/100680551404499",
+    "openData": true
+  },
+  {
+    "id": "23-barbershop-my-tho",
+    "name": "23 BarberShop",
+    "area": "my-tho",
+    "address": "23 Giồng Dứa, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0355 809 033",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106957227699867"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.362303,
+    "lng": 106.362862,
+    "facebook": "https://www.facebook.com/106957227699867",
+    "openData": true
+  },
+  {
+    "id": "shark-house-barber-shop-minh-thu-nguyen-makeup-my-tho",
+    "name": "Shark House Barber Shop ( Minh Thư Nguyễn Makeup)",
+    "area": "my-tho",
+    "address": "110 Lê Thị Hồng Gấm, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0382 177 356",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100221971561406"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.352763,
+    "lng": 106.35569,
+    "facebook": "https://www.facebook.com/100221971561406",
+    "openData": true
+  },
+  {
+    "id": "nghia-hair-salon-my-tho",
+    "name": "Nghĩa Hair Salon",
+    "area": "my-tho",
+    "address": "115 Lê Thị Hồng Gấm, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0333 936 950",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/469384300191641"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.352757,
+    "lng": 106.355896,
+    "facebook": "https://www.facebook.com/469384300191641",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-dat-indor-my-tho",
+    "name": "Hair salon Đạt Indor",
+    "area": "my-tho",
+    "address": "21 Đinh Bộ Lĩnh, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0707 925 511",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1479479522269606"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.355896,
+    "lng": 106.369598,
+    "facebook": "https://www.facebook.com/1479479522269606",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tuong-my-tho",
+    "name": "Hair Salon Tường",
+    "area": "my-tho",
+    "address": "237 Tết Mậu Thân, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 515 162",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112567815867191"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.361314,
+    "lng": 106.360283,
+    "facebook": "https://www.facebook.com/112567815867191",
+    "openData": true
+  },
+  {
+    "id": "tien-beauty-spa-my-tho",
+    "name": "Tiên Beauty Spa",
+    "area": "my-tho",
+    "address": "34b Đường Phan Hiển Đạo, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0843 719 757",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1059633420736216"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.363026,
+    "lng": 106.366348,
+    "facebook": "https://www.facebook.com/1059633420736216",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-dong-nhan-my-tho",
+    "name": "Salon Tóc Đông Nhân",
+    "area": "my-tho",
+    "address": "122 Trần Hưng Đạo, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0785 666 646",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/197411120878191"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.354246,
+    "lng": 106.356827,
+    "facebook": "https://www.facebook.com/197411120878191",
+    "openData": true
+  },
+  {
+    "id": "vu-quyen-hair-salon-my-tho",
+    "name": "Vũ Quyên Hair salon",
+    "area": "my-tho",
+    "address": "825 tân an thượng, tân thạch, châu thành, bến tre, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978 450 120",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/279930329101690"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.310864,
+    "lng": 106.358513,
+    "facebook": "https://www.facebook.com/279930329101690",
+    "openData": true
+  },
+  {
+    "id": "han-spa-my-tho",
+    "name": "Hân Spa",
+    "area": "my-tho",
+    "address": "53 Đường Phan Hiển Đạo, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0336 353 568",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/128198644485932"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.362288,
+    "lng": 106.366356,
+    "facebook": "https://www.facebook.com/128198644485932",
+    "openData": true
+  },
+  {
+    "id": "beauty-salon-thanh-trang-my-tho",
+    "name": "Beauty Salon Thanh Trang",
+    "area": "my-tho",
+    "address": "156 Nguyễn Thị Thập, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 354 486",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/676940359182944"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.369555,
+    "lng": 106.341293,
+    "facebook": "https://www.facebook.com/676940359182944",
+    "openData": true
+  },
+  {
+    "id": "hung-hero-salon-my-tho",
+    "name": "Hùng hero salon",
+    "area": "my-tho",
+    "address": "3 Đường Lê Đại Hành, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0764 388 322",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/150504385594331"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.355079,
+    "lng": 106.372589,
+    "facebook": "https://www.facebook.com/150504385594331",
+    "openData": true
+  },
+  {
+    "id": "hair-hong-thuan-my-tho",
+    "name": "Hair Hồng Thuận",
+    "area": "my-tho",
+    "address": "26 Đường Đống Đa, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 288 874",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/422535988102578"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.35648,
+    "lng": 106.358864,
+    "facebook": "https://www.facebook.com/422535988102578",
+    "openData": true
+  },
+  {
+    "id": "phuong-hana-noi-mi-my-tho",
+    "name": "Phương Hana Nối Mi",
+    "area": "my-tho",
+    "address": "17a Tết Mậu Thân, Mỹ Tho",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 371 768",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110216234790851"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.354568,
+    "lng": 106.359589,
+    "facebook": "https://www.facebook.com/110216234790851",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tm-my-tho",
+    "name": "Hair Salon TM",
+    "area": "my-tho",
+    "address": "44 Thủ Khoa Huân, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 169 669",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/438976126242406"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.355844,
+    "lng": 106.367523,
+    "facebook": "https://www.facebook.com/438976126242406",
+    "openData": true
+  },
+  {
+    "id": "barber-shop-my-tho",
+    "name": "Barber Shop",
+    "area": "my-tho",
+    "address": "209 Lê Đại Hành, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0769 849 697",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/167554017328241"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.358294,
+    "lng": 106.362686,
+    "facebook": "https://www.facebook.com/167554017328241",
+    "openData": true
+  },
+  {
+    "id": "tung-bach-barber-my-tho",
+    "name": "Tùng Bách Barber",
+    "area": "my-tho",
+    "address": "216 Đường Đinh Bộ Lĩnh, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0984 167 221",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/374277813127487"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.355439,
+    "lng": 106.370636,
+    "facebook": "https://www.facebook.com/374277813127487",
+    "openData": true
+  },
+  {
+    "id": "ht-barbershop-my-tho",
+    "name": "HT BarberShop",
+    "area": "my-tho",
+    "address": "138 Lê Văn Phẩm, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0345 528 354",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/289004314288031"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.358615,
+    "lng": 106.347237,
+    "facebook": "https://www.facebook.com/289004314288031",
+    "openData": true
+  },
+  {
+    "id": "dd-hub-lifestyle-queen-spa-house-premium-my-tho",
+    "name": "DD Hub Lifestyle - Queen Spa House Premium",
+    "area": "my-tho",
+    "address": "46/1 Lê Văn Phẩm, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0273 651 0000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/948016295222541"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.360017,
+    "lng": 106.350159,
+    "facebook": "https://www.facebook.com/948016295222541",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tay-bui-my-tho",
+    "name": "Hair Salon TÂY BÙI",
+    "area": "my-tho",
+    "address": "55 Thủ Khoa Huân, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0961 317 672",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1629862257134592"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.355955,
+    "lng": 106.367332,
+    "facebook": "https://www.facebook.com/1629862257134592",
+    "openData": true
+  },
+  {
+    "id": "duyen-spa-my-tho-my-tho",
+    "name": "Duyên spa Mỹ Tho",
+    "area": "my-tho",
+    "address": "105/2 Nguyễn An Ninh, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://evaviet.vn/duyen-spa-my-tho-de-che-lan-da-danh-cho-phai-dep/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0945 874 747",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/435949549931111"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.353952,
+    "lng": 106.372612,
+    "facebook": "https://www.facebook.com/435949549931111",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tuong-phat-my-tho",
+    "name": "Hair Salon Tường Phát",
+    "area": "my-tho",
+    "address": "103/7/2 Đường Đoàn thị Nghiệp f5(kp9 cũ) Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0797 141 912",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/701830033323841"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.358005,
+    "lng": 106.357407,
+    "facebook": "https://www.facebook.com/701830033323841",
+    "openData": true
+  },
+  {
+    "id": "thanh-thuy-spa-my-tho-my-tho",
+    "name": "Thanh Thuỳ Spa Mỹ Tho",
+    "area": "my-tho",
+    "address": "31a Lê Văn Phẩm, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0974 598 032",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103192465879871"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.359674,
+    "lng": 106.350647,
+    "facebook": "https://www.facebook.com/103192465879871",
+    "openData": true
+  },
+  {
+    "id": "color-nail-my-tho",
+    "name": "Color Nail",
+    "area": "my-tho",
+    "address": "118/7a Lý Thường Kiệt, Mỹ Tho",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0777 834 339",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/587911138370298"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.359623,
+    "lng": 106.354088,
+    "facebook": "https://www.facebook.com/587911138370298",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-bi-nguyen-my-tho",
+    "name": "Hair Salon Bi Nguyễn",
+    "area": "my-tho",
+    "address": "43 Đường Lê Văn Phẩm, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0906 504 154",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/541846576173597"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.358374,
+    "lng": 106.348618,
+    "facebook": "https://www.facebook.com/541846576173597",
+    "openData": true
+  },
+  {
+    "id": "salon-cuong-my-tho",
+    "name": "SaLon Cường",
+    "area": "my-tho",
+    "address": "118 Đoàn Giỏi, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0357 777 101",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1823768584503874"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.351666,
+    "lng": 106.332008,
+    "facebook": "https://www.facebook.com/1823768584503874",
+    "openData": true
+  },
+  {
+    "id": "shynh-beauty-spa-my-tho-my-tho",
+    "name": "Shynh Beauty Spa Mỹ Tho",
+    "area": "my-tho",
+    "address": "309 Nguyễn Thị Thập, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 946 363",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102858288270726"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.359364,
+    "lng": 106.340652,
+    "facebook": "https://www.facebook.com/102858288270726",
+    "openData": true
+  },
+  {
+    "id": "salon-thu-phuong-my-tho",
+    "name": "Salon Thu Phương",
+    "area": "my-tho",
+    "address": "47 Đường Lý Thường Kiệt, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0855 550 811",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/656905974172671"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.35438,
+    "lng": 106.361099,
+    "facebook": "https://www.facebook.com/656905974172671",
+    "openData": true
+  },
+  {
+    "id": "trieu-nguyen-barbershop-my-tho",
+    "name": "Trieu Nguyen Barbershop",
+    "area": "my-tho",
+    "address": "QL57B ẤP QUỚI, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0379 835 802",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103120435767021"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.308204,
+    "lng": 106.37133,
+    "facebook": "https://www.facebook.com/103120435767021",
+    "openData": true
+  },
+  {
+    "id": "nana-spa-my-tho",
+    "name": "NANA spa",
+    "area": "my-tho",
+    "address": "48 Nam Kỳ Khởi Nghĩa, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 960 227",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/150328298933077"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.353572,
+    "lng": 106.361404,
+    "facebook": "https://www.facebook.com/150328298933077",
+    "openData": true
+  },
+  {
+    "id": "eva-spa-ben-tre-my-tho",
+    "name": "Eva Spa BẾN Tre",
+    "area": "my-tho",
+    "address": "69 Đại Lộ Đồng Khởi, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0906 312 806",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103421447733171"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.306227,
+    "lng": 106.338448,
+    "facebook": "https://www.facebook.com/103421447733171",
+    "openData": true
+  },
+  {
+    "id": "tho-spa-my-tho",
+    "name": "Thỏ spa",
+    "area": "my-tho",
+    "address": "149C Lê Lợi, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 911 363",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/598509070328363"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.361651,
+    "lng": 106.366966,
+    "facebook": "https://www.facebook.com/598509070328363",
+    "openData": true
+  },
+  {
+    "id": "nhi-nail-my-tho",
+    "name": "Nhi Nail",
+    "area": "my-tho",
+    "address": "560 Nguyễn Tri Phương, Mỹ Tho",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0812 009 042",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109906728316846"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.363911,
+    "lng": 106.362625,
+    "facebook": "https://www.facebook.com/109906728316846",
+    "openData": true
+  },
+  {
+    "id": "my-linh-spa-my-tho",
+    "name": "Mỹ Linh Spa",
+    "area": "my-tho",
+    "address": "224/1 Lý Thường Kiệt, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 093 160",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/626380481321490"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.363227,
+    "lng": 106.351425,
+    "facebook": "https://www.facebook.com/626380481321490",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-nam-nine-my-tho",
+    "name": "Tiệm tóc nam NINE",
+    "area": "my-tho",
+    "address": "354 Đ. Ngô Gia Tự, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0969 069 063",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108741402199902"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.344242,
+    "lng": 106.321335,
+    "facebook": "https://www.facebook.com/108741402199902",
+    "openData": true
+  },
+  {
+    "id": "song-tien-spa-my-tho",
+    "name": "Song Tien Spa",
+    "area": "my-tho",
+    "address": "Song Tien Hotel, 101 Trưng Trắc, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0969 642 342",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112657300611966"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.355377,
+    "lng": 106.367828,
+    "facebook": "https://www.facebook.com/112657300611966",
+    "openData": true
+  },
+  {
+    "id": "massage-to-chau-my-tho-my-tho",
+    "name": "Massage Tô châu Mỹ Tho",
+    "area": "my-tho",
+    "address": "265 đường Nguyễn Thị Thập, Mỹ Tho",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.massagetochau.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 656 565",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101974342013969"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.361654,
+    "lng": 106.340607,
+    "facebook": "https://www.facebook.com/101974342013969",
+    "openData": true
+  },
+  {
+    "id": "beauty-salon-yen-ly-my-tho",
+    "name": "Beauty Salon Yến Ly",
+    "area": "my-tho",
+    "address": "3 Đinh Bộ Lĩnh, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 046 171",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2195655423981369"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.353203,
+    "lng": 106.376915,
+    "facebook": "https://www.facebook.com/2195655423981369",
+    "openData": true
+  },
+  {
+    "id": "spa-uy-vu-my-tho",
+    "name": "Spa Uy Vũ",
+    "area": "my-tho",
+    "address": "308/9/19 Hẻm 308/9 Trần Hưng Đạo, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0929 092 239",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1178538732166350"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.358343,
+    "lng": 106.358109,
+    "facebook": "https://www.facebook.com/1178538732166350",
+    "openData": true
+  },
+  {
+    "id": "salon-tuan-my-tho",
+    "name": "Salon Tuấn",
+    "area": "my-tho",
+    "address": "Tổ 4 ấp Thới Thạnh, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 515 000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/478468062537374"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.340809,
+    "lng": 106.356911,
+    "facebook": "https://www.facebook.com/478468062537374",
+    "openData": true
+  },
+  {
+    "id": "spa-tu-21-tru-van-tho-p-5-my-tho",
+    "name": "SPA TÚ 21 Tru Van Tho,P.5",
+    "area": "my-tho",
+    "address": "21 Đường Trừ Văn Thố, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 048 009",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/736722119733514"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.366718,
+    "lng": 106.353485,
+    "facebook": "https://www.facebook.com/736722119733514",
+    "openData": true
+  },
+  {
+    "id": "nail-phuong-thuy-my-tho",
+    "name": "Nail phương thùy",
+    "area": "my-tho",
+    "address": "193 Nguyễn Trung Trực, Mỹ Tho",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0826 664 337",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108980143818911"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.370734,
+    "lng": 106.369774,
+    "facebook": "https://www.facebook.com/108980143818911",
+    "openData": true
+  },
+  {
+    "id": "hoa-barber-my-tho",
+    "name": "Hoà Barber",
+    "area": "my-tho",
+    "address": "378 QL50, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0372 660 687",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/120993030988543"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.357293,
+    "lng": 106.385994,
+    "facebook": "https://www.facebook.com/120993030988543",
+    "openData": true
+  },
+  {
+    "id": "salon-anna-s-nails-my-tho",
+    "name": "Salon Anna's Nails",
+    "area": "my-tho",
+    "address": "273 Lý Thường Kiệt, Mỹ Tho",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0868 056 170",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106617998828257"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.366243,
+    "lng": 106.352066,
+    "facebook": "https://www.facebook.com/106617998828257",
+    "openData": true
+  },
+  {
+    "id": "salon-hair-tran-truc-my-tho",
+    "name": "Salon Hair TRẦN TRÚC",
+    "area": "my-tho",
+    "address": "Ấp 1 xã Quới sơn châu thành bến tre, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0398 423 879",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111018205053475"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.33017,
+    "lng": 106.366249,
+    "facebook": "https://www.facebook.com/111018205053475",
+    "openData": true
+  },
+  {
+    "id": "kay-spa-my-tho-my-tho",
+    "name": "Kay Spa Mỹ Tho",
+    "area": "my-tho",
+    "address": "59 Đường Lê Văn Phẩm, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 182 978",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1537533276366284"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.361138,
+    "lng": 106.351997,
+    "facebook": "https://www.facebook.com/1537533276366284",
+    "openData": true
+  },
+  {
+    "id": "luan-barber-shop-my-tho-my-tho",
+    "name": "Luân Barber Shop - Mỹ Tho",
+    "area": "my-tho",
+    "address": "426 Đường Trần Hưng Đạo, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 713 004",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1556410857946047"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.361822,
+    "lng": 106.357887,
+    "facebook": "https://www.facebook.com/1556410857946047",
+    "openData": true
+  },
+  {
+    "id": "moc-beauty-spa-khong-chi-nhanh-my-tho",
+    "name": "Mộc Beauty & Spa ( không chi nhánh)",
+    "area": "my-tho",
+    "address": "21/15 Nguyễn An Ninh, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0834 108 019",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/459653314131807"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.356432,
+    "lng": 106.374313,
+    "facebook": "https://www.facebook.com/459653314131807",
+    "openData": true
+  },
+  {
+    "id": "spa-ngoc-thanh-my-tho-tien-giang-my-tho",
+    "name": "SPA Ngọc Thanh - Mỹ Tho Tiền Giang",
+    "area": "my-tho",
+    "address": "452 Đường Ấp Bắc, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0986 521 078",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100513739121800"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.36747,
+    "lng": 106.354248,
+    "facebook": "https://www.facebook.com/100513739121800",
+    "openData": true
+  },
+  {
+    "id": "tra-linh-hair-salon-my-tho",
+    "name": "Trà Linh Hair Salon",
+    "area": "my-tho",
+    "address": "204 Đường Lê Văn Nghề, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0367 736 749",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/117921307960295"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.36832,
+    "lng": 106.362968,
+    "facebook": "https://www.facebook.com/117921307960295",
+    "openData": true
+  },
+  {
+    "id": "salon-hunghair-my-tho",
+    "name": "Salon HungHair",
+    "area": "my-tho",
+    "address": "58 Nam Kỳ Khởi Nghĩa, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 604 640",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/296017837503923"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.353751,
+    "lng": 106.361404,
+    "facebook": "https://www.facebook.com/296017837503923",
+    "openData": true
+  },
+  {
+    "id": "spa-beauty-de-siam-tien-giang-my-tho",
+    "name": "Spa Beauty de Siam Tiền Giang",
+    "area": "my-tho",
+    "address": "Căn hộ HG, 8 Đ. Hùng Vương, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 288 599",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1113125658791697"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.356687,
+    "lng": 106.363548,
+    "facebook": "https://www.facebook.com/1113125658791697",
+    "openData": true
+  },
+  {
+    "id": "bui-barbershop-my-tho",
+    "name": "BỤI Barbershop",
+    "area": "my-tho",
+    "address": "723 Đinh Bộ Lĩnh, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0792 200 042",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102383577902342"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.351439,
+    "lng": 106.389969,
+    "facebook": "https://www.facebook.com/102383577902342",
+    "openData": true
+  },
+  {
+    "id": "lam-beauty-spa-my-tho",
+    "name": "Lam Beauty & Spa",
+    "area": "my-tho",
+    "address": "88 Đường Lê Văn Phẩm, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0937 251 515",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101614611703573"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.358668,
+    "lng": 106.348846,
+    "facebook": "https://www.facebook.com/101614611703573",
+    "openData": true
+  },
+  {
+    "id": "tiem-nail-hani-my-tho",
+    "name": "Tiệm Nail Hani",
+    "area": "my-tho",
+    "address": "198/1 Đường Đống Đa, Mỹ Tho",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0356 983 673",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105193051039451"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.363168,
+    "lng": 106.358124,
+    "facebook": "https://www.facebook.com/105193051039451",
+    "openData": true
+  },
+  {
+    "id": "hoang-hair-salon-my-tho",
+    "name": "Hoang Hair Salon",
+    "area": "my-tho",
+    "address": "24/6 Đường Lê Thị Hồng Gấm, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0903 670 765",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/734654260220307"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.356085,
+    "lng": 106.358299,
+    "facebook": "https://www.facebook.com/734654260220307",
+    "openData": true
+  },
+  {
+    "id": "haki-hair-salon-188-ap-bac-my-tho-my-tho",
+    "name": "HaKi Hair Salon - 188 Ấp Bắc - Mỹ Tho",
+    "area": "my-tho",
+    "address": "188 Đường Ấp Bắc, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 607 709",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103123692717590"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.363925,
+    "lng": 106.358696,
+    "facebook": "https://www.facebook.com/103123692717590",
+    "openData": true
+  },
+  {
+    "id": "home-hair-salon-my-tho",
+    "name": "Home Hair Salon",
+    "area": "my-tho",
+    "address": "5 Đường Lê Văn Phẩm, Mỹ Tho",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 862 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108953360613734"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.360982,
+    "lng": 106.352066,
+    "facebook": "https://www.facebook.com/108953360613734",
+    "openData": true
+  },
+  {
+    "id": "cham-soc-da-kim-hue-my-tho",
+    "name": "Chăm sóc da Kim Huê",
+    "area": "my-tho",
+    "address": "58 Lê Văn Phẩm, P.5, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 100 042",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/343020229388771"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.359421,
+    "lng": 106.350243,
+    "facebook": "https://www.facebook.com/343020229388771",
+    "openData": true
+  },
+  {
+    "id": "phu-lieu-nails-anna-s-my-tho-my-tho",
+    "name": "Phụ liệu Nails Anna's Mỹ Tho",
+    "area": "my-tho",
+    "address": "53 Đường Trần Quốc Toản, Mỹ Tho",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0344 895 450",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/457359370792155"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.353299,
+    "lng": 106.362984,
+    "facebook": "https://www.facebook.com/457359370792155",
+    "openData": true
+  },
+  {
+    "id": "dat-barber-my-tho",
+    "name": "Đạt Barber",
+    "area": "my-tho",
+    "address": "970 Nguyễn Trung Trực, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0968 252 634",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103205922861442"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.376635,
+    "lng": 106.369263,
+    "facebook": "https://www.facebook.com/103205922861442",
+    "openData": true
+  },
+  {
+    "id": "noi-mi-my-tho-huynhtrang-lash-my-tho",
+    "name": "Nối Mi Mỹ Tho - Huynhtrang.lash",
+    "area": "my-tho",
+    "address": "159/4A Đống Đa , Phường 4 , TP Mỹ Tho",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0362 777 517",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111271655222994"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.360057,
+    "lng": 106.358711,
+    "facebook": "https://www.facebook.com/111271655222994",
+    "openData": true
+  },
+  {
+    "id": "luc-yen-spa-duong-sinh-my-tho",
+    "name": "Lục Yên - Spa Dưỡng Sinh",
+    "area": "my-tho",
+    "address": "9e Đường Nam Kỳ Khởi Nghĩa, Mỹ Tho",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0799 188 520",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/352507055790016"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.358169,
+    "lng": 106.361809,
+    "facebook": "https://www.facebook.com/352507055790016",
+    "openData": true
+  },
+  {
+    "id": "kim-spa-my-tho",
+    "name": "Kim spa",
+    "area": "my-tho",
+    "address": "440/7 Ngãi Thuận, Thân Cửu Nghĩa, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 961 671",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105474097635511"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.417813,
+    "lng": 106.350571,
+    "facebook": "https://www.facebook.com/105474097635511",
+    "openData": true
+  },
+  {
+    "id": "chill-barbershop-my-tho",
+    "name": "Chill barbershop",
+    "area": "my-tho",
+    "address": "28 Trần Hưng Đạo, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0916 785 459",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112691620923910"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.355876,
+    "lng": 106.356911,
+    "facebook": "https://www.facebook.com/112691620923910",
+    "openData": true
+  },
+  {
+    "id": "anh-elite-spa-dich-vu-cham-soc-da-my-tho",
+    "name": "Anh Elite Spa ( dịch vụ chăm sóc da)",
+    "area": "my-tho",
+    "address": "28 Nguyễn Công Bình, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 283 709",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/353482281188148"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.358635,
+    "lng": 106.337624,
+    "facebook": "https://www.facebook.com/353482281188148",
+    "openData": true
+  },
+  {
+    "id": "hoai-nhan-nail-my-tho",
+    "name": "Hoài Nhân Nail",
+    "area": "my-tho",
+    "address": "4/1 lý thường kiệt f6, Mỹ Tho, Việt Nam",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0345 902 189",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105428331265224"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.360088,
+    "lng": 106.359108,
+    "facebook": "https://www.facebook.com/105428331265224",
+    "openData": true
+  },
+  {
+    "id": "nails-thanh-thuy-hang-my-tho",
+    "name": "Nails Thanh Thúy Hằng",
+    "area": "my-tho",
+    "address": "178B Đường Đống Đa, Mỹ Tho",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0835 537 879",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/834306026660789"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.359703,
+    "lng": 106.359161,
+    "facebook": "https://www.facebook.com/834306026660789",
+    "openData": true
+  },
+  {
+    "id": "phuong-anh-beauty-lashes-my-tho",
+    "name": "Phương Anh Beauty Lashes",
+    "area": "my-tho",
+    "address": "36 Lê Đại Hành, Mỹ Tho",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978 981 911",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/487719198416464"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.35795,
+    "lng": 106.365623,
+    "facebook": "https://www.facebook.com/487719198416464",
+    "openData": true
+  },
+  {
+    "id": "huy-hoang-spa-dang-cap-phai-dep-tan-ly-tay-my-tho",
+    "name": "Huy Hoàng Spa - Đẳng Cấp Phái Đẹp Tân Lý Tây",
+    "area": "my-tho",
+    "address": "118 Đường Trần Hưng Đạo, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 083 039",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1654118341336601"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.354291,
+    "lng": 106.356819,
+    "facebook": "https://www.facebook.com/1654118341336601",
+    "openData": true
+  },
+  {
+    "id": "iris-spa-my-tho",
+    "name": "Iris Spa",
+    "area": "my-tho",
+    "address": "5A8 Học Lạc, Mỹ Tho",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0396 627 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1747553481952383"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.356663,
+    "lng": 106.374855,
+    "facebook": "https://www.facebook.com/1747553481952383",
+    "openData": true
+  },
+  {
+    "id": "quoc-tai-barbershop-my-tho",
+    "name": "QUỐC TÀI Barbershop",
+    "area": "my-tho",
+    "address": "80 Đường Đống Đa, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 209 263",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100291159280601"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.35771,
+    "lng": 106.358978,
+    "facebook": "https://www.facebook.com/100291159280601",
+    "openData": true
+  },
+  {
+    "id": "yumi-nail-my-tho",
+    "name": "Yumi Nail",
+    "area": "my-tho",
+    "address": "1054A Trần Hưng Đạo, Mỹ Tho",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0766 396 663",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1583311775296182"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.362741,
+    "lng": 106.357704,
+    "facebook": "https://www.facebook.com/1583311775296182",
+    "openData": true
+  },
+  {
+    "id": "de-mars-nail-my-tho",
+    "name": "De'mars Nail",
+    "area": "my-tho",
+    "address": "29a Ngô Quyền, Mỹ Tho",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0829 275 212",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100716374735080"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.360079,
+    "lng": 106.366104,
+    "facebook": "https://www.facebook.com/100716374735080",
+    "openData": true
+  },
+  {
+    "id": "nails-huynh-nhu-my-tho",
+    "name": "Nails Huỳnh Như",
+    "area": "my-tho",
+    "address": "710 Ấp Bình Phonh Xã Tân Mỹ Chánh, Mỹ Tho",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0769 326 573",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/365348294177992"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.358796,
+    "lng": 106.394089,
+    "facebook": "https://www.facebook.com/365348294177992",
+    "openData": true
+  },
+  {
+    "id": "bich-barbershop-my-tho",
+    "name": "Bich Barbershop",
+    "area": "my-tho",
+    "address": "Cóng số 8 Đường Đào Bạch Yến Ấp điền lợi xã Long Bình Điền Chợ gạo TG, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0974 759 064",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/982488191624350"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.383018,
+    "lng": 106.359505,
+    "facebook": "https://www.facebook.com/982488191624350",
+    "openData": true
+  },
+  {
+    "id": "barbershop-ap-my-tho",
+    "name": "Barbershop AP",
+    "area": "my-tho",
+    "address": "Trần Nguyên Hãn/36/2 Cầu Gò Cát, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0336 488 226",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/290161450841540"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.367947,
+    "lng": 106.387344,
+    "facebook": "https://www.facebook.com/290161450841540",
+    "openData": true
+  },
+  {
+    "id": "anh-nguyen-barber-shop-my-tho",
+    "name": "Anh Nguyen Barber Shop",
+    "area": "my-tho",
+    "address": "96a Trần Nguyên Hãn, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 484 669",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112514925230616"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.360002,
+    "lng": 106.379028,
+    "facebook": "https://www.facebook.com/112514925230616",
+    "openData": true
+  },
+  {
+    "id": "tal-barber-my-tho",
+    "name": "TAL Barber",
+    "area": "my-tho",
+    "address": "Kiot 59 kcn trung an,phường trung an,đồng tháp(mỹ tho tiền giang)",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 497 785",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/754230154444532"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.363333,
+    "lng": 106.326309,
+    "facebook": "https://www.facebook.com/754230154444532",
+    "openData": true
+  },
+  {
+    "id": "luan-barber-shop-my-tho",
+    "name": "Luân Barber Shop",
+    "area": "my-tho",
+    "address": "160 Ấp Bắc, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 514 564",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112564748466945"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.379468,
+    "lng": 106.342102,
+    "facebook": "https://www.facebook.com/112564748466945",
+    "openData": true
+  },
+  {
+    "id": "tram-ho-makeup-nail-mi-my-tho-my-tho",
+    "name": "Trâm Hồ makeup nail mi MỸ THO",
+    "area": "my-tho",
+    "address": "SR Mỹ Tho-Tiền Giang, 1A Hùng Vương",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0336 842 409",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/508605872329638"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.357308,
+    "lng": 106.363617,
+    "facebook": "https://www.facebook.com/508605872329638",
+    "openData": true
+  },
+  {
+    "id": "masage-foot-sai-gon-my-tho",
+    "name": "Masage foot sài gòn",
+    "area": "my-tho",
+    "address": "62a Lê Văn Phẩm, Mỹ Tho",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0963 474 585",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/700700763472088"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.359538,
+    "lng": 106.350197,
+    "facebook": "https://www.facebook.com/700700763472088",
+    "openData": true
+  },
+  {
+    "id": "ha-cu-chuoi-nail-my-tho",
+    "name": "Hà Củ Chuối Nail",
+    "area": "my-tho",
+    "address": "41 Lý Thường Kiệt, Mỹ Tho",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 753 060",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/505905176591782"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.360291,
+    "lng": 106.353355,
+    "facebook": "https://www.facebook.com/505905176591782",
+    "openData": true
+  },
+  {
+    "id": "esmee-nail-space-tiem-nail-tren-lau-my-tho",
+    "name": "ESMÉE Nail space - TIỆM NAIL TRÊN LẦU",
+    "area": "my-tho",
+    "address": "23 Lê Thị Hồng Gấm, Mỹ Tho",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0367 985 375",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/964814543908049"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.352854,
+    "lng": 106.360748,
+    "facebook": "https://www.facebook.com/964814543908049",
+    "openData": true
+  },
+  {
+    "id": "duong-sinh-vien-my-tho-my-tho",
+    "name": "Dưỡng Sinh Viện Mỹ Tho",
+    "area": "my-tho",
+    "address": "47/6/2c, Hoàng Việt, Mỹ Tho",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0845 570 139",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101425549242529"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.364137,
+    "lng": 106.355148,
+    "facebook": "https://www.facebook.com/101425549242529",
+    "openData": true
+  },
+  {
+    "id": "nail-tuyet-ha-my-tho",
+    "name": "Nail Tuyet Ha",
+    "area": "my-tho",
+    "address": "47 Nguyễn Thị Thập, Mỹ Tho",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0941 416 949",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102648527828389"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.374537,
+    "lng": 106.342407,
+    "facebook": "https://www.facebook.com/102648527828389",
+    "openData": true
+  },
+  {
+    "id": "khoe-massage-tri-lieu-my-tho-my-tho",
+    "name": "KHOE Massage Trị Lieu My Tho",
+    "area": "my-tho",
+    "address": "81B Phạm Thanh, Mỹ Tho",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0345 111 606",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104746771511554"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.361414,
+    "lng": 106.347366,
+    "facebook": "https://www.facebook.com/104746771511554",
+    "openData": true
+  },
+  {
+    "id": "nt17-barbershop-my-tho",
+    "name": "NT17 BarberShop",
+    "area": "my-tho",
+    "address": "129 Ngô Quyền, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0348 775 959",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/495006303686090"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.359971,
+    "lng": 106.366745,
+    "facebook": "https://www.facebook.com/495006303686090",
+    "openData": true
+  },
+  {
+    "id": "massage-thuong-hai-my-tho-my-tho",
+    "name": "Massage Thượng Hải Mỹ Tho",
+    "area": "my-tho",
+    "address": "168 Ấp Thới Thạnh, Mỹ Tho",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0337 366 768",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/430329006829787"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.335964,
+    "lng": 106.343422,
+    "facebook": "https://www.facebook.com/430329006829787",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-nam-thao-thao-my-tho",
+    "name": "Tiệm Tóc Nam Thảo Thảo",
+    "area": "my-tho",
+    "address": "595 Ấp Bắc, Mỹ Tho",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0788 899 390",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1066678453197463"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.368681,
+    "lng": 106.352921,
+    "facebook": "https://www.facebook.com/1066678453197463",
+    "openData": true
+  },
+  {
+    "id": "meos-nail-art-my-tho",
+    "name": "Meo’S Nail Art",
+    "area": "my-tho",
+    "address": "106 Đường Đoàn Thị Nghiệp, Mỹ Tho",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0857 393 813",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/806812005858078"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.36447,
+    "lng": 106.334557,
+    "facebook": "https://www.facebook.com/806812005858078",
+    "openData": true
+  },
+  {
+    "id": "pych-pych-lashes-my-tho",
+    "name": "Pych Pych Lashes",
+    "area": "my-tho",
+    "address": "62 Đường Hoàng Việt, Mỹ Tho",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 993 706",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/504431556093164"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.364849,
+    "lng": 106.354248,
+    "facebook": "https://www.facebook.com/504431556093164",
+    "openData": true
+  },
+  {
+    "id": "massage-thien-nhan-my-tho-my-tho",
+    "name": "Massage Thiên Nhân Mỹ Tho",
+    "area": "my-tho",
+    "address": "92 Hẻm 91 Đoàn Thị Nghiệp, Mỹ Tho",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 950 406",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104054542747090"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.36477,
+    "lng": 106.348488,
+    "facebook": "https://www.facebook.com/104054542747090",
+    "openData": true
+  },
+  {
+    "id": "kelvin-hair-kitty-nail-my-tho",
+    "name": "Kelvin Hair Kitty Nail",
+    "area": "my-tho",
+    "address": "129 Đường Đống Đa, Mỹ Tho",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 390 459",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1714014195497437"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.358993,
+    "lng": 106.35894,
+    "facebook": "https://www.facebook.com/1714014195497437",
+    "openData": true
+  },
+  {
+    "id": "nails-quyen-pham-my-tho",
+    "name": "Nails Quyên Phạm",
+    "area": "my-tho",
+    "address": "62 Phạm Thanh, Mỹ Tho",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0779 658 866",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109181934934761"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.361924,
+    "lng": 106.34964,
+    "facebook": "https://www.facebook.com/109181934934761",
+    "openData": true
+  },
+  {
+    "id": "hong-dao-nail-goi-dau-hap-dau-ngam-chan-thao-moc-c-my-tho",
+    "name": "HỒNg ĐÀO Nail- GỘI ĐẦU- HẤP DẦU-NgÂM ChÂN ThẢO MỘC ChÀ GÓT",
+    "area": "my-tho",
+    "address": "141 Ấp Bắc, Mỹ Tho",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0969 487 642",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/669972006208573"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.374302,
+    "lng": 106.346764,
+    "facebook": "https://www.facebook.com/669972006208573",
+    "openData": true
+  }
+]

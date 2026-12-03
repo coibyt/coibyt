@@ -64,9 +64,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": false,
-    "lat": 20.852699,
-    "lng": 106.677889,
-    "approx": true
+    "lat": 20.850019,
+    "lng": 106.682976,
+    "facebook": "https://www.facebook.com/823064310893004"
   },
   {
     "id": "moc-nails-studio-le-chan",
@@ -87,9 +87,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": false,
-    "lat": 20.84483,
-    "lng": 106.670307,
-    "approx": true
+    "lat": 20.847513,
+    "lng": 106.671532,
+    "facebook": "https://www.facebook.com/900512339815526"
   },
   {
     "id": "xink-nail-studio-le-chan",
@@ -133,9 +133,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": false,
-    "lat": 20.857947,
-    "lng": 106.688812,
-    "approx": true
+    "lat": 20.860723,
+    "lng": 106.691544,
+    "facebook": "https://www.facebook.com/102671381927880"
   },
   {
     "id": "meebeauty-hai-an",
@@ -239,10 +239,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": false,
-    "lat": 20.864166,
-    "lng": 106.695042,
-    "facebook": "https://www.facebook.com/100005730850057",
-    "approx": true
+    "lat": 20.863657,
+    "lng": 106.696869,
+    "facebook": "https://www.facebook.com/100005730850057"
   },
   {
     "id": "sheraton-spa-hong-bang",
@@ -265,7 +264,8 @@
     "checkedAt": "2026-12-03",
     "embed": false,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "facebook": "https://www.facebook.com/105914162263852"
   },
   {
     "id": "tham-my-moc-linh-hai-an",
@@ -622,10 +622,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": true,
-    "lat": 20.841355,
-    "lng": 106.694023,
-    "facebook": "https://www.facebook.com/30shineofficial",
-    "approx": true
+    "lat": 20.841141,
+    "lng": 106.694031,
+    "facebook": "https://www.facebook.com/30shineofficial"
   },
   {
     "id": "thin-barber-shop-hai-ba-trung-le-chan",
@@ -754,7 +753,7 @@
     "website": "https://www.facebook.com/EyelashThuMinh",
     "bookingUrl": null,
     "bookingPlatform": null,
-    "phone": null,
+    "phone": "0901 665 686",
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
@@ -763,9 +762,8 @@
     "checkedAt": "2026-12-03",
     "embed": false,
     "facebook": "https://www.facebook.com/EyelashThuMinh",
-    "lat": 20.829173,
-    "lng": 106.679858,
-    "approx": true
+    "lat": 20.829435,
+    "lng": 106.679474
   },
   {
     "id": "thu-mi-eyelash-academy-le-chan",
@@ -778,7 +776,7 @@
     "website": "https://www.facebook.com/profile.php?id=100038029405117",
     "bookingUrl": null,
     "bookingPlatform": null,
-    "phone": null,
+    "phone": "0904 090 295",
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
@@ -787,9 +785,8 @@
     "checkedAt": "2026-12-03",
     "embed": false,
     "facebook": "https://www.facebook.com/profile.php?id=100038029405117",
-    "lat": 20.847773,
-    "lng": 106.685565,
-    "approx": true
+    "lat": 20.846897,
+    "lng": 106.685509
   },
   {
     "id": "annspa-goi-dau-massage-duong-sinh-hong-bang",
@@ -826,7 +823,7 @@
     "website": "https://www.facebook.com/profile.php?id=61563365497600",
     "bookingUrl": null,
     "bookingPlatform": null,
-    "phone": null,
+    "phone": "0826 828 262",
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
@@ -835,9 +832,8 @@
     "checkedAt": "2026-12-03",
     "embed": false,
     "facebook": "https://www.facebook.com/profile.php?id=61563365497600",
-    "lat": 20.858224,
-    "lng": 106.688332,
-    "approx": true
+    "lat": 20.855528,
+    "lng": 106.686028
   },
   {
     "id": "van-uy-hair-salon-hai-an",
@@ -850,7 +846,7 @@
     "website": "https://www.facebook.com/vanuyhairsalonhaiphong",
     "bookingUrl": null,
     "bookingPlatform": null,
-    "phone": null,
+    "phone": "0798 431 111",
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
@@ -859,9 +855,4722 @@
     "checkedAt": "2026-12-03",
     "embed": false,
     "facebook": "https://www.facebook.com/vanuyhairsalonhaiphong",
-    "lat": 20.853791,
-    "lng": 106.713422,
-    "approx": true,
+    "lat": 20.85154,
+    "lng": 106.715378,
     "facebookCompact": true
+  },
+  {
+    "id": "lam-barber-hai-phong",
+    "name": "Lâm Barber",
+    "area": "hai-an",
+    "address": "522 Ngô Gia Tự, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0357 622 333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101045798171404"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.828915,
+    "lng": 106.712593,
+    "facebook": "https://www.facebook.com/101045798171404",
+    "openData": true
+  },
+  {
+    "id": "beauty-salon-thanh-luan-hai-phong",
+    "name": "Beauty Salon Thành Luân",
+    "area": "hai-an",
+    "address": "312 P. Bùi Thị Từ Nhiên, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0986 306 564",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/829840800364585"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.85248,
+    "lng": 106.71524,
+    "facebook": "https://www.facebook.com/829840800364585",
+    "openData": true
+  },
+  {
+    "id": "noi-toc-toc-noi-hai-phong",
+    "name": "Nối Tóc Tóc Nối",
+    "area": "hai-an",
+    "address": "17 Kiều Hạ, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0916 986 879",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1193178554174591"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.846123,
+    "lng": 106.723442,
+    "facebook": "https://www.facebook.com/1193178554174591",
+    "openData": true
+  },
+  {
+    "id": "toan-barber-hai-phong",
+    "name": "Toản Barber",
+    "area": "hai-an",
+    "address": "156c Đ. Lũng Đông, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 921 993",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/446655329212719"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.834511,
+    "lng": 106.728065,
+    "facebook": "https://www.facebook.com/446655329212719",
+    "openData": true
+  },
+  {
+    "id": "simple-barber-hai-phong",
+    "name": "Simple Barber",
+    "area": "hai-an",
+    "address": "445 Ngô Gia Tự, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0389 050 496",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/395885241032800"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.828959,
+    "lng": 106.70961,
+    "facebook": "https://www.facebook.com/395885241032800",
+    "openData": true
+  },
+  {
+    "id": "tien-barber-hai-phong",
+    "name": "Tiến Barber",
+    "area": "hai-an",
+    "address": "86 Đường Lý Hồng Nhật, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0702 228 679",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2166725100228579"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.826195,
+    "lng": 106.709686,
+    "facebook": "https://www.facebook.com/2166725100228579",
+    "openData": true
+  },
+  {
+    "id": "cong-hair-salon-hai-phong",
+    "name": "CONG Hair Salon",
+    "area": "hai-an",
+    "address": "40 Trung Lực, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0848 332 222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/355781168267319"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.837719,
+    "lng": 106.709671,
+    "facebook": "https://www.facebook.com/355781168267319",
+    "openData": true
+  },
+  {
+    "id": "trung-huyen-hair-salon-26-an-khe-hai-phong",
+    "name": "Trung Huyền Hair Salon - 26 An Khê",
+    "area": "hai-an",
+    "address": "26 Phố Hào Khê, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0823 960 768",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/430775331088218"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.828529,
+    "lng": 106.70591,
+    "facebook": "https://www.facebook.com/430775331088218",
+    "openData": true
+  },
+  {
+    "id": "thang-thao-hair-salon-hai-phong",
+    "name": "Thắng Thảo Hair Salon",
+    "area": "hai-an",
+    "address": "536 Ngô Gia Tự, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 288 698",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1454125321519301"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.828905,
+    "lng": 106.713089,
+    "facebook": "https://www.facebook.com/1454125321519301",
+    "openData": true
+  },
+  {
+    "id": "trang-pham-nails-salon-hai-phong",
+    "name": "Trang Phạm Nails salon",
+    "area": "hai-an",
+    "address": "22b Da833 đường 30m văn cao, 2 Thư Trung, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0839 771 991",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/455144804886824"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.835312,
+    "lng": 106.70665,
+    "facebook": "https://www.facebook.com/455144804886824",
+    "openData": true
+  },
+  {
+    "id": "truong-bui-hair-salon-hai-phong",
+    "name": "Trường Bùi Hair salon",
+    "area": "hai-an",
+    "address": "108 Phố Ngô Gia Tự, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0989 413 419",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1787787584797691"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.830147,
+    "lng": 106.702469,
+    "facebook": "https://www.facebook.com/1787787584797691",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-seoul-seoul-hair-salon-hai-phong",
+    "name": "Salon Tóc Seoul-Seoul Hair Salon",
+    "area": "hai-an",
+    "address": "269 Ngô Gia Tự, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0913 064 615",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1818486018440706"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.829626,
+    "lng": 106.705544,
+    "facebook": "https://www.facebook.com/1818486018440706",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-minh-truong-hai-phong",
+    "name": "Hair Salon Minh Trường",
+    "area": "hai-an",
+    "address": "19A Phủ Thượng Đoạn, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0961 877 858",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100546168994729"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.860245,
+    "lng": 106.715088,
+    "facebook": "https://www.facebook.com/100546168994729",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-tam-tien-hai-phong",
+    "name": "Salon Tóc Tâm Tiến",
+    "area": "hai-an",
+    "address": "718 Ngô Gia Tự, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0366 796 789",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1631272037158251"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.829536,
+    "lng": 106.718803,
+    "facebook": "https://www.facebook.com/1631272037158251",
+    "openData": true
+  },
+  {
+    "id": "nails-hai-phong",
+    "name": "nails",
+    "area": "hai-an",
+    "address": "56 Trần Văn Lan, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0921 109 087",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101557124602953"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.828232,
+    "lng": 106.709,
+    "facebook": "https://www.facebook.com/101557124602953",
+    "openData": true
+  },
+  {
+    "id": "chung-hang-hair-designer-hai-phong",
+    "name": "Chung Hằng Hair Designer",
+    "area": "hai-an",
+    "address": "116 Trần Văn Lan, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 334 913",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/745618242224195"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.826981,
+    "lng": 106.707275,
+    "facebook": "https://www.facebook.com/745618242224195",
+    "openData": true
+  },
+  {
+    "id": "dat-nguyen-hair-salon-hai-phong",
+    "name": "Đạt Nguyễn Hair Salon",
+    "area": "hai-an",
+    "address": "754 Ngô Gia Tự, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0355 622 755",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104010258944845"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.82958,
+    "lng": 106.719963,
+    "facebook": "https://www.facebook.com/104010258944845",
+    "openData": true
+  },
+  {
+    "id": "he-thong-toc-nam-so-1-hai-phong-lam-barber-hai-phong",
+    "name": "Hệ thống tóc Nam số 1 Hải Phòng - LÂM BARBER",
+    "area": "hai-an",
+    "address": "264 P. Phủ Thượng Đoạn, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0357 988 566",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110959072058178"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.854183,
+    "lng": 106.716637,
+    "facebook": "https://www.facebook.com/110959072058178",
+    "openData": true
+  },
+  {
+    "id": "dang-hieu-hair-salon-hai-phong",
+    "name": "Đặng Hiếu hair salon",
+    "area": "hai-an",
+    "address": "351 Ngô Gia Tự, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 479 869",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111769996969604"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.829102,
+    "lng": 106.70694,
+    "facebook": "https://www.facebook.com/111769996969604",
+    "openData": true
+  },
+  {
+    "id": "hoang-anh-spa-hai-phong",
+    "name": "Hoang Anh Spa",
+    "area": "hai-an",
+    "address": "54 Trung Hành, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 863 986",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109679271369831"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.834703,
+    "lng": 106.713524,
+    "facebook": "https://www.facebook.com/109679271369831",
+    "openData": true
+  },
+  {
+    "id": "massage-the-wind-hai-phong",
+    "name": "Massage The Wind",
+    "area": "hai-an",
+    "address": "117 P. Văn Cao, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0868 530 386",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101873495688167"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.837864,
+    "lng": 106.700592,
+    "facebook": "https://www.facebook.com/101873495688167",
+    "openData": true
+  },
+  {
+    "id": "ae-barber-shop-626-ngo-gia-tu-hai-phong",
+    "name": "AE Barber Shop - 626 Ngô Gia Tự",
+    "area": "hai-an",
+    "address": "626 Phố Ngô Gia Tự, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0342 639 297",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111386511316714"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.829321,
+    "lng": 106.716064,
+    "facebook": "https://www.facebook.com/111386511316714",
+    "openData": true
+  },
+  {
+    "id": "toc-nam-dep-to-tai-nang-hai-phong",
+    "name": "Tóc Nam Đẹp Tô Tài Năng",
+    "area": "hai-an",
+    "address": "115 Ngô Gia Tự, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0961 828 179",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104434789256896"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.829971,
+    "lng": 106.701424,
+    "facebook": "https://www.facebook.com/104434789256896",
+    "openData": true
+  },
+  {
+    "id": "minh-khang-barber-shop-hai-phong",
+    "name": "Minh Khang Barber Shop",
+    "area": "hai-an",
+    "address": "319 P. Cát Bi, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0362 286 939",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102029179229572"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.8265,
+    "lng": 106.706894,
+    "facebook": "https://www.facebook.com/102029179229572",
+    "openData": true
+  },
+  {
+    "id": "ngoc-hang-spa-hai-phong-hai-phong",
+    "name": "Ngọc Hằng Spa Hải Phòng",
+    "area": "hai-an",
+    "address": "29/415 Hẻm 29 Đường Ngô Gia Tự, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0867 523 996",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/533709347074136"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.828667,
+    "lng": 106.704475,
+    "facebook": "https://www.facebook.com/533709347074136",
+    "openData": true
+  },
+  {
+    "id": "giang-le-nail-mi-hai-phong",
+    "name": "Giang Lệ Nail Mi",
+    "area": "hai-an",
+    "address": "63 Đường Trần Văn Lan, Hải Phòng",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0931 563 376",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111528386912755"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.854494,
+    "lng": 106.688362,
+    "facebook": "https://www.facebook.com/111528386912755",
+    "openData": true
+  },
+  {
+    "id": "huong-sen-massage-hai-phong-hai-phong",
+    "name": "Hương Sen Massage Hải Phòng",
+    "area": "hai-an",
+    "address": "50 Đường Hoàng Thế Thiện, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0974 846 984",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111309103722438"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.848064,
+    "lng": 106.712654,
+    "facebook": "https://www.facebook.com/111309103722438",
+    "openData": true
+  },
+  {
+    "id": "quyen-linh-spa-hai-phong",
+    "name": "Quyên Linh Spa",
+    "area": "hai-an",
+    "address": "27 Hào Khê, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0984 993 223",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102777054905600"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.828623,
+    "lng": 106.706078,
+    "facebook": "https://www.facebook.com/102777054905600",
+    "openData": true
+  },
+  {
+    "id": "spa-bao-an-duong-sinh-doc-quyen-hai-phong",
+    "name": "Spa Bảo An -Dưỡng Sinh Độc Quyền",
+    "area": "hai-an",
+    "address": "322 Đường Lũng Đông, Hải Phòng",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 865 993",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109700158436195"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.838963,
+    "lng": 106.728767,
+    "facebook": "https://www.facebook.com/109700158436195",
+    "openData": true
+  },
+  {
+    "id": "dzung-spa-hai-phong",
+    "name": "Dzung Spa",
+    "area": "hai-an",
+    "address": "P. Tô Vũ/59 P. Văn Cao, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978 889 186",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1155317024478907"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.835154,
+    "lng": 106.704147,
+    "facebook": "https://www.facebook.com/1155317024478907",
+    "openData": true
+  },
+  {
+    "id": "mountain-barber-shop-hai-phong",
+    "name": "Mountain Barber Shop",
+    "area": "hai-an",
+    "address": "21/8 Ngõ 8 Hào Khê, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0793 226 369",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2094280664207077"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.828997,
+    "lng": 106.705307,
+    "facebook": "https://www.facebook.com/2094280664207077",
+    "openData": true
+  },
+  {
+    "id": "spa-thanh-nhan-hai-phong",
+    "name": "Spa Thanh Nhàn",
+    "area": "hai-an",
+    "address": "23/443 Phố Lê Thánh Tông, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 599 935",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102038691938675"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.855089,
+    "lng": 106.716629,
+    "facebook": "https://www.facebook.com/102038691938675",
+    "openData": true
+  },
+  {
+    "id": "hoai-beauty-and-spa-6-15-100-nguyen-binh-khiem-hai-hai-phong",
+    "name": "Hoài Beauty and Spa - 6/15/100 Nguyễn Bỉnh Khiêm-Hải Phòng",
+    "area": "hai-an",
+    "address": "15 Đường Nguyễn Bỉnh Khiêm, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0395 472 196",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108069367828591"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.842649,
+    "lng": 106.700783,
+    "facebook": "https://www.facebook.com/108069367828591",
+    "openData": true
+  },
+  {
+    "id": "ant-body-spa-365-van-cao-hai-phong",
+    "name": "Ant Body Spa - 365 Văn Cao",
+    "area": "hai-an",
+    "address": "29 Phố Đoàn Kết, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0329 265 625",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102280135794691"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.842087,
+    "lng": 106.715446,
+    "facebook": "https://www.facebook.com/102280135794691",
+    "openData": true
+  },
+  {
+    "id": "ann-nguyen-beauty-and-spa-hai-phong",
+    "name": "Ann Nguyen Beauty and Spa",
+    "area": "hai-an",
+    "address": "3 P. Hoàng Thế Thiện, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 226 555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103949575261133"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.848528,
+    "lng": 106.714333,
+    "facebook": "https://www.facebook.com/103949575261133",
+    "openData": true
+  },
+  {
+    "id": "green-spa-hai-phong",
+    "name": "GREEN SPA",
+    "area": "hai-an",
+    "address": "61 Phố Nguyễn Thị Thuận, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0971 430 688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102856062161093"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.827959,
+    "lng": 106.70443,
+    "facebook": "https://www.facebook.com/102856062161093",
+    "openData": true
+  },
+  {
+    "id": "foot-massage-318-van-cao-hai-phong",
+    "name": "Foot Massage 318 Van Cao",
+    "area": "hai-an",
+    "address": "318 P. Văn Cao, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0912 910 775",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1290701850957874"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.832113,
+    "lng": 106.702461,
+    "facebook": "https://www.facebook.com/1290701850957874",
+    "openData": true
+  },
+  {
+    "id": "duong-xoan-nails-hai-phong",
+    "name": "Dương Xoăn Nails",
+    "area": "hai-an",
+    "address": "số 1b/155 - Phương Lưu - Đông Hải1 - Hải An -Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0775 233 298",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110315970690993"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.851887,
+    "lng": 106.714699,
+    "facebook": "https://www.facebook.com/110315970690993",
+    "openData": true
+  },
+  {
+    "id": "vuong-cong-con-spa-hai-phong",
+    "name": "Vượng Cong Cớn Spa",
+    "area": "hai-an",
+    "address": "Ngách 3, Ngô Gia Tự/9 Hào Khê, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 723 322",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108635950912027"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.82848,
+    "lng": 106.707008,
+    "facebook": "https://www.facebook.com/108635950912027",
+    "openData": true
+  },
+  {
+    "id": "enlly-beauty-spa-hai-phong",
+    "name": "Enlly Beauty Spa",
+    "area": "hai-an",
+    "address": "119 Bến Láng, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0763 357 799",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111632000353352"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.837055,
+    "lng": 106.711235,
+    "facebook": "https://www.facebook.com/111632000353352",
+    "openData": true
+  },
+  {
+    "id": "khoi-barber-shop-hai-phong",
+    "name": "Khôi Barber shop",
+    "area": "hai-an",
+    "address": "155 Đường Cát Linh, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0823 398 986",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/166587966527730"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.849737,
+    "lng": 106.69973,
+    "facebook": "https://www.facebook.com/166587966527730",
+    "openData": true
+  },
+  {
+    "id": "dung-barber-shop-hai-phong",
+    "name": "Dũng barber shop",
+    "area": "hai-an",
+    "address": "169 Đường Cát Linh, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 294 222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/243189116213765"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.812531,
+    "lng": 106.741844,
+    "facebook": "https://www.facebook.com/243189116213765",
+    "openData": true
+  },
+  {
+    "id": "mau-don-massage-14-van-cao-hai-phong-hai-phong",
+    "name": "Mẫu Đơn Massage - 14 Văn Cao, Hải Phòng",
+    "area": "hai-an",
+    "address": "294/10 Phố Văn Cao, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0916 851 788",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/465561440534554"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.832537,
+    "lng": 106.701645,
+    "facebook": "https://www.facebook.com/465561440534554",
+    "openData": true
+  },
+  {
+    "id": "spa-nail-miss-nga-hai-phong",
+    "name": "Spa & Nail - Miss Nga",
+    "area": "hai-an",
+    "address": "34 Đường Phương Lưu, Hải Phòng",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0967 904 668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101000754931929"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.985384,
+    "lng": 106.555458,
+    "facebook": "https://www.facebook.com/101000754931929",
+    "openData": true
+  },
+  {
+    "id": "hana-nail-hai-phong-hai-phong",
+    "name": "Hana Nail Hải Phòng",
+    "area": "hai-an",
+    "address": "Ngõ 302 P. Văn Cao, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0378 806 639",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1000355253163900"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.832243,
+    "lng": 106.701424,
+    "facebook": "https://www.facebook.com/1000355253163900",
+    "openData": true
+  },
+  {
+    "id": "quy-barbershop-hai-phong",
+    "name": "Quý Barbershop",
+    "area": "hai-an",
+    "address": "84 Lý Hồng Nhật, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0344 936 348",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/467701466971814"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.826241,
+    "lng": 106.70974,
+    "facebook": "https://www.facebook.com/467701466971814",
+    "openData": true
+  },
+  {
+    "id": "tiem-nail-emna-hai-phong",
+    "name": "Tiệm Nail Emna",
+    "area": "hai-an",
+    "address": "1403 Ngô Gia Tự, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0912 413 005",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/735946516267229"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.822971,
+    "lng": 106.741493,
+    "facebook": "https://www.facebook.com/735946516267229",
+    "openData": true
+  },
+  {
+    "id": "massage-foot-and-body-hai-phong",
+    "name": "Massage Foot and Body",
+    "area": "hai-an",
+    "address": "306 P. Văn Cao, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0375 103 486",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107985492388960"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.832333,
+    "lng": 106.702293,
+    "facebook": "https://www.facebook.com/107985492388960",
+    "openData": true
+  },
+  {
+    "id": "hst-03-duong-sinh-hai-phong",
+    "name": "Hst 03 DƯỠNg Sinh",
+    "area": "hai-an",
+    "address": "110 BÙI THỊ TỪ NHIÊN Đông Hải phường Hải An thành phố Hải Phòng \\n",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0849 386 143",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2255492961384529"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.833887,
+    "lng": 106.701057,
+    "facebook": "https://www.facebook.com/2255492961384529",
+    "openData": true
+  },
+  {
+    "id": "moc-nhien-beauty-spa-duong-sinh-hai-phong",
+    "name": "Moc Nhien Beauty Spa Duong Sinh",
+    "area": "hai-an",
+    "address": "95 P. Lũng Bắc, Hải Phòng",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0983 633 138",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/676630479033631"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.843731,
+    "lng": 106.720116,
+    "facebook": "https://www.facebook.com/676630479033631",
+    "openData": true
+  },
+  {
+    "id": "massage-370-van-cao-hai-phong",
+    "name": "Massage 370 Van Cao",
+    "area": "hai-an",
+    "address": "286 P. Văn Cao, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0383 955 335",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100357142447851"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.832861,
+    "lng": 106.702072,
+    "facebook": "https://www.facebook.com/100357142447851",
+    "openData": true
+  },
+  {
+    "id": "sophie-nails-hai-phong",
+    "name": "Sophie nails",
+    "area": "hai-an",
+    "address": "14b/16 P. Phụng Pháp, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 080 589",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/149191163939662"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.837595,
+    "lng": 106.702339,
+    "facebook": "https://www.facebook.com/149191163939662",
+    "openData": true
+  },
+  {
+    "id": "sau-hair-salon-70-hoang-van-thu-hai-phong-hai-phong",
+    "name": "Sáu Hair Salon - 70 Hoàng Văn Thụ Hải Phòng",
+    "area": "hong-bang",
+    "address": "70 Hoàng Văn Thụ, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966 965 654",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/990776727698643"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.859436,
+    "lng": 106.681297,
+    "facebook": "https://www.facebook.com/990776727698643",
+    "openData": true
+  },
+  {
+    "id": "pham-long-hair-salon-hai-phong",
+    "name": "Pham Long Hair Salon",
+    "area": "hong-bang",
+    "address": "43 P. Phan Bội Châu, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 358 678",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/204192123684984"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.857105,
+    "lng": 106.679909,
+    "facebook": "https://www.facebook.com/204192123684984",
+    "openData": true
+  },
+  {
+    "id": "dieu-hai-spa-hai-phong-hai-phong",
+    "name": "Diệu Hải Spa Hải Phòng",
+    "area": "hong-bang",
+    "address": "47 Đường Hùng Vương, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0912 261 036",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/178891585884774"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.881237,
+    "lng": 106.621307,
+    "facebook": "https://www.facebook.com/178891585884774",
+    "openData": true
+  },
+  {
+    "id": "hung-hair-salon-51-tran-quang-khai-hai-phong-hai-phong",
+    "name": "Hùng Hair salon 51-Trần Quang Khải- Hải Phòng",
+    "area": "hong-bang",
+    "address": "51 Phố Trần Quang Khải, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0969 689 393",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111759574909412"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.86002,
+    "lng": 106.680367,
+    "facebook": "https://www.facebook.com/111759574909412",
+    "openData": true
+  },
+  {
+    "id": "salon-philip-thang-hairdesign-hai-phong",
+    "name": "Salon Philip THẮNG HairDesign",
+    "area": "hong-bang",
+    "address": "2 Phố Lãn Ông, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0902 589 834",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1063795443785643"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.857641,
+    "lng": 106.678413,
+    "facebook": "https://www.facebook.com/1063795443785643",
+    "openData": true
+  },
+  {
+    "id": "salon-tuan-thuy-hai-phong",
+    "name": "Salon Tuấn Thủy",
+    "area": "hong-bang",
+    "address": "6 Phố Hồ Xuân Hương, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 788 886",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/239124416474133"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.862539,
+    "lng": 106.684166,
+    "facebook": "https://www.facebook.com/239124416474133",
+    "openData": true
+  },
+  {
+    "id": "hoai-anh-beauty-spa-hai-phong",
+    "name": "Hoài Anh Beauty Spa",
+    "area": "hong-bang",
+    "address": "77 Phố Đinh Tiên Hoàng, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0987 802 658",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107391050727034"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.859484,
+    "lng": 106.682076,
+    "facebook": "https://www.facebook.com/107391050727034",
+    "openData": true
+  },
+  {
+    "id": "spa-phuong-hue-hai-phong",
+    "name": "Spa Phương Huế",
+    "area": "hong-bang",
+    "address": "116 Đường Hùng Duệ Vương, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 272 698",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105926931349551"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.858173,
+    "lng": 106.666733,
+    "facebook": "https://www.facebook.com/105926931349551",
+    "openData": true
+  },
+  {
+    "id": "tuan-hair-design-hai-phong",
+    "name": "Tuấn Hair Design",
+    "area": "hong-bang",
+    "address": "1P Minh Khai, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0368 140 681",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1873240056299685"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.864113,
+    "lng": 106.685104,
+    "facebook": "https://www.facebook.com/1873240056299685",
+    "openData": true
+  },
+  {
+    "id": "quoc-anh-hair-salon-hai-phong",
+    "name": "Quốc Anh Hair Salon",
+    "area": "hong-bang",
+    "address": "31 Bạch Đằng, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 365 677",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107086092032706"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.861696,
+    "lng": 106.676811,
+    "facebook": "https://www.facebook.com/107086092032706",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-dung-barber-hai-phong",
+    "name": "Salon Tóc Dũng Barber",
+    "area": "hong-bang",
+    "address": "89 Hùng Duệ Vương, Hải Phòng",
+    "services": [
+      "cat-toc-nam",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 757 584",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/823989307701496"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.858961,
+    "lng": 106.666855,
+    "facebook": "https://www.facebook.com/823989307701496",
+    "openData": true
+  },
+  {
+    "id": "hairsalon-truong-phu-hai-phong",
+    "name": "Hairsalon Trường Phú",
+    "area": "hong-bang",
+    "address": "A8, Tầng 1, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 079 868",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1009776442474391"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.890041,
+    "lng": 106.604126,
+    "facebook": "https://www.facebook.com/1009776442474391",
+    "openData": true
+  },
+  {
+    "id": "sam-hair-salon-hai-phong",
+    "name": "SAM Hair Salon",
+    "area": "hong-bang",
+    "address": "101 Nguyễn Trung Thành, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0335 795 779",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/526843697390108"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.87298,
+    "lng": 106.6343,
+    "facebook": "https://www.facebook.com/526843697390108",
+    "openData": true
+  },
+  {
+    "id": "thor-barber-shop-mens-hair-world-hai-phong",
+    "name": "Thor Barber Shop - Men’s Hair World",
+    "area": "hong-bang",
+    "address": "85A Phố Bạch Đằng, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0365 585 588",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/144321069632097"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.861622,
+    "lng": 106.674362,
+    "facebook": "https://www.facebook.com/144321069632097",
+    "openData": true
+  },
+  {
+    "id": "ciavaldini-salon-hai-phong",
+    "name": "Ciavaldini Salon",
+    "area": "hong-bang",
+    "address": "10B Phố Lý Tự Trọng, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0902 005 191",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105126004953387"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.863651,
+    "lng": 106.686218,
+    "facebook": "https://www.facebook.com/105126004953387",
+    "openData": true
+  },
+  {
+    "id": "khangjc-hair-salon-hai-phong",
+    "name": "Khangjc Hair Salon",
+    "area": "hong-bang",
+    "address": "24 Phố Lê Đại Hành, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 422 268",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/487900831403085"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.860258,
+    "lng": 106.683846,
+    "facebook": "https://www.facebook.com/487900831403085",
+    "openData": true
+  },
+  {
+    "id": "34-barbershop-toc-nam-hai-phong-hai-phong",
+    "name": "34 Barbershop - Tóc nam Hải Phòng",
+    "area": "hong-bang",
+    "address": "29 Phố Lê Đại Hành, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0702 260 489",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103365674656696"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.856617,
+    "lng": 106.677177,
+    "facebook": "https://www.facebook.com/103365674656696",
+    "openData": true
+  },
+  {
+    "id": "queen-spa-hai-phong-hong-bang-hai-phong",
+    "name": "Queen Spa Hải Phòng, Hồng Bàng",
+    "area": "hong-bang",
+    "address": "3E P. Lý Tự Trọng, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0333 250 255",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/209545862244535"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.863995,
+    "lng": 106.686539,
+    "facebook": "https://www.facebook.com/209545862244535",
+    "openData": true
+  },
+  {
+    "id": "duy-nguyen-hair-and-spa-hai-phong",
+    "name": "Duy Nguyen Hair and Spa",
+    "area": "hong-bang",
+    "address": "49 Hùng Duệ Vương, Hải Phòng",
+    "services": [
+      "lam-toc",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0964 283 832",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101482294778726"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.86005,
+    "lng": 106.666817,
+    "facebook": "https://www.facebook.com/101482294778726",
+    "openData": true
+  },
+  {
+    "id": "massage-hai-phong-hai-phong",
+    "name": "Massage Hải Phòng",
+    "area": "hong-bang",
+    "address": "10A P. Nguyễn Tri Phương, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0377 034 848",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102362115285853"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.863102,
+    "lng": 106.680542,
+    "facebook": "https://www.facebook.com/102362115285853",
+    "openData": true
+  },
+  {
+    "id": "lim-nail-and-supply-hai-phong",
+    "name": "Lim Nail and Supply",
+    "area": "hong-bang",
+    "address": "219 P. Phan Bội Châu, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0915 033 887",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/392580227880258"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.856096,
+    "lng": 106.673935,
+    "facebook": "https://www.facebook.com/392580227880258",
+    "openData": true
+  },
+  {
+    "id": "wabi-sabi-nails-hai-phong",
+    "name": "Wabi Sabi Nails",
+    "area": "hong-bang",
+    "address": "34/73 Dinh Tien Hoang Street, Hoang Van Thu Ward, Hong Bang District, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0865 475 658",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/290449585106210"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.859434,
+    "lng": 106.682205,
+    "facebook": "https://www.facebook.com/290449585106210",
+    "openData": true
+  },
+  {
+    "id": "thu-hoai-beauty-spa-hai-phong",
+    "name": "Thu Hoài Beauty Spa",
+    "area": "hong-bang",
+    "address": "Vận Tải Việt Nha Trang, 1 Đường Cầu Bính, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0985 902 683",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/839924656377742"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.874014,
+    "lng": 106.563255,
+    "facebook": "https://www.facebook.com/839924656377742",
+    "openData": true
+  },
+  {
+    "id": "hip-barbershop-hai-phong",
+    "name": "Hip Barbershop",
+    "area": "hong-bang",
+    "address": "87 Đường Hùng Vương, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0945 280 210",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101578078317223"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.857546,
+    "lng": 106.664597,
+    "facebook": "https://www.facebook.com/101578078317223",
+    "openData": true
+  },
+  {
+    "id": "rika-nails-hai-phong",
+    "name": "RiKa Nails",
+    "area": "hong-bang",
+    "address": "11 Đường Chương Dương, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0982 929 963",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/351660788532016"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.936125,
+    "lng": 106.335068,
+    "facebook": "https://www.facebook.com/351660788532016",
+    "openData": true
+  },
+  {
+    "id": "dew-barbershop-hai-phong",
+    "name": "Dew BarberShop",
+    "area": "hong-bang",
+    "address": "3 Đường Hùng Duệ Vương, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0795 279 053",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/245485918654987"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.858395,
+    "lng": 106.666855,
+    "facebook": "https://www.facebook.com/245485918654987",
+    "openData": true
+  },
+  {
+    "id": "mai-huong-spa-lam-dep-chuan-y-khoa-hai-phong",
+    "name": "Mai Hương Spa - Làm Đẹp Chuẩn Y Khoa",
+    "area": "hong-bang",
+    "address": "3 Quốc Lộ 10, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0389 716 294",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104282665683132"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.890034,
+    "lng": 106.601585,
+    "facebook": "https://www.facebook.com/104282665683132",
+    "openData": true
+  },
+  {
+    "id": "spa-ngoc-quan-hai-phong",
+    "name": "Spa Ngọc Quân",
+    "area": "hong-bang",
+    "address": "450 Đại Lộ Tôn Đức Thắng, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0368 650 460",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/263820951052437"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.870399,
+    "lng": 106.653015,
+    "facebook": "https://www.facebook.com/263820951052437",
+    "openData": true
+  },
+  {
+    "id": "hbn-nailz-hai-phong",
+    "name": "Hbn.Nailz",
+    "area": "hong-bang",
+    "address": "P. Vạn Kiếp/20 38 Thượng Lý, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0962 265 896",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/141554986514378"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.859943,
+    "lng": 106.668839,
+    "facebook": "https://www.facebook.com/141554986514378",
+    "openData": true
+  },
+  {
+    "id": "tu-duyen-spa-hai-phong",
+    "name": "Tú Duyên Spa",
+    "area": "hong-bang",
+    "address": "05-10 Manhattan 5, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0913 064 351",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/222037787918083"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.863052,
+    "lng": 106.667015,
+    "facebook": "https://www.facebook.com/222037787918083",
+    "openData": true
+  },
+  {
+    "id": "toc-nam-dep-kheo-design-23-dinh-tien-hoang-hai-pho-hai-phong",
+    "name": "Tóc Nam Đẹp Khéo Design - 23 Đinh Tiên Hoàng Hải Phòng",
+    "area": "hong-bang",
+    "address": "Sunny Coffee & Restaurant 65 Đinh Tiên Hoàng, 65 Phố Đinh Tiên Hoàng, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0826 286 281",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/116108999781286"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.861275,
+    "lng": 106.682396,
+    "facebook": "https://www.facebook.com/116108999781286",
+    "openData": true
+  },
+  {
+    "id": "mi-spa-hai-phong",
+    "name": "Mi Spa",
+    "area": "hong-bang",
+    "address": "80 Phố Hạ Lý, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0902 623 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1221131658001559"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.863611,
+    "lng": 106.664749,
+    "facebook": "https://www.facebook.com/1221131658001559",
+    "openData": true
+  },
+  {
+    "id": "spa-thu-dao-thang-58-vinhomes-hai-phong-hai-phong",
+    "name": "Spa Thủ Đạo Thang 58 Vinhomes Hải Phòng",
+    "area": "hong-bang",
+    "address": "17-10 Khu Đô Thị Vinhomes Imperia, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0339 318 468",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2235091983226813"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.863663,
+    "lng": 106.66552,
+    "facebook": "https://www.facebook.com/2235091983226813",
+    "openData": true
+  },
+  {
+    "id": "spa-milk-beauty-hai-phong",
+    "name": "Spa Milk Beauty",
+    "area": "hong-bang",
+    "address": "16/36 Ngõ 36 Cao Thắng, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 246 111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/330928280798932"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.859324,
+    "lng": 106.671013,
+    "facebook": "https://www.facebook.com/330928280798932",
+    "openData": true
+  },
+  {
+    "id": "lam-barber-161-hung-due-vuong-hai-phong",
+    "name": "Lâm BarBer - 161 Hùng Duệ Vương",
+    "area": "hong-bang",
+    "address": "161 Đường Hùng Duệ Vương, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0931 563 583",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/963503856844753"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.870029,
+    "lng": 106.654816,
+    "facebook": "https://www.facebook.com/963503856844753",
+    "openData": true
+  },
+  {
+    "id": "lam-barber-co-so-18-127-hai-trieu-quan-toan-hai-phong",
+    "name": "Lâm Barber Cơ Sở 18 - 127 Hải Triều, Quán Toan",
+    "area": "hong-bang",
+    "address": "127 Phố Hải Triều, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0385 199 456",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/918943147970704"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.893026,
+    "lng": 106.604599,
+    "facebook": "https://www.facebook.com/918943147970704",
+    "openData": true
+  },
+  {
+    "id": "huyen-nail-hai-phong",
+    "name": "Huyền Nail",
+    "area": "hong-bang",
+    "address": "17 Phố Lý Thường Kiệt, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0782 070 097",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/418746005206199"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.860636,
+    "lng": 106.679535,
+    "facebook": "https://www.facebook.com/418746005206199",
+    "openData": true
+  },
+  {
+    "id": "dep-nails-154-quang-trung-hai-phong",
+    "name": "Đẹp Nails 154 Quang Trung",
+    "area": "hong-bang",
+    "address": "154 Phố Quang Trung, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 175 054",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/177923772734671"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.855499,
+    "lng": 106.674202,
+    "facebook": "https://www.facebook.com/177923772734671",
+    "openData": true
+  },
+  {
+    "id": "thu-tran-nail-mi-hai-phong",
+    "name": "Thu trần Nail mi",
+    "area": "hong-bang",
+    "address": "25 Phố Lý Thường Kiệt, Hải Phòng",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966 869 589",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103864590967715"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.859045,
+    "lng": 106.674446,
+    "facebook": "https://www.facebook.com/103864590967715",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-toc-nam-huy-hai-phong",
+    "name": "Hair Salon tóc Nam Huy",
+    "area": "hong-bang",
+    "address": "6 Đường Hồng Bàng, Hải Phòng",
+    "services": [
+      "cat-toc-nam",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0766 376 779",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/977517472286943"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.862789,
+    "lng": 106.659416,
+    "facebook": "https://www.facebook.com/977517472286943",
+    "openData": true
+  },
+  {
+    "id": "dieu-thuy-eyelash-beauty-hai-phong",
+    "name": "Diệu Thúy Eyelash Beauty",
+    "area": "hong-bang",
+    "address": "7 An Chân, Hải Phòng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0853 336 661",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106803997916672"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.869608,
+    "lng": 106.652016,
+    "facebook": "https://www.facebook.com/106803997916672",
+    "openData": true
+  },
+  {
+    "id": "viet-anh-beauty-salon-hai-phong",
+    "name": "Việt Anh Beauty Salon",
+    "area": "le-chan",
+    "address": "81 P. Cát Cụt, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0839 729 519",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/275658362770320"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.853004,
+    "lng": 106.676643,
+    "facebook": "https://www.facebook.com/275658362770320",
+    "openData": true
+  },
+  {
+    "id": "hieu-dung-hair-salon-hai-phong",
+    "name": "Hiếu Dung Hair Salon",
+    "area": "le-chan",
+    "address": "34 Phố Hoàng Minh Thảo, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 493 989",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/917939138294989"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.843882,
+    "lng": 106.674187,
+    "facebook": "https://www.facebook.com/917939138294989",
+    "openData": true
+  },
+  {
+    "id": "ok-barbershop-hai-phong",
+    "name": "OK Barbershop",
+    "area": "le-chan",
+    "address": "276 P. Trần Nguyên Hãn, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0868 816 835",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105351821684612"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.843275,
+    "lng": 106.668892,
+    "facebook": "https://www.facebook.com/105351821684612",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tuan-ninh-hai-phong",
+    "name": "Hair Salon Tuấn Ninh",
+    "area": "le-chan",
+    "address": "281 P. Hai Bà Trưng, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0986 387 229",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/184208972040441"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.85181,
+    "lng": 106.672821,
+    "facebook": "https://www.facebook.com/184208972040441",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-duc-huy-hai-phong",
+    "name": "Hair Salon Đức Huy",
+    "area": "le-chan",
+    "address": "204 P. Tô Hiệu, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 803 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/333465776742041"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.850901,
+    "lng": 106.679039,
+    "facebook": "https://www.facebook.com/333465776742041",
+    "openData": true
+  },
+  {
+    "id": "salon-de-trungquy-hai-phong",
+    "name": "Salon de TrungQuy",
+    "area": "le-chan",
+    "address": "194 P. Nguyễn Công Hòa, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0905 558 289",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/637445079631082"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.845173,
+    "lng": 106.665474,
+    "facebook": "https://www.facebook.com/637445079631082",
+    "openData": true
+  },
+  {
+    "id": "dong-hair-salon-hai-phong",
+    "name": "Dong Hair Salon",
+    "area": "le-chan",
+    "address": "Hoàng Huy Mall, 01 KĐT P. Nguyễn Tất Tố, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 090 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2208407846146555"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.830292,
+    "lng": 106.687164,
+    "facebook": "https://www.facebook.com/2208407846146555",
+    "openData": true
+  },
+  {
+    "id": "kien-lua-s-hair-salon-hai-phong",
+    "name": "Kiến Lửa's Hair Salon",
+    "area": "le-chan",
+    "address": "88 Phố Đình Đông, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0396 440 185",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109751681192603"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.844084,
+    "lng": 106.689651,
+    "facebook": "https://www.facebook.com/109751681192603",
+    "openData": true
+  },
+  {
+    "id": "nguyen-huy-hairdesign-hai-phong",
+    "name": "Nguyễn Huy HairDesign",
+    "area": "le-chan",
+    "address": "211 P. Đình Đông, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0702 244 444",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/170691433489990"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.843849,
+    "lng": 106.686493,
+    "facebook": "https://www.facebook.com/170691433489990",
+    "openData": true
+  },
+  {
+    "id": "bee-barbershop-hai-phong",
+    "name": "Bee Barbershop",
+    "area": "le-chan",
+    "address": "Số 1 Kênh Dương, 1 P. Kênh Đ., Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0973 455 184",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101539264651770"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.836956,
+    "lng": 106.689323,
+    "facebook": "https://www.facebook.com/101539264651770",
+    "openData": true
+  },
+  {
+    "id": "hanh-nails-hai-phong",
+    "name": "Hanh Nails",
+    "area": "le-chan",
+    "address": "301A P. Hàng Kênh, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 160 687",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/623470974785011"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.844381,
+    "lng": 106.68602,
+    "facebook": "https://www.facebook.com/623470974785011",
+    "openData": true
+  },
+  {
+    "id": "quoc-phong-hair-salon-168-to-hieu-hai-phong",
+    "name": "Quốc Phong Hair Salon - 168 Tô Hiệu",
+    "area": "le-chan",
+    "address": "168 Tô Hiệu, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0844 148 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/578306752194710"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.76199,
+    "lng": 106.68924,
+    "facebook": "https://www.facebook.com/578306752194710",
+    "openData": true
+  },
+  {
+    "id": "ngoc-anh-hair-salon-hai-phong",
+    "name": "Ngọc Anh Hair Salon",
+    "area": "le-chan",
+    "address": "301 P. Nguyễn Công Hòa, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 204 682",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106319975394659"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.845608,
+    "lng": 106.670273,
+    "facebook": "https://www.facebook.com/106319975394659",
+    "openData": true
+  },
+  {
+    "id": "cuc-hue-hair-salon-hai-phong",
+    "name": "Cúc Huệ Hair Salon",
+    "area": "le-chan",
+    "address": "74 P. Hàng Kênh, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 370 515",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/166639390552002"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.850355,
+    "lng": 106.685028,
+    "facebook": "https://www.facebook.com/166639390552002",
+    "openData": true
+  },
+  {
+    "id": "tung-anh-men-s-hair-369-ho-sen-hai-phong",
+    "name": "TÙNG ANH Men's Hair 369 HỒ SEN",
+    "area": "le-chan",
+    "address": "369 HỒ SEN - LÊ CHÂN - HẢI PHÒNG",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 844 664",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1486849471597485"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.848942,
+    "lng": 106.68779,
+    "facebook": "https://www.facebook.com/1486849471597485",
+    "openData": true
+  },
+  {
+    "id": "fly-man-barber-hai-phong",
+    "name": "Fly Man Barber",
+    "area": "le-chan",
+    "address": "184B Đường Chùa Hàng, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0363 398 638",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106402311132833"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.845095,
+    "lng": 106.676018,
+    "facebook": "https://www.facebook.com/106402311132833",
+    "openData": true
+  },
+  {
+    "id": "hung-tam-hair-salon-hai-phong",
+    "name": "HƯNg TÂM Hair Salon",
+    "area": "le-chan",
+    "address": "42 Phố Hàng Kênh, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0763 404 115",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111780254847763"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.84944,
+    "lng": 106.686546,
+    "facebook": "https://www.facebook.com/111780254847763",
+    "openData": true
+  },
+  {
+    "id": "the-prime-barber-spa-hai-phong",
+    "name": "The Prime Barber & Spa",
+    "area": "le-chan",
+    "address": "14 P. Mê Linh, Hải Phòng",
+    "services": [
+      "cat-toc-nam",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 827 871",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1788827714726069"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.8543,
+    "lng": 106.680016,
+    "facebook": "https://www.facebook.com/1788827714726069",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-nam-kien-barber-hai-phong",
+    "name": "Tiệm Tóc Nam - Kiên BarBer",
+    "area": "le-chan",
+    "address": "8/46 Ngõ 46 Lạch Tray, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0868 071 636",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106958245291487"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.849508,
+    "lng": 106.688957,
+    "facebook": "https://www.facebook.com/106958245291487",
+    "openData": true
+  },
+  {
+    "id": "1994-barbershop-hai-phong",
+    "name": "1994 Barbershop",
+    "area": "le-chan",
+    "address": "117 P. Lý Thường Kiệt, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 394 310",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102228648709806"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.858217,
+    "lng": 106.678925,
+    "facebook": "https://www.facebook.com/102228648709806",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-nam-bui-tien-hai-phong",
+    "name": "Tiệm Tóc Nam Bùi Tiến",
+    "area": "le-chan",
+    "address": "103 Phố Miếu Hai Xã, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0837 076 868",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1883910848317312"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.843697,
+    "lng": 106.679977,
+    "facebook": "https://www.facebook.com/1883910848317312",
+    "openData": true
+  },
+  {
+    "id": "luc-anh-barber-shop-hai-phong",
+    "name": "Lực Anh Barber Shop",
+    "area": "le-chan",
+    "address": "215 P. Hoàng Minh Thảo, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 817 222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/115457098214963"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.8426,
+    "lng": 106.67585,
+    "facebook": "https://www.facebook.com/115457098214963",
+    "openData": true
+  },
+  {
+    "id": "men-s-barber-shop-hai-phong",
+    "name": "Men's Barber Shop",
+    "area": "le-chan",
+    "address": "131 P. Vũ Chí Thắng, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 528 111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108588091062040"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.840454,
+    "lng": 106.67337,
+    "facebook": "https://www.facebook.com/108588091062040",
+    "openData": true
+  },
+  {
+    "id": "hang-nails-and-spa-hai-phong",
+    "name": "Hang Nails and Spa",
+    "area": "le-chan",
+    "address": "11 P. Lãn Ông, Hải Phòng",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 369 339",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/150206518898589"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.85746,
+    "lng": 106.678741,
+    "facebook": "https://www.facebook.com/150206518898589",
+    "openData": true
+  },
+  {
+    "id": "shinrai-spa-hai-phong",
+    "name": "Shinrai Spa",
+    "area": "le-chan",
+    "address": "đường ven hồ/64 P. Lâm Tường, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0989 148 708",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/316108398558067"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.844828,
+    "lng": 106.67408,
+    "facebook": "https://www.facebook.com/316108398558067",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-hoang-nam-barber-hai-phong",
+    "name": "Tiệm Tóc Hoàng Nam Barber",
+    "area": "le-chan",
+    "address": "99 Đ. Quán Nam, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0789 234 368",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/795907837203771"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.834888,
+    "lng": 106.691452,
+    "facebook": "https://www.facebook.com/795907837203771",
+    "openData": true
+  },
+  {
+    "id": "quangdam-barberhouse-hai-phong",
+    "name": "QuangĐàm BarberHouse",
+    "area": "le-chan",
+    "address": "2/17 P. Hai Bà Trưng, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0764 909 829",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106792258155918"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.853369,
+    "lng": 106.682999,
+    "facebook": "https://www.facebook.com/106792258155918",
+    "openData": true
+  },
+  {
+    "id": "goi-dau-duong-sinh-moc-an-hai-phong",
+    "name": "Gội đầu dưỡng sinh Mộc An",
+    "area": "le-chan",
+    "address": "118 Ngõ Hàng Gà, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0964 618 969",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/125806018881537"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.853481,
+    "lng": 106.673141,
+    "facebook": "https://www.facebook.com/125806018881537",
+    "openData": true
+  },
+  {
+    "id": "mina-nail-s-hai-phong",
+    "name": "MiNa Nail's",
+    "area": "le-chan",
+    "address": "323 Phố Trần Nguyên Hãn, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 678 986",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112752886911762"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.84026,
+    "lng": 106.666748,
+    "facebook": "https://www.facebook.com/112752886911762",
+    "openData": true
+  },
+  {
+    "id": "trang-pham-nails-spa-hai-phong",
+    "name": "Trang Pham Nails & Spa",
+    "area": "le-chan",
+    "address": "259 Đường Quán Nam, Hải Phòng",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0866 958 678",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/172193123323456"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.852472,
+    "lng": 106.695084,
+    "facebook": "https://www.facebook.com/172193123323456",
+    "openData": true
+  },
+  {
+    "id": "spa-diep-anh-hai-phong",
+    "name": "Spa Diệp Anh",
+    "area": "le-chan",
+    "address": "1/151, P. Chùa Hàng, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0773 331 232",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109226107103459"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.846069,
+    "lng": 106.675774,
+    "facebook": "https://www.facebook.com/109226107103459",
+    "openData": true
+  },
+  {
+    "id": "trang-anh-spa-hai-phong-hai-phong",
+    "name": "Trang Anh Spa Hải Phòng",
+    "area": "le-chan",
+    "address": "119/185 Phố An Dương - Lê Chân - HP, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 518 669",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1496816457268347"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.845709,
+    "lng": 106.666779,
+    "facebook": "https://www.facebook.com/1496816457268347",
+    "openData": true
+  },
+  {
+    "id": "tam-nhi-nail-174b-chua-hang-hai-phong",
+    "name": "Tâm Nhi Nail 174B Chùa Hàng",
+    "area": "le-chan",
+    "address": "166/10 Phố Chùa Hàng, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 814 102",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/270607366128981"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.850533,
+    "lng": 106.66703,
+    "facebook": "https://www.facebook.com/270607366128981",
+    "openData": true
+  },
+  {
+    "id": "thanh-xuan-nails-mi-hair-studio-hai-phong",
+    "name": "Thanh Xuan Nails - Mi - Hair studio",
+    "area": "le-chan",
+    "address": "165 Hoàng Minh Thảo, Hải Phòng",
+    "services": [
+      "noi-mi",
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0386 280 611",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/115952557670879"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.854761,
+    "lng": 106.676239,
+    "facebook": "https://www.facebook.com/115952557670879",
+    "openData": true
+  },
+  {
+    "id": "hair-and-head-spa-hai-phong",
+    "name": "Hair and Head Spa",
+    "area": "le-chan",
+    "address": "51 Đ. Quán Nam, Hải Phòng",
+    "services": [
+      "lam-toc",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0929 217 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2040829306155179"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.835732,
+    "lng": 106.690254,
+    "facebook": "https://www.facebook.com/2040829306155179",
+    "openData": true
+  },
+  {
+    "id": "july-spa-hai-phong",
+    "name": "July Spa",
+    "area": "le-chan",
+    "address": "296 Phố Chợ Hàng, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0986 606 719",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2243918692588410"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.837914,
+    "lng": 106.684418,
+    "facebook": "https://www.facebook.com/2243918692588410",
+    "openData": true
+  },
+  {
+    "id": "thanh-hai-spa-hai-phong",
+    "name": "Thanh Hải Spa",
+    "area": "le-chan",
+    "address": "253 Lê Lợi, Gia Viên, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 686 770",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1716651838659171"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.849344,
+    "lng": 106.679733,
+    "facebook": "https://www.facebook.com/1716651838659171",
+    "openData": true
+  },
+  {
+    "id": "trang-nail-81-229-mieu-2-xa-hp-hai-phong",
+    "name": "Trang Nail_81/229 Miếu 2 Xã_Hp",
+    "area": "le-chan",
+    "address": "Ngõ 229 miếu hai xã,lê chân,hp, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 565 734",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/115569669990241"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.84025,
+    "lng": 106.679665,
+    "facebook": "https://www.facebook.com/115569669990241",
+    "openData": true
+  },
+  {
+    "id": "ngan-hoang-nail-hai-phong-hai-phong",
+    "name": "Ngân Hoàng Nail Hải Phòng",
+    "area": "le-chan",
+    "address": "1 Đường Bùi Viện, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 218 165",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/184270028879433"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.826977,
+    "lng": 106.69455,
+    "facebook": "https://www.facebook.com/184270028879433",
+    "openData": true
+  },
+  {
+    "id": "hoang-linh-beauty-spa-hai-phong",
+    "name": "HOÀNG LINH Beauty. Spa",
+    "area": "le-chan",
+    "address": "6 Đường Hoàng Quý, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 527 288",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/504452370027223"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.849997,
+    "lng": 106.674789,
+    "facebook": "https://www.facebook.com/504452370027223",
+    "openData": true
+  },
+  {
+    "id": "spa-bau-hai-phong-hai-phong",
+    "name": "Spa Bầu Hải Phòng",
+    "area": "le-chan",
+    "address": "56 Phố Tô Hiệu, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0988 277 225",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/527346271021911"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.851961,
+    "lng": 106.68425,
+    "facebook": "https://www.facebook.com/527346271021911",
+    "openData": true
+  },
+  {
+    "id": "nails-by-snoopy-hai-phong",
+    "name": "Nails by Snoopy",
+    "area": "le-chan",
+    "address": "64/49 P. Nguyễn Đức Cảnh, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 513 228",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1488591821427869"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.854839,
+    "lng": 106.67791,
+    "facebook": "https://www.facebook.com/1488591821427869",
+    "openData": true
+  },
+  {
+    "id": "phu-thuy-beauty-spa-hai-phong",
+    "name": "Phu Thuy Beauty & Spa",
+    "area": "le-chan",
+    "address": "47 Đường Vòng, P. Hồ Sen, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0963 438 383",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102056115234852"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.848656,
+    "lng": 106.68222,
+    "facebook": "https://www.facebook.com/102056115234852",
+    "openData": true
+  },
+  {
+    "id": "tiem-nail-dung-tam-hai-phong",
+    "name": "Tiệm Nail Dung Tâm",
+    "area": "le-chan",
+    "address": "124B P. Đình Đông, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 999 494",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2607799162572631"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.844194,
+    "lng": 106.688034,
+    "facebook": "https://www.facebook.com/2607799162572631",
+    "openData": true
+  },
+  {
+    "id": "viet-tien-nails-hai-phong",
+    "name": "Việt Tiến Nails",
+    "area": "le-chan",
+    "address": "27 Phố Trần Nguyên Hãn, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0768 368 998",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1046160938782349"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.845263,
+    "lng": 106.671661,
+    "facebook": "https://www.facebook.com/1046160938782349",
+    "openData": true
+  },
+  {
+    "id": "jinnail-vn-hai-phong",
+    "name": "Jinnail.vn",
+    "area": "le-chan",
+    "address": "190 Phố Hàng Kênh, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0782 138 213",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/240914837869070"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.847759,
+    "lng": 106.685699,
+    "facebook": "https://www.facebook.com/240914837869070",
+    "openData": true
+  },
+  {
+    "id": "sen-viet-foot-massage-and-healthy-hai-phong",
+    "name": "Sen Việt Foot Massage and Healthy",
+    "area": "le-chan",
+    "address": "418 Võ Nguyên Giáp, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 207 157",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102639891979422"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.823635,
+    "lng": 106.690849,
+    "facebook": "https://www.facebook.com/102639891979422",
+    "openData": true
+  },
+  {
+    "id": "massage-tri-lieu-giac-hoi-so-1-hai-phong-hai-phong",
+    "name": "Massage Trị Liệu Giác Hơi số 1 Hải Phòng",
+    "area": "le-chan",
+    "address": "29 Phố Đoàn Kết, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0329 625 265",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/273347771179818"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.834169,
+    "lng": 106.693169,
+    "facebook": "https://www.facebook.com/273347771179818",
+    "openData": true
+  },
+  {
+    "id": "hiky-nails-mi-hai-phong",
+    "name": "HiKy Nails Mi",
+    "area": "le-chan",
+    "address": "154 P. Hoàng Minh Thảo, Hải Phòng",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966 663 996",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/307310412476699"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.843531,
+    "lng": 106.674423,
+    "facebook": "https://www.facebook.com/307310412476699",
+    "openData": true
+  },
+  {
+    "id": "do-nail-mi-83e-du-hang-hp-hai-phong",
+    "name": "Đồ Nail Mi 83E Dư Hàng-HP",
+    "area": "le-chan",
+    "address": "83e Phố Dư Hàng, Hải Phòng",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0965 334 456",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/256710821483640"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.848419,
+    "lng": 106.678268,
+    "facebook": "https://www.facebook.com/256710821483640",
+    "openData": true
+  },
+  {
+    "id": "nga-eyelash-hai-phong",
+    "name": "Nga Eyelash",
+    "area": "le-chan",
+    "address": "329 P. Trần Nguyên Hãn, Hải Phòng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0985 341 028",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/709732759217860"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.840185,
+    "lng": 106.666763,
+    "facebook": "https://www.facebook.com/709732759217860",
+    "openData": true
+  },
+  {
+    "id": "redt-eyelash-hai-phong",
+    "name": "REDT Eyelash",
+    "area": "le-chan",
+    "address": "9/11/35/202, Miếu Hai Xã, Hải Phòng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0762 348 930",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108201062297012"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.845753,
+    "lng": 106.680229,
+    "facebook": "https://www.facebook.com/108201062297012",
+    "openData": true
+  },
+  {
+    "id": "thuong-nail-mi-hai-phong",
+    "name": "Thương Nail Mi",
+    "area": "le-chan",
+    "address": "45 Đường Nguyễn Văn Linh, Hải Phòng",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0798 707 741",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/275323845961012"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.835058,
+    "lng": 106.670319,
+    "facebook": "https://www.facebook.com/275323845961012",
+    "openData": true
+  },
+  {
+    "id": "noi-mi-dep-phun-theu-tham-my-han-thai-hai-phong",
+    "name": "Nối Mi đẹp & Phun Thêu Thẩm Mỹ Hàn Thái",
+    "area": "le-chan",
+    "address": "135 Phố Hàng Kênh, Hải Phòng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0964 252 588",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/189068684982383"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.849007,
+    "lng": 106.685295,
+    "facebook": "https://www.facebook.com/189068684982383",
+    "openData": true
+  },
+  {
+    "id": "king-massage-69-duong-vong-cau-niem-le-chan-hai-ph-hai-phong",
+    "name": "King Massage - 69 Đường Vòng Cầu Niệm Lê Chân Hải Phòng",
+    "area": "le-chan",
+    "address": "69 Phố Cầu Niệm, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0911 666 399",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105365652649484"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.838659,
+    "lng": 106.667343,
+    "facebook": "https://www.facebook.com/105365652649484",
+    "openData": true
+  },
+  {
+    "id": "goi-dau-duong-sinh-so-1-hai-phong-hai-phong",
+    "name": "Gội Đầu Dưỡng Sinh Số 1 Hải Phòng",
+    "area": "le-chan",
+    "address": "150 Phố Nguyễn Công Hòa, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0396 165 866",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102383449140746"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.844543,
+    "lng": 106.668137,
+    "facebook": "https://www.facebook.com/102383449140746",
+    "openData": true
+  },
+  {
+    "id": "thu-mee-eyelash-hai-phong",
+    "name": "Thu Mee Eyelash",
+    "area": "le-chan",
+    "address": "88 P. Hoàng Minh Thảo, Hải Phòng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 310 469",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112094418269559"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.844414,
+    "lng": 106.673164,
+    "facebook": "https://www.facebook.com/112094418269559",
+    "openData": true
+  },
+  {
+    "id": "duong-mai-hairsalon-hai-phong",
+    "name": "Dương Mai Hairsalon",
+    "area": "ngo-quyen",
+    "address": "18 P. Võ Thị Sáu, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0385 983 836",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/218815801977037"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.861906,
+    "lng": 106.693169,
+    "facebook": "https://www.facebook.com/218815801977037",
+    "openData": true
+  },
+  {
+    "id": "viet-cong-barbershop-214-le-loi-ngo-quyen-hai-phon-hai-phong",
+    "name": "VIET CONG Barbershop - 214 Lê Lợi/ Ngô Quyền / Hải Phòng",
+    "area": "ngo-quyen",
+    "address": "214C Đường Lê Lợi, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0789 010 510",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1459099870992052"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.854589,
+    "lng": 106.688362,
+    "facebook": "https://www.facebook.com/1459099870992052",
+    "openData": true
+  },
+  {
+    "id": "hair-house-hai-phong",
+    "name": "Hair house",
+    "area": "ngo-quyen",
+    "address": "121B P. Lương Khánh Thiện, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0828 982 222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101705377903827"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.855061,
+    "lng": 106.685608,
+    "facebook": "https://www.facebook.com/101705377903827",
+    "openData": true
+  },
+  {
+    "id": "hairstudio-duong-anh-hai-phong",
+    "name": "Hairstudio Duong Anh",
+    "area": "ngo-quyen",
+    "address": "299 P. Đông Khê, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 224 399",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1575759359161800"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.846529,
+    "lng": 106.701988,
+    "facebook": "https://www.facebook.com/1575759359161800",
+    "openData": true
+  },
+  {
+    "id": "my-tuyen-hair-salon-129-le-loi-ngo-quyen-hai-phong-hai-phong",
+    "name": "My Tuyến Hair Salon 129 Lê Lợi Ngô Quyền Hải Phòng",
+    "area": "ngo-quyen",
+    "address": "129 Phố Lê Lợi, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0367 896 899",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/827800300932475"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.857624,
+    "lng": 106.691803,
+    "facebook": "https://www.facebook.com/827800300932475",
+    "openData": true
+  },
+  {
+    "id": "o-nails-spa-lach-tray-hai-phong",
+    "name": "O Nails Spa Lạch Tray",
+    "area": "ngo-quyen",
+    "address": "225 Lạch Tray, Hải Phòng",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0372 012 560",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101663932509727"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.835117,
+    "lng": 106.696785,
+    "facebook": "https://www.facebook.com/101663932509727",
+    "openData": true
+  },
+  {
+    "id": "the-local-barbershop-hai-phong",
+    "name": "The Local Barbershop",
+    "area": "ngo-quyen",
+    "address": "101 P. Lương Khánh Thiện, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0568 067 037",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108227464665068"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.85577,
+    "lng": 106.686279,
+    "facebook": "https://www.facebook.com/108227464665068",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tuyet-phan-hai-phong",
+    "name": "Hair Salon Tuyet Phan",
+    "area": "ngo-quyen",
+    "address": "75 Phố Văn Cao, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978 877 890",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/863341640446268"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.838985,
+    "lng": 106.700218,
+    "facebook": "https://www.facebook.com/863341640446268",
+    "openData": true
+  },
+  {
+    "id": "toc-nam-dep-to-tai-nang-hai-phong-2",
+    "name": "Tóc Nam Đẹp Tô Tài Năng",
+    "area": "ngo-quyen",
+    "address": "14 An Đà, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0961 828 179",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/260341361082829"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.843517,
+    "lng": 106.693161,
+    "facebook": "https://www.facebook.com/260341361082829",
+    "openData": true
+  },
+  {
+    "id": "le-duy-hair-salon-hai-phong",
+    "name": "Lê Duy Hair Salon",
+    "area": "ngo-quyen",
+    "address": "121 Phố Nguyễn Bình, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0888 821 266",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1588011094846286"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.839769,
+    "lng": 106.69928,
+    "facebook": "https://www.facebook.com/1588011094846286",
+    "openData": true
+  },
+  {
+    "id": "bich-ngoc-spa-hai-phong",
+    "name": "Bích Ngọc Spa",
+    "area": "ngo-quyen",
+    "address": "106 P. Lương Khánh Thiện, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0973 102 565",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1043740425721359"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.855747,
+    "lng": 106.68618,
+    "facebook": "https://www.facebook.com/1043740425721359",
+    "openData": true
+  },
+  {
+    "id": "salon-my-tuyen-17-dong-khe-hp-hai-phong",
+    "name": "Salon My Tuyến 17 Đông Khê - Hp",
+    "area": "ngo-quyen",
+    "address": "17 Đường Đông Khê, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0313 739 945",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/911062888984764"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.854109,
+    "lng": 106.693726,
+    "facebook": "https://www.facebook.com/911062888984764",
+    "openData": true
+  },
+  {
+    "id": "ad-hair-hai-phong",
+    "name": "AD Hair",
+    "area": "ngo-quyen",
+    "address": "35 P. Nguyễn Khuyến, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0778 298 640",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/129078355556031"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.855434,
+    "lng": 106.68528,
+    "facebook": "https://www.facebook.com/129078355556031",
+    "openData": true
+  },
+  {
+    "id": "hair-space-hai-phong",
+    "name": "Hair Space",
+    "area": "ngo-quyen",
+    "address": "GH4, 128 Lý Thành Long, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 836 180",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/461124620688855"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.841579,
+    "lng": 106.690567,
+    "facebook": "https://www.facebook.com/461124620688855",
+    "openData": true
+  },
+  {
+    "id": "duy-hair-salon-hai-phong",
+    "name": "Duy Hair Salon",
+    "area": "ngo-quyen",
+    "address": "18 Phố Lương Khánh Thiện, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 406 986",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102047251150072"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.858877,
+    "lng": 106.692383,
+    "facebook": "https://www.facebook.com/102047251150072",
+    "openData": true
+  },
+  {
+    "id": "hair-dai-loc-hai-phong",
+    "name": "Hair Đại Lộc",
+    "area": "ngo-quyen",
+    "address": "22 Phố An Đà, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 293 879",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1311194515580140"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.843676,
+    "lng": 106.69397,
+    "facebook": "https://www.facebook.com/1311194515580140",
+    "openData": true
+  },
+  {
+    "id": "hoa-sen-spa-hai-phong",
+    "name": "Hoa Sen Spa",
+    "area": "ngo-quyen",
+    "address": "Lô 26 Đ. Lê Hồng Phong, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 613 066",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/732123313587770"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.856117,
+    "lng": 106.699394,
+    "facebook": "https://www.facebook.com/732123313587770",
+    "openData": true
+  },
+  {
+    "id": "kim-tuyen-hair-salon-50-le-loi-hai-phong-hai-phong",
+    "name": "Kim Tuyến Hair salon 50 Lê Lợi,Hải Phòng",
+    "area": "ngo-quyen",
+    "address": "50 Phố Lê Lợi, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0975 781 728",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1824872317838084"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.859482,
+    "lng": 106.69342,
+    "facebook": "https://www.facebook.com/1824872317838084",
+    "openData": true
+  },
+  {
+    "id": "duc-thinh-hair-salon-barbershop-duc-thinh-hai-phong",
+    "name": "Đức Thịnh 이발소 & Hair Salon Barbershop( Duc Thinh 헤어 살롱 )",
+    "area": "ngo-quyen",
+    "address": "127C P. Lương Khánh Thiện, Hải Phòng",
+    "services": [
+      "cat-toc-nam",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0913 088 176",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1547778898594010"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.855043,
+    "lng": 106.68512,
+    "facebook": "https://www.facebook.com/1547778898594010",
+    "openData": true
+  },
+  {
+    "id": "uncle-t-s-barbershop-hai-phong",
+    "name": "Uncle T's Barbershop",
+    "area": "ngo-quyen",
+    "address": "14 An Kim Hải, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0869 082 486",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109989670405949"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.838638,
+    "lng": 106.692024,
+    "facebook": "https://www.facebook.com/109989670405949",
+    "openData": true
+  },
+  {
+    "id": "tiem-nail-galaxy-hai-phong",
+    "name": "Tiệm Nail Galaxy",
+    "area": "ngo-quyen",
+    "address": "62 P. Phạm Minh Đức, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 925 858",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/325614458020490"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.859106,
+    "lng": 106.691811,
+    "facebook": "https://www.facebook.com/325614458020490",
+    "openData": true
+  },
+  {
+    "id": "nam-hai-phong-barbers-hai-phong",
+    "name": "Nam Hải Phong Barbers",
+    "area": "ngo-quyen",
+    "address": "60 P. Lương Khánh Thiện, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 246 799",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/291008311432615"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.857342,
+    "lng": 106.687675,
+    "facebook": "https://www.facebook.com/291008311432615",
+    "openData": true
+  },
+  {
+    "id": "khanh-barber-shop-hai-phong",
+    "name": "Khánh Barber Shop",
+    "area": "ngo-quyen",
+    "address": "164 An Đà, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0397 942 890",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112102637971679"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.845306,
+    "lng": 106.700905,
+    "facebook": "https://www.facebook.com/112102637971679",
+    "openData": true
+  },
+  {
+    "id": "p-l-nails-hai-phong",
+    "name": "P.L Nails",
+    "area": "ngo-quyen",
+    "address": "16 Phố Điện Biên Phủ, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0903 918 893",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100180181425251"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.861553,
+    "lng": 106.691483,
+    "facebook": "https://www.facebook.com/100180181425251",
+    "openData": true
+  },
+  {
+    "id": "lien-spa-vincom-le-thanh-tong-hai-phong-hai-phong",
+    "name": "Liên Spa Vincom - Lê Thánh Tông Hải Phòng",
+    "area": "ngo-quyen",
+    "address": "15 Phố Lê Thánh Tông, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 592 289",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107341662752732"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.866899,
+    "lng": 106.694862,
+    "facebook": "https://www.facebook.com/107341662752732",
+    "openData": true
+  },
+  {
+    "id": "hem-barber-shop-hai-phong",
+    "name": "Hẻm Barber Shop",
+    "area": "ngo-quyen",
+    "address": "46/1 Ngõ 1 Đông Khê, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0589 669 996",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1695795740687108"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.855558,
+    "lng": 106.696785,
+    "facebook": "https://www.facebook.com/1695795740687108",
+    "openData": true
+  },
+  {
+    "id": "dung-mon-nails-hai-phong",
+    "name": "Dung Mon Nails",
+    "area": "ngo-quyen",
+    "address": "146 P. Đông Khê, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 780 193",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/114482230390255"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.849972,
+    "lng": 106.696877,
+    "facebook": "https://www.facebook.com/114482230390255",
+    "openData": true
+  },
+  {
+    "id": "mun-s-spa-hai-phong",
+    "name": "Mun's Spa",
+    "area": "ngo-quyen",
+    "address": "99/275 Đông Khê, Ngô Quyền, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0981 031 031",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106095018742888"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.848677,
+    "lng": 106.701271,
+    "facebook": "https://www.facebook.com/106095018742888",
+    "openData": true
+  },
+  {
+    "id": "16-barbershop-hai-phong",
+    "name": "16 Barbershop",
+    "area": "ngo-quyen",
+    "address": "128C P. Lê Lai, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0793 230 985",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107824441449335"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.865173,
+    "lng": 106.699699,
+    "facebook": "https://www.facebook.com/107824441449335",
+    "openData": true
+  },
+  {
+    "id": "vy-an-spa-hai-phong-hai-phong",
+    "name": "Vy An Spa - Hải Phòng",
+    "area": "ngo-quyen",
+    "address": "71 Phố Lê Lợi, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 000 001",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1809808822643744"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.858459,
+    "lng": 106.692657,
+    "facebook": "https://www.facebook.com/1809808822643744",
+    "openData": true
+  },
+  {
+    "id": "tiem-nail-honey-hai-phong",
+    "name": "Tiệm Nail Honey",
+    "area": "ngo-quyen",
+    "address": "290 Nguyễn Bỉnh Khiêm, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 265 225",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/826998250787031"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.841461,
+    "lng": 106.700699,
+    "facebook": "https://www.facebook.com/826998250787031",
+    "openData": true
+  },
+  {
+    "id": "the-tray-massage-sauna-massage-47-lach-tray-hai-ph-hai-phong",
+    "name": "The TRAY Massage - Sauna Massage 47 Lạch Tray, Hải Phòng",
+    "area": "ngo-quyen",
+    "address": "47 Phố Lạch Tray, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0903 238 826",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106562324871044"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.849495,
+    "lng": 106.689926,
+    "facebook": "https://www.facebook.com/106562324871044",
+    "openData": true
+  },
+  {
+    "id": "lam-barber-co-so-7-5a-luong-khanh-thien-hai-phong",
+    "name": "Lâm Barber Cơ Sở 7 - 5A Lương Khánh Thiện",
+    "area": "ngo-quyen",
+    "address": "5A Phố Lương Khánh Thiện, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0347 680 333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/115797488213466"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.860769,
+    "lng": 106.691803,
+    "facebook": "https://www.facebook.com/115797488213466",
+    "openData": true
+  },
+  {
+    "id": "an-an-nails-82-tran-phu-hai-phong-hai-phong",
+    "name": "An An Nails 82 Trần Phú Hải Phòng",
+    "area": "ngo-quyen",
+    "address": "82 Phố Trần Phú, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0903 863 326",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1195514683813609"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.858253,
+    "lng": 106.686607,
+    "facebook": "https://www.facebook.com/1195514683813609",
+    "openData": true
+  },
+  {
+    "id": "sanvy-spa-so-10-6-dien-bien-phu-ngo-quyen-hp-hai-phong",
+    "name": "Sanvy Spa - Số 10/6 Điện Biên Phủ,Ngô Quyền, HP",
+    "area": "ngo-quyen",
+    "address": "10 Phố Điện Biên Phủ, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0905 230 991",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101750798432798"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.86171,
+    "lng": 106.692085,
+    "facebook": "https://www.facebook.com/101750798432798",
+    "openData": true
+  },
+  {
+    "id": "spa-thu-trang-hai-phong",
+    "name": "Spa Thu Trang",
+    "area": "ngo-quyen",
+    "address": "8 Đường Vạn Mỹ, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978 371 429",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106002248532058"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.862364,
+    "lng": 106.712067,
+    "facebook": "https://www.facebook.com/106002248532058",
+    "openData": true
+  },
+  {
+    "id": "ailey-nails-hai-phong",
+    "name": "Ailey Nails",
+    "area": "ngo-quyen",
+    "address": "43 Đường Lê Lợi, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0825 242 222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1573531422977723"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.854589,
+    "lng": 106.687469,
+    "facebook": "https://www.facebook.com/1573531422977723",
+    "openData": true
+  },
+  {
+    "id": "foot-massage-lavender-hai-phong",
+    "name": "Foot massage lavender",
+    "area": "ngo-quyen",
+    "address": "A2-4 lô8A, Đ. Lê Hồng Phong, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0899 346 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2017204878536980"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.84659,
+    "lng": 106.708832,
+    "facebook": "https://www.facebook.com/2017204878536980",
+    "openData": true
+  },
+  {
+    "id": "duong-tam-an-spa-moc-lan-hai-phong",
+    "name": "Dưỡng Tâm An - Spa Mộc Lan",
+    "area": "ngo-quyen",
+    "address": "109 Phố An Đà, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 107 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107650298991682"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.841593,
+    "lng": 106.704353,
+    "facebook": "https://www.facebook.com/107650298991682",
+    "openData": true
+  },
+  {
+    "id": "anna-beauty-spa-hai-phong",
+    "name": "Anna Beauty Spa",
+    "area": "ngo-quyen",
+    "address": "16A Đường Phương Lưu, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0775 353 279",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1831836496938455"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.856819,
+    "lng": 106.711548,
+    "facebook": "https://www.facebook.com/1831836496938455",
+    "openData": true
+  },
+  {
+    "id": "tam-an-spa-hai-phong",
+    "name": "Tâm An Spa",
+    "area": "ngo-quyen",
+    "address": "337B Phố An Đà, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 601 885",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/341757112913239"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.846157,
+    "lng": 106.703308,
+    "facebook": "https://www.facebook.com/341757112913239",
+    "openData": true
+  },
+  {
+    "id": "mit-nail-hai-phong",
+    "name": "Mít Nail",
+    "area": "ngo-quyen",
+    "address": "22/25 Ngõ 25 Đông Khê, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 742 199",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/137189733151898"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.853958,
+    "lng": 106.694496,
+    "facebook": "https://www.facebook.com/137189733151898",
+    "openData": true
+  },
+  {
+    "id": "massage-160-van-cao-hai-phong",
+    "name": "Massage 160 Van Cao",
+    "area": "ngo-quyen",
+    "address": "160 P. Văn Cao, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0977 488 799",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/135387477101463"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.836668,
+    "lng": 106.700905,
+    "facebook": "https://www.facebook.com/135387477101463",
+    "openData": true
+  },
+  {
+    "id": "momcare-spa-hai-phong",
+    "name": "Momcare Spa",
+    "area": "ngo-quyen",
+    "address": "80 Lê Quang Đạo, Hải Phòng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0763 511 555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112736953497362"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.849575,
+    "lng": 106.695671,
+    "facebook": "https://www.facebook.com/112736953497362",
+    "openData": true
+  },
+  {
+    "id": "mai-loan-nail-hair-91bnguyen-van-hoi-hai-phong-hai-phong",
+    "name": "Mai Loan Nail & Hair.91BNguyễn Văn Hới. Hải Phòng",
+    "area": "ngo-quyen",
+    "address": "91 Phố Văn Cao, Hải Phòng",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978 200 286",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1529688347254327"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.838507,
+    "lng": 106.700447,
+    "facebook": "https://www.facebook.com/1529688347254327",
+    "openData": true
+  },
+  {
+    "id": "thu-trang-nails-design-hai-phong",
+    "name": "Thu Trang Nails Design",
+    "area": "ngo-quyen",
+    "address": "19/421 Ngõ 421 Lê Lợi, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0372 323 496",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101315004909346"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.852369,
+    "lng": 106.686996,
+    "facebook": "https://www.facebook.com/101315004909346",
+    "openData": true
+  },
+  {
+    "id": "lam-barber-co-so-2-hai-phong",
+    "name": "Lâm Barber cơ sở 2",
+    "area": "ngo-quyen",
+    "address": "309b P. Đông Khê, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0382 380 300",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/242849772246164"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.846472,
+    "lng": 106.7024,
+    "facebook": "https://www.facebook.com/242849772246164",
+    "openData": true
+  },
+  {
+    "id": "on-mens-hair-hai-phong",
+    "name": "On Men’s Hair",
+    "area": "ngo-quyen",
+    "address": "8/274A Lạch Tray, Hải Phòng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 312 394",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105966048505042"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.84157,
+    "lng": 106.692879,
+    "facebook": "https://www.facebook.com/105966048505042",
+    "openData": true
+  },
+  {
+    "id": "massage-queen-hai-phong",
+    "name": "Massage Queen",
+    "area": "ngo-quyen",
+    "address": "370 Lô 22 Lê Hồng Phong, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 828 682",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110473831810223"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.846836,
+    "lng": 106.705521,
+    "facebook": "https://www.facebook.com/110473831810223",
+    "openData": true
+  },
+  {
+    "id": "quynh-my-nail-artist-spa-hai-phong",
+    "name": "Quỳnh My - Nail Artist & Spa",
+    "area": "ngo-quyen",
+    "address": "70/ 11 Đông Khê, Hải Phòng",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0774 566 632",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/641091056264456"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.856869,
+    "lng": 106.690758,
+    "facebook": "https://www.facebook.com/641091056264456",
+    "openData": true
+  },
+  {
+    "id": "do-nails-hai-phong-hai-phong",
+    "name": "Đồ Nails Hải Phòng",
+    "area": "ngo-quyen",
+    "address": "148 P. Đông Khê, Hải Phòng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 228 993",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102808235287914"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.849554,
+    "lng": 106.69722,
+    "facebook": "https://www.facebook.com/102808235287914",
+    "openData": true
+  },
+  {
+    "id": "nhunnhun-lashes-waxing-hai-phong",
+    "name": "NhunNhun Lashes & Waxing",
+    "area": "ngo-quyen",
+    "address": "21 Ngõ 132 An Đà, Hải Phòng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0859 801 398",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109864465442950"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.844757,
+    "lng": 106.701141,
+    "facebook": "https://www.facebook.com/109864465442950",
+    "openData": true
+  },
+  {
+    "id": "thanh-thuy-eyelash-nail-end-brows-hai-phong",
+    "name": "Thanh Thuỷ Eyelash & Nail end Brows",
+    "area": "ngo-quyen",
+    "address": "38/15 Đường Lạch Tray, Hải Phòng",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 276 356",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2503209266570033"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.859982,
+    "lng": 106.694344,
+    "facebook": "https://www.facebook.com/2503209266570033",
+    "openData": true
+  },
+  {
+    "id": "taijisun-le-hong-phong-duong-sinh-kinh-lac-hai-phong",
+    "name": "TAIJISUN LÊ HỒNG PHONG Dưỡng sinh kinh lạc",
+    "area": "ngo-quyen",
+    "address": "193 Lô 7C Đ. Lê Hồng Phong, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 133 991",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1101246633066295"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 20.852879,
+    "lng": 106.707092,
+    "facebook": "https://www.facebook.com/1101246633066295",
+    "openData": true
   }
 ]

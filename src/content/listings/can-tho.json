@@ -26,10 +26,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": false,
-    "lat": 10.032239,
-    "lng": 105.781031,
-    "facebook": "https://www.facebook.com/thammyviennguyendu.vn",
-    "approx": true
+    "lat": 10.032,
+    "lng": 105.781044,
+    "facebook": "https://www.facebook.com/thammyviennguyendu.vn"
   },
   {
     "id": "4t-truong-thi-beauty-binh-thuy",
@@ -124,10 +123,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": false,
-    "lat": 10.032366,
-    "lng": 105.753733,
-    "facebook": "https://www.facebook.com/do.loan3769",
-    "approx": true
+    "lat": 10.024189,
+    "lng": 105.745193,
+    "facebook": "https://www.facebook.com/do.loan3769"
   },
   {
     "id": "changs-beauty-n-nails-dai-ngan-ninh-kieu",
@@ -150,7 +148,8 @@
     "embed": false,
     "lat": 10.021325,
     "lng": 105.76009,
-    "approx": true
+    "approx": true,
+    "facebook": "https://www.facebook.com/107591071822168"
   },
   {
     "id": "changs-beauty-n-nails-ly-chinh-thang-ninh-kieu",
@@ -173,7 +172,8 @@
     "embed": false,
     "lat": 10.021937,
     "lng": 105.767499,
-    "approx": true
+    "approx": true,
+    "facebook": "https://www.facebook.com/107591071822168"
   },
   {
     "id": "iu-nails-lounge-ninh-kieu",
@@ -194,9 +194,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": false,
-    "lat": 10.030938,
-    "lng": 105.778322,
-    "approx": true
+    "lat": 10.031162,
+    "lng": 105.778656,
+    "facebook": "https://www.facebook.com/100132504674358"
   },
   {
     "id": "iu-nails-boutique-ninh-kieu",
@@ -217,9 +217,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": false,
-    "lat": 10.032366,
-    "lng": 105.754053,
-    "approx": true
+    "lat": 10.041183,
+    "lng": 105.76252,
+    "facebook": "https://www.facebook.com/103578548008822"
   },
   {
     "id": "hadi-nailroom-ninh-kieu",
@@ -241,9 +241,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": false,
-    "lat": 10.030938,
-    "lng": 105.778642,
-    "approx": true
+    "lat": 10.030276,
+    "lng": 105.77726,
+    "facebook": "https://www.facebook.com/625901317283846"
   },
   {
     "id": "luminous-nails-ninh-kieu",
@@ -297,9 +297,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": true,
-    "lat": 10.034907,
-    "lng": 105.771828,
-    "approx": true
+    "lat": 10.034297,
+    "lng": 105.771988,
+    "facebook": "https://www.facebook.com/287903748591802"
   },
   {
     "id": "tu-spa-ninh-kieu",
@@ -381,9 +381,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": false,
-    "lat": 10.04347,
-    "lng": 105.778524,
-    "approx": true
+    "lat": 10.042235,
+    "lng": 105.77877,
+    "facebook": "https://www.facebook.com/105857720951610"
   },
   {
     "id": "kim-spa-beauty-relax-ninh-kieu",
@@ -919,10 +919,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": true,
-    "lat": 10.032643,
-    "lng": 105.753893,
-    "facebook": "https://www.facebook.com/30shineofficial",
-    "approx": true
+    "lat": 10.035691,
+    "lng": 105.756958,
+    "facebook": "https://www.facebook.com/30shineofficial"
   },
   {
     "id": "dong-tay-barbershop-1-dinh-tien-hoang-ninh-kieu",
@@ -1209,7 +1208,8 @@
     "embed": true,
     "lat": 10.020873,
     "lng": 105.770037,
-    "approx": true
+    "approx": true,
+    "facebook": "https://www.facebook.com/951118928081182"
   },
   {
     "id": "bb-barber-shop-mac-thien-tich-ninh-kieu",
@@ -1253,9 +1253,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": false,
-    "lat": 10.02115,
-    "lng": 105.769877,
-    "approx": true
+    "lat": 10.014549,
+    "lng": 105.762787,
+    "facebook": "https://www.facebook.com/1325704037293010"
   },
   {
     "id": "crewbarber-binh-thuy",
@@ -1304,5 +1304,3560 @@
     "lat": 10.02115,
     "lng": 105.769557,
     "approx": true
+  },
+  {
+    "id": "salon-ai-my-can-tho",
+    "name": "Salon Ái Mỹ",
+    "area": "binh-thuy",
+    "address": "317 Đ. Nguyễn Đệ, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0778 276 797",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/225519822224799"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.048693,
+    "lng": 105.763504,
+    "facebook": "https://www.facebook.com/225519822224799",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-nguyen-vo-can-tho",
+    "name": "Tiệm Tóc Nguyên Võ",
+    "area": "binh-thuy",
+    "address": "55 Đ. Đồng Văn Cống, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 149 769",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/634907070214816"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.05132,
+    "lng": 105.756401,
+    "facebook": "https://www.facebook.com/634907070214816",
+    "openData": true
+  },
+  {
+    "id": "traan-spa-can-tho",
+    "name": "TRAAN SPA",
+    "area": "binh-thuy",
+    "address": "Hẻm 61 Phạm Ngọc Hưng, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 301 308",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/297731364041935"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.048237,
+    "lng": 105.757294,
+    "facebook": "https://www.facebook.com/297731364041935",
+    "openData": true
+  },
+  {
+    "id": "medot-barbershop-cat-toc-nam-can-tho-can-tho",
+    "name": "MeDốt Barbershop - Cắt Tóc Nam Cần Thơ",
+    "area": "binh-thuy",
+    "address": "188 Võ Văn Kiệt, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0769 383 338",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/794301924099660"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.047857,
+    "lng": 105.759247,
+    "facebook": "https://www.facebook.com/794301924099660",
+    "openData": true
+  },
+  {
+    "id": "1966-barbershop-can-tho",
+    "name": "1966 Barbershop",
+    "area": "binh-thuy",
+    "address": "153a Trần Quang Diệu, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0763 197 939",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105525040968997"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.058943,
+    "lng": 105.759247,
+    "facebook": "https://www.facebook.com/105525040968997",
+    "openData": true
+  },
+  {
+    "id": "thien-barbershop-can-tho",
+    "name": "Thiện Barbershop",
+    "area": "binh-thuy",
+    "address": "49 Đường Đồng Văn Cống, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0915 835 464",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107596404090241"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.05118,
+    "lng": 105.756546,
+    "facebook": "https://www.facebook.com/107596404090241",
+    "openData": true
+  },
+  {
+    "id": "salon-biti-can-tho-can-tho",
+    "name": "Salon biti can thơ",
+    "area": "binh-thuy",
+    "address": "546/14 Đ. Cách Mạng Tháng 8, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 338 085",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/471137346340680"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.068777,
+    "lng": 105.757179,
+    "facebook": "https://www.facebook.com/471137346340680",
+    "openData": true
+  },
+  {
+    "id": "thanh-barber-shop-can-tho",
+    "name": "Thanh Barber Shop",
+    "area": "binh-thuy",
+    "address": "583G Trần Quang Diệu, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 808 623",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108364308902142"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.058611,
+    "lng": 105.765045,
+    "facebook": "https://www.facebook.com/108364308902142",
+    "openData": true
+  },
+  {
+    "id": "mr-brothers-barberhouse-can-tho",
+    "name": "Mr Brothers barberhouse",
+    "area": "binh-thuy",
+    "address": "84 Đ. Nguyễn Đệ, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 578 955",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110120798396808"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.049028,
+    "lng": 105.763969,
+    "facebook": "https://www.facebook.com/110120798396808",
+    "openData": true
+  },
+  {
+    "id": "khuong-a-au-hair-salon-can-tho",
+    "name": "Khương Á Âu Hair Salon",
+    "area": "binh-thuy",
+    "address": "190 Đương Lê Hồng Phong, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0988 841 078",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106121767862806"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.100643,
+    "lng": 105.705429,
+    "facebook": "https://www.facebook.com/106121767862806",
+    "openData": true
+  },
+  {
+    "id": "nhung-nails-can-tho",
+    "name": "Nhung Nails",
+    "area": "binh-thuy",
+    "address": "52 Đường Đồng Văn Cống, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 123 947",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100333594922892"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.054973,
+    "lng": 105.760727,
+    "facebook": "https://www.facebook.com/100333594922892",
+    "openData": true
+  },
+  {
+    "id": "flamingo-nails-can-tho",
+    "name": "Flamingo Nails",
+    "area": "binh-thuy",
+    "address": "42 Đường Phạm Ngọc Hưng, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 431 343",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105794594493342"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.047533,
+    "lng": 105.757721,
+    "facebook": "https://www.facebook.com/105794594493342",
+    "openData": true
+  },
+  {
+    "id": "massage-gia-dinh-huong-sen-18-can-tho",
+    "name": "Massage Gia Đình Hương Sen 18",
+    "area": "binh-thuy",
+    "address": "242 Võ Văn Kiệt, Cần Thơ",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0987 810 700",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103828295805240"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.04747,
+    "lng": 105.760086,
+    "facebook": "https://www.facebook.com/103828295805240",
+    "openData": true
+  },
+  {
+    "id": "sato-hair-salon-30-nguyen-de-an-thoi-can-tho-can-tho",
+    "name": "SATO HAIR SALON - 30 Nguyễn Đệ, An Thới, Cần Thơ",
+    "area": "binh-thuy",
+    "address": "30 Đường Nguyễn Đệ, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 085 022",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/369367306260283"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.05087,
+    "lng": 105.768776,
+    "facebook": "https://www.facebook.com/369367306260283",
+    "openData": true
+  },
+  {
+    "id": "trang-nail-can-tho",
+    "name": "Trang Nail",
+    "area": "binh-thuy",
+    "address": "32/8 Đ. Bùi Hữu Nghĩa, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0969 541 353",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108097340852677"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.07021,
+    "lng": 105.751991,
+    "facebook": "https://www.facebook.com/108097340852677",
+    "openData": true
+  },
+  {
+    "id": "spa-sac-xuan-can-tho",
+    "name": "Spa Sắc Xuân",
+    "area": "binh-thuy",
+    "address": "63 Đ. Ngọc Sứ, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0983 911 411",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1639563619670498"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.056398,
+    "lng": 105.758118,
+    "facebook": "https://www.facebook.com/1639563619670498",
+    "openData": true
+  },
+  {
+    "id": "spa-tram-nguyen-can-tho",
+    "name": "Spa Trâm Nguyễn",
+    "area": "binh-thuy",
+    "address": "137/14 Võ Văn Kiệt, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0768 882 262",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2057029034350647"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.046741,
+    "lng": 105.761345,
+    "facebook": "https://www.facebook.com/2057029034350647",
+    "openData": true
+  },
+  {
+    "id": "cat-toc-nam-hl-barber-shop-can-tho",
+    "name": "Cắt Tóc Nam - HL BARBER SHOP",
+    "area": "binh-thuy",
+    "address": "110 Nguyễn Chí Thanh, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0373 868 351",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/232870019917078"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.097838,
+    "lng": 105.714745,
+    "facebook": "https://www.facebook.com/232870019917078",
+    "openData": true
+  },
+  {
+    "id": "crew-hn-barbershop-can-tho",
+    "name": "Crew HN Barbershop",
+    "area": "binh-thuy",
+    "address": "175 Đ. Đồng Văn Cống, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 515 519",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100254752207915"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.053893,
+    "lng": 105.757973,
+    "facebook": "https://www.facebook.com/100254752207915",
+    "openData": true
+  },
+  {
+    "id": "spa-beauty-kp-can-tho",
+    "name": "Spa Beauty KP",
+    "area": "binh-thuy",
+    "address": "268 Đường Đồng Văn Cống, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0333 255 355",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108446580568412"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.054133,
+    "lng": 105.760033,
+    "facebook": "https://www.facebook.com/108446580568412",
+    "openData": true
+  },
+  {
+    "id": "1997-barber-shop-can-tho-can-tho",
+    "name": "1997 barber shop Cần Thơ",
+    "area": "binh-thuy",
+    "address": "A3/6, Lê Hồng Phong, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 809 311",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/273912669128121"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.100475,
+    "lng": 105.703453,
+    "facebook": "https://www.facebook.com/273912669128121",
+    "openData": true
+  },
+  {
+    "id": "spa-ha-nguyen-can-tho",
+    "name": "SPA HÀ Nguyễn",
+    "area": "binh-thuy",
+    "address": "125A Mậu Thân nối dài (hẻm Lò Nhôm cũ), bên hông Trường Cao đẳng Y tế., Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 855 368",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/357102941468550"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.051669,
+    "lng": 105.752838,
+    "facebook": "https://www.facebook.com/357102941468550",
+    "openData": true
+  },
+  {
+    "id": "beauty-salon-kim-thi-can-tho",
+    "name": "Beauty Salon Kim Thi",
+    "area": "binh-thuy",
+    "address": "20 Lê Quang Chiểu, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 238 366",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1493015964343425"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.064668,
+    "lng": 105.756058,
+    "facebook": "https://www.facebook.com/1493015964343425",
+    "openData": true
+  },
+  {
+    "id": "salon-huynh-thua-can-tho",
+    "name": "Salon Huỳnh Thừa",
+    "area": "binh-thuy",
+    "address": "127 Đ. Mậu Thân, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 687 252",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/252000764664619"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.045964,
+    "lng": 105.763123,
+    "facebook": "https://www.facebook.com/252000764664619",
+    "openData": true
+  },
+  {
+    "id": "massage-gia-dinh-can-tho-can-tho",
+    "name": "Massage Gia Đình Cần Thơ",
+    "area": "binh-thuy",
+    "address": "53 Võ Văn Kiệt, Cần Thơ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://massagegiadinhcantho.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0773 347 755",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109938558275933"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.044679,
+    "lng": 105.763245,
+    "facebook": "https://www.facebook.com/109938558275933",
+    "openData": true
+  },
+  {
+    "id": "salon-hair-nguyen-de-can-tho",
+    "name": "Salon Hair Nguyễn Đệ",
+    "area": "binh-thuy",
+    "address": "567 Đường Trần Quang Diệu, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 544 255",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1514531215543542"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.058543,
+    "lng": 105.762627,
+    "facebook": "https://www.facebook.com/1514531215543542",
+    "openData": true
+  },
+  {
+    "id": "kims-house-spa-can-tho",
+    "name": "Kim’s House Spa",
+    "area": "binh-thuy",
+    "address": "45C/9 Đường Lê Hồng Phong, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 380 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110157610359372"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.075106,
+    "lng": 105.74955,
+    "facebook": "https://www.facebook.com/110157610359372",
+    "openData": true
+  },
+  {
+    "id": "den-barbershop-can-tho",
+    "name": "Đến barbershop",
+    "area": "binh-thuy",
+    "address": "29 Đ. Xuân Hồng, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 356 680",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/826487560553188"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.017354,
+    "lng": 105.737518,
+    "facebook": "https://www.facebook.com/826487560553188",
+    "openData": true
+  },
+  {
+    "id": "dong-tay-barbershop-can-tho",
+    "name": "Đông Tây Barbershop",
+    "area": "binh-thuy",
+    "address": "25 Đương Lê Hồng Phong, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://dongtaybarbershop.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0399 271 227",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101546412913997"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.074121,
+    "lng": 105.750595,
+    "facebook": "https://www.facebook.com/101546412913997",
+    "openData": true
+  },
+  {
+    "id": "spa-thanh-thuy-can-tho",
+    "name": "Spa Thanh Thúy",
+    "area": "binh-thuy",
+    "address": "78 Đường Huỳnh Phan Hộ, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 035 155",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2143754699052707"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.0805,
+    "lng": 105.730728,
+    "facebook": "https://www.facebook.com/2143754699052707",
+    "openData": true
+  },
+  {
+    "id": "tuyet-huong-salon-beauty-spa-can-tho",
+    "name": "Tuyết Hương salon Beauty & spa",
+    "area": "binh-thuy",
+    "address": "33A Đường Nguyễn Truyền Thanh, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 943 159",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/419711248617743"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.074056,
+    "lng": 105.749283,
+    "facebook": "https://www.facebook.com/419711248617743",
+    "openData": true
+  },
+  {
+    "id": "my-quynh-beauty-and-wellness-spa-can-tho",
+    "name": "Mỹ Quỳnh Beauty and Wellness Spa",
+    "area": "binh-thuy",
+    "address": "398 Đ. Bùi Hữu Nghĩa, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 024 819",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100636502710388"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.063539,
+    "lng": 105.738251,
+    "facebook": "https://www.facebook.com/100636502710388",
+    "openData": true
+  },
+  {
+    "id": "hieu-barber-shop-9-cat-toc-nam-can-tho-can-tho",
+    "name": "Hiếu Barber Shop 9 - Cắt tóc nam Cần Thơ",
+    "area": "binh-thuy",
+    "address": "64 Đ. Đồng Văn Cống, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0977 108 088",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/820742541128009"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.051512,
+    "lng": 105.756622,
+    "facebook": "https://www.facebook.com/820742541128009",
+    "openData": true
+  },
+  {
+    "id": "pk-barbershop-can-tho",
+    "name": "Pk Barbershop",
+    "area": "binh-thuy",
+    "address": "509 Đ. Nguyễn Văn Linh, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0349 448 371",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/394953001283054"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.036451,
+    "lng": 105.745415,
+    "facebook": "https://www.facebook.com/394953001283054",
+    "openData": true
+  },
+  {
+    "id": "lyn-spa-ca-mau-can-tho",
+    "name": "Lyn Spa Cà Mau",
+    "area": "binh-thuy",
+    "address": "112 Đường Nguyễn Đệ, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 337 379",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/223929292907896"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.064099,
+    "lng": 105.753067,
+    "facebook": "https://www.facebook.com/223929292907896",
+    "openData": true
+  },
+  {
+    "id": "amy-nailroom-nailbox-can-tho",
+    "name": "AMY NailRoom & NailBox",
+    "area": "binh-thuy",
+    "address": "516 Đường Nguyễn Văn Linh, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 131 728",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/158956357621725"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.03904,
+    "lng": 105.742416,
+    "facebook": "https://www.facebook.com/158956357621725",
+    "openData": true
+  },
+  {
+    "id": "t-h-hair-mens-can-tho",
+    "name": "T & H Hair Men’S",
+    "area": "binh-thuy",
+    "address": "19 Nguyễn Thị Tính, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 991 780",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/978666378656827"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.055564,
+    "lng": 105.770897,
+    "facebook": "https://www.facebook.com/978666378656827",
+    "openData": true
+  },
+  {
+    "id": "nail-and-beauty-ai-ny-can-tho",
+    "name": "Nail and Beauty Ái NY",
+    "area": "binh-thuy",
+    "address": "200 Nguyễn Chí Thanh, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 440 700",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109782583779364"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.092116,
+    "lng": 105.710411,
+    "facebook": "https://www.facebook.com/109782583779364",
+    "openData": true
+  },
+  {
+    "id": "minh-thanh-haircut-for-men-can-tho",
+    "name": "MINH THẠNH haircut for MEN",
+    "area": "binh-thuy",
+    "address": "400A - VÀNH ĐAI PHI TRƯỜNG - QUẬN BÌNH THỦY - TP . CẦN THƠ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0926 232 720",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1611927169102296"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.053321,
+    "lng": 105.757065,
+    "facebook": "https://www.facebook.com/1611927169102296",
+    "openData": true
+  },
+  {
+    "id": "nha-spa-can-tho",
+    "name": "Nhã Spa",
+    "area": "binh-thuy",
+    "address": "2 Đường Số 2, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0789 883 203",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/675760805620819"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.002789,
+    "lng": 105.798607,
+    "facebook": "https://www.facebook.com/675760805620819",
+    "openData": true
+  },
+  {
+    "id": "han-duong-spa-can-tho",
+    "name": "HÂN DƯƠNg Spa",
+    "area": "binh-thuy",
+    "address": "227 Đường Bùi Hữu Nghĩa, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 792 830",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2095718830674013"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.066938,
+    "lng": 105.749199,
+    "facebook": "https://www.facebook.com/2095718830674013",
+    "openData": true
+  },
+  {
+    "id": "trung-nguyen-hair-studio-can-tho",
+    "name": "Trung Nguyễn Hair Studio",
+    "area": "binh-thuy",
+    "address": "128 Đương Lê Hồng Phong, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 850 046",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/685990424599196"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.091216,
+    "lng": 105.726982,
+    "facebook": "https://www.facebook.com/685990424599196",
+    "openData": true
+  },
+  {
+    "id": "xinh-xinh-spa-nail-can-tho",
+    "name": "Xinh Xinh Spa - Nail",
+    "area": "binh-thuy",
+    "address": "591 Đ. Bùi Hữu Nghĩa, Cần Thơ",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0707 903 564",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2169191270060361"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.063166,
+    "lng": 105.737389,
+    "facebook": "https://www.facebook.com/2169191270060361",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-bao-can-tho",
+    "name": "Hair Salon Bảo",
+    "area": "binh-thuy",
+    "address": "174 Đường Lê Hồng Phong, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 767 595",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/749878075369902"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.09135,
+    "lng": 105.726807,
+    "facebook": "https://www.facebook.com/749878075369902",
+    "openData": true
+  },
+  {
+    "id": "tiem-nail-1994-can-tho",
+    "name": "Tiệm nail 1994",
+    "area": "binh-thuy",
+    "address": "4 Đường Bùi Hữu Nghĩa, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 916 178",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101315479116284"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.070116,
+    "lng": 105.752182,
+    "facebook": "https://www.facebook.com/101315479116284",
+    "openData": true
+  },
+  {
+    "id": "ngoc-minnie-spa-can-tho",
+    "name": "Ngoc Minnie Spa",
+    "area": "cai-rang",
+    "address": "128 Đường B5, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0794 993 997",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1145843595558917"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.020374,
+    "lng": 105.788971,
+    "facebook": "https://www.facebook.com/1145843595558917",
+    "openData": true
+  },
+  {
+    "id": "moc-huong-spa-can-tho",
+    "name": "Mộc Hương Spa",
+    "area": "cai-rang",
+    "address": "28 G8 Lê Nhựt Tảo, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0772 854 646",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111796680585985"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.005033,
+    "lng": 105.806633,
+    "facebook": "https://www.facebook.com/111796680585985",
+    "openData": true
+  },
+  {
+    "id": "2t-barber-shop-can-tho",
+    "name": "2T Barber Shop",
+    "area": "cai-rang",
+    "address": "70 Đ. Trương Vĩnh Nguyên, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0974 266 610",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100473479522402"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.98951,
+    "lng": 105.759476,
+    "facebook": "https://www.facebook.com/100473479522402",
+    "openData": true
+  },
+  {
+    "id": "hieu-barber-shop-7-can-tho",
+    "name": "Hiếu BarBer Shop 7",
+    "area": "cai-rang",
+    "address": "68A Đường Trần Chiên, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0977 108 088",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107518598803979"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.0007,
+    "lng": 105.758102,
+    "facebook": "https://www.facebook.com/107518598803979",
+    "openData": true
+  },
+  {
+    "id": "vien-toc-nguyen-luan-can-tho",
+    "name": "Viện Tóc Nguyễn Luân",
+    "area": "cai-rang",
+    "address": "626B Khu Vực 3, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0918 972 447",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1631225707206739"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.028124,
+    "lng": 105.778061,
+    "facebook": "https://www.facebook.com/1631225707206739",
+    "openData": true
+  },
+  {
+    "id": "phuong-beauty-spa-can-tho-can-tho",
+    "name": "Phượng Beauty Spa Cần Thơ",
+    "area": "cai-rang",
+    "address": "48 Đường Số 10, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 770 767",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106974008661993"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.006211,
+    "lng": 105.793083,
+    "facebook": "https://www.facebook.com/106974008661993",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-thanh-long-can-tho",
+    "name": "Hair salon thanh long",
+    "area": "cai-rang",
+    "address": "Hair salon Thanh long 46/9 đường trần chiên , lê bình, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 680 773",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/116957798126978"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.00202,
+    "lng": 105.75621,
+    "facebook": "https://www.facebook.com/116957798126978",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-khoa-barbershop-can-tho",
+    "name": "Tiệm tóc Khoa Barbershop",
+    "area": "cai-rang",
+    "address": "447 Đ. Phạm Hùng, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0702 857 424",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109454198398308"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.002769,
+    "lng": 105.750908,
+    "facebook": "https://www.facebook.com/109454198398308",
+    "openData": true
+  },
+  {
+    "id": "ngoc-chau-beauty-health-spa-co-so-3-can-tho",
+    "name": "Ngọc Châu Beauty & Health Spa cơ sở 3",
+    "area": "cai-rang",
+    "address": "403 Đường Lê Bình, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0827 101 289",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1945005489125280"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 21.085249,
+    "lng": 105.784172,
+    "facebook": "https://www.facebook.com/1945005489125280",
+    "openData": true
+  },
+  {
+    "id": "ngo-tuan-barber-shop-can-tho",
+    "name": "NgÔ TuẤN Barber Shop",
+    "area": "cai-rang",
+    "address": "82 Đ. A2, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0377 686 961",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/475660455625984"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.020747,
+    "lng": 105.784035,
+    "facebook": "https://www.facebook.com/475660455625984",
+    "openData": true
+  },
+  {
+    "id": "bb-mai-spa-can-tho-11b2-hung-phu1-can-tho",
+    "name": "BB MAI SPA cần thơ 11b2 hưng phú1",
+    "area": "cai-rang",
+    "address": "Đường B2, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 211 339",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/295773437590089"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.022479,
+    "lng": 105.787308,
+    "facebook": "https://www.facebook.com/295773437590089",
+    "openData": true
+  },
+  {
+    "id": "thuy-moc-spa-can-tho",
+    "name": "Thủy Mộc Spa",
+    "area": "cai-rang",
+    "address": "17 Đường Hoàng Văn Thái, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 977 414",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100268939349368"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.017935,
+    "lng": 105.786491,
+    "facebook": "https://www.facebook.com/100268939349368",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-h2p-can-tho",
+    "name": "Hair Salon H2P",
+    "area": "cai-rang",
+    "address": "94 Đường B12, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0777 813 692",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100853753031806"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.016338,
+    "lng": 105.787399,
+    "facebook": "https://www.facebook.com/100853753031806",
+    "openData": true
+  },
+  {
+    "id": "kayla-spa-can-tho",
+    "name": "Kayla Spa",
+    "area": "cai-rang",
+    "address": "20 Cao Minh Lộc, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0902 945 989",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103061738984985"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.00359,
+    "lng": 105.801231,
+    "facebook": "https://www.facebook.com/103061738984985",
+    "openData": true
+  },
+  {
+    "id": "t-t-barber-nail-cai-rang-can-tho",
+    "name": "T & T Barber Nail Cái Răng",
+    "area": "cai-rang",
+    "address": "ĐƯỜNG SỐ 2, CHUNG CƯ NAM LONG, KDC NAM LONG, HƯNG PHÚ, CÁI RĂNG (CĂN 1.10), Cần Thơ",
+    "services": [
+      "lam-nail",
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0906 969 670",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/911837698838901"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.99886,
+    "lng": 105.752243,
+    "facebook": "https://www.facebook.com/911837698838901",
+    "openData": true
+  },
+  {
+    "id": "salon-duyen-anh-can-tho",
+    "name": "Salon Duyên Anh",
+    "area": "cai-rang",
+    "address": "492 Trần Hưng Đạo, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 111 725",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111548900555876"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.001994,
+    "lng": 105.752052,
+    "facebook": "https://www.facebook.com/111548900555876",
+    "openData": true
+  },
+  {
+    "id": "ngoc-tram-nails-can-tho",
+    "name": "Ngọc trâm nails",
+    "area": "cai-rang",
+    "address": "236 Đường Trần Hưng Đạo, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0777 224 976",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113033083735550"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.993196,
+    "lng": 105.751869,
+    "facebook": "https://www.facebook.com/113033083735550",
+    "openData": true
+  },
+  {
+    "id": "dua-care-spa-can-tho",
+    "name": "Dứa Care spa",
+    "area": "cai-rang",
+    "address": "159 Đường D6, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 137 911",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101019988496962"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.001527,
+    "lng": 105.771278,
+    "facebook": "https://www.facebook.com/101019988496962",
+    "openData": true
+  },
+  {
+    "id": "tuyet-nghi-spa-can-tho",
+    "name": "Tuyết Nghi Spa",
+    "area": "cai-rang",
+    "address": "A11 - 32 Đường số 1, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0946 285 886",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/196213606911880"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.984797,
+    "lng": 105.759628,
+    "facebook": "https://www.facebook.com/196213606911880",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-an-toc-viet-can-tho",
+    "name": "Hair Salon An Tóc Việt",
+    "area": "cai-rang",
+    "address": "58 Đ. Bùi Quang Trinh, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 228 250",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/248659359405769"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.001671,
+    "lng": 105.803673,
+    "facebook": "https://www.facebook.com/248659359405769",
+    "openData": true
+  },
+  {
+    "id": "nhu-nhu-spa-lam-dep-kdc-586-can-tho",
+    "name": "Như Như spa - làm đẹp KDC 586",
+    "area": "cai-rang",
+    "address": "KHU DÂN CƯ 586, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0355 538 341",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109451094780715"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.038689,
+    "lng": 105.757828,
+    "facebook": "https://www.facebook.com/109451094780715",
+    "openData": true
+  },
+  {
+    "id": "cali-spa-can-tho",
+    "name": "CALI SPA",
+    "area": "cai-rang",
+    "address": "A7-8 Đường số 7, KDC Hoàng Quân, KV Thạnh Mỹ, P Thường Thạnh, Cái Răng, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978 640 286",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2039498869634398"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.005496,
+    "lng": 105.790054,
+    "facebook": "https://www.facebook.com/2039498869634398",
+    "openData": true
+  },
+  {
+    "id": "carol-beauty-spa-can-tho",
+    "name": "Carol Beauty Spa",
+    "area": "cai-rang",
+    "address": "90 Đường Trần Văn Sắc, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0902 811 814",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1702370579792627"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.00488,
+    "lng": 105.794281,
+    "facebook": "https://www.facebook.com/1702370579792627",
+    "openData": true
+  },
+  {
+    "id": "sis-house-goi-dau-cham-soc-toc-can-tho",
+    "name": "SIS HOUSE - Gội đầu & Chăm sóc tóc",
+    "area": "cai-rang",
+    "address": "56 Đường Lý Thái Tổ, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 345 255",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103398688081275"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.02102,
+    "lng": 105.788315,
+    "facebook": "https://www.facebook.com/103398688081275",
+    "openData": true
+  },
+  {
+    "id": "nguyen-hair-salon-can-tho",
+    "name": "Nguyên Hair Salon",
+    "area": "cai-rang",
+    "address": "1.10 đường số 2 KDC Nam Long, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 715 707",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103856755563774"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.006765,
+    "lng": 105.785332,
+    "facebook": "https://www.facebook.com/103856755563774",
+    "openData": true
+  },
+  {
+    "id": "barbershop-hoang-chau-can-tho",
+    "name": "Barbershop Hoàng Châu",
+    "area": "cai-rang",
+    "address": "75 Khu Vực 11, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 687 347",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/576547986152765"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.02862,
+    "lng": 105.80497,
+    "facebook": "https://www.facebook.com/576547986152765",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-goi-dau-nail-dung-nguyen-can-tho",
+    "name": "Tiệm Tóc - Gội Đầu - Nail Dung Nguyễn",
+    "area": "cai-rang",
+    "address": "Chung cư Nam Long, Đ. Số 4, Cần Thơ",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0961 566 565",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/126293737239851"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.006106,
+    "lng": 105.783661,
+    "facebook": "https://www.facebook.com/126293737239851",
+    "openData": true
+  },
+  {
+    "id": "chi-phuong-nails-can-tho",
+    "name": "Chi phương nails",
+    "area": "cai-rang",
+    "address": "254B, kv thạnh thắng, phường phú thứ, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 732 246",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1033524203188882"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.001948,
+    "lng": 105.80291,
+    "facebook": "https://www.facebook.com/1033524203188882",
+    "openData": true
+  },
+  {
+    "id": "chanh-day-barbershop-can-tho",
+    "name": "CHANH DÂY Barbershop",
+    "area": "cai-rang",
+    "address": "15 Đường Nguyễn Văn Quy, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 979 122",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1080243971843418"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.96956,
+    "lng": 105.809715,
+    "facebook": "https://www.facebook.com/1080243971843418",
+    "openData": true
+  },
+  {
+    "id": "hot-toc-vinh-quang-can-tho",
+    "name": "Hớt tóc Vinh Quang",
+    "area": "cai-rang",
+    "address": "80 Trần Văn Trà, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0915 468 354",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100640341440468"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.01758,
+    "lng": 105.786522,
+    "facebook": "https://www.facebook.com/100640341440468",
+    "openData": true
+  },
+  {
+    "id": "tiem-cat-toc-dam-me-06-kv-thanh-hue-cai-rang-can-t-can-tho",
+    "name": "Tiệm Cắt Tóc Đam Mê 06 KV Thạnh Huề - Cái Răng - Cần Thơ",
+    "area": "cai-rang",
+    "address": "6 Hẻm 5 Nguyễn Trãi, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 510 550",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/897400290118295"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.028008,
+    "lng": 105.804176,
+    "facebook": "https://www.facebook.com/897400290118295",
+    "openData": true
+  },
+  {
+    "id": "huynh-nail-thuy-huynh-can-tho",
+    "name": "Huỳnh Nail -thuý Huỳnh",
+    "area": "cai-rang",
+    "address": "44C Đường Trương Vĩnh Nguyên, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 249 647",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1007919369063899"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.992538,
+    "lng": 105.758606,
+    "facebook": "https://www.facebook.com/1007919369063899",
+    "openData": true
+  },
+  {
+    "id": "nhu-ngoc-nail-can-tho",
+    "name": "Như Ngọc Nail",
+    "area": "cai-rang",
+    "address": "378d Lê Bình, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0799 908 729",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1458455857711329"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.998391,
+    "lng": 105.754875,
+    "facebook": "https://www.facebook.com/1458455857711329",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-ngoc-bich-can-tho",
+    "name": "Salon tóc ngọc bích",
+    "area": "cai-rang",
+    "address": "Kiot 22, đường, Đ. Bùi Quang Trinh, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0917 979 837",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2208479415898371"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.00604,
+    "lng": 105.809006,
+    "facebook": "https://www.facebook.com/2208479415898371",
+    "openData": true
+  },
+  {
+    "id": "truong-gia-spa-goi-dau-duong-sinh-can-tho",
+    "name": "Trương Gia Spa-Gội Đầu Dưỡng Sinh",
+    "area": "cai-rang",
+    "address": "26 TRẦN MINH SƠN, PHƯỜNG TÂN AN, Cần Thơ",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0857 331 199",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113929274948524"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.038589,
+    "lng": 105.749596,
+    "facebook": "https://www.facebook.com/113929274948524",
+    "openData": true
+  },
+  {
+    "id": "d-u-c-barber-house-can-tho",
+    "name": "D.U.C Barber House",
+    "area": "cai-rang",
+    "address": "Trần Chiên/430 Lê Bình, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0867 066 707",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/171844359356769"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.997922,
+    "lng": 105.760284,
+    "facebook": "https://www.facebook.com/171844359356769",
+    "openData": true
+  },
+  {
+    "id": "nguyen-thanh-salon-toc-can-tho",
+    "name": "Nguyễn Thanh Salon Tóc",
+    "area": "cai-rang",
+    "address": "424-tổ 9-ấp tân an-phường Thuận Hưng-Quận Thốt nốt-tp Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0794 344 478",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109351892084831"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.998966,
+    "lng": 105.77153,
+    "facebook": "https://www.facebook.com/109351892084831",
+    "openData": true
+  },
+  {
+    "id": "toan-barbershop-can-tho-can-tho",
+    "name": "Toàn BarberShop Cần Thơ",
+    "area": "cai-rang",
+    "address": "379H Đường Lê Bình, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 518 893",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1917539178468235"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.99848,
+    "lng": 105.754517,
+    "facebook": "https://www.facebook.com/1917539178468235",
+    "openData": true
+  },
+  {
+    "id": "hieu-barber-shop-5-can-tho",
+    "name": "Hiếu Barber Shop 5",
+    "area": "ninh-kieu",
+    "address": "84A Đường Cách Mạng Tháng 8, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0977 108 088",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102976241232480"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.05427,
+    "lng": 105.771568,
+    "facebook": "https://www.facebook.com/102976241232480",
+    "openData": true
+  },
+  {
+    "id": "toc-nam-dep-phong-bvb-can-tho-can-tho",
+    "name": "Tóc Nam Đẹp Phong BvB Cần Thơ",
+    "area": "ninh-kieu",
+    "address": "398e Nguyễn Văn Cừ Nối Dài, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "http://phongbvb.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0812 941 555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109124221875649"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.035462,
+    "lng": 105.75705,
+    "facebook": "https://www.facebook.com/109124221875649",
+    "openData": true
+  },
+  {
+    "id": "giang-bac-barbershop-hair-care-can-tho",
+    "name": "Giang Bac Barbershop & Hair Care",
+    "area": "ninh-kieu",
+    "address": "GIANG BẮC BARBERSHOP, 79 Đ. Mậu Thân, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0974 077 078",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/442606729121488"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.043118,
+    "lng": 105.76532,
+    "facebook": "https://www.facebook.com/442606729121488",
+    "openData": true
+  },
+  {
+    "id": "anh-s-barbershop-can-tho",
+    "name": "Anh's Barbershop",
+    "area": "ninh-kieu",
+    "address": "67 Đ. Trần Phú, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0972 338 807",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107289942022536"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.046476,
+    "lng": 105.781372,
+    "facebook": "https://www.facebook.com/107289942022536",
+    "openData": true
+  },
+  {
+    "id": "hairsalon-tuan-anh-can-tho",
+    "name": "HairSalon Tuấn Anh",
+    "area": "ninh-kieu",
+    "address": "1 Hoàng Văn Thụ, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0968 231 722",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/243189669460462"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.041606,
+    "lng": 105.783379,
+    "facebook": "https://www.facebook.com/243189669460462",
+    "openData": true
+  },
+  {
+    "id": "salon-uyen-trinh-can-tho",
+    "name": "Salon Uyên Trinh",
+    "area": "ninh-kieu",
+    "address": "179c Đ. Huỳnh Thúc Kháng, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 900 906",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/518073401942868"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.03923,
+    "lng": 105.771057,
+    "facebook": "https://www.facebook.com/518073401942868",
+    "openData": true
+  },
+  {
+    "id": "update-hair-salon-can-tho",
+    "name": "Update Hair Salon",
+    "area": "ninh-kieu",
+    "address": "70b Đ. Bế Văn Đàn, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0896 695 242",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1597432163892154"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.049702,
+    "lng": 105.768288,
+    "facebook": "https://www.facebook.com/1597432163892154",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-makeup-huy-can-tho",
+    "name": "Hair Salon Makeup Huy",
+    "area": "ninh-kieu",
+    "address": "110 Đ. Nguyễn Đức Cảnh, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 836 983",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1721687074742141"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.044632,
+    "lng": 105.783722,
+    "facebook": "https://www.facebook.com/1721687074742141",
+    "openData": true
+  },
+  {
+    "id": "an-chau-hair-salon-can-tho",
+    "name": "An ChÂU Hair Salon",
+    "area": "ninh-kieu",
+    "address": "238 Đường 30/4, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0906 197 599",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/380945802025211"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.018646,
+    "lng": 105.767006,
+    "facebook": "https://www.facebook.com/380945802025211",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-nice-can-tho",
+    "name": "Hair Salon Nice",
+    "area": "ninh-kieu",
+    "address": "Số 146 Đ. 3 Tháng 2, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0332 773 939",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/404231616655760"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.027325,
+    "lng": 105.770081,
+    "facebook": "https://www.facebook.com/404231616655760",
+    "openData": true
+  },
+  {
+    "id": "ngo-linh-barber-shop-can-tho",
+    "name": "Ngô Linh Barber Shop",
+    "area": "ninh-kieu",
+    "address": "3 Đ. Cách Mạng Tháng 8, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 080 799",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/445900669078958"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.046103,
+    "lng": 105.779167,
+    "facebook": "https://www.facebook.com/445900669078958",
+    "openData": true
+  },
+  {
+    "id": "cat-toc-duyanh-can-tho",
+    "name": "Cắt Tóc DuyAnh",
+    "area": "ninh-kieu",
+    "address": "49A Búng Xáng, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 380 951",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1972944186274262"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.025151,
+    "lng": 105.766983,
+    "facebook": "https://www.facebook.com/1972944186274262",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-giang-son-can-tho",
+    "name": "Hair Salon Giang Sơn",
+    "area": "ninh-kieu",
+    "address": "239 Đ. Nguyễn Văn Cừ, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 362 803",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/337196860448789"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.047528,
+    "lng": 105.769371,
+    "facebook": "https://www.facebook.com/337196860448789",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-le-cao-can-tho",
+    "name": "Hair Salon Lê Cao",
+    "area": "ninh-kieu",
+    "address": "117A Phạm Ngũ Lão, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0983 339 950",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1211643435647825"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.044343,
+    "lng": 105.774445,
+    "facebook": "https://www.facebook.com/1211643435647825",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tran-dien-can-tho",
+    "name": "Hair Salon Trần Điền",
+    "area": "ninh-kieu",
+    "address": "45 Đường Ngô Văn Sở, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 866 840",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1512284245704474"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.034455,
+    "lng": 105.776352,
+    "facebook": "https://www.facebook.com/1512284245704474",
+    "openData": true
+  },
+  {
+    "id": "vien-toc-duc-anh-can-tho",
+    "name": "Viện Tóc Đức Anh",
+    "area": "ninh-kieu",
+    "address": "76 trần việt châu , An Hòa, Ninh Kiều, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 022 599",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104404687714287"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.043604,
+    "lng": 105.77375,
+    "facebook": "https://www.facebook.com/104404687714287",
+    "openData": true
+  },
+  {
+    "id": "hoai-my-spa-beauty-can-tho",
+    "name": "Hoài Mỹ Spa & Beauty",
+    "area": "ninh-kieu",
+    "address": "13 Đường Mạc Thiên Tích, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0762 923 623",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/248690068861390"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.029915,
+    "lng": 105.774788,
+    "facebook": "https://www.facebook.com/248690068861390",
+    "openData": true
+  },
+  {
+    "id": "an-hair-salon-can-tho",
+    "name": "An Hair Salon",
+    "area": "ninh-kieu",
+    "address": "33 Lê Duẫn, Cần Thơ",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0399 419 808",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104191850959520"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.038937,
+    "lng": 105.768608,
+    "facebook": "https://www.facebook.com/104191850959520",
+    "openData": true
+  },
+  {
+    "id": "medot-barbershop-can-tho-can-tho-can-tho",
+    "name": "MEDỐT barbershop Cần Thơ | Can Tho",
+    "area": "ninh-kieu",
+    "address": "2B Đ. Đinh Tiên Hoàng, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0931 897 129",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111761660607837"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.043348,
+    "lng": 105.779396,
+    "facebook": "https://www.facebook.com/111761660607837",
+    "openData": true
+  },
+  {
+    "id": "thuong-spa-can-tho",
+    "name": "Thương Spa",
+    "area": "ninh-kieu",
+    "address": "56/13 LÊ ANH XUÂN ( Địa chỉ mới dời về tại nhà, Thương chăm sóc 1:1 trực tiếp), Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 496 707",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/336561983450719"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.044107,
+    "lng": 105.777496,
+    "facebook": "https://www.facebook.com/336561983450719",
+    "openData": true
+  },
+  {
+    "id": "kassy-spa-can-tho",
+    "name": "Kassy spa",
+    "area": "ninh-kieu",
+    "address": "22/24 Trần Quang Khải, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0339 030 903",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/114158274600328"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.044274,
+    "lng": 105.782646,
+    "facebook": "https://www.facebook.com/114158274600328",
+    "openData": true
+  },
+  {
+    "id": "dat-barbershop-can-tho",
+    "name": "DAT Barbershop",
+    "area": "ninh-kieu",
+    "address": "116A Đ. Trần Hưng Đạo, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0985 550 108",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/417283048685841"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.037538,
+    "lng": 105.776108,
+    "facebook": "https://www.facebook.com/417283048685841",
+    "openData": true
+  },
+  {
+    "id": "hakachi-spa-can-tho-chuyen-seo-ro-mun-nam-tan-nhan-can-tho",
+    "name": "HakaChi SPA CẦN THƠ - Chuyên Sẹo Rỗ, Mụn, Nám, Tàn Nhang",
+    "area": "ninh-kieu",
+    "address": "18/1 Hẻm 1 Khu 3, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0913 722 882",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/369676373791257"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.020934,
+    "lng": 105.755516,
+    "facebook": "https://www.facebook.com/369676373791257",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-le-vung-barber-shop-can-tho",
+    "name": "Tiệm Tóc Lê Vững Barber Shop",
+    "area": "ninh-kieu",
+    "address": "12/20 Nguyễn Văn Cừ Nối Dài, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 464 388",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1466560233377464"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.042129,
+    "lng": 105.76339,
+    "facebook": "https://www.facebook.com/1466560233377464",
+    "openData": true
+  },
+  {
+    "id": "hedo-beauty-skincare-and-spa-can-tho",
+    "name": "Hedo Beauty Skincare and Spa",
+    "area": "ninh-kieu",
+    "address": "53 Đ. Nguyễn Tri Phương, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 944 907",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1506243446084963"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.040062,
+    "lng": 105.756973,
+    "facebook": "https://www.facebook.com/1506243446084963",
+    "openData": true
+  },
+  {
+    "id": "spa-cat-tien-can-tho",
+    "name": "Spa Cat Tien",
+    "area": "ninh-kieu",
+    "address": "105 Trần Văn Khéo, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 365 565",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/433876546693224"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.045083,
+    "lng": 105.784813,
+    "facebook": "https://www.facebook.com/433876546693224",
+    "openData": true
+  },
+  {
+    "id": "trung-timber-barber-shop-can-tho",
+    "name": "Trung Timber-Barber Shop",
+    "area": "ninh-kieu",
+    "address": "17 Đường Trần Hưng Đạo, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0967 899 409",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1991217830889900"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.039852,
+    "lng": 105.77726,
+    "facebook": "https://www.facebook.com/1991217830889900",
+    "openData": true
+  },
+  {
+    "id": "old-town-barbershop-can-tho",
+    "name": "OLD TOWN Barbershop",
+    "area": "ninh-kieu",
+    "address": "30 Đ. Mậu Thân, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0937 030 005",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/150187342121510"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.04045,
+    "lng": 105.76815,
+    "facebook": "https://www.facebook.com/150187342121510",
+    "openData": true
+  },
+  {
+    "id": "massage-gia-dinh-hawon-can-tho",
+    "name": "Massage Gia Đình Hawon",
+    "area": "ninh-kieu",
+    "address": "Hẻm 118/5 Đ. Trần Phú, Cần Thơ",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0967 606 464",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103435373658976"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.047856,
+    "lng": 105.784309,
+    "facebook": "https://www.facebook.com/103435373658976",
+    "openData": true
+  },
+  {
+    "id": "p-house-spa-can-tho",
+    "name": "P'House Spa",
+    "area": "ninh-kieu",
+    "address": "52 Đ. Nam Kỳ Khởi Nghĩa, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0888 262 209",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/768927006546200"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.032139,
+    "lng": 105.784431,
+    "facebook": "https://www.facebook.com/768927006546200",
+    "openData": true
+  },
+  {
+    "id": "tai-barber-can-tho",
+    "name": "Tài Barber",
+    "area": "ninh-kieu",
+    "address": "91B Đ. Phạm Ngũ Lão, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0899 079 604",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109459650549508"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.044888,
+    "lng": 105.775063,
+    "facebook": "https://www.facebook.com/109459650549508",
+    "openData": true
+  },
+  {
+    "id": "eva-spa-can-tho-can-tho",
+    "name": "Eva Spa Cần Thơ",
+    "area": "ninh-kieu",
+    "address": "9B Đ. Lý Tự Trọng, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0292 376 0088",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/852750724791305"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.034463,
+    "lng": 105.779297,
+    "facebook": "https://www.facebook.com/852750724791305",
+    "openData": true
+  },
+  {
+    "id": "30shine-161-nguyen-van-cu-cat-toc-nam-barber-can-tho",
+    "name": "30Shine 161 Nguyễn Văn Cừ Cắt Tóc Nam Barber",
+    "area": "ninh-kieu",
+    "address": "161 Đ. Nguyễn Văn Cừ, Cần Thơ",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0348 765 439",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104648229061686"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.035691,
+    "lng": 105.756958,
+    "facebook": "https://www.facebook.com/104648229061686",
+    "openData": true
+  },
+  {
+    "id": "em-spa-can-tho",
+    "name": "EM Spa",
+    "area": "ninh-kieu",
+    "address": "Chạy vào hẻm QUÁN 51 trong Bờ hồ Búng Xáng (EM cách QUÁN 51 khoảng, 100m Đ. bờ kè hồ Búng Xáng, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0914 844 369",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104423218507582"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.025564,
+    "lng": 105.764328,
+    "facebook": "https://www.facebook.com/104423218507582",
+    "openData": true
+  },
+  {
+    "id": "nhy-nhi-nails-can-tho",
+    "name": "Nhy Nhi Nails",
+    "area": "ninh-kieu",
+    "address": "Tham Tướng, 180D Đ. Mạc Thiên Tích, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 588 369",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/359392147996527"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.028087,
+    "lng": 105.77787,
+    "facebook": "https://www.facebook.com/359392147996527",
+    "openData": true
+  },
+  {
+    "id": "thu-hieu-beauty-spa-can-tho",
+    "name": "Thu Hieu Beauty Spa",
+    "area": "ninh-kieu",
+    "address": "58 Tầm Vu, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0768 776 491",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109105727665834"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.008395,
+    "lng": 105.760498,
+    "facebook": "https://www.facebook.com/109105727665834",
+    "openData": true
+  },
+  {
+    "id": "heo-nail-can-tho-can-tho",
+    "name": "Heo Nail Cần Thơ",
+    "area": "ninh-kieu",
+    "address": "107 Trần Văn Khéo, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 989 947",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/378220516021875"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.045206,
+    "lng": 105.784836,
+    "facebook": "https://www.facebook.com/378220516021875",
+    "openData": true
+  },
+  {
+    "id": "queen-spa-can-tho-can-tho",
+    "name": "Queen Spa Cần Thơ",
+    "area": "ninh-kieu",
+    "address": "80 Đ. Xô Viết Nghệ Tĩnh, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 290 029",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1782302691801217"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.036283,
+    "lng": 105.785675,
+    "facebook": "https://www.facebook.com/1782302691801217",
+    "openData": true
+  },
+  {
+    "id": "ga-spa-can-tho-can-tho",
+    "name": "Gà Spa Cần Thơ",
+    "area": "ninh-kieu",
+    "address": "26 Hùng Vương, Cần Thơ",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0379 773 517",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105493554253574"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.044612,
+    "lng": 105.779182,
+    "facebook": "https://www.facebook.com/105493554253574",
+    "openData": true
+  },
+  {
+    "id": "song-ha-nails-can-tho",
+    "name": "Song Ha Nails",
+    "area": "ninh-kieu",
+    "address": "57 Đ. Mậu Thân, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 078 777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112221598259598"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.037482,
+    "lng": 105.771294,
+    "facebook": "https://www.facebook.com/112221598259598",
+    "openData": true
+  },
+  {
+    "id": "phun-xam-tham-my-nail-mi-goi-dau-ngoc-diep-can-tho",
+    "name": "Phun xăm thẩm mỹ - Nail - Mi - Gội Đầu Ngọc Điệp",
+    "area": "ninh-kieu",
+    "address": "Tp, 55 Đường Số 1, Cần Thơ",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0967 761 764",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106005917768403"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.022649,
+    "lng": 105.759789,
+    "facebook": "https://www.facebook.com/106005917768403",
+    "openData": true
+  },
+  {
+    "id": "massage-gia-dinh-kq-aroma-can-tho",
+    "name": "Massage Gia Đình KQ Aroma",
+    "area": "ninh-kieu",
+    "address": "72 Đ. Đinh Tiên Hoàng, Cần Thơ",
+    "services": [
+      "massage"
+    ],
+    "website": "http://spanamcantho.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0839 211 196",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1444259342486709"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.042068,
+    "lng": 105.780304,
+    "facebook": "https://www.facebook.com/1444259342486709",
+    "openData": true
+  },
+  {
+    "id": "moonry-nail-can-tho",
+    "name": "MoonRy Nail",
+    "area": "ninh-kieu",
+    "address": "27d Đường Châu Văn Liêm, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 786 261",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/159552584602919"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.030807,
+    "lng": 105.786926,
+    "facebook": "https://www.facebook.com/159552584602919",
+    "openData": true
+  },
+  {
+    "id": "tp-nails-can-tho",
+    "name": "TP Nails",
+    "area": "ninh-kieu",
+    "address": "8 Đ. Mậu Thân, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 047 647",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110011490353556"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.037923,
+    "lng": 105.770844,
+    "facebook": "https://www.facebook.com/110011490353556",
+    "openData": true
+  },
+  {
+    "id": "nguyen-nails-can-tho",
+    "name": "Nguyễn Nails",
+    "area": "ninh-kieu",
+    "address": "96/1 Võ Tánh , Phường Lê Bình Quận Cái Răng, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 371 103",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107446847405236"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.005239,
+    "lng": 105.749634,
+    "facebook": "https://www.facebook.com/107446847405236",
+    "openData": true
+  },
+  {
+    "id": "tiem-nail-linh-ruby-can-tho",
+    "name": "Tiệm Nail Linh Ruby",
+    "area": "ninh-kieu",
+    "address": "46 Đ. Võ Trường Toản, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 833 211",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/725142921026932"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.048227,
+    "lng": 105.766319,
+    "facebook": "https://www.facebook.com/725142921026932",
+    "openData": true
+  },
+  {
+    "id": "coco-nails-studio-can-tho",
+    "name": "COCO nails studio",
+    "area": "ninh-kieu",
+    "address": "55 Đ. Trần Bình Trọng, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 946 417",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103015972432230"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.034512,
+    "lng": 105.77697,
+    "facebook": "https://www.facebook.com/103015972432230",
+    "openData": true
+  },
+  {
+    "id": "noi-mi-can-tho-juliabeauty-can-tho",
+    "name": "Nối Mi Cần Thơ JuliaBeauty",
+    "area": "ninh-kieu",
+    "address": "91b, Cần Thơ",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 525 272",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105476304811767"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.033104,
+    "lng": 105.773041,
+    "facebook": "https://www.facebook.com/105476304811767",
+    "openData": true
+  },
+  {
+    "id": "tao-spa-goi-dau-duong-sinh-can-tho-can-tho",
+    "name": "Táo Spa - Gội Đầu Dưỡng Sinh Cần Thơ",
+    "area": "ninh-kieu",
+    "address": "120 Đường Mậu Thân, Cần Thơ",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0772 186 987",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/296376117697118"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.044724,
+    "lng": 105.763863,
+    "facebook": "https://www.facebook.com/296376117697118",
+    "openData": true
+  },
+  {
+    "id": "pinky-nails-can-tho-can-tho",
+    "name": "Pinky Nails Cần Thơ",
+    "area": "ninh-kieu",
+    "address": "169 Nguyễn Việt Hồng, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0762 888 988",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2064255473885276"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.030278,
+    "lng": 105.776245,
+    "facebook": "https://www.facebook.com/2064255473885276",
+    "openData": true
+  },
+  {
+    "id": "hau-beauty-goi-dau-duong-sinh-thu-gian-chi-tu-35k-can-tho",
+    "name": "HẤU BEAUTY - Gội đầu dưỡng sinh thư giản chỉ từ 35k",
+    "area": "ninh-kieu",
+    "address": "1/42, Đ. Lý Tự Trọng, Cần Thơ",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0292 222 0222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100162744762901"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.03325,
+    "lng": 105.778137,
+    "facebook": "https://www.facebook.com/100162744762901",
+    "openData": true
+  },
+  {
+    "id": "daisy-nails-79-tran-phu-can-tho-can-tho",
+    "name": "Daisy Nails - 79 Trần Phú - Cần Thơ",
+    "area": "ninh-kieu",
+    "address": "35/20 Phạm Ngũ Lão. Ninh Kiều. Cần Thơ_ Thy Daisy . Nailbox",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 661 585",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1016010145197143"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.051294,
+    "lng": 105.788185,
+    "facebook": "https://www.facebook.com/1016010145197143",
+    "openData": true
+  },
+  {
+    "id": "gem-nail-can-tho",
+    "name": "Gem Nail",
+    "area": "ninh-kieu",
+    "address": "58 Đ. Mạc Thiên Tích, Cần Thơ",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 056 315",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103772038248841"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.027816,
+    "lng": 105.774513,
+    "facebook": "https://www.facebook.com/103772038248841",
+    "openData": true
+  },
+  {
+    "id": "tram-noi-mi-can-tho",
+    "name": "Trâm Nối Mi",
+    "area": "ninh-kieu",
+    "address": "12 Đường Trần Văn Ơn, Cần Thơ",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 171 159",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1252411268175995"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.049434,
+    "lng": 105.770645,
+    "facebook": "https://www.facebook.com/1252411268175995",
+    "openData": true
+  },
+  {
+    "id": "spa-yen-duong-goi-dau-duong-sinh-can-tho",
+    "name": "SPA Yến Dương-Gội Đầu Dưỡng Sinh",
+    "area": "ninh-kieu",
+    "address": "135 Đường Nguyễn Hiền, Cần Thơ",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 618 182",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101960271718833"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.022589,
+    "lng": 105.755722,
+    "facebook": "https://www.facebook.com/101960271718833",
+    "openData": true
+  },
+  {
+    "id": "phuongs-spa-relax-goi-dau-duong-sinh-can-tho",
+    "name": "PHUONG’s spa relax- gội đầu dưỡng sinh",
+    "area": "ninh-kieu",
+    "address": "118 Đường Trương Định, Cần Thơ",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 500 134",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100326056217482"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.034555,
+    "lng": 105.781059,
+    "facebook": "https://www.facebook.com/100326056217482",
+    "openData": true
+  },
+  {
+    "id": "gao-goi-dau-duong-sinh-can-tho",
+    "name": "Gạo Gội Đầu Dưỡng Sinh",
+    "area": "ninh-kieu",
+    "address": "KDC 30, Cần Thơ",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 749 757",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113117958402517"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.025132,
+    "lng": 105.763626,
+    "facebook": "https://www.facebook.com/113117958402517",
+    "openData": true
+  },
+  {
+    "id": "spa-lali-goi-dau-duong-sinh-can-tho-can-tho",
+    "name": "Spa Lali - Gội Đầu Dưỡng Sinh Cần Thơ",
+    "area": "ninh-kieu",
+    "address": "58 Đường Trần Văn Khéo, Cần Thơ",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0779 123 789",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102033741835857"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.044935,
+    "lng": 105.784874,
+    "facebook": "https://www.facebook.com/102033741835857",
+    "openData": true
+  },
+  {
+    "id": "nang-spa-goi-dau-duong-sinh-can-tho",
+    "name": "Nắng Spa - Gội Đầu Dưỡng Sinh",
+    "area": "ninh-kieu",
+    "address": "108/95/106A Nguyễn Việt Hồng - Ninh Kiều - Cần Thơ",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 985 987",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111677021987789"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.03265,
+    "lng": 105.776825,
+    "facebook": "https://www.facebook.com/111677021987789",
+    "openData": true
+  },
+  {
+    "id": "may-relax-spa-goi-dau-duong-sinh-thao-duoc-can-tho",
+    "name": "MAY Relax & Spa - Gội đầu dưỡng sinh thảo dược",
+    "area": "ninh-kieu",
+    "address": "12 Đường Trần Bình Trọng, Cần Thơ",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0393 599 120",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103709521704441"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.034768,
+    "lng": 105.778061,
+    "facebook": "https://www.facebook.com/103709521704441",
+    "openData": true
+  },
+  {
+    "id": "moc-spa-goi-dau-duong-sinh-can-tho",
+    "name": "Mộc spa-gội đầu dưỡng sinh",
+    "area": "ninh-kieu",
+    "address": "158/70 Hẻm 2 Nguyễn Việt Hồng, Cần Thơ",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0772 159 304",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/195622644590388"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.03171,
+    "lng": 105.776588,
+    "facebook": "https://www.facebook.com/195622644590388",
+    "openData": true
+  },
+  {
+    "id": "duong-sinh-ha-thi-can-tho",
+    "name": "Dưỡng sinh Hà Thị",
+    "area": "ninh-kieu",
+    "address": "146 Đ. Nguyễn Hiền, Cần Thơ",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0918 822 228",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103715461857674"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.022696,
+    "lng": 105.755486,
+    "facebook": "https://www.facebook.com/103715461857674",
+    "openData": true
+  },
+  {
+    "id": "may-noi-mi-can-tho",
+    "name": "Mây Nối Mi",
+    "area": "ninh-kieu",
+    "address": "84 Đường số 14, Cần Thơ",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0358 538 512",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102531522017740"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.03881,
+    "lng": 105.752861,
+    "facebook": "https://www.facebook.com/102531522017740",
+    "openData": true
+  },
+  {
+    "id": "an-nhien-noi-mi-chuyen-nghiep-can-tho-can-tho",
+    "name": "An Nhiên - Nối Mi Chuyên Nghiệp Cần Thơ",
+    "area": "ninh-kieu",
+    "address": "C152 Đường Trần Khánh Dư, Cần Thơ",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0886 694 095",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1841761552768680"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.026389,
+    "lng": 105.772827,
+    "facebook": "https://www.facebook.com/1841761552768680",
+    "openData": true
+  },
+  {
+    "id": "huynh-nhu-eyelash-noi-mi-can-tho-can-tho",
+    "name": "Huỳnh Như Eyelash - Nối Mi Cần Thơ",
+    "area": "ninh-kieu",
+    "address": "58a/16a Đường 3/2, Hưng Lợi, Ninh Kiều, Cần Thơ",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0775 495 459",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/502513309617796"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.032208,
+    "lng": 105.774277,
+    "facebook": "https://www.facebook.com/502513309617796",
+    "openData": true
+  },
+  {
+    "id": "ogi-nails-and-eyelash-can-tho",
+    "name": "OGI nails and eyelash",
+    "area": "ninh-kieu",
+    "address": "Hẻm 142 Đ. Mậu Thân, Cần Thơ",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0924 731 707",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/332718890488575"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.031578,
+    "lng": 105.775879,
+    "facebook": "https://www.facebook.com/332718890488575",
+    "openData": true
+  },
+  {
+    "id": "noi-mi-dep-can-tho-can-tho",
+    "name": "Nối Mi Đẹp Cần Thơ",
+    "area": "ninh-kieu",
+    "address": "116 Đường Trương Định, Cần Thơ",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 600 133",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/917295241771143"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.039998,
+    "lng": 105.777817,
+    "facebook": "https://www.facebook.com/917295241771143",
+    "openData": true
+  },
+  {
+    "id": "tiem-noi-mi-vananh-lashes-can-tho",
+    "name": "Tiệm Nối Mi Vananh Lashes",
+    "area": "ninh-kieu",
+    "address": "146 Trương Định, Cần Thơ",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0964 228 239",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/182681551600883"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.034371,
+    "lng": 105.780441,
+    "facebook": "https://www.facebook.com/182681551600883",
+    "openData": true
+  },
+  {
+    "id": "su-eyelash-can-tho",
+    "name": "Su Eyelash",
+    "area": "ninh-kieu",
+    "address": "311/36/13B Hẻm 359 Đường Nguyễn Văn Cừ, Cần Thơ",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 222 028",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104970734463049"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.044497,
+    "lng": 105.768799,
+    "facebook": "https://www.facebook.com/104970734463049",
+    "openData": true
+  },
+  {
+    "id": "tuyet-beauty-lashes-can-tho",
+    "name": "Tuyet Beauty Lashes",
+    "area": "ninh-kieu",
+    "address": "31 Đ. Lê Anh Xuân, Cần Thơ",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0388 500 339",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/189734974921838"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.04152,
+    "lng": 105.776138,
+    "facebook": "https://www.facebook.com/189734974921838",
+    "openData": true
+  },
+  {
+    "id": "noi-mi-bich-nhu-can-tho",
+    "name": "NỐI Mi BÍCh NhƯ",
+    "area": "ninh-kieu",
+    "address": "24 Đường B21, Cần Thơ",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 265 258",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108342517688396"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.0264,
+    "lng": 105.756035,
+    "facebook": "https://www.facebook.com/108342517688396",
+    "openData": true
   }
 ]

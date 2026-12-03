@@ -19,8 +19,10 @@ import {
   MARKETS,
   PLATFORM_NAME,
   PROFILE_STRINGS,
+  REFERENCE_STRINGS,
   chatLink,
   ownWebsite,
+  referencePrice,
   findListing,
   fmtDate,
   fmtMoney,
@@ -69,6 +71,18 @@ export async function profileMetadata(marketId: MarketId, params: ProfileParams)
     openGraph: { title, description, url: localizedUrl(p.locale, path), siteName: "VaraaAi", type: "website", images: [ogImage(p.locale)] },
   };
 }
+
+const OPEN_DATA = {
+  vi: "Tiệm này chưa nhận lịch qua VaraaAi. Thông tin từ dữ liệu mở Overture Maps.",
+  en: "This salon doesn't take bookings through VaraaAi yet. The details come from Overture Maps open data.",
+  fi: "Tämä salonki ei vielä ota varauksia VaraaAin kautta. Tiedot ovat avoimesta Overture Maps -aineistosta.",
+} as const;
+
+const PHONE_OR_FACEBOOK = {
+  vi: "Tiệm chưa có đặt lịch online. Hãy gọi điện hoặc nhắn tin cho tiệm trên Facebook.",
+  en: "The salon has no online booking. Call it or message it on Facebook.",
+  fi: "Salongilla ei ole verkkovarausta. Soita tai lähetä viesti Facebookissa.",
+} as const;
 
 // For a salon whose only page is on Facebook.
 const FACEBOOK_ONLY = {
@@ -141,7 +155,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
               </a>
             )}
           </div>
-          <p className="mt-5 max-w-2xl text-xs leading-relaxed text-primary-100/80">{t.notOnVaraaai}</p>
+          <p className="mt-5 max-w-2xl text-xs leading-relaxed text-primary-100/80">{l.openData ? OPEN_DATA[lang] : t.notOnVaraaai}</p>
         </div>
       </section>
 
@@ -178,7 +192,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
               </TrackLink>
             </>
           ) : (
-            <p className="mt-2 text-sm text-ink-600">{l.facebook && !ownWebsite(l) ? FACEBOOK_ONLY[lang] : t.noOnline}</p>
+            <p className="mt-2 text-sm text-ink-600">{l.facebook && !ownWebsite(l) ? (l.phone ? PHONE_OR_FACEBOOK : FACEBOOK_ONLY)[lang] : t.noOnline}</p>
           )}
           <div className="mt-3 flex flex-wrap gap-3 text-sm">
             {ownWebsite(l) && l.website !== l.bookingUrl && (
@@ -187,8 +201,28 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
               </TrackLink>
             )}
           </div>
-          {l.facebook && !ownWebsite(l) && <FacebookPage id={l.id} name={l.name} href={l.facebook} compact={l.facebookCompact} lang={lang} />}
+          {l.facebook && !ownWebsite(l) && <FacebookPage id={l.id} name={l.name} href={l.facebook} compact={l.facebookCompact} headerOnly={l.openData} lang={lang} />}
         </section>
+
+        {l.prices.length === 0 && l.services.some((sv) => referencePrice(m, sv, lang)) && (
+          <section>
+            <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{REFERENCE_STRINGS[lang].title}</h2>
+            <div className="mt-4 rounded-3xl border border-[#e8d3a6] bg-white p-5">
+              <ul className="divide-y divide-ink-50 text-sm">
+                {l.services.map((sv) => {
+                  const price = referencePrice(m, sv, lang);
+                  return price ? (
+                    <li key={sv} className="flex items-center justify-between gap-3 py-2">
+                      <span className="text-ink-700">{serviceName(m, sv, lang)}</span>
+                      <span className="shrink-0 font-semibold text-ink-900">{price}</span>
+                    </li>
+                  ) : null;
+                })}
+              </ul>
+              <p className="mt-3 text-xs leading-relaxed text-ink-500">{REFERENCE_STRINGS[lang].note}</p>
+            </div>
+          </section>
+        )}
 
         {l.prices.length > 0 && (
           <section>

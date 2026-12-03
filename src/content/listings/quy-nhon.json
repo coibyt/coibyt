@@ -1,0 +1,2453 @@
+[
+  {
+    "id": "mt-barber-house-quy-nhon",
+    "name": "MT Barber House",
+    "area": "quy-nhon",
+    "address": "Nguyễn Lữ/58/30 Ngô Mây, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 609 248",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/712012732564539"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.764949,
+    "lng": 109.219109,
+    "facebook": "https://www.facebook.com/712012732564539",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-anh-quy-nhon",
+    "name": "Hair Salon Ánh",
+    "area": "quy-nhon",
+    "address": "199 Nguyễn Thị Minh Khai, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0902 092 617",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112041803482847"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.764524,
+    "lng": 109.215508,
+    "facebook": "https://www.facebook.com/112041803482847",
+    "openData": true
+  },
+  {
+    "id": "higuyz-barber-culture-quy-nhon",
+    "name": "HiGuyz Barber Culture",
+    "area": "quy-nhon",
+    "address": "20 Lê Lợi, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0931 480 010",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100483157973519"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.770993,
+    "lng": 109.231689,
+    "facebook": "https://www.facebook.com/100483157973519",
+    "openData": true
+  },
+  {
+    "id": "he-thong-toc-nam-nguyen-hung-cs2-quy-nhon-quy-nhon",
+    "name": "Hệ Thống Tóc Nam Nguyễn Hùng CS2 - Quy Nhơn",
+    "area": "quy-nhon",
+    "address": "407 Nguyễn Thái Học, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0963 924 679",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/286480581215262"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.762574,
+    "lng": 109.21331,
+    "facebook": "https://www.facebook.com/286480581215262",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-thinh-quy-nhon",
+    "name": "Hair Salon Thịnh",
+    "area": "quy-nhon",
+    "address": "226 Trần Hưng Đạo, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0983 455 766",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/810621395694134"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.7761,
+    "lng": 109.230598,
+    "facebook": "https://www.facebook.com/810621395694134",
+    "openData": true
+  },
+  {
+    "id": "tuong-hair-salon-quy-nhon",
+    "name": "Tưởng Hair Salon",
+    "area": "quy-nhon",
+    "address": "49 Tăng Bạt Hổ, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0905 682 190",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1189756657563809"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.773011,
+    "lng": 109.23304,
+    "facebook": "https://www.facebook.com/1189756657563809",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-nhi-art-quy-nhon",
+    "name": "Salon Tóc Nhí Art",
+    "area": "quy-nhon",
+    "address": "399B Nguyễn Thái Học, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 986 906",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1493264257557471"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.762918,
+    "lng": 109.213402,
+    "facebook": "https://www.facebook.com/1493264257557471",
+    "openData": true
+  },
+  {
+    "id": "buu-tigi-hair-studio-quy-nhon",
+    "name": "BỬU Tigi Hair Studio",
+    "area": "quy-nhon",
+    "address": "389 Trần Hưng Đạo, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 226 996",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1575235019397828"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.777179,
+    "lng": 109.228592,
+    "facebook": "https://www.facebook.com/1575235019397828",
+    "openData": true
+  },
+  {
+    "id": "lee-barber-shop-quy-nhon",
+    "name": "Lee BarBer Shop",
+    "area": "quy-nhon",
+    "address": "32 Trần Cao Vân, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0706 002 282",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109472566408518"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.771654,
+    "lng": 109.230492,
+    "facebook": "https://www.facebook.com/109472566408518",
+    "openData": true
+  },
+  {
+    "id": "charm-hair-noi-toc-lam-dep-quy-nhon-quy-nhon",
+    "name": "CHARM Hair Nối Tóc & Làm Đẹp - Quy Nhơn",
+    "area": "quy-nhon",
+    "address": "233 Hẻm 263/1 Đường Hoàng Văn Thụ, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0963 458 224",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109910908039103"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.75711,
+    "lng": 109.211708,
+    "facebook": "https://www.facebook.com/109910908039103",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-toan-dong-du-quy-nhon",
+    "name": "Hair Salon Toàn Đông Du",
+    "area": "quy-nhon",
+    "address": "20 Trần Cao Vân, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0385 353 417",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/688925591185151"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.771384,
+    "lng": 109.230637,
+    "facebook": "https://www.facebook.com/688925591185151",
+    "openData": true
+  },
+  {
+    "id": "77-barber-shop-quy-nhon",
+    "name": "77 Barber Shop",
+    "area": "quy-nhon",
+    "address": "65 Mai Xuân Thưởng, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0345 530 447",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103866901133340"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.775115,
+    "lng": 109.224831,
+    "facebook": "https://www.facebook.com/103866901133340",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-hieu-quy-nhon",
+    "name": "Hair Salon Hiếu",
+    "area": "quy-nhon",
+    "address": "594 Trần Hưng Đạo, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0789 425 289",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109947657183904"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.782101,
+    "lng": 109.220924,
+    "facebook": "https://www.facebook.com/109947657183904",
+    "openData": true
+  },
+  {
+    "id": "trend-hair-salon-quy-nhon-quy-nhon",
+    "name": "Trend Hair Salon Quy Nhơn",
+    "area": "quy-nhon",
+    "address": "465 Nguyễn Thái Học, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 793 986",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/357066314455428"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.761014,
+    "lng": 109.212257,
+    "facebook": "https://www.facebook.com/357066314455428",
+    "openData": true
+  },
+  {
+    "id": "clani-spa-quy-nhon",
+    "name": "CLani Spa",
+    "area": "quy-nhon",
+    "address": "309 đường Lê Thanh Nghị, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0972 492 069",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101796838674561"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.791456,
+    "lng": 109.212334,
+    "facebook": "https://www.facebook.com/101796838674561",
+    "openData": true
+  },
+  {
+    "id": "anh-vu-barber-shop-quy-nhon",
+    "name": "Anh Vũ BarBer Shop",
+    "area": "quy-nhon",
+    "address": "93 Tháp Đôi, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0356 021 690",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104830865631477"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.78683,
+    "lng": 109.211006,
+    "facebook": "https://www.facebook.com/104830865631477",
+    "openData": true
+  },
+  {
+    "id": "green-field-spa-quy-nhon",
+    "name": "Green Field Spa",
+    "area": "quy-nhon",
+    "address": "1 Đường Trần Anh Tông, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0377 405 859",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/121125692621282"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.750495,
+    "lng": 109.211693,
+    "facebook": "https://www.facebook.com/121125692621282",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-sai-gon-quy-nhon",
+    "name": "Salon Tóc Sài Gòn",
+    "area": "quy-nhon",
+    "address": "435 Trần Hưng Đạo, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 011 563",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/488459304863387"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.777653,
+    "lng": 109.227798,
+    "facebook": "https://www.facebook.com/488459304863387",
+    "openData": true
+  },
+  {
+    "id": "quoc-barber-king-quy-nhon",
+    "name": "Quốc Barber King",
+    "area": "quy-nhon",
+    "address": "102 Trần Thị Kỷ, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0763 636 978",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2352293918342301"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.770235,
+    "lng": 109.217033,
+    "facebook": "https://www.facebook.com/2352293918342301",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-khanh-duy-doan-quy-nhon",
+    "name": "Hair Salon Khánh Duy Đoàn",
+    "area": "quy-nhon",
+    "address": "51 Nguyễn Thái Học, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0899 999 809",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/150761498946260"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.773191,
+    "lng": 109.220055,
+    "facebook": "https://www.facebook.com/150761498946260",
+    "openData": true
+  },
+  {
+    "id": "phu-lieu-toc-tinh-an-quy-nhon-quy-nhon",
+    "name": "Phụ Liệu Tóc Tình An Quy Nhơn",
+    "area": "quy-nhon",
+    "address": "157 Đường Ngô Mây, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0977 572 432",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105256455605721"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.765487,
+    "lng": 109.213188,
+    "facebook": "https://www.facebook.com/105256455605721",
+    "openData": true
+  },
+  {
+    "id": "thanh-khiem-hair-studio-quy-nhon",
+    "name": "Thanh Khiêm Hair Studio",
+    "area": "quy-nhon",
+    "address": "74 Đường Lê Lợi, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0775 473 949",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1108904322299871"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.772765,
+    "lng": 109.231979,
+    "facebook": "https://www.facebook.com/1108904322299871",
+    "openData": true
+  },
+  {
+    "id": "salon-a-tai-quy-nhon",
+    "name": "Salon A Tài",
+    "area": "quy-nhon",
+    "address": "359 Đ. Hoàng Văn Thụ, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0977 726 040",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101886862555601"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.770591,
+    "lng": 109.215813,
+    "facebook": "https://www.facebook.com/101886862555601",
+    "openData": true
+  },
+  {
+    "id": "wynbarber-shop-quy-nhon",
+    "name": "Wynbarber Shop",
+    "area": "quy-nhon",
+    "address": "769 Hùng Vương, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0364 563 436",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102324105752099"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.795499,
+    "lng": 109.17791,
+    "facebook": "https://www.facebook.com/102324105752099",
+    "openData": true
+  },
+  {
+    "id": "nail-dep-quan-tan-binh-quy-nhon",
+    "name": "Nail Đẹp Quận Tân Bình",
+    "area": "quy-nhon",
+    "address": "05 Trần Thị Trọng, P15, Q.Tân Bình, Quy Nhơn",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 117 798",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110145577008505"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.775817,
+    "lng": 109.221512,
+    "facebook": "https://www.facebook.com/110145577008505",
+    "openData": true
+  },
+  {
+    "id": "he-thong-salon-toc-nam-chuyen-nghiep-luxury-men-quy-nhon",
+    "name": "Hệ thống Salon tóc nam chuyên nghiệp Luxury Men",
+    "area": "quy-nhon",
+    "address": "200 Đường Nguyễn Bèo, Quy Nhơn",
+    "services": [
+      "cat-toc-nam",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 705 179",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100931331542502"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.781458,
+    "lng": 109.220795,
+    "facebook": "https://www.facebook.com/100931331542502",
+    "openData": true
+  },
+  {
+    "id": "salon-dat-trendy-quy-nhon",
+    "name": "Salon Đạt Trendy",
+    "area": "quy-nhon",
+    "address": "42 Lạc Long Quân, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0981 719 170",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100650822771536"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.79646,
+    "lng": 109.147438,
+    "facebook": "https://www.facebook.com/100650822771536",
+    "openData": true
+  },
+  {
+    "id": "tiem-uon-toc-ngoc-trinh-quy-nhon",
+    "name": "Tiệm Uốn Tóc Ngọc Trinh",
+    "area": "quy-nhon",
+    "address": "181 Ngô Mây, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 774 679",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/613710175380469"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.766125,
+    "lng": 109.212349,
+    "facebook": "https://www.facebook.com/613710175380469",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-nt-quy-nhon",
+    "name": "Hair Salon Nt",
+    "area": "quy-nhon",
+    "address": "248 Hùng Vương, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 019 470",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/630196844121821"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.789125,
+    "lng": 109.196709,
+    "facebook": "https://www.facebook.com/630196844121821",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-beli-quy-nhon",
+    "name": "Hair Salon Beli",
+    "area": "quy-nhon",
+    "address": "75 Diên Hồng, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0364 635 341",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107307010660027"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.766869,
+    "lng": 109.220131,
+    "facebook": "https://www.facebook.com/107307010660027",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-zoon-quy-nhon",
+    "name": "Hair Salon Zoon",
+    "area": "quy-nhon",
+    "address": "33 Lê Công Miễn, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0975 214 344",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106252285415248"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.831131,
+    "lng": 109.168358,
+    "facebook": "https://www.facebook.com/106252285415248",
+    "openData": true
+  },
+  {
+    "id": "spa-khanh-trang-quy-nhon",
+    "name": "Spa Khánh Trang",
+    "area": "quy-nhon",
+    "address": "109 Vũ Bảo, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0968 368 879",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1484372268303155"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.765476,
+    "lng": 109.219749,
+    "facebook": "https://www.facebook.com/1484372268303155",
+    "openData": true
+  },
+  {
+    "id": "bi-barber-shop-quy-nhon",
+    "name": "Bi Barber Shop",
+    "area": "quy-nhon",
+    "address": "06 Trần Anh Tông, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0971 710 556",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/839224246125214"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.750429,
+    "lng": 109.211823,
+    "facebook": "https://www.facebook.com/839224246125214",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-sai-gon-an-nhon-quy-nhon",
+    "name": "Salon Tóc Sài Gòn An Nhơn",
+    "area": "quy-nhon",
+    "address": "231 Trần Phú, TT, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0965 119 342",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/231222583747512"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.761137,
+    "lng": 109.215164,
+    "facebook": "https://www.facebook.com/231222583747512",
+    "openData": true
+  },
+  {
+    "id": "spa-diem-ha-quy-nhon",
+    "name": "Spa Diễm Hà",
+    "area": "quy-nhon",
+    "address": "12 Trần Phú, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 160 019",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112716861341667"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.772263,
+    "lng": 109.226677,
+    "facebook": "https://www.facebook.com/112716861341667",
+    "openData": true
+  },
+  {
+    "id": "ngan-ha-queen-beauty-spa-quy-nhon",
+    "name": "Ngân Hà Queen Beauty Spa",
+    "area": "quy-nhon",
+    "address": "34 Tăng Bạt Hổ, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0965 243 411",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101259081798206"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.773084,
+    "lng": 109.235229,
+    "facebook": "https://www.facebook.com/101259081798206",
+    "openData": true
+  },
+  {
+    "id": "mui-spa-quy-nhon",
+    "name": "Múi Spa",
+    "area": "quy-nhon",
+    "address": "191 Hoàng Quốc Việt, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0902 451 504",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107235064344065"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.782265,
+    "lng": 109.223701,
+    "facebook": "https://www.facebook.com/107235064344065",
+    "openData": true
+  },
+  {
+    "id": "juice-barber-shop-quy-nhon",
+    "name": "Juice Barber Shop",
+    "area": "quy-nhon",
+    "address": "28 Đường Trần Phú, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0888 888 132",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/213343675916803"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.802516,
+    "lng": 109.147728,
+    "facebook": "https://www.facebook.com/213343675916803",
+    "openData": true
+  },
+  {
+    "id": "kim-loan-spa-quy-nhon",
+    "name": "Kim Loan Spa",
+    "area": "quy-nhon",
+    "address": "35/13 Đường võ nguyên giáp, đống đa, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0905 211 441",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/293003034446119"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.784379,
+    "lng": 109.219421,
+    "facebook": "https://www.facebook.com/293003034446119",
+    "openData": true
+  },
+  {
+    "id": "tiem-cat-toc-tom-tom-barber-quy-nhon",
+    "name": "Tiệm Cắt Tóc Tom ( Tom Barber )",
+    "area": "quy-nhon",
+    "address": "46 Nguyễn Thị Minh Khai, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0355 606 768",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/756433051185716"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.769187,
+    "lng": 109.218193,
+    "facebook": "https://www.facebook.com/756433051185716",
+    "openData": true
+  },
+  {
+    "id": "win-hair-artisan-quy-nhon",
+    "name": "Win Hair Artisan",
+    "area": "quy-nhon",
+    "address": "333 Nguyễn Thái Học, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0703 196 345",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104987638853867"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.765576,
+    "lng": 109.215172,
+    "facebook": "https://www.facebook.com/104987638853867",
+    "openData": true
+  },
+  {
+    "id": "spa-diamond-quy-nhon",
+    "name": "Spa Diamond",
+    "area": "quy-nhon",
+    "address": "55 Bùi Thị Xuân, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0911 405 566",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/164873307196983"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.773959,
+    "lng": 109.226402,
+    "facebook": "https://www.facebook.com/164873307196983",
+    "openData": true
+  },
+  {
+    "id": "2-t-barber-house-quy-nhon",
+    "name": "2'T Barber House",
+    "area": "quy-nhon",
+    "address": "180 Nguyễn Thị Định, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0988 094 563",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/265586826637647"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.757084,
+    "lng": 109.21376,
+    "facebook": "https://www.facebook.com/265586826637647",
+    "openData": true
+  },
+  {
+    "id": "2000-the-barber-shop-quy-nhon",
+    "name": "2000 The Barber Shop",
+    "area": "quy-nhon",
+    "address": "1161 Hùng Vương, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 012 000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103559676076198"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.793736,
+    "lng": 109.156799,
+    "facebook": "https://www.facebook.com/103559676076198",
+    "openData": true
+  },
+  {
+    "id": "gold-the-barbershop-quy-nhon",
+    "name": "Gold The Barbershop",
+    "area": "quy-nhon",
+    "address": "378 Nguyễn Thái Học, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0356 645 289",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106224722329228"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.764558,
+    "lng": 109.214294,
+    "facebook": "https://www.facebook.com/106224722329228",
+    "openData": true
+  },
+  {
+    "id": "hanu-spa-quy-nhon",
+    "name": "Hanu Spa",
+    "area": "quy-nhon",
+    "address": "477/2 Nguyễn Thái Học, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 970 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102539474790085"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.760738,
+    "lng": 109.212112,
+    "facebook": "https://www.facebook.com/102539474790085",
+    "openData": true
+  },
+  {
+    "id": "bala-nail-quy-nhon",
+    "name": "Bala Nail",
+    "area": "quy-nhon",
+    "address": "34 Lữ Gia, Quy Nhơn",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 038 917",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/437368670363480"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.763981,
+    "lng": 109.219398,
+    "facebook": "https://www.facebook.com/437368670363480",
+    "openData": true
+  },
+  {
+    "id": "mensroom-barbershop-quy-nhon",
+    "name": "Mensroom Barbershop",
+    "area": "quy-nhon",
+    "address": "203 Nguyễn Thái Học, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0793 767 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/590913841065330"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.76895,
+    "lng": 109.21743,
+    "facebook": "https://www.facebook.com/590913841065330",
+    "openData": true
+  },
+  {
+    "id": "sophia-s-beauty-spa-quy-nhon",
+    "name": "Sophia's Beauty Spa",
+    "area": "quy-nhon",
+    "address": "28 Nguyễn Lạc, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 784 777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1141713149330673"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.763424,
+    "lng": 109.223839,
+    "facebook": "https://www.facebook.com/1141713149330673",
+    "openData": true
+  },
+  {
+    "id": "an-sen-spa-quy-nhon-quy-nhon",
+    "name": "An Sen Spa Quy Nhon",
+    "area": "quy-nhon",
+    "address": "162 Nguyễn Thị Định, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0985 513 457",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109886098387835"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.75806,
+    "lng": 109.214127,
+    "facebook": "https://www.facebook.com/109886098387835",
+    "openData": true
+  },
+  {
+    "id": "sen-viet-spa-quy-nhon",
+    "name": "Sen Việt Spa",
+    "area": "quy-nhon",
+    "address": "287 Nguyễn Thái Học, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0986 830 850",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/223286911188520"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.76662,
+    "lng": 109.215919,
+    "facebook": "https://www.facebook.com/223286911188520",
+    "openData": true
+  },
+  {
+    "id": "phu-lieu-toc-viet-phat-77-quy-nhon",
+    "name": "Phụ Liệu Tóc Việt Phát 77",
+    "area": "quy-nhon",
+    "address": "172 Đường Nguyễn Thái Học, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 139 839",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105023642450565"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.771943,
+    "lng": 109.2192,
+    "facebook": "https://www.facebook.com/105023642450565",
+    "openData": true
+  },
+  {
+    "id": "charm-spa-quy-nhon",
+    "name": "Charm Spa",
+    "area": "quy-nhon",
+    "address": "2 Đ. Trịnh Công Sơn, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0256 655 1555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/310198366307554"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.749363,
+    "lng": 109.212845,
+    "facebook": "https://www.facebook.com/310198366307554",
+    "openData": true
+  },
+  {
+    "id": "sakura-spa-quy-nhon",
+    "name": "Sakura Spa",
+    "area": "quy-nhon",
+    "address": "92 Lý Thái Tổ, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 527 468",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103397878393329"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.758625,
+    "lng": 109.209641,
+    "facebook": "https://www.facebook.com/103397878393329",
+    "openData": true
+  },
+  {
+    "id": "kim-ngan-spa-quy-nhon",
+    "name": "Kim Ngân Spa",
+    "area": "quy-nhon",
+    "address": "50 Đường Hoàng Văn Thụ, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0965 559 300",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1873460782697867"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.761794,
+    "lng": 109.206726,
+    "facebook": "https://www.facebook.com/1873460782697867",
+    "openData": true
+  },
+  {
+    "id": "miyabi-japanese-spa-quy-nhon",
+    "name": "Miyabi Japanese Spa",
+    "area": "quy-nhon",
+    "address": "Lô 6, khu A2, cầu Hà Thanh 2, P. Đống Đa, TP. Quy Nhơn, T. Bình Định",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0332 372 540",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113982806959047"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.796838,
+    "lng": 109.21505,
+    "facebook": "https://www.facebook.com/113982806959047",
+    "openData": true
+  },
+  {
+    "id": "rose-beauty-hair-qn-quy-nhon",
+    "name": "Rose Beauty Hair QN",
+    "area": "quy-nhon",
+    "address": "358 Nguyễn Thị Minh Khai, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0388 812 665",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100275598252934"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.759975,
+    "lng": 109.212486,
+    "facebook": "https://www.facebook.com/100275598252934",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-minh-thai-quy-nhon",
+    "name": "Hair Salon Minh Thái",
+    "area": "quy-nhon",
+    "address": "31a 31 tháng 3, Quy Nhơn",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 264 452",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102752809451122"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.774671,
+    "lng": 109.233948,
+    "facebook": "https://www.facebook.com/102752809451122",
+    "openData": true
+  },
+  {
+    "id": "hy-thang-barber-shop-quy-nhon",
+    "name": "Hy Thắng Barber Shop",
+    "area": "quy-nhon",
+    "address": "166 Huỳnh Thúc Kháng, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0334 725 389",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109901965301082"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.783322,
+    "lng": 109.224625,
+    "facebook": "https://www.facebook.com/109901965301082",
+    "openData": true
+  },
+  {
+    "id": "dieu-quynh-spa-quy-nhon",
+    "name": "Diệu Quỳnh Spa",
+    "area": "quy-nhon",
+    "address": "50A Đường Chế Lan Viên, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0981 158 342",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1948492968725679"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.74485,
+    "lng": 109.21035,
+    "facebook": "https://www.facebook.com/1948492968725679",
+    "openData": true
+  },
+  {
+    "id": "huno-barbershop-quy-nhon",
+    "name": "Huno Barbershop",
+    "area": "quy-nhon",
+    "address": "21 Trần Phú, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0344 665 094",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/365331726653927"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.773129,
+    "lng": 109.226135,
+    "facebook": "https://www.facebook.com/365331726653927",
+    "openData": true
+  },
+  {
+    "id": "a-khan-barbershop-quy-nhon",
+    "name": "A.Khan Barbershop",
+    "area": "quy-nhon",
+    "address": "84 Đường Hai Bà Trưng, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0702 770 039",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100231619558210"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.772143,
+    "lng": 109.231522,
+    "facebook": "https://www.facebook.com/100231619558210",
+    "openData": true
+  },
+  {
+    "id": "cham-massage-spa-quy-nhon",
+    "name": "Cham Massage & Spa",
+    "area": "quy-nhon",
+    "address": "152 Nguyễn Huệ, Quy Nhơn",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0779 595 927",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102421188115722"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.764687,
+    "lng": 109.223366,
+    "facebook": "https://www.facebook.com/102421188115722",
+    "openData": true
+  },
+  {
+    "id": "cat-toc-nam-le-cuong-quy-nhon",
+    "name": "Cắt tóc nam Lê Cường",
+    "area": "quy-nhon",
+    "address": "65 Hàm Nghi, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 419 419",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/513171712555513"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.76795,
+    "lng": 109.218361,
+    "facebook": "https://www.facebook.com/513171712555513",
+    "openData": true
+  },
+  {
+    "id": "vin-nguyen-barbershop-quy-nhon",
+    "name": "vin nguyễn barbershop",
+    "area": "quy-nhon",
+    "address": "27 Lê Lợi, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0384 648 438",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/419471894590184"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.771344,
+    "lng": 109.231514,
+    "facebook": "https://www.facebook.com/419471894590184",
+    "openData": true
+  },
+  {
+    "id": "thang-c4-barbershop-quy-nhon",
+    "name": "Thắng C4 BarberShop",
+    "area": "quy-nhon",
+    "address": "382a Nguyễn Thái Học, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 994 489",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/275914678941595"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.764313,
+    "lng": 109.214157,
+    "facebook": "https://www.facebook.com/275914678941595",
+    "openData": true
+  },
+  {
+    "id": "titan-barber-shop-quy-nhon",
+    "name": "TITAN Barber Shop",
+    "area": "quy-nhon",
+    "address": "591 Đường Trần Hưng Đạo, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0379 409 754",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111589248544677"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.779531,
+    "lng": 109.224419,
+    "facebook": "https://www.facebook.com/111589248544677",
+    "openData": true
+  },
+  {
+    "id": "t-cut-barber-shop-quy-nhon",
+    "name": "T-Cut Barber Shop",
+    "area": "quy-nhon",
+    "address": "15 Trần Quang Diệu, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0789 633 388",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2206199819608542"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.773086,
+    "lng": 109.225616,
+    "facebook": "https://www.facebook.com/2206199819608542",
+    "openData": true
+  },
+  {
+    "id": "hb-spa-quy-nhon-quy-nhon",
+    "name": "HB SPA Quy Nhơn",
+    "area": "quy-nhon",
+    "address": "148 Diên Hồng, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0568 686 555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111005687141551"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.76897,
+    "lng": 109.220444,
+    "facebook": "https://www.facebook.com/111005687141551",
+    "openData": true
+  },
+  {
+    "id": "vu-hoang-nguyen-barbershop-quy-nhon",
+    "name": "VŨ HOÀNG NGUYỄN Barbershop",
+    "area": "quy-nhon",
+    "address": "228 Diên Hồng, Quy Nhơn",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0708 004 468",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/194060303783025"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.766493,
+    "lng": 109.220024,
+    "facebook": "https://www.facebook.com/194060303783025",
+    "openData": true
+  },
+  {
+    "id": "spa-quy-nhon-duyen-dang-spa-quy-nhon",
+    "name": "Spa Quy Nhơn - Duyên Dáng Spa",
+    "area": "quy-nhon",
+    "address": "81/24 Đường Ngô Mây, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 137 809",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/250840988428606"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.763906,
+    "lng": 109.215355,
+    "facebook": "https://www.facebook.com/250840988428606",
+    "openData": true
+  },
+  {
+    "id": "spa-hien-mi-xinh-quy-nhon",
+    "name": "SPA Hiền Mi Xinh",
+    "area": "quy-nhon",
+    "address": "244 Đường Hoàng Văn Thụ, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 611 653",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/417062045800066"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.766268,
+    "lng": 109.211739,
+    "facebook": "https://www.facebook.com/417062045800066",
+    "openData": true
+  },
+  {
+    "id": "yen-chi-beauty-spa-quy-nhon",
+    "name": "Yến Chi Beauty Spa",
+    "area": "quy-nhon",
+    "address": "246/14 Nguyễn Thị Minh Khai, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0962 612 362",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/917696335073666"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.762811,
+    "lng": 109.214302,
+    "facebook": "https://www.facebook.com/917696335073666",
+    "openData": true
+  },
+  {
+    "id": "man-nhi-beauty-spa-quy-nhon",
+    "name": "Mẫn Nhi Beauty & Spa",
+    "area": "quy-nhon",
+    "address": "87 Hoàng Quốc Việt, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0385 528 034",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102113355360750"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.781026,
+    "lng": 109.226074,
+    "facebook": "https://www.facebook.com/102113355360750",
+    "openData": true
+  },
+  {
+    "id": "wellness-spa-quy-nhon-quy-nhon",
+    "name": "Wellness Spa Quy Nhơn",
+    "area": "quy-nhon",
+    "address": "188 Xuân Diệu, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://wellnessspaquynhon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0961 204 968",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103523459509608"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.768194,
+    "lng": 109.230576,
+    "facebook": "https://www.facebook.com/103523459509608",
+    "openData": true
+  },
+  {
+    "id": "lan-anh-spa-16-ngoc-hoi-tp-quy-nhon-quy-nhon",
+    "name": "Lan Anh Spa - 16 Ngọc Hồi , Tp. Quy Nhơn",
+    "area": "quy-nhon",
+    "address": "158/42 Hẻm 158 Đống Đa, Quy Nhơn",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0372 356 234",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/115151213661133"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.784001,
+    "lng": 109.225952,
+    "facebook": "https://www.facebook.com/115151213661133",
+    "openData": true
+  },
+  {
+    "id": "goi-dau-duong-sinh-massage-thoms-spa-quy-nhon",
+    "name": "GỘI ĐẦU DƯỠNG SINH & MASSAGE _Thom’s spa",
+    "area": "quy-nhon",
+    "address": "27/1 Ngô Gia Tự, Quy Nhơn",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0866 757 030",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111228074976090"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.753708,
+    "lng": 109.213234,
+    "facebook": "https://www.facebook.com/111228074976090",
+    "openData": true
+  },
+  {
+    "id": "mom-nails-quy-nhon",
+    "name": "MOM' NAILS",
+    "area": "quy-nhon",
+    "address": "47 Đường Ngô Quyền, Quy Nhơn",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0905 909 355",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107371445510202"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.772707,
+    "lng": 109.228607,
+    "facebook": "https://www.facebook.com/107371445510202",
+    "openData": true
+  },
+  {
+    "id": "mi-spa-chuyen-noi-mi-uon-mi-quy-nhon",
+    "name": "Mi Spa - Chuyên nối mi, uốn mi",
+    "area": "quy-nhon",
+    "address": "73/4 Nguyễn Công Trứ, Quy Nhơn",
+    "services": [
+      "noi-mi",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0382 848 486",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100125909274657"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.773267,
+    "lng": 109.224594,
+    "facebook": "https://www.facebook.com/100125909274657",
+    "openData": true
+  },
+  {
+    "id": "duong-tam-khang-goi-dau-duong-sinh-quy-nhon",
+    "name": "Dưỡng Tâm Khang Gội Đầu Dưỡng Sinh",
+    "area": "quy-nhon",
+    "address": "57 Đường Nguyễn Hữu Thọ, Quy Nhơn",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0967 686 352",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101029618431828"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.781845,
+    "lng": 109.227043,
+    "facebook": "https://www.facebook.com/101029618431828",
+    "openData": true
+  },
+  {
+    "id": "noi-mi-quy-nhon-quy-nhon",
+    "name": "Nối Mi Quy Nhơn",
+    "area": "quy-nhon",
+    "address": "73/4 Nguyễn Công Trứ, Quy Nhơn",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0799 006 550",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/848370352005415"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.779482,
+    "lng": 109.222878,
+    "facebook": "https://www.facebook.com/848370352005415",
+    "openData": true
+  },
+  {
+    "id": "ha-tien-spa-duong-sinh-tuy-phuoc-quy-nhon",
+    "name": "Hà Tiên Spa Dưỡng Sinh - Tuy Phước",
+    "area": "quy-nhon",
+    "address": "Quốc Lộ 1A cầu bà di-phước lộc, Quy Nhơn",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0327 976 579",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/504722886048159"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.767303,
+    "lng": 109.226875,
+    "facebook": "https://www.facebook.com/504722886048159",
+    "openData": true
+  },
+  {
+    "id": "tiem-nail-van-anh-quy-nhon",
+    "name": "Tiệm Nail Vân Anh",
+    "area": "quy-nhon",
+    "address": "156 Hai Bà Trưng, Quy Nhơn",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0979 700 249",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105136702239629"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.771825,
+    "lng": 109.229118,
+    "facebook": "https://www.facebook.com/105136702239629",
+    "openData": true
+  },
+  {
+    "id": "phuocthuy-nails-quy-nhon",
+    "name": "PhuocThuy Nails",
+    "area": "quy-nhon",
+    "address": "07 Tô Hiệu, Quy Nhơn",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0343 897 512",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106811575150144"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.765366,
+    "lng": 109.199615,
+    "facebook": "https://www.facebook.com/106811575150144",
+    "openData": true
+  },
+  {
+    "id": "massage-and-wellness-hosan-spa-spa-quy-nhon-quy-nhon",
+    "name": "Massage and wellness Hosan spa | Spa Quy Nhơn",
+    "area": "quy-nhon",
+    "address": "14 Võ Mười, Quy Nhơn",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://hosanspa.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0867 671 233",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/721549907710876"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.768154,
+    "lng": 109.217293,
+    "facebook": "https://www.facebook.com/721549907710876",
+    "openData": true
+  },
+  {
+    "id": "beauty-1998-spa-nail-quy-nhon",
+    "name": "Beauty 1998 spa & nail",
+    "area": "quy-nhon",
+    "address": "52A Tăng Bạt Hổ, Quy Nhơn",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0346 576 632",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/963955523461118"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.773352,
+    "lng": 109.233612,
+    "facebook": "https://www.facebook.com/963955523461118",
+    "openData": true
+  },
+  {
+    "id": "tran-chau-noi-mi-phun-xam-tham-my-quy-nhon",
+    "name": "Trân Châu nối mi - Phun xăm thẩm mỹ",
+    "area": "quy-nhon",
+    "address": "63 Đường Hai Bà Trưng, Quy Nhơn",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 444 529",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112484278447142"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.772449,
+    "lng": 109.232468,
+    "facebook": "https://www.facebook.com/112484278447142",
+    "openData": true
+  },
+  {
+    "id": "buddy-nails-quy-nhon",
+    "name": "Buddy Nails",
+    "area": "quy-nhon",
+    "address": "59B Nguyễn Huệ, Quy Nhơn",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0769 052 164",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/125554387134799"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.769636,
+    "lng": 109.232056,
+    "facebook": "https://www.facebook.com/125554387134799",
+    "openData": true
+  },
+  {
+    "id": "yoo-mi-makeup-noi-mi-quy-nhon",
+    "name": "Yoo Mi - makeup & nối mi",
+    "area": "quy-nhon",
+    "address": "22 Hồ tùng mậu, Quy Nhơn",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0983 199 419",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/983877941817457"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.768818,
+    "lng": 109.217094,
+    "facebook": "https://www.facebook.com/983877941817457",
+    "openData": true
+  },
+  {
+    "id": "noi-mi-dep-quy-nhon-gia-lai-miueyelashes-quy-nhon",
+    "name": "Nối Mi Đẹp Quy Nhơn.Gia Lai - MiuEyelashes",
+    "area": "quy-nhon",
+    "address": "35 Trần An Tư, Quy Nhơn",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0979 079 093",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/838426192687467"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.76584,
+    "lng": 109.219772,
+    "facebook": "https://www.facebook.com/838426192687467",
+    "openData": true
+  },
+  {
+    "id": "duong-sinh-truong-minh-quy-nhon-quy-nhon",
+    "name": "Dưỡng Sinh Trường Minh Quy Nhơn",
+    "area": "quy-nhon",
+    "address": "32c Ỷ Lan, Quy Nhơn",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 368 599",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100160611838678"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.779965,
+    "lng": 109.226357,
+    "facebook": "https://www.facebook.com/100160611838678",
+    "openData": true
+  },
+  {
+    "id": "hanie-nails-quy-nhon-quy-nhon",
+    "name": "Hanie Nails Quy Nhon",
+    "area": "quy-nhon",
+    "address": "9A Nguyễn Đình Thụ, Quy Nhơn",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0967 273 066",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107389524518195"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.750325,
+    "lng": 109.212227,
+    "facebook": "https://www.facebook.com/107389524518195",
+    "openData": true
+  },
+  {
+    "id": "22-denails-quy-nhon",
+    "name": "22.denails",
+    "area": "quy-nhon",
+    "address": "122 Đường Nguyễn Thái Học, Quy Nhơn",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0868 799 537",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/808693515665367"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.773628,
+    "lng": 109.220085,
+    "facebook": "https://www.facebook.com/808693515665367",
+    "openData": true
+  },
+  {
+    "id": "ho-hoang-sa-nail-quy-nhon",
+    "name": "Hồ Hoàng Sa Nail",
+    "area": "quy-nhon",
+    "address": "279 Đống Đa, Quy Nhơn",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0988 135 874",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/120188723155626"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.782532,
+    "lng": 109.228706,
+    "facebook": "https://www.facebook.com/120188723155626",
+    "openData": true
+  },
+  {
+    "id": "dau-nails-nailroom-quy-nhon",
+    "name": "Dau.Nails Nailroom",
+    "area": "quy-nhon",
+    "address": "52 Trần Cao Vân, Quy Nhơn",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0377 422 917",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108227528169203"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.772294,
+    "lng": 109.230286,
+    "facebook": "https://www.facebook.com/108227528169203",
+    "openData": true
+  },
+  {
+    "id": "massage-quy-nhon-quy-nhon",
+    "name": "Massage Quy Nhơn",
+    "area": "quy-nhon",
+    "address": "7 Đường Hoa Lư, Quy Nhơn",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0394 633 699",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104528622056003"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.785199,
+    "lng": 109.219536,
+    "facebook": "https://www.facebook.com/104528622056003",
+    "openData": true
+  },
+  {
+    "id": "co-so-massage-nguoi-mu-quy-nhon",
+    "name": "Cơ Sở Massage Người Mù",
+    "area": "quy-nhon",
+    "address": "238 Nguyễn Thị Định, Quy Nhơn",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0906 213 217",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/891965444278221"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.754874,
+    "lng": 109.212311,
+    "facebook": "https://www.facebook.com/891965444278221",
+    "openData": true
+  },
+  {
+    "id": "tiem-nail-spa-nha-hien-quy-nhon",
+    "name": "Tiệm Nail Spa nhà Hiền",
+    "area": "quy-nhon",
+    "address": "29 Nguyễn Du, Quy Nhơn",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0866 021 579",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/447670508420693"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.772443,
+    "lng": 109.23349,
+    "facebook": "https://www.facebook.com/447670508420693",
+    "openData": true
+  },
+  {
+    "id": "goi-dau-duong-sinh-tren-tang-lau-quy-nhon",
+    "name": "Goi Dau Duong Sinh Tren Tang Lầu",
+    "area": "quy-nhon",
+    "address": "29 Phan Đăng Lưu, Quy Nhơn",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0986 771 856",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/136550636208290"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.765054,
+    "lng": 109.225914,
+    "facebook": "https://www.facebook.com/136550636208290",
+    "openData": true
+  },
+  {
+    "id": "chanh-goi-dau-duong-sinh-quy-nhon-quy-nhon",
+    "name": "Chanh - Gội đầu dưỡng sinh Quy Nhơn",
+    "area": "quy-nhon",
+    "address": "746 Trần Hưng Đạo, Quy Nhơn",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0967 476 239",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100551639084320"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.784115,
+    "lng": 109.215523,
+    "facebook": "https://www.facebook.com/100551639084320",
+    "openData": true
+  },
+  {
+    "id": "xong-hoi-massage-hoa-da-17-doan-thi-diem-quy-nhon-quy-nhon",
+    "name": "Xông Hơi Massage Hoa Đà 17 Đoàn Thị Điểm Quy Nhơn Bình Định",
+    "area": "quy-nhon",
+    "address": "17 Đoàn Thị Điểm, Quy Nhơn",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0905 345 439",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/469943700056118"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.781247,
+    "lng": 109.223175,
+    "facebook": "https://www.facebook.com/469943700056118",
+    "openData": true
+  },
+  {
+    "id": "lam-chakoh-spa-massage-quy-nhon",
+    "name": "Lam Chakoh - Spa & Massage",
+    "area": "quy-nhon",
+    "address": "110 Hai Bà Trưng, Quy Nhơn",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0914 885 760",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/231409620236955"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.772234,
+    "lng": 109.23056,
+    "facebook": "https://www.facebook.com/231409620236955",
+    "openData": true
+  },
+  {
+    "id": "duong-sinh-ha-my-quy-nhon",
+    "name": "Dưỡng sinh Hà My",
+    "area": "quy-nhon",
+    "address": "412 Nguyễn Thái Học, Quy Nhơn",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 741 109",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100500629563773"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.763078,
+    "lng": 109.213242,
+    "facebook": "https://www.facebook.com/100500629563773",
+    "openData": true
+  },
+  {
+    "id": "h-hair-salon-nails-makup-goi-dau-duong-sinh-quy-nh-quy-nhon",
+    "name": "H Hair Salon , Nails, Makup, Gội Đầu Dưỡng Sinh Quy Nhơn",
+    "area": "quy-nhon",
+    "address": "80 Đường Trần Thị Lý, Quy Nhơn",
+    "services": [
+      "lam-nail",
+      "lam-toc",
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0355 733 807",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/121601561040469"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.743206,
+    "lng": 109.209198,
+    "facebook": "https://www.facebook.com/121601561040469",
+    "openData": true
+  },
+  {
+    "id": "tiem-spa-duong-sinh-anna-thu-quy-nhon",
+    "name": "Tiệm Spa Dưỡng Sinh Anna Thu",
+    "area": "quy-nhon",
+    "address": "34 Hồ Tùng Mậu, Quy Nhơn",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0362 839 566",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/502832689590396"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.76552,
+    "lng": 109.202583,
+    "facebook": "https://www.facebook.com/502832689590396",
+    "openData": true
+  },
+  {
+    "id": "kim-ngan-nail-mi-quy-nhon",
+    "name": "Kim Ngân Nail & Mi",
+    "area": "quy-nhon",
+    "address": "Tổ 14 , Khu Vực 2 phường Ghềnh Ráng, Quy Nhơn",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0989 399 388",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106803747476747"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 13.763184,
+    "lng": 109.203583,
+    "facebook": "https://www.facebook.com/106803747476747",
+    "openData": true
+  }
+]

@@ -38,10 +38,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": false,
-    "lat": 10.348023,
-    "lng": 107.085005,
-    "facebook": "https://www.facebook.com/profile.php?id=100063699414394",
-    "approx": true
+    "lat": 10.345041,
+    "lng": 107.083427,
+    "facebook": "https://www.facebook.com/profile.php?id=100063699414394"
   },
   {
     "id": "quyen-cat-spa-tam-thang",
@@ -81,9 +80,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": false,
-    "lat": 10.349738,
-    "lng": 107.084147,
-    "approx": true
+    "lat": 10.354093,
+    "lng": 107.086853,
+    "facebook": "https://www.facebook.com/325244134002903"
   },
   {
     "id": "quyen-cat-spa-chi-nhanh-2-trung-tam",
@@ -229,9 +228,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": false,
-    "lat": 10.350015,
-    "lng": 107.084307,
-    "approx": true
+    "lat": 10.347571,
+    "lng": 107.08075,
+    "facebook": "https://www.facebook.com/1128972106973923"
   },
   {
     "id": "tung-matthew-barber-rach-dua",
@@ -345,10 +344,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": false,
-    "lat": 10.338705,
-    "lng": 107.084905,
-    "facebook": "https://www.facebook.com/biroengroup",
-    "approx": true
+    "lat": 10.334937,
+    "lng": 107.087852,
+    "facebook": "https://www.facebook.com/biroengroup"
   },
   {
     "id": "dong-tay-barbershop-144-ba-cu-trung-tam",
@@ -547,5 +545,3456 @@
     "lng": 107.091866,
     "facebook": "https://www.facebook.com/salonTTvungtau",
     "approx": true
+  },
+  {
+    "id": "a-duc-hair-salon-vung-tau",
+    "name": "A.ĐỨC Hair Salon",
+    "area": "rach-dua",
+    "address": "1071 Đ. 30 Tháng 4, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0962 483 788",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/213837482672024"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.410694,
+    "lng": 107.134964,
+    "facebook": "https://www.facebook.com/213837482672024",
+    "openData": true
+  },
+  {
+    "id": "phuc-hair-salon-vung-tau",
+    "name": "Phúc Hair Salon",
+    "area": "rach-dua",
+    "address": "935/1A, Bình Giã, Thành Phố Vũng Tàu, Tỉnh Bà Rịa-Vũng Tàu, 935H Bình Giã",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0972 089 546",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1788982674677649"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.392264,
+    "lng": 107.117958,
+    "facebook": "https://www.facebook.com/1788982674677649",
+    "openData": true
+  },
+  {
+    "id": "toc-sai-gon-hairsalon-vung-tau",
+    "name": "Tóc Sài Gòn HairSalon",
+    "area": "rach-dua",
+    "address": "275 Bùi Thiện Ng., Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0359 636 969",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105621791230765"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.390375,
+    "lng": 107.118729,
+    "facebook": "https://www.facebook.com/105621791230765",
+    "openData": true
+  },
+  {
+    "id": "tom-barber-shop-vung-tau",
+    "name": "Tom BarBer Shop",
+    "area": "rach-dua",
+    "address": "204 Nguyễn Hữu Cảnh, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0981 906 298",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105861445561067"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.388009,
+    "lng": 107.10614,
+    "facebook": "https://www.facebook.com/105861445561067",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-tony-thuong-vung-tau",
+    "name": "Salon Tóc Tony Thượng",
+    "area": "rach-dua",
+    "address": "248/11 Nguyễn Thiện Thuật, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0987 097 822",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/571992699513832"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.392727,
+    "lng": 107.104492,
+    "facebook": "https://www.facebook.com/571992699513832",
+    "openData": true
+  },
+  {
+    "id": "hairsalonchungtran-vung-tau",
+    "name": "HairSalonChungTran",
+    "area": "rach-dua",
+    "address": "144 Nguyễn Hữu Cảnh, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0357 570 704",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/366028544116854"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.389383,
+    "lng": 107.105118,
+    "facebook": "https://www.facebook.com/366028544116854",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-toc-dep-vung-tau",
+    "name": "Hair Salon Tóc Đẹp",
+    "area": "rach-dua",
+    "address": "100 Đường Nguyễn Hữu Cảnh, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0794 092 012",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2009916905894785"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.390194,
+    "lng": 107.103607,
+    "facebook": "https://www.facebook.com/2009916905894785",
+    "openData": true
+  },
+  {
+    "id": "nam-barber-shop-vung-tau",
+    "name": "Nam Barber Shop",
+    "area": "rach-dua",
+    "address": "949 Bình Giã, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 916 290",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1924877104245558"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.393506,
+    "lng": 107.117744,
+    "facebook": "https://www.facebook.com/1924877104245558",
+    "openData": true
+  },
+  {
+    "id": "big-barber-shop-and-spa-vung-tau",
+    "name": "BIG Barber Shop and Spa",
+    "area": "rach-dua",
+    "address": "1083 Đ. 30 Tháng 4, Vũng Tàu",
+    "services": [
+      "cat-toc-nam",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978 094 879",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/116638334682754"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.410853,
+    "lng": 107.135269,
+    "facebook": "https://www.facebook.com/116638334682754",
+    "openData": true
+  },
+  {
+    "id": "nghia-barber-shop-vung-tau",
+    "name": "Nghĩa Barber Shop",
+    "area": "rach-dua",
+    "address": "151 Nguyễn Hữu Cảnh, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0965 357 537",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103673524693389"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.387818,
+    "lng": 107.106613,
+    "facebook": "https://www.facebook.com/103673524693389",
+    "openData": true
+  },
+  {
+    "id": "thuly-beauty-and-spa-vung-tau",
+    "name": "Thuly Beauty and Spa",
+    "area": "rach-dua",
+    "address": "48 Hẻm 1003 Bình Giã, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0963 305 570",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/173452296611892"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.398448,
+    "lng": 107.11528,
+    "facebook": "https://www.facebook.com/173452296611892",
+    "openData": true
+  },
+  {
+    "id": "ngoc-ly-spa-vung-tau",
+    "name": "Ngọc Ly Spa",
+    "area": "rach-dua",
+    "address": "81 Ngô Quyền, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0922 091 982",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105842734705313"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.391224,
+    "lng": 107.109253,
+    "facebook": "https://www.facebook.com/105842734705313",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-diem-vung-tau",
+    "name": "Hair Salon Diễm",
+    "area": "rach-dua",
+    "address": "45 Đường Lưu Chí Hiếu, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0918 542 851",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/479510105895976"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.39317,
+    "lng": 107.106361,
+    "facebook": "https://www.facebook.com/479510105895976",
+    "openData": true
+  },
+  {
+    "id": "basic-barber-247-duong-30-4-vung-tau",
+    "name": "Basic Barber - 247 Đường 30/4",
+    "area": "rach-dua",
+    "address": "247 Đ. 30 Tháng 4, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "http://basicbarber.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0786 786 168",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104270669112445"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.394143,
+    "lng": 107.104477,
+    "facebook": "https://www.facebook.com/104270669112445",
+    "openData": true
+  },
+  {
+    "id": "salon-phu-lieu-toc-thuy-duong-vung-tau",
+    "name": "Salon Phụ Liệu Tóc Thuỳ Dương",
+    "area": "rach-dua",
+    "address": "101 Đường Võ Văn Tần, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 604 985",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101515676334165"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.38386,
+    "lng": 107.1017,
+    "facebook": "https://www.facebook.com/101515676334165",
+    "openData": true
+  },
+  {
+    "id": "beauty-salon-tuyet-nguyen-vung-tau",
+    "name": "Beauty Salon TuyẾT NguyỄN",
+    "area": "rach-dua",
+    "address": "48A Đường Hải Thượng Lãn Ông, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 371 087",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/694665537550456"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.394602,
+    "lng": 107.108208,
+    "facebook": "https://www.facebook.com/694665537550456",
+    "openData": true
+  },
+  {
+    "id": "eric-toc-nam-vung-tau",
+    "name": "Eric TÓC Nam",
+    "area": "rach-dua",
+    "address": "1048 Đ. 30 Tháng 4, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0362 588 028",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103459661939799"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.411047,
+    "lng": 107.135941,
+    "facebook": "https://www.facebook.com/103459661939799",
+    "openData": true
+  },
+  {
+    "id": "goi-dau-duong-sinh-vung-tau-jena-spa-vung-tau",
+    "name": "Gội đầu dưỡng sinh vũng tàu - Jena Spa",
+    "area": "rach-dua",
+    "address": "353/18 Bùi Thiện Ng., Vũng Tàu",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 315 152",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102547884923844"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.392241,
+    "lng": 107.117477,
+    "facebook": "https://www.facebook.com/102547884923844",
+    "openData": true
+  },
+  {
+    "id": "phuong-my-nail-beauty-vung-tau",
+    "name": "Phượng Mỹ Nail & Beauty",
+    "area": "rach-dua",
+    "address": "158/1 Hẻm 158 Ba Cu, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0786 787 755",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/482372282256280"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.3934,
+    "lng": 107.106186,
+    "facebook": "https://www.facebook.com/482372282256280",
+    "openData": true
+  },
+  {
+    "id": "qt-hair-salon-vung-tau",
+    "name": "QT hair salon",
+    "area": "rach-dua",
+    "address": "5/21 khu đô thị Chí Linh, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0567 882 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1227959390703239"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.379189,
+    "lng": 107.111641,
+    "facebook": "https://www.facebook.com/1227959390703239",
+    "openData": true
+  },
+  {
+    "id": "ann-spa-vung-tau",
+    "name": "Ann Spa",
+    "area": "rach-dua",
+    "address": "Đ. 30 Tháng 4, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 919 286",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102392994588680"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.40465,
+    "lng": 107.132202,
+    "facebook": "https://www.facebook.com/102392994588680",
+    "openData": true
+  },
+  {
+    "id": "bam-boo-spa-vung-tau",
+    "name": "Bam Boo Spa",
+    "area": "rach-dua",
+    "address": "Số 8A TTĐT Chí Linh, Đường 18 Chí Linh, Phường 10, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0937 232 671",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/233839947179775"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.378472,
+    "lng": 107.112221,
+    "facebook": "https://www.facebook.com/233839947179775",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-m-m-vung-tau",
+    "name": "Hair Salon M-M",
+    "area": "rach-dua",
+    "address": "Hàng Điều 7, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 176 691",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104110551815909"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.385094,
+    "lng": 107.121666,
+    "facebook": "https://www.facebook.com/104110551815909",
+    "openData": true
+  },
+  {
+    "id": "dofix-spa-vung-tau",
+    "name": "Dofix Spa",
+    "area": "rach-dua",
+    "address": "22 Thanh Tịnh, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0899 680 939",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112603707580907"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.378662,
+    "lng": 107.112961,
+    "facebook": "https://www.facebook.com/112603707580907",
+    "openData": true
+  },
+  {
+    "id": "anh-tien-spa-492-62-p-rach-dua-tp-vung-tau-vung-tau",
+    "name": "Ánh Tiên Spa - 492/62, P. Rạch Dừa, TP Vũng Tàu",
+    "area": "rach-dua",
+    "address": "492/62 đường 30/4, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0981 797 768",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109598798695212"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.397091,
+    "lng": 107.114403,
+    "facebook": "https://www.facebook.com/109598798695212",
+    "openData": true
+  },
+  {
+    "id": "basic-barber-1093-duong-30-4-tp-vung-tau-vung-tau",
+    "name": "Basic Barber - 1093 Đường 30/4 TP.Vũng tàu",
+    "area": "rach-dua",
+    "address": "1093 Đường 30/4 Phường 11, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "http://basicbarber.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0968 212 172",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/454420344429692"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.396668,
+    "lng": 107.133797,
+    "facebook": "https://www.facebook.com/454420344429692",
+    "openData": true
+  },
+  {
+    "id": "saigon-spa-vung-tau",
+    "name": "Saigon Spa",
+    "area": "rach-dua",
+    "address": "944/6A Đ. 30 Tháng 4, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 674 168",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1586424724824327"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.408755,
+    "lng": 107.132607,
+    "facebook": "https://www.facebook.com/1586424724824327",
+    "openData": true
+  },
+  {
+    "id": "hi-medical-skincare-beauty-vung-tau",
+    "name": "Hi Medical Skincare & Beauty",
+    "area": "rach-dua",
+    "address": "436 Trương công định, Phường 8, Thành phố Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://www.himedicalskin.com/#home",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0799 390 790",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113855984139446"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.408062,
+    "lng": 107.13446,
+    "facebook": "https://www.facebook.com/113855984139446",
+    "openData": true
+  },
+  {
+    "id": "sam-spa-vung-tau",
+    "name": "Sam Spa",
+    "area": "rach-dua",
+    "address": "119A Đường Lưu Chí Hiếu, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0385 298 195",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/118156086670916"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.388563,
+    "lng": 107.109856,
+    "facebook": "https://www.facebook.com/118156086670916",
+    "openData": true
+  },
+  {
+    "id": "phuong-dung-eyelash-vung-tau",
+    "name": "Phương Dung Eyelash",
+    "area": "rach-dua",
+    "address": "7 Lưu Hữu Phước, Vũng Tàu",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0962 054 809",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/352136221324641"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.394267,
+    "lng": 107.111336,
+    "facebook": "https://www.facebook.com/352136221324641",
+    "openData": true
+  },
+  {
+    "id": "van-spa-vung-tau",
+    "name": "Van spa",
+    "area": "rach-dua",
+    "address": "71 Đường Hàn Thuyên, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0344 414 146",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2128349687200647"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.392343,
+    "lng": 107.112701,
+    "facebook": "https://www.facebook.com/2128349687200647",
+    "openData": true
+  },
+  {
+    "id": "phong-barbershop-vung-tau",
+    "name": "PHONG Barbershop",
+    "area": "rach-dua",
+    "address": "1324/1 Đường 30/4 Phường 12, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0373 466 155",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100432885343847"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.396387,
+    "lng": 107.114838,
+    "facebook": "https://www.facebook.com/100432885343847",
+    "openData": true
+  },
+  {
+    "id": "salon-ngoc-linh-vung-tau",
+    "name": "Salon Ngọc Linh",
+    "area": "rach-dua",
+    "address": "736 Đường Bình Giã, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 085 204",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2213172255423063"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.385655,
+    "lng": 107.117027,
+    "facebook": "https://www.facebook.com/2213172255423063",
+    "openData": true
+  },
+  {
+    "id": "goi-duong-sinh-nail-mi-herb-vung-tau",
+    "name": "Gội dưỡng sinh-Nail-Mi HERB",
+    "area": "rach-dua",
+    "address": "41A13 Đường 30 Tháng 4, Vũng Tàu",
+    "services": [
+      "noi-mi",
+      "lam-nail",
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0786 852 203",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/440494279149579"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.397328,
+    "lng": 107.109688,
+    "facebook": "https://www.facebook.com/440494279149579",
+    "openData": true
+  },
+  {
+    "id": "nghi-naillab-vung-tau",
+    "name": "Nghi.naillab",
+    "area": "rach-dua",
+    "address": "855/14 Đường 30/4 , phường Rạch Dừa , Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0794 446 175",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/940461322480094"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.399619,
+    "lng": 107.112297,
+    "facebook": "https://www.facebook.com/940461322480094",
+    "openData": true
+  },
+  {
+    "id": "august-nail-phun-xam-tham-my-vung-tau",
+    "name": "August nail- phun xăm thẩm mỹ",
+    "area": "rach-dua",
+    "address": "899/6a đường 30/4\\n, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0377 446 200",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108414898936632"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.387765,
+    "lng": 107.119507,
+    "facebook": "https://www.facebook.com/108414898936632",
+    "openData": true
+  },
+  {
+    "id": "sam-nail-vung-tau-vung-tau",
+    "name": "Sam nail Vũng Tàu",
+    "area": "rach-dua",
+    "address": "5/21 khu đô thị Chí Linh, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 329 547",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109025177377004"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.379179,
+    "lng": 107.111656,
+    "facebook": "https://www.facebook.com/109025177377004",
+    "openData": true
+  },
+  {
+    "id": "nail-mi-makeup-nhung-lo-lo-vung-tau",
+    "name": "Nail-Mi-Makeup Nhung Lộ Lộ",
+    "area": "rach-dua",
+    "address": "999/46 đường ba mươi tháng tư, Vũng Tàu",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 783 721",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113641000287424"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.410697,
+    "lng": 107.131638,
+    "facebook": "https://www.facebook.com/113641000287424",
+    "openData": true
+  },
+  {
+    "id": "nail-1968-vung-tau",
+    "name": "Nail 1968",
+    "area": "rach-dua",
+    "address": "901b Đ. 30 Tháng 4, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0878 573 799",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112781858065548"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.405446,
+    "lng": 107.127113,
+    "facebook": "https://www.facebook.com/112781858065548",
+    "openData": true
+  },
+  {
+    "id": "tri-barbershop-toc-nam-dep-vung-tau-vung-tau",
+    "name": "TRÍ Barbershop - Tóc Nam Đẹp Vũng Tàu",
+    "area": "tam-thang",
+    "address": "288 Đường Lê Lợi, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0365 615 041",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102271821832111"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.367942,
+    "lng": 107.076508,
+    "facebook": "https://www.facebook.com/102271821832111",
+    "openData": true
+  },
+  {
+    "id": "hoang-barber-vung-tau",
+    "name": "Hoang Barber",
+    "area": "tam-thang",
+    "address": "179 Lê Lợi, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0339 386 129",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106949061781875"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.369206,
+    "lng": 107.076347,
+    "facebook": "https://www.facebook.com/106949061781875",
+    "openData": true
+  },
+  {
+    "id": "le-manh-barber-shop-vung-tau",
+    "name": "Lê Mạnh barber shop",
+    "area": "tam-thang",
+    "address": "187 Nguyễn An Ninh, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0372 681 990",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/181642122476149"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.369809,
+    "lng": 107.081116,
+    "facebook": "https://www.facebook.com/181642122476149",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-ky-duyen-vung-tau",
+    "name": "Hair Salon Kỳ Duyên",
+    "area": "tam-thang",
+    "address": "53 Nguyễn An Ninh, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 775 725",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/558079834636218"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.370243,
+    "lng": 107.077934,
+    "facebook": "https://www.facebook.com/558079834636218",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-chi-dung-vung-tau",
+    "name": "Salon Tóc Chí Dũng",
+    "area": "tam-thang",
+    "address": "409 Trương Công Định, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0982 287 879",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/273686039667052"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.356851,
+    "lng": 107.085861,
+    "facebook": "https://www.facebook.com/273686039667052",
+    "openData": true
+  },
+  {
+    "id": "sun-spa-vung-tau-vung-tau",
+    "name": "Sun Spa Vũng Tàu",
+    "area": "tam-thang",
+    "address": "108 Đường Phạm Hồng Thái, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 757 483",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/178492829687381"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.3677,
+    "lng": 107.081589,
+    "facebook": "https://www.facebook.com/178492829687381",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-toni-nguyen-vung-tau",
+    "name": "Hair Salon Toni Nguyễn",
+    "area": "tam-thang",
+    "address": "199 Bình Giã, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0348 560 742",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1617741798492304"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.355671,
+    "lng": 107.093445,
+    "facebook": "https://www.facebook.com/1617741798492304",
+    "openData": true
+  },
+  {
+    "id": "hai-van-beauty-spa-vung-tau",
+    "name": "Hải Vân beauty spa",
+    "area": "tam-thang",
+    "address": "10 Hoàng Văn Thụ, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 587 856",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110523880668586"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.362427,
+    "lng": 107.085884,
+    "facebook": "https://www.facebook.com/110523880668586",
+    "openData": true
+  },
+  {
+    "id": "virusn95nailroom-vung-tau",
+    "name": "Virusn95nailroom",
+    "area": "tam-thang",
+    "address": "210/9 Huyền Trân Công Chúa, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 901 103",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103085914371761"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.360873,
+    "lng": 107.090973,
+    "facebook": "https://www.facebook.com/103085914371761",
+    "openData": true
+  },
+  {
+    "id": "mt-barbershop-vung-tau",
+    "name": "MT Barbershop",
+    "area": "tam-thang",
+    "address": "24 Chu Mạnh Trinh, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0773 246 468",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106491965161588"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.35358,
+    "lng": 107.08831,
+    "facebook": "https://www.facebook.com/106491965161588",
+    "openData": true
+  },
+  {
+    "id": "spa-green-vung-tau",
+    "name": "Spa Green",
+    "area": "tam-thang",
+    "address": "110 Hoàng Văn Thụ, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0888 667 256",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1702188729863860"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.364682,
+    "lng": 107.08783,
+    "facebook": "https://www.facebook.com/1702188729863860",
+    "openData": true
+  },
+  {
+    "id": "rosemary-spa-418-le-hong-phong-vung-tau-vung-tau",
+    "name": "ROSEMARY SPA | 418 le hong phong - vung tau",
+    "area": "tam-thang",
+    "address": "418 Lê Hồng Phong, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0345 668 418",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108952274191219"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.350558,
+    "lng": 107.090134,
+    "facebook": "https://www.facebook.com/108952274191219",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-sangm-vung-tau-533-truong-cong-dinh-vung-tau",
+    "name": "Tiệm Tóc SangM - Vũng Tàu - 533 Trương Công Định",
+    "area": "tam-thang",
+    "address": "533 Đường Trương Công Định, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0764 565 865",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1982496465110975"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.360788,
+    "lng": 107.087669,
+    "facebook": "https://www.facebook.com/1982496465110975",
+    "openData": true
+  },
+  {
+    "id": "bang-giang-spa-vung-tau",
+    "name": "Băng Giang spa",
+    "area": "tam-thang",
+    "address": "2A Hoàng Văn Thụ, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0843 221 177",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/794208204287973"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.362396,
+    "lng": 107.085732,
+    "facebook": "https://www.facebook.com/794208204287973",
+    "openData": true
+  },
+  {
+    "id": "an-binh-spa-vung-tau-vung-tau",
+    "name": "An Bình Spa Vũng Tàu",
+    "area": "tam-thang",
+    "address": "412/22 Hẻm 412 Lê Hồng Phong, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0865 955 239",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110331154141809"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.350829,
+    "lng": 107.089958,
+    "facebook": "https://www.facebook.com/110331154141809",
+    "openData": true
+  },
+  {
+    "id": "la-phuoc-hair-salon-vung-tau",
+    "name": "La Phước Hair Salon",
+    "area": "tam-thang",
+    "address": "542 Trương Công Định, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0912 241 076",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106766369021209"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.364491,
+    "lng": 107.089714,
+    "facebook": "https://www.facebook.com/106766369021209",
+    "openData": true
+  },
+  {
+    "id": "ji-beauty-spa-74-nguyen-an-ninh-vung-tau",
+    "name": "Ji Beauty Spa 74 Nguyễn An Ninh",
+    "area": "tam-thang",
+    "address": "74 Nguyễn An Ninh, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 565 938",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107202294087744"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.370007,
+    "lng": 107.079216,
+    "facebook": "https://www.facebook.com/107202294087744",
+    "openData": true
+  },
+  {
+    "id": "bala-nails-vung-tau",
+    "name": "Bala Nails",
+    "area": "tam-thang",
+    "address": "93 Bình Giã, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0985 325 896",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/497520224053806"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.354309,
+    "lng": 107.090462,
+    "facebook": "https://www.facebook.com/497520224053806",
+    "openData": true
+  },
+  {
+    "id": "sasa-chicano-barber-shop-vung-tau",
+    "name": "Sasa Chicano Barber Shop",
+    "area": "tam-thang",
+    "address": "216 Bình Giã, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0784 941 311",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/265334604310884"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.356849,
+    "lng": 107.094093,
+    "facebook": "https://www.facebook.com/265334604310884",
+    "openData": true
+  },
+  {
+    "id": "ami-spa-vung-tau",
+    "name": "Ami Spa",
+    "area": "tam-thang",
+    "address": "36 Nguyễn Thái Học, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0903 357 630",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/386995148563815"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.366906,
+    "lng": 107.085411,
+    "facebook": "https://www.facebook.com/386995148563815",
+    "openData": true
+  },
+  {
+    "id": "30shine-406-thong-nhat-moi-vung-tau-cat-toc-nam-ba-vung-tau",
+    "name": "30Shine 406 Thống Nhất Mới Vũng Tàu Cắt Tóc Nam Barber",
+    "area": "tam-thang",
+    "address": "406 Thống Nhất, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0965 675 543",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/851774711825503"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.35713,
+    "lng": 107.089523,
+    "facebook": "https://www.facebook.com/851774711825503",
+    "openData": true
+  },
+  {
+    "id": "lady-hair-nail-vung-tau",
+    "name": "Lady Hair&Nail",
+    "area": "tam-thang",
+    "address": "558 Nguyễn An Ninh, Vũng Tàu",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0937 118 348",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1339125632889746"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.360168,
+    "lng": 107.097122,
+    "facebook": "https://www.facebook.com/1339125632889746",
+    "openData": true
+  },
+  {
+    "id": "dieu-le-spa-vung-tau-vung-tau",
+    "name": "Diệu Lê Spa Vũng Tàu",
+    "area": "tam-thang",
+    "address": "203 Đường Thống Nhất, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 582 879",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/916218038495970"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.353915,
+    "lng": 107.086746,
+    "facebook": "https://www.facebook.com/916218038495970",
+    "openData": true
+  },
+  {
+    "id": "phuong-mina-beauty-spa-vung-tau-vung-tau",
+    "name": "Phương Mina Beauty & Spa Vũng Tàu",
+    "area": "tam-thang",
+    "address": "475 Đường Trương Công Định, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 554 867",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/202906756733609"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.35872,
+    "lng": 107.086708,
+    "facebook": "https://www.facebook.com/202906756733609",
+    "openData": true
+  },
+  {
+    "id": "salon-hue-anh-vung-tau",
+    "name": "Salon HuÊ Anh",
+    "area": "tam-thang",
+    "address": "360/47/1B Bình Giã, P. Nguyễn An Ninh, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0834 301 982",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/335541090183330"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.363594,
+    "lng": 107.095901,
+    "facebook": "https://www.facebook.com/335541090183330",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tri-arthair-vung-tau",
+    "name": "Hair Salon Trí ArtHair",
+    "area": "tam-thang",
+    "address": "201 Hoàng Văn Thụ, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 727 295",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/368659540321351"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.365639,
+    "lng": 107.088127,
+    "facebook": "https://www.facebook.com/368659540321351",
+    "openData": true
+  },
+  {
+    "id": "lynh-spa-phun-theu-tham-my-vung-tau",
+    "name": "Lynh Spa- Phun thêu thẩm mỹ",
+    "area": "tam-thang",
+    "address": "459/21 Trương Công Định, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0768 117 993",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/183712172463459"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.35962,
+    "lng": 107.085022,
+    "facebook": "https://www.facebook.com/183712172463459",
+    "openData": true
+  },
+  {
+    "id": "h2-hair-studio-415-truong-cong-dinhh-tp-vung-tau-vung-tau",
+    "name": "H2 Hair Studio - 415 Trương Công Đinhh - Tp. Vũng Tàu",
+    "area": "tam-thang",
+    "address": "415 Đường Trương Công Định, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0973 772 984",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/470295956442138"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.357006,
+    "lng": 107.085808,
+    "facebook": "https://www.facebook.com/470295956442138",
+    "openData": true
+  },
+  {
+    "id": "re-en-spa-chi-linh-vung-tau",
+    "name": "Re.en spa Chí Linh",
+    "area": "tam-thang",
+    "address": "7 Đường Cao Thắng, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0812 001 979",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106828072000977"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.375261,
+    "lng": 107.111313,
+    "facebook": "https://www.facebook.com/106828072000977",
+    "openData": true
+  },
+  {
+    "id": "nail-hair-nu-phuong-vung-tau",
+    "name": "Nail & Hair Nữ Phương",
+    "area": "tam-thang",
+    "address": "95 Chu Mạnh Trinh, Vũng Tàu",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0975 594 494",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107554377811062"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.356708,
+    "lng": 107.090385,
+    "facebook": "https://www.facebook.com/107554377811062",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-phuong-dung-552-truong-cong-dinh-tp-vun-vung-tau",
+    "name": "Hair Salon Phương Dung 552 Trương Công Định TP.Vũng Tàu",
+    "area": "tam-thang",
+    "address": "552 Đường Trương Công Định, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 033 697",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1713731158881413"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.364618,
+    "lng": 107.089859,
+    "facebook": "https://www.facebook.com/1713731158881413",
+    "openData": true
+  },
+  {
+    "id": "tra-spa-and-nail-vung-tau",
+    "name": "Trà Spa and Nail",
+    "area": "tam-thang",
+    "address": "113 Đường Nguyễn Thị Minh Khai, Vũng Tàu",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0981 871 216",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105568215717924"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.353644,
+    "lng": 107.093834,
+    "facebook": "https://www.facebook.com/105568215717924",
+    "openData": true
+  },
+  {
+    "id": "moc-nail-vung-tau",
+    "name": "Mộc nail",
+    "area": "tam-thang",
+    "address": "5 Phạm Ngọc Thạch, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 122 312",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103913808162526"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.367853,
+    "lng": 107.08622,
+    "facebook": "https://www.facebook.com/103913808162526",
+    "openData": true
+  },
+  {
+    "id": "vy-nail-and-beauty-vung-tau",
+    "name": "Vy Nail and Beauty",
+    "area": "tam-thang",
+    "address": "232 Đường Bình Giã, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 264 589",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101112445749009"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.357586,
+    "lng": 107.09417,
+    "facebook": "https://www.facebook.com/101112445749009",
+    "openData": true
+  },
+  {
+    "id": "july-spa-massage-vung-tau-vung-tau",
+    "name": "JuLy spa&massage VŨNG TÀU",
+    "area": "tam-thang",
+    "address": "16/10 Hẻm 16 Xô Viết Nghệ Tĩnh, Vũng Tàu",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0335 754 764",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/457394404122263"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.371547,
+    "lng": 107.078384,
+    "facebook": "https://www.facebook.com/457394404122263",
+    "openData": true
+  },
+  {
+    "id": "minh-hoan-hair-salon-69-pham-ngoc-thach-tp-phu-ly-vung-tau",
+    "name": "MINH HOÀN HAIR SALON 69 Phạm Ngọc Thạch Tp Phủ Lý",
+    "area": "tam-thang",
+    "address": "69 Phố Phạm Ngọc Thạch, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978 230 599",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102936765275139"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.3754,
+    "lng": 107.110405,
+    "facebook": "https://www.facebook.com/102936765275139",
+    "openData": true
+  },
+  {
+    "id": "nails-hair-salon-hoang-kim-vung-tau",
+    "name": "Nails & Hair Salon Hoang Kim",
+    "area": "tam-thang",
+    "address": "426 lêlơi phường thắng nhì TP vũng tàu Tp Biển, 432 Lê Lợi",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0707 520 426",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/363091460934798"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.37073,
+    "lng": 107.076797,
+    "facebook": "https://www.facebook.com/363091460934798",
+    "openData": true
+  },
+  {
+    "id": "barber-vs-tatoo-vung-tau",
+    "name": "Barber vs tatoo",
+    "area": "tam-thang",
+    "address": "25 Đường Nguyễn Thái Bình, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 248 296",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111982017248349"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.368059,
+    "lng": 107.087769,
+    "facebook": "https://www.facebook.com/111982017248349",
+    "openData": true
+  },
+  {
+    "id": "nails-thu-duong-vung-tau",
+    "name": "Nails Thu DƯƠNg",
+    "area": "tam-thang",
+    "address": "190 Đường Bình Giã, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0972 451 516",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105552472101662"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.355519,
+    "lng": 107.093872,
+    "facebook": "https://www.facebook.com/105552472101662",
+    "openData": true
+  },
+  {
+    "id": "moon-nails-spa-vung-tau-nail-salon-vung-tau",
+    "name": "Moon Nails Spa - Vũng Tàu - Nail Salon",
+    "area": "tam-thang",
+    "address": "E4/6/28 Hẻm E3-2 Chí Linh 21, Vũng Tàu",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 782 978",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/704544313038026"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.361234,
+    "lng": 107.0867,
+    "facebook": "https://www.facebook.com/704544313038026",
+    "openData": true
+  },
+  {
+    "id": "alisia-nail-vung-tau",
+    "name": "Alisia Nail",
+    "area": "tam-thang",
+    "address": "33 Đường Đội Cấn, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 569 019",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2390219744357878"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.362803,
+    "lng": 107.091972,
+    "facebook": "https://www.facebook.com/2390219744357878",
+    "openData": true
+  },
+  {
+    "id": "nhu-cherry-makeup-and-nailroom-vung-tau",
+    "name": "Như Cherry Makeup and Nailroom",
+    "area": "tam-thang",
+    "address": "479/1 Trương Công Định, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0372 799 634",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101766765490799"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.359021,
+    "lng": 107.086662,
+    "facebook": "https://www.facebook.com/101766765490799",
+    "openData": true
+  },
+  {
+    "id": "goi-dau-duong-sinh-mudra-vung-tau-vung-tau",
+    "name": "Gội đầu dưỡng sinh Mudra - Vũng Tàu",
+    "area": "tam-thang",
+    "address": "108 Đường Trương Văn Bang, Vũng Tàu",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0856 953 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101603401722291"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.366423,
+    "lng": 107.087296,
+    "facebook": "https://www.facebook.com/101603401722291",
+    "openData": true
+  },
+  {
+    "id": "massage-foot-body-huynh-nga-939-vung-tau",
+    "name": "Massage Foot & Body Huỳnh Nga 939",
+    "area": "tam-thang",
+    "address": "200A Binh Gia, Vũng Tàu",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 244 939",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/335820089615596"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.356179,
+    "lng": 107.093987,
+    "facebook": "https://www.facebook.com/335820089615596",
+    "openData": true
+  },
+  {
+    "id": "barber-shop-minh-hieu-vung-tau",
+    "name": "Barber shop Minh Hiếu",
+    "area": "tam-thang",
+    "address": "4 Đường 30 Tháng 4, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0399 399 340",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1968088409969558"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.368779,
+    "lng": 107.083847,
+    "facebook": "https://www.facebook.com/1968088409969558",
+    "openData": true
+  },
+  {
+    "id": "dicky-barber-house-vt-tiem-toc-nam-dep-vung-tau",
+    "name": "Dicky Barber House VT - Tiệm tóc nam đẹp",
+    "area": "tam-thang",
+    "address": "22 Đường Bình Giã, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0969 938 200",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/260932793781135"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.35303,
+    "lng": 107.088982,
+    "facebook": "https://www.facebook.com/260932793781135",
+    "openData": true
+  },
+  {
+    "id": "anne-eyelashes-vung-tau",
+    "name": "Anne Eyelashes",
+    "area": "tam-thang",
+    "address": "183/1 Binh Gia, Vũng Tàu",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0886 161 117",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109591501862919"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.355376,
+    "lng": 107.092949,
+    "facebook": "https://www.facebook.com/109591501862919",
+    "openData": true
+  },
+  {
+    "id": "tao-mau-toc-nammilan-vung-tau",
+    "name": "Tạo Mẫu Tóc NamMiLan",
+    "area": "tam-thang",
+    "address": "5/2, Nguyễn Thái Học, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 545 174",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/286100214882548"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.362348,
+    "lng": 107.080055,
+    "facebook": "https://www.facebook.com/286100214882548",
+    "openData": true
+  },
+  {
+    "id": "dich-vu-massage-ha-thuong-vung-tau",
+    "name": "Dịch Vụ Massage Hà Thương",
+    "area": "tam-thang",
+    "address": "291, Bình Giã, Vũng Tàu",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0214 543 8559",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/310185272732173"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.36039,
+    "lng": 107.092979,
+    "facebook": "https://www.facebook.com/310185272732173",
+    "openData": true
+  },
+  {
+    "id": "thomhien-barber-shop-vung-tau",
+    "name": "Thom×Hien-Barber Shop",
+    "area": "trung-tam-vung-tau",
+    "address": "24 Đường Trương Công Định, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0967 342 936",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/382035705296205"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.343399,
+    "lng": 107.078537,
+    "facebook": "https://www.facebook.com/382035705296205",
+    "openData": true
+  },
+  {
+    "id": "princess-spa-vung-tau-vung-tau",
+    "name": "Princess Spa Vung Tau",
+    "area": "trung-tam-vung-tau",
+    "address": "12/1 Trần Phú, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 040 543",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/496754813797574"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.353067,
+    "lng": 107.065315,
+    "facebook": "https://www.facebook.com/496754813797574",
+    "openData": true
+  },
+  {
+    "id": "uk-hair-salon-vung-tau-lam-toc-dep-vung-tau",
+    "name": "UK Hair Salon Vũng Tàu - Làm tóc đẹp",
+    "area": "trung-tam-vung-tau",
+    "address": "44 Nguyễn Văn Trỗi, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0797 765 599",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/270162210015423"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.354,
+    "lng": 107.077789,
+    "facebook": "https://www.facebook.com/270162210015423",
+    "openData": true
+  },
+  {
+    "id": "spa-huongmoc-vung-tau-vung-tau",
+    "name": "Spa HuongMoc Vung Tau",
+    "area": "trung-tam-vung-tau",
+    "address": "120 Lê Hồng Phong, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 167 128",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1926751330891474"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.358648,
+    "lng": 107.079567,
+    "facebook": "https://www.facebook.com/1926751330891474",
+    "openData": true
+  },
+  {
+    "id": "nails-mai-beauty-vung-tau-vung-tau",
+    "name": "Nails Mai Beauty Vũng Tàu",
+    "area": "trung-tam-vung-tau",
+    "address": "122 Đường Nguyễn Văn Trỗi, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 105 757",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1182960211824343"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.356287,
+    "lng": 107.078278,
+    "facebook": "https://www.facebook.com/1182960211824343",
+    "openData": true
+  },
+  {
+    "id": "lv-hair-salon-vung-tau",
+    "name": "LV Hair Salon",
+    "area": "trung-tam-vung-tau",
+    "address": "80 Lê Lai, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0374 567 579",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108352475003406"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.347909,
+    "lng": 107.07869,
+    "facebook": "https://www.facebook.com/108352475003406",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-nhat-minh-vung-tau",
+    "name": "Hair Salon Nhật Minh",
+    "area": "trung-tam-vung-tau",
+    "address": "60 Lý Tự Trọng, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 335 956",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/389889201135794"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.347969,
+    "lng": 107.076561,
+    "facebook": "https://www.facebook.com/389889201135794",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-le-nguyen-vung-tau",
+    "name": "Hair Salon Lê Nguyễn",
+    "area": "trung-tam-vung-tau",
+    "address": "52 Nguyễn Văn Trỗi, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0792 121 816",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/460890424098136"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.354315,
+    "lng": 107.077866,
+    "facebook": "https://www.facebook.com/460890424098136",
+    "openData": true
+  },
+  {
+    "id": "binh1986-barbershop-24-nguyen-van-troi-f4-tpvt-vung-tau",
+    "name": "Bình1986-Barbershop 24 Nguyễn văn trỗi f4 Tpvt",
+    "area": "trung-tam-vung-tau",
+    "address": "221/25/3 Hẻm 221 Trương Công Định, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0773 228 883",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/633558943818409"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.354163,
+    "lng": 107.077744,
+    "facebook": "https://www.facebook.com/633558943818409",
+    "openData": true
+  },
+  {
+    "id": "hairsalon-quoc-tri-167-le-lai-f1-tp-vung-tau-vn-vung-tau",
+    "name": "HairSalon quốc trí 167 lê lai f1 tp vũng tàu vn",
+    "area": "trung-tam-vung-tau",
+    "address": "167 Đường Lê Lai, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 858 808",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/822466231187925"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.3518,
+    "lng": 107.077461,
+    "facebook": "https://www.facebook.com/822466231187925",
+    "openData": true
+  },
+  {
+    "id": "toc-viet-vung-tau-vung-tau",
+    "name": "Tóc Việt Vũng Tàu",
+    "area": "trung-tam-vung-tau",
+    "address": "8 Đường Phạm Thế Hiển, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 528 852",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2539695489379742"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.350125,
+    "lng": 107.088295,
+    "facebook": "https://www.facebook.com/2539695489379742",
+    "openData": true
+  },
+  {
+    "id": "vien-toc-new-k5-thanh-pho-vung-tau-vung-tau",
+    "name": "Viện Tóc New K5 - Thành Phố Vũng Tàu",
+    "area": "trung-tam-vung-tau",
+    "address": "24 Đường Lê Hồng Phong, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0989 301 828",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2183561545291293"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.361162,
+    "lng": 107.076469,
+    "facebook": "https://www.facebook.com/2183561545291293",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tinh-nguyen-vung-tau",
+    "name": "Hair Salon tính nguyễn",
+    "area": "trung-tam-vung-tau",
+    "address": "80 Lê Lai, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0968 971 157",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1557712914308106"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.347922,
+    "lng": 107.078751,
+    "facebook": "https://www.facebook.com/1557712914308106",
+    "openData": true
+  },
+  {
+    "id": "em-medical-beauty-spa-vung-tau",
+    "name": "EM Medical Beauty SPa",
+    "area": "trung-tam-vung-tau",
+    "address": "38 Lê Hồng Phong, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0326 020 691",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109800760424675"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.360863,
+    "lng": 107.076584,
+    "facebook": "https://www.facebook.com/109800760424675",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-pham-thuy-vung-tau",
+    "name": "Hair Salon Pham Thuy",
+    "area": "trung-tam-vung-tau",
+    "address": "93/20 Lê Lợi, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 715 088",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1660231660683632"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.36145,
+    "lng": 107.073921,
+    "facebook": "https://www.facebook.com/1660231660683632",
+    "openData": true
+  },
+  {
+    "id": "dy-hair-studio-vung-tau",
+    "name": "Dy Hair Studio",
+    "area": "trung-tam-vung-tau",
+    "address": "5 Nguyễn Kim, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 648 220",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2178128532500651"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.355585,
+    "lng": 107.08152,
+    "facebook": "https://www.facebook.com/2178128532500651",
+    "openData": true
+  },
+  {
+    "id": "duong-hair-vung-tau",
+    "name": "Dương Hair",
+    "area": "trung-tam-vung-tau",
+    "address": "155 Nguyễn Văn Trỗi, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0977 930 008",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108967835315133"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.357208,
+    "lng": 107.078369,
+    "facebook": "https://www.facebook.com/108967835315133",
+    "openData": true
+  },
+  {
+    "id": "bao-bao-beauty-spa-vung-tau",
+    "name": "Bảo Bảo Beauty SPA",
+    "area": "trung-tam-vung-tau",
+    "address": "105/34 Hẻm 105 Lê Lợi, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0817 145 142",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107825962119257"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.365748,
+    "lng": 107.073685,
+    "facebook": "https://www.facebook.com/107825962119257",
+    "openData": true
+  },
+  {
+    "id": "salon-tai-hau-vung-tau",
+    "name": "Salon Tài Hậu",
+    "area": "trung-tam-vung-tau",
+    "address": "20b Nguyễn Văn Trỗi, Vũng Tàu",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0902 467 455",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/233055680165992"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.353387,
+    "lng": 107.077576,
+    "facebook": "https://www.facebook.com/233055680165992",
+    "openData": true
+  },
+  {
+    "id": "ngoc-lan-treatment-spa-vung-tau",
+    "name": "Ngọc Lan Treatment & Spa",
+    "area": "trung-tam-vung-tau",
+    "address": "79A Đường Phan Chu Trinh, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0937 375 577",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100621252302219"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.333755,
+    "lng": 107.081909,
+    "facebook": "https://www.facebook.com/100621252302219",
+    "openData": true
+  },
+  {
+    "id": "sanctuary-spa-vung-tau",
+    "name": "Sanctuary Spa",
+    "area": "trung-tam-vung-tau",
+    "address": "84-b10 Phan Chu Trinh, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0254 385 8859",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101398768541509"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.336173,
+    "lng": 107.081032,
+    "facebook": "https://www.facebook.com/101398768541509",
+    "openData": true
+  },
+  {
+    "id": "eva-spa-vung-tau-vung-tau",
+    "name": "Eva Spa Vũng Tàu",
+    "area": "trung-tam-vung-tau",
+    "address": "167 Ba Cu, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0961 314 458",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2042183162677156"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.353111,
+    "lng": 107.080544,
+    "facebook": "https://www.facebook.com/2042183162677156",
+    "openData": true
+  },
+  {
+    "id": "linhvu-spa-beauty-vung-tau",
+    "name": "LinhVu Spa & Beauty",
+    "area": "trung-tam-vung-tau",
+    "address": "I28 Hoàng Trọng Mậu, Phường 2, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 552 727",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/115907245792854"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.35207,
+    "lng": 107.083572,
+    "facebook": "https://www.facebook.com/115907245792854",
+    "openData": true
+  },
+  {
+    "id": "hb-spa-vung-tau-vung-tau",
+    "name": "HB Spa Vũng Tàu",
+    "area": "trung-tam-vung-tau",
+    "address": "167 Nguyễn Văn Trỗi, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0254 383 6668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/338514610114702"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.357628,
+    "lng": 107.078491,
+    "facebook": "https://www.facebook.com/338514610114702",
+    "openData": true
+  },
+  {
+    "id": "shark-barber-shop-vung-tau",
+    "name": "SHARK Barber Shop",
+    "area": "trung-tam-vung-tau",
+    "address": "144 Nguyễn Văn Trỗi, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0772 868 628",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102829722380156"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.357146,
+    "lng": 107.07856,
+    "facebook": "https://www.facebook.com/102829722380156",
+    "openData": true
+  },
+  {
+    "id": "goi-dau-duong-sinh-nails-she-beauty-vung-tau",
+    "name": "Gội đầu dưỡng sinh - Nails She Beauty",
+    "area": "trung-tam-vung-tau",
+    "address": "5 Đường Hùng Vương, Vũng Tàu",
+    "services": [
+      "lam-nail",
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0388 234 689",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104684345763263"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.354198,
+    "lng": 107.074966,
+    "facebook": "https://www.facebook.com/104684345763263",
+    "openData": true
+  },
+  {
+    "id": "kim-nhung-spa-vung-tau",
+    "name": "Kim Nhung Spa",
+    "area": "trung-tam-vung-tau",
+    "address": "1 Tô Hiến Thành, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 343 925",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/315716155440826"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.356581,
+    "lng": 107.082123,
+    "facebook": "https://www.facebook.com/315716155440826",
+    "openData": true
+  },
+  {
+    "id": "cat-toc-khang-barber-vung-tau",
+    "name": "Cắt Tóc Khang Barber",
+    "area": "trung-tam-vung-tau",
+    "address": "6 Đường Nam Kỳ Khởi Nghĩa, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 572 527",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107424351403414"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.343842,
+    "lng": 107.08284,
+    "facebook": "https://www.facebook.com/107424351403414",
+    "openData": true
+  },
+  {
+    "id": "massage-tri-lieu-vung-tau-vung-tau",
+    "name": "Massage Trị Liệu Vũng Tàu",
+    "area": "trung-tam-vung-tau",
+    "address": "221/4 Hẻm 221 Trương Công Định, Vũng Tàu",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0369 747 689",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/702149843570268"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.35045,
+    "lng": 107.082359,
+    "facebook": "https://www.facebook.com/702149843570268",
+    "openData": true
+  },
+  {
+    "id": "haila-spa-vung-tau",
+    "name": "Haila Spa",
+    "area": "trung-tam-vung-tau",
+    "address": "176/18 Trương Công Định, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "http://hailaspa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0708 082 225",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/209539219856740"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.351263,
+    "lng": 107.084007,
+    "facebook": "https://www.facebook.com/209539219856740",
+    "openData": true
+  },
+  {
+    "id": "hera-spa-vung-tau-vung-tau",
+    "name": "Hera Spa Vũng Tàu",
+    "area": "trung-tam-vung-tau",
+    "address": "17 Trần Đồng, Vũng Tàu",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 245 200",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105700871466430"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.34486,
+    "lng": 107.080704,
+    "facebook": "https://www.facebook.com/105700871466430",
+    "openData": true
+  },
+  {
+    "id": "mai-nails-vung-tau-vung-tau",
+    "name": "Mai Nails Vũng Tàu",
+    "area": "trung-tam-vung-tau",
+    "address": "126 Lý Tự Trọng, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 678 960",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/514800835540552"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.348609,
+    "lng": 107.078346,
+    "facebook": "https://www.facebook.com/514800835540552",
+    "openData": true
+  },
+  {
+    "id": "ngoc-ha-nail-mi-goi-dau-duong-sinh-vung-tau",
+    "name": "NgỌC HÀ Nail Mi GỘI ĐẦU DƯỠNg Sinh",
+    "area": "trung-tam-vung-tau",
+    "address": "15 Phạm Ngũ Lão, Vũng Tàu",
+    "services": [
+      "noi-mi",
+      "lam-nail",
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0372 847 181",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/209649253313491"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.347512,
+    "lng": 107.078033,
+    "facebook": "https://www.facebook.com/209649253313491",
+    "openData": true
+  },
+  {
+    "id": "an-nhi-beauty-nail-vung-tau",
+    "name": "An Nhi Beauty&Nail",
+    "area": "trung-tam-vung-tau",
+    "address": "Vung Tau Market, 146 Đường Nam Kỳ Khởi Nghĩa",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0363 762 277",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/505195723314869"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.352724,
+    "lng": 107.087173,
+    "facebook": "https://www.facebook.com/505195723314869",
+    "openData": true
+  },
+  {
+    "id": "spa-nail-nkj-vung-tau",
+    "name": "Spa & Nail Nkj",
+    "area": "trung-tam-vung-tau",
+    "address": "163 Nguyễn Văn Trỗi, Vũng Tàu",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 774 101",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/164087690819387"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.357381,
+    "lng": 107.078415,
+    "facebook": "https://www.facebook.com/164087690819387",
+    "openData": true
+  },
+  {
+    "id": "he-thong-toc-nam-hair-for-men-cat-toc-7-buoc-thu-g-vung-tau",
+    "name": "Hệ Thống Tóc Nam Hair For Men Cắt Tóc 7 Bước Thư Giãn",
+    "area": "trung-tam-vung-tau",
+    "address": "297 Đường Trương Công Định, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0703 725 555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/688560101493779"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.352745,
+    "lng": 107.083603,
+    "facebook": "https://www.facebook.com/688560101493779",
+    "openData": true
+  },
+  {
+    "id": "yvon-nail-86-nguyen-van-troi-tp-vung-tau-vung-tau",
+    "name": "YVON NAIL - 86 Nguyễn Văn Trỗi, TP.Vũng Tàu",
+    "area": "trung-tam-vung-tau",
+    "address": "86 Đường Nguyễn Văn Trỗi, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 309 968",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2723539327719935"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.355437,
+    "lng": 107.078156,
+    "facebook": "https://www.facebook.com/2723539327719935",
+    "openData": true
+  },
+  {
+    "id": "chanh-nail-lashes-vung-tau",
+    "name": "Chảnh Nail & Lashes",
+    "area": "trung-tam-vung-tau",
+    "address": "2 Đường Hoàng Hoa Thám, Vũng Tàu",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 398 822",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105110951293076"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.34015,
+    "lng": 107.080063,
+    "facebook": "https://www.facebook.com/105110951293076",
+    "openData": true
+  },
+  {
+    "id": "july-spa-massage-vung-tau-vung-tau-2",
+    "name": "JuLy spa&massage VŨNG TÀU",
+    "area": "trung-tam-vung-tau",
+    "address": "16/10 Hẻm 16 Xô Viết Nghệ Tĩnh, Vũng Tàu",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0335 754 764",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/457394404122263"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.34102,
+    "lng": 107.084618,
+    "facebook": "https://www.facebook.com/457394404122263",
+    "openData": true
+  },
+  {
+    "id": "nails-spa-ngoc-lan-vung-tau",
+    "name": "Nails & Spa Ngọc Lan",
+    "area": "trung-tam-vung-tau",
+    "address": "82 Lê Ngọc Hân, Vũng Tàu",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0937 119 291",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1074579529395573"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.353881,
+    "lng": 107.073235,
+    "facebook": "https://www.facebook.com/1074579529395573",
+    "openData": true
+  },
+  {
+    "id": "an-nail-vung-tau",
+    "name": "An Nail",
+    "area": "trung-tam-vung-tau",
+    "address": "286/7 Lê Hồng Phong, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0827 316 893",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100537798142815"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.35546,
+    "lng": 107.083809,
+    "facebook": "https://www.facebook.com/100537798142815",
+    "openData": true
+  },
+  {
+    "id": "xu-xu-spa-an-huyet-massage-vung-tau-vung-tau",
+    "name": "Xu Xu Spa - ấn huyệt - massage Vũng Tàu",
+    "area": "trung-tam-vung-tau",
+    "address": "40/1 Lê Hồng Phong, Vũng Tàu",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0337 639 797",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105728530834999"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.3606,
+    "lng": 107.076599,
+    "facebook": "https://www.facebook.com/105728530834999",
+    "openData": true
+  },
+  {
+    "id": "massage-sen-hong-vung-tau",
+    "name": "Massage Sen Hồng",
+    "area": "trung-tam-vung-tau",
+    "address": "114 Đường Trương Công Định, Vũng Tàu",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 522 589",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107524101884515"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.34965,
+    "lng": 107.082336,
+    "facebook": "https://www.facebook.com/107524101884515",
+    "openData": true
+  },
+  {
+    "id": "nail-family-vung-tau",
+    "name": "Nail family",
+    "area": "trung-tam-vung-tau",
+    "address": "62 Phan Chu Trinh, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 322 571",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/193335533863771"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.33745,
+    "lng": 107.080109,
+    "facebook": "https://www.facebook.com/193335533863771",
+    "openData": true
+  },
+  {
+    "id": "barber-vs-tatoo-vung-tau-2",
+    "name": "Barber vs tatoo",
+    "area": "trung-tam-vung-tau",
+    "address": "25 Đường Nguyễn Văn Trỗi, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 248 296",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111982017248349"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.353283,
+    "lng": 107.077347,
+    "facebook": "https://www.facebook.com/111982017248349",
+    "openData": true
+  },
+  {
+    "id": "joo-nail-bar-vung-tau",
+    "name": "Joo Nail Bar",
+    "area": "trung-tam-vung-tau",
+    "address": "17 Đường Ba Cu, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 882 311",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/750624011810195"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.350802,
+    "lng": 107.077026,
+    "facebook": "https://www.facebook.com/750624011810195",
+    "openData": true
+  },
+  {
+    "id": "massage-spa-muong-thanh-vung-tau-vung-tau",
+    "name": "Massage - Spa Mường Thanh Vũng Tàu",
+    "area": "trung-tam-vung-tau",
+    "address": "9 Thống Nhất, Vũng Tàu",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0325 343 551",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/419853291200956"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.345737,
+    "lng": 107.075645,
+    "facebook": "https://www.facebook.com/419853291200956",
+    "openData": true
+  },
+  {
+    "id": "ngoc-diem-phun-xam-noi-mi-vung-tau-vung-tau",
+    "name": "Ngọc Diễm Phun Xăm - Nối Mi Vũng Tàu",
+    "area": "trung-tam-vung-tau",
+    "address": "117 Đường Nam Kỳ Khởi Nghĩa, Vũng Tàu",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0931 719 619",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109631011527834"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.347048,
+    "lng": 107.08445,
+    "facebook": "https://www.facebook.com/109631011527834",
+    "openData": true
+  },
+  {
+    "id": "thich-goi-dau-massage-goi-dau-duong-sinh-vung-tau-vung-tau",
+    "name": "Thích Gội Đầu - Massage & Gội Đầu Dưỡng Sinh Vũng Tàu",
+    "area": "trung-tam-vung-tau",
+    "address": "8 Lê Quý Đôn, Vũng Tàu",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0937 988 786",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/435467913196204"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.351378,
+    "lng": 107.076187,
+    "facebook": "https://www.facebook.com/435467913196204",
+    "openData": true
+  },
+  {
+    "id": "foot-massage-32-vung-tau",
+    "name": "Foot Massage 32",
+    "area": "trung-tam-vung-tau",
+    "address": "86 Đ. Hoàng Hoa Thám, Vũng Tàu",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0989 989 585",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102039172398885"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.339792,
+    "lng": 107.082748,
+    "facebook": "https://www.facebook.com/102039172398885",
+    "openData": true
+  },
+  {
+    "id": "pom-spa-goi-dau-duong-sinh-massage-body-vung-tau",
+    "name": "POM SPA - Gội đầu Dưỡng Sinh & Massage Body",
+    "area": "trung-tam-vung-tau",
+    "address": "38 Nam Kỳ Khởi Nghĩa, Vũng Tàu",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0913 782 456",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103376355845455"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.344563,
+    "lng": 107.083519,
+    "facebook": "https://www.facebook.com/103376355845455",
+    "openData": true
+  },
+  {
+    "id": "foot-massage-vung-tau-bi-roen-213-truong-cong-dinh-vung-tau",
+    "name": "Foot Massage Vũng Tàu - Bi Roen 213 Trương Công Định",
+    "area": "trung-tam-vung-tau",
+    "address": "213 Trương Công Định, Vũng Tàu",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 846 054",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/933019613452282"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.350018,
+    "lng": 107.082253,
+    "facebook": "https://www.facebook.com/933019613452282",
+    "openData": true
+  },
+  {
+    "id": "massage-nguoi-mu-vung-tau-vung-tau",
+    "name": "Massage người mù Vũng Tàu",
+    "area": "trung-tam-vung-tau",
+    "address": "129 Xô Viết Nghệ Tĩnh, Vũng Tàu",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 656 049",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/197278794433588"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.345828,
+    "lng": 107.085922,
+    "facebook": "https://www.facebook.com/197278794433588",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-nam-le-thuyen-vung-tau",
+    "name": "Salon Tóc Nam Lê Thuyên",
+    "area": "trung-tam-vung-tau",
+    "address": "207-199, Võ Thị Sáu, Vũng Tàu",
+    "services": [
+      "cat-toc-nam",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 944 586",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/392200544723918"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.34134,
+    "lng": 107.088867,
+    "facebook": "https://www.facebook.com/392200544723918",
+    "openData": true
+  },
+  {
+    "id": "atu-barber-house-vung-tau-57-mac-dinh-chi-vung-tau",
+    "name": "ATU Barber House Vũng Tàu - 57 Mạc Đỉnh Chi",
+    "area": "trung-tam-vung-tau",
+    "address": "57 Đường Mạc Đĩnh Chi, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0829 193 979",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/276405292230670"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.355456,
+    "lng": 107.076691,
+    "facebook": "https://www.facebook.com/276405292230670",
+    "openData": true
+  },
+  {
+    "id": "by-chinh-nail-eyelash-vung-tau-vung-tau",
+    "name": "By CHINH Nail & Eyelash Vũng Tàu",
+    "area": "trung-tam-vung-tau",
+    "address": "17 Đường Nam Kỳ Khởi Nghĩa, Vũng Tàu",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0842 217 179",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/975537535651021"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.344584,
+    "lng": 107.083054,
+    "facebook": "https://www.facebook.com/975537535651021",
+    "openData": true
+  },
+  {
+    "id": "ban-trang-rang-anh-sang-sieu-vi-uon-mi-collagen-6d-vung-tau",
+    "name": "Bắn Trắng Răng Ánh Sáng Siêu Vi - Uốn Mi Collagen 6D",
+    "area": "trung-tam-vung-tau",
+    "address": "90/2 Đường Số 2 Cư Xá Đô Thành, Vũng Tàu",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 114 299",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1367192906660989"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.348934,
+    "lng": 107.082977,
+    "facebook": "https://www.facebook.com/1367192906660989",
+    "openData": true
+  },
+  {
+    "id": "kai-s-barber-shop-vung-tau",
+    "name": "KAI'S Barber Shop",
+    "area": "trung-tam-vung-tau",
+    "address": "50 Nguyễn Văn Trỗi, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0846 076 439",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/388317701029710"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.354199,
+    "lng": 107.07782,
+    "facebook": "https://www.facebook.com/388317701029710",
+    "openData": true
+  },
+  {
+    "id": "salon-cat-toc-nam-nguyen-minh-chuyen-ray-tai-goi-d-vung-tau",
+    "name": "Salon Cắt Tóc Nam Nguyễn Minh Chuyên Ráy Tai - Gội Đầu",
+    "area": "trung-tam-vung-tau",
+    "address": "Tiệm tóc, 50D Nam Kỳ Khởi Nghĩa, Vũng Tàu",
+    "services": [
+      "cat-toc-nam",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0886 913 668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102951974778688"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.345047,
+    "lng": 107.08374,
+    "facebook": "https://www.facebook.com/102951974778688",
+    "openData": true
+  },
+  {
+    "id": "lam-barbershop-vung-tau",
+    "name": "Lâm Barbershop",
+    "area": "trung-tam-vung-tau",
+    "address": "146 Lý Tự Trọng, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0968 289 438",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104516372603060"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.348818,
+    "lng": 107.078995,
+    "facebook": "https://www.facebook.com/104516372603060",
+    "openData": true
+  },
+  {
+    "id": "tiem-hot-toc-nam-mr-tu-vung-tau",
+    "name": "Tiệm Hớt Tóc Nam Mr Tự",
+    "area": "trung-tam-vung-tau",
+    "address": "119A Võ Thị Sáu, Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0977 639 718",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/218732491935855"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.335052,
+    "lng": 107.085861,
+    "facebook": "https://www.facebook.com/218732491935855",
+    "openData": true
   }
 ]
