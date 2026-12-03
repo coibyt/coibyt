@@ -35,7 +35,7 @@ export interface MapPin {
   /** Its page in the VaraaAi salon directory (site-relative). */
   infoHref: string | null;
   /** Drawn banner for the popup. */
-  banner?: { area: string; services: string[]; fromPrice: string | null; fromLabel: string };
+  banner?: { area: string; services: string[]; fromPrice: string | null; fromLabel: string; refPrice?: string | null };
 }
 
 const PIN_TEXT = {
@@ -235,7 +235,7 @@ export function SearchMap({
             <Popup>
               <div className="flex w-60 flex-col gap-1.5">
                 {p.banner ? (
-                  <SalonBanner name={p.name} area={p.banner.area} services={p.banner.services} fromPrice={p.banner.fromPrice} fromLabel={p.banner.fromLabel} compact />
+                  <SalonBanner name={p.name} area={p.banner.area} services={p.banner.services} fromPrice={p.banner.fromPrice} fromLabel={p.banner.fromLabel} refPrice={p.banner.refPrice} compact />
                 ) : (
                   <span className="text-sm font-semibold text-ink-900">{p.name}</span>
                 )}

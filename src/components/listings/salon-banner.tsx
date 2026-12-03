@@ -19,6 +19,7 @@ export function SalonBanner({
   services,
   fromPrice,
   fromLabel,
+  refPrice = null,
   compact = false,
   heading = false,
 }: {
@@ -29,12 +30,15 @@ export function SalonBanner({
   fromPrice: string | null;
   /** "từ" / "alk." / "from". */
   fromLabel: string;
+  /** "Typical price: …" for a salon whose own prices aren't known. */
+  refPrice?: string | null;
   /** Smaller type for map popups. */
   compact?: boolean;
   /** Render the name as an <h3> (directory cards). */
   heading?: boolean;
 }) {
-  const Name = heading ? "h3" : "p";
+  // No <p>: the map popup gives those wide margins.
+  const Name = heading ? "h3" : "div";
   return (
     <div
       className={`relative overflow-hidden rounded-2xl border border-[#e8d3a6]/60 bg-gradient-to-br from-[#2e1a47] via-[#4a2a72] to-[#6b3fa0] text-white ${
@@ -53,7 +57,7 @@ export function SalonBanner({
         </span>
         <div className="min-w-0 flex-1">
           <Name className={`font-extrabold leading-snug text-white ${compact ? "text-sm" : "text-lg sm:text-xl"}`}>{name}</Name>
-          <p className={`mt-0.5 font-medium text-[#e8d3a6] ${compact ? "text-[11px]" : "text-xs sm:text-sm"}`}>{area}</p>
+          <div className={`mt-0.5 font-medium text-[#e8d3a6] ${compact ? "text-[11px]" : "text-xs sm:text-sm"}`}>{area}</div>
           {fromPrice && (
             <span
               className={`mt-1.5 inline-flex rounded-full bg-[#e8d3a6] font-bold text-[#2e1a47] ${compact ? "px-2 py-0.5 text-[11px]" : "px-3 py-1 text-xs sm:text-sm"}`}
@@ -63,6 +67,9 @@ export function SalonBanner({
           )}
         </div>
       </div>
+      {!fromPrice && refPrice && (
+        <div className={`relative font-semibold leading-snug text-[#e8d3a6] ${compact ? "mt-2 text-xs" : "mt-3 text-sm"}`}>{refPrice}</div>
+      )}
       {services.length > 0 && (
         <div className={`relative flex flex-wrap gap-1.5 ${compact ? "mt-2" : "mt-3"}`}>
           {services.slice(0, compact ? 3 : 5).map((s) => (

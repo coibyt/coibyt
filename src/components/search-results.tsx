@@ -125,7 +125,7 @@ export function SearchResults({
     name: string;
     address: string;
     infoHref: string | null;
-    banner?: { area: string; services: string[]; fromPrice: string | null; fromLabel: string };
+    banner?: { area: string; services: string[]; fromPrice: string | null; fromLabel: string; refPrice?: string | null };
   }[];
   /** The directory page these pins come from. */
   directoryHref?: string | null;
@@ -352,7 +352,7 @@ export function SearchResults({
                         }`}
                       >
                         {p.banner ? (
-                          <SalonBanner name={p.name} area={p.banner.area} services={p.banner.services} fromPrice={p.banner.fromPrice} fromLabel={p.banner.fromLabel} />
+                          <SalonBanner name={p.name} area={p.banner.area} services={p.banner.services} fromPrice={p.banner.fromPrice} fromLabel={p.banner.fromLabel} refPrice={p.banner.refPrice} />
                         ) : (
                           <span className="block px-2 pt-1 text-sm font-semibold text-ink-900">{p.name}</span>
                         )}

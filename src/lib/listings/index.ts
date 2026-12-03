@@ -1310,14 +1310,17 @@ export function otherCityLinks(m: Market, service: string, lang: Lang) {
 export const FROM_LABEL: Record<Lang, string> = { fi: "alk.", en: "from", vi: "từ" };
 
 /** What the drawn salon banner shows: area, service names and the lowest
- * price (of `service` when given, else of all its prices). */
+ * price (of `service` when given, else of all its prices). A salon without
+ * prices gets the typical price instead, labelled as such. */
 export function bannerFor(m: Market, l: Listing, lang: Lang, service?: string | null) {
   const amounts = l.prices.filter((p) => !service || p.service === service).map((p) => p.amount);
+  const refService = amounts.length ? undefined : (service ? [service] : l.services).find((s) => referencePrice(m, s, lang));
   return {
     area: placeInCity(m, l.area, lang),
     services: l.services.map((s) => serviceName(m, s, lang)),
     fromPrice: amounts.length ? fmtMoney(Math.min(...amounts), m.currency, lang) : null,
     fromLabel: FROM_LABEL[lang],
+    refPrice: refService ? `${REFERENCE_STRINGS[lang].short} ${referencePrice(m, refService, lang)} (${serviceName(m, refService, lang)})` : null,
   };
 }
 
