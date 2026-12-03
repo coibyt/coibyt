@@ -6,6 +6,7 @@
 // copied from the salons' OWN websites or official pages, with source and
 // date), each with a link to the salon's own booking page and a "claim this
 // page" link.
+import activity from "@/content/listing-activity.json";
 import helsinki from "@/content/listings/helsinki.json";
 import hoChiMinh from "@/content/listings/ho-chi-minh.json";
 import haNoi from "@/content/listings/ha-noi.json";
@@ -700,6 +701,16 @@ export const MARKETS: Record<MarketId, Market> = {
   },
   ...(Object.fromEntries(ONE_PAGE_VN.map((id) => [id, onePageVnCity(id)])) as Record<OnePageVn, Market>),
 };
+
+// Salons that look closed (no Facebook post for over 2 years) are left out everywhere, and
+// those quiet for 1-2 years come last. Made by C:\Hieparaaai-seo	oolsb_apply.py;
+// taking an id out of the file brings the salon back.
+const HIDDEN = new Set<string>(activity.hidden);
+const QUIET = new Set<string>(activity.quiet);
+for (const m of Object.values(MARKETS)) {
+  const shown = m.listings.filter((l) => !HIDDEN.has(l.id));
+  m.listings = [...shown.filter((l) => !QUIET.has(l.id)), ...shown.filter((l) => QUIET.has(l.id))];
+}
 
 export const ALL_LISTINGS = Object.values(MARKETS).flatMap((m) => m.listings);
 export const LISTING_IDS = new Set(ALL_LISTINGS.map((l) => l.id));

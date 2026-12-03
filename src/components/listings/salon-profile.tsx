@@ -12,6 +12,7 @@ import { ogImage } from "@/lib/og-image";
 import { TrackLink } from "@/components/listings/track-link";
 import { ChatButton } from "@/components/listings/chat-button";
 import { SalonPages, type SalonPage } from "@/components/listings/salon-pages";
+import { ReportClosed } from "@/components/listings/report-closed";
 import siteEmbeds from "@/content/salon-site-embeds.json";
 import { DirectoryMap } from "@/components/listings/directory-map";
 import { varaaaiMapBusinesses } from "@/lib/listings/varaaai-map";
@@ -296,6 +297,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
                 }))}
             />
           </div>
+          <ReportClosed id={l.id} lang={lang} />
         </section>
 
         {nearby.length > 0 && (
