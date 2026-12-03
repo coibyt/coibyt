@@ -489,7 +489,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.483183,
     "lng": 21.763033,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/104474224305209"
   },
   {
     "id": "hyvinvointicenter-pori",
@@ -532,7 +533,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.486829,
     "lng": 21.798477,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/160209871184"
   },
   {
     "id": "liikunta-ja-hyvinvointipalvelu-movena-pori",
@@ -737,6 +739,840 @@
     "checkedAt": "2026-12-03",
     "lat": 61.482738,
     "lng": 21.79673,
+    "embed": true,
+    "facebook": "https://www.facebook.com/822740517746738"
+  },
+  {
+    "id": "hair-statement-pori",
+    "name": "Hair Statement",
+    "area": "pori",
+    "address": "Yrjönkatu 27, 28130 Pori",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.hairstatement.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449727053",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hairstatement.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.48127,
+    "lng": 21.795446,
+    "facebook": "https://www.facebook.com/167708336771092",
+    "embed": false
+  },
+  {
+    "id": "kauneussilta-pori",
+    "name": "Kauneussilta",
+    "area": "pori",
+    "address": "Valtakatu 3, 28100 Pori",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.kauneussilta.fi/",
+    "bookingUrl": "https://admin.booksalon.fi/terms/privacy-policy",
+    "bookingPlatform": "booksalon",
+    "phone": "+358405214220",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneussilta.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.487625,
+    "lng": 21.799738,
+    "facebook": "https://www.facebook.com/603733982981793",
     "embed": true
+  },
+  {
+    "id": "ekokampaamo-luomo-pori",
+    "name": "Ekokampaamo Luomo",
+    "area": "pori",
+    "address": "Annankatu 12, 28100 Pori",
+    "services": [
+      "hieronta",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.ekokampaamoluomo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358413192404",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ekokampaamoluomo.fi/",
+      "https://www.ekokampaamoluomo.fi/yhteystiedot/",
+      "https://www.ekokampaamoluomo.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.486832,
+    "lng": 21.788332,
+    "facebook": "https://www.facebook.com/658092528041561",
+    "embed": false
+  },
+  {
+    "id": "kauneuskeskus-luovuus-pori",
+    "name": "Kauneuskeskus Luovuus",
+    "area": "pori",
+    "address": "Eteläpuisto 19, 28100 Pori",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442314111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/594088394119093"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.482803,
+    "lng": 21.79015,
+    "facebook": "https://www.facebook.com/594088394119093",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hairlekiini-pori-puuvilla-pori",
+    "name": "Hairlekiini Pori Puuvilla",
+    "area": "pori",
+    "address": "Normal, Siltapuistokatu 14, 28100 Pori",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.hairlekiini.fi/parturi-kampaamot/pori",
+    "bookingUrl": "https://www.varaaheti.fi/hairlekiini/fi/pori",
+    "bookingPlatform": "varaaheti",
+    "phone": "+358103272082",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairlekiini.fi/parturi-kampaamot/pori/",
+      "https://www.hairlekiini.fi/yhteystiedot/",
+      "https://www.hairlekiini.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.494213,
+    "lng": 21.799683,
+    "facebook": "https://www.facebook.com/779470478850080",
+    "embed": true
+  },
+  {
+    "id": "prisma-parturi-pori",
+    "name": "Prisma parturi",
+    "area": "pori",
+    "address": "Itäkeskuksenkaari 6, 28130 Pori",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://satakunnanoma.fi/prisma-mikkola/",
+    "bookingUrl": "https://phorest.com/book/salons/omaparturikampaamomikkola",
+    "bookingPlatform": "other",
+    "phone": "+358290096580",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://satakunnanoma.fi/prisma-mikkola/",
+      "https://satakunnanoma.fi/prisma-mikkola/palvelut-ja-hinnasto/hiustenleikkaukset/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.454525,
+    "lng": 21.839092,
+    "facebook": "https://www.facebook.com/1591089851166988",
+    "embed": true
+  },
+  {
+    "id": "kauneuskeskus-primodonna-pori",
+    "name": "Kauneuskeskus Primodonna",
+    "area": "pori",
+    "address": "Valtakatu 10, 28100 Pori",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.primodonna.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35826417377",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.primodonna.fi/",
+      "http://www.primodonna.fi/yhteystiedot/",
+      "http://www.primodonna.fi/hoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.487953,
+    "lng": 21.795713,
+    "facebook": "https://www.facebook.com/314801925314213",
+    "embed": false
+  },
+  {
+    "id": "luximia-hair-beauty-pori",
+    "name": "Luximia Hair & Beauty",
+    "area": "pori",
+    "address": "Pohjoispuisto 3, 28100 Pori",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1548310575384151"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.487679,
+    "lng": 21.792583,
+    "facebook": "https://www.facebook.com/1548310575384151",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hiusstudio-blak-pori",
+    "name": "Hiusstudio Bläk.",
+    "area": "pori",
+    "address": "Otavankatu 7, 28100 Pori",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400655885",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102827619771975"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.486553,
+    "lng": 21.78997,
+    "facebook": "https://www.facebook.com/102827619771975",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "oma-kauneuskeskus-pori",
+    "name": "OMA Kauneuskeskus",
+    "area": "pori",
+    "address": "Hallituskatu 1, 28100 Pori",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405781276",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/270757923012733"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.48893,
+    "lng": 21.798576,
+    "facebook": "https://www.facebook.com/270757923012733",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "parturi-kultakampa-pori",
+    "name": "Parturi KultaKampa",
+    "area": "pori",
+    "address": "Nortamonkatu 4, 28100 Pori",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358413139060",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109227818506230"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.486401,
+    "lng": 21.798529,
+    "facebook": "https://www.facebook.com/109227818506230",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hierontapalvelu-nefertum-pori",
+    "name": "Hierontapalvelu Nefertum",
+    "area": "pori",
+    "address": "Rauhanpuisto 29, 28120 Pori",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.nefertum.fi",
+    "bookingUrl": "https://varaa.timma.fi/hierontapalvelunefertum",
+    "bookingPlatform": "timma",
+    "phone": "+358445265489",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nefertum.fi"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.482323,
+    "lng": 21.763098,
+    "facebook": "https://www.facebook.com/2154431827904506",
+    "embed": true
+  },
+  {
+    "id": "lucky-raven-barbershop-pori",
+    "name": "Lucky Raven Barbershop",
+    "area": "pori",
+    "address": "Antinkatu 18, 28100 Pori",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358451709898",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100346292543293"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.483925,
+    "lng": 21.794724,
+    "facebook": "https://www.facebook.com/100346292543293",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "parturi-protos-pori",
+    "name": "Parturi protos",
+    "area": "pori",
+    "address": "Liisankatu 5, 28100 Pori",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449819634",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/306156240329782"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.484219,
+    "lng": 21.796227,
+    "facebook": "https://www.facebook.com/306156240329782",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "joiku-pori",
+    "name": "Joiku Pori",
+    "area": "pori",
+    "address": "Yrjönkatu 8, 28100 Pori",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.joikupori.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449853827",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.joikupori.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.486763,
+    "lng": 21.798359,
+    "facebook": "https://www.facebook.com/108034757367241",
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-hiusportti-pori",
+    "name": "Parturi-kampaamo Hiusportti",
+    "area": "pori",
+    "address": "Kummuntie 7, 28330 Pori",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.hiusportti.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35826461100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.hiusportti.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.465565,
+    "lng": 21.866341,
+    "facebook": "https://www.facebook.com/826214144085001",
+    "embed": false
+  },
+  {
+    "id": "puuvillan-hiusstudio-head-up-pori",
+    "name": "Puuvillan Hiusstudio Head Up",
+    "area": "pori",
+    "address": "Pohjoisranta 11, 28100 Pori",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405693582",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/162654020462267"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.492538,
+    "lng": 21.798878,
+    "facebook": "https://www.facebook.com/162654020462267",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kauneus-ja-hiussali-pori",
+    "name": "Kauneus- ja Hiussali",
+    "area": "pori",
+    "address": "Eteläpuisto 20, 28100 Pori",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/404652979630692"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.482574,
+    "lng": 21.790825,
+    "facebook": "https://www.facebook.com/404652979630692",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "maya-hair-beauty-pori",
+    "name": "Maya Hair & Beauty",
+    "area": "pori",
+    "address": "Pohjoisranta 11, 28100 Pori",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2247574005261019"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.493103,
+    "lng": 21.797085,
+    "facebook": "https://www.facebook.com/2247574005261019",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "tiinan-hius-ja-meikkipiste-pori",
+    "name": "Tiinan hius-ja meikkipiste",
+    "area": "pori",
+    "address": "Härmäntie 2, 28430 Pori",
+    "services": [
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/173495266341473"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.44611,
+    "lng": 21.856689,
+    "facebook": "https://www.facebook.com/173495266341473",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kampaamo-pinni-pori",
+    "name": "Kampaamo pinni",
+    "area": "pori",
+    "address": "Eva Ahlströmin tie 8, 29600 Pori",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405076211",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1266606396688750"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.59446,
+    "lng": 21.857569,
+    "facebook": "https://www.facebook.com/1266606396688750",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kynsistudio-inna-uusitalo-pori",
+    "name": "Kynsistudio Inna Uusitalo",
+    "area": "pori",
+    "address": "Finpyyntie 9, 29600 Pori",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405437654",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1625540817699603"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.591988,
+    "lng": 21.869921,
+    "facebook": "https://www.facebook.com/1625540817699603",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kynsihuone-lila-pori",
+    "name": "Kynsihuone lila",
+    "area": "pori",
+    "address": "Aarnintie 20, 28360 Pori",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "Https://www.kynsihuonelila.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358404121795",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "Https://www.kynsihuonelila.com/",
+      "https://www.kynsihuonelila.com/yhteystiedot/",
+      "https://www.kynsihuonelila.com/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.466812,
+    "lng": 21.826885,
+    "facebook": "https://www.facebook.com/718152094960414",
+    "embed": false
+  },
+  {
+    "id": "hiussirkus-pori",
+    "name": "HiusSirkus",
+    "area": "pori",
+    "address": "Uusikoivistontie 73, 28130 Pori",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35826355111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/645738505535359"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.477619,
+    "lng": 21.802111,
+    "facebook": "https://www.facebook.com/645738505535359",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "vainolan-hiuspiste-pori",
+    "name": "Väinölän Hiuspiste",
+    "area": "pori",
+    "address": "Uittomiehentie 8B, 28300 Pori",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449899903",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/715831935202725"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.485165,
+    "lng": 21.852644,
+    "facebook": "https://www.facebook.com/715831935202725",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hiusstudio-verde-pori",
+    "name": "Hiusstudio Verde",
+    "area": "pori",
+    "address": "Luvianpuistokatu 2, 28100 Pori",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400427011",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1506235576095702"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.481815,
+    "lng": 21.787981,
+    "facebook": "https://www.facebook.com/1506235576095702",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "studio-lilac-pori",
+    "name": "Studio Lilac",
+    "area": "pori",
+    "address": "Vanhakoivistontie 3, 28360 Pori",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "http://www.studiolilac.fi/",
+    "bookingUrl": "https://admin.booksalon.fi/terms/privacy-policy",
+    "bookingPlatform": "booksalon",
+    "phone": "+358407228272",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiolilac.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.475025,
+    "lng": 21.819788,
+    "facebook": "https://www.facebook.com/597121590159294",
+    "embed": true
+  },
+  {
+    "id": "hius-tuulia-pori",
+    "name": "Hius-Tuulia",
+    "area": "pori",
+    "address": "Vähäraumantie 30, 28610 Pori",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/165821536821116"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.485996,
+    "lng": 21.742502,
+    "facebook": "https://www.facebook.com/165821536821116",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hiusteam-pori",
+    "name": "Hiusteam",
+    "area": "pori",
+    "address": "Mikonkatu 6, 28100 Pori",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35826336556",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/378510965529275"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.483009,
+    "lng": 21.795702,
+    "facebook": "https://www.facebook.com/378510965529275",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hius-ja-kauneuspiste-stella-pori",
+    "name": "Hius- ja Kauneuspiste Stella",
+    "area": "pori",
+    "address": "Eva Ahlströmin tie 8, 29600 Pori",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2166885030244241"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.594406,
+    "lng": 21.8577,
+    "facebook": "https://www.facebook.com/2166885030244241",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "fiadora-pori",
+    "name": "Fiadora",
+    "area": "pori",
+    "address": "Länsipuisto 16, 28100 Pori",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.fiadora.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.fiadora.fi/",
+      "http://www.fiadora.fi/yhteystiedot.html",
+      "http://www.fiadora.fi/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.485771,
+    "lng": 21.790964,
+    "facebook": "https://www.facebook.com/181735891840619",
+    "embed": false
+  },
+  {
+    "id": "parturi-kkn-pori",
+    "name": "Parturi KKN",
+    "area": "pori",
+    "address": "Antinkatu 13, 28100 Pori",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358451516598",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/661470027603735"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.486427,
+    "lng": 21.795553,
+    "facebook": "https://www.facebook.com/661470027603735",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "for-bros-parturi-pori",
+    "name": "For Bros Parturi",
+    "area": "pori",
+    "address": "Nortamonkatu 1, 28100 Pori",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442422653",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/115584354785217"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.486465,
+    "lng": 21.799564,
+    "facebook": "https://www.facebook.com/115584354785217",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "frictio-pori",
+    "name": "Frictio",
+    "area": "pori",
+    "address": "Otavankatu 14, 28100 Pori",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.frictio.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358451694119",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.frictio.fi/",
+      "https://www.frictio.fi/yhteystiedot",
+      "https://www.frictio.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.484612,
+    "lng": 21.789345,
+    "facebook": "https://www.facebook.com/108624685294965",
+    "embed": false
   }
 ]

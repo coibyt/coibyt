@@ -497,7 +497,8 @@
     "checkedAt": "2026-12-03",
     "lat": 62.243133,
     "lng": 25.750214,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/172046846143640"
   },
   {
     "id": "prof-jyvaskyla",
@@ -986,5 +987,1032 @@
     "lat": 62.244855,
     "lng": 25.748465,
     "embed": true
+  },
+  {
+    "id": "mosaik-jyvaskyla",
+    "name": "Mosaik",
+    "area": "jyvaskyla",
+    "address": "Puistokatu 2, 40100 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://mosaik.fi/",
+    "bookingUrl": "https://varaa.timma.fi/dataprotection/mosaik",
+    "bookingPlatform": "timma",
+    "phone": "+358413176948",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mosaik.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.244854,
+    "lng": 25.752079,
+    "facebook": "https://www.facebook.com/108597697317953",
+    "embed": true
+  },
+  {
+    "id": "lounge-hehku-jyvaskyla",
+    "name": "Lounge Hehku",
+    "area": "jyvaskyla",
+    "address": "Yliopistonkatu 28, 40100 Jyväskylä",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.loungehehku.fi/",
+    "bookingUrl": "https://booksalon.fi/lounge-hehku/step/1",
+    "bookingPlatform": "booksalon",
+    "phone": "+358442400743",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://loungehehku.fi/",
+      "https://loungehehku.fi/yhteystiedot/",
+      "https://loungehehku.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.243069,
+    "lng": 25.744501,
+    "facebook": "https://www.facebook.com/783221161874858",
+    "embed": true
+  },
+  {
+    "id": "hius-parkki-jyvaskyla",
+    "name": "Hius-Parkki",
+    "area": "jyvaskyla",
+    "address": "Puistokatu 11, 40100 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiusparkki.com/",
+    "bookingUrl": "https://www.varaaheti.fi/hiusparkki/fi/hiusparkki/services",
+    "bookingPlatform": "varaaheti",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusparkki.com/",
+      "https://www.hiusparkki.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.247368,
+    "lng": 25.749775,
+    "facebook": "https://www.facebook.com/525886574105420",
+    "embed": true
+  },
+  {
+    "id": "golden-day-spa-salon-jyvaskyla",
+    "name": "Golden Day Spa & Salon",
+    "area": "jyvaskyla",
+    "address": "Puistokatu 25, 40200 Jyväskylä",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.goldendayspa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://goldendayspa.fi/",
+      "https://goldendayspa.fi/yhteystiedot/",
+      "https://goldendayspa.fi/hoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.250019,
+    "lng": 25.749392,
+    "facebook": "https://www.facebook.com/146484435382271",
+    "embed": false
+  },
+  {
+    "id": "tikkakosken-hius-soppi-jyvaskyla",
+    "name": "Tikkakosken Hius-soppi",
+    "area": "jyvaskyla",
+    "address": "Kirkkokatu 1, 41160 Jyväskylä",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1549755165349200"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.389072,
+    "lng": 25.64673,
+    "facebook": "https://www.facebook.com/1549755165349200",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hairlekiini-jyvaskyla",
+    "name": "Hairlekiini",
+    "area": "jyvaskyla",
+    "address": "Ahjokatu 5, 40320 Jyväskylä",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.hairlekiini.fi/parturi-kampaamot/jyvaskyla",
+    "bookingUrl": "https://www.varaaheti.fi/hairlekiini/fi/jyvaskyla_seppa",
+    "bookingPlatform": "varaaheti",
+    "phone": "+358103272098",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairlekiini.fi/parturi-kampaamot/jyvaskyla/",
+      "https://www.hairlekiini.fi/yhteystiedot/",
+      "https://www.hairlekiini.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.256008,
+    "lng": 25.77729,
+    "facebook": "https://www.facebook.com/893231270821541",
+    "embed": true
+  },
+  {
+    "id": "mroom-finland-jyvaskyla",
+    "name": "MRoom Finland",
+    "area": "jyvaskyla",
+    "address": "Syöttäjänkatu 2, 40520 Jyväskylä",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/parturit/jyvaskyla-kuokkala",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401371571",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mroom.com/fi/parturit/jyvaskyla/kuokkala/",
+      "https://mroom.com/brand/fi/yhteystiedot/",
+      "https://mroom.com/fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.227695,
+    "lng": 25.771326,
+    "facebook": "https://www.facebook.com/1458599174241667",
+    "embed": false
+  },
+  {
+    "id": "velvet-jyvaskyla",
+    "name": "Velvet Jyväskylä",
+    "area": "jyvaskyla",
+    "address": "Kauppakatu 21, 40100 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.velvetjkl.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358207344919",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://velvetjkl.fi/",
+      "https://velvetjkl.fi/yhteystiedot/",
+      "https://velvetjkl.fi/palvelut-ja-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.241043,
+    "lng": 25.743986,
+    "facebook": "https://www.facebook.com/1739378646289405",
+    "embed": false
+  },
+  {
+    "id": "keltinmaen-parturi-kampaamo-jyvaskyla",
+    "name": "Keltinmäen Parturi-kampaamo",
+    "area": "jyvaskyla",
+    "address": "Keltinmäentie 12, 40640 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400788969",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1156899861019679"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.229267,
+    "lng": 25.681547,
+    "facebook": "https://www.facebook.com/1156899861019679",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kauneuden-ilo-jyvaskyla",
+    "name": "Kauneuden ilo",
+    "area": "jyvaskyla",
+    "address": "Voionmaankatu 8, 40100 Jyväskylä",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://Www.kauneudenilo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358408464160",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kauneudenilo.fi/",
+      "https://kauneudenilo.fi/yhteystiedot/",
+      "https://kauneudenilo.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.23975,
+    "lng": 25.732248,
+    "facebook": "https://www.facebook.com/110359664663185",
+    "embed": false
+  },
+  {
+    "id": "kynsi-ja-hiusstudio-gristal-jyvaskyla",
+    "name": "Kynsi- ja hiusstudio Gristal",
+    "area": "jyvaskyla",
+    "address": "Gummeruksenkatu 9, 40100 Jyväskylä",
+    "services": [
+      "geelikynnet",
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400688788",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1498096773851958"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.24007,
+    "lng": 25.743187,
+    "facebook": "https://www.facebook.com/1498096773851958",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "iloinen-kauneushoitola-jyvaskyla",
+    "name": "Iloinen kauneushoitola",
+    "area": "jyvaskyla",
+    "address": "Ahjokatu 1, 40320 Jyväskylä",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "http://www.studiockaari.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiockaari.com/",
+      "https://www.studiockaari.com/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.254749,
+    "lng": 25.776539,
+    "facebook": "https://www.facebook.com/209846239397577",
+    "embed": false
+  },
+  {
+    "id": "kampaamo-verstas-jyvaskyla",
+    "name": "Kampaamo Verstas",
+    "area": "jyvaskyla",
+    "address": "Kauppakatu 16, 40100 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.kampaamoverstas.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/verstas",
+    "bookingPlatform": "other",
+    "phone": "+358456327744",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kampaamoverstas.fi/",
+      "https://kampaamoverstas.fi/yhteystiedot/",
+      "https://kampaamoverstas.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.240078,
+    "lng": 25.742722,
+    "facebook": "https://www.facebook.com/101166649959219",
+    "embed": true
+  },
+  {
+    "id": "darban-parturi-jyvaskyla",
+    "name": "Darban Parturi",
+    "area": "jyvaskyla",
+    "address": "Kauppakatu 4, 40100 Jyväskylä",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358465748622",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/210658772857128"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.238522,
+    "lng": 25.739313,
+    "facebook": "https://www.facebook.com/210658772857128",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hius-jyvaskyla",
+    "name": "HIUS",
+    "area": "jyvaskyla",
+    "address": "Ahjokatu 5, 40320 Jyväskylä",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.hius.me/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hius.me/",
+      "https://www.hius.me/hinnasto/",
+      "https://www.hius.me/kauneus/kasvohoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.256081,
+    "lng": 25.775887,
+    "facebook": "https://www.facebook.com/1928922154071755",
+    "embed": false
+  },
+  {
+    "id": "mr-a-parturi-jyvaskyla",
+    "name": "Mr.A parturi",
+    "area": "jyvaskyla",
+    "address": "Kauppakatu 18, 40100 Jyväskylä",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358452696909",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106408675539829"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.241558,
+    "lng": 25.745367,
+    "facebook": "https://www.facebook.com/106408675539829",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "omalook-jyvaskyla",
+    "name": "OmaLook",
+    "area": "jyvaskyla",
+    "address": "Kauppakatu 5, 40100 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.omalook.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35814614345",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://omalook.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.238811,
+    "lng": 25.739576,
+    "facebook": "https://www.facebook.com/298978710209946",
+    "embed": false
+  },
+  {
+    "id": "hiustalo-jyvaskyla",
+    "name": "Hiustalo",
+    "area": "jyvaskyla",
+    "address": "Saarijärventie 52, 40270 Jyväskylä",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.hiustalo.fi/liikkeet/hiustalo-jyvaskyla-palokka",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358144497400",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiustalo.fi/liikkeet/hiustalo-jyvaskyla-palokka",
+      "https://www.hiustalo.fi/yhteystiedot",
+      "https://www.hiustalo.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.287228,
+    "lng": 25.712952,
+    "facebook": "https://www.facebook.com/1683079811969777",
+    "embed": false
+  },
+  {
+    "id": "alaiye-turkkilainen-parturi-jyvaskyla",
+    "name": "Alaiye Turkkilainen Parturi",
+    "area": "jyvaskyla",
+    "address": "Gummeruksenkatu 8, 40100 Jyväskylä",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.alaiye.fi/",
+    "bookingUrl": "https://slotti.fi/booking/parturialaiye",
+    "bookingPlatform": "other",
+    "phone": "+358414776739",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.alaiye.fi/",
+      "https://www.alaiye.fi/yhteystiedot/",
+      "https://www.alaiye.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.24091,
+    "lng": 25.741596,
+    "facebook": "https://www.facebook.com/1916574088666313",
+    "embed": true
+  },
+  {
+    "id": "parturi-prestige-jyvaskyla",
+    "name": "Parturi Prestige",
+    "area": "jyvaskyla",
+    "address": "Kauppakatu 12, 40100 Jyväskylä",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401695567",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100180432424412"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.239635,
+    "lng": 25.741606,
+    "facebook": "https://www.facebook.com/100180432424412",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "laajavuoren-parturi-kampaamo-jyvaskyla",
+    "name": "Laajavuoren Parturi-Kampaamo",
+    "area": "jyvaskyla",
+    "address": "Taitoniekantie 9 H (ylioppilaskylä, 40740 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400299359",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/202712009745723"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.247875,
+    "lng": 25.710764,
+    "facebook": "https://www.facebook.com/202712009745723",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hius-ja-kauneusstudio-chill-jyvaskyla",
+    "name": "Hius- ja Kauneusstudio Chill",
+    "area": "jyvaskyla",
+    "address": "Pitkäkatu 36, 40700 Jyväskylä",
+    "services": [
+      "kasvohoidot",
+      "kampaamo"
+    ],
+    "website": "http://www.studiochill.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiochill.fi/",
+      "https://studiochill.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.241768,
+    "lng": 25.7334,
+    "facebook": "https://www.facebook.com/187949014591120",
+    "embed": false
+  },
+  {
+    "id": "m-n-paja-jyvaskyla",
+    "name": "M:n Paja",
+    "area": "jyvaskyla",
+    "address": "Erämiehenkatu 6, 40630 Jyväskylä",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "http://www.ammanpaja24.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405151014",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ammanpaja24.fi/",
+      "https://www.ammanpaja24.fi/hinnasto/",
+      "https://www.ammanpaja24.fi/kauneuspalvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.236912,
+    "lng": 25.695654,
+    "facebook": "https://www.facebook.com/108589355883284",
+    "embed": false
+  },
+  {
+    "id": "rod-jyvaskyla",
+    "name": "Röd",
+    "area": "jyvaskyla",
+    "address": "Torikeskus, Väinönkatu 11, 40100 Jyväskylä",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://tukkajareika.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tukkajareika.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.244228,
+    "lng": 25.748053,
+    "facebook": "https://www.facebook.com/173345719369418",
+    "embed": false
+  },
+  {
+    "id": "your-body-jyvaskyla",
+    "name": "Your Body",
+    "area": "jyvaskyla",
+    "address": "Kauppakatu 2, 40100 Jyväskylä",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.yourbody.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358458893119",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://yourbody.fi/",
+      "https://yourbody.fi/hinnasto/",
+      "https://yourbody.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.238247,
+    "lng": 25.738697,
+    "facebook": "https://www.facebook.com/183903849111691",
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-hiushetki-jyvaskyla",
+    "name": "Parturi-Kampaamo Hiushetki",
+    "area": "jyvaskyla",
+    "address": "Vaajakoskentie 52, 40400 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35814272444",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/852808038073031"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.243137,
+    "lng": 25.795349,
+    "facebook": "https://www.facebook.com/852808038073031",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "peili-hiussali-silvennoinen-ky-jyvaskyla",
+    "name": "Peili Hiussali Silvennoinen Ky",
+    "area": "jyvaskyla",
+    "address": "Yliopistonkatu 46, 40100 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiussalisilvennoinen.fi/",
+    "bookingUrl": "https://varaa.timma.fi/peilihiussalisilvennoinen",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiussalisilvennoinen.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.245647,
+    "lng": 25.749378,
+    "facebook": "https://www.facebook.com/1422870044600117",
+    "embed": true
+  },
+  {
+    "id": "zenthai-jyvaskyla",
+    "name": "ZenThai",
+    "area": "jyvaskyla",
+    "address": "Asemakatu 11, 40100 Jyväskylä",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.zenthai.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400914528",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.zenthai.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.243301,
+    "lng": 25.745604,
+    "facebook": "https://www.facebook.com/108944271852104",
+    "embed": false
+  },
+  {
+    "id": "miss-style-jyvaskyla",
+    "name": "Miss-Style",
+    "area": "jyvaskyla",
+    "address": "Polttolinja 17, 40520 Jyväskylä",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.miss-style.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35814645250",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.miss-style.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.227036,
+    "lng": 25.769789,
+    "facebook": "https://www.facebook.com/1085376908242414",
+    "embed": false
+  },
+  {
+    "id": "pieni-hiuskulma-jyvaskyla",
+    "name": "Pieni Hiuskulma",
+    "area": "jyvaskyla",
+    "address": "Urheilutie 38, 40800 Jyväskylä",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35814620144",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1950584411933767"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.248089,
+    "lng": 25.87211,
+    "facebook": "https://www.facebook.com/1950584411933767",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "diran-parturi-kampaamo-jyvaskyla",
+    "name": "Diran parturi-kampaamo",
+    "area": "jyvaskyla",
+    "address": "Telkäntie 2c, 40400 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.diran.fi/",
+    "bookingUrl": "https://slotti.fi/booking/diranparturi-kampaamo/",
+    "bookingPlatform": "other",
+    "phone": "+358403610462",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://diran.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.244366,
+    "lng": 25.786409,
+    "facebook": "https://www.facebook.com/1428924827341561",
+    "embed": true
+  },
+  {
+    "id": "konehuone-jyvaskyla",
+    "name": "Konehuone Jyväskylä",
+    "area": "jyvaskyla",
+    "address": "Yliopistonkatu 4, 40100 Jyväskylä",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.parturikonehuone.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442383986",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://parturikonehuone.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.239563,
+    "lng": 25.737179,
+    "facebook": "https://www.facebook.com/970925959612616",
+    "embed": false
+  },
+  {
+    "id": "studio-next-jyvaskyla",
+    "name": "Studio NEXT",
+    "area": "jyvaskyla",
+    "address": "Yliopistonkatu 19, 40100 Jyväskylä",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405620100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1411642892390240"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.245171,
+    "lng": 25.747768,
+    "facebook": "https://www.facebook.com/1411642892390240",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-hius-jyvaskyla",
+    "name": "Parturi-Kampaamo Hius",
+    "area": "jyvaskyla",
+    "address": "Kauppakatu 24, 40100 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2142630956010697"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.242741,
+    "lng": 25.747807,
+    "facebook": "https://www.facebook.com/2142630956010697",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "emmihair-jyvaskyla",
+    "name": "Emmihair",
+    "area": "jyvaskyla",
+    "address": "Yliopistonkatu 18 LT, 40100 Jyväskylä",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.boffo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.boffo.fi/",
+      "https://www.boffo.fi/yhteystiedot",
+      "https://www.boffo.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.241367,
+    "lng": 25.741163,
+    "facebook": "https://www.facebook.com/106489910918534",
+    "embed": false
+  },
+  {
+    "id": "keljonkankaanhieronta-jyvaskyla",
+    "name": "Keljonkankaanhieronta",
+    "area": "jyvaskyla",
+    "address": "Sohlberginkatu 10, 40530 Jyväskylä",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.keljonkankaanhieronta.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.keljonkankaanhieronta.fi/",
+      "https://www.keljonkankaanhieronta.fi/palveluhinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.195774,
+    "lng": 25.71163,
+    "facebook": "https://www.facebook.com/1612331502428307",
+    "embed": false
+  },
+  {
+    "id": "loikoiluhieronta-jyvaskyla",
+    "name": "Loikoiluhieronta",
+    "area": "jyvaskyla",
+    "address": "Vaasankatu 4, 40100 Jyväskylä",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.loikoiluhieronta.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358406449866",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.loikoiluhieronta.fi/",
+      "https://www.loikoiluhieronta.fi/yhteystiedot",
+      "https://www.loikoiluhieronta.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.236897,
+    "lng": 25.741329,
+    "facebook": "https://www.facebook.com/103653749138033",
+    "embed": false
+  },
+  {
+    "id": "vive-beauty-lashes-jyvaskyla",
+    "name": "Vive Beauty Lashes",
+    "area": "jyvaskyla",
+    "address": "Puulaakintie 4, 40320 Jyväskylä",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "http://www.vivebeautylashes.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vivebeautylashes.com/",
+      "https://www.vivebeautylashes.com/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.28672,
+    "lng": 25.814266,
+    "facebook": "https://www.facebook.com/210869459651104",
+    "embed": false
+  },
+  {
+    "id": "glowing-life-jyvaskyla",
+    "name": "Glowing Life",
+    "area": "jyvaskyla",
+    "address": "Keskustie 18, 40100 Jyväskylä",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.glowinglife.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358447392263",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.glowinglife.fi/",
+      "https://www.glowinglife.fi/contact-us",
+      "https://www.glowinglife.fi/services/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.240936,
+    "lng": 25.74218,
+    "facebook": "https://www.facebook.com/964668043387267",
+    "embed": false
+  },
+  {
+    "id": "petrin-osaavat-kadet-jyvaskyla",
+    "name": "Petrin Osaavat Kädet",
+    "area": "jyvaskyla",
+    "address": "Polttolinja 19, 40520 Jyväskylä",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.petrinosaavatkadet.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442738407",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.petrinosaavatkadet.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.226612,
+    "lng": 25.770092,
+    "facebook": "https://www.facebook.com/107155064203602",
+    "embed": false
+  },
+  {
+    "id": "studio-back2brows-jyvaskyla",
+    "name": "Studio Back2Brows",
+    "area": "jyvaskyla",
+    "address": "Kauppakatu 19a, 40100 Jyväskylä",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta"
+    ],
+    "website": "http://www.studioback2brows.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358445331513",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studioback2brows.fi/",
+      "https://www.studioback2brows.fi/yhteystiedot",
+      "https://www.studioback2brows.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.240898,
+    "lng": 25.743509,
+    "facebook": "https://www.facebook.com/111350584699683",
+    "embed": false
   }
 ]

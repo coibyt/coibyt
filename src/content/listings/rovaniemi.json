@@ -116,7 +116,8 @@
     "checkedAt": "2026-12-03",
     "lat": 66.499444,
     "lng": 25.724505,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/507736869099912"
   },
   {
     "id": "kauneushoitola-suloinen-rovaniemi",
@@ -579,7 +580,8 @@
     "checkedAt": "2026-12-03",
     "lat": 66.500874,
     "lng": 25.729029,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/109053468854309"
   },
   {
     "id": "beauty4you-rovaniemi",
@@ -723,5 +725,479 @@
     "lng": 25.726654,
     "embed": true,
     "facebook": "https://www.facebook.com/MRoomFinland"
+  },
+  {
+    "id": "hiuspiste-rovaniemi",
+    "name": "Hiuspiste",
+    "area": "rovaniemi",
+    "address": "Ruokasenkatu 16, 96200 Rovaniemi",
+    "services": [
+      "geelikynnet",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://hiuspisterovaniemi.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358408441978",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://hiuspisterovaniemi.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.500603,
+    "lng": 25.725485,
+    "facebook": "https://www.facebook.com/207092492761953",
+    "embed": false
+  },
+  {
+    "id": "santa-hair-rovaniemi",
+    "name": "Santa Hair",
+    "area": "rovaniemi",
+    "address": "Rovakatu 19b, 96200 Rovaniemi",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503644282",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/471371599593516"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.500839,
+    "lng": 25.726707,
+    "facebook": "https://www.facebook.com/471371599593516",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "scandinavian-beauty-rovaniemi",
+    "name": "Scandinavian Beauty",
+    "area": "rovaniemi",
+    "address": "Rovakatu 11, 96100 Rovaniemi",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.scandinavianbeauty.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.scandinavianbeauty.fi/",
+      "https://www.scandinavianbeauty.fi/yhteystiedot",
+      "https://www.scandinavianbeauty.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.499161,
+    "lng": 25.725981,
+    "facebook": "https://www.facebook.com/152728411420273",
+    "embed": false
+  },
+  {
+    "id": "studio-x-rovaniemi",
+    "name": "Studio X",
+    "area": "rovaniemi",
+    "address": "Sudentie 19, 96500 Rovaniemi",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.studiox.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358451810717",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiox.fi/",
+      "https://www.studiox.fi/yhteystiedot/",
+      "https://www.studiox.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.510414,
+    "lng": 25.641384,
+    "facebook": "https://www.facebook.com/1694764074176121",
+    "embed": false
+  },
+  {
+    "id": "studio-arctic-style-rovaniemi",
+    "name": "Studio Arctic Style",
+    "area": "rovaniemi",
+    "address": "Pulkamontie 1, 96400 Rovaniemi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.studioarcticstyle.fi/",
+    "bookingUrl": "https://booksalon.fi/studioarcticstyle/step/1",
+    "bookingPlatform": "booksalon",
+    "phone": "+358400347212",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studioarcticstyle.fi/",
+      "https://www.studioarcticstyle.fi/yhteys",
+      "https://www.studioarcticstyle.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.519394,
+    "lng": 25.753559,
+    "facebook": "https://www.facebook.com/188688707159",
+    "embed": true
+  },
+  {
+    "id": "dohair-rovaniemi",
+    "name": "DoHair",
+    "area": "rovaniemi",
+    "address": "Pekankatu 3, 96100 Rovaniemi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.dohair.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358444505050",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dohair.fi/",
+      "https://www.dohair.fi/sijainti-yhteys",
+      "https://www.dohair.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.500908,
+    "lng": 25.73278,
+    "facebook": "https://www.facebook.com/207664632671754",
+    "embed": false
+  },
+  {
+    "id": "soma-lounge-rovaniemi",
+    "name": "Soma lounge",
+    "area": "rovaniemi",
+    "address": "Korkalonkatu 12, 96100 Rovaniemi",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.somalounge.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35816346846",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.somalounge.fi/",
+      "https://www.somalounge.fi/yhteystiedot",
+      "https://www.somalounge.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.499191,
+    "lng": 25.730783,
+    "facebook": "https://www.facebook.com/362941940463109",
+    "embed": false
+  },
+  {
+    "id": "the-parturi-rovaniemi-ruokasenkatu-rovaniemi",
+    "name": "The Parturi Rovaniemi Ruokasenkatu",
+    "area": "rovaniemi",
+    "address": "Ruokasenkatu 17, 96100 Rovaniemi",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.theparturi.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405660552",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.theparturi.com/",
+      "https://www.theparturi.com/yhteystiedot",
+      "https://www.theparturi.com/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.500572,
+    "lng": 25.724617,
+    "facebook": "https://www.facebook.com/456652388144179",
+    "embed": false
+  },
+  {
+    "id": "roin-trend-club-rovaniemi",
+    "name": "Roin Trend Club",
+    "area": "rovaniemi",
+    "address": "Korkalonkatu 15, 96200 Rovaniemi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.rointrendclub.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358453104664",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rointrendclub.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.500099,
+    "lng": 25.730904,
+    "facebook": "https://www.facebook.com/103727532995452",
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-studio-jk-rovaniemi",
+    "name": "Parturi-kampaamo Studio JK",
+    "area": "rovaniemi",
+    "address": "Lampelankatu 3, 96320 Rovaniemi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://studiojkjohanna.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401253512",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiojkjohanna.fi/",
+      "https://www.studiojkjohanna.fi/yhteystiedot",
+      "https://www.studiojkjohanna.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.494591,
+    "lng": 25.7066,
+    "facebook": "https://www.facebook.com/101429122016970",
+    "embed": false
+  },
+  {
+    "id": "soul-rovaniemi",
+    "name": "Soul Rovaniemi",
+    "area": "rovaniemi",
+    "address": "Korkalonkatu 13, kellarikerros, 96100 Rovaniemi",
+    "services": [
+      "hieronta",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.soulrovaniemi.fi/",
+    "bookingUrl": "https://admin.booksalon.fi/terms/privacy-policy",
+    "bookingPlatform": "booksalon",
+    "phone": "+3584578389461",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.soulrovaniemi.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.499641,
+    "lng": 25.730379,
+    "facebook": "https://www.facebook.com/111930175336612",
+    "embed": true
+  },
+  {
+    "id": "studio-huner-rovaniemi",
+    "name": "Studio Huner",
+    "area": "rovaniemi",
+    "address": "Pekankatu 13, 96200 Rovaniemi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.studiohuner.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358451680011",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiohuner.fi/",
+      "https://www.studiohuner.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.501801,
+    "lng": 25.728445,
+    "facebook": "https://www.facebook.com/1254285517957717",
+    "embed": false
+  },
+  {
+    "id": "la-bonita-ekokampaamo-rovaniemi",
+    "name": "La Bonita Ekokampaamo",
+    "area": "rovaniemi",
+    "address": "Kansankatu 14, 96200 Rovaniemi",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.labonita.fi/",
+    "bookingUrl": "https://booksalon.fi/la-bonita-ekokampaamo-and-ekokosmetologi",
+    "bookingPlatform": "booksalon",
+    "phone": "+358449854733",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.labonita.fi/",
+      "https://www.labonita.fi/yhteystiedot",
+      "https://www.labonita.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.499817,
+    "lng": 25.724829,
+    "facebook": "https://www.facebook.com/101395892649731",
+    "embed": true
+  },
+  {
+    "id": "studio-jems-rovaniemi",
+    "name": "Studio Jems",
+    "area": "rovaniemi",
+    "address": "Koskikatu 25, 96100 Rovaniemi",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.studiojems.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiojems.com/",
+      "https://www.studiojems.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.502487,
+    "lng": 25.724134,
+    "facebook": "https://www.facebook.com/693739527147284",
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-tyylitukka-rovaniemi",
+    "name": "Parturi- Kampaamo Tyylitukka",
+    "area": "rovaniemi",
+    "address": "Pohjolankatu 12, 96100 Rovaniemi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35816310500",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/882203241862485"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.501755,
+    "lng": 25.71454,
+    "facebook": "https://www.facebook.com/882203241862485",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hajusteeton-hiusvintti-rovaniemi",
+    "name": "Hajusteeton Hiusvintti",
+    "area": "rovaniemi",
+    "address": "Pekankatu 13, 96200 Rovaniemi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hajusteetonhiusvintti.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405695194",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hajusteetonhiusvintti.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.501816,
+    "lng": 25.728317,
+    "facebook": "https://www.facebook.com/210543772452552",
+    "embed": false
+  },
+  {
+    "id": "rohki-rovaniemi",
+    "name": "Rohki.",
+    "area": "rovaniemi",
+    "address": "Viirinkankaantie 25, 96300 Rovaniemi",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.rohkilounge.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405250522",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rohkilounge.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.484177,
+    "lng": 25.69438,
+    "facebook": "https://www.facebook.com/181671348946510",
+    "embed": false
+  },
+  {
+    "id": "hierontapiste-selekosten-tunto-rovaniemi",
+    "name": "Hierontapiste Selekosten Tunto",
+    "area": "rovaniemi",
+    "address": "Kaplastie 21, 96900 Rovaniemi",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.selekostentunto.com/",
+    "bookingUrl": "https://vello.fi/selekostentunto-",
+    "bookingPlatform": "other",
+    "phone": "+358404155436",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.selekostentunto.com/",
+      "https://www.selekostentunto.com/yhteystiedot/",
+      "https://www.selekostentunto.com/pt-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.518959,
+    "lng": 25.837313,
+    "facebook": "https://www.facebook.com/102241698930018",
+    "embed": true
+  },
+  {
+    "id": "ailo-hieronta-rovaniemi",
+    "name": "Ailo Hieronta",
+    "area": "rovaniemi",
+    "address": "Kansankatu 4, 96100 Rovaniemi",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.ailohieronta.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ailohieronta.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 66.498093,
+    "lng": 25.723135,
+    "facebook": "https://www.facebook.com/101040786264151",
+    "embed": false
   }
 ]

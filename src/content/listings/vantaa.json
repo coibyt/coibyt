@@ -113,7 +113,8 @@
     "checkedAt": "2026-12-02",
     "lat": 60.297075,
     "lng": 25.040891,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/286793321357549"
   },
   {
     "id": "hair-design-5-tikkurila",
@@ -222,7 +223,8 @@
     "checkedAt": "2026-12-02",
     "lat": 60.293312,
     "lng": 25.04215,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/750130068416428"
   },
   {
     "id": "kauneushoitola-place-tikkurila",
@@ -258,7 +260,8 @@
     "checkedAt": "2026-12-02",
     "lat": 60.28866,
     "lng": 25.032808,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/423851885114042"
   },
   {
     "id": "sunlight-tikkurila",
@@ -401,7 +404,8 @@
     "checkedAt": "2026-12-02",
     "lat": 60.260279,
     "lng": 24.858843,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/1217086391672809"
   },
   {
     "id": "shasha-beauty-nails-myyrmanni-myyrmaki",
@@ -873,7 +877,8 @@
     "checkedAt": "2026-12-02",
     "lat": 60.26169,
     "lng": 24.855775,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/1632649856991036"
   },
   {
     "id": "koulutettu-hieroja-sari-skogster-tikkurila",
@@ -1633,7 +1638,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.292277,
     "lng": 25.040128,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/1659149940843028"
   },
   {
     "id": "hiusmuotoilu-pieno-tikkurila",
@@ -1880,7 +1886,8 @@
     "checkedAt": "2026-12-02",
     "lat": 60.292107,
     "lng": 25.042228,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/149173198614126"
   },
   {
     "id": "m-room-myyrmanni-myyrmaki",
@@ -1921,7 +1928,8 @@
     "checkedAt": "2026-12-02",
     "lat": 60.260202,
     "lng": 24.85349,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/1986073154765695"
   },
   {
     "id": "your-style-tikkurila",
@@ -2005,6 +2013,1293 @@
     "checkedAt": "2026-12-03",
     "lat": 60.262135,
     "lng": 24.852195,
+    "embed": true,
+    "facebook": "https://www.facebook.com/107290929097862"
+  },
+  {
+    "id": "hiuksen-hieno-parturi-kampaamo-vantaa",
+    "name": "Hiuksen Hieno Parturi-Kampaamo",
+    "area": "vantaa",
+    "address": "Simonkyläntie 11 A, 01390 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiuksenhieno.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35898250456",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiuksenhieno.com/",
+      "https://www.hiuksenhieno.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.312805,
+    "lng": 25.017233,
+    "facebook": "https://www.facebook.com/241521219224535",
+    "embed": false
+  },
+  {
+    "id": "kampaamo-oili-saarikoski-vantaa",
+    "name": "Kampaamo Oili Saarikoski",
+    "area": "vantaa",
+    "address": "Kiekkotie 4, 01280 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.parturikampaamovantaa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+3589303305",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.parturikampaamovantaa.fi/",
+      "https://www.parturikampaamovantaa.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.245686,
+    "lng": 25.100012,
+    "facebook": "https://www.facebook.com/217337435870389",
+    "embed": false
+  },
+  {
+    "id": "studio-29-vantaa",
+    "name": "Studio 29",
+    "area": "vantaa",
+    "address": "Kytötie 29, 01360 Vantaa",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.studio29.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505677772",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studio29.fi/",
+      "https://www.studio29.fi/yhteystiedot",
+      "https://www.studio29.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.323345,
+    "lng": 25.063799,
+    "facebook": "https://www.facebook.com/670906059716949",
+    "embed": false
+  },
+  {
+    "id": "kampaamo-sadelma-vantaa",
+    "name": "Kampaamo Sadelma",
+    "area": "vantaa",
+    "address": "Virpikuja 5, 01360 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35898711302",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1595391367155559"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.321735,
+    "lng": 25.060802,
+    "facebook": "https://www.facebook.com/1595391367155559",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "riitukka-vantaa",
+    "name": "Riitukka",
+    "area": "vantaa",
+    "address": "Uudentuvantie 10, 01680 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.riitukka.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503590101",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.riitukka.fi/",
+      "https://www.riitukka.fi/hinnasto",
+      "https://www.riitukka.fi/kampaamopalvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.278927,
+    "lng": 24.776754,
+    "facebook": "https://www.facebook.com/408394389177311",
+    "embed": false
+  },
+  {
+    "id": "katin-kauneuskulma-vantaa",
+    "name": "Katin Kauneuskulma",
+    "area": "vantaa",
+    "address": "Korsontie 2, 01450 Vantaa",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://katin.fi/#onlinebookings  AJANVARAUS",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35898722241",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://katin.fi/#onlinebookings  AJANVARAUS",
+      "https://katin.fi/yhteystiedot/",
+      "https://katin.fi/hoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.350224,
+    "lng": 25.07604,
+    "facebook": "https://www.facebook.com/173876869306074",
+    "embed": false
+  },
+  {
+    "id": "flamingo-hair-spa-vantaa",
+    "name": "Flamingo Hair Spa",
+    "area": "vantaa",
+    "address": "Tasetie 8, 01510 Vantaa",
+    "services": [
+      "geelikynnet",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.flamingohairspa.fi/",
+    "bookingUrl": "https://phorest.com/book/salons/flamingohairspa",
+    "bookingPlatform": "other",
+    "phone": "+358406893600",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.flamingohairspa.fi/",
+      "https://www.flamingohairspa.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.290943,
+    "lng": 24.968258,
+    "facebook": "https://www.facebook.com/1618496398407843",
+    "embed": false
+  },
+  {
+    "id": "m-room-vantaa",
+    "name": "M Room",
+    "area": "vantaa",
+    "address": "Tasetie 8, 01510 Vantaa",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/parturit/vantaa-flamingo",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400304743",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mroom.com/fi/parturit/vantaa/flamingo/",
+      "https://mroom.com/brand/fi/yhteystiedot/",
+      "https://mroom.com/fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.290863,
+    "lng": 24.967926,
+    "facebook": "https://www.facebook.com/449067952280328",
+    "embed": false
+  },
+  {
+    "id": "korson-hiussalonki-oy-vantaa",
+    "name": "Korson HiusSalonki Oy",
+    "area": "vantaa",
+    "address": "Maakotkantie 12, 01450 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://korsonhiussalonki.fi/",
+    "bookingUrl": "https://varaa.timma.fi/korsonhiussalonki",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.korsonhiussalonki.fi/",
+      "https://www.korsonhiussalonki.fi/yhteystiedot",
+      "https://www.korsonhiussalonki.fi/palvelut-ja-hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.350124,
+    "lng": 25.075176,
+    "facebook": "https://www.facebook.com/528127573931553",
+    "embed": true
+  },
+  {
+    "id": "kampaamo-parturi-pahkina-hius-vantaa",
+    "name": "Kampaamo-Parturi Pähkinä-Hius",
+    "area": "vantaa",
+    "address": "Mantelikuja 1, 01710 Vantaa",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.pahkinahius.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.pahkinahius.fi/",
+      "https://www.pahkinahius.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.2561,
+    "lng": 24.804945,
+    "facebook": "https://www.facebook.com/132448586794332",
+    "embed": false
+  },
+  {
+    "id": "ekokampaamo-ja-hoitola-kuu-vantaa",
+    "name": "Ekokampaamo ja -hoitola KUU",
+    "area": "vantaa",
+    "address": "Kuntokuja 3, 01280 Vantaa",
+    "services": [
+      "kasvohoidot",
+      "kampaamo"
+    ],
+    "website": "http://www.ekokampaamokuu.fi/",
+    "bookingUrl": "https://varaa.timma.fi/ekokampaamokuu",
+    "bookingPlatform": "timma",
+    "phone": "+358449748964",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ekokampaamokuu.fi/",
+      "https://www.ekokampaamokuu.fi/Yhteystiedot/",
+      "https://www.ekokampaamokuu.fi/Hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.242928,
+    "lng": 25.110897,
+    "facebook": "https://www.facebook.com/103097688899895",
+    "embed": true
+  },
+  {
+    "id": "consult-lady-oy-vantaa",
+    "name": "Consult Lady Oy",
+    "area": "vantaa",
+    "address": "Korsontie 7, 01450 Vantaa",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "http://www.consultlady.fi/",
+    "bookingUrl": "https://timma.fi/consultlady",
+    "bookingPlatform": "timma",
+    "phone": "+35898725678",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://consultlady.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.350605,
+    "lng": 25.074768,
+    "facebook": "https://www.facebook.com/115019728553442",
+    "embed": true
+  },
+  {
+    "id": "studio-kivimaki-vantaa",
+    "name": "Studio Kivimäki",
+    "area": "vantaa",
+    "address": "Martinpolku 2b, 01620 Vantaa",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.studiokivimaki.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358407593532",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiokivimaki.fi/",
+      "https://www.studiokivimaki.fi/yhteystiedot",
+      "https://www.studiokivimaki.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.277157,
+    "lng": 24.848074,
+    "facebook": "https://www.facebook.com/1487145721562419",
+    "embed": false
+  },
+  {
+    "id": "hius-onni-vantaa",
+    "name": "Hius-Onni",
+    "area": "vantaa",
+    "address": "Lammaslammentie 9, 01710 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hius-onni.fi/",
+    "bookingUrl": "https://booksalon.fi/parturikampaamo-hiusonni",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.hius-onni.fi/",
+      "http://www.hius-onni.fi/parturi-kampaamo-hius-onni/hinnasto/",
+      "http://www.hius-onni.fi/palvelumme/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.26223,
+    "lng": 24.803991,
+    "facebook": "https://www.facebook.com/1544669092451217",
+    "embed": true
+  },
+  {
+    "id": "hakunilan-parturi-kampaamo-vantaa",
+    "name": "Hakunilan Parturi-Kampaamo",
+    "area": "vantaa",
+    "address": "Kannuskuja 7, 01200 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35898764291",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/344224709041222"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.279163,
+    "lng": 25.111618,
+    "facebook": "https://www.facebook.com/344224709041222",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kauneusloiste-vantaa",
+    "name": "KauneusLoiste",
+    "area": "vantaa",
+    "address": "Maakotkantie 10b, 01450 Vantaa",
+    "services": [
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.kauneusloiste.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401239022",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneusloiste.fi/",
+      "https://www.kauneusloiste.fi/yhteystiedot",
+      "https://www.kauneusloiste.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.349808,
+    "lng": 25.075047,
+    "facebook": "https://www.facebook.com/106290844044706",
+    "embed": false
+  },
+  {
+    "id": "sky-nail-beauty-vantaa",
+    "name": "Sky nail & beauty",
+    "area": "vantaa",
+    "address": "Korsontie 7, 01450 Vantaa",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.skynailbeauty.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.skynailbeauty.fi/",
+      "https://www.skynailbeauty.fi/yhteystiedot",
+      "https://www.skynailbeauty.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.35075,
+    "lng": 25.074244,
+    "facebook": "https://www.facebook.com/105745901938666",
+    "embed": false
+  },
+  {
+    "id": "hiuskimallus-vantaa",
+    "name": "HiusKimallus",
+    "area": "myyrmaki",
+    "address": "Jönsaksenkuja 4, 01600 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiuskimallus.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hiuskimallus",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiuskimallus.fi/",
+      "https://www.hiuskimallus.fi/palvelut-hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.260166,
+    "lng": 24.85882,
+    "facebook": "https://www.facebook.com/149088648552719",
+    "embed": true
+  },
+  {
+    "id": "hiusviisikko-vantaa",
+    "name": "HiusViisikko",
+    "area": "vantaa",
+    "address": "Kytötie 29, 01360 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiusviisikko.fi/",
+    "bookingUrl": "https://app.booksalon.fi/hiusviisikko/step/1",
+    "bookingPlatform": "booksalon",
+    "phone": "+35898710635",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusviisikko.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.323277,
+    "lng": 25.063789,
+    "facebook": "https://www.facebook.com/132271946845130",
+    "embed": true
+  },
+  {
+    "id": "hiuspiste-vantaa",
+    "name": "Hiuspiste",
+    "area": "vantaa",
+    "address": "Vantaanrinne 14, 01730 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiuspiste.pro/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405561584",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiuspiste.pro/",
+      "https://www.hiuspiste.pro/yhteystiedot.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.3013,
+    "lng": 24.856686,
+    "facebook": "https://www.facebook.com/504410926275107",
+    "embed": false
+  },
+  {
+    "id": "studiotaso-vantaa",
+    "name": "Studiotaso",
+    "area": "vantaa",
+    "address": "Merikotkankuja 3, 01450 Vantaa",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.studiotaso.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358413122145",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiotaso.fi/",
+      "https://www.studiotaso.fi/yhteystiedot",
+      "https://www.studiotaso.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.352589,
+    "lng": 25.077017,
+    "facebook": "https://www.facebook.com/1013008488763965",
+    "embed": false
+  },
+  {
+    "id": "abd-parturi-vantaa",
+    "name": "ABD Parturi",
+    "area": "vantaa",
+    "address": "Spinellikuja 5a, 01700 Vantaa",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503661355",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/377555966209376"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.315136,
+    "lng": 24.844797,
+    "facebook": "https://www.facebook.com/377555966209376",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "new-hairstore-koivuhaka-vantaa",
+    "name": "New Hairstore Koivuhaka",
+    "area": "vantaa",
+    "address": "Kuriiritie 23-25, 01300 Vantaa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://newhairstore.fi/salon/hairstore-koivuhaka/",
+    "bookingUrl": "https://booksalon.fi/new-hairstore-koivuhaka",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://newhairstore.fi/salon/hairstore-koivuhaka/",
+      "https://newhairstore.fi/yhteystiedot/",
+      "https://newhairstore.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.288567,
+    "lng": 24.998756,
+    "facebook": "https://www.facebook.com/211257088737608",
+    "embed": true
+  },
+  {
+    "id": "barbershop-tikkurilan-parturi-vantaa",
+    "name": "Barbershop Tikkurilan parturi",
+    "area": "tikkurila",
+    "address": "Asematie 1, 01300 Vantaa",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101589572611999"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.292412,
+    "lng": 25.042274,
+    "facebook": "https://www.facebook.com/101589572611999",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "ripsihuone-tikkurila-vantaa",
+    "name": "Ripsihuone Tikkurila",
+    "area": "tikkurila",
+    "address": "Ratatie 4c, 01300 Vantaa",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449744884",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/324424254428282"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.291008,
+    "lng": 25.039835,
+    "facebook": "https://www.facebook.com/324424254428282",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hius-kauneus-studio-helmi-vantaa",
+    "name": "Hius & Kauneus Studio Helmi",
+    "area": "tikkurila",
+    "address": "Neilikkatie 1, 01300 Vantaa",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.studiohelmi.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiohelmi.fi/",
+      "https://studiohelmi.fi/yhteystiedot/",
+      "https://studiohelmi.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.290283,
+    "lng": 25.039434,
+    "facebook": "https://www.facebook.com/131087590251256",
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-eerika-vantaa",
+    "name": "Parturi Kampaamo Eerika",
+    "area": "tikkurila",
+    "address": "Talvikkitie 34, 01300 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.parturikampaamoeerika.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/parturikampaamoeerika",
+    "bookingPlatform": "timma",
+    "phone": "+35898601120",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://parturikampaamoeerika.fi/",
+      "https://parturikampaamoeerika.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.294743,
+    "lng": 25.032986,
+    "facebook": "https://www.facebook.com/249238261807625",
+    "embed": true
+  },
+  {
+    "id": "umut-parturi-vantaa",
+    "name": "Umut Parturi",
+    "area": "tikkurila",
+    "address": "Talvikkitie 38, 01300 Vantaa",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358402410048",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101508759137271"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.295322,
+    "lng": 25.033308,
+    "facebook": "https://www.facebook.com/101508759137271",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hoitola-jalokivi-vantaa",
+    "name": "Hoitola Jalokivi",
+    "area": "vantaa",
+    "address": "Kivivuorentie 10, 01620 Vantaa",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.hoitolajalokivi.com/",
+    "bookingUrl": "https://admin.booksalon.fi/terms/privacy-policy",
+    "bookingPlatform": "booksalon",
+    "phone": "+358404194881",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hoitolajalokivi.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.280533,
+    "lng": 24.854147,
+    "facebook": "https://www.facebook.com/101737088793150",
+    "embed": true
+  },
+  {
+    "id": "new-hairstore-vantaa",
+    "name": "New Hairstore",
+    "area": "vantaa",
+    "address": "Vantaanportinkatu 3 Kauppakeskus Jumbo, 2.krs, 01510 Vantaa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/532088483601500"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.290958,
+    "lng": 24.967058,
+    "facebook": "https://www.facebook.com/532088483601500",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "bella-ciao-parturi-kampaamo-vantaa",
+    "name": "Bella Ciao Parturi Kampaamo",
+    "area": "myyrmaki",
+    "address": "Iskostie 1, 01600 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358452791069",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100972085034405"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.259346,
+    "lng": 24.851461,
+    "facebook": "https://www.facebook.com/100972085034405",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "studio-sade-vantaa",
+    "name": "Studio Sade Vantaa",
+    "area": "vantaa",
+    "address": "Vanamontie 4 C, 01350 Vantaa",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442188280",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100631086074516"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.307835,
+    "lng": 25.03112,
+    "facebook": "https://www.facebook.com/100631086074516",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "sunletti-vantaa",
+    "name": "Sunletti",
+    "area": "vantaa",
+    "address": "Marmoritie 10, 01700 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.sunletti.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358409620093",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sunletti.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.322502,
+    "lng": 24.839396,
+    "facebook": "https://www.facebook.com/123929424348741",
+    "embed": false
+  },
+  {
+    "id": "kirsin-ja-mirvan-hiushuone-vantaa",
+    "name": "Kirsin ja Mirvan Hiushuone",
+    "area": "myyrmaki",
+    "address": "Louhelantie 3, 01600 Vantaa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/207206589408780"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.271091,
+    "lng": 24.855757,
+    "facebook": "https://www.facebook.com/207206589408780",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "barbers-beer-company-vantaa",
+    "name": "Barbers & Beer Company",
+    "area": "tikkurila",
+    "address": "Hernetie 1, 01300 Vantaa",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358403550242",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/219461991260475"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.296009,
+    "lng": 25.033464,
+    "facebook": "https://www.facebook.com/219461991260475",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kettera-kettu-vantaa",
+    "name": "Ketterä Kettu",
+    "area": "vantaa",
+    "address": "Kiertomäentie 40, 01260 Vantaa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.ketterakettu.com/",
+    "bookingUrl": "https://slotti.fi/booking/ketterakettu/",
+    "bookingPlatform": "other",
+    "phone": "+358442884844",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ketterakettu.com/",
+      "https://www.ketterakettu.com/yhteystiedot.html",
+      "https://www.ketterakettu.com/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.299313,
+    "lng": 25.12925,
+    "facebook": "https://www.facebook.com/1090350890995759",
+    "embed": true
+  },
+  {
+    "id": "new-hairstore-hakunila-vantaa",
+    "name": "New Hairstore Hakunila",
+    "area": "vantaa",
+    "address": "Laukkarinne 4, 01200 Vantaa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102306692009151"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.278454,
+    "lng": 25.105049,
+    "facebook": "https://www.facebook.com/102306692009151",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "parturi-vantaa",
+    "name": "Parturi",
+    "area": "myyrmaki",
+    "address": "Ruukkukuja 5, 01600 Vantaa",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358453186676",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1472643929708871"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.262196,
+    "lng": 24.84943,
+    "facebook": "https://www.facebook.com/1472643929708871",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "harmonia-spa-vantaa",
+    "name": "Harmonia Spa",
+    "area": "vantaa",
+    "address": "Tavastkullantie 9, 01630 Vantaa",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.harmoniaspa.fi/",
+    "bookingUrl": "https://slotti.fi/booking/harmoniaspa/",
+    "bookingPlatform": "other",
+    "phone": "+358458070003",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.harmoniaspa.fi/",
+      "https://www.harmoniaspa.fi/yhteystiedot.html",
+      "https://www.harmoniaspa.fi/hoidot.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.270733,
+    "lng": 24.787169,
+    "facebook": "https://www.facebook.com/777051465743465",
+    "embed": true
+  },
+  {
+    "id": "hiusikkuna-vantaa",
+    "name": "Hiusikkuna",
+    "area": "vantaa",
+    "address": "Kivivuorentie 4, 01620 Vantaa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35898785478",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/890989231078044"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.278065,
+    "lng": 24.854401,
+    "facebook": "https://www.facebook.com/890989231078044",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "a-beauty-vantaa",
+    "name": "A-Beauty",
+    "area": "vantaa",
+    "address": "Puutarhatie 26, 01300 Vantaa",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.a-beauty.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://a-beauty.fi/",
+      "https://a-beauty.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.294323,
+    "lng": 25.003582,
+    "facebook": "https://www.facebook.com/155675137860935",
+    "embed": false
+  },
+  {
+    "id": "kampaamo-eira-ja-maria-vantaa",
+    "name": "Kampaamo Eira ja Maria",
+    "area": "vantaa",
+    "address": "Elmontie 5, 01400 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://eirajamaria.fi/",
+    "bookingUrl": "https://varaa.timma.fi/kampaamoeirajamaria",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://eirajamaria.fi/",
+      "https://eirajamaria.fi/fi/yhteystiedot",
+      "https://eirajamaria.fi/fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.336227,
+    "lng": 25.063402,
+    "facebook": "https://www.facebook.com/240536192753061",
+    "embed": true
+  },
+  {
+    "id": "lilja-beauty-vantaa",
+    "name": "Lilja Beauty",
+    "area": "tikkurila",
+    "address": "Kielotie 17 a, 01300 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://parturikampaamoluna.fi/",
+    "bookingUrl": "https://varaa.timma.fi/parturikampaamoluna",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://parturikampaamoluna.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.29705,
+    "lng": 25.040474,
+    "facebook": "https://www.facebook.com/1733478206957285",
+    "embed": true
+  },
+  {
+    "id": "kampaamo-hannan-hiushuone-vantaa",
+    "name": "Kampaamo Hannan Hiushuone",
+    "area": "tikkurila",
+    "address": "Talvikkitie 34, 01300 Vantaa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/182226315718373"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.294449,
+    "lng": 25.032553,
+    "facebook": "https://www.facebook.com/182226315718373",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hr-beauty-vantaa",
+    "name": "HR Beauty",
+    "area": "vantaa",
+    "address": "Salkolantie 9b, 01450 Vantaa",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.hrbeauty.fi/",
+    "bookingUrl": "https://slotti.fi/booking/hrbeauty/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hrbeauty.fi/",
+      "https://www.hrbeauty.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.349754,
+    "lng": 25.052031,
+    "facebook": "https://www.facebook.com/322387464466904",
+    "embed": true
+  },
+  {
+    "id": "ammara-wellness-vantaa",
+    "name": "Ammara wellness",
+    "area": "vantaa",
+    "address": "Rauskutie 6B, 01480 Vantaa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://ammara-group-oy.webnode.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358451688579",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ammarawellness.fi/",
+      "https://www.ammarawellness.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.346523,
+    "lng": 25.118067,
+    "facebook": "https://www.facebook.com/994894790368804",
+    "embed": false
+  },
+  {
+    "id": "revitaly-medical-skincare-vantaa",
+    "name": "Revitaly Medical SkinCare",
+    "area": "vantaa",
+    "address": "Spinellikuja 5, 01700 Vantaa",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.revitaly.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358408278382",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.revitaly.fi/",
+      "https://www.revitaly.fi/yhteystiedot/",
+      "https://www.revitaly.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.315426,
+    "lng": 24.845537,
+    "facebook": "https://www.facebook.com/383663622006098",
+    "embed": false
+  },
+  {
+    "id": "hiusstudio-gaia-vantaa",
+    "name": "Hiusstudio Gaia",
+    "area": "vantaa",
+    "address": "Martinlaaksonkuja 1, 01620 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://hiusstudiogaia.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358452790199",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hiusstudiogaia.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.276035,
+    "lng": 24.846453,
+    "facebook": "https://www.facebook.com/106594741154171",
+    "embed": false
+  },
+  {
+    "id": "marjan-hieronta-ja-rentoutushoidot-vantaa",
+    "name": "Marjan hieronta- ja rentoutushoidot",
+    "area": "vantaa",
+    "address": "Pyörätie 50c, 01280 Vantaa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.marjahoitaa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.marjahoitaa.fi/",
+      "https://www.marjahoitaa.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.2533,
+    "lng": 25.094887,
+    "facebook": "https://www.facebook.com/633582856717137",
+    "embed": false
+  },
+  {
+    "id": "hierontatassu-vantaa",
+    "name": "Hierontatassu",
+    "area": "vantaa",
+    "address": "Majavapolku 8b, 01450 Vantaa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.heidinkadenjalki.fi/hierontatassu",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358452395778",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.heidinkadenjalki.fi/hierontatassu/",
+      "https://www.heidinkadenjalki.fi/hierontatassu/yhteystiedot/",
+      "https://www.heidinkadenjalki.fi/hierontatassu/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.354126,
+    "lng": 25.088854,
+    "facebook": "https://www.facebook.com/159493430745050",
+    "embed": false
+  },
+  {
+    "id": "kehonhuolto-major-vantaa",
+    "name": "Kehonhuolto Major",
+    "area": "vantaa",
+    "address": "Antaksentie 4, 01510 Vantaa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.kehonhuoltomajor.fi/",
+    "bookingUrl": "https://varaa.timma.fi/customergroupsite/kehonhuoltomajor",
+    "bookingPlatform": "timma",
+    "phone": "+358503207062",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kehonhuoltomajor.fi/",
+      "https://kehonhuoltomajor.fi/yhteystiedot/",
+      "https://kehonhuoltomajor.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.294006,
+    "lng": 24.948917,
+    "facebook": "https://www.facebook.com/108755153804189",
     "embed": true
   }
 ]

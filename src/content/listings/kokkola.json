@@ -672,5 +672,235 @@
     "lat": 63.837302,
     "lng": 23.131273,
     "embed": false
+  },
+  {
+    "id": "parturikampaamo-sn-kokkola",
+    "name": "Parturikampaamo SN",
+    "area": "kokkola",
+    "address": "Aprikoositie 21, 67300 Kokkola",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://parturikampaamo-sn.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://parturikampaamo-sn.fi/",
+      "https://parturikampaamo-sn.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.86491,
+    "lng": 23.145941,
+    "facebook": "https://www.facebook.com/2231192070438184",
+    "embed": false
+  },
+  {
+    "id": "the-parturi-kokkola",
+    "name": "The Parturi Kokkola",
+    "area": "kokkola",
+    "address": "Kaarlelankatu 15, 67100 Kokkola",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.theparturi.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400543002",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.theparturi.com/",
+      "https://www.theparturi.com/yhteystiedot",
+      "https://www.theparturi.com/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.83746,
+    "lng": 23.137751,
+    "facebook": "https://www.facebook.com/1134815463286306",
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-hiusoppi-kokkola",
+    "name": "Parturi Kampaamo HiuSoppi",
+    "area": "kokkola",
+    "address": "Närvilänkatu 8, 67200 Kokkola",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.kpedu.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kpedu.fi:443/",
+      "https://www.kpedu.fi:443/ohjaus_ja_tukihenkiloston_yhteystiedot",
+      "https://www.kpedu.fi:443/dogness-koirapalvelukeskus/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.83696,
+    "lng": 23.15649,
+    "facebook": "https://www.facebook.com/211114832385322",
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-52-kokkola",
+    "name": "Parturi-kampaamo 52",
+    "area": "kokkola",
+    "address": "Ventuksentie 23, 67700 Kokkola",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358408496679",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106292672105786"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.829124,
+    "lng": 23.13035,
+    "facebook": "https://www.facebook.com/106292672105786",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "aro-k-parturi-kokkola",
+    "name": "Aro K Parturi",
+    "area": "kokkola",
+    "address": "Rantakatu 12, 67100 Kokkola",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358451723030",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107140168876584"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.837292,
+    "lng": 23.132929,
+    "facebook": "https://www.facebook.com/107140168876584",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "ekokampaamo-parturi-kaisa-kokkola",
+    "name": "Ekokampaamo-parturi Kaisa",
+    "area": "kokkola",
+    "address": "Mannerheiminaukio 5, 67100 Kokkola",
+    "services": [
+      "hieronta",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://ekokampaamokaisa.com/",
+    "bookingUrl": "https://timma.fi/ekokampaamokaisa",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ekokampaamokaisa.com/",
+      "https://ekokampaamokaisa.com/yhteystiedot/",
+      "https://ekokampaamokaisa.com/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.838852,
+    "lng": 23.130482,
+    "facebook": "https://www.facebook.com/103745611371238",
+    "embed": true
+  },
+  {
+    "id": "kertukka-kokkola",
+    "name": "Kertukka",
+    "area": "kokkola",
+    "address": "Pitkänsillankatu 20c, 67100 Kokkola",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.kertukka.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kertukka.fi/",
+      "https://www.kertukka.fi/yhteystiedot",
+      "https://www.kertukka.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.837624,
+    "lng": 23.133659,
+    "facebook": "https://www.facebook.com/2037729589799506",
+    "embed": false
+  },
+  {
+    "id": "haravatien-hieronta-kokkola",
+    "name": "Haravatien Hieronta",
+    "area": "kokkola",
+    "address": "Haravatie 7, 68300 Kokkola",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.haravatienhieronta.fi/",
+    "bookingUrl": "https://vello.fi/haravatienhieronta/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haravatienhieronta.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.851036,
+    "lng": 23.418987,
+    "facebook": "https://www.facebook.com/109230308039015",
+    "embed": true
+  },
+  {
+    "id": "hierontapalvelu-anahata-kokkola",
+    "name": "Hierontapalvelu Anahata",
+    "area": "kokkola",
+    "address": "Isonkiventie 14, 67300 Kokkola",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hierojasari.fi/",
+    "bookingUrl": "https://slotti.fi/booking/koulutettuhierojasarijylhahoivapalveluanahataoy/",
+    "bookingPlatform": "other",
+    "phone": "+358400862310",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hierojasari.fi/",
+      "https://hierojasari.fi/hinnasto/",
+      "https://hierojasari.fi/palvelut/klassinen-hieronta/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.858776,
+    "lng": 23.128845,
+    "facebook": "https://www.facebook.com/100667125386753",
+    "embed": true
   }
 ]

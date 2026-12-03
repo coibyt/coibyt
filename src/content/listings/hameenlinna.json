@@ -122,7 +122,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.996721,
     "lng": 24.462365,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/284472408287337"
   },
   {
     "id": "kauneushuone-valentina-hameenlinna",
@@ -332,7 +333,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.996346,
     "lng": 24.470106,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/1170805973075554"
   },
   {
     "id": "artemis-hameenlinna",
@@ -919,6 +921,508 @@
     "checkedAt": "2026-12-03",
     "lat": 60.993288,
     "lng": 24.458235,
+    "embed": true,
+    "facebook": "https://www.facebook.com/436522442887877"
+  },
+  {
+    "id": "groom-parturit-hameenlinna",
+    "name": "GROOM Parturit",
+    "area": "hameenlinna",
+    "address": "Sibeliuksenkatu 4, 13100 Hämeenlinna",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://groom.fi/parturiliikkeet/parturi-hameenlinna/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503297477",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://groom.fi/parturiliikkeet/parturi-hameenlinna/",
+      "https://groom.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.997326,
+    "lng": 24.463345,
+    "facebook": "https://www.facebook.com/540665816311723",
+    "embed": false
+  },
+  {
+    "id": "new-hairstore-hameenlinna",
+    "name": "New Hairstore",
+    "area": "hameenlinna",
+    "address": "Kaivokatu 7, 13100 Hämeenlinna",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://parturi-hameenlinna.fi/",
+    "bookingUrl": "https://booksalon.fi/new-hairstore-goodman",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://parturi-hameenlinna.fi/",
+      "https://parturi-hameenlinna.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.994209,
+    "lng": 24.456657,
+    "facebook": "https://www.facebook.com/1680476808940749",
     "embed": true
+  },
+  {
+    "id": "hiusstudio-hampton-hameenlinna",
+    "name": "HiusStudio Hämpton",
+    "area": "hameenlinna",
+    "address": "Eteläkatu 4, 13100 Hämeenlinna",
+    "services": [
+      "geelikynnet",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiusstudiohampton.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442362882",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusstudiohampton.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.994457,
+    "lng": 24.464334,
+    "facebook": "https://www.facebook.com/108658243963109",
+    "embed": false
+  },
+  {
+    "id": "hiusbakkari-hameenlinna",
+    "name": "HiusBäkkäri",
+    "area": "hameenlinna",
+    "address": "Turuntie 4, 13130 Hämeenlinna",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503006750",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1709891729305249"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.993908,
+    "lng": 24.45149,
+    "facebook": "https://www.facebook.com/1709891729305249",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "city-spa-silkki-hameenlinna",
+    "name": "City Spa Silkki",
+    "area": "hameenlinna",
+    "address": "Torikatu 26, 13130 Hämeenlinna",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.cityspasilkki.fi/",
+    "bookingUrl": "https://varaa.timma.fi/cityspasilkki",
+    "bookingPlatform": "timma",
+    "phone": "+358400322372",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.cityspasilkki.fi/",
+      "http://www.cityspasilkki.fi/yhteystiedot-mob",
+      "http://www.cityspasilkki.fi/hinnasto-mob"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.99506,
+    "lng": 24.446487,
+    "facebook": "https://www.facebook.com/1444639145774898",
+    "embed": true
+  },
+  {
+    "id": "hius-ja-kauneusstudio-heidi-hameenlinna",
+    "name": "Hius- ja KauneusStudio Heidi",
+    "area": "hameenlinna",
+    "address": "Hallituskatu 22, 13100 Hämeenlinna",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/670962843272871"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.996613,
+    "lng": 24.462433,
+    "facebook": "https://www.facebook.com/670962843272871",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "jannen-jasenkorjaamo-hameenlinna",
+    "name": "Jannen Jäsenkorjaamo",
+    "area": "hameenlinna",
+    "address": "Palokunnankatu 12, 13100 Hämeenlinna",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.jannenjasenkorjaamo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358445562074",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jannenjasenkorjaamo.fi/",
+      "https://www.jannenjasenkorjaamo.fi/yhteystiedot",
+      "https://www.jannenjasenkorjaamo.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.995926,
+    "lng": 24.468512,
+    "facebook": "https://www.facebook.com/1650391318588221",
+    "embed": false
+  },
+  {
+    "id": "tk-body-balance-hameenlinna",
+    "name": "TK Body Balance",
+    "area": "hameenlinna",
+    "address": "Viipurintie 27, 13210 Hämeenlinna",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "http://www.tkbodybalance.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358443100944",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tkbodybalance.fi/",
+      "https://tkbodybalance.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.003586,
+    "lng": 24.490913,
+    "facebook": "https://www.facebook.com/229045433777767",
+    "embed": false
+  },
+  {
+    "id": "ekomo-hair-hameenlinna",
+    "name": "EKOMO Hair",
+    "area": "hameenlinna",
+    "address": "Kasarmikatu 4, 13100 Hämeenlinna",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.ekomohair.fi/",
+    "bookingUrl": "https://varaa.timma.fi/ekomohair",
+    "bookingPlatform": "timma",
+    "phone": "+358413194285",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ekomohair.fi/",
+      "https://ekomohair.fi/l/contact",
+      "https://ekomohair.fi/i/palveluhinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.994831,
+    "lng": 24.463139,
+    "facebook": "https://www.facebook.com/1906834516252415",
+    "embed": true
+  },
+  {
+    "id": "kaivokadun-hius-kulma-hameenlinna",
+    "name": "Kaivokadun Hius-Kulma",
+    "area": "hameenlinna",
+    "address": "Kaivokatu 2, 13100 Hämeenlinna",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105140309110960"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.993584,
+    "lng": 24.459757,
+    "facebook": "https://www.facebook.com/105140309110960",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hyvinvointipalvelu-rento-hameenlinna",
+    "name": "Hyvinvointipalvelu Rento",
+    "area": "hameenlinna",
+    "address": "sisäänkäynti Koulukadulta, Saaristenkatu 22, 13100 Hämeenlinna",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "http://www.hyvinvointipalvelurento.fi/",
+    "bookingUrl": "http://www.timma.fi/hyvinvointipalvelurento",
+    "bookingPlatform": "timma",
+    "phone": "+358451490405",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.hyvinvointipalvelurento.fi/",
+      "http://www.hyvinvointipalvelurento.fi/yhteystiedot/",
+      "http://www.hyvinvointipalvelurento.fi/palveluhinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.998241,
+    "lng": 24.4573,
+    "facebook": "https://www.facebook.com/225689998285410",
+    "embed": true
+  },
+  {
+    "id": "hius-ja-hoito-keinis-hameenlinna",
+    "name": "Hius ja Hoito KeiniS",
+    "area": "hameenlinna",
+    "address": "Hämeentie 1, 13200 Hämeenlinna",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1129685937136804"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.000004,
+    "lng": 24.477537,
+    "facebook": "https://www.facebook.com/1129685937136804",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "studio-siun-hameenlinna",
+    "name": "Studio Siun",
+    "area": "hameenlinna",
+    "address": "Hallituskatu 4, 13100 Hämeenlinna",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503007680",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/119242614492557"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.998085,
+    "lng": 24.46936,
+    "facebook": "https://www.facebook.com/119242614492557",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "bloomington-ihonhoitoelamyksia-ja-hoitavaa-joogaa-hameenlinna",
+    "name": "BLOOMINGTON Ihonhoitoelämyksiä ja hoitavaa joogaa",
+    "area": "hameenlinna",
+    "address": "Koulukatu 5A, 13100 Hämeenlinna",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.bloomington.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358408251658",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.bloomington.fi/",
+      "http://www.bloomington.fi/hoidot-ja-hinnat"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.999775,
+    "lng": 24.464136,
+    "facebook": "https://www.facebook.com/298077244074359",
+    "embed": false
+  },
+  {
+    "id": "ihohuoltamo-hameenlinna",
+    "name": "Ihohuoltamo",
+    "area": "hameenlinna",
+    "address": "Kasarmikatu 4, 13100 Hämeenlinna",
+    "services": [
+      "kasvohoidot",
+      "kampaamo"
+    ],
+    "website": "https://www.ihohuoltamo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358408338321",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ihohuoltamo.fi/",
+      "https://ihohuoltamo.fi/yhteystiedot/",
+      "https://ihohuoltamo.fi/kasvohoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.994896,
+    "lng": 24.462893,
+    "facebook": "https://www.facebook.com/875574972794303",
+    "embed": false
+  },
+  {
+    "id": "meril-hameenlinna",
+    "name": "MeriL",
+    "area": "hameenlinna",
+    "address": "Hirvipolku 9, 16900 Hämeenlinna",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.meril.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400510048",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.meril.fi:443/",
+      "https://www.meril.fi:443/yhteystiedot",
+      "https://www.meril.fi:443/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.075836,
+    "lng": 24.993341,
+    "facebook": "https://www.facebook.com/198705566838472",
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-eeva-hameenlinna",
+    "name": "Parturi Kampaamo Eeva",
+    "area": "hameenlinna",
+    "address": "Hämeentie 2, 13200 Hämeenlinna",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1158334007690219"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.99963,
+    "lng": 24.478043,
+    "facebook": "https://www.facebook.com/1158334007690219",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hiusstudio-hameenlinna",
+    "name": "Hiusstudio",
+    "area": "hameenlinna",
+    "address": "Tuulosentie 1, 14810 Hämeenlinna",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.tuulosenhyvinvointi.fi/hyvinvointipalvelut/parturi-kampaamo",
+    "bookingUrl": "https://booksalon.fi/tuulosen-hyvinvointikeskushiusstudio",
+    "bookingPlatform": "booksalon",
+    "phone": "+358406749415",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tuulosenhyvinvointi.fi/hyvinvointipalvelut/parturi-kampaamo",
+      "https://www.tuulosenhyvinvointi.fi/yhteystiedot",
+      "https://www.tuulosenhyvinvointi.fi/liikuntapalvelut/kuntosali"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.105183,
+    "lng": 24.865568,
+    "facebook": "https://www.facebook.com/106064291565903",
+    "embed": true
+  },
+  {
+    "id": "hiuskammari-hameenlinna",
+    "name": "Hiuskammari",
+    "area": "hameenlinna",
+    "address": "Katistentie 44, 13250 Hämeenlinna",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.hiuskammari.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503371533",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiuskammari.fi/",
+      "https://www.hiuskammari.fi/yhteystiedot/",
+      "https://www.hiuskammari.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.989948,
+    "lng": 24.503849,
+    "facebook": "https://www.facebook.com/114144833717112",
+    "embed": false
+  },
+  {
+    "id": "bylauraanniina-hameenlinna",
+    "name": "ByLauraanniina",
+    "area": "hameenlinna",
+    "address": "Kasarmikatu 1, 13100 Hämeenlinna",
+    "services": [
+      "geelikynnet",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.salon-utopia.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405250088",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon-utopia.fi/",
+      "https://www.salon-utopia.fi/yhteystiedot/",
+      "https://www.salon-utopia.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.994423,
+    "lng": 24.46244,
+    "facebook": "https://www.facebook.com/103478674729140",
+    "embed": false
   }
 ]

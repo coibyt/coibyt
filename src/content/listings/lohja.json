@@ -51,7 +51,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.250596,
     "lng": 24.065959,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/609815595552686"
   },
   {
     "id": "kauneuskeskus-bella-lohja",
@@ -546,7 +547,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.249855,
     "lng": 24.064017,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/1613150315575711"
   },
   {
     "id": "milla-hyvinvointi-lohja",
@@ -606,5 +608,302 @@
     "lat": 60.251582,
     "lng": 24.066716,
     "embed": true
+  },
+  {
+    "id": "dime-hair-and-beauty-lohja",
+    "name": "Dime Hair and Beauty",
+    "area": "lohja",
+    "address": "Kauppakatu 4b, 08100 Lohja",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.dime-hair.fi/",
+    "bookingUrl": "https://varaa.timma.fi/dimehair",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dime-hair.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.248848,
+    "lng": 24.064589,
+    "facebook": "https://www.facebook.com/106527594482540",
+    "embed": true
+  },
+  {
+    "id": "so-hair-lohja",
+    "name": "So Hair",
+    "area": "lohja",
+    "address": "Ratakatu 24, 08150 Lohja",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.sohair.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400959712",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sohair.fi/",
+      "https://www.sohair.fi/yhteystiedot",
+      "https://www.sohair.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.253796,
+    "lng": 24.095797,
+    "facebook": "https://www.facebook.com/212675528760689",
+    "embed": false
+  },
+  {
+    "id": "paulan-kampa-lohja",
+    "name": "Paulan Kampa",
+    "area": "lohja",
+    "address": "Kauppakuja 2, 09430 Lohja",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.shashbau.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358408316550",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.shashbau.fi/",
+      "https://www.shashbau.fi/palvelut-ja-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.380722,
+    "lng": 23.957148,
+    "facebook": "https://www.facebook.com/965789326807121",
+    "embed": false
+  },
+  {
+    "id": "tukka-25-lohja",
+    "name": "Tukka 25",
+    "area": "lohja",
+    "address": "Laurinkatu 49 a, 08100 Lohja",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.tukka25.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35819325495",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tukka25.fi/",
+      "https://www.tukka25.fi/yhteystiedot",
+      "https://www.tukka25.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.249603,
+    "lng": 24.063429,
+    "facebook": "https://www.facebook.com/138579912873879",
+    "embed": false
+  },
+  {
+    "id": "groom-parturit-lohja",
+    "name": "GROOM Parturit",
+    "area": "lohja",
+    "address": "Suurlohjankatu 1, 08100 Lohja",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://groom.fi/parturiliikkeet/parturi-lohja/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358458435600",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://groom.fi/parturiliikkeet/parturi-lohja/",
+      "https://groom.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.251122,
+    "lng": 24.066992,
+    "facebook": "https://www.facebook.com/137831309686073",
+    "embed": false
+  },
+  {
+    "id": "timanttinen-kauneushoitola-lohja",
+    "name": "Timanttinen Kauneushoitola",
+    "area": "lohja",
+    "address": "Laurinkatu 40, 08100 Lohja",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.timanttinenkauneushoitola.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.timanttinenkauneushoitola.fi/",
+      "https://www.timanttinenkauneushoitola.fi/yhteystiedot/",
+      "https://www.timanttinenkauneushoitola.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.249714,
+    "lng": 24.063005,
+    "facebook": "https://www.facebook.com/217367465743560",
+    "embed": false
+  },
+  {
+    "id": "star-parturi-lohja",
+    "name": "Star Parturi",
+    "area": "lohja",
+    "address": "Suurlohjankatu 7, 08100 Lohja",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449890413",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/871823849565328"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.25108,
+    "lng": 24.06855,
+    "facebook": "https://www.facebook.com/871823849565328",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hiusspa-rr-lohja",
+    "name": "Hiusspa RR",
+    "area": "lohja",
+    "address": "Suurlohjankatu 17, 08100 Lohja",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401393364",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/622024877856489"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.250774,
+    "lng": 24.072836,
+    "facebook": "https://www.facebook.com/622024877856489",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hiusstudio-tuike-lohja",
+    "name": "HiusStudio Tuike",
+    "area": "lohja",
+    "address": "Laurinkatu 34, 08100 Lohja",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiusstudiotuike.fi/",
+    "bookingUrl": "https://admin.booksalon.fi/terms/privacy-policy",
+    "bookingPlatform": "booksalon",
+    "phone": "+358442460257",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusstudiotuike.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.248783,
+    "lng": 24.061983,
+    "facebook": "https://www.facebook.com/493745840481369",
+    "embed": true
+  },
+  {
+    "id": "kauneuskeskus-naturiana-lohja",
+    "name": "Kauneuskeskus Naturiana",
+    "area": "lohja",
+    "address": "Aleksinkuja 10, 08700 Lohja",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.naturiana.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358413125956",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.naturiana.fi/",
+      "https://www.naturiana.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.18792,
+    "lng": 24.007406,
+    "facebook": "https://www.facebook.com/100829019443321",
+    "embed": false
+  },
+  {
+    "id": "la-bonita-beauty-lohja",
+    "name": "La Bonita Beauty",
+    "area": "lohja",
+    "address": "Nahkurinkatu 10, 08100 Lohja",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2353207044732276"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.250813,
+    "lng": 24.062679,
+    "facebook": "https://www.facebook.com/2353207044732276",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "maijan-ja-diten-kutritupa-lohja",
+    "name": "Maijan ja Diten Kutritupa",
+    "area": "lohja",
+    "address": "Suurlohjankatu 20, 08100 Lohja",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.kutritupa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449708122",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kutritupa.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.251068,
+    "lng": 24.073093,
+    "facebook": "https://www.facebook.com/1116450384875519",
+    "embed": false
   }
 ]

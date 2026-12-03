@@ -90,7 +90,8 @@
     "checkedAt": "2026-12-03",
     "lat": 62.89231,
     "lng": 27.673122,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/122727714539656"
   },
   {
     "id": "mm-kauneusstudio-kuopio",
@@ -497,7 +498,8 @@
     "checkedAt": "2026-12-03",
     "lat": 62.892505,
     "lng": 27.674642,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/114546698297401"
   },
   {
     "id": "beauty-rockers-kuopio",
@@ -727,7 +729,8 @@
     "checkedAt": "2026-12-03",
     "lat": 62.893282,
     "lng": 27.67611,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/102682988604476"
   },
   {
     "id": "golden-hair-kuopio",
@@ -908,6 +911,798 @@
     "checkedAt": "2026-12-03",
     "lat": 62.88854,
     "lng": 27.629985,
+    "embed": false,
+    "facebook": "https://www.facebook.com/1515502565244470"
+  },
+  {
+    "id": "spa-unique-kuopio",
+    "name": "Spa Unique Kuopio",
+    "area": "kuopio",
+    "address": "Tulliportinkatu 2a, 70100 Kuopio",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.spaunique.fi/",
+    "bookingUrl": "https://slotti.fi/booking/spaunique/",
+    "bookingPlatform": "other",
+    "phone": "+358445778957",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://spaunique.fi/",
+      "https://spaunique.fi/skin-care"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.894077,
+    "lng": 27.695093,
+    "facebook": "https://www.facebook.com/195508954335337",
+    "embed": true
+  },
+  {
+    "id": "studio-bohair-kuopio",
+    "name": "Studio Bohair",
+    "area": "kuopio",
+    "address": "Kuninkaankatu 21, 70100 Kuopio",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.bohair.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358413154943",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bohair.fi/",
+      "https://bohair.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.89312,
+    "lng": 27.684973,
+    "facebook": "https://www.facebook.com/110674324072189",
     "embed": false
+  },
+  {
+    "id": "hairlekiini-aapeli-kuopio",
+    "name": "Hairlekiini Aapeli",
+    "area": "kuopio",
+    "address": "Kauppakeskus Aapeli, Kauppakatu 28, 70110 Kuopio",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.hairlekiini.fi/parturi-kampaamot/kuopio",
+    "bookingUrl": "https://www.varaaheti.fi/hairlekiini/fi/kuopio_aapeli",
+    "bookingPlatform": "varaaheti",
+    "phone": "+358103272012",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairlekiini.fi/parturi-kampaamot/kuopio-aapeli/",
+      "https://www.hairlekiini.fi/yhteystiedot/",
+      "https://www.hairlekiini.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.891541,
+    "lng": 27.677946,
+    "facebook": "https://www.facebook.com/470087169853243",
+    "embed": true
+  },
+  {
+    "id": "lumo-urban-spa-kuopio",
+    "name": "Lumo Urban Spa",
+    "area": "kuopio",
+    "address": "Kauppakatu 12, 70100 Kuopio",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.lumourbanspa.fi/",
+    "bookingUrl": "https://timma.fi/lumourbanspa",
+    "bookingPlatform": "timma",
+    "phone": "+358447505700",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lumourbanspa.fi/",
+      "https://lumourbanspa.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.892151,
+    "lng": 27.689386,
+    "facebook": "https://www.facebook.com/1489305681297301",
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-salong-twist-kuopio",
+    "name": "Parturi-Kampaamo Salong Twist",
+    "area": "kuopio",
+    "address": "Niiralankatu 8, 70600 Kuopio",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.salongtwist.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358172831065",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salongtwist.fi/",
+      "https://salongtwist.fi/yhteystiedot/",
+      "https://salongtwist.fi/palvelut-ja-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.893814,
+    "lng": 27.663057,
+    "facebook": "https://www.facebook.com/128247013910018",
+    "embed": false
+  },
+  {
+    "id": "hiusstudio-queen-kuopio",
+    "name": "Hiusstudio Queen",
+    "area": "kuopio",
+    "address": "Soikkokuja 12, 70780 Kuopio",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401608989",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108567719175977"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.854576,
+    "lng": 27.640985,
+    "facebook": "https://www.facebook.com/108567719175977",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hiusstudio-iloa-kuopio",
+    "name": "Hiusstudio Iloa",
+    "area": "kuopio",
+    "address": "Kirkkokatu 46, 70100 Kuopio",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.hiusstudioiloa.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hiusstudioiloa",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusstudioiloa.fi/",
+      "https://www.hiusstudioiloa.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.888657,
+    "lng": 27.677317,
+    "facebook": "https://www.facebook.com/505404272922916",
+    "embed": true
+  },
+  {
+    "id": "studio-el-nino-kuopio",
+    "name": "Studio El Nino",
+    "area": "kuopio",
+    "address": "Puijonkatu 35, 70110 Kuopio",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449015406",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/157485734446902"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.895218,
+    "lng": 27.67907,
+    "facebook": "https://www.facebook.com/157485734446902",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "studio-blanko-kuopio",
+    "name": "Studio Blanko",
+    "area": "kuopio",
+    "address": "Niiralankatu 17, 70600 Kuopio",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.studioblanko.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358172822000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studioblanko.fi/",
+      "https://studioblanko.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.894646,
+    "lng": 27.657986,
+    "facebook": "https://www.facebook.com/384894471608256",
+    "embed": false
+  },
+  {
+    "id": "hius-ja-kauneushuone-havana-kuopio",
+    "name": "Hius- ja kauneushuone Havana",
+    "area": "kuopio",
+    "address": "Vuorikatu 14 (käynti MinnaCanthinkadulta, 70100 Kuopio",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.havana-kuopio.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hiusjakauneushuonehavana",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://havana-kuopio.fi/",
+      "https://havana-kuopio.fi/yhteystiedot/",
+      "https://havana-kuopio.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.890366,
+    "lng": 27.682642,
+    "facebook": "https://www.facebook.com/149911801722160",
+    "embed": true
+  },
+  {
+    "id": "hiusstudio-kk-s-kuopio",
+    "name": "Hiusstudio KK's",
+    "area": "kuopio",
+    "address": "Vuorikatu 23, 70100 Kuopio",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503671311",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/260771259221"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.893272,
+    "lng": 27.682249,
+    "facebook": "https://www.facebook.com/260771259221",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hiusstudio-l-g-kuopio",
+    "name": "Hiusstudio L&G",
+    "area": "kuopio",
+    "address": "Puijonkatu 35, 70100 Kuopio",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442416028",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/971110456241232"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.895145,
+    "lng": 27.679216,
+    "facebook": "https://www.facebook.com/971110456241232",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kampaamo-kinne-kuopio",
+    "name": "Kampaamo kinne",
+    "area": "kuopio",
+    "address": "Savonkatu 12, 70110 Kuopio",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358172611484",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1068184169872945"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.890137,
+    "lng": 27.674553,
+    "facebook": "https://www.facebook.com/1068184169872945",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hiusstudio-lumoava-kuopio",
+    "name": "HiusStudio Lumoava",
+    "area": "kuopio",
+    "address": "Sipulikatu 2, 70820 Kuopio",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiusstudiolumoava.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358407363982",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hiusstudiolumoava.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.834663,
+    "lng": 27.666929,
+    "facebook": "https://www.facebook.com/271910919665728",
+    "embed": false
+  },
+  {
+    "id": "cuka-hair-design-kuopio",
+    "name": "Cuka Hair Design",
+    "area": "kuopio",
+    "address": "Tulliportinkatu 19, 70100 Kuopio",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.cukahairdesign.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358406102070",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cukahairdesign.com/",
+      "https://www.cukahairdesign.com/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.893661,
+    "lng": 27.684355,
+    "facebook": "https://www.facebook.com/251291851407330",
+    "embed": false
+  },
+  {
+    "id": "hyvan-olon-laituri-kuopio",
+    "name": "Hyvän Olon Laituri",
+    "area": "kuopio",
+    "address": "Juontotie 6, 70150 Kuopio",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.hyvanolonlaituri.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358504404087",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hyvanolonlaituri.fi/",
+      "https://hyvanolonlaituri.fi/yhteystiedot/",
+      "https://hyvanolonlaituri.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.884277,
+    "lng": 27.611801,
+    "facebook": "https://www.facebook.com/1252546124890055",
+    "embed": false
+  },
+  {
+    "id": "salon-du-chocolat-kauneushoitola-parturi-kampaamo-kuopio",
+    "name": "Salon du chocolat - Kauneushoitola&Parturi-kampaamo",
+    "area": "kuopio",
+    "address": "Pyörönkaari 15, 70820 Kuopio",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/385206895280351"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.838768,
+    "lng": 27.639551,
+    "facebook": "https://www.facebook.com/385206895280351",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "maison-de-beauty-kuopio",
+    "name": "Maison de Beauty",
+    "area": "kuopio",
+    "address": "Vuorikatu 26, 70100 Kuopio",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "meikkaus"
+    ],
+    "website": "https://luxurypmuart.wixsite.com/ninanaukkarinen",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://luxurypmuart.wixsite.com/ninanaukkarinen",
+      "https://luxurypmuart.wixsite.com/ninanaukkarinen/yhteystiedot",
+      "https://luxurypmuart.wixsite.com/ninanaukkarinen/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.894417,
+    "lng": 27.681063,
+    "facebook": "https://www.facebook.com/199191083267299",
+    "embed": false
+  },
+  {
+    "id": "kampaamo-wallin-kuopio",
+    "name": "Kampaamo Wallin",
+    "area": "kuopio",
+    "address": "Kuninkaankatu 22, 70100 Kuopio",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405596993",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1438145156455946"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.892918,
+    "lng": 27.684715,
+    "facebook": "https://www.facebook.com/1438145156455946",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "pieni-parturi-puoti-kuopio",
+    "name": "Pieni Parturi Puoti",
+    "area": "kuopio",
+    "address": "Sisäänkäynti Satamakadun puolelta, Kauppakatu 5, Kauppakatu 5, 70100 Kuopio",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.pieniparturipuoti.com/",
+    "bookingUrl": "https://varaa.timma.fi/pieniparturipuoti",
+    "bookingPlatform": "timma",
+    "phone": "+358173633687",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.pieniparturipuoti.com/",
+      "http://www.pieniparturipuoti.com/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.892563,
+    "lng": 27.693096,
+    "facebook": "https://www.facebook.com/1610874479125656",
+    "embed": true
+  },
+  {
+    "id": "triinsaagimbeauty-kuopio",
+    "name": "Triinsaagimbeauty",
+    "area": "kuopio",
+    "address": "Kauppakatu 45, 70110 Kuopio",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.triinsaagimbeauty.com/",
+    "bookingUrl": "https://slotti.fi/booking/triinsaagim",
+    "bookingPlatform": "other",
+    "phone": "+358404137978",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.triinsaagimbeauty.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.892166,
+    "lng": 27.679409,
+    "facebook": "https://www.facebook.com/316095928890580",
+    "embed": true
+  },
+  {
+    "id": "gentlemen-s-livingroom-kuopio",
+    "name": "Gentlemen's Livingroom",
+    "area": "kuopio",
+    "address": "Puutarhakatu 9 2b l107, 70300 Kuopio",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.gentlemens.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.gentlemens.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.897888,
+    "lng": 27.680979,
+    "facebook": "https://www.facebook.com/101982731871866",
+    "embed": false
+  },
+  {
+    "id": "n-joy-kuopio",
+    "name": "N.joy",
+    "area": "kuopio",
+    "address": "Minna Canthin katu 29, 70100 Kuopio",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358172626512",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/436891623139432"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.890507,
+    "lng": 27.678753,
+    "facebook": "https://www.facebook.com/436891623139432",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hierontapalvelu-kemppainen-kuopio",
+    "name": "Hierontapalvelu Kemppainen",
+    "area": "kuopio",
+    "address": "Siikaranta 9 A, 70620 Kuopio",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.hierontapalvelukemppainen.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400187482",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.hierontapalvelukemppainen.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.875351,
+    "lng": 27.659439,
+    "facebook": "https://www.facebook.com/163492937109254",
+    "embed": false
+  },
+  {
+    "id": "beauty-lounge-arina-kuopio",
+    "name": "Beauty Lounge Arina",
+    "area": "kuopio",
+    "address": "Ilvolankatu 3, 74100 Kuopio",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://www.beautyloungearina.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyloungearina.fi/",
+      "https://www.beautyloungearina.fi/yhteystiedot",
+      "https://www.beautyloungearina.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.899952,
+    "lng": 27.72151,
+    "facebook": "https://www.facebook.com/107003102090700",
+    "embed": false
+  },
+  {
+    "id": "hymy-ja-hoiva-kuopio",
+    "name": "Hymy Ja Hoiva",
+    "area": "kuopio",
+    "address": "Riistavesi, Keskustie 22, 71160 Kuopio",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.hymyjahoiva.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358443497316",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hymyjahoiva.com/",
+      "https://www.hymyjahoiva.com/yhteystiedot.html",
+      "https://www.hymyjahoiva.com/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.913845,
+    "lng": 28.162338,
+    "facebook": "https://www.facebook.com/2223096327726965",
+    "embed": false
+  },
+  {
+    "id": "hierontahko-kuopio",
+    "name": "HieronTahko",
+    "area": "kuopio",
+    "address": "Keitaankatu 1, 73310 Kuopio",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hierontahko.com/",
+    "bookingUrl": "https://booksalon.fi/hierontahko-force-of-vitality",
+    "bookingPlatform": "booksalon",
+    "phone": "+358415406227",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hierontahko.com/",
+      "https://www.hierontahko.com/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.291023,
+    "lng": 28.042273,
+    "facebook": "https://www.facebook.com/259176113945687",
+    "embed": true
+  },
+  {
+    "id": "kampaamo-caritas-kuopio",
+    "name": "Kampaamo Caritas'",
+    "area": "kuopio",
+    "address": "Sairaalakatu 13, 70110 Kuopio",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.kampaamocaritas.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358172820714",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kampaamocaritas.fi"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.892067,
+    "lng": 27.666859,
+    "facebook": "https://www.facebook.com/122629474575355",
+    "embed": false
+  },
+  {
+    "id": "hoitosulka-kuopio",
+    "name": "HoitoSulka",
+    "area": "kuopio",
+    "address": "Koulutie 3, 71160 Kuopio",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://hoitosulka.com/",
+    "bookingUrl": "https://slotti.fi/booking/hoitosulka",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hoitosulka.com/",
+      "https://www.hoitosulka.com/hinnasto/",
+      "https://www.hoitosulka.com/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.914574,
+    "lng": 28.151688,
+    "facebook": "https://www.facebook.com/259087264753398",
+    "embed": true
+  },
+  {
+    "id": "fysiomaker-kuopio",
+    "name": "Fysiomaker",
+    "area": "kuopio",
+    "address": "Juankoskentie 13, 73500 Kuopio",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://fysiomaker.fi/ajanvaraus",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358407737549",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fysiomaker.fi/ajanvaraus/",
+      "https://www.fysiomaker.fi/yhteystiedot/",
+      "https://www.fysiomaker.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.066765,
+    "lng": 28.333624,
+    "facebook": "https://www.facebook.com/110633447966736",
+    "embed": false
+  },
+  {
+    "id": "hierontahuone-raparperitaivas-kuopion-kotilo-kuopio",
+    "name": "Hierontahuone Raparperitaivas / Kuopion Kotilo",
+    "area": "kuopio",
+    "address": "Asemakatu 5 B, 70110 Kuopio",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.hierontahuoneraparperitaivas.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505561638",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hierontahuoneraparperitaivas.fi/",
+      "https://www.hierontahuoneraparperitaivas.fi/yhteystiedot",
+      "https://www.hierontahuoneraparperitaivas.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.89642,
+    "lng": 27.674202,
+    "facebook": "https://www.facebook.com/403169806205868",
+    "embed": false
+  },
+  {
+    "id": "hetita-kuopio",
+    "name": "Hetita",
+    "area": "kuopio",
+    "address": "Haapaniemenkatu 2, 70100 Kuopio",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "http://www.hetita.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hetita",
+    "bookingPlatform": "timma",
+    "phone": "+358405839128",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hetita.fi/",
+      "https://www.hetita.fi/yhteystiedot/",
+      "https://www.hetita.fi/palvelut-ja-hinnat/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.888123,
+    "lng": 27.677689,
+    "facebook": "https://www.facebook.com/108214571585016",
+    "embed": true
   }
 ]

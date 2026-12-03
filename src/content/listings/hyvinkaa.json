@@ -59,7 +59,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.63423,
     "lng": 24.8653,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/385772585205535"
   },
   {
     "id": "hyvinkaan-hoitola-hyvinkaa",
@@ -679,7 +680,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.635078,
     "lng": 24.867505,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/468317459696962"
   },
   {
     "id": "fade-by-amra-hyvinkaa",
@@ -763,6 +765,451 @@
     "checkedAt": "2026-12-03",
     "lat": 60.628626,
     "lng": 24.856148,
+    "embed": false
+  },
+  {
+    "id": "barber-oiva-hyvinkaa",
+    "name": "Barber Oiva",
+    "area": "hyvinkaa",
+    "address": "Pohjoinen Puistokatu 3, 05800 Hyvinkää",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.kampaamooiva.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35819419226",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kampaamooiva.fi/",
+      "https://www.kampaamooiva.fi/yhteystiedot/",
+      "https://www.kampaamooiva.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.637909,
+    "lng": 24.854034,
+    "facebook": "https://www.facebook.com/171294649677846",
+    "embed": false
+  },
+  {
+    "id": "hairlekiini-hyvinkaa",
+    "name": "Hairlekiini",
+    "area": "hyvinkaa",
+    "address": "Kauppaleskus Willa, Hämeenkatu 9, 05800 Hyvinkää",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.hairlekiini.fi/parturi-kampaamot/hyvinkaa",
+    "bookingUrl": "https://booksalon.fi/hairlekiini-hyvinkaa",
+    "bookingPlatform": "booksalon",
+    "phone": "+358102790875",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairlekiini.fi/parturi-kampaamot/hyvinkaa/",
+      "https://www.hairlekiini.fi/yhteystiedot/",
+      "https://www.hairlekiini.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.632252,
+    "lng": 24.863182,
+    "facebook": "https://www.facebook.com/381334375250995",
+    "embed": true
+  },
+  {
+    "id": "kynsistudio-cici-s-hyvinkaa",
+    "name": "Kynsistudio Cici's",
+    "area": "hyvinkaa",
+    "address": "Uudenmaankatu 1, 05800 Hyvinkää",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35819416822",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/149279018498767"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.629555,
+    "lng": 24.857559,
+    "facebook": "https://www.facebook.com/149279018498767",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hiusstudio-5-hyvinkaa",
+    "name": "HiusStudio 5",
+    "area": "hyvinkaa",
+    "address": "Hämeenkatu 3, 05800 Hyvinkää",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35819430174",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/360770850642689"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.630604,
+    "lng": 24.861261,
+    "facebook": "https://www.facebook.com/360770850642689",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "rio-parturi-hyvinkaa",
+    "name": "Rio Parturi",
+    "area": "hyvinkaa",
+    "address": "Uudenmaankatu 8, 05800 Hyvinkää",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358451664757",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/378369089447378"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.628574,
+    "lng": 24.856888,
+    "facebook": "https://www.facebook.com/378369089447378",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "villimimmi-kauneus-hyvinkaa",
+    "name": "Villimimmi Kauneus",
+    "area": "hyvinkaa",
+    "address": "Kauppalankatu 2, 05800 Hyvinkää",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "http://www.villimimmi.fi",
+    "bookingUrl": "https://booksalon.fi/villimimmi-kauneus",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.villimimmi.fi/",
+      "https://www.villimimmi.fi/yhteystiedot",
+      "https://www.villimimmi.fi/esse-kasvohoidot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.632267,
+    "lng": 24.861446,
+    "facebook": "https://www.facebook.com/199849463379402",
+    "embed": true
+  },
+  {
+    "id": "kauneuden-ateljee-pilke-hyvinkaa",
+    "name": "Kauneuden Ateljee Pilke",
+    "area": "hyvinkaa",
+    "address": "Siltakatu 13, 05900 Hyvinkää",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kampaamo"
+    ],
+    "website": "http://kauneudenateljeepilke.fi/ajanvaraus",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358413280175",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneudenateljeepilke.fi/ajanvaraus/",
+      "https://www.kauneudenateljeepilke.fi/hinnasto/",
+      "https://www.kauneudenateljeepilke.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.631737,
+    "lng": 24.851927,
+    "facebook": "https://www.facebook.com/116809163496391",
+    "embed": false
+  },
+  {
+    "id": "hiusateljee-6th-street-hyvinkaa",
+    "name": "Hiusateljee 6th Street",
+    "area": "hyvinkaa",
+    "address": "Donnerinkatu 3, 05800 Hyvinkää",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401645166",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1177752225625858"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.633011,
+    "lng": 24.860617,
+    "facebook": "https://www.facebook.com/1177752225625858",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "studio-bangs-hyvinkaa",
+    "name": "Studio Bangs",
+    "area": "hyvinkaa",
+    "address": "Uudenmaankatu 67, 05830 Hyvinkää",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.studiobangs.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442410245",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiobangs.fi/",
+      "https://www.studiobangs.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.619957,
+    "lng": 24.844532,
+    "facebook": "https://www.facebook.com/399820537068081",
+    "embed": false
+  },
+  {
+    "id": "parturi-cowboys-hyvinkaa",
+    "name": "Parturi Cowboys",
+    "area": "hyvinkaa",
+    "address": "Uudenmaankatu 43, 05800 Hyvinkää",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35819454140",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/539605462735143"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.624741,
+    "lng": 24.85132,
+    "facebook": "https://www.facebook.com/539605462735143",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "maaritin-hieronta-ja-hyvinvointi-hyvinkaa",
+    "name": "Maaritin Hieronta ja Hyvinvointi",
+    "area": "hyvinkaa",
+    "address": "Liikehuoneisto, Seittemänmiehenkatu 2, 05800 Hyvinkää",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.maaritin.com/",
+    "bookingUrl": "https://vello.fi/maarittoivonen/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.maaritin.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.627178,
+    "lng": 24.861309,
+    "facebook": "https://www.facebook.com/605726452914567",
+    "embed": true
+  },
+  {
+    "id": "taiga-salonki-mitaco-hair-lashes-hyvinkaa",
+    "name": "TaiGa Salonki-MitaCo hair&lashes.",
+    "area": "hyvinkaa",
+    "address": "Uudenmaankatu 14, 05800 Hyvinkää",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/654886141334540"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.627682,
+    "lng": 24.855972,
+    "facebook": "https://www.facebook.com/654886141334540",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "marian-hierontataivas-hyvinkaa",
+    "name": "Marian Hierontataivas",
+    "area": "hyvinkaa",
+    "address": "Uudenmaankatu 34 D, 05800 Hyvinkää",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.hierontataivas.com/",
+    "bookingUrl": "https://vello.fi/marianhierontataivas",
+    "bookingPlatform": "other",
+    "phone": "+358400595198",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hierontataivas.com/",
+      "https://www.hierontataivas.com/Sijainti-ja-yhteystiedot/",
+      "https://www.hierontataivas.com/Hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.62524,
+    "lng": 24.852705,
+    "facebook": "https://www.facebook.com/2640343119567542",
+    "embed": true
+  },
+  {
+    "id": "studio-magee-hyvinkaa",
+    "name": "Studio Magee",
+    "area": "hyvinkaa",
+    "address": "Hämeenkatu 28, 05800 Hyvinkää",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358407265458",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111219091913911"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.635307,
+    "lng": 24.867012,
+    "facebook": "https://www.facebook.com/111219091913911",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "fitness-body-health-hh-ky-hyvinkaa",
+    "name": "Fitness Body & Health HH Ky",
+    "area": "hyvinkaa",
+    "address": "Donnerinkatu 3, 05800 Hyvinkää",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.fb3h.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400620542",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fb3h.fi/",
+      "https://www.fb3h.fi/fb3h_yhteystiedot.html",
+      "https://www.fb3h.fi/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.633064,
+    "lng": 24.86055,
+    "facebook": "https://www.facebook.com/292113170906200",
+    "embed": false
+  },
+  {
+    "id": "elan-beauty-hyvinkaa",
+    "name": "Élan Beauty",
+    "area": "hyvinkaa",
+    "address": "Hämeenkatu 53, 05820 Hyvinkää",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "http://www.elanbeauty.fi/",
+    "bookingUrl": "https://varaa.timma.fi/elanbeauty",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.elanbeauty.fi/",
+      "https://www.elanbeauty.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.638931,
+    "lng": 24.872133,
+    "facebook": "https://www.facebook.com/110558053931801",
+    "embed": true
+  },
+  {
+    "id": "bluevian-note-hyvinkaa",
+    "name": "Bluevian Note",
+    "area": "hyvinkaa",
+    "address": "Donnerinkatu 5, 05800 Hyvinkää",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://bluevian.fi/ajanvaraus",
+    "bookingUrl": "https://varaa.timma.fi/bluevian",
+    "bookingPlatform": "timma",
+    "phone": "+358503134303",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bluevian.fi/ajanvaraus",
+      "https://bluevian.fi/yhteystiedot",
+      "https://bluevian.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.633205,
+    "lng": 24.861109,
+    "facebook": "https://www.facebook.com/105217974700518",
+    "embed": true
+  },
+  {
+    "id": "viridishoitola-hyvinkaa",
+    "name": "Viridishoitola",
+    "area": "hyvinkaa",
+    "address": "Hämeenkatu 21-23 2.krs, 05800 Hyvinkää",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.viridishoitola.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.viridishoitola.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.635075,
+    "lng": 24.867357,
+    "facebook": "https://www.facebook.com/108231157596437",
     "embed": false
   }
 ]

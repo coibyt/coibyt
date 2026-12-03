@@ -726,7 +726,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.473706,
     "lng": 25.088101,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/128936950463486"
   },
   {
     "id": "one-hair-jarvenpaa",
@@ -769,6 +770,322 @@
     "checkedAt": "2026-12-03",
     "lat": 60.470909,
     "lng": 25.084865,
+    "embed": true
+  },
+  {
+    "id": "do-it-hair-beauty-jarvenpaa",
+    "name": "Do it Hair & Beauty",
+    "area": "jarvenpaa",
+    "address": "Sibeliuksenkatu 3 A, 04400 Järvenpää",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/291960651286668"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.474255,
+    "lng": 25.087402,
+    "facebook": "https://www.facebook.com/291960651286668",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "groom-parturit-jarvenpaa",
+    "name": "GROOM Parturit",
+    "area": "jarvenpaa",
+    "address": "Sibeliuksenkatu 18-22, 04400 Järvenpää",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://groom.fi/parturiliikkeet/parturi-jarvenpaa-loft/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358409382213",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://groom.fi/parturiliikkeet/parturi-jarvenpaa-loft/",
+      "https://groom.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.470783,
+    "lng": 25.087227,
+    "facebook": "https://www.facebook.com/397438317078065",
+    "embed": false
+  },
+  {
+    "id": "aivan-ihana-kauneussalonki-jarvenpaa",
+    "name": "Aivan Ihana kauneussalonki",
+    "area": "jarvenpaa",
+    "address": "Mannilantie 10, 04400 Järvenpää",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "http://www.aivanihanakauneussalonki.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358453117533",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aivanihanakauneussalonki.fi/",
+      "https://www.aivanihanakauneussalonki.fi/yhteystiedot",
+      "https://www.aivanihanakauneussalonki.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.467438,
+    "lng": 25.09478,
+    "facebook": "https://www.facebook.com/317906028252107",
+    "embed": false
+  },
+  {
+    "id": "relax-beauty-center-jarvenpaa",
+    "name": "Relax & Beauty Center",
+    "area": "jarvenpaa",
+    "address": "Sibeliuksenkatu 9, 04400 Järvenpää",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.relaxing.fi/",
+    "bookingUrl": "https://varaa.timma.fi/relaxbeautycenter",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.relaxing.fi/",
+      "https://www.relaxing.fi/palvelut-ja-hinnat"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.473614,
+    "lng": 25.088629,
+    "facebook": "https://www.facebook.com/166401680237032",
+    "embed": true
+  },
+  {
+    "id": "rogo-parturi-jarvenpaa",
+    "name": "ROGO Parturi",
+    "area": "jarvenpaa",
+    "address": "Mannilantie 42, 04400 Järvenpää",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://rogo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rogo.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.473087,
+    "lng": 25.086781,
+    "facebook": "https://www.facebook.com/100394079335394",
+    "embed": false
+  },
+  {
+    "id": "fantasy-nail-studio-jarvenpaa",
+    "name": "Fantasy Nail Studio",
+    "area": "jarvenpaa",
+    "address": "Mannilantie 19, 04400 Järvenpää",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "http://www.fantasynailstudio.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442712534",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fantasynailstudio.com/",
+      "https://www.fantasynailstudio.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.468529,
+    "lng": 25.09502,
+    "facebook": "https://www.facebook.com/122853731139358",
+    "embed": false
+  },
+  {
+    "id": "city-hius-jarvenpaa",
+    "name": "City Hius",
+    "area": "jarvenpaa",
+    "address": "Mannilantie 45, 04400 Järvenpää",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1506653986299547"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.473061,
+    "lng": 25.087818,
+    "facebook": "https://www.facebook.com/1506653986299547",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "prolook-parturi-jarvenpaa",
+    "name": "Prolook Parturi-Järvenpää",
+    "area": "jarvenpaa",
+    "address": "Mannilantie 42, 04400 Järvenpää",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358465828833",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100350001411488"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.472919,
+    "lng": 25.086527,
+    "facebook": "https://www.facebook.com/100350001411488",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "new-hairstore-jarvenpaa",
+    "name": "New Hairstore Järvenpää",
+    "area": "jarvenpaa",
+    "address": "Vehnätie 2, 04410 Järvenpää",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111292621671753"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.491936,
+    "lng": 25.092842,
+    "facebook": "https://www.facebook.com/111292621671753",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-studio-sun-jarvenpaa",
+    "name": "Parturi-Kampaamo Studio Sun",
+    "area": "jarvenpaa",
+    "address": "Vuoritie 5, 04400 Järvenpää",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.studiosun.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+3589286288",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiosun.fi/",
+      "https://www.studiosun.fi/yhteystiedot",
+      "https://www.studiosun.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.475449,
+    "lng": 25.083078,
+    "facebook": "https://www.facebook.com/154352277935047",
+    "embed": false
+  },
+  {
+    "id": "hiushair-co-jarvenpaa",
+    "name": "HiusHair Co.",
+    "area": "jarvenpaa",
+    "address": "Kartanontie 19, 04410 Järvenpää",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358407569422",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101244658274995"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.475517,
+    "lng": 25.095636,
+    "facebook": "https://www.facebook.com/101244658274995",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hiuslila-jarvenpaa",
+    "name": "HiusLila",
+    "area": "jarvenpaa",
+    "address": "Vanha yhdystie 10c, 04430 Järvenpää",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+3584578333273",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/164281247630226"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.471073,
+    "lng": 25.11871,
+    "facebook": "https://www.facebook.com/164281247630226",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "ammattinaiset-ay-jarvenpaa",
+    "name": "Ammattinaiset ay",
+    "area": "jarvenpaa",
+    "address": "Käynti Järvipuistonkadun puolelta, Vuoritie 11, 04400 Järvenpää",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.anaiset.fi/",
+    "bookingUrl": "https://booksalon.fi/ammattinaiset/step/1",
+    "bookingPlatform": "booksalon",
+    "phone": "+358503813491",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.anaiset.fi/",
+      "https://www.anaiset.fi/hinnasto/",
+      "https://www.anaiset.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.475403,
+    "lng": 25.08049,
+    "facebook": "https://www.facebook.com/109461871731138",
     "embed": true
   }
 ]

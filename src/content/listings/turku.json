@@ -177,7 +177,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.446962,
     "lng": 22.282588,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/104629272549812"
   },
   {
     "id": "iflow-turku-keskusta",
@@ -518,7 +519,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.450139,
     "lng": 22.269919,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/752558174908474"
   },
   {
     "id": "rela-hierojat-turku-keskusta",
@@ -601,7 +603,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.451397,
     "lng": 22.254383,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/109592193849500"
   },
   {
     "id": "full-body-turku-keskusta",
@@ -955,7 +958,7 @@
     "website": "https://kosmetologiturku.fi/",
     "bookingUrl": "https://kosmetologiturku.fi/ajanvaraus/",
     "bookingPlatform": "own",
-    "phone": null,
+    "phone": "+35822317367",
     "prices": [
       {
         "service": "kasvohoidot",
@@ -978,7 +981,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.453149,
     "lng": 22.256039,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/114297891930534"
   },
   {
     "id": "parturi-kampaamo-pop-in-turku-keskusta",
@@ -1444,7 +1448,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.451106,
     "lng": 22.25749,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/2020122231631769"
   },
   {
     "id": "m-room-maariankatu-turku-keskusta",
@@ -1485,7 +1490,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.45379,
     "lng": 22.265945,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/121194184622608"
   },
   {
     "id": "originals-turku-keskusta",
@@ -1507,7 +1513,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.453261,
     "lng": 22.269077,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/102442638251382"
   },
   {
     "id": "ydin-turku-turku-keskusta",
@@ -1548,7 +1555,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.453165,
     "lng": 22.264951,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/2216113658457187"
   },
   {
     "id": "tukkapaja-turku-turku-keskusta",
@@ -1677,6 +1685,2201 @@
     "checkedAt": "2026-12-03",
     "lat": 60.452521,
     "lng": 22.280253,
+    "embed": true,
+    "facebook": "https://www.facebook.com/590541150802442"
+  },
+  {
+    "id": "th-pettersson-parturi-kampaamo-turku",
+    "name": "Th.Pettersson parturi-kampaamo",
+    "area": "turku-keskusta",
+    "address": "Kaskenkatu 2, 20700 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.thpettersson.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35822311889",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thpettersson.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.447853,
+    "lng": 22.270996,
+    "facebook": "https://www.facebook.com/492848757441114",
+    "embed": false
+  },
+  {
+    "id": "p-m-corner-turku",
+    "name": "P & M Corner",
+    "area": "turku-keskusta",
+    "address": "Humalistonkatu 12, 20100 Turku",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.pmcorner.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405332395",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.pmcorner.fi/",
+      "https://www.pmcorner.fi/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.451752,
+    "lng": 22.257421,
+    "facebook": "https://www.facebook.com/274853139233057",
+    "embed": false
+  },
+  {
+    "id": "kampaamo-rita-turku",
+    "name": "Kampaamo Rita",
+    "area": "turku-keskusta",
+    "address": "Maariankatu 3a, 20100 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.kampaamorita.fi/",
+    "bookingUrl": "https://booksalon.fi/kampaamo-rita/",
+    "bookingPlatform": "booksalon",
+    "phone": "+35822319455",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kampaamorita.fi/",
+      "https://www.kampaamorita.fi/yhteystiedot",
+      "https://www.kampaamorita.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.453991,
+    "lng": 22.266792,
+    "facebook": "https://www.facebook.com/106222339468500",
+    "embed": true
+  },
+  {
+    "id": "alanya-parturi-turku",
+    "name": "Alanya Parturi",
+    "area": "turku-keskusta",
+    "address": "Humalistonkatu 12, 20100 Turku",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358451079899",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/134104243971828"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.451702,
+    "lng": 22.257515,
+    "facebook": "https://www.facebook.com/134104243971828",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "venecia-parturi-turku",
+    "name": "Venecia Parturi",
+    "area": "turku-keskusta",
+    "address": "Maariankatu 8, 20100 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://veneciaparturi.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442310431",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://veneciaparturi.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.453732,
+    "lng": 22.266668,
+    "facebook": "https://www.facebook.com/894554770679560",
+    "embed": false
+  },
+  {
+    "id": "tyohuone-turku",
+    "name": "Työhuone Turku",
+    "area": "turku-keskusta",
+    "address": "Kristiinankatu 6, 20100 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.tyohuoneturku.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405880604",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tyohuoneturku.fi/",
+      "https://www.tyohuoneturku.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.449181,
+    "lng": 22.264256,
+    "facebook": "https://www.facebook.com/109932864223411",
+    "embed": false
+  },
+  {
+    "id": "nuppulantien-parturi-turku",
+    "name": "Nuppulantien Parturi",
+    "area": "turku",
+    "address": "Nuppulantie 32, 20320 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358407438674",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/420795104755933"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.468323,
+    "lng": 22.237417,
+    "facebook": "https://www.facebook.com/420795104755933",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "runosmaen-parturi-kampaamo-turku",
+    "name": "Runosmäen Parturi-Kampaamo",
+    "area": "turku",
+    "address": "Munterinkatu 15, 20360 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35822482464",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/366416803436868"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.488941,
+    "lng": 22.260599,
+    "facebook": "https://www.facebook.com/366416803436868",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kampaamo-frida-turku",
+    "name": "Kampaamo Frida",
+    "area": "turku",
+    "address": "Tiilentekijänkatu 8, 20810 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503079119",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/123825161033548"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.440254,
+    "lng": 22.252914,
+    "facebook": "https://www.facebook.com/123825161033548",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "parta-ja-palmikko-turku",
+    "name": "Parta ja Palmikko",
+    "area": "turku-keskusta",
+    "address": "Yliopistonkatu 38, 20100 Turku",
+    "services": [
+      "hieronta",
+      "parturi"
+    ],
+    "website": "https://www.partajapalmikko.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358408783900",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.partajapalmikko.fi/",
+      "https://www.partajapalmikko.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.448078,
+    "lng": 22.254702,
+    "facebook": "https://www.facebook.com/406786089440794",
+    "embed": false
+  },
+  {
+    "id": "arte-turku",
+    "name": "Arte",
+    "area": "turku",
+    "address": "Säkyläntie 310, 21360 Turku",
+    "services": [
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.artefashion.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400934553",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.artefashion.fi/",
+      "https://www.artefashion.fi/yhteystiedot",
+      "https://www.artefashion.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.598419,
+    "lng": 22.424,
+    "facebook": "https://www.facebook.com/135602789879701",
+    "embed": false
+  },
+  {
+    "id": "kampaamo-milla-turku",
+    "name": "Kampaamo Milla",
+    "area": "turku-keskusta",
+    "address": "Kaivokatu 9b, 20500 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/575147682994351"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.450939,
+    "lng": 22.286715,
+    "facebook": "https://www.facebook.com/575147682994351",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "m-room-turku",
+    "name": "M Room",
+    "area": "turku-keskusta",
+    "address": "Hämeenkatu 16, 20500 Turku",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/parturit/turku-hameenkatu",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503229817",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mroom.com/fi/parturit/turku/hameenkatu/",
+      "https://mroom.com/brand/fi/yhteystiedot/",
+      "https://mroom.com/fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.4505,
+    "lng": 22.278431,
+    "facebook": "https://www.facebook.com/295389517681795",
+    "embed": false
+  },
+  {
+    "id": "hairlekiini-turku",
+    "name": "Hairlekiini",
+    "area": "turku-keskusta",
+    "address": "Hansakortteli Antintalo, Eerikinkatu 15, 20100 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.hairlekiini.fi/parturi-kampaamot/turku",
+    "bookingUrl": "https://www.varaaheti.fi/hairlekiini/fi/turku",
+    "bookingPlatform": "varaaheti",
+    "phone": "+358103272068",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairlekiini.fi/parturi-kampaamot/turku/",
+      "https://www.hairlekiini.fi/yhteystiedot/",
+      "https://www.hairlekiini.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.450546,
+    "lng": 22.265368,
+    "facebook": "https://www.facebook.com/257180684630219",
+    "embed": true
+  },
+  {
+    "id": "kruunu-parturi-kampaamo-turku",
+    "name": "Kruunu Parturi-Kampaamo",
+    "area": "turku",
+    "address": "Itäinen Pitkäkatu 39, 20700 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400722772",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109424324296142"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.442486,
+    "lng": 22.27116,
+    "facebook": "https://www.facebook.com/109424324296142",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "wellcut-parturi-turku",
+    "name": "Wellcut parturi",
+    "area": "turku-keskusta",
+    "address": "Puutarhakatu 11-13, 20100 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.wellcutparturi.fi/",
+    "bookingUrl": "https://timma.fi/wellcutturku",
+    "bookingPlatform": "timma",
+    "phone": "+358440212129",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wellcutparturi.fi/",
+      "https://www.wellcutparturi.fi/yhteystiedot",
+      "https://www.wellcutparturi.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.45121,
+    "lng": 22.256693,
+    "facebook": "https://www.facebook.com/132972637367560",
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-hiusportti-turku",
+    "name": "Parturi-Kampaamo Hiusportti",
+    "area": "turku",
+    "address": "Viilarinkatu 1, 20320 Turku",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.hiusportti.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35822394449",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusportti.fi/",
+      "https://www.hiusportti.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.473389,
+    "lng": 22.229593,
+    "facebook": "https://www.facebook.com/223563550999944",
+    "embed": false
+  },
+  {
+    "id": "salonki-sisustus-akkuna-turku",
+    "name": "Salonki & sisustus Akkuna",
+    "area": "turku",
+    "address": "Kaskenkatu 15b, 20700 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.sisustusakkuna.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.sisustusakkuna.fi/",
+      "https://www.sisustusakkuna.fi/Hinnasto.php"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.444088,
+    "lng": 22.275831,
+    "facebook": "https://www.facebook.com/278710438806453",
+    "embed": false
+  },
+  {
+    "id": "ekokampaamo-ekomama-turku",
+    "name": "Ekokampaamo Ekomama",
+    "area": "turku-keskusta",
+    "address": "Koulukatu 3, 20100 Turku",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.ekomama.fi/",
+    "bookingUrl": "https://varaa.timma.fi/ekomama",
+    "bookingPlatform": "timma",
+    "phone": "+358400931385",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ekomama.fi/",
+      "https://www.ekomama.fi/yhteystiedot/",
+      "https://www.ekomama.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.446114,
+    "lng": 22.257042,
+    "facebook": "https://www.facebook.com/1502667496649699",
+    "embed": true
+  },
+  {
+    "id": "rock-n-style-turku",
+    "name": "Rock'n Style",
+    "area": "turku-keskusta",
+    "address": "Yliopistonkatu 7, 20100 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.rocknstyle.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405966641",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rocknstyle.fi/",
+      "https://www.rocknstyle.fi/yhteystiedot-ja-sijainti/",
+      "https://www.rocknstyle.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.454369,
+    "lng": 22.272404,
+    "facebook": "https://www.facebook.com/221211464573422",
+    "embed": false
+  },
+  {
+    "id": "pure-orange-turku",
+    "name": "Pure Orange",
+    "area": "turku-keskusta",
+    "address": "Yliopistonkatu 28, 20100 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.ekokampaajaturku.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358407411598",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ekokampaajaturku.fi/",
+      "https://ekokampaajaturku.fi/yhteystiedot/",
+      "https://ekokampaajaturku.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.449783,
+    "lng": 22.259594,
+    "facebook": "https://www.facebook.com/368108874829",
+    "embed": false
+  },
+  {
+    "id": "chi-s-nails-beauty-turku",
+    "name": "Chi's Nails & Beauty",
+    "area": "turku-keskusta",
+    "address": "Humalistonkatu 5, 20100 Turku",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103165171307882"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.450397,
+    "lng": 22.259903,
+    "facebook": "https://www.facebook.com/103165171307882",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "frame-turku",
+    "name": "Frame",
+    "area": "turku-keskusta",
+    "address": "Käsityöläiskatu 1, 20100 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.framehair.fi/",
+    "bookingUrl": "https://timma.fi/frame",
+    "bookingPlatform": "timma",
+    "phone": "+358401752944",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.framehair.fi/",
+      "https://www.framehair.fi/frameyhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.448853,
+    "lng": 22.259199,
+    "facebook": "https://www.facebook.com/1756390891171762",
+    "embed": true
+  },
+  {
+    "id": "be-bop-a-lula-beauty-parlour-turku",
+    "name": "Be Bop A Lula -Beauty Parlour",
+    "area": "turku-keskusta",
+    "address": "Läntinen Pitkäkatu 18a, 20100 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1306913942698561"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.454182,
+    "lng": 22.258606,
+    "facebook": "https://www.facebook.com/1306913942698561",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "studio-hemmat-turku",
+    "name": "Studio Hemmat",
+    "area": "turku-keskusta",
+    "address": "Itäinen Pitkäkatu 30, 20700 Turku",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://studiohemmat.fi/ajanvaraus/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358452277606",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiohemmat.fi/ajanvaraus/",
+      "https://studiohemmat.fi/yhteystiedot",
+      "https://studiohemmat.fi/palvelut/kasvohoidot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.445251,
+    "lng": 22.280207,
+    "facebook": "https://www.facebook.com/100564735170817",
+    "embed": false
+  },
+  {
+    "id": "studio-flair-turku",
+    "name": "Studio Flair",
+    "area": "turku",
+    "address": "Hämeentie 20, 20540 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.studioflair.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442724803",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studioflair.fi/",
+      "https://www.studioflair.fi/yhteystiedot",
+      "https://www.studioflair.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.455601,
+    "lng": 22.29694,
+    "facebook": "https://www.facebook.com/338609519604661",
+    "embed": false
+  },
+  {
+    "id": "hiuskulma-avabella-turku",
+    "name": "Hiuskulma Avabella",
+    "area": "turku-keskusta",
+    "address": "Rauhankatu 6, 20100 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://hiuskulmaavabella.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358409370839",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hiuskulmaavabella.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.452183,
+    "lng": 22.256308,
+    "facebook": "https://www.facebook.com/101228631631443",
+    "embed": false
+  },
+  {
+    "id": "bruk-hair-design-turku",
+    "name": "Bruk Hair Design",
+    "area": "turku-keskusta",
+    "address": "Maariankatu 5, 20100 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.brukhair.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/bruk?_gl=1*199lkjv*_gcl_au*NTk3OTcxNDg4LjE3MzkyNjExNzU.*_ga*MTc3ODQ0ODc1MS4xNzM5MjYxMTc1*_ga_9Q6J4V0PJQ*MTc0Mjg5NzYyOS4xNi4wLjE3NDI4OTc2MjkuNjAuMC4w",
+    "bookingPlatform": "other",
+    "phone": "+358442413221",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://brukhair.fi/",
+      "https://brukhair.fi/yhteystiedot/",
+      "https://brukhair.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.453434,
+    "lng": 22.264915,
+    "facebook": "https://www.facebook.com/1494591383916209",
+    "embed": true
+  },
+  {
+    "id": "lempi-kauneushuone-turku",
+    "name": "Lempi Kauneushuone",
+    "area": "turku",
+    "address": "Vanha Hämeentie 18, 20540 Turku",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.lempikauneushuone.com/",
+    "bookingUrl": "https://varaa.timma.fi/lempikauneushuone",
+    "bookingPlatform": "timma",
+    "phone": "+358451979132",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lempikauneushuone.com/",
+      "https://www.lempikauneushuone.com/yhteystiedot",
+      "https://www.lempikauneushuone.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.455379,
+    "lng": 22.299429,
+    "facebook": "https://www.facebook.com/504481516741649",
+    "embed": true
+  },
+  {
+    "id": "oldroom-parturi-turku",
+    "name": "OldRoom Parturi",
+    "area": "turku-keskusta",
+    "address": "Humalistonkatu 7, 20100 Turku",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358456973938",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/815213808599434"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.450916,
+    "lng": 22.258837,
+    "facebook": "https://www.facebook.com/815213808599434",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "tyylihiukset-turku",
+    "name": "Tyylihiukset",
+    "area": "turku-keskusta",
+    "address": "Hämeenkatu 1, 20500 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.tyylihiukset.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35822324818",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tyylihiukset.fi/",
+      "https://tyylihiukset.fi/yhteystiedot/",
+      "https://tyylihiukset.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.453243,
+    "lng": 22.285917,
+    "facebook": "https://www.facebook.com/491828240919177",
+    "embed": false
+  },
+  {
+    "id": "parturi-scala-turku",
+    "name": "Parturi Scala",
+    "area": "turku-keskusta",
+    "address": "Tuureporinkatu 17, 20100 Turku",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449780114",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1187175378129783"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.455254,
+    "lng": 22.265627,
+    "facebook": "https://www.facebook.com/1187175378129783",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kampaamo-halo-turku",
+    "name": "Kampaamo Halo",
+    "area": "turku-keskusta",
+    "address": "Puutarhakatu 16, 20100 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449828579",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103379854361506"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.450321,
+    "lng": 22.254831,
+    "facebook": "https://www.facebook.com/103379854361506",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "las-parturi-turku",
+    "name": "Las Parturi",
+    "area": "turku-keskusta",
+    "address": "Yliopistonkatu 10c, 20100 Turku",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400988144",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105913170937575"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.453915,
+    "lng": 22.271673,
+    "facebook": "https://www.facebook.com/105913170937575",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "baasi-turku",
+    "name": "Baasi",
+    "area": "turku-keskusta",
+    "address": "Puutarhakatu 12, 20100 Turku",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.baasi.fi/",
+    "bookingUrl": "https://varaa.timma.fi/baasi",
+    "bookingPlatform": "timma",
+    "phone": "+358453457966",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.baasi.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.451054,
+    "lng": 22.257135,
+    "facebook": "https://www.facebook.com/103890638461300",
+    "embed": true
+  },
+  {
+    "id": "hoitokeskus-neliapila-turku",
+    "name": "Hoitokeskus Neliapila",
+    "area": "turku-keskusta",
+    "address": "Martinkatu 3, 20810 Turku",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.hoitokeskusneliapila.fi",
+    "bookingUrl": "https://vello.fi/hoitokeskus-neliapila/",
+    "bookingPlatform": "other",
+    "phone": "+358405811470",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://hoitokeskusneliapila.fi/index.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.443504,
+    "lng": 22.256714,
+    "facebook": "https://www.facebook.com/241180646065319",
+    "embed": true
+  },
+  {
+    "id": "hair-mondo-turku",
+    "name": "Hair Mondo",
+    "area": "turku-keskusta",
+    "address": "Hämeenkatu 12, 20500 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35825361717",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/154206077928111"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.45113,
+    "lng": 22.280582,
+    "facebook": "https://www.facebook.com/154206077928111",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "blanc-studio-beauty-living-turku",
+    "name": "Blanc Studio beauty&living",
+    "area": "turku-keskusta",
+    "address": "Yliopistonkatu 32, 20100 Turku",
+    "services": [
+      "meikkaus"
+    ],
+    "website": "http://www.beautyblanc.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyblanc.com/",
+      "https://www.beautyblanc.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.449093,
+    "lng": 22.257551,
+    "facebook": "https://www.facebook.com/400016763804422",
+    "embed": false
+  },
+  {
+    "id": "huoltamo-a-oksanen-turku",
+    "name": "Huoltamo A.Oksanen",
+    "area": "turku-keskusta",
+    "address": "Puutarhakatu 11-13, 20100 Turku",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.alisanhuoltamo.fi/",
+    "bookingUrl": "https://booksalon.fi/parturi-kampaamo-3/step/1?booking-state=N4IgpgtgDgNg9gTzGAkgExALhANgMwAcA7GjgGYBGAjFQAxVl223k4F55UgC%2BQA",
+    "bookingPlatform": "booksalon",
+    "phone": "+358407170295",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.alisanhuoltamo.fi/",
+      "https://www.alisanhuoltamo.fi/yhteystiedot",
+      "https://www.alisanhuoltamo.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.451332,
+    "lng": 22.256243,
+    "facebook": "https://www.facebook.com/105064316260549",
+    "embed": true
+  },
+  {
+    "id": "hiusfirma-turku",
+    "name": "Hiusfirma",
+    "area": "turku",
+    "address": "Kaarle Knuutinpojan rantatie 3, 20810 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiusfirma.fi/",
+    "bookingUrl": "https://booksalon.fi/hiusfirma",
+    "bookingPlatform": "booksalon",
+    "phone": "+358400659001",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusfirma.fi/",
+      "https://www.hiusfirma.fi/hinnastosivu"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.430641,
+    "lng": 22.230745,
+    "facebook": "https://www.facebook.com/346050560925",
+    "embed": true
+  },
+  {
+    "id": "hoitola-kaunotar-kulkuri-turku",
+    "name": "Hoitola Kaunotar & Kulkuri",
+    "area": "turku-keskusta",
+    "address": "Linnankatu 35b A 5, 20100 Turku",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "http://www.hoitolakaunotarjakulkuri.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400783463",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.hoitolakaunotarjakulkuri.fi/",
+      "http://www.hoitolakaunotarjakulkuri.fi/yhteystiedot.php",
+      "http://www.hoitolakaunotarjakulkuri.fi/hinnasto-kosmetologi.php"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.445553,
+    "lng": 22.255863,
+    "facebook": "https://www.facebook.com/1441448615930436",
+    "embed": false
+  },
+  {
+    "id": "shania-kauneushoitola-turku",
+    "name": "Shania Kauneushoitola",
+    "area": "turku",
+    "address": "Sirkkalankatu 29, 20700 Turku",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "http://www.shania.fi/",
+    "bookingUrl": "https://varaa.timma.fi/Shania",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.shania.fi/",
+      "https://www.shania.fi/yhteystiedot",
+      "https://www.shania.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.445034,
+    "lng": 22.274393,
+    "facebook": "https://www.facebook.com/46379672454",
+    "embed": true
+  },
+  {
+    "id": "kauneuspiste-catrin-turku",
+    "name": "Kauneuspiste Catrin",
+    "area": "turku",
+    "address": "Ruunikkokatu 1, 20380 Turku",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.catrin.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35822505625",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.catrin.fi:443/",
+      "https://www.catrin.fi:443/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.484669,
+    "lng": 22.312941,
+    "facebook": "https://www.facebook.com/158767284317926",
+    "embed": false
+  },
+  {
+    "id": "azad-parturi-kampaamo-turku",
+    "name": "Azad Parturi Kampaamo",
+    "area": "turku-keskusta",
+    "address": "Linnankatu 9-11, 20100 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358402148501",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/347089522298492"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.450111,
+    "lng": 22.269135,
+    "facebook": "https://www.facebook.com/347089522298492",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kampaamo-loisto-turku",
+    "name": "Kampaamo Loisto",
+    "area": "turku-keskusta",
+    "address": "Yliopistonkatu 9b, 20100 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358408388367",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1597839673821358"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.450806,
+    "lng": 22.270023,
+    "facebook": "https://www.facebook.com/1597839673821358",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kampaamo-rose-turku",
+    "name": "Kampaamo Rosé",
+    "area": "turku-keskusta",
+    "address": "Sibeliuksenkatu 5, 20100 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358407784672",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101055835420274"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.455276,
+    "lng": 22.268379,
+    "facebook": "https://www.facebook.com/101055835420274",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "lana-cos-studio-turku",
+    "name": "LANA COS Studio",
+    "area": "turku-keskusta",
+    "address": "Maariankatu 8d, 20100 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358445107254",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106514117395631"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.453777,
+    "lng": 22.266726,
+    "facebook": "https://www.facebook.com/106514117395631",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "bravo-hiukset-turku",
+    "name": "Bravo Hiukset",
+    "area": "turku",
+    "address": "Itäinen Pitkäkatu 88, 20810 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://bravohiukset.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505514955",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bravohiukset.fi/",
+      "https://www.bravohiukset.fi/yhteystiedot",
+      "https://www.bravohiukset.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.439007,
+    "lng": 22.261341,
+    "facebook": "https://www.facebook.com/463662203687024",
+    "embed": false
+  },
+  {
+    "id": "angkor-day-spa-turku",
+    "name": "Angkor Day Spa",
+    "area": "turku-keskusta",
+    "address": "Uudenmaankatu 3, 20500 Turku",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "http://www.kauneushoitoladayspa.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405443512",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneushoitoladayspa.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.449963,
+    "lng": 22.277985,
+    "facebook": "https://www.facebook.com/177969698944430",
+    "embed": false
+  },
+  {
+    "id": "hairstore-turku-puistokatu-turku",
+    "name": "Hairstore Turku Puistokatu",
+    "area": "turku-keskusta",
+    "address": "Puistokatu 8, 20100 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://newhairstore.fi/salon/new-hairstore-puistokatu/",
+    "bookingUrl": "https://booksalon.fi/new-hairstore-turku",
+    "bookingPlatform": "booksalon",
+    "phone": "+35822323616",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://newhairstore.fi/salon/new-hairstore-puistokatu/",
+      "https://newhairstore.fi/yhteystiedot/",
+      "https://newhairstore.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.446907,
+    "lng": 22.251865,
+    "facebook": "https://www.facebook.com/571321206256156",
+    "embed": true
+  },
+  {
+    "id": "hoitola-jaanaika-turku",
+    "name": "Hoitola Jaanaika",
+    "area": "turku",
+    "address": "Karjakatu 35 b A-porras, 20520 Turku",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.jaanaika.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358504636986",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jaanaika.com/",
+      "https://jaanaika.com/yhteystiedot/",
+      "https://jaanaika.com/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.44949,
+    "lng": 22.308304,
+    "facebook": "https://www.facebook.com/493593047382524",
+    "embed": false
+  },
+  {
+    "id": "kampaamo-team-hst-soili-kalliomaki-turku",
+    "name": "Kampaamo Team HST Soili Kalliomäki",
+    "area": "turku-keskusta",
+    "address": "Maariankatu 1, 20100 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://kampaamoteam.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35822500929",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kampaamoteam.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.454124,
+    "lng": 22.267076,
+    "facebook": "https://www.facebook.com/1871079913179515",
+    "embed": false
+  },
+  {
+    "id": "hius-ja-kauneuspiste-staffi-turku",
+    "name": "Hius- ja kauneuspiste Staffi",
+    "area": "turku-keskusta",
+    "address": "Itäinen Pitkäkatu 23, 20700 Turku",
+    "services": [
+      "geelikynnet",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.kampaamostaffi.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kampaamostaffi.fi/",
+      "https://www.kampaamostaffi.fi/yhteystiedot",
+      "https://www.kampaamostaffi.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.445507,
+    "lng": 22.280216,
+    "facebook": "https://www.facebook.com/116888768381126",
+    "embed": false
+  },
+  {
+    "id": "kampaamo-joki-turku",
+    "name": "Kampaamo Joki",
+    "area": "turku-keskusta",
+    "address": "Puistokatu 3, 20100 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.kampaamojoki.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358406551950",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kampaamojoki.fi/",
+      "https://www.kampaamojoki.fi/yhteystiedot",
+      "https://www.kampaamojoki.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.445026,
+    "lng": 22.255224,
+    "facebook": "https://www.facebook.com/103366995606478",
+    "embed": false
+  },
+  {
+    "id": "mango-parturi-kampaamo-turku",
+    "name": "Mango Parturi-Kampaamo",
+    "area": "turku",
+    "address": "Kupittaankatu 146, 20810 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.mangoturku.com/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/MANGO",
+    "bookingPlatform": "timma",
+    "phone": "+358405805046",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mangoturku.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.436993,
+    "lng": 22.258177,
+    "facebook": "https://www.facebook.com/376686393205972",
+    "embed": true
+  },
+  {
+    "id": "es-harmonie-turku",
+    "name": "ES Harmonie",
+    "area": "turku-keskusta",
+    "address": "Itäinen Pitkäkatu 18 D, 20520 Turku",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://kauneuspisteesh.webnode.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358407662077",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kauneuspisteesh.webnode.fi/",
+      "https://kauneuspisteesh.webnode.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.447433,
+    "lng": 22.286819,
+    "facebook": "https://www.facebook.com/1330107413769580",
+    "embed": false
+  },
+  {
+    "id": "hyvinvointipalvelu-auran-hieronta-turku",
+    "name": "Hyvinvointipalvelu Auran Hieronta",
+    "area": "turku-keskusta",
+    "address": "Jokikatu 8, 20500 Turku",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.tantracare.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hierontahoitola-aura.fi/",
+      "https://www.hierontahoitola-aura.fi/yhteystiedot/",
+      "https://www.hierontahoitola-aura.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.458447,
+    "lng": 22.27873,
+    "facebook": "https://www.facebook.com/1433326710298465",
+    "embed": false
+  },
+  {
+    "id": "hair-beauty-by-maria-turku",
+    "name": "Hair & Beauty by Maria",
+    "area": "turku",
+    "address": "Ruunikkokatu 1, 20380 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/277553006162816"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.484684,
+    "lng": 22.31296,
+    "facebook": "https://www.facebook.com/277553006162816",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "turun-hiusklinikka-turku",
+    "name": "Turun Hiusklinikka",
+    "area": "turku-keskusta",
+    "address": "Aninkaistenkatu 16, 20100 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiusklinikka.fi/",
+    "bookingUrl": "https://booksalon.fi/turun-hiusklinikka",
+    "bookingPlatform": "booksalon",
+    "phone": "+35822314423",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hiusklinikka.fi/",
+      "https://hiusklinikka.fi/yhteystiedot",
+      "https://hiusklinikka.fi/hinnasto-hiustutkimukset"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.45607,
+    "lng": 22.268791,
+    "facebook": "https://www.facebook.com/544902158976892",
+    "embed": true
+  },
+  {
+    "id": "aada-eemil-parturi-kampaamo-turku",
+    "name": "Aada&eemil parturi-kampaamo",
+    "area": "turku-keskusta",
+    "address": "Eerikinkatu 29, 20100 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503375537",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/661096214011893"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.447849,
+    "lng": 22.258131,
+    "facebook": "https://www.facebook.com/661096214011893",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "zaxo-parturi-kampaamo-turku",
+    "name": "Zaxo parturi-kampaamo",
+    "area": "turku-keskusta",
+    "address": "Brahenkatu 10, 20100 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://zaxo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401670111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://zaxo.fi/",
+      "https://zaxo.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.453518,
+    "lng": 22.269045,
+    "facebook": "https://www.facebook.com/319564678229362",
+    "embed": false
+  },
+  {
+    "id": "studio-brillo-turku",
+    "name": "Studio Brillo",
+    "area": "turku-keskusta",
+    "address": "Puutarhakatu 9a, 20100 Turku",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.studiobrillo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405005447",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiobrillo.fi/",
+      "https://www.studiobrillo.fi/yhteystiedot",
+      "https://www.studiobrillo.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.451866,
+    "lng": 22.258797,
+    "facebook": "https://www.facebook.com/741852685687079",
+    "embed": false
+  },
+  {
+    "id": "keskuskampaamo-turku",
+    "name": "Keskuskampaamo",
+    "area": "turku-keskusta",
+    "address": "Linnankatu 33, 20100 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400123620",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1534974350159149"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.446194,
+    "lng": 22.257397,
+    "facebook": "https://www.facebook.com/1534974350159149",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kehonhuolto-karelia-turku",
+    "name": "Kehonhuolto Karelia",
+    "area": "turku-keskusta",
+    "address": "Itäinen Pitkäkatu 15, 20700 Turku",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.kehonhuoltokarelia.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405287328",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kehonhuoltokarelia.fi/",
+      "https://www.kehonhuoltokarelia.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.446812,
+    "lng": 22.284231,
+    "facebook": "https://www.facebook.com/1844524579101622",
+    "embed": false
+  },
+  {
+    "id": "jj-hius-turku",
+    "name": "JJ Hius",
+    "area": "turku",
+    "address": "Ratsumiehenkatu 8, 20880 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110937459597554"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.421467,
+    "lng": 22.26403,
+    "facebook": "https://www.facebook.com/110937459597554",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "parturi-anette-heinonen-turku",
+    "name": "Parturi Anette Heinonen",
+    "area": "turku",
+    "address": "Itäinen Pitkäkatu 43, 20700 Turku",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442942955",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/901780903305538"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.441608,
+    "lng": 22.268492,
+    "facebook": "https://www.facebook.com/901780903305538",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "top-style-parturi-turku",
+    "name": "Top Style Parturi",
+    "area": "turku",
+    "address": "Jäkärlän puistokatu 20, 20460 Turku",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358403287575",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/116607184685543"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.541096,
+    "lng": 22.350491,
+    "facebook": "https://www.facebook.com/116607184685543",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kauneusstudio-petite-turku",
+    "name": "Kauneusstudio Petité",
+    "area": "turku-keskusta",
+    "address": "Yliopistonkatu 10, 20100 Turku",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://kauneusstudiopetite.fi/",
+    "bookingUrl": "https://varaa.timma.fi/kauneusstudiopetite",
+    "bookingPlatform": "timma",
+    "phone": "+358406488500",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneusstudiopetite.fi/",
+      "https://www.kauneusstudiopetite.fi/yhteystiedot/",
+      "https://www.kauneusstudiopetite.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.453838,
+    "lng": 22.271484,
+    "facebook": "https://www.facebook.com/107153171176033",
+    "embed": true
+  },
+  {
+    "id": "hiusstudio-fixie-oy-turku",
+    "name": "Hiusstudio Fixie Oy",
+    "area": "turku-keskusta",
+    "address": "Uudenmaankatu 19, 20700 Turku",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.hiusstudiofixie.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449019690",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusstudiofixie.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.445957,
+    "lng": 22.283949,
+    "facebook": "https://www.facebook.com/112596058438307",
+    "embed": false
+  },
+  {
+    "id": "leona-beauty-and-makeup-turku",
+    "name": "Leona Beauty and Makeup",
+    "area": "turku-keskusta",
+    "address": "Humalistonkatu 7, 20100 Turku",
+    "services": [
+      "meikkaus"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2007793822809402"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.45105,
+    "lng": 22.259207,
+    "facebook": "https://www.facebook.com/2007793822809402",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "parturi-stailaamo-turku",
+    "name": "Parturi Stailaamo",
+    "area": "turku-keskusta",
+    "address": "Rauhankatu 17b b42, 20100 Turku",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.parturistailaamo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442490919",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.parturistailaamo.fi/",
+      "https://www.parturistailaamo.fi/yhteystiedot",
+      "https://www.parturistailaamo.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.449814,
+    "lng": 22.248919,
+    "facebook": "https://www.facebook.com/294548287084442",
+    "embed": false
+  },
+  {
+    "id": "turun-hiustiimi-turku",
+    "name": "Turun Hiustiimi",
+    "area": "turku-keskusta",
+    "address": "Martinkatu 1, 20810 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35822357979",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1179899602108587"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.443611,
+    "lng": 22.25643,
+    "facebook": "https://www.facebook.com/1179899602108587",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hierontastudio-jan-erik-turku",
+    "name": "Hierontastudio Jan-Erik",
+    "area": "turku-keskusta",
+    "address": "Puistokatu 8, 20100 Turku",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.hierontastudiojan-erik.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400644906",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hierontastudiojan-erik.fi/",
+      "https://www.hierontastudiojan-erik.fi/yhteystiedot",
+      "https://www.hierontastudiojan-erik.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.446941,
+    "lng": 22.251596,
+    "facebook": "https://www.facebook.com/109511143759802",
+    "embed": false
+  },
+  {
+    "id": "scala-parturi-kampaamo-turku",
+    "name": "Scala Parturi Kampaamo",
+    "area": "turku",
+    "address": "Littoistentie 81, 20610 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358409633590",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1640884929462581"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.443527,
+    "lng": 22.359526,
+    "facebook": "https://www.facebook.com/1640884929462581",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "annikankulma-parturi-kampaamo-turku",
+    "name": "Annikankulma parturi-kampaamo",
+    "area": "turku",
+    "address": "Littoistentie 81, 20610 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358248026806",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112595194584938"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.443123,
+    "lng": 22.359882,
+    "facebook": "https://www.facebook.com/112595194584938",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kauneuspiste-tarusta-totta-turku",
+    "name": "Kauneuspiste Tarusta totta",
+    "area": "turku",
+    "address": "Kannuskatu 3, 20880 Turku",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://tarustatotta.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358445267699",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tarustatotta.fi/",
+      "https://tarustatotta.fi/yhteystiedot.html",
+      "https://tarustatotta.fi/kasvohoidot.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.130604,
+    "lng": 22.164434,
+    "facebook": "https://www.facebook.com/787187544705603",
+    "embed": false
+  },
+  {
+    "id": "classic-touch-turku",
+    "name": "Classic Touch",
+    "area": "turku-keskusta",
+    "address": "Puistokatu 15a, 20100 Turku",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "http://www.classictouch.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.classictouch.fi/",
+      "https://www.classictouch.fi/yhteystiedot",
+      "https://www.classictouch.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.449753,
+    "lng": 22.248497,
+    "facebook": "https://www.facebook.com/601581233047635",
+    "embed": false
+  },
+  {
+    "id": "hieroja-lauren-turku",
+    "name": "Hieroja Lauren",
+    "area": "turku-keskusta",
+    "address": "Rauhankatu 5b, 20100 Turku",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.ollilauren.fi/",
+    "bookingUrl": "https://varaa.timma.fi/Cryostudio",
+    "bookingPlatform": "timma",
+    "phone": "+358442000112",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ollilauren.fi/",
+      "https://www.ollilauren.fi/hieronta-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.451935,
+    "lng": 22.255123,
+    "facebook": "https://www.facebook.com/1541076269270013",
+    "embed": true
+  },
+  {
+    "id": "musculus-maaritus-turku",
+    "name": "Musculus Maaritus",
+    "area": "turku",
+    "address": "Nuppulantie 35, 20230 Turku",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.musculusmaaritus.fi/ajanvaraus/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358407713083",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.musculusmaaritus.fi/ajanvaraus"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.468826,
+    "lng": 22.237486,
+    "facebook": "https://www.facebook.com/575642939147635",
+    "embed": false
+  },
+  {
+    "id": "hius-ja-kauneushuone-mariina-turku",
+    "name": "Hius- ja Kauneushuone Mariina",
+    "area": "turku",
+    "address": "Itäinen Pitkäkatu 39, 20700 Turku",
+    "services": [
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.kauneushuonemariina.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneushuonemariina.com/",
+      "https://www.kauneushuonemariina.com/yhteystiedot",
+      "https://www.kauneushuonemariina.com/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.442348,
+    "lng": 22.270443,
+    "facebook": "https://www.facebook.com/199018953594384",
+    "embed": false
+  },
+  {
+    "id": "vieno-brows-beauty-turku",
+    "name": "VIENO Brows & Beauty",
+    "area": "turku",
+    "address": "Vanha Hämeentie 42, 20540 Turku",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://vienoturku.fi/",
+    "bookingUrl": "https://varaa.timma.fi/vienoturku",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vienoturku.fi/",
+      "https://www.vienoturku.fi/meista-ja-yhteys",
+      "https://www.vienoturku.fi/palvelut-hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.455715,
+    "lng": 22.306664,
+    "facebook": "https://www.facebook.com/101028611317584",
+    "embed": true
+  },
+  {
+    "id": "saga-wellness-turku",
+    "name": "Saga Wellness",
+    "area": "turku-keskusta",
+    "address": "Rauhankatu 6, 20100 Turku",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.sagawellness.fi/",
+    "bookingUrl": "https://timma.fi/yritys/SagaWellness",
+    "bookingPlatform": "timma",
+    "phone": "+358505345067",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sagawellness.fi/",
+      "https://sagawellness.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.452053,
+    "lng": 22.25618,
+    "facebook": "https://www.facebook.com/102936085739068",
+    "embed": true
+  },
+  {
+    "id": "sole-hair-unwind-turku",
+    "name": "SOLÉ hair & unwind",
+    "area": "turku",
+    "address": "Itäinen rantakatu 68, 20810 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.hiushuonelexis.com/",
+    "bookingUrl": "https://varaa.timma.fi/solehair",
+    "bookingPlatform": "timma",
+    "phone": "+3584578765721",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://solehair.fi/",
+      "https://solehair.fi/yhteystiedot",
+      "https://solehair.fi/varjaykset"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.438919,
+    "lng": 22.245171,
+    "facebook": "https://www.facebook.com/103992612025509",
+    "embed": true
+  },
+  {
+    "id": "elamanikevat-fi-turku",
+    "name": "Elamanikevat.fi",
+    "area": "turku-keskusta",
+    "address": "Kaskenkatu 2b, 20700 Turku",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "http://Elamanikevat.fi/",
+    "bookingUrl": "https://varaa.timma.fi/elamanikevat",
+    "bookingPlatform": "timma",
+    "phone": "+358405262464",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.elamanikevat.fi/",
+      "https://www.elamanikevat.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.447983,
+    "lng": 22.271009,
+    "facebook": "https://www.facebook.com/772707919251489",
+    "embed": true
+  },
+  {
+    "id": "blush-turku",
+    "name": "Blush",
+    "area": "turku-keskusta",
+    "address": "Eerikinkatu 37 1a, 20100 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.blushhair.fi/",
+    "bookingUrl": "https://varaa.timma.fi/blush",
+    "bookingPlatform": "timma",
+    "phone": "+358401942995",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.blushhair.fi/",
+      "https://www.blushhair.fi/yhteystiedot",
+      "https://www.blushhair.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.446362,
+    "lng": 22.253607,
+    "facebook": "https://www.facebook.com/116752698113281",
+    "embed": true
+  },
+  {
+    "id": "thai-yaso-spa-salon-turku",
+    "name": "Thai Yaso spa&salon",
+    "area": "turku-keskusta",
+    "address": "Rauhankatu 12a, 20100 Turku",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.thaiyaso.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thaiyaso.fi/",
+      "https://www.thaiyaso.fi/yhteystiedot",
+      "https://www.thaiyaso.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.451118,
+    "lng": 22.253607,
+    "facebook": "https://www.facebook.com/563375233535814",
+    "embed": false
+  },
+  {
+    "id": "fanny-p-turku",
+    "name": "Fanny P",
+    "area": "turku",
+    "address": "Paaskunnankatu 1, 20540 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.fannyp.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358413132584",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fannyp.fi/",
+      "https://www.fannyp.fi/yhteystiedot",
+      "https://www.fannyp.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.457596,
+    "lng": 22.302792,
+    "facebook": "https://www.facebook.com/104755458168614",
+    "embed": false
+  },
+  {
+    "id": "eenafit-turku",
+    "name": "EenaFit",
+    "area": "turku",
+    "address": "Iso-Heikkiläntie 8, 20200 Turku",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "http://www.eena.fi/",
+    "bookingUrl": "https://slotti.fi/booking/eenafit/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://eena.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.451424,
+    "lng": 22.238287,
+    "facebook": "https://www.facebook.com/264761236964585",
     "embed": true
   }
 ]

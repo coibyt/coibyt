@@ -228,6 +228,11 @@ function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; servic
   );
 }
 
+/** Salons of a city outside its named areas. */
+const OTHER_AREAS = { fi: "Muut alueet", en: "Other areas", vi: "Khu vực khác" } as const;
+/** Cards shown in full per area; the rest of a long list is name and address only. */
+const FULL_CARDS = 25;
+
 export async function ListingPage({ marketId, params }: { marketId: MarketId; params: ListingParams }) {
   const m = MARKETS[marketId];
   const p = await params;
@@ -243,7 +248,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
   // Only areas that have salons for this service (a new area may still be empty).
   const filled = m.areas.filter((a) => listingsFor(m, service, a).length + varaaaiSlugsFor(m, a).length > 0);
   const otherPlaces = isCity ? filled : [m.city, ...filled.filter((a) => a !== place)];
-  const groups = isCity && m.areas.length > 0 ? m.areas.map((a) => ({ area: a, items: others.filter((o) => o.area === a) })) : [{ area: place, items: others }];
+  const groups = isCity ? [...m.areas, m.city].map((a) => ({ area: a, items: others.filter((o) => o.area === a) })) : [{ area: place, items: others }];
   const path = (s: string, pl: string) => pagePath(m, s, pl);
   const guides = relatedGuides(kindOf(m, service), p.locale);
   const mapOwn = await varaaaiMapBusinesses(m, service);
@@ -378,15 +383,31 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
               <div key={g.area} className="mt-5">
                 {isCity && m.areas.length > 0 && (
                   <h3 className="mb-3 flex items-baseline justify-between text-lg font-bold text-ink-800">
-                    <Link href={path(service, g.area)} className="hover:text-primary-700">{placeName(m, g.area, lang)} →</Link>
+                    {g.area === m.city ? (
+                      <span>{OTHER_AREAS[lang]}</span>
+                    ) : (
+                      <Link href={path(service, g.area)} className="hover:text-primary-700">{placeName(m, g.area, lang)} →</Link>
+                    )}
                     <span className="text-xs font-medium text-ink-400">{t.areaCount(g.items.length)}</span>
                   </h3>
                 )}
                 <ul className="grid gap-4">
-                  {g.items.map((l) => (
+                  {g.items.slice(0, FULL_CARDS).map((l) => (
                     <OtherSalonCard key={l.id} l={l} m={m} service={service} lang={lang} />
                   ))}
                 </ul>
+                {g.items.length > FULL_CARDS && (
+                  <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+                    {g.items.slice(FULL_CARDS).map((l) => (
+                      <li key={l.id}>
+                        <Link href={profilePath(m, l.id)} className="block rounded-2xl border border-ink-100 bg-white px-4 py-3 hover:border-primary-200">
+                          <span className="block truncate font-semibold text-ink-900">{l.name}</span>
+                          <span className="block truncate text-xs text-ink-500">{l.address}</span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
             ),
           )}

@@ -262,7 +262,8 @@
     "checkedAt": "2026-12-03",
     "lat": 65.012501,
     "lng": 25.485414,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/507857876013220"
   },
   {
     "id": "blue-lagoon-oulu-keskusta",
@@ -537,7 +538,8 @@
     "checkedAt": "2026-12-03",
     "lat": 65.011185,
     "lng": 25.468771,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/143360832355108"
   },
   {
     "id": "studio-uleaborg-oulu-keskusta",
@@ -1102,7 +1104,8 @@
     "lat": 65.17988,
     "lng": 25.379722,
     "approx": true,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/103175698666311"
   },
   {
     "id": "place-diva-oulu-keskusta",
@@ -1187,7 +1190,8 @@
     "checkedAt": "2026-12-03",
     "lat": 65.013547,
     "lng": 25.476556,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/442584675200"
   },
   {
     "id": "sitruuna-oulu-keskusta",
@@ -1420,7 +1424,8 @@
     "checkedAt": "2026-12-03",
     "lat": 65.011439,
     "lng": 25.478567,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/188886151155773"
   },
   {
     "id": "city-barbershop-oulu-keskusta",
@@ -1629,7 +1634,8 @@
     "checkedAt": "2026-12-03",
     "lat": 65.011319,
     "lng": 25.470075,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/534644586392388"
   },
   {
     "id": "lucky-barbershop-oulu-keskusta",
@@ -1717,6 +1723,1026 @@
     "checkedAt": "2026-12-03",
     "lat": 65.011481,
     "lng": 25.47053,
+    "embed": true,
+    "facebook": "https://www.facebook.com/209758542462868"
+  },
+  {
+    "id": "lucky-classic-barber-shop-oulu",
+    "name": "Lucky Classic Barber Shop",
+    "area": "oulu",
+    "address": "Merikoskenkatu 10, 90500 Oulu",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.luckybarbershop.fi",
+    "bookingUrl": "https://varaa.timma.fi/luckygroupoy",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://luckybarbershop.fi/",
+      "https://luckybarbershop.fi/yhteystiedot/",
+      "https://luckybarbershop.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.025269,
+    "lng": 25.470715,
+    "facebook": "https://www.facebook.com/187129001672847",
     "embed": true
+  },
+  {
+    "id": "hiusstudio-syke-oulu",
+    "name": "Hiusstudio SYKE",
+    "area": "oulu-keskusta",
+    "address": "Hallituskatu 24, 90100 Oulu",
+    "services": [
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiusstudiosyke.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400744219",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hiusstudiosyke.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011841,
+    "lng": 25.477678,
+    "facebook": "https://www.facebook.com/731028593917887",
+    "embed": false
+  },
+  {
+    "id": "studio-muuntamo-oulu",
+    "name": "Studio Muuntamo Oulu",
+    "area": "oulu-keskusta",
+    "address": "Aleksanterinkatu 21, 90100 Oulu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.studiomuuntamo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401399833",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiomuuntamo.fi/",
+      "https://www.studiomuuntamo.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.012489,
+    "lng": 25.46594,
+    "facebook": "https://www.facebook.com/1856045691081419",
+    "embed": false
+  },
+  {
+    "id": "kipulihakset-oy-oulu",
+    "name": "Kipulihakset Oy",
+    "area": "oulu",
+    "address": "Sihtikatu 6, 90520 Oulu",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.kipulihakset.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358440836833",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kipulihakset.fi/",
+      "https://kipulihakset.fi/hinnasto/",
+      "https://kipulihakset.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.042564,
+    "lng": 25.433958,
+    "facebook": "https://www.facebook.com/568271273189351",
+    "embed": false
+  },
+  {
+    "id": "vihrea-huone-oulu",
+    "name": "Vihreä Huone",
+    "area": "oulu-keskusta",
+    "address": "Kirkkokatu 2, 90100 Oulu",
+    "services": [
+      "hieronta",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.vihreahuone.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358451299559",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://vihreahuone.fi/",
+      "https://vihreahuone.fi/yhteystiedot/",
+      "https://vihreahuone.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.014671,
+    "lng": 25.474146,
+    "facebook": "https://www.facebook.com/112143592169782",
+    "embed": false
+  },
+  {
+    "id": "hiusstudio-eleven-oy-oulu",
+    "name": "Hiusstudio Eleven Oy",
+    "area": "oulu-keskusta",
+    "address": "Albertinkatu 11, 90100 Oulu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiusstudioeleven.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+3588372895",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusstudioeleven.fi/",
+      "https://hiusstudioeleven.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.009857,
+    "lng": 25.469374,
+    "facebook": "https://www.facebook.com/530870703660597",
+    "embed": false
+  },
+  {
+    "id": "hius-ja-hyvinvointistudio-salve-oulu",
+    "name": "Hius-ja hyvinvointistudio Salve",
+    "area": "oulu-keskusta",
+    "address": "Sisäänkäynti Saaristonkadun puolelta, Rantakatu 8, 90100 Oulu",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiusstudiosalve.fi/",
+    "bookingUrl": "http://varaa.timma.fi/hiusjahyvinvointistudiosalve",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusstudiosalve.fi/",
+      "https://www.hiusstudiosalve.fi/kampaamopalvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.012466,
+    "lng": 25.46405,
+    "facebook": "https://www.facebook.com/1681101178807680",
+    "embed": true
+  },
+  {
+    "id": "kampaamo-parturi-zeal-oulu",
+    "name": "Kampaamo-Parturi Zeal",
+    "area": "oulu-keskusta",
+    "address": "Asemakatu 4, 90100 Oulu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35883117353",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/330701150371621"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.01358,
+    "lng": 25.475126,
+    "facebook": "https://www.facebook.com/330701150371621",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "unique-kauneus-oulu",
+    "name": "Unique Kauneus",
+    "area": "oulu",
+    "address": "Koskitie 25a, 90500 Oulu",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.uniquekauneus.fi/",
+    "bookingUrl": "https://booksalon.fi/unique-kauneus",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://uniquekauneus.fi/",
+      "https://uniquekauneus.fi/yhteystiedot/",
+      "https://uniquekauneus.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.023689,
+    "lng": 25.471565,
+    "facebook": "https://www.facebook.com/474853262655035",
+    "embed": true
+  },
+  {
+    "id": "hair-design-studio-oulu",
+    "name": "Hair Design Studio",
+    "area": "oulu",
+    "address": "Palosuontie 14 4, 90800 Oulu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hairdesignstudio.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hairdesignstudio",
+    "bookingPlatform": "timma",
+    "phone": "+358405164515",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairdesignstudio.fi/",
+      "https://www.hairdesignstudio.fi/yhteys/",
+      "https://www.hairdesignstudio.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.078873,
+    "lng": 25.416758,
+    "facebook": "https://www.facebook.com/312875892455671",
+    "embed": true
+  },
+  {
+    "id": "persian-barbershop-oulu",
+    "name": "Persian Barbershop Oulu",
+    "area": "oulu-keskusta",
+    "address": "Hallituskatu 23, 90100 Oulu",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.persianbarbershop.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358403609855",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.persianbarbershop.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011993,
+    "lng": 25.477982,
+    "facebook": "https://www.facebook.com/885962748421550",
+    "embed": false
+  },
+  {
+    "id": "citysalonki-oulu",
+    "name": "CitySalonki",
+    "area": "oulu-keskusta",
+    "address": "Uusikatu 8, 90100 Oulu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.citysalonki.com/",
+    "bookingUrl": "https://varaa.timma.fi/citysalonki",
+    "bookingPlatform": "timma",
+    "phone": "+35883121963",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://citysalonki.com/",
+      "https://citysalonki.com/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.014397,
+    "lng": 25.479239,
+    "facebook": "https://www.facebook.com/194632357297187",
+    "embed": true
+  },
+  {
+    "id": "haukipudas-barber-shop-revontie-oulu",
+    "name": "Haukipudas Barber Shop Revontie",
+    "area": "haukipudas",
+    "address": "Revontie 1 E, 90830 Oulu",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401875140",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101832579390162"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.175926,
+    "lng": 25.35129,
+    "facebook": "https://www.facebook.com/101832579390162",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "studio-fee-oulu",
+    "name": "Studio Fée",
+    "area": "oulu",
+    "address": "Viereläntie 1, 90630 Oulu",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "http://www.studiofee.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358451313233",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiofee.fi/",
+      "https://studiofee.fi/yhteystiedot/",
+      "https://studiofee.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.042656,
+    "lng": 25.570784,
+    "facebook": "https://www.facebook.com/279766278841035",
+    "embed": false
+  },
+  {
+    "id": "bazooni-barbershop-oulu",
+    "name": "Bazooni Barbershop",
+    "area": "oulu-keskusta",
+    "address": "Asemakatu 15, 90100 Oulu",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358406152112",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/130438558358934"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.013596,
+    "lng": 25.475981,
+    "facebook": "https://www.facebook.com/130438558358934",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "merikosken-parturi-kampaamo-oulu",
+    "name": "Merikosken Parturi-Kampaamo",
+    "area": "oulu",
+    "address": "Merikoskenkatu 5, 90500 Oulu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.merikoskenparturikampaamo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+3588344380",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://merikoskenparturikampaamo.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.024818,
+    "lng": 25.469063,
+    "facebook": "https://www.facebook.com/180050945380877",
+    "embed": false
+  },
+  {
+    "id": "elite-barbershop-oulu",
+    "name": "Elite Barbershop",
+    "area": "haukipudas",
+    "address": "Keskuskuja 3, 90830 Oulu",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442492772",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/238202239367395"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.177467,
+    "lng": 25.35043,
+    "facebook": "https://www.facebook.com/238202239367395",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hair-fancy-parturi-kampaamo-oulu",
+    "name": "Hair Fancy Parturi-Kampaamo",
+    "area": "oulu",
+    "address": "Luotaintie 7, 90560 Oulu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hairfancy.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hairfancy",
+    "bookingPlatform": "timma",
+    "phone": "+358403531616",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairfancy.fi/",
+      "https://www.hairfancy.fi/yhteys/",
+      "https://www.hairfancy.fi/palvelumme/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.050743,
+    "lng": 25.442003,
+    "facebook": "https://www.facebook.com/442178335910379",
+    "embed": true
+  },
+  {
+    "id": "the-parturi-oulu",
+    "name": "The Parturi",
+    "area": "oulu-keskusta",
+    "address": "Pakkahuoneenkatu 17, 90100 Oulu",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.theparturi.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358407797000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.theparturi.com/",
+      "https://www.theparturi.com/yhteystiedot",
+      "https://www.theparturi.com/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.01136,
+    "lng": 25.476685,
+    "facebook": "https://www.facebook.com/140310086760253",
+    "embed": false
+  },
+  {
+    "id": "hiuscorner-oulu",
+    "name": "Hiuscorner",
+    "area": "oulu",
+    "address": "Siipikuja 8, 90420 Oulu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiuscorner.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400183728",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.hiuscorner.fi"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 64.956985,
+    "lng": 25.528873,
+    "facebook": "https://www.facebook.com/2037522973217534",
+    "embed": false
+  },
+  {
+    "id": "hakamaa-oulu",
+    "name": "Hakamaa",
+    "area": "oulu",
+    "address": "Lyhdekuja 10, 90410 Oulu",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.hakamaa1924.fi/",
+    "bookingUrl": "https://nettivaraus6.ajas.fi/fi/02d2c19744fd?offices=1",
+    "bookingPlatform": "other",
+    "phone": "+358405838794",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hakamaa1924.fi/",
+      "https://hakamaa1924.fi/yhteystiedot/",
+      "https://hakamaa1924.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 64.947258,
+    "lng": 25.514381,
+    "facebook": "https://www.facebook.com/943573622392591",
+    "embed": true
+  },
+  {
+    "id": "hair-by-jatta-oulunsalo-oulu",
+    "name": "Hair by Jatta Oulunsalo",
+    "area": "oulu",
+    "address": "Kauppiaantie 5, 90460 Oulu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://hairbyjatta.com/",
+    "bookingUrl": "https://booksalon.fi/hair-by-jatta",
+    "bookingPlatform": "booksalon",
+    "phone": "+358453541641",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hairbyjatta.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 64.934273,
+    "lng": 25.409206,
+    "facebook": "https://www.facebook.com/315166715313400",
+    "embed": true
+  },
+  {
+    "id": "venice-hairstyling-oulu",
+    "name": "Venice hairstyling",
+    "area": "oulu",
+    "address": "Merikoskenkatu 6, 90500 Oulu",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358402454549",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1683281671927759"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.02478,
+    "lng": 25.470303,
+    "facebook": "https://www.facebook.com/1683281671927759",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "madrid-barbershop-oulunsalo-oulu",
+    "name": "Madrid Barbershop Oulunsalo",
+    "area": "oulu",
+    "address": "Jääsköntie 2, 90460 Oulu",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505122210",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101676247887346"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 64.934746,
+    "lng": 25.41486,
+    "facebook": "https://www.facebook.com/101676247887346",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-hiuksela-oulu",
+    "name": "Parturi Kampaamo Hiuksela",
+    "area": "oulu",
+    "address": "Haipustie 10, 90910 Oulu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400414133",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/362334567568337"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.132683,
+    "lng": 25.702402,
+    "facebook": "https://www.facebook.com/362334567568337",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "lucky-barbershop-kaakkuri-oulu",
+    "name": "Lucky Barbershop Kaakkuri",
+    "area": "oulu",
+    "address": "Metsokankaantie 5, 90420 Oulu",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.luckybarbershop.fi/",
+    "bookingUrl": "https://varaa.timma.fi/luckygroupoy",
+    "bookingPlatform": "timma",
+    "phone": "+358449841782",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://luckybarbershop.fi/",
+      "https://luckybarbershop.fi/yhteystiedot/",
+      "https://luckybarbershop.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 64.956718,
+    "lng": 25.527525,
+    "facebook": "https://www.facebook.com/1876596209060131",
+    "embed": true
+  },
+  {
+    "id": "ls-style-oulu",
+    "name": "LS-Style",
+    "area": "oulu-keskusta",
+    "address": "Hallituskatu 30a, 90100 Oulu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.ls-style.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35883113662",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ls-style.fi/",
+      "http://ls-style.fi/yhteystiedot/",
+      "http://ls-style.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011276,
+    "lng": 25.479525,
+    "facebook": "https://www.facebook.com/308327537770",
+    "embed": false
+  },
+  {
+    "id": "kauneus-ja-hyvinvointipalvelut-vanilliini-oulu",
+    "name": "Kauneus- Ja Hyvinvointipalvelut Vanilliini",
+    "area": "oulu",
+    "address": "Terveystie 6, 90900 Oulu",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "http://www.vanilliini.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vanilliini.fi/",
+      "https://www.vanilliini.fi/fi/Yhteystiedot/Yhteystiedot.html",
+      "https://www.vanilliini.fi/fi/Palvelut/Kasvohoidot.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.129578,
+    "lng": 25.778261,
+    "facebook": "https://www.facebook.com/236303876448829",
+    "embed": false
+  },
+  {
+    "id": "next-barbershop-oulu",
+    "name": "Next Barbershop",
+    "area": "oulu-keskusta",
+    "address": "Hallituskatu 33, 90100 Oulu",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442408543",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103411004970714"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.01149,
+    "lng": 25.481359,
+    "facebook": "https://www.facebook.com/103411004970714",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kauneudella-oulu",
+    "name": "Kauneudella",
+    "area": "oulu",
+    "address": "Palosuontie 14, 90800 Oulu",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.kauneudella.fi/",
+    "bookingUrl": "https://timma.fi/hoitolakauneudella",
+    "bookingPlatform": "timma",
+    "phone": "+358447003250",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kauneudella.fi/",
+      "https://kauneudella.fi/yhteystiedot/",
+      "https://kauneudella.fi/kasvohoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.078873,
+    "lng": 25.41678,
+    "facebook": "https://www.facebook.com/314056775393190",
+    "embed": true
+  },
+  {
+    "id": "fix-you-oulu",
+    "name": "Fix You",
+    "area": "oulu",
+    "address": "Uusikatu 76b, 90120 Oulu",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.fixyou.fi/",
+    "bookingUrl": "https://varaa.timma.fi/samiisojamsafixyoufi",
+    "bookingPlatform": "timma",
+    "phone": "+358449911843",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fixyou.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.005867,
+    "lng": 25.46604,
+    "facebook": "https://www.facebook.com/1834343086831498",
+    "embed": true
+  },
+  {
+    "id": "hierontahuone-oulu",
+    "name": "Hierontahuone Oulu",
+    "area": "oulu",
+    "address": "Kasarmintie 13, 90130 Oulu",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://hierontahuoneoulu.fi/",
+    "bookingUrl": "https://Vello.fi/hierontahuoneoulu",
+    "bookingPlatform": "other",
+    "phone": "+358408209691",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hierontahuoneoulu.fi/",
+      "https://hierontahuoneoulu.fi/yhteystiedot",
+      "https://hierontahuoneoulu.fi/hinnat"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.020836,
+    "lng": 25.484426,
+    "facebook": "https://www.facebook.com/706327382753949",
+    "embed": true
+  },
+  {
+    "id": "hyvinvointipalvelu-pihlajankukka-oulu",
+    "name": "Hyvinvointipalvelu Pihlajankukka",
+    "area": "oulu-keskusta",
+    "address": "Kauppurienkatu 23, 90100 Oulu",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hoitolapihlajankukka.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358445760257",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hoitolapihlajankukka.fi/",
+      "https://www.hoitolapihlajankukka.fi/hieronta-akupunktio-vartalohoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.010498,
+    "lng": 25.475092,
+    "facebook": "https://www.facebook.com/257770318210147",
+    "embed": false
+  },
+  {
+    "id": "hierontapalvelut-kirkas-oulu",
+    "name": "Hierontapalvelut Kirkas",
+    "area": "oulu-keskusta",
+    "address": "Linnankatu 18, 90100 Oulu",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hierontapalvelutkirkasplus.com/",
+    "bookingUrl": "https://booksalon.fi/hierontapalvelut-kirkas",
+    "bookingPlatform": "booksalon",
+    "phone": "+358503530714",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hierontapalvelutkirkasplus.com/",
+      "https://www.hierontapalvelutkirkasplus.com/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.013641,
+    "lng": 25.48065,
+    "facebook": "https://www.facebook.com/100593735334314",
+    "embed": true
+  },
+  {
+    "id": "ilolla-kauneus-ja-hyvinvointi-oulu",
+    "name": "Ilolla Kauneus ja Hyvinvointi",
+    "area": "oulu-keskusta",
+    "address": "Pakkahuoneenkatu 24, 90100 Oulu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://Ilolla.fi/",
+    "bookingUrl": "https://varaa.timma.fi/ilolla",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ilolla.fi/",
+      "https://www.ilolla.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011063,
+    "lng": 25.476746,
+    "facebook": "https://www.facebook.com/272899932569978",
+    "embed": true
+  },
+  {
+    "id": "sun-sen-hyvinvointipalvelut-oulu",
+    "name": "Sun&Sen hyvinvointipalvelut",
+    "area": "oulu",
+    "address": "Haapapiha 12, 90830 Oulu",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.sunjasen.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505359886",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sunjasen.com/",
+      "https://sunjasen.com/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.165154,
+    "lng": 25.365709,
+    "facebook": "https://www.facebook.com/2502537436427212",
+    "embed": false
+  },
+  {
+    "id": "parturi-torni-parturi-oulu",
+    "name": "Parturi Torni-Parturi",
+    "area": "oulu-keskusta",
+    "address": "Hallituskatu 9, 90100 Oulu",
+    "services": [
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.torniparturi.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ouluntorni.fi/",
+      "https://ouluntorni.fi/yhteystiedot/",
+      "https://ouluntorni.fi/hydrafacial-kasvohoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.013527,
+    "lng": 25.473837,
+    "facebook": "https://www.facebook.com/612243515925453",
+    "embed": false
+  },
+  {
+    "id": "hair-by-minako-oulu",
+    "name": "Hair By Minako",
+    "area": "oulu-keskusta",
+    "address": "Pakkahuoneenkatu 32, 90100 Oulu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://minako.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503822004",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://minako.fi/",
+      "https://minako.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.010307,
+    "lng": 25.479549,
+    "facebook": "https://www.facebook.com/107024710789577",
+    "embed": false
+  },
+  {
+    "id": "kauneus-ja-hyvinvointipalvelut-stylemaker-oulu",
+    "name": "Kauneus- ja Hyvinvointipalvelut StyleMaker",
+    "area": "oulu",
+    "address": "Latvustie 15, 90650 Oulu",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.stylemaker.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.stylemaker.fi/",
+      "https://www.stylemaker.fi/palvelut-ja-hinnat/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.009735,
+    "lng": 25.568604,
+    "facebook": "https://www.facebook.com/101271582517912",
+    "embed": false
+  },
+  {
+    "id": "house-of-nails-oulu",
+    "name": "House of Nails",
+    "area": "oulu",
+    "address": "Turvakonkuja 5, 90830 Oulu",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "http://www.houseofnails.fi/",
+    "bookingUrl": "https://booksalon.fi/house-of-nails",
+    "bookingPlatform": "booksalon",
+    "phone": "+358442699830",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.houseofnails.fi/",
+      "https://www.houseofnails.fi/yhteystiedot/",
+      "https://www.houseofnails.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.187645,
+    "lng": 25.314657,
+    "facebook": "https://www.facebook.com/110174192184812",
+    "embed": true
+  },
+  {
+    "id": "ammattihieroja-lantto-oulu",
+    "name": "Ammattihieroja Lantto",
+    "area": "oulu",
+    "address": "Kumpulantie 1, 90230 Oulu",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.ammattihierojalantto.fi/etusivu",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400693536",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ammattihierojalantto.fi/etusivu",
+      "https://www.ammattihierojalantto.fi/yhteystiedot-ja-ajanvaraus",
+      "https://www.ammattihierojalantto.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.010696,
+    "lng": 25.522749,
+    "facebook": "https://www.facebook.com/270279231484422",
+    "embed": false
   }
 ]

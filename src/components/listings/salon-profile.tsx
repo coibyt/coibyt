@@ -92,6 +92,12 @@ const FACEBOOK_ONLY = {
   fi: "Salongilla ei ole verkkovarausta. Lähetä salongille viesti Facebookissa.",
 } as const;
 
+const SEE_WEBSITE = {
+  vi: "Xem cách đặt lịch trên website của tiệm, hoặc liên hệ trực tiếp với tiệm.",
+  en: "See how to book on the salon's website, or contact the salon directly.",
+  fi: "Katso varausohjeet salongin verkkosivuilta tai ota yhteyttä suoraan salonkiin.",
+} as const;
+
 export async function SalonProfile({ marketId, params }: { marketId: MarketId; params: ProfileParams }) {
   const p = await params;
   const d = load(marketId, p);
@@ -196,7 +202,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
               </TrackLink>
             </>
           ) : (
-            <p className="mt-2 text-sm text-ink-600">{l.facebook && !ownWebsite(l) ? (l.phone ? PHONE_OR_FACEBOOK : FACEBOOK_ONLY)[lang] : t.noOnline}</p>
+            <p className="mt-2 text-sm text-ink-600">{l.facebook && !ownWebsite(l) ? (l.phone ? PHONE_OR_FACEBOOK : FACEBOOK_ONLY)[lang] : ownWebsite(l) ? SEE_WEBSITE[lang] : t.noOnline}</p>
           )}
           <div className="mt-3 flex flex-wrap gap-3 text-sm">
             {ownWebsite(l) && l.website !== l.bookingUrl && (

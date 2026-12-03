@@ -521,7 +521,8 @@
     "checkedAt": "2026-12-03",
     "lat": 62.605071,
     "lng": 29.758372,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/322296851206044"
   },
   {
     "id": "style-heaven-joensuu",
@@ -724,7 +725,8 @@
     "checkedAt": "2026-12-03",
     "lat": 62.603179,
     "lng": 29.762168,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/112471874002835"
   },
   {
     "id": "ykkospaikka-joensuu",
@@ -1032,7 +1034,8 @@
     "checkedAt": "2026-12-03",
     "lat": 62.600642,
     "lng": 29.759885,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/817192978302625"
   },
   {
     "id": "hairlekiini-iso-myy-joensuu",
@@ -1057,5 +1060,489 @@
     "lng": 29.763287,
     "embed": true,
     "facebook": "https://www.facebook.com/Hairlekiini"
+  },
+  {
+    "id": "mroom-finland-joensuu",
+    "name": "MRoom Finland",
+    "area": "joensuu",
+    "address": "Torikatu 21, 80100 Joensuu",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://mroom.com/fi/parturit/joensuu-torikatu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401959947",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mroom.com/fi/parturit/joensuu/torikatu/",
+      "https://mroom.com/brand/fi/yhteystiedot/",
+      "https://mroom.com/fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.599514,
+    "lng": 29.761919,
+    "facebook": "https://www.facebook.com/114663202029692",
+    "embed": false
+  },
+  {
+    "id": "kampaamo-nuka-joensuu",
+    "name": "Kampaamo NUKA",
+    "area": "joensuu",
+    "address": "Torikatu 30, 80100 Joensuu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.kampaamonuka.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505663523",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kampaamonuka.fi/",
+      "https://www.kampaamonuka.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.60318,
+    "lng": 29.765568,
+    "facebook": "https://www.facebook.com/108197830955368",
+    "embed": false
+  },
+  {
+    "id": "utran-kutrit-joensuu",
+    "name": "Utran Kutrit",
+    "area": "joensuu",
+    "address": "Latolankatu 17, 80160 Joensuu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.utrankutrit.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35813896669",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.utrankutrit.fi/",
+      "https://www.utrankutrit.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.617374,
+    "lng": 29.828274,
+    "facebook": "https://www.facebook.com/177302308948339",
+    "embed": false
+  },
+  {
+    "id": "luonnon-lumossa-joensuu",
+    "name": "Luonnon Lumossa",
+    "area": "joensuu",
+    "address": "Kauppakatu 44 Huone 3, 80100 Joensuu",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "http://www.kauneushoitolaluonnonlumossa.fi/",
+    "bookingUrl": "https://booksalon.fi/luonnonlumossa",
+    "bookingPlatform": "booksalon",
+    "phone": "+358451607989",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneushoitolaluonnonlumossa.fi/",
+      "https://www.kauneushoitolaluonnonlumossa.fi/yhteystiedot/",
+      "https://www.kauneushoitolaluonnonlumossa.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.606819,
+    "lng": 29.766733,
+    "facebook": "https://www.facebook.com/101536795823490",
+    "embed": true
+  },
+  {
+    "id": "niinivaaran-salonki-joensuu",
+    "name": "Niinivaaran Salonki",
+    "area": "joensuu",
+    "address": "Niinivaarantie 52 Ostoskeskus, 80200 Joensuu",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/118541674965333"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.589069,
+    "lng": 29.790659,
+    "facebook": "https://www.facebook.com/118541674965333",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hius-ja-meikkistudio-glamour-room-joensuu",
+    "name": "Hius- ja meikkistudio Glamour Room",
+    "area": "joensuu",
+    "address": "Kirkkokatu 32, 80100 Joensuu",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.glamourroom.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.glamourroom.fi/",
+      "http://www.glamourroom.fi/hinnasto/",
+      "http://www.glamourroom.fi/parturi-ja-kampaamopalvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.605274,
+    "lng": 29.762917,
+    "facebook": "https://www.facebook.com/1876031342613168",
+    "embed": false
+  },
+  {
+    "id": "kampakammari-parturi-kampaamo-joensuu",
+    "name": "Kampakammari Parturi-Kampaamo",
+    "area": "joensuu",
+    "address": "Lastaustie 1, 82200 Joensuu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35813741057",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/338148699705586"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.432613,
+    "lng": 29.969995,
+    "facebook": "https://www.facebook.com/338148699705586",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kauneuspiste-tiina-joensuu",
+    "name": "Kauneuspiste Tiina",
+    "area": "joensuu",
+    "address": "Kirkkokatu 15, 80100 Joensuu",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.kauneuspistetiina.fi/",
+    "bookingUrl": "https://varaa.timma.fi/kauneuspistetiina",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneuspistetiina.fi/",
+      "https://www.kauneuspistetiina.fi/yhteystiedot.html",
+      "https://www.kauneuspistetiina.fi/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.599213,
+    "lng": 29.756809,
+    "facebook": "https://www.facebook.com/434418269951321",
+    "embed": true
+  },
+  {
+    "id": "p-m-parturi-kampaamo-joensuu",
+    "name": "P&M Parturi-kampaamo",
+    "area": "joensuu",
+    "address": "Kuurnankatu 7, 80100 Joensuu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358458079663",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106485945209472"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.618126,
+    "lng": 29.763891,
+    "facebook": "https://www.facebook.com/106485945209472",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-hiustiimi-joensuu",
+    "name": "Parturi-Kampaamo Hiustiimi",
+    "area": "joensuu",
+    "address": "Raatekankaantie 4, 80100 Joensuu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35813127557",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/128905990517890"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.629345,
+    "lng": 29.773781,
+    "facebook": "https://www.facebook.com/128905990517890",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hiuspiste-marie-joensuu",
+    "name": "Hiuspiste Marie",
+    "area": "joensuu",
+    "address": "Niskakatu 30, 80100 Joensuu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.parturikampaamomarie.net",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358504203053",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://parturikampaamomarie.net/",
+      "http://parturikampaamomarie.net/yhteystiedotcontact/",
+      "http://parturikampaamomarie.net/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.604897,
+    "lng": 29.752745,
+    "facebook": "https://www.facebook.com/825985497753477",
+    "embed": false
+  },
+  {
+    "id": "hoitopiste-helmi-joensuu",
+    "name": "Hoitopiste Helmi",
+    "area": "joensuu",
+    "address": "Teollisuuskatu 15, 80100 Joensuu",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "http://www.hoitopistehelmi.fi/",
+    "bookingUrl": "http://varaaheti.fi/hoitopistehelmi",
+    "bookingPlatform": "varaaheti",
+    "phone": "+358500933386",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hoitopistehelmi.fi/",
+      "https://www.hoitopistehelmi.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.612411,
+    "lng": 29.771921,
+    "facebook": "https://www.facebook.com/101086959438981",
+    "embed": true
+  },
+  {
+    "id": "eneriitta-joensuu",
+    "name": "EneRiitta",
+    "area": "joensuu",
+    "address": "Suvantokatu 1, 80100 Joensuu",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://eneriitta.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503058115",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://eneriitta.fi/",
+      "https://eneriitta.fi/index.php/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.598091,
+    "lng": 29.762646,
+    "facebook": "https://www.facebook.com/921314264581508",
+    "embed": false
+  },
+  {
+    "id": "fianna-joensuu",
+    "name": "Fianna",
+    "area": "joensuu",
+    "address": "Yrittäjäntie 15, 80230 Joensuu",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.fianna.fi/",
+    "bookingUrl": "https://booksalon.fi/beauty-studio-boho",
+    "bookingPlatform": "booksalon",
+    "phone": "+358449706972",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fianna.fi/",
+      "https://www.fianna.fi/yhteystiedot/",
+      "https://www.fianna.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.58147,
+    "lng": 29.803738,
+    "facebook": "https://www.facebook.com/227251994453192",
+    "embed": true
+  },
+  {
+    "id": "hiusstudio-safiiri-joensuu",
+    "name": "HiusStudio Safiiri",
+    "area": "joensuu",
+    "address": "Patapuronkatu 13, 80160 Joensuu",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358453276889",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111189398907924"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.616535,
+    "lng": 29.823669,
+    "facebook": "https://www.facebook.com/111189398907924",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "block-salon-joensuu",
+    "name": "Block Salon",
+    "area": "joensuu",
+    "address": "Puronsuunkatu 1, 80160 Joensuu",
+    "services": [
+      "geelikynnet",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.blocksalon.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://blocksalon.fi/",
+      "https://blocksalon.fi/yhteystiedot/",
+      "https://blocksalon.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.614834,
+    "lng": 29.813992,
+    "facebook": "https://www.facebook.com/108283514046324",
+    "embed": false
+  },
+  {
+    "id": "ts-estetics-joensuu",
+    "name": "TS Estetics",
+    "area": "joensuu",
+    "address": "Yrittäjäntie 15, 80230 Joensuu",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://tsestetics.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503120129",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tsestetics.fi/",
+      "https://tsestetics.fi/palvelut-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.581364,
+    "lng": 29.803801,
+    "facebook": "https://www.facebook.com/229858330199675",
+    "embed": false
+  },
+  {
+    "id": "kampaamo-iloa-joensuu",
+    "name": "Kampaamo iloa",
+    "area": "joensuu",
+    "address": "Kauppakatu 35, 80100 Joensuu",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.kampaamoiloa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503341778",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kampaamoiloa.fi/",
+      "https://www.kampaamoiloa.fi/yhteystiedot",
+      "https://www.kampaamoiloa.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.604057,
+    "lng": 29.763451,
+    "facebook": "https://www.facebook.com/1012438118612097",
+    "embed": false
+  },
+  {
+    "id": "renelle-joensuu",
+    "name": "Renelle",
+    "area": "joensuu",
+    "address": "Niskakatu 24, 80100 Joensuu",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://renelle.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://renelle.fi/",
+      "https://renelle.fi/hinnasto/",
+      "https://renelle.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.604683,
+    "lng": 29.755577,
+    "facebook": "https://www.facebook.com/107712941929284",
+    "embed": false
   }
 ]

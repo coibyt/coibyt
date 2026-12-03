@@ -126,7 +126,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.393738,
     "lng": 25.662431,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/519295694938573"
   },
   {
     "id": "trend-studio-porvoo",
@@ -314,7 +315,8 @@
     "lat": 60.389076,
     "lng": 25.6514,
     "approx": true,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/1147875125278543"
   },
   {
     "id": "ihana-beauty-studio-porvoo",
@@ -625,7 +627,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.393428,
     "lng": 25.659091,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/174233299720873"
   },
   {
     "id": "hoitohuone-bellis-porvoo",
@@ -712,5 +715,587 @@
     "lat": 60.395949,
     "lng": 25.665716,
     "embed": true
+  },
+  {
+    "id": "hiusstudio-jazz-up-porvoo",
+    "name": "Hiusstudio Jazz Up",
+    "area": "porvoo",
+    "address": "Kaivokatu 29, 06100 Porvoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.jazzup.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35819610229",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jazzup.fi/",
+      "https://www.jazzup.fi/yhteystiedot/",
+      "https://www.jazzup.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.394657,
+    "lng": 25.666147,
+    "facebook": "https://www.facebook.com/104520589704209",
+    "embed": false
+  },
+  {
+    "id": "hiusstudio-piste-porvoo",
+    "name": "Hiusstudio PISTE",
+    "area": "porvoo",
+    "address": "Taidetehtaankatu 4, 06100 Porvoo",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://hiusstudiopiste.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405227522",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hiusstudiopiste.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.38773,
+    "lng": 25.656546,
+    "facebook": "https://www.facebook.com/1162272103877151",
+    "embed": false
+  },
+  {
+    "id": "ekofia-porvoo",
+    "name": "Ekofia",
+    "area": "porvoo",
+    "address": "Kesätuulentie 8, 06100 Porvoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.ekofia.fi/",
+    "bookingUrl": "https://www.timma.fi/ekofia",
+    "bookingPlatform": "timma",
+    "phone": "+358407189428",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ekofia.fi/",
+      "https://www.ekofia.fi/yhteystiedot/",
+      "https://www.ekofia.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.408577,
+    "lng": 25.667103,
+    "facebook": "https://www.facebook.com/111274660676107",
+    "embed": true
+  },
+  {
+    "id": "porvoon-soma-porvoo",
+    "name": "Porvoon Soma",
+    "area": "porvoo",
+    "address": "Jokikatu 37, 06100 Porvoo",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.porvoonsoma.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449841817",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://porvoonsoma.fi/",
+      "https://porvoonsoma.fi/yhteystiedot-2/",
+      "https://porvoonsoma.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.393967,
+    "lng": 25.658998,
+    "facebook": "https://www.facebook.com/366064843940221",
+    "embed": false
+  },
+  {
+    "id": "pham-kynsistudio-porvoo",
+    "name": "Pham Kynsistudio",
+    "area": "porvoo",
+    "address": "Mannerheiminkatu 9-11, 06100 Porvoo",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358443598878",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1239504446090084"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.394543,
+    "lng": 25.663767,
+    "facebook": "https://www.facebook.com/1239504446090084",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hiusboutique-porvoo",
+    "name": "HiusBoutique",
+    "area": "porvoo",
+    "address": "Papinkatu 6, 06100 Porvoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405754083",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/381019588757183"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.395752,
+    "lng": 25.661251,
+    "facebook": "https://www.facebook.com/381019588757183",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "olo-porvoo",
+    "name": "Olo",
+    "area": "porvoo",
+    "address": "Laamanninpolku 8, 06100 Porvoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.ateljeolo.fi/",
+    "bookingUrl": "https://booksalon.fi/atelje-olo",
+    "bookingPlatform": "booksalon",
+    "phone": "+358400575454",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ateljeolo.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.390579,
+    "lng": 25.653227,
+    "facebook": "https://www.facebook.com/297682503684086",
+    "embed": true
+  },
+  {
+    "id": "hiusbulevardi-porvoo",
+    "name": "Hiusbulevardi",
+    "area": "porvoo",
+    "address": "Sibeliuksenbulevardi 8, 06100 Porvoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505765745",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/522630494432134"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.392921,
+    "lng": 25.678488,
+    "facebook": "https://www.facebook.com/522630494432134",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hiusstudio-hetki-porvoo",
+    "name": "Hiusstudio Hetki",
+    "area": "porvoo",
+    "address": "Lundinkatu 12, 06100 Porvoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358408267145",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/673641732689681"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.39365,
+    "lng": 25.664261,
+    "facebook": "https://www.facebook.com/673641732689681",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "concept-barbershop-porvoo",
+    "name": "Concept Barbershop",
+    "area": "porvoo",
+    "address": "Pormestarinkatu 14, 06100 Porvoo",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449841051",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/953305078395064"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.388229,
+    "lng": 25.649321,
+    "facebook": "https://www.facebook.com/953305078395064",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "parturi-yes-sir-porvoo",
+    "name": "Parturi Yes Sir",
+    "area": "porvoo",
+    "address": "Lundinkatu 7, 06100 Porvoo",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358456427276",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112722666938831"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.39307,
+    "lng": 25.662399,
+    "facebook": "https://www.facebook.com/112722666938831",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "cindy-s-nail-salon-porvoo",
+    "name": "Cindy's Nail Salon",
+    "area": "porvoo",
+    "address": "Runeberginkatu 36, 06100 Porvoo",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1054362267947016"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.393795,
+    "lng": 25.660397,
+    "facebook": "https://www.facebook.com/1054362267947016",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "parturi-paapaiva-porvoo",
+    "name": "Parturi Pääpäivä",
+    "area": "porvoo",
+    "address": "Lundinkatu 7, 06100 Porvoo",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503012786",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104935665361689"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.393078,
+    "lng": 25.6626,
+    "facebook": "https://www.facebook.com/104935665361689",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "ecoele-porvoo",
+    "name": "Ecoele",
+    "area": "porvoo",
+    "address": "Piispankatu 34, 06100 Porvoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.ecoele.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442369125",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ecoele.fi/",
+      "https://www.ecoele.fi/yhteystiedot/",
+      "https://www.ecoele.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.394005,
+    "lng": 25.662344,
+    "facebook": "https://www.facebook.com/814487772038901",
+    "embed": false
+  },
+  {
+    "id": "parturiliike-lilly-karlsson-porvoo",
+    "name": "Parturiliike Lilly Karlsson",
+    "area": "porvoo",
+    "address": "Mannerheiminkatu 10, 06100 Porvoo",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35819580306",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/555860584608393"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.39447,
+    "lng": 25.661562,
+    "facebook": "https://www.facebook.com/555860584608393",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hieroja-ausra-tuomala-porvoo",
+    "name": "Hieroja Ausra Tuomala",
+    "area": "porvoo",
+    "address": "Lundinkatu 16, 06100 Porvoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.ausratuomala.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405692966",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ausratuomala.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.394043,
+    "lng": 25.666197,
+    "facebook": "https://www.facebook.com/2190134227888686",
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-hiuskaari-porvoo",
+    "name": "Parturi-Kampaamo Hiuskaari",
+    "area": "porvoo",
+    "address": "Laamanninpolku 8, 06100 Porvoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35819580230",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/586540321358717"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.390549,
+    "lng": 25.652998,
+    "facebook": "https://www.facebook.com/586540321358717",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "mirecomodo-ihonhoitosalonki-porvoo",
+    "name": "Mirecomodo Ihonhoitosalonki",
+    "area": "porvoo",
+    "address": "Puusepänkaarre 3, 06150 Porvoo",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://mirecomodo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358440551205",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mirecomodo.fi/",
+      "https://mirecomodo.fi/yhteystiedot/",
+      "https://mirecomodo.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.408875,
+    "lng": 25.692127,
+    "facebook": "https://www.facebook.com/515840585232909",
+    "embed": false
+  },
+  {
+    "id": "oma-aika-porvoo",
+    "name": "OMA AIKA",
+    "area": "porvoo",
+    "address": "Kirkkokatu 4, 06100 Porvoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.omaaika.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400570404",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.omaaika.fi/",
+      "https://www.omaaika.fi/hemmotteluhoidot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.395123,
+    "lng": 25.6607,
+    "facebook": "https://www.facebook.com/111106857198305",
+    "embed": false
+  },
+  {
+    "id": "hyvahiuspaiva-porvoo",
+    "name": "HyväHiuspäivä",
+    "area": "porvoo",
+    "address": "Mannerheiminkatu 10, 06100 Porvoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://hyvahiuspaiva.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405575450",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hyvahiuspaiva.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.394535,
+    "lng": 25.66151,
+    "facebook": "https://www.facebook.com/967449163114839",
+    "embed": false
+  },
+  {
+    "id": "artestetica-porvoo",
+    "name": "Artestetica",
+    "area": "porvoo",
+    "address": "Kurjentie 1, 06100 Porvoo",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://artestetica.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449900309",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.artestetica.fi/",
+      "https://www.artestetica.fi/kasvohoidot-ja-puhdistukset2/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.406784,
+    "lng": 25.675966,
+    "facebook": "https://www.facebook.com/415478091857184",
+    "embed": false
+  },
+  {
+    "id": "kehonhuolto-fix-u-porvoo",
+    "name": "Kehonhuolto Fix-U",
+    "area": "porvoo",
+    "address": "Linnankoskenkatu 61, 06100 Porvoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.fix-u.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405008822",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fix-u.fi/",
+      "https://www.fix-u.fi/yhteystiedot",
+      "https://www.fix-u.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.397568,
+    "lng": 25.665628,
+    "facebook": "https://www.facebook.com/1121005007912054",
+    "embed": false
+  },
+  {
+    "id": "beauty-by-viktoria-porvoo",
+    "name": "Beauty by Viktoria",
+    "area": "porvoo",
+    "address": "Lohentie 13, 06150 Porvoo",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.bbemotions.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bbemotions.fi/",
+      "https://www.bbemotions.fi/yhteystiedot/",
+      "https://www.bbemotions.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.38522,
+    "lng": 25.702091,
+    "facebook": "https://www.facebook.com/1677023479231035",
+    "embed": false
+  },
+  {
+    "id": "aisti-ja-taito-porvoo",
+    "name": "aisti ja taito",
+    "area": "porvoo",
+    "address": "Aleksinpolku 1a, 06100 Porvoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.aistijataito.fi/ajanvaraus",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358445655654",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aistijataito.fi/ajanvaraus",
+      "https://www.aistijataito.fi/yhteystiedot",
+      "https://www.aistijataito.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.389309,
+    "lng": 25.656784,
+    "facebook": "https://www.facebook.com/751736884700124",
+    "embed": false
   }
 ]

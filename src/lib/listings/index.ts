@@ -743,7 +743,8 @@ export function kindOf(m: Market, s: string): ServiceSlug {
   return m.services[s];
 }
 export function areasOf(m: Market, place: string): string[] {
-  return place === m.city && m.areas.length > 0 ? m.areas : [place];
+  // A city page also has the salons outside the named areas (their area is the city itself).
+  return place === m.city ? [...m.areas, m.city] : [place];
 }
 export function listingsFor(m: Market, service: string, place: string) {
   const areas = areasOf(m, place);

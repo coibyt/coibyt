@@ -687,7 +687,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.056291,
     "lng": 28.187493,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/107037984190595"
   },
   {
     "id": "hiusmaa-lappeenranta",
@@ -710,7 +711,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.059192,
     "lng": 28.191431,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/1453501368265576"
   },
   {
     "id": "paaasia-mylly-lappeenranta",
@@ -850,6 +852,336 @@
     "checkedAt": "2026-12-03",
     "lat": 61.056816,
     "lng": 28.192082,
+    "embed": true,
+    "facebook": "https://www.facebook.com/585768791550844"
+  },
+  {
+    "id": "hiusm-lappeenranta",
+    "name": "HiusM",
+    "area": "lappeenranta",
+    "address": "Kauppakatu 58-60 Liiketila 4, 53100 Lappeenranta",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiusm.fi/",
+    "bookingUrl": "https://timma.fi/dataprotection/parturikampaamomarittatiimo",
+    "bookingPlatform": "timma",
+    "phone": "+358451070207",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusm.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.053192,
+    "lng": 28.192005,
+    "facebook": "https://www.facebook.com/666296360083776",
+    "embed": false
+  },
+  {
+    "id": "joviel-lappeenranta",
+    "name": "JoViEl",
+    "area": "lappeenranta",
+    "address": "Kymenraitti 5, 53100 Lappeenranta",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.joviel.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358456141234",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.joviel.fi/",
+      "https://www.joviel.fi/yhteystiedot/",
+      "https://www.joviel.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.055637,
+    "lng": 28.193213,
+    "facebook": "https://www.facebook.com/821352214618056",
+    "embed": false
+  },
+  {
+    "id": "kampaamo-parturi-net-lappeenranta",
+    "name": "Kampaamo parturi Net",
+    "area": "lappeenranta",
+    "address": "Villimiehenkatu 10, 53100 Lappeenranta",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400409554",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/433230683492141"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.057934,
+    "lng": 28.195244,
+    "facebook": "https://www.facebook.com/433230683492141",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hiusmuotoilu-lxry-lappeenranta",
+    "name": "Hiusmuotoilu LXRY",
+    "area": "lappeenranta",
+    "address": "Valtakatu 23, 53100 Lappeenranta",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.lxry.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442525525",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.lxry.net/",
+      "http://www.lxry.net/kampaamo_hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.057579,
+    "lng": 28.180729,
+    "facebook": "https://www.facebook.com/181129185232597",
+    "embed": false
+  },
+  {
+    "id": "studio-aito-lappeenranta",
+    "name": "Studio Aito",
+    "area": "lappeenranta",
+    "address": "Koulukatu 19, 53100 Lappeenranta",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.studioaito.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401242241",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studioaito.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.059399,
+    "lng": 28.188671,
+    "facebook": "https://www.facebook.com/112480954575869",
+    "embed": false
+  },
+  {
+    "id": "kampaamo-katin-hiushuone-lappeenranta",
+    "name": "Kampaamo Katin hiushuone",
+    "area": "lappeenranta",
+    "address": "Oksasenkatu 1, 53100 Lappeenranta",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.katinhiushuone.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.katinhiushuone.fi/",
+      "https://www.katinhiushuone.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.056931,
+    "lng": 28.186636,
+    "facebook": "https://www.facebook.com/253201853230933",
+    "embed": false
+  },
+  {
+    "id": "osteopatiaklinikka-kasvu-lappeenranta",
+    "name": "Osteopatiaklinikka Kasvu",
+    "area": "lappeenranta",
+    "address": "Ainonkatu 7, 53100 Lappeenranta",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://osteopatiaklinikkakasvu.fi/",
+    "bookingUrl": "https://varaa.timma.fi/osteopatiaklinikkakasvu",
+    "bookingPlatform": "timma",
+    "phone": "+358449671400",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.osteopatiaklinikkakasvu.fi/",
+      "https://www.osteopatiaklinikkakasvu.fi/hinnat/",
+      "https://www.osteopatiaklinikkakasvu.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.06068,
+    "lng": 28.186718,
+    "facebook": "https://www.facebook.com/113551600185849",
     "embed": true
+  },
+  {
+    "id": "illusia-lappeenranta",
+    "name": "Illusia",
+    "area": "lappeenranta",
+    "address": "Brahenkatu 4, 53100 Lappeenranta",
+    "services": [
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneushoitolaillusia.fi/",
+    "bookingUrl": "https://shop.phorest.com/businesses/cwTj1YmZ91Xw1ghbJgxk8w/branches/luPHFBKDVOTsObxDfRBa7A/products",
+    "bookingPlatform": "other",
+    "phone": "+358447628668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kauneushoitolaillusia.fi/",
+      "https://kauneushoitolaillusia.fi/yhteystiedot/",
+      "https://kauneushoitolaillusia.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.056736,
+    "lng": 28.191898,
+    "facebook": "https://www.facebook.com/347231355393924",
+    "embed": false
+  },
+  {
+    "id": "beauty-center-lappeenranta",
+    "name": "Beauty Center",
+    "area": "lappeenranta",
+    "address": "Valtakatu 33, 53100 Lappeenranta",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.beautycenterlappeenranta.com/",
+    "bookingUrl": "https://slotti.fi/booking/bc-kauneusoy/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautycenterlappeenranta.com/",
+      "https://www.beautycenterlappeenranta.com/yhteystiedot/",
+      "https://www.beautycenterlappeenranta.com/palvelut-ja-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.058216,
+    "lng": 28.185856,
+    "facebook": "https://www.facebook.com/220855241346853",
+    "embed": true
+  },
+  {
+    "id": "parturi-al-yassir-ky-lappeenranta",
+    "name": "Parturi Al-Yassir -Ky",
+    "area": "lappeenranta",
+    "address": "Kauppakatu 41, 53100 Lappeenranta",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358465462447",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2263766186987501"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.057358,
+    "lng": 28.18664,
+    "facebook": "https://www.facebook.com/2263766186987501",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "jade-beauty-lappeenranta",
+    "name": "Jade Beauty",
+    "area": "lappeenranta",
+    "address": "Lavolankatu 10, 53600 Lappeenranta",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "http://www.jadebeauty.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.jadebeauty.fi/",
+      "http://www.jadebeauty.fi/hinnasto/",
+      "http://www.jadebeauty.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.048431,
+    "lng": 28.175343,
+    "facebook": "https://www.facebook.com/110071782393554",
+    "embed": false
+  },
+  {
+    "id": "albina-nails-lappeenranta",
+    "name": "Albina Nails",
+    "area": "lappeenranta",
+    "address": "Valtakatu 49, 53100 Lappeenranta",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358445207904",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1402965999975710"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.059307,
+    "lng": 28.194212,
+    "facebook": "https://www.facebook.com/1402965999975710",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "villen-hierontapalvelut-lappeenranta",
+    "name": "Villen Hierontapalvelut",
+    "area": "lappeenranta",
+    "address": "Kiviharjunkatu 15, 53100 Lappeenranta",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://villenhierontapalvelut.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505453376",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://villenhierontapalvelut.fi/",
+      "https://villenhierontapalvelut.fi/yhteystiedot/",
+      "https://villenhierontapalvelut.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.054024,
+    "lng": 28.189476,
+    "facebook": "https://www.facebook.com/105720064902527",
+    "embed": false
   }
 ]

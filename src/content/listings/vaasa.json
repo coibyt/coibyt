@@ -109,7 +109,8 @@
     "lat": 63.095795,
     "lng": 21.60886,
     "approx": true,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/122008944535215"
   },
   {
     "id": "studios-vaasa",
@@ -414,8 +415,8 @@
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/kampaamofanny",
-    "lat": null,
-    "lng": null,
+    "lat": 63.095463,
+    "lng": 21.6147,
     "embed": true
   },
   {
@@ -953,5 +954,377 @@
     "lat": 63.09158,
     "lng": 21.624151,
     "embed": true
+  },
+  {
+    "id": "mimo-hair-vaasa",
+    "name": "Mimo Hair",
+    "area": "vaasa",
+    "address": "Vaasanpuistikko 14, 65100 Vaasa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://mimohair.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358504357962",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mimohair.fi/fi/",
+      "https://mimohair.fi/fi/yhteystiedot",
+      "https://mimohair.fi/fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.094658,
+    "lng": 21.614786,
+    "facebook": "https://www.facebook.com/266637933830",
+    "embed": false
+  },
+  {
+    "id": "hairlab-vaasa",
+    "name": "Hairlab",
+    "area": "vaasa",
+    "address": "Palosaarentie 31, 65200 Vaasa",
+    "services": [
+      "geelikynnet",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://hairlab-vaasa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503205050",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairlab-vaasa.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.109772,
+    "lng": 21.596836,
+    "facebook": "https://www.facebook.com/536734969694761",
+    "embed": false
+  },
+  {
+    "id": "m-room-parturi-vaasa",
+    "name": "M Room Parturi Vaasa",
+    "area": "vaasa",
+    "address": "Vaasanpuistikko 6, 65100 Vaasa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://mroom.com/fi/parturit/vaasa-vaasanpuistikko/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358406315381",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mroom.com/fi/parturit/vaasa/vaasanpuistikko/",
+      "https://mroom.com/brand/fi/yhteystiedot/",
+      "https://mroom.com/fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.093487,
+    "lng": 21.608393,
+    "facebook": "https://www.facebook.com/763738353686393",
+    "embed": false
+  },
+  {
+    "id": "ekokampaamo-mieli-vaasa",
+    "name": "Ekokampaamo Mieli",
+    "area": "vaasa",
+    "address": "Raastuvankatu 32, 65100 Vaasa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://ekomieli.fi/",
+    "bookingUrl": "https://varaa.timma.fi/ekokampaamomieli",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ekomieli.fi/",
+      "https://www.ekomieli.fi/yhteystiedot",
+      "https://www.ekomieli.fi/ekokampaamopalvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.093678,
+    "lng": 21.614315,
+    "facebook": "https://www.facebook.com/1496508633935893",
+    "embed": true
+  },
+  {
+    "id": "hair-studio-rantahelmi-vaasa",
+    "name": "Hair Studio Rantahelmi",
+    "area": "vaasa",
+    "address": "Rantakatu 14a, 65100 Vaasa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505150011",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108321550816952"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.091934,
+    "lng": 21.606569,
+    "facebook": "https://www.facebook.com/108321550816952",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "the-parturi-vaasa-palosaari-vaasa",
+    "name": "The Parturi Vaasa Palosaari",
+    "area": "vaasa",
+    "address": "Palosaarentie 19, 65200 Vaasa",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.theparturi.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358407700179",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.theparturi.com/",
+      "https://www.theparturi.com/yhteystiedot",
+      "https://www.theparturi.com/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.108036,
+    "lng": 21.592857,
+    "facebook": "https://www.facebook.com/363506150729472",
+    "embed": false
+  },
+  {
+    "id": "salong-vaasa",
+    "name": "SalonG",
+    "area": "vaasa",
+    "address": "Kauppapuistikko 32, 65100 Vaasa",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.parturi-kampaamosalong.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358504758933",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.parturi-kampaamosalong.net/",
+      "https://www.parturi-kampaamosalong.net/p/yhteystiedot.html",
+      "https://www.parturi-kampaamosalong.net/p/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.090794,
+    "lng": 21.619984,
+    "facebook": "https://www.facebook.com/150808471615463",
+    "embed": false
+  },
+  {
+    "id": "hair-velvet-vaasa",
+    "name": "Hair Velvet Vaasa",
+    "area": "vaasa",
+    "address": "Kauppapuistikko 34, 65100 Vaasa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358456469556",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/443768892477407"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.090508,
+    "lng": 21.619968,
+    "facebook": "https://www.facebook.com/443768892477407",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kauneuden-aarella-vaasa",
+    "name": "Kauneuden äärellä",
+    "area": "vaasa",
+    "address": "Välitie 18, 65320 Vaasa",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "http://kauneudenaarella.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358456324706",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kauneudenaarella.fi/",
+      "https://kauneudenaarella.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.09108,
+    "lng": 21.69969,
+    "facebook": "https://www.facebook.com/282286451961343",
+    "embed": false
+  },
+  {
+    "id": "kauneuscocktail-vaasa",
+    "name": "KauneusCocktail",
+    "area": "vaasa",
+    "address": "Loukontie 2, 66440 Vaasa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.kauneuscocktail.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505457379",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneuscocktail.fi/",
+      "https://www.kauneuscocktail.fi/index.php/yhteystiedot/",
+      "https://www.kauneuscocktail.fi/index.php/hinnasto/parturi-kampaajat/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.005089,
+    "lng": 22.141565,
+    "facebook": "https://www.facebook.com/414554138655555",
+    "embed": false
+  },
+  {
+    "id": "hiusharlekiini-vaasa",
+    "name": "HiusHarlekiini",
+    "area": "vaasa",
+    "address": "Pitkäkatu 38, 65100 Vaasa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358504359745",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/379876368757138"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.096165,
+    "lng": 21.618853,
+    "facebook": "https://www.facebook.com/379876368757138",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "green-room-hair-wellness-eco-vaasa",
+    "name": "Green room hair & wellness eco",
+    "area": "vaasa",
+    "address": "Hovioikeudenpuistikko 3, 65100 Vaasa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505355266",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/249203818959397"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.094925,
+    "lng": 21.605871,
+    "facebook": "https://www.facebook.com/249203818959397",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kyroon-hiusstudio-anu-vaasa",
+    "name": "Kyröön Hiusstudio Anu",
+    "area": "vaasa",
+    "address": "Porinmäentie 2, 66500 Vaasa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/361411373896302"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.055641,
+    "lng": 22.106556,
+    "facebook": "https://www.facebook.com/361411373896302",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "lihaswerstas-vaasa",
+    "name": "Lihaswerstas",
+    "area": "vaasa",
+    "address": "Wolffintie 36, 65100 Vaasa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.lihaswerstas.fi/",
+    "bookingUrl": "https://slotti.fi/booking/urheiluhierontalihaswerstas/",
+    "bookingPlatform": "other",
+    "phone": "+358440580550",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lihaswerstas.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.104092,
+    "lng": 21.597076,
+    "facebook": "https://www.facebook.com/277299032715559",
+    "embed": true
+  },
+  {
+    "id": "naturmedi-vaasa",
+    "name": "NaturMedi",
+    "area": "vaasa",
+    "address": "Wasa Wellness Ab Oy, Pitkänlahdenkatu 13, 65100 Vaasa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.wasawellness.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wasawellness.fi/?page=Koti",
+      "https://www.wasawellness.fi/?main=Palvelut&page=Hinnasto",
+      "https://www.wasawellness.fi/?main=Palvelut&page=Hierontapalvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.102924,
+    "lng": 21.616234,
+    "facebook": "https://www.facebook.com/1484801145119172",
+    "embed": false
   }
 ]

@@ -362,7 +362,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.981851,
     "lng": 25.646744,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/839118482791762"
   },
   {
     "id": "kide-estetic-room-lahti",
@@ -938,7 +939,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.982073,
     "lng": 25.653902,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/107746291830840"
   },
   {
     "id": "fysio-up-lahti",
@@ -1043,6 +1045,1309 @@
     "checkedAt": "2026-12-03",
     "lat": 60.978668,
     "lng": 25.683264,
+    "embed": true,
+    "facebook": "https://www.facebook.com/741692982526552"
+  },
+  {
+    "id": "hiusstudio-paasikulma-lahti",
+    "name": "HiusStudio Paasikulma",
+    "area": "lahti",
+    "address": "Mariankatu 17, 15110 Lahti",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiusstudiopaasikulma.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35835899200",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusstudiopaasikulma.com/",
+      "https://www.hiusstudiopaasikulma.com/yhteystiedot",
+      "https://www.hiusstudiopaasikulma.com/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.981888,
+    "lng": 25.655838,
+    "facebook": "https://www.facebook.com/304778670499",
+    "embed": false
+  },
+  {
+    "id": "kampaamo-gaselle-lahti",
+    "name": "Kampaamo Gaselle",
+    "area": "lahti",
+    "address": "Hämeenkatu 13, 15110 Lahti",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35837822712",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/323200891213409"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.982029,
+    "lng": 25.656099,
+    "facebook": "https://www.facebook.com/323200891213409",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "eana-center-lahti",
+    "name": "EANA Center",
+    "area": "lahti",
+    "address": "Vesijärvenkatu 11 A, 15140 Lahti",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.eanacenter.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358458830552",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.eanacenter.com/",
+      "https://www.eanacenter.com/yhteystiedot/",
+      "https://www.eanacenter.com/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.98365,
+    "lng": 25.662195,
+    "facebook": "https://www.facebook.com/299602990482156",
+    "embed": false
+  },
+  {
+    "id": "prettyhair-lahti",
+    "name": "PrettyHair",
+    "area": "lahti",
+    "address": "Vapaudenkatu 1, 15110 Lahti",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.prettyhair.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35837308889",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.prettyhair.fi/",
+      "https://www.prettyhair.fi/yhteystiedot",
+      "https://www.prettyhair.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.98439,
+    "lng": 25.652424,
+    "facebook": "https://www.facebook.com/580881045347961",
+    "embed": false
+  },
+  {
+    "id": "stailis-oy-lahti",
+    "name": "Stailis oy",
+    "area": "lahti",
+    "address": "Vesijärvenkatu 24, 15140 Lahti",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.stailis.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://stailis.fi/",
+      "https://stailis.fi/kampaamo-ja-parturipalvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.983906,
+    "lng": 25.661596,
+    "facebook": "https://www.facebook.com/110780342286537",
+    "embed": false
+  },
+  {
+    "id": "snazzy-lahti",
+    "name": "Snazzy Lahti",
+    "area": "lahti",
+    "address": "Saksalankatu 6, 15100 Lahti",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.snazzy.fi/",
+    "bookingUrl": "https://avoinna24.fi/snazzygroup/reservation",
+    "bookingPlatform": "other",
+    "phone": "+358102350590",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://snazzy.fi/",
+      "https://snazzy.fi/hinnasto/",
+      "https://snazzy.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.968513,
+    "lng": 25.658348,
+    "facebook": "https://www.facebook.com/255001034609468",
     "embed": true
+  },
+  {
+    "id": "jutta-s-garage-barber-lahti",
+    "name": "Jutta's Garage Barber",
+    "area": "lahti",
+    "address": "Aukeankatu 8, 15610 Lahti",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/150351931733982"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.950668,
+    "lng": 25.653591,
+    "facebook": "https://www.facebook.com/150351931733982",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "bd-room-hiussalonki-spa-shop-lahti",
+    "name": "BD Room -Hiussalonki, SPA & Shop",
+    "area": "lahti",
+    "address": "Rautatienkatu 12, 15110 Lahti",
+    "services": [
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.bdroom.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bdroom.fi/",
+      "https://www.bdroom.fi/yhteystiedot",
+      "https://www.bdroom.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.980343,
+    "lng": 25.657825,
+    "facebook": "https://www.facebook.com/102586158290825",
+    "embed": false
+  },
+  {
+    "id": "hiustiimi-ilme-osk-lahti",
+    "name": "Hiustiimi Ilme osk",
+    "area": "lahti",
+    "address": "Hämeenkatu 11, 15110 Lahti",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiustiimiilme.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hiustiimiilme?fbclid=IwAR2FxNVkiynYwYv76KLP6oGZbBFxxqkCzpKOk4t8TK32uW71T1xkd-9GcW0",
+    "bookingPlatform": "timma",
+    "phone": "+35837515300",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiustiimiilme.fi/",
+      "https://www.hiustiimiilme.fi/yhteystiedot/",
+      "https://www.hiustiimiilme.fi/palvelumme/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.982082,
+    "lng": 25.655548,
+    "facebook": "https://www.facebook.com/114376338620900",
+    "embed": true
+  },
+  {
+    "id": "fashion-parturi-lahti",
+    "name": "Fashion Parturi",
+    "area": "lahti",
+    "address": "Aleksanterinkatu 27, 15140 Lahti",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358408731414",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/358842371535907"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.982296,
+    "lng": 25.663771,
+    "facebook": "https://www.facebook.com/358842371535907",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "studio-tanner-lahti",
+    "name": "Studio Tanner",
+    "area": "lahti",
+    "address": "Rautatienkatu 14, 15110 Lahti",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.studiotanner.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449809848",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiotanner.fi/",
+      "https://www.studiotanner.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.980793,
+    "lng": 25.6579,
+    "facebook": "https://www.facebook.com/1157306877653299",
+    "embed": false
+  },
+  {
+    "id": "kampaamo-glam-hair-lahti",
+    "name": "Kampaamo Glam Hair",
+    "area": "lahti",
+    "address": "Kirkkokatu 11, 15110 Lahti",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.kampaamoglamhair.fi/?utm_source=chatgpt.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401963033",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kampaamoglamhair.fi/?utm_source=chatgpt.com",
+      "https://www.kampaamoglamhair.fi/yhteystiedot",
+      "https://www.kampaamoglamhair.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.984856,
+    "lng": 25.658066,
+    "facebook": "https://www.facebook.com/100104661430446",
+    "embed": false
+  },
+  {
+    "id": "paju-beauty-salon-lahti",
+    "name": "Paju Beauty Salon",
+    "area": "lahti",
+    "address": "Rauhankatu 7, 15110 Lahti",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.pajubeautysalon.fi/",
+    "bookingUrl": "https://varaa.timma.fi/pajubeautysalon",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.pajubeautysalon.fi/",
+      "https://www.pajubeautysalon.fi/yhteystiedot",
+      "https://www.pajubeautysalon.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.981892,
+    "lng": 25.65324,
+    "facebook": "https://www.facebook.com/594963663702541",
+    "embed": true
+  },
+  {
+    "id": "kauneussalonki-vola-alice-lahti",
+    "name": "Kauneussalonki Vola Alice",
+    "area": "lahti",
+    "address": "Ahjokatu 9, 15800 Lahti",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "meikkaus"
+    ],
+    "website": "http://www.volaalice.fi/",
+    "bookingUrl": "https://varaa.timma.fi/vola-alice",
+    "bookingPlatform": "timma",
+    "phone": "+358401419101",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://volaalice.fi/",
+      "https://volaalice.fi/pages/yhteystiedot",
+      "https://volaalice.fi/pages/palveluhinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.977737,
+    "lng": 25.623581,
+    "facebook": "https://www.facebook.com/1866781170252469",
+    "embed": true
+  },
+  {
+    "id": "hius-lahti",
+    "name": "Hius",
+    "area": "lahti",
+    "address": "Ajokatu 55, 15500 Lahti",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102385285569980"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.963593,
+    "lng": 25.657679,
+    "facebook": "https://www.facebook.com/102385285569980",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kynsi-ja-ripsistudio-goldenailspa-lahti",
+    "name": "Kynsi- ja ripsistudio GoldeNailspa",
+    "area": "lahti",
+    "address": "Aleksanterinkatu 4, 15110 Lahti",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358452115325",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1785575111684665"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.983498,
+    "lng": 25.652514,
+    "facebook": "https://www.facebook.com/1785575111684665",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "b-fancy-lahti",
+    "name": "B.Fancy",
+    "area": "lahti",
+    "address": "Aleksanterinkatu 37, 15140 Lahti",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "http://www.bfancy.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+3584578300077",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bfancy.fi/",
+      "https://bfancy.fi/hinnasto/",
+      "https://bfancy.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.981209,
+    "lng": 25.668577,
+    "facebook": "https://www.facebook.com/159469064160035",
+    "embed": false
+  },
+  {
+    "id": "parturi-differences-21-lahti",
+    "name": "Parturi Differences 21",
+    "area": "lahti",
+    "address": "Aleksanterinkatu 4, 15110 Lahti",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449793510",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1672148496181436"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.983562,
+    "lng": 25.651987,
+    "facebook": "https://www.facebook.com/1672148496181436",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "studio-versio-lahti",
+    "name": "Studio Versio",
+    "area": "lahti",
+    "address": "Vesijärvenkatu 30, 15140 Lahti",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401244773",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107362240729349"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.985294,
+    "lng": 25.662313,
+    "facebook": "https://www.facebook.com/107362240729349",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "parturikampaamo-jenni-lahti",
+    "name": "ParturiKampaamo Jenni",
+    "area": "lahti",
+    "address": "Loviisankatu 12, 15100 Lahti",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/298059180697548"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.978683,
+    "lng": 25.658571,
+    "facebook": "https://www.facebook.com/298059180697548",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "ripsihuone-saara-lahti",
+    "name": "Ripsihuone Saara",
+    "area": "lahti",
+    "address": "Mariankatu 15, 15110 Lahti",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "http://www.ripsihuonesaara.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ripsihuonesaara.fi/",
+      "https://www.ripsihuonesaara.fi/yhteystiedot",
+      "https://www.ripsihuonesaara.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.981518,
+    "lng": 25.655922,
+    "facebook": "https://www.facebook.com/160001940523526",
+    "embed": false
+  },
+  {
+    "id": "parturi-shala-saqi-lahti",
+    "name": "Parturi Shala & Saqi",
+    "area": "lahti",
+    "address": "Vapaudenkatu 10, 15110 Lahti",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://parturishala-saqi.webnode.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358453112555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://parturishala-saqi.webnode.fi/",
+      "https://parturishala-saqi.webnode.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.984058,
+    "lng": 25.657377,
+    "facebook": "https://www.facebook.com/107017331089210",
+    "embed": false
+  },
+  {
+    "id": "hius-aukee-lahti",
+    "name": "Hius-aukee",
+    "area": "lahti",
+    "address": "Paasikivenkatu 1, 15110 Lahti",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/121292229633327"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.984024,
+    "lng": 25.649019,
+    "facebook": "https://www.facebook.com/121292229633327",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "ohana-beauty-lahti",
+    "name": "Ohana Beauty",
+    "area": "lahti",
+    "address": "Rauhankatu 9, 15110 Lahti",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.ohana.fi/",
+    "bookingUrl": "https://varaa.timma.fi/ohanabeauty",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ohana.fi/",
+      "https://www.ohana.fi/yhteystiedot/",
+      "https://www.ohana.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.982616,
+    "lng": 25.653509,
+    "facebook": "https://www.facebook.com/105130991528247",
+    "embed": true
+  },
+  {
+    "id": "renu-spa-lahti",
+    "name": "Renu Spa",
+    "area": "lahti",
+    "address": "Katutasossa, Aleksanterinkatu 30, 15140 Lahti",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "https://www.renuspa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442759519",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://renuspa.fi/",
+      "https://renuspa.fi/hieronta-ja-kauneudenhoitopalveluiden-hinnat/",
+      "https://renuspa.fi/hoitopalvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.981487,
+    "lng": 25.668283,
+    "facebook": "https://www.facebook.com/171745569503275",
+    "embed": false
+  },
+  {
+    "id": "d-hair-salon-lahti",
+    "name": "D hair salon",
+    "area": "lahti",
+    "address": "Vesijärvenkatu 48, 15140 Lahti",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://d-hairsalon.com/",
+    "bookingUrl": "https://varaa.timma.fi/d-hairsalon.com",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.d-hairsalon.com/",
+      "https://www.d-hairsalon.com/yhteystiedot",
+      "https://www.d-hairsalon.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.988789,
+    "lng": 25.660746,
+    "facebook": "https://www.facebook.com/103871975688944",
+    "embed": true
+  },
+  {
+    "id": "jm-hair-brows-lahti",
+    "name": "JM Hair & Brows",
+    "area": "lahti",
+    "address": "Aleksanterinkatu 29l, 15140 Lahti",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358407474902",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/651504198230578"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.981838,
+    "lng": 25.665056,
+    "facebook": "https://www.facebook.com/651504198230578",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "salon-lisahairz-lahti",
+    "name": "Salon LisaHairz",
+    "area": "lahti",
+    "address": "Vesijärvenkatu 52, 15140 Lahti",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101476519030185"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.989254,
+    "lng": 25.660509,
+    "facebook": "https://www.facebook.com/101476519030185",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kirill-art-hairdresser-lahti",
+    "name": "Kirill Art Hairdresser",
+    "area": "lahti",
+    "address": "Mariankatu 19, 15100 Lahti",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104275351125803"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.98243,
+    "lng": 25.656504,
+    "facebook": "https://www.facebook.com/104275351125803",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "barbershop-xhengiz-lahti",
+    "name": "Barbershop Xhengiz",
+    "area": "lahti",
+    "address": "Barbershop Xhengiz, Vapaudenkatu 2, 15110 Lahti",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449720710",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104747837796970"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.984394,
+    "lng": 25.653379,
+    "facebook": "https://www.facebook.com/104747837796970",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hiuspiste-helmi-lahti",
+    "name": "Hiuspiste Helmi",
+    "area": "lahti",
+    "address": "Saarnikatu 3, 15520 Lahti",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358408372466",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/176477485715495"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.968929,
+    "lng": 25.68329,
+    "facebook": "https://www.facebook.com/176477485715495",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hair-grafi-lahti",
+    "name": "HAIR Grafi",
+    "area": "lahti",
+    "address": "Vesijärvenkatu 34, 15140 Lahti",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358504007643",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1565073890433366"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.986378,
+    "lng": 25.662289,
+    "facebook": "https://www.facebook.com/1565073890433366",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "lahen-urheiluhieronta-lahti",
+    "name": "Lahen Urheiluhieronta",
+    "area": "lahti",
+    "address": "Hirsimetsäntie 17, 15200 Lahti",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.lahenurheiluhieronta.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358445806496",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lahenurheiluhieronta.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.99342,
+    "lng": 25.672525,
+    "facebook": "https://www.facebook.com/834100250049729",
+    "embed": false
+  },
+  {
+    "id": "hemmottelun-lahde-lahti",
+    "name": "Hemmottelun Lähde",
+    "area": "lahti",
+    "address": "Nurmikatu 11, 15610 Lahti",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://hemmottelunlahde.fi/",
+    "bookingUrl": "https://vello.fi/hemmottelunlahde",
+    "bookingPlatform": "other",
+    "phone": "+358440198100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hemmottelunlahde.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.961002,
+    "lng": 25.646473,
+    "facebook": "https://www.facebook.com/1437174426338840",
+    "embed": true
+  },
+  {
+    "id": "onthespot-urheiluhierojat-lahti",
+    "name": "Onthespot Urheiluhierojat",
+    "area": "lahti",
+    "address": "Rauhankatu 7, 15110 Lahti",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.onthespot.fi/",
+    "bookingUrl": "https://avoinna24.fi/onthespot/reservation",
+    "bookingPlatform": "other",
+    "phone": "+358442365526",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.onthespot.fi/",
+      "https://www.onthespot.fi/palvelut-hinnasto/",
+      "https://www.onthespot.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.981895,
+    "lng": 25.653296,
+    "facebook": "https://www.facebook.com/101831322417137",
+    "embed": true
+  },
+  {
+    "id": "elisan-hairbox-lahti",
+    "name": "Elisan Hairbox",
+    "area": "lahti",
+    "address": "Hämeenkatu 21, 15110 Lahti",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35837512997",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/266780406677353"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.981731,
+    "lng": 25.659769,
+    "facebook": "https://www.facebook.com/266780406677353",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "fyhr-urheiluhieronta-valmennus-lahti",
+    "name": "Fyhr urheiluhieronta & valmennus",
+    "area": "lahti",
+    "address": "Vesijärvenkatu 29b, 15140 Lahti",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.fyhr.fi/",
+    "bookingUrl": "https://pro.vello.fi/fyhr-urheiluhieronta-/kauppa",
+    "bookingPlatform": "other",
+    "phone": "+358505917771",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fyhr.fi/",
+      "https://www.fyhr.fi/yhteystiedot/",
+      "https://www.fyhr.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.988518,
+    "lng": 25.661472,
+    "facebook": "https://www.facebook.com/103071829127540",
+    "embed": true
+  },
+  {
+    "id": "ilonas-nail-art-hius-ja-kauneuskeskus-lahti",
+    "name": "Ilonas nail art hius ja kauneuskeskus",
+    "area": "lahti",
+    "address": "Hämeenkatu 23, 15110 Lahti",
+    "services": [
+      "geelikynnet",
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/559760944036059"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.981678,
+    "lng": 25.660198,
+    "facebook": "https://www.facebook.com/559760944036059",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "ihonhoitoa-ja-kauneutta-lauralla-lahti",
+    "name": "Ihonhoitoa ja Kauneutta Lauralla",
+    "area": "lahti",
+    "address": "Hollolankatu 1, 15110 Lahti",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.lauralla.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505572563",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lauralla.fi/",
+      "https://www.lauralla.fi/yhteystiedot",
+      "https://www.lauralla.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.983276,
+    "lng": 25.64893,
+    "facebook": "https://www.facebook.com/107268749015709",
+    "embed": false
+  },
+  {
+    "id": "hiusatelje-amore-lahti",
+    "name": "HiusAtelje Amore",
+    "area": "lahti",
+    "address": "Lahdenkatu 13, 15110 Lahti",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358402148941",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/114095195294619"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.983818,
+    "lng": 25.65131,
+    "facebook": "https://www.facebook.com/114095195294619",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "nails-lahti",
+    "name": "Nails Lahti",
+    "area": "lahti",
+    "address": "Lahdenkatu 13, 15110 Lahti",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401712551",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/412368862469544"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.983826,
+    "lng": 25.651323,
+    "facebook": "https://www.facebook.com/412368862469544",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "studioglouv-lahti",
+    "name": "Studioglouv",
+    "area": "lahti",
+    "address": "Koritie 2, 15540 Lahti",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.glouv.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503258608",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.glouv.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.951405,
+    "lng": 25.803978,
+    "facebook": "https://www.facebook.com/104344732653840",
+    "embed": false
+  },
+  {
+    "id": "hiusateljee-la-luna-lilja-lahti",
+    "name": "Hiusateljee La Luna Lilja",
+    "area": "lahti",
+    "address": "Puistokatu 5, 15100 Lahti",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35837832828",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102457234460605"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.979805,
+    "lng": 25.656912,
+    "facebook": "https://www.facebook.com/102457234460605",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "iho-ajatus-erikoiskosmetologipalvelut-lahti",
+    "name": "Iho & Ajatus, Erikoiskosmetologipalvelut",
+    "area": "lahti",
+    "address": "Pataljoonankatu 1, 15700 Lahti",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.daisykannela.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358456772199",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://daisykannela.com/",
+      "https://daisykannela.com/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.96674,
+    "lng": 25.61805,
+    "facebook": "https://www.facebook.com/167668309938430",
+    "embed": false
+  },
+  {
+    "id": "lashfactory-lahti",
+    "name": "LashFactory",
+    "area": "lahti",
+    "address": "Liiketilan sisäänkäynti Saimaankatu 5 sisäpihan puolella, Saimaankatu 5, 15140 Lahti",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://www.lashfactory.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358409689986",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lashfactory.fi/",
+      "https://www.lashfactory.fi/yhteystiedot",
+      "https://www.lashfactory.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.981163,
+    "lng": 25.667021,
+    "facebook": "https://www.facebook.com/915294588599053",
+    "embed": false
+  },
+  {
+    "id": "beautypauliina-lahti",
+    "name": "BeautyPauliina",
+    "area": "lahti",
+    "address": "Lahdenkatu 14, 15140 Lahti",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.beautypauliina.com/",
+    "bookingUrl": "https://booksalon.fi/kosmetologi-pauliina-urbin",
+    "bookingPlatform": "booksalon",
+    "phone": "+358445550234",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautypauliina.com/",
+      "https://www.beautypauliina.com/yhteystiedot/",
+      "https://www.beautypauliina.com/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.987938,
+    "lng": 25.656977,
+    "facebook": "https://www.facebook.com/104161232171211",
+    "embed": true
+  },
+  {
+    "id": "beauty-lounge-viva-oy-lahti",
+    "name": "Beauty Lounge Viva Oy",
+    "area": "lahti",
+    "address": "Kariniemenkatu 39, 15140 Lahti",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.blviva.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.blviva.fi/",
+      "https://www.blviva.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.98959,
+    "lng": 25.659262,
+    "facebook": "https://www.facebook.com/796912716840989",
+    "embed": false
+  },
+  {
+    "id": "onnen-taimi-lahti",
+    "name": "Onnen Taimi",
+    "area": "lahti",
+    "address": "Vesijärvenkatu 11 C 3krs. 306, 15140 Lahti",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.onnentaimi.fi/",
+    "bookingUrl": "https://vello.fi/onnentaimi/",
+    "bookingPlatform": "other",
+    "phone": "+358442664181",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://onnentaimi.fi/",
+      "https://onnentaimi.fi/yhteystiedot/",
+      "https://onnentaimi.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.984077,
+    "lng": 25.662306,
+    "facebook": "https://www.facebook.com/104850711592073",
+    "embed": true
+  },
+  {
+    "id": "hierontapiste-rennox-lahti",
+    "name": "Hierontapiste Rennox",
+    "area": "lahti",
+    "address": "Huovilankatu 2, 15100 Lahti",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.hierontapisterennox.fi/",
+    "bookingUrl": "https://booksalon.fi/hierontapiste-rennox/",
+    "bookingPlatform": "booksalon",
+    "phone": "+358407512644",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hierontapisterennox.fi/",
+      "https://www.hierontapisterennox.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.973881,
+    "lng": 25.656738,
+    "facebook": "https://www.facebook.com/1618405791561499",
+    "embed": true
+  },
+  {
+    "id": "pieni-levykauppa-hiusateljee-lahti",
+    "name": "pieni levykauppa & hiusateljee",
+    "area": "lahti",
+    "address": "Vesijärvenkatu 4, 15100 Lahti",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://pienilevykauppajahiusateljee.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505112124",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.pienilevykauppajahiusateljee.fi/",
+      "https://www.pienilevykauppajahiusateljee.fi/yhteystiedot",
+      "https://www.pienilevykauppajahiusateljee.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.978916,
+    "lng": 25.659037,
+    "facebook": "https://www.facebook.com/992841163920100",
+    "embed": false
+  },
+  {
+    "id": "hierontaterapeutti-sergei-romanov-lahti",
+    "name": "Hierontaterapeutti Sergei Romanov / массажист, тренер Сергей Романов",
+    "area": "lahti",
+    "address": "Vesijärvenkatu 11c, 15140 Lahti",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://romanovhieronta.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358466171003",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://romanovhieronta.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.984051,
+    "lng": 25.662531,
+    "facebook": "https://www.facebook.com/118054878852207",
+    "embed": false
+  },
+  {
+    "id": "kauneuspalvelut-laura-lahti",
+    "name": "Kauneuspalvelut Laura",
+    "area": "lahti",
+    "address": "Vesijärvenkatu 34c, 15140 Lahti",
+    "services": [
+      "geelikynnet",
+      "hieronta"
+    ],
+    "website": "https://www.studioluna.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studioluna.fi/",
+      "https://www.studioluna.fi/yhteystiedot",
+      "https://www.studioluna.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.986488,
+    "lng": 25.66161,
+    "facebook": "https://www.facebook.com/114317400118783",
+    "embed": false
   }
 ]

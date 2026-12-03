@@ -611,7 +611,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.868197,
     "lng": 26.704288,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/356019517744534"
   },
   {
     "id": "parturi-kampaamo-sari-karhu-kouvola",
@@ -675,7 +676,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.870956,
     "lng": 26.700812,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/100409949301807"
   },
   {
     "id": "rela-hierojat-kouvola",
@@ -784,5 +786,814 @@
     "lat": 60.868643,
     "lng": 26.705835,
     "embed": true
+  },
+  {
+    "id": "hiushuone-inci-kouvola",
+    "name": "Hiushuone iNCi",
+    "area": "kouvola",
+    "address": "Ahdinkatu 22, 45100 Kouvola",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiushuoneinci.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiushuoneinci.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.873238,
+    "lng": 26.703671,
+    "facebook": "https://www.facebook.com/1591070167880297",
+    "embed": false
+  },
+  {
+    "id": "maijan-salonki-kouvola",
+    "name": "Maijan Salonki",
+    "area": "kouvola",
+    "address": "Hirsitie 1, 45370 Kouvola",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.maijansalonki.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.maijansalonki.fi/",
+      "https://www.maijansalonki.fi/yhteystiedot",
+      "https://www.maijansalonki.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.93359,
+    "lng": 26.797106,
+    "facebook": "https://www.facebook.com/181419338999445",
+    "embed": false
+  },
+  {
+    "id": "hairlekiini-kouvola",
+    "name": "Hairlekiini",
+    "area": "kouvola",
+    "address": "Kauppakeskus Veturi, Tervasharjunkatu 1, 45720 Kouvola",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.hairlekiini.fi/parturi-kampaamot/kouvola",
+    "bookingUrl": "https://www.varaaheti.fi/hairlekiini/fi/kouvola_veturi",
+    "bookingPlatform": "varaaheti",
+    "phone": "+358102290271",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairlekiini.fi/parturi-kampaamot/kouvola/",
+      "https://www.hairlekiini.fi/yhteystiedot/",
+      "https://www.hairlekiini.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.876953,
+    "lng": 26.651995,
+    "facebook": "https://www.facebook.com/271103823226414",
+    "embed": true
+  },
+  {
+    "id": "kauneusovi-kouvola",
+    "name": "Kauneusovi",
+    "area": "kouvola",
+    "address": "Oikokatu 2, 45100 Kouvola",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.kauneusovi.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358451626077",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kauneusovi.com",
+      "http://www.kauneusovi.com/yhteystiedot.php",
+      "http://www.kauneusovi.com/palvelut.php"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.868389,
+    "lng": 26.70657,
+    "facebook": "https://www.facebook.com/1382679778656672",
+    "embed": false
+  },
+  {
+    "id": "hius-ja-kauneushuone-pixie-kouvola",
+    "name": "Hius- ja kauneushuone Pixie",
+    "area": "kouvola",
+    "address": "Valtakatu 35, 45700 Kouvola",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiushuonepixie.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hiushuonepixie.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.908085,
+    "lng": 26.623812,
+    "facebook": "https://www.facebook.com/220664034790829",
+    "embed": false
+  },
+  {
+    "id": "hiustropiikki-kouvola",
+    "name": "Hiustropiikki",
+    "area": "kouvola",
+    "address": "Tervasharjunkatu 1, 45720 Kouvola",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://hiustropiikki.fi/",
+    "bookingUrl": "https://avoinna24.fi/hiustropiikki/reservation?branch_id=08d23e16-37e6-11e3-8427-a7e46b9a635d",
+    "bookingPlatform": "other",
+    "phone": "+35853110302",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://hiustropiikki.fi/",
+      "http://hiustropiikki.fi/yhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.875927,
+    "lng": 26.652811,
+    "facebook": "https://www.facebook.com/224959140933211",
+    "embed": true
+  },
+  {
+    "id": "ekoputiikki-ja-kauneussalonki-puro-kouvola",
+    "name": "Ekoputiikki ja Kauneussalonki Puro",
+    "area": "kouvola",
+    "address": "Kauppalankatu 26, 45100 Kouvola",
+    "services": [
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "http://www.ekoputiikkipuro.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358406871054",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.ekoputiikkipuro.fi/",
+      "https://www.ekoputiikkipuro.fi/yhteystiedot/",
+      "https://www.ekoputiikkipuro.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.872799,
+    "lng": 26.702682,
+    "facebook": "https://www.facebook.com/2014739402180663",
+    "embed": false
+  },
+  {
+    "id": "hiuspiste-kouvola",
+    "name": "Hiuspiste Kouvola",
+    "area": "kouvola",
+    "address": "Salpausselänkatu 32, 45100 Kouvola",
+    "services": [
+      "hieronta",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://hiuspistekouvola.fi/",
+    "bookingUrl": "https://admin.booksalon.fi/terms/privacy-policy",
+    "bookingPlatform": "booksalon",
+    "phone": "+358400173782",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hiuspistekouvola.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.870834,
+    "lng": 26.706348,
+    "facebook": "https://www.facebook.com/112291936836901",
+    "embed": true
+  },
+  {
+    "id": "studio-somana-kouvola",
+    "name": "Studio Somana",
+    "area": "kouvola",
+    "address": "Kauppalankatu 10, 45100 Kouvola",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400983994",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/938235676310118"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.8708,
+    "lng": 26.704433,
+    "facebook": "https://www.facebook.com/938235676310118",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kampaamo-parturi-bardurilla-kouvola",
+    "name": "Kampaamo-Parturi Bardurilla",
+    "area": "kouvola",
+    "address": "Nupputie 12, 45100 Kouvola",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.bardurilla.fi/",
+    "bookingUrl": "https://booksalon.fi/bardurilla",
+    "bookingPlatform": "booksalon",
+    "phone": "+35853751451",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bardurilla.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.861942,
+    "lng": 26.688343,
+    "facebook": "https://www.facebook.com/337557023033161",
+    "embed": true
+  },
+  {
+    "id": "kampaamo-aika-kouvola",
+    "name": "Kampaamo Aika",
+    "area": "kouvola",
+    "address": "Kauppalankatu 15, 45100 Kouvola",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.kampaamoaika.fi/",
+    "bookingUrl": "https://varaa.timma.fi/parturikampaamoaika",
+    "bookingPlatform": "timma",
+    "phone": "+358505992626",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kampaamoaika.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.87035,
+    "lng": 26.703999,
+    "facebook": "https://www.facebook.com/2021678851392040",
+    "embed": true
+  },
+  {
+    "id": "rautainen-olo-kouvola",
+    "name": "Rautainen olo",
+    "area": "kouvola",
+    "address": "Kauppamiehenkatu 1, 45100 Kouvola",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.rautainenolo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405427866",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rautainenolo.fi/",
+      "https://www.rautainenolo.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.867092,
+    "lng": 26.699566,
+    "facebook": "https://www.facebook.com/739376936197452",
+    "embed": false
+  },
+  {
+    "id": "joanna-s-beauty-hair-kouvola",
+    "name": "Joanna's Beauty & Hair",
+    "area": "kouvola",
+    "address": "Kyminkatu 2, 45700 Kouvola",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "http://www.joannasbeauty.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/joannasbeauty",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://joannasbeauty.fi/",
+      "https://joannasbeauty.fi/yhteystiedot/",
+      "https://joannasbeauty.fi/palvelut/kasvohoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.90205,
+    "lng": 26.631529,
+    "facebook": "https://www.facebook.com/627787993968494",
+    "embed": true
+  },
+  {
+    "id": "kampelimo-kouvola",
+    "name": "Kampelimo",
+    "area": "kouvola",
+    "address": "Karttenniementie 240, 46800 Kouvola",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.kampelimo.fi/",
+    "bookingUrl": "https://admin.booksalon.fi/terms/privacy-policy",
+    "bookingPlatform": "booksalon",
+    "phone": "+358413180453",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kampelimo.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.791748,
+    "lng": 26.808603,
+    "facebook": "https://www.facebook.com/110583303802040",
+    "embed": true
+  },
+  {
+    "id": "kauneuskeskus-place-to-be-kouvola",
+    "name": "Kauneuskeskus Place to be",
+    "area": "kouvola",
+    "address": "Kymenlaaksonkatu 6, 45700 Kouvola",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "http://www.kauneuskeskusp2b.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400720041",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kauneuskeskusp2b.wordpress.com/",
+      "https://kauneuskeskusp2b.wordpress.com/ajanvaraus-hinnasto/",
+      "https://kauneuskeskusp2b.wordpress.com/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.907227,
+    "lng": 26.627373,
+    "facebook": "https://www.facebook.com/398697400705990",
+    "embed": false
+  },
+  {
+    "id": "hiusvisuals-kouvola",
+    "name": "HiusVisuals",
+    "area": "kouvola",
+    "address": "Kyminasemantie 10, 45610 Kouvola",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358407035581",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108265157433513"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.846649,
+    "lng": 26.602448,
+    "facebook": "https://www.facebook.com/108265157433513",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "trendi-spa-kouvola",
+    "name": "Trendi Spa",
+    "area": "kouvola",
+    "address": "Salpausselänkatu 29, 45100 Kouvola",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "http://www.trendispa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35853656802",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.trendispa.fi/",
+      "https://www.trendispa.fi/yhteystiedot/",
+      "https://www.trendispa.fi/hinnastot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.87048,
+    "lng": 26.706848,
+    "facebook": "https://www.facebook.com/169570273069310",
+    "embed": false
+  },
+  {
+    "id": "kosmetologihoitola-blackvanilla-kouvola",
+    "name": "Kosmetologihoitola BlackVanilla",
+    "area": "kouvola",
+    "address": "Sakaristontie 6, 45100 Kouvola",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "http://www.blackvanilla.fi/",
+    "bookingUrl": "https://timma.fi/reservation/kosmetologihoitolablackvanilla",
+    "bookingPlatform": "timma",
+    "phone": "+358440811844",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.blackvanilla.fi/",
+      "https://www.blackvanilla.fi/yhteystiedot",
+      "https://www.blackvanilla.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.868855,
+    "lng": 26.69133,
+    "facebook": "https://www.facebook.com/295119285510",
+    "embed": true
+  },
+  {
+    "id": "parturikampaamo-sarianne-kouvola",
+    "name": "ParturiKampaamo SariAnne",
+    "area": "kouvola",
+    "address": "Voikkaantie 2, 45910 Kouvola",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35853289110",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1032146576838892"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.941364,
+    "lng": 26.618521,
+    "facebook": "https://www.facebook.com/1032146576838892",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-kosmetologihoitola-jennik-kouvola",
+    "name": "Parturi-Kampaamo/Kosmetologihoitola JenniK",
+    "area": "kouvola",
+    "address": "Jaalantie 97, 47710 Kouvola",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405593430",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/176165645827820"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.050201,
+    "lng": 26.480947,
+    "facebook": "https://www.facebook.com/176165645827820",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "studio-pihla-kouvola",
+    "name": "Studio Pihla",
+    "area": "kouvola",
+    "address": "Kauppamiehenkatu 4, 45100 Kouvola",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo"
+    ],
+    "website": "https://www.studiopihla.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358404817675",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiopihla.fi/",
+      "https://www.studiopihla.fi/yhteystiedot",
+      "https://www.studiopihla.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.867405,
+    "lng": 26.697481,
+    "facebook": "https://www.facebook.com/518321898022373",
+    "embed": false
+  },
+  {
+    "id": "sirjabrows-kouvola",
+    "name": "SirjaBrows",
+    "area": "kouvola",
+    "address": "Keskikatu 10, 45100 Kouvola",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.dayspaolivia.com/palvelut",
+    "bookingUrl": "https://varaa.timma.fi/dayspaolivia",
+    "bookingPlatform": "timma",
+    "phone": "+358442461282",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dayspaolivia.com/palvelut",
+      "https://www.dayspaolivia.com/yhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.87101,
+    "lng": 26.70513,
+    "facebook": "https://www.facebook.com/114513249155520",
+    "embed": true
+  },
+  {
+    "id": "hiusvaino-kouvola",
+    "name": "HiusVaino",
+    "area": "kouvola",
+    "address": "Tanhuantie 1, 45150 Kouvola",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405943228",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1857708447813108"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.85656,
+    "lng": 26.694426,
+    "facebook": "https://www.facebook.com/1857708447813108",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "ekoeloa-kouvola",
+    "name": "Ekoeloa",
+    "area": "kouvola",
+    "address": "Salpausselänkatu 22, 45100 Kouvola",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://ekoeloa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505300516",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ekoeloa.fi/",
+      "https://ekoeloa.fi/yhteystiedot/",
+      "https://ekoeloa.fi/vartalohoidot-hieronnat/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.871098,
+    "lng": 26.700949,
+    "facebook": "https://www.facebook.com/575206116193536",
+    "embed": false
+  },
+  {
+    "id": "kauneus-ja-jalkahoitola-unique-kouvola",
+    "name": "Kauneus- ja jalkahoitola Unique",
+    "area": "kouvola",
+    "address": "Vanhamaantie 3-5, 47200 Kouvola",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.hoitolaunique.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hoitolaunique.fi/",
+      "https://www.hoitolaunique.fi/yhteystiedot",
+      "https://www.hoitolaunique.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.721832,
+    "lng": 26.445377,
+    "facebook": "https://www.facebook.com/1966486756930629",
+    "embed": false
+  },
+  {
+    "id": "kampaamo-annette-kouvola",
+    "name": "Kampaamo Annette",
+    "area": "kouvola",
+    "address": "Kauppakatu 1 A, 45700 Kouvola",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400558867",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/166948007092319"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.906708,
+    "lng": 26.626295,
+    "facebook": "https://www.facebook.com/166948007092319",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kynsihoitola-marilyn-kouvola",
+    "name": "Kynsihoitola Marilyn",
+    "area": "kouvola",
+    "address": "Katajakuja 21, 45700 Kouvola",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/181095715323008"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.922771,
+    "lng": 26.625013,
+    "facebook": "https://www.facebook.com/181095715323008",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hierojalle-com-kouvola",
+    "name": "Hierojalle.com",
+    "area": "kouvola",
+    "address": "Päätekatu 6, 45100 Kouvola",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hierojalle.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405362572",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hierojalle.com/",
+      "https://hierojalle.com/yhteys",
+      "https://hierojalle.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.867306,
+    "lng": 26.699968,
+    "facebook": "https://www.facebook.com/639088266202693",
+    "embed": false
+  },
+  {
+    "id": "my-place-palmu-kouvola",
+    "name": "My place Palmu",
+    "area": "kouvola",
+    "address": "Hallituskatu 7c, 45100 Kouvola",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.myplacepalmu.com/",
+    "bookingUrl": "https://varaa.timma.fi/myplacepalmu",
+    "bookingPlatform": "timma",
+    "phone": "+358451691668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.myplacepalmu.com/",
+      "https://www.myplacepalmu.com/yhteystiedot",
+      "https://www.myplacepalmu.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.866577,
+    "lng": 26.708862,
+    "facebook": "https://www.facebook.com/482568068915973",
+    "embed": true
+  },
+  {
+    "id": "kymen-hierontapalvelu-kouvola",
+    "name": "Kymen Hierontapalvelu",
+    "area": "kouvola",
+    "address": "Kauppalanaukio 3a, 45700 Kouvola",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.kymenhierontapalvelu.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405819762",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kymenhierontapalvelu.fi/",
+      "https://kymenhierontapalvelu.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.907112,
+    "lng": 26.62587,
+    "facebook": "https://www.facebook.com/169125629807901",
+    "embed": false
+  },
+  {
+    "id": "wieru-hierojat-kuusankoski-kouvola",
+    "name": "Wieru-hierojat Kuusankoski",
+    "area": "kouvola",
+    "address": "Puhjontie 17c, 45720 Kouvola",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://caritahieronta.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://caritahieronta.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.878651,
+    "lng": 26.661085,
+    "facebook": "https://www.facebook.com/668245509896830",
+    "embed": false
+  },
+  {
+    "id": "imagoal-kouvola",
+    "name": "ImaGoal",
+    "area": "kouvola",
+    "address": "Varuskuntakatu 14, 45100 Kouvola",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.imagoal.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358406650960",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://imagoal.fi/",
+      "https://imagoal.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.866791,
+    "lng": 26.689226,
+    "facebook": "https://www.facebook.com/117288484644578",
+    "embed": false
   }
 ]

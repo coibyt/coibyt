@@ -308,7 +308,8 @@
     "checkedAt": "2026-12-02",
     "lat": 60.176123,
     "lng": 24.804955,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/1722088974769423"
   },
   {
     "id": "gaia-beauty-iso-omena-matinkyla",
@@ -529,7 +530,8 @@
     "checkedAt": "2026-12-02",
     "lat": 60.218192,
     "lng": 24.812256,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/277971742327358"
   },
   {
     "id": "kauneuskeskus-saterinportti-leppavaara",
@@ -1094,7 +1096,8 @@
     "checkedAt": "2026-12-02",
     "lat": 60.214637,
     "lng": 24.826924,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/370891069657706"
   },
   {
     "id": "wellnessroom-leppavaara",
@@ -1997,7 +2000,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.217524,
     "lng": 24.786718,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/1533585580236127"
   },
   {
     "id": "vl-hair-beauty-leppavaara",
@@ -2124,7 +2128,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.162624,
     "lng": 24.736456,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/1022086471223907"
   },
   {
     "id": "salon-janika-matinkyla",
@@ -2415,7 +2420,8 @@
     "checkedAt": "2026-12-02",
     "lat": 60.218203,
     "lng": 24.814384,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/1749664001817053"
   },
   {
     "id": "m-room-matinkyla",
@@ -2456,7 +2462,8 @@
     "checkedAt": "2026-12-02",
     "lat": 60.16199,
     "lng": 24.73988,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/1908840762533671"
   },
   {
     "id": "cutters-ainoa-tapiola",
@@ -2516,7 +2523,8 @@
     "checkedAt": "2026-12-02",
     "lat": 60.218241,
     "lng": 24.808763,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/105263908040476"
   },
   {
     "id": "cutters-iso-omena-matinkyla",
@@ -2546,7 +2554,8 @@
     "checkedAt": "2026-12-02",
     "lat": 60.162621,
     "lng": 24.736672,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/105424768023371"
   },
   {
     "id": "imago-parturi-matinkyla",
@@ -2582,7 +2591,8 @@
     "checkedAt": "2026-12-03",
     "lat": 60.159605,
     "lng": 24.736081,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/863294916874640"
   },
   {
     "id": "parturi-kampaamo-mrs-m-a-leppavaara",
@@ -2660,5 +2670,1226 @@
     "lng": 24.803908,
     "embed": false,
     "facebook": "https://www.facebook.com/anndeelia.metsala"
+  },
+  {
+    "id": "parturi-kampaamo-kauneushoitola-hiuslinna-oy-espoo",
+    "name": "Parturi-Kampaamo-Kauneushoitola Hiuslinna Oy",
+    "area": "espoo",
+    "address": "Lähderanta 1, 02720 Espoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiuslinna.fi",
+    "bookingUrl": "https://varaa.timma.fi/hiuslinna",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiuslinna.fi/",
+      "https://www.hiuslinna.fi/yhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.240765,
+    "lng": 24.740807,
+    "facebook": "https://www.facebook.com/234723449937971",
+    "embed": true
+  },
+  {
+    "id": "merelay-beauty-espoo",
+    "name": "MereLay Beauty",
+    "area": "espoo",
+    "address": "Lintuvaarantie 19, 02650 Espoo",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.merelaybeauty.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.merelaybeauty.fi/",
+      "https://www.merelaybeauty.fi/yhteystiedot",
+      "https://www.merelaybeauty.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.225464,
+    "lng": 24.811714,
+    "facebook": "https://www.facebook.com/1398523353744538",
+    "embed": false
+  },
+  {
+    "id": "omnia-hius-ja-kauneuspolku-espoo",
+    "name": "Omnia Hius- ja Kauneuspolku",
+    "area": "espoo",
+    "address": "Lehtimäentie 1c, 02770 Espoo",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://kauneus.omnia.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kauneus.omnia.fi/",
+      "https://kauneus.omnia.fi/yhteystiedot/",
+      "https://kauneus.omnia.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.21381,
+    "lng": 24.654518,
+    "facebook": "https://www.facebook.com/292614407462007",
+    "embed": false
+  },
+  {
+    "id": "hairlekiini-espoo-entresse-espoo",
+    "name": "Hairlekiini Espoo Entresse",
+    "area": "espoo",
+    "address": "Kauppakeskus Entresse 2. krs, Siltakatu 11, 02770 Espoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35894128404",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/638401549641672"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.203671,
+    "lng": 24.658386,
+    "facebook": "https://www.facebook.com/638401549641672",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "piiupop-espoo",
+    "name": "PiiuPop",
+    "area": "espoo",
+    "address": "Vuoritontuntie 2, 02200 Espoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.piiupop.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358452251996",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.piiupop.fi/",
+      "https://www.piiupop.fi/yhteystiedot",
+      "https://www.piiupop.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.173004,
+    "lng": 24.764254,
+    "facebook": "https://www.facebook.com/1230603783687466",
+    "embed": false
+  },
+  {
+    "id": "hiusfashion-ompun-torppa-espoo",
+    "name": "Hiusfashion Ompun Torppa",
+    "area": "matinkyla",
+    "address": "Piispansilta 11 2.krs, 02230 Espoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://hiusfashion.fi/ompuntorppa",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358942893613",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hiusfashion.fi/liikkeet/ompuntorppa/",
+      "https://hiusfashion.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.16087,
+    "lng": 24.739433,
+    "facebook": "https://www.facebook.com/1659781217681228",
+    "embed": false
+  },
+  {
+    "id": "marin-hiuspiste-espoo",
+    "name": "Marin Hiuspiste",
+    "area": "espoo",
+    "address": "Niipperintie 3, 02920 Espoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.marinhiuspiste.fi/",
+    "bookingUrl": "https://avoinna24.fi/marinhiuspiste/reservation?branch_id=49433228-c658-11e4-bf10-03687a2ed778",
+    "bookingPlatform": "other",
+    "phone": "+358442088128",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.marinhiuspiste.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.269615,
+    "lng": 24.753996,
+    "facebook": "https://www.facebook.com/344770478928614",
+    "embed": true
+  },
+  {
+    "id": "groom-parturit-espoo",
+    "name": "GROOM Parturit",
+    "area": "espoo",
+    "address": "Ulappakatu 1, 02320 Espoo",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.groom.fi/parturi/espoo-espoonlahti-fokka/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+3584578779580",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://groom.fi/parturiliikkeet/parturi-espoonlahti-espoo/",
+      "https://groom.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.150871,
+    "lng": 24.655521,
+    "facebook": "https://www.facebook.com/1831408250236316",
+    "embed": false
+  },
+  {
+    "id": "tiukun-hiuspuoti-espoo",
+    "name": "Tiukun Hiuspuoti",
+    "area": "espoo",
+    "address": "Timpurinkuja 2, 02650 Espoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.tiukunhiuspuoti.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35895102502",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tiukunhiuspuoti.com:443/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.222332,
+    "lng": 24.813604,
+    "facebook": "https://www.facebook.com/1000778706661447",
+    "embed": false
+  },
+  {
+    "id": "golden-cut-parturi-espoo",
+    "name": "Golden Cut-parturi",
+    "area": "espoo",
+    "address": "Kirkkojärventie 10, 02770 Espoo",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400588484",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103586378020832"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.206009,
+    "lng": 24.658342,
+    "facebook": "https://www.facebook.com/103586378020832",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "suomen-urheiluhierontakeskus-espoo",
+    "name": "Suomen Urheiluhierontakeskus",
+    "area": "espoo",
+    "address": "Suomalaistentie 7, 02270 Espoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.suomenurheiluhierontakeskus.fi/fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358504645675",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.suomenurheiluhierontakeskus.fi/fi/",
+      "https://www.suomenurheiluhierontakeskus.fi/fi/yhteystiedot/",
+      "https://www.suomenurheiluhierontakeskus.fi/fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.164257,
+    "lng": 24.70055,
+    "facebook": "https://www.facebook.com/351543188632471",
+    "embed": false
+  },
+  {
+    "id": "men-style-barber-shop-espoo",
+    "name": "Men Style Barber Shop",
+    "area": "leppavaara",
+    "address": "Leppävaarankatu 12, 02600 Espoo",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358456125270",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/665705583576093"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.216869,
+    "lng": 24.810316,
+    "facebook": "https://www.facebook.com/665705583576093",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kauneushoitola-minnanhoitola-espoo",
+    "name": "Kauneushoitola Minnanhoitola",
+    "area": "espoo",
+    "address": "Norokuja 5l, 02770 Espoo",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.minnanhoitola.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://minnanhoitola.fi/",
+      "https://minnanhoitola.fi/yhteystiedot.html",
+      "https://minnanhoitola.fi/palvelut.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.195091,
+    "lng": 24.660402,
+    "facebook": "https://www.facebook.com/866045916868045",
+    "embed": false
+  },
+  {
+    "id": "maelle3113-kauneuspiste-espoo",
+    "name": "MaElle3113 Kauneuspiste",
+    "area": "espoo",
+    "address": "Harakantie 4, 02650 Espoo",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://maelle3113.fi/",
+    "bookingUrl": "https://timma.fi/maelle3113kauneuspiste",
+    "bookingPlatform": "timma",
+    "phone": "+358400583113",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://maelle3113.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.224609,
+    "lng": 24.812784,
+    "facebook": "https://www.facebook.com/852672831561262",
+    "embed": true
+  },
+  {
+    "id": "kauneus-ja-hiushoitola-anumari-espoo",
+    "name": "Kauneus- ja hiushoitola Anumari",
+    "area": "espoo",
+    "address": "Konstaapelinkatu 3 A katutaso, 02650 Espoo",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://kauneusanumari.fi/verkkokauppa",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kauneusanumari.fi/verkkokauppa",
+      "https://kauneusanumari.fi/yhteystiedot/",
+      "https://kauneusanumari.fi/kosmetologihinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.222023,
+    "lng": 24.811842,
+    "facebook": "https://www.facebook.com/472536159579709",
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-eeva-espoo",
+    "name": "Parturi- Kampaamo Eeva",
+    "area": "espoo",
+    "address": "Sammalkallionkuja 2c, 02210 Espoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.parturikampaamoeeva.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.parturikampaamoeeva.fi/",
+      "https://www.parturikampaamoeeva.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.175503,
+    "lng": 24.732161,
+    "facebook": "https://www.facebook.com/116866672212690",
+    "embed": false
+  },
+  {
+    "id": "mir-blonde-espoo",
+    "name": "Mir Blonde",
+    "area": "tapiola",
+    "address": "Tapiontori 3b, 02100 Espoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.mirblonde.fi/",
+    "bookingUrl": "https://varaa.timma.fi/mirblonde",
+    "bookingPlatform": "timma",
+    "phone": "+358442460022",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mirblonde.fi/",
+      "https://www.mirblonde.fi/yhteystiedot",
+      "https://www.mirblonde.fi/palvelut-ja-hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.17672,
+    "lng": 24.803352,
+    "facebook": "https://www.facebook.com/515379961649900",
+    "embed": true
+  },
+  {
+    "id": "parturi-opera-espoo",
+    "name": "Parturi Opera",
+    "area": "espoo",
+    "address": "Tähystäjänkatu 1, 02320 Espoo",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442403347",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/220443546631849"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.151241,
+    "lng": 24.656305,
+    "facebook": "https://www.facebook.com/220443546631849",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "eurolash-kauneussalonki-espoo",
+    "name": "Eurolash Kauneussalonki Espoo",
+    "area": "espoo",
+    "address": "Harakantie 2C, 02650 Espoo",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400369994",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/282052185286672"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.224911,
+    "lng": 24.81201,
+    "facebook": "https://www.facebook.com/282052185286672",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hei-style-barbershop-espoo",
+    "name": "Hei Style barbershop",
+    "area": "espoo",
+    "address": "Henttaan puistokatu 8A, 02250 Espoo",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358406582016",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/538792883306547"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.18848,
+    "lng": 24.742195,
+    "facebook": "https://www.facebook.com/538792883306547",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "jetset-salongit-oy-espoo",
+    "name": "Jetset Salongit Oy",
+    "area": "espoo",
+    "address": "Maininkitie 6, 02320 Espoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.jetsetsalongit.com/",
+    "bookingUrl": "https://varaa.timma.fi/jetsetsalongit",
+    "bookingPlatform": "timma",
+    "phone": "+358970025450",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jetsetsalongit.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.151993,
+    "lng": 24.646538,
+    "facebook": "https://www.facebook.com/428504483861715",
+    "embed": true
+  },
+  {
+    "id": "pieni-kulmasalonki-espoo",
+    "name": "Pieni Kulmasalonki",
+    "area": "espoo",
+    "address": "Timpurinkuja 2 (sisäänkäynti Leppävaaran raitilta, 02650 Espoo",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://kulmasalonki.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503654390",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kulmasalonki.fi/",
+      "https://kulmasalonki.fi/kosmetologin-palvelut-hinnasto-pieni-kulmasalonki-leppavaara/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.222401,
+    "lng": 24.813551,
+    "facebook": "https://www.facebook.com/103599021427454",
+    "embed": false
+  },
+  {
+    "id": "koto-salon-espoo",
+    "name": "Koto Salon",
+    "area": "espoo",
+    "address": "Kastevuorenkuja 4, 02360 Espoo",
+    "services": [
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "http://www.kotosalon.com/",
+    "bookingUrl": "https://varaa.timma.fi/customergroupsite/kotosalon",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kotosalon.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.138218,
+    "lng": 24.675167,
+    "facebook": "https://www.facebook.com/434200986671906",
+    "embed": true
+  },
+  {
+    "id": "parturi-lucky-you-espoo",
+    "name": "Parturi Lucky You",
+    "area": "espoo",
+    "address": "Jousenkaari 12Jousenkaari 12 Oravannahkatorin puoleinen pääty, 02120 Espoo",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://barbershopluckyyou.setmore.com/fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401836122",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barbershopluckyyou.setmore.com/fi"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.175915,
+    "lng": 24.790842,
+    "facebook": "https://www.facebook.com/1588395104814824",
+    "embed": false
+  },
+  {
+    "id": "hierontaespoo-info-espoo",
+    "name": "hierontaespoo info",
+    "area": "leppavaara",
+    "address": "Itsehallintotie 6, 02600 Espoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.cranion.fi/",
+    "bookingUrl": "https://nettivaraus6.ajas.fi/fi/cb125abb4bca",
+    "bookingPlatform": "other",
+    "phone": "+358504121100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cranion.fi/",
+      "https://cranion.fi/yhteystiedot/",
+      "https://cranion.fi/migreenin-hoito-hinnasto-espoo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.211132,
+    "lng": 24.822756,
+    "facebook": "https://www.facebook.com/395810230448226",
+    "embed": true
+  },
+  {
+    "id": "image-beauty-salon-espoo",
+    "name": "Image Beauty Salon",
+    "area": "espoo",
+    "address": "Kuusikallionkuja 3e, 02210 Espoo",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://imagebeauty.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.imagebeauty.fi/",
+      "https://www.imagebeauty.fi/elektrolyysipalvelu"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.175545,
+    "lng": 24.731333,
+    "facebook": "https://www.facebook.com/106441637522561",
+    "embed": false
+  },
+  {
+    "id": "hairbreak-espoo",
+    "name": "HairBreak",
+    "area": "espoo",
+    "address": "Maakirjantie 1, 02250 Espoo",
+    "services": [
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.hairbreak.fi/",
+    "bookingUrl": "https://admin.booksalon.fi/terms/privacy-policy",
+    "bookingPlatform": "booksalon",
+    "phone": "+358449808092",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairbreak.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.184074,
+    "lng": 24.74427,
+    "facebook": "https://www.facebook.com/340506949761019",
+    "embed": true
+  },
+  {
+    "id": "gleam-hair-beauty-espoo",
+    "name": "Gleam Hair & Beauty",
+    "area": "espoo",
+    "address": "Kappelikuja 6 B, 02200 Espoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.gleam.fi/",
+    "bookingUrl": "https://timma.fi/yritys/beautystudio-jk-tapiola",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.gleam.fi/",
+      "https://www.gleam.fi/yhteystiedot/",
+      "https://www.gleam.fi/Parturi_kampaamo/Parturi_kampaamo_Hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.167667,
+    "lng": 24.764456,
+    "facebook": "https://www.facebook.com/983978108427546",
+    "embed": true
+  },
+  {
+    "id": "benailed-espoo",
+    "name": "BeNailed",
+    "area": "espoo",
+    "address": "Kivenhakkaajankuja 1, Liikehuoneisto 2, 02600 Espoo",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://benailed.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358403558344",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.benailed.fi/fi/geelilakkaus/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.223061,
+    "lng": 24.81041,
+    "facebook": "https://www.facebook.com/184621522118251",
+    "embed": false
+  },
+  {
+    "id": "kauneuspiste-joanna-espoo",
+    "name": "Kauneuspiste Joanna",
+    "area": "espoo",
+    "address": "Karakalliontie 1, 02620 Espoo",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneuspistejoanna.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358453524011",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneuspistejoanna.fi/",
+      "https://www.kauneuspistejoanna.fi/yhteystiedot/",
+      "https://www.kauneuspistejoanna.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.227577,
+    "lng": 24.759722,
+    "facebook": "https://www.facebook.com/142787455791111",
+    "embed": false
+  },
+  {
+    "id": "eko-koto-espoo",
+    "name": "Eko Koto",
+    "area": "espoo",
+    "address": "Maininkitie 6 A, 02320 Espoo",
+    "services": [
+      "hieronta",
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "http://www.kotosalon.com/",
+    "bookingUrl": "https://varaa.timma.fi/customergroupsite/kotosalon",
+    "bookingPlatform": "timma",
+    "phone": "+358505434311",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kotosalon.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.151917,
+    "lng": 24.646646,
+    "facebook": "https://www.facebook.com/103779514926165",
+    "embed": true
+  },
+  {
+    "id": "beautystudiojk-espoo",
+    "name": "Beautystudiojk",
+    "area": "espoo",
+    "address": "Nuottarinne 4a, 02230 Espoo",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://beautystudiojk.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358414350588",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautystudiojk.fi/",
+      "https://beautystudiojk.fi/contacts",
+      "https://beautystudiojk.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.145088,
+    "lng": 24.7344,
+    "facebook": "https://www.facebook.com/102279971241446",
+    "embed": false
+  },
+  {
+    "id": "friends-barbershop-parturi-espoo",
+    "name": "Friends Barbershop - Parturi",
+    "area": "tapiola",
+    "address": "Tapionaukio 9 A, 02100 Espoo",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358404126045",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/320100708710260"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.176472,
+    "lng": 24.805796,
+    "facebook": "https://www.facebook.com/320100708710260",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "toporiina-haukilahti-espoo",
+    "name": "Toporiina Haukilahti",
+    "area": "espoo",
+    "address": "Ukkohauentie 11-13, 02170 Espoo",
+    "services": [
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.toporiina.fi",
+    "bookingUrl": "https://toporiina.avoinna24.fi/reservation",
+    "bookingPlatform": "other",
+    "phone": "+35894123046",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.toporiina.fi/",
+      "https://www.toporiina.fi/yhteystiedot",
+      "https://www.toporiina.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.163017,
+    "lng": 24.776539,
+    "facebook": "https://www.facebook.com/197395766937982",
+    "embed": true
+  },
+  {
+    "id": "bob-blade-espoo",
+    "name": "Bob & Blade",
+    "area": "espoo",
+    "address": "Kuninkaankartanontie 5, 02780 Espoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://hairbnb.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358452355444",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hairbnb.fi/",
+      "https://hairbnb.fi/contact-us-finnish/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.1931,
+    "lng": 24.602386,
+    "facebook": "https://www.facebook.com/339457009249299",
+    "embed": false
+  },
+  {
+    "id": "ogeriina-oy-espoo",
+    "name": "Ogeriina Oy",
+    "area": "espoo",
+    "address": "Kivenlahdenkatu 11 M, 02320 Espoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401410010",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/293370493864717"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.153214,
+    "lng": 24.633335,
+    "facebook": "https://www.facebook.com/293370493864717",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "eden-salonki-espoo",
+    "name": "Eden Salonki",
+    "area": "espoo",
+    "address": "Klippinkitie 5 A, 02780 Espoo",
+    "services": [
+      "hieronta",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://edensalonki.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://edensalonki.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.192509,
+    "lng": 24.599209,
+    "facebook": "https://www.facebook.com/572021429499516",
+    "embed": false
+  },
+  {
+    "id": "nicehair-espoo",
+    "name": "Nicehair",
+    "area": "espoo",
+    "address": "Asemakuja 1, 02770 Espoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358458818070",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/547431222056205"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.204556,
+    "lng": 24.661184,
+    "facebook": "https://www.facebook.com/547431222056205",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-hiussali-s-h-espoo",
+    "name": "Parturi-Kampaamo Hiussali S&H",
+    "area": "espoo",
+    "address": "Kivenhakkaajankuja 2, 02650 Espoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.hiussalish.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449869595",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiussalish.fi/",
+      "https://www.hiussalish.fi/yhteystiedot",
+      "https://www.hiussalish.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.222008,
+    "lng": 24.810692,
+    "facebook": "https://www.facebook.com/108971987312069",
+    "embed": false
+  },
+  {
+    "id": "viherin-fiilis-espoo",
+    "name": "Viherin Fiilis",
+    "area": "espoo",
+    "address": "Viherlaaksontie 5 B, 02710 Espoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.viherinfiilis.fi/",
+    "bookingUrl": "https://booksalon.fi/fiilis",
+    "bookingPlatform": "booksalon",
+    "phone": "+358400882296",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.viherinfiilis.fi/",
+      "https://www.viherinfiilis.fi/yhteystiedot",
+      "https://www.viherinfiilis.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.227619,
+    "lng": 24.741177,
+    "facebook": "https://www.facebook.com/100395962978824",
+    "embed": true
+  },
+  {
+    "id": "merikartanon-parturi-kampaamo-espoo",
+    "name": "Merikartanon parturi-kampaamo",
+    "area": "espoo",
+    "address": "Tyrskyvuori 6, 02320 Espoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358926064206",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2074870076147841"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.149021,
+    "lng": 24.636253,
+    "facebook": "https://www.facebook.com/2074870076147841",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "mj-barbershop-espoo",
+    "name": "Mj barbershop",
+    "area": "espoo",
+    "address": "Valakuja 2b, 02770 Espoo",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358465886719",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100161089127616"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.202637,
+    "lng": 24.66209,
+    "facebook": "https://www.facebook.com/100161089127616",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "lucky-nails-espoo",
+    "name": "Lucky Nails",
+    "area": "espoo",
+    "address": "Siltakatu 11, 02770 Espoo",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358451447696",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108901161273422"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.203705,
+    "lng": 24.659275,
+    "facebook": "https://www.facebook.com/108901161273422",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "aura-beauty-salon-spa-espoo",
+    "name": "Aura Beauty Salon & Spa",
+    "area": "espoo",
+    "address": "Sinikalliontie 4, 02630 Espoo",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://aurabeautyfi.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aurabeautyfi.com/",
+      "https://www.aurabeautyfi.com/blogi/kauneushoidot-miehille"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.204044,
+    "lng": 24.765644,
+    "facebook": "https://www.facebook.com/160627737386458",
+    "embed": false
+  },
+  {
+    "id": "suomen-hierojakoulut-oy-espoo",
+    "name": "Suomen Hierojakoulut Oy",
+    "area": "matinkyla",
+    "address": "Piispanportti 10, 02200 Espoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.suomenhierojakoulut.fi/toimipisteet/espoon-hierojakoulu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.suomenhierojakoulut.fi/yksikot/espoon-hierojakoulu/",
+      "https://www.suomenhierojakoulut.fi/hieronnan-ammattitutkinnon-nayttoon-valmistava-koulutus/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.161877,
+    "lng": 24.73921,
+    "facebook": "https://www.facebook.com/222282881133686",
+    "embed": false
+  },
+  {
+    "id": "casa-carola-espoo",
+    "name": "Casa carola",
+    "area": "espoo",
+    "address": "Meteorinkatu 5, 02210 Espoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://casacarola.wordpress.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://casacarola.wordpress.com/",
+      "https://casacarola.wordpress.com/yhteystiedot/",
+      "https://casacarola.wordpress.com/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.169022,
+    "lng": 24.733616,
+    "facebook": "https://www.facebook.com/101673964892368",
+    "embed": false
+  },
+  {
+    "id": "elixir-hieronta-espoo",
+    "name": "Elixir Hieronta",
+    "area": "espoo",
+    "address": "Merenkulkijankatu 5, 02320 Espoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.elixirhieronta.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.elixirhieronta.fi/",
+      "https://www.elixirhieronta.fi/yhteystiedot",
+      "https://www.elixirhieronta.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.148575,
+    "lng": 24.655239,
+    "facebook": "https://www.facebook.com/113258147265284",
+    "embed": false
+  },
+  {
+    "id": "kehonhuoltopuoti-espoo",
+    "name": "Kehonhuoltopuoti",
+    "area": "espoo",
+    "address": "Nurmikartanontie 5, 02920 Espoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.kehonhuoltopuoti.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400473301",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kehonhuoltopuoti.fi/",
+      "https://www.kehonhuoltopuoti.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.27697,
+    "lng": 24.74122,
+    "facebook": "https://www.facebook.com/103872491742678",
+    "embed": false
+  },
+  {
+    "id": "sason-beauty-espoo",
+    "name": "Sason Beauty",
+    "area": "espoo",
+    "address": "Iivisniemenkatu 4, 02260 Espoo",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "https://www.sasonbeauty.fi/",
+    "bookingUrl": "https://varaa.timma.fi/sasonbeauty",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sasonbeauty.fi/",
+      "https://www.sasonbeauty.fi/yhteystiedot/",
+      "https://www.sasonbeauty.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.149086,
+    "lng": 24.690718,
+    "facebook": "https://www.facebook.com/430707513453827",
+    "embed": true
   }
 ]

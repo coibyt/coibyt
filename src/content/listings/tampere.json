@@ -328,7 +328,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.492825,
     "lng": 23.817058,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/262154460316190"
   },
   {
     "id": "studio-sara-kaleva",
@@ -609,7 +610,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.495966,
     "lng": 23.758253,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/113815713700349"
   },
   {
     "id": "velvet-beauty-lounge-tampere-keskusta",
@@ -808,7 +810,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.495793,
     "lng": 23.756184,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/180599365325419"
   },
   {
     "id": "hiusvinkki-lielahti",
@@ -1206,7 +1209,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.518059,
     "lng": 23.656053,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/130788477572965"
   },
   {
     "id": "rela-hierojat-tampere-keskusta",
@@ -1332,7 +1336,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.497719,
     "lng": 23.753062,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/864862510201252"
   },
   {
     "id": "hehkunlahde-tampere-keskusta",
@@ -1393,7 +1398,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.499384,
     "lng": 23.753787,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/576552975537981"
   },
   {
     "id": "tampereen-kauneushoitola-tampere-keskusta",
@@ -2131,7 +2137,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.514882,
     "lng": 23.666487,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/151972281535963"
   },
   {
     "id": "hiusaga-niemenranta-lielahti",
@@ -2215,7 +2222,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.496129,
     "lng": 23.755786,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/102539706285582"
   },
   {
     "id": "viking-parturi-kampaamo-tampere-keskusta",
@@ -2237,7 +2245,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.498525,
     "lng": 23.765879,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/106593085818650"
   },
   {
     "id": "groom-moro-tampere-keskusta",
@@ -2364,7 +2373,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.496351,
     "lng": 23.75832,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/140905322609597"
   },
   {
     "id": "m-room-sammonkatu-kaleva",
@@ -2405,7 +2415,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.493315,
     "lng": 23.816958,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/229359721014940"
   },
   {
     "id": "brothers-barber-kaleva",
@@ -2606,7 +2617,8 @@
     "checkedAt": "2026-12-03",
     "lat": 61.496234,
     "lng": 23.770549,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/649600701570395"
   },
   {
     "id": "glohair-hameenkatu-27-tampere-keskusta",
@@ -2733,6 +2745,2819 @@
     "checkedAt": "2026-12-03",
     "lat": 61.494957,
     "lng": 23.808843,
+    "embed": true,
+    "facebook": "https://www.facebook.com/105149874348048"
+  },
+  {
+    "id": "provo-beauty-lounge-tampere",
+    "name": "Provo Beauty Lounge",
+    "area": "tampere-keskusta",
+    "address": "Laukontori 14, 33100 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.provo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.provo.fi/",
+      "https://www.provo.fi/palvelut-ja-hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.494366,
+    "lng": 23.759804,
+    "facebook": "https://www.facebook.com/344177799864",
+    "embed": false
+  },
+  {
+    "id": "turkish-barber-eren-irmak-tampere",
+    "name": "Turkish Barber Eren Irmak",
+    "area": "tampere-keskusta",
+    "address": "Hallituskatu 11, 33200 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.turkishbarber.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505774490",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.turkishbarber.fi/",
+      "https://www.turkishbarber.fi/our-services/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.496319,
+    "lng": 23.757048,
+    "facebook": "https://www.facebook.com/312819465771337",
+    "embed": false
+  },
+  {
+    "id": "holy-boys-barber-shop-tampere",
+    "name": "Holy boys barber shop",
+    "area": "tampere-keskusta",
+    "address": "Tuomiokirkonkatu 23, 33100 Tampere",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://holyboys.fi/",
+    "bookingUrl": "https://www.varaaheti.fi/holyboys/fi/demo/services%20",
+    "bookingPlatform": "varaaheti",
+    "phone": "+358405267498",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://holyboys.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.496376,
+    "lng": 23.770924,
+    "facebook": "https://www.facebook.com/272311046980355",
+    "embed": true
+  },
+  {
+    "id": "today-spa-kauneushoitola-tampere",
+    "name": "ToDay Spa kauneushoitola",
+    "area": "tampere-keskusta",
+    "address": "Kuninkaankatu 5, 33210 Tampere",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "http://www.todayspa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://todayspa.fi/",
+      "https://todayspa.fi/kasvohoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.501331,
+    "lng": 23.756147,
+    "facebook": "https://www.facebook.com/155106117879276",
+    "embed": false
+  },
+  {
+    "id": "unity-hair-beauty-tampere",
+    "name": "Unity Hair & Beauty",
+    "area": "tampere-keskusta",
+    "address": "Tammelan puistokatu 31, 33500 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.unity.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.unity.fi/",
+      "https://www.unity.fi/yhteystiedot/",
+      "https://www.unity.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.500008,
+    "lng": 23.779821,
+    "facebook": "https://www.facebook.com/2154138911542665",
+    "embed": false
+  },
+  {
+    "id": "studio-mericamilla-tampere",
+    "name": "Studio MeriCamilla",
+    "area": "tampere-keskusta",
+    "address": "Kuninkaankatu 15, 33210 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.studiomericamilla.com/",
+    "bookingUrl": "https://varaa.timma.fi/studiomericamilla",
+    "bookingPlatform": "timma",
+    "phone": "+358413191615",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.studiomericamilla.com/",
+      "http://www.studiomericamilla.com/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.499672,
+    "lng": 23.756617,
+    "facebook": "https://www.facebook.com/1867073660203117",
+    "embed": true
+  },
+  {
+    "id": "hius-kauneusstudio-lumopiste-tampere",
+    "name": "Hius & Kauneusstudio Lumopiste",
+    "area": "tampere",
+    "address": "Kuusimäenkatu 11, 33560 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.lumopiste.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lumopiste.fi/",
+      "https://www.lumopiste.fi/yhteystiedot/",
+      "https://www.lumopiste.fi/palvelut-ja-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.496994,
+    "lng": 23.847128,
+    "facebook": "https://www.facebook.com/486840858160663",
+    "embed": false
+  },
+  {
+    "id": "kampaamo-iisa-tampere",
+    "name": "Kampaamo Iisa",
+    "area": "tampere",
+    "address": "Väinölänkatu 8, 33100 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://kampaamoiisa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358442426783",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kampaamoiisa.fi/",
+      "https://kampaamoiisa.fi/yhteystiedot/",
+      "https://kampaamoiisa.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.501499,
+    "lng": 23.777878,
+    "facebook": "https://www.facebook.com/110445698045806",
+    "embed": false
+  },
+  {
+    "id": "kosmetologipalvelu-hehkumo-tampere",
+    "name": "Kosmetologipalvelu Hehkumo",
+    "area": "tampere-keskusta",
+    "address": "Satamakatu 3, 33200 Tampere",
+    "services": [
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "http://www.hehkumo.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505494110",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hehkumo.com/",
+      "https://hehkumo.com/yhteystiedot/",
+      "https://hehkumo.com/hoidot-naisille/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.495174,
+    "lng": 23.757317,
+    "facebook": "https://www.facebook.com/202735483076774",
+    "embed": false
+  },
+  {
+    "id": "jone-s-miesten-parturi-tampere",
+    "name": "Jone's -miesten parturi",
+    "area": "tampere-keskusta",
+    "address": "Kuninkaankatu 17, 33210 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.jonesbarber.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358504481005",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jonesbarber.fi/",
+      "https://www.jonesbarber.fi/yhteystiedot",
+      "https://www.jonesbarber.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.499268,
+    "lng": 23.756926,
+    "facebook": "https://www.facebook.com/1814948142067788",
+    "embed": false
+  },
+  {
+    "id": "m-room-tampere",
+    "name": "M Room",
+    "area": "tampere",
+    "address": "Insinöörinkatu 19, 33720 Tampere",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/parturit/tampere-hervanta/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358458764775",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mroom.com/fi/parturit/tampere/hervanta/",
+      "https://mroom.com/brand/fi/yhteystiedot/",
+      "https://mroom.com/fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.451744,
+    "lng": 23.848698,
+    "facebook": "https://www.facebook.com/251249518840223",
+    "embed": false
+  },
+  {
+    "id": "hairlekiini-tampere",
+    "name": "Hairlekiini",
+    "area": "tampere",
+    "address": "Pietilänkatu 2, 33720 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.hairlekiini.fi/parturi-kampaamot/tampere",
+    "bookingUrl": "https://www.varaaheti.fi/hairlekiini/fi/duo",
+    "bookingPlatform": "varaaheti",
+    "phone": "+358103272064",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairlekiini.fi/parturi-kampaamot/tampere-duo/",
+      "https://www.hairlekiini.fi/yhteystiedot/",
+      "https://www.hairlekiini.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.450706,
+    "lng": 23.852459,
+    "facebook": "https://www.facebook.com/260938930915675",
+    "embed": true
+  },
+  {
+    "id": "hiustalo-tampere",
+    "name": "Hiustalo",
+    "area": "tampere",
+    "address": "Martinpojankatu 4, 33710 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.hiustalo.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiustalo.fi/",
+      "https://www.hiustalo.fi/yhteystiedot",
+      "https://www.hiustalo.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.476158,
+    "lng": 23.839561,
+    "facebook": "https://www.facebook.com/424312254268877",
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-kauneusstoppi-vivan-tampere",
+    "name": "Parturi-Kampaamo Kauneusstoppi Vivan",
+    "area": "tampere",
+    "address": "Kuokkamaantie 2B, 33800 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405632465",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/360176676215"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.482193,
+    "lng": 23.77726,
+    "facebook": "https://www.facebook.com/360176676215",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hyvinvointistudio-divino-tampere",
+    "name": "Hyvinvointistudio Divino",
+    "area": "tampere-keskusta",
+    "address": "Aleksanterinkatu 28, 33100 Tampere",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.studiodivino.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503254777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiodivino.fi/",
+      "https://www.studiodivino.fi/yhteystiedot/",
+      "https://www.studiodivino.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.49704,
+    "lng": 23.768745,
+    "facebook": "https://www.facebook.com/484264681669578",
+    "embed": false
+  },
+  {
+    "id": "brothers-parturi-hervanta-tampere",
+    "name": "Brothers Parturi Hervanta",
+    "area": "tampere",
+    "address": "Pietilänkatu 1, 33720 Tampere",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://brothersparturi.fi/",
+    "bookingUrl": "https://timma.fi/yritys/brothers-parturi-iso-roba",
+    "bookingPlatform": "timma",
+    "phone": "+358442382925",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.brothersparturi.fi/en",
+      "https://www.brothersparturi.fi/en/services"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.450397,
+    "lng": 23.852379,
+    "facebook": "https://www.facebook.com/274182669784875",
+    "embed": true
+  },
+  {
+    "id": "hius-ja-kauneushuone-taikapiiri-tampere",
+    "name": "Hius- ja Kauneushuone Taikapiiri",
+    "area": "tampere-keskusta",
+    "address": "Keernakatu 1, 33100 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiustaikapiiri.com",
+    "bookingUrl": "https://vello.fi/wwwhiustaikapiiricom/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiustaikapiiri.com/",
+      "https://www.hiustaikapiiri.com/yhteystiedot.html",
+      "https://www.hiustaikapiiri.com/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.504799,
+    "lng": 23.759483,
+    "facebook": "https://www.facebook.com/310303879022444",
+    "embed": true
+  },
+  {
+    "id": "the-blade-hair-hair-beauty-lounge-tampere",
+    "name": "The Blade Hair, Hair & Beauty Lounge",
+    "area": "tampere",
+    "address": "Keskisenkatu 2, 33710 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.thebladehair.com/",
+    "bookingUrl": "https://timma.fi/yritys/elham-safaei",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thebladehair.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.473293,
+    "lng": 23.871908,
+    "facebook": "https://www.facebook.com/405022266594415",
+    "embed": true
+  },
+  {
+    "id": "timeless-barbershop-tampere",
+    "name": "Timeless Barbershop",
+    "area": "kaleva",
+    "address": "Timeless Barbershop, Sammonkatu 26, 33540 Tampere",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.timelessbarbershop.fi/",
+    "bookingUrl": "https://varaa.timma.fi/timelessmensbarbershop",
+    "bookingPlatform": "timma",
+    "phone": "+358503001200",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://timelessbarbershop.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.496861,
+    "lng": 23.79949,
+    "facebook": "https://www.facebook.com/657279081412389",
+    "embed": true
+  },
+  {
+    "id": "katrin-salonki-tampere",
+    "name": "Katrin Salonki",
+    "area": "tampere",
+    "address": "Kissanmaankatu 8, 33520 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/265307923575951"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.501545,
+    "lng": 23.816271,
+    "facebook": "https://www.facebook.com/265307923575951",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "makeup-studio-elinak-tampere",
+    "name": "Makeup Studio ElinaK",
+    "area": "tampere-keskusta",
+    "address": "Aleksanterinkatu 28, 33100 Tampere",
+    "services": [
+      "meikkaus"
+    ],
+    "website": "http://www.elinak.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358451601240",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.elinak.fi/",
+      "https://www.elinak.fi/yhteystiedot/",
+      "https://www.elinak.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.496868,
+    "lng": 23.768936,
+    "facebook": "https://www.facebook.com/419270474831428",
+    "embed": false
+  },
+  {
+    "id": "estradi-tampere",
+    "name": "Estradi",
+    "area": "tampere-keskusta",
+    "address": "Kauppakatu 9, 33200 Tampere",
+    "services": [
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.estradi.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35832229345",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.estradi.net/",
+      "https://www.estradi.net/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.497952,
+    "lng": 23.755848,
+    "facebook": "https://www.facebook.com/127741627238115",
+    "embed": false
+  },
+  {
+    "id": "aus-parturi-tampere",
+    "name": "Aus Parturi",
+    "area": "tampere",
+    "address": "Keskisenkatu 4 Keskisenkatu4, 33710 Tampere",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358453326593",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108296794386731"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.47332,
+    "lng": 23.872604,
+    "facebook": "https://www.facebook.com/108296794386731",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hyvanolon-hoitola-kajo-tampere",
+    "name": "Hyvanolon Hoitola Kajo",
+    "area": "tampere",
+    "address": "Isonportintie 2, 33800 Tampere",
+    "services": [
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "http://www.hoitolakajo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358452693395",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hoitolakajo.fi/",
+      "https://hoitolakajo.fi/yhteystiedot/",
+      "https://hoitolakajo.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.483009,
+    "lng": 23.78281,
+    "facebook": "https://www.facebook.com/106709164284395",
+    "embed": false
+  },
+  {
+    "id": "h-m-headmakers-tampere",
+    "name": "H&M Headmakers",
+    "area": "tampere-keskusta",
+    "address": "Hämeenpuisto 33 (A-rapun vieressä, Hämeenpuisto 33, 33200 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.headmakers.fi/",
+    "bookingUrl": "https://varaa.timma.fi/headmakers",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://headmakers.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.496544,
+    "lng": 23.752882,
+    "facebook": "https://www.facebook.com/168936146900",
+    "embed": true
+  },
+  {
+    "id": "ekokampaamo-havu-tampere",
+    "name": "Ekokampaamo Havu",
+    "area": "tampere",
+    "address": "Sepänkatu 4-8, 33230 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.ekokampaamohavu.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401659559",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ekokampaamohavu.fi/",
+      "https://ekokampaamohavu.fi/yhteystiedot/",
+      "https://ekokampaamohavu.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.500462,
+    "lng": 23.737104,
+    "facebook": "https://www.facebook.com/1978405022246335",
+    "embed": false
+  },
+  {
+    "id": "studio-hue-tampere",
+    "name": "Studio Hue",
+    "area": "tampere",
+    "address": "Juvankatu 9, 33710 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.studiohue.fi/",
+    "bookingUrl": "https://varaa.timma.fi/studiohue",
+    "bookingPlatform": "timma",
+    "phone": "+358504478204",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiohue.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.47427,
+    "lng": 23.871099,
+    "facebook": "https://www.facebook.com/760183244091693",
+    "embed": true
+  },
+  {
+    "id": "ekoparturi-kampaamo-koivu-tampere",
+    "name": "Ekoparturi-kampaamo Koivu",
+    "area": "kaleva",
+    "address": "Pellervonkatu 11, 33540 Tampere",
+    "services": [
+      "hieronta",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.ekoparturikampaamokoivu.com/",
+    "bookingUrl": "https://varaa.timma.fi/ekoparturikampaamokoivu",
+    "bookingPlatform": "timma",
+    "phone": "+35832552285",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ekoparturikampaamokoivu.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.497795,
+    "lng": 23.80592,
+    "facebook": "https://www.facebook.com/100646405278243",
+    "embed": true
+  },
+  {
+    "id": "kauneuskeskus-afrodit-tampere",
+    "name": "Kauneuskeskus Afrodit",
+    "area": "tampere-keskusta",
+    "address": "Mustanlahdenkatu 20, 33210 Tampere",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://kauneusafrodit.fi/",
+    "bookingUrl": "https://varaa.timma.fi/kauneuskeskusafrodit",
+    "bookingPlatform": "timma",
+    "phone": "+35832132226",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneusafrodit.fi/",
+      "https://www.kauneusafrodit.fi/hinnasto",
+      "https://www.kauneusafrodit.fi/kauneuspalvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.49947,
+    "lng": 23.748756,
+    "facebook": "https://www.facebook.com/780006062114759",
+    "embed": true
+  },
+  {
+    "id": "oki-s-hairstyle-tampere",
+    "name": "Oki's Hairstyle",
+    "area": "tampere-keskusta",
+    "address": "Kuninkaankatu 29, 33210 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://Www.okishairstyle.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/okishairstyleoy",
+    "bookingPlatform": "timma",
+    "phone": "+358503734234",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://okishairstyle.fi/",
+      "https://okishairstyle.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.496181,
+    "lng": 23.757988,
+    "facebook": "https://www.facebook.com/100717478065892",
+    "embed": true
+  },
+  {
+    "id": "the-spotlight-tampere",
+    "name": "The Spotlight",
+    "area": "tampere-keskusta",
+    "address": "Aleksanterinkatu 37, 33100 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.thespotlight.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400263635",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thespotlight.fi/",
+      "https://www.thespotlight.fi/yhteystiedot",
+      "https://www.thespotlight.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.495674,
+    "lng": 23.769602,
+    "facebook": "https://www.facebook.com/218296288750897",
+    "embed": false
+  },
+  {
+    "id": "metsan-hehku-tampere",
+    "name": "Metsän Hehku",
+    "area": "tampere-keskusta",
+    "address": "Tammelan puistokatu 34, 33100 Tampere",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "http://www.metsanhehku.fi/",
+    "bookingUrl": "https://varaa.timma.fi/metsanhehku",
+    "bookingPlatform": "timma",
+    "phone": "+358505167187",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.metsanhehku.fi/",
+      "https://www.metsanhehku.fi/contact",
+      "https://www.metsanhehku.fi/services"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.499481,
+    "lng": 23.779114,
+    "facebook": "https://www.facebook.com/617533804774391",
+    "embed": true
+  },
+  {
+    "id": "ekokampaamo-lahde-tampere",
+    "name": "Ekokampaamo Lähde",
+    "area": "tampere-keskusta",
+    "address": "Laukontori 4, 33100 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.ekokampaamolahde.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358452092515",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ekokampaamolahde.com/",
+      "https://www.ekokampaamolahde.com/yhteystiedot",
+      "https://www.ekokampaamolahde.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.495636,
+    "lng": 23.761036,
+    "facebook": "https://www.facebook.com/425196998315736",
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-hairstiil-niemenranta-tampere",
+    "name": "Parturi-Kampaamo HairStiil Niemenranta",
+    "area": "lielahti",
+    "address": "Niemenrannanaukio 1, 33400 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hairstiil.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400170578",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairstiil.fi/",
+      "https://www.hairstiil.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.522579,
+    "lng": 23.696053,
+    "facebook": "https://www.facebook.com/115778714464487",
+    "embed": false
+  },
+  {
+    "id": "ihonhoitokeskus-untuva-tampere",
+    "name": "Ihonhoitokeskus Untuva",
+    "area": "tampere-keskusta",
+    "address": "Lähteenkatu 11l, 33500 Tampere",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.ihonhoitokeskusuntuva.fi/",
+    "bookingUrl": "https://phorest.com/book/salons/untuva/book/consultations/form?lead_source=WEBSITE",
+    "bookingPlatform": "other",
+    "phone": "+358405113485",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ihonhoitokeskusuntuva.fi/",
+      "https://www.ihonhoitokeskusuntuva.fi/yhteystiedot/",
+      "https://www.ihonhoitokeskusuntuva.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.498295,
+    "lng": 23.78451,
+    "facebook": "https://www.facebook.com/939379596450375",
+    "embed": true
+  },
+  {
+    "id": "kauneuslaakso-tampere",
+    "name": "Kauneuslaakso",
+    "area": "tampere",
+    "address": "Kannaksenkatu 2 d, 33250 Tampere",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneuslaakso.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/kauneuslaakso",
+    "bookingPlatform": "timma",
+    "phone": "+358505549330",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneuslaakso.fi/",
+      "https://www.kauneuslaakso.fi/palvelut-ja-hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.502064,
+    "lng": 23.71081,
+    "facebook": "https://www.facebook.com/104261548763090",
+    "embed": true
+  },
+  {
+    "id": "zeni-tampere",
+    "name": "Zeni",
+    "area": "tampere-keskusta",
+    "address": "Kauppakatu 9, 33200 Tampere",
+    "services": [
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.zeni.fi/",
+    "bookingUrl": "https://booksalon.fi/zeni-kauneushoitola-mari",
+    "bookingPlatform": "booksalon",
+    "phone": "+358451221492",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://zeni.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.497963,
+    "lng": 23.75585,
+    "facebook": "https://www.facebook.com/1446704955457261",
+    "embed": true
+  },
+  {
+    "id": "roce-tampere",
+    "name": "ROCE",
+    "area": "tampere-keskusta",
+    "address": "Kuninkaankatu 10, 33210 Tampere",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.salonroce.com/",
+    "bookingUrl": "https://varaa.timma.fi/roce",
+    "bookingPlatform": "timma",
+    "phone": "+358505235247",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonroce.com/",
+      "https://www.salonroce.com/yhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.501072,
+    "lng": 23.755894,
+    "facebook": "https://www.facebook.com/1664503753639874",
+    "embed": true
+  },
+  {
+    "id": "day-spa-studio-feel-it-tampere",
+    "name": "Day Spa Studio Feel It",
+    "area": "tampere-keskusta",
+    "address": "Satakunnankatu 22 F, katutaso, 33210 Tampere",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.studiofeelit.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358404110096",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiofeelit.fi/",
+      "https://www.studiofeelit.fi/hinnasto/levi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.500595,
+    "lng": 23.757233,
+    "facebook": "https://www.facebook.com/212678693857",
+    "embed": false
+  },
+  {
+    "id": "studio-bling-tampere",
+    "name": "Studio Bling",
+    "area": "tampere-keskusta",
+    "address": "Satakunnankatu 21, 33210 Tampere",
+    "services": [
+      "meikkaus"
+    ],
+    "website": "http://www.studiobling.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358443380508",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiobling.fi/",
+      "https://studiobling.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.500214,
+    "lng": 23.756538,
+    "facebook": "https://www.facebook.com/368730339760",
+    "embed": false
+  },
+  {
+    "id": "kauneuspiste-milva-tampere",
+    "name": "Kauneuspiste Milva",
+    "area": "tampere-keskusta",
+    "address": "Tuomiokirkonkatu 15, 33100 Tampere",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.kauneuspistemilva.com/",
+    "bookingUrl": "https://timma.fi/dataprotection/kauneuspistemilva",
+    "bookingPlatform": "timma",
+    "phone": "+358407269441",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneuspistemilva.com/",
+      "https://www.kauneuspistemilva.com/contact"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.498188,
+    "lng": 23.770298,
+    "facebook": "https://www.facebook.com/333504063370238",
+    "embed": true
+  },
+  {
+    "id": "ihonhoitoklinikka-kariniemi-tampere",
+    "name": "Ihonhoitoklinikka Kariniemi",
+    "area": "tampere-keskusta",
+    "address": "Aleksanterinkatu 17, 33100 Tampere",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.klinikkakariniemi.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/klinikkakariniemi",
+    "bookingPlatform": "other",
+    "phone": "+358505710556",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://klinikkakariniemi.fi/",
+      "https://klinikkakariniemi.fi/yhteystiedot/",
+      "https://klinikkakariniemi.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.500591,
+    "lng": 23.767994,
+    "facebook": "https://www.facebook.com/130291856981452",
+    "embed": true
+  },
+  {
+    "id": "hiushoitola-heidi-tampere",
+    "name": "Hiushoitola Heidi",
+    "area": "tampere",
+    "address": "Ansakatu 5, 33520 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/763661667096071"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.502571,
+    "lng": 23.824003,
+    "facebook": "https://www.facebook.com/763661667096071",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "style-gravity-tampere",
+    "name": "Style & Gravity",
+    "area": "tampere",
+    "address": "Viertokatu 20, 33730 Tampere",
+    "services": [
+      "hieronta",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.stylegravity.fi/",
+    "bookingUrl": "https://varaa.timma.fi/stylegravity",
+    "bookingPlatform": "timma",
+    "phone": "+358452196826",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.stylegravity.fi/",
+      "https://www.stylegravity.fi/hinnasto",
+      "https://www.stylegravity.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.47678,
+    "lng": 23.926371,
+    "facebook": "https://www.facebook.com/795170857268134",
+    "embed": true
+  },
+  {
+    "id": "tanjan-salonki-tampere",
+    "name": "Tanjan Salonki",
+    "area": "tampere",
+    "address": "Palomäentie 12, 33230 Tampere",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.tanjansalonki.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tanjansalonki.fi/",
+      "https://www.tanjansalonki.fi/yhteystiedot",
+      "https://www.tanjansalonki.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.494106,
+    "lng": 23.742298,
+    "facebook": "https://www.facebook.com/102334685877077",
+    "embed": false
+  },
+  {
+    "id": "studio-anastasia-tampere",
+    "name": "Studio Anastasia",
+    "area": "tampere-keskusta",
+    "address": "Rautatienkatu 9, 33100 Tampere",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "http://www.studioanastasia.fi/",
+    "bookingUrl": "https://timma.fi/reservation/studioanastasiatampere",
+    "bookingPlatform": "timma",
+    "phone": "+358440391989",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studioanastasia.fi/",
+      "https://www.studioanastasia.fi/hinnasto/",
+      "https://www.studioanastasia.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.502239,
+    "lng": 23.770679,
+    "facebook": "https://www.facebook.com/104580045772764",
+    "embed": true
+  },
+  {
+    "id": "studio-kermas-tampere",
+    "name": "Studio Kermas",
+    "area": "kaleva",
+    "address": "Sammonkatu 29, 33540 Tampere",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.saritamattila.com/varaa",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358413651308",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.saritamattila.com/varaa",
+      "https://www.saritamattila.com/hoidot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.496845,
+    "lng": 23.802446,
+    "facebook": "https://www.facebook.com/146498655514689",
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-hairstiil-tesoma-tampere",
+    "name": "Parturi-kampaamo HairStiil Tesoma",
+    "area": "tampere",
+    "address": "Tesomankatu 1, 33310 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hairstiil.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505431401",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairstiil.fi/",
+      "https://www.hairstiil.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.504429,
+    "lng": 23.630568,
+    "facebook": "https://www.facebook.com/100788228148471",
+    "embed": false
+  },
+  {
+    "id": "beaute-ala-inkeri-tampere",
+    "name": "Beauté ala Inkeri",
+    "area": "tampere-keskusta",
+    "address": "Kauppakatu 3b, 33200 Tampere",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.beauteinkeri.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358458516666",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beauteinkeri.fi/",
+      "https://www.beauteinkeri.fi/yhteystiedot",
+      "https://www.beauteinkeri.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.498158,
+    "lng": 23.758392,
+    "facebook": "https://www.facebook.com/588456347959461",
+    "embed": false
+  },
+  {
+    "id": "la-roca-hius-ja-kauneusstudio-tampere",
+    "name": "La ROCA Hius- ja kauneusstudio",
+    "area": "tampere-keskusta",
+    "address": "Lapintie 28, 33100 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.laroca.fi/",
+    "bookingUrl": "https://booksalon.fi/la-roca-hius-ja-kauneusstudio",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.laroca.fi/",
+      "https://www.laroca.fi/yhteystiedot",
+      "https://www.laroca.fi/kampaamopalvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.505123,
+    "lng": 23.771509,
+    "facebook": "https://www.facebook.com/217460601450043",
+    "embed": true
+  },
+  {
+    "id": "hiusstudio-wave-tampere",
+    "name": "Hiusstudio Wave",
+    "area": "tampere-keskusta",
+    "address": "Mustanlahdenkatu 26, 33210 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405756633",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/171247173674567"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.498119,
+    "lng": 23.749208,
+    "facebook": "https://www.facebook.com/171247173674567",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "circle-of-excellence-tampere",
+    "name": "Circle of Excellence",
+    "area": "tampere-keskusta",
+    "address": "Satamakatu 24, 33200 Tampere",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta"
+    ],
+    "website": "http://www.circleofexcellence.rocks/varaa-aika",
+    "bookingUrl": "https://timma.fi/yritys/circle-of-excellence",
+    "bookingPlatform": "timma",
+    "phone": "+3584578366286",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.circleofexcellence.rocks/varaa-aika/",
+      "https://www.circleofexcellence.rocks/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.49445,
+    "lng": 23.746197,
+    "facebook": "https://www.facebook.com/1530243023908290",
+    "embed": true
+  },
+  {
+    "id": "nicestyle-tampere",
+    "name": "Nicestyle",
+    "area": "tampere",
+    "address": "Koivistontie 10, 33820 Tampere",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "http://www.nicestyle.fi",
+    "bookingUrl": "https://phorest.com/book/salons/nicestyle",
+    "bookingPlatform": "other",
+    "phone": "+358409606680",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nicestyle.fi/",
+      "https://www.nicestyle.fi/hinnasto.html",
+      "https://www.nicestyle.fi/hoidot-kahdelle.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.471664,
+    "lng": 23.77615,
+    "facebook": "https://www.facebook.com/106746276130667",
+    "embed": true
+  },
+  {
+    "id": "hyvinvointipalvelut-nox-tampere",
+    "name": "Hyvinvointipalvelut Nox",
+    "area": "tampere-keskusta",
+    "address": "Lapintie 3, 33100 Tampere",
+    "services": [
+      "hieronta",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hyvinvointinox.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449872484",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hyvinvointinox.com/",
+      "https://www.hyvinvointinox.com/yhteystiedot",
+      "https://www.hyvinvointinox.com/vartalohoidot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.503487,
+    "lng": 23.766436,
+    "facebook": "https://www.facebook.com/1204498632984976",
+    "embed": false
+  },
+  {
+    "id": "kauneus-ja-hyvinvointikeskus-tampere",
+    "name": "Kauneus- ja Hyvinvointikeskus Tampere",
+    "area": "tampere",
+    "address": "2krs. Kulku R-kioskin ja leipoman välissä sijaitsevasta ovesta, Lindforsinkatu 2, 33720 Tampere",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneusjahyvinvointikeskustampere.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneusjahyvinvointikeskustampere.fi/",
+      "https://www.kauneusjahyvinvointikeskustampere.fi/yhteystiedot",
+      "https://www.kauneusjahyvinvointikeskustampere.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.451077,
+    "lng": 23.847845,
+    "facebook": "https://www.facebook.com/100144482165147",
+    "embed": false
+  },
+  {
+    "id": "lumova-tampere",
+    "name": "Lumova",
+    "area": "tampere",
+    "address": "Tampereen Valtatie 15, 33100 Tampere",
+    "services": [
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "http://www.lumova.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358331382200",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lumova.fi/",
+      "https://www.lumova.fi/palvelut-ja-hinnat/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.491394,
+    "lng": 23.774891,
+    "facebook": "https://www.facebook.com/209082652439932",
+    "embed": false
+  },
+  {
+    "id": "fanfaari-tampere",
+    "name": "Fanfaari",
+    "area": "tampere-keskusta",
+    "address": "Verkatehtaankatu 11, 33100 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.fanfaari.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358400414518",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fanfaari.fi/",
+      "https://www.fanfaari.fi/yhteystiedot/",
+      "https://www.fanfaari.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.497463,
+    "lng": 23.770687,
+    "facebook": "https://www.facebook.com/2196106333940458",
+    "embed": false
+  },
+  {
+    "id": "palmaris-tampere",
+    "name": "Palmaris",
+    "area": "tampere",
+    "address": "Vestonkulma 2, 33580 Tampere",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.palmaris.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358456500242",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.palmaris.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.482601,
+    "lng": 23.908239,
+    "facebook": "https://www.facebook.com/1444784542399868",
+    "embed": false
+  },
+  {
+    "id": "studio-alessi-tampere",
+    "name": "Studio Alessi",
+    "area": "tampere",
+    "address": "Insinöörinkatu 27, 33720 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.studioalessi.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358453148116",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studioalessi.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.449654,
+    "lng": 23.850563,
+    "facebook": "https://www.facebook.com/223121835011138",
+    "embed": false
+  },
+  {
+    "id": "hiushoitola-silmu-tampere",
+    "name": "Hiushoitola Silmu",
+    "area": "tampere-keskusta",
+    "address": "Näsilinnankatu 28, 33200 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358504393030",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/391765674029265"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.497036,
+    "lng": 23.754717,
+    "facebook": "https://www.facebook.com/391765674029265",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "mimas-beauty-tampere",
+    "name": "Mimas Beauty",
+    "area": "tampere-keskusta",
+    "address": "Hallituskatu 15, 33200 Tampere",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "http://www.mimasbeauty.com/",
+    "bookingUrl": "https://booksalon.fi/mimas-beauty",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mimasbeauty.com/wordpress/",
+      "https://www.mimasbeauty.com/wordpress/hinnasto/",
+      "https://www.mimasbeauty.com/wordpress/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.496151,
+    "lng": 23.754347,
+    "facebook": "https://www.facebook.com/201132246576084",
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-sanhair-tampere",
+    "name": "Parturi-Kampaamo Sanhair",
+    "area": "tampere-keskusta",
+    "address": "Hämeenpuisto 44, 33200 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358500634883",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/365335650151386"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.491398,
+    "lng": 23.753496,
+    "facebook": "https://www.facebook.com/365335650151386",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "beautiful-you-tampere",
+    "name": "Beautiful you",
+    "area": "tampere-keskusta",
+    "address": "Kuninkaankatu 32, 33200 Tampere",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.beautifulyou.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401566151",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautifulyou.fi/",
+      "https://www.beautifulyou.fi/index.php/hydrafacial-tampere-hoidot-ja-hinnat-beautiful-you/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.496143,
+    "lng": 23.757524,
+    "facebook": "https://www.facebook.com/938304419595859",
+    "embed": false
+  },
+  {
+    "id": "nikin-beautypysakki-tampere",
+    "name": "Nikin Beautypysäkki",
+    "area": "tampere",
+    "address": "Hikivuorenkatu 18, 33710 Tampere",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.xn--nikinbeautypyskki-3qb.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358466320066",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.xn--nikinbeautypyskki-3qb.fi/",
+      "https://www.xn--nikinbeautypyskki-3qb.fi/yhteystiedot",
+      "https://www.xn--nikinbeautypyskki-3qb.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.465813,
+    "lng": 23.891148,
+    "facebook": "https://www.facebook.com/523339398034564",
+    "embed": false
+  },
+  {
+    "id": "s-team-hair-makeup-tampere",
+    "name": "S-TEAM Hair&MakeUp",
+    "area": "tampere-keskusta",
+    "address": "Aleksanterinkatu 10, 33100 Tampere",
+    "services": [
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358504525051",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100214966689153"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.501163,
+    "lng": 23.767464,
+    "facebook": "https://www.facebook.com/100214966689153",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "kung-tampere",
+    "name": "KUNG",
+    "area": "tampere-keskusta",
+    "address": "Näsilinnankatu 34, 33200 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.salonkung.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503083112",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonkung.fi/",
+      "https://www.salonkung.fi/kung-yhteys/",
+      "https://www.salonkung.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.495903,
+    "lng": 23.758186,
+    "facebook": "https://www.facebook.com/127452951144211",
+    "embed": false
+  },
+  {
+    "id": "david-parturi-tampere",
+    "name": "David parturi",
+    "area": "tampere-keskusta",
+    "address": "Rongankatu 6, 33100 Tampere",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://davidparturi.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449787243",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://davidparturi.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.500122,
+    "lng": 23.768419,
+    "facebook": "https://www.facebook.com/1915301158552014",
+    "embed": false
+  },
+  {
+    "id": "abdo-s-barber-tampere",
+    "name": "Abdo's Barber",
+    "area": "tampere",
+    "address": "Kangasalantie 118, 33730 Tampere",
+    "services": [
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401240192",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103337052594876"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.474182,
+    "lng": 23.916529,
+    "facebook": "https://www.facebook.com/103337052594876",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hair-by-n-n-hius-ja-ripsistudio-tampere",
+    "name": "Hair by N&N hius- ja ripsistudio",
+    "area": "tampere-keskusta",
+    "address": "Tammelan puistokatu 34, 33100 Tampere",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/465316863598349"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.499359,
+    "lng": 23.779299,
+    "facebook": "https://www.facebook.com/465316863598349",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "letityskampaamo-etnosalon-tampere",
+    "name": "Letityskampaamo Etnosalon",
+    "area": "tampere",
+    "address": "Käpytie 8, 33180 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.etnosaari.fi/site/etnosalon/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405378035",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.etnosaari.fi/site/etnosalon/",
+      "https://www.etnosaari.fi/site/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.50943,
+    "lng": 23.779846,
+    "facebook": "https://www.facebook.com/1816054688704773",
+    "embed": false
+  },
+  {
+    "id": "parturikeskus-s-e-tampere",
+    "name": "Parturikeskus S.E",
+    "area": "tampere-keskusta",
+    "address": "Suvantokatu 11, 33100 Tampere",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.parturikeskus.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503720002",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.parturikeskus.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.495758,
+    "lng": 23.77161,
+    "facebook": "https://www.facebook.com/190192387730548",
+    "embed": false
+  },
+  {
+    "id": "keinupuiston-parturi-kampaamo-tampere",
+    "name": "Keinupuiston parturi-kampaamo",
+    "area": "tampere",
+    "address": "Orivedenkatu 28, 33720 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358503057473",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/442152669245275"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.453941,
+    "lng": 23.841776,
+    "facebook": "https://www.facebook.com/442152669245275",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "refleksologi-ja-liikuntapalvelu-kuperkeikka-tampere",
+    "name": "Refleksologi ja liikuntapalvelu Kuperkeikka",
+    "area": "tampere-keskusta",
+    "address": "Rautatienkatu 28, 33100 Tampere",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.kuper-keikka.fi/",
+    "bookingUrl": "https://www.slotti.fi/booking/refleksologijaliikuntapalvelukuperkeikka/",
+    "bookingPlatform": "other",
+    "phone": "+358505842738",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kuper-keikka.fi/",
+      "https://www.kuper-keikka.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.495594,
+    "lng": 23.772226,
+    "facebook": "https://www.facebook.com/313265732147978",
+    "embed": true
+  },
+  {
+    "id": "flow-by-mij-tampere",
+    "name": "FLOW by MIJ",
+    "area": "tampere-keskusta",
+    "address": "Mustanlahdenkatu 20, 33210 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.flowbymij.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405388755",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.flowbymij.fi/",
+      "https://www.flowbymij.fi/yhteystiedot",
+      "https://www.flowbymij.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.499397,
+    "lng": 23.748663,
+    "facebook": "https://www.facebook.com/164170290262737",
+    "embed": false
+  },
+  {
+    "id": "zig-zag-tampere",
+    "name": "Zig Zag",
+    "area": "tampere-keskusta",
+    "address": "Rautatienkatu 26, 33100 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://zigzag.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+35832221224",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zigzag.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.495911,
+    "lng": 23.772377,
+    "facebook": "https://www.facebook.com/227842300420",
+    "embed": false
+  },
+  {
+    "id": "shine-nails-tampere",
+    "name": "Shine Nails",
+    "area": "kaleva",
+    "address": "Sammonkatu 54, 33540 Tampere",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401402033",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101015094934803"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.495239,
+    "lng": 23.808264,
+    "facebook": "https://www.facebook.com/101015094934803",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "broparturi-tampere",
+    "name": "Broparturi",
+    "area": "tampere-keskusta",
+    "address": "Itsenäisyydenkatu 15, 33500 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://broparturi.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358453330551",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://broparturi.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.499077,
+    "lng": 23.781403,
+    "facebook": "https://www.facebook.com/115287121163981",
+    "embed": false
+  },
+  {
+    "id": "lashmaker-tampere",
+    "name": "Lashmaker",
+    "area": "tampere-keskusta",
+    "address": "Hämeenpuisto 19c, 33210 Tampere",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358452056969",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1026620444195245"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.499645,
+    "lng": 23.75186,
+    "facebook": "https://www.facebook.com/1026620444195245",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "pirkanmaan-urheiluhierontacenter-tampere",
+    "name": "Pirkanmaan Urheiluhierontacenter",
+    "area": "tampere-keskusta",
+    "address": "Kuninkaankatu 21, 33210 Tampere",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.puhc.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+3584578716547",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.puhc.fi/",
+      "https://www.puhc.fi/hinnasto/",
+      "https://www.puhc.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.498211,
+    "lng": 23.757019,
+    "facebook": "https://www.facebook.com/109688333766593",
+    "embed": false
+  },
+  {
+    "id": "dick-johnson-tampere",
+    "name": "Dick Johnson",
+    "area": "tampere-keskusta",
+    "address": "Hallituskatu 9, 33200 Tampere",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://dickjohnson.fi/pages/barbershop",
+    "bookingUrl": "https://www.fresha.com/book-now/greasy-fingers-oy-hhydfgg6/all-offer?share&pId=242123",
+    "bookingPlatform": "fresha",
+    "phone": "+358401606969",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dickjohnson.fi/pages/barbershop",
+      "https://dickjohnson.fi/pages/hinnasto-barbershop"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.496391,
+    "lng": 23.758356,
+    "facebook": "https://www.facebook.com/795280633670949",
+    "embed": false
+  },
+  {
+    "id": "kenan-turkkilainen-parturi-tampere",
+    "name": "Kenan Turkkilainen Parturi",
+    "area": "tampere-keskusta",
+    "address": "Mustanlahdenkatu 20, 33210 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.turkkilainenparturi.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358504094062",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.turkkilainenparturi.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.499435,
+    "lng": 23.74877,
+    "facebook": "https://www.facebook.com/259692077532681",
+    "embed": false
+  },
+  {
+    "id": "hyvinvointipalvelut-velnessi-tampere",
+    "name": "Hyvinvointipalvelut Velnessi",
+    "area": "tampere-keskusta",
+    "address": "Papinkatu 19, 33200 Tampere",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.hyvinvointipalvelutvelnessi.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358444838357",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hyvinvointipalvelutvelnessi.fi/",
+      "https://www.hyvinvointipalvelutvelnessi.fi/hinnasto.html",
+      "https://hyvinvointipalvelutvelnessi.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.492527,
+    "lng": 23.751659,
+    "facebook": "https://www.facebook.com/545647912480216",
+    "embed": false
+  },
+  {
+    "id": "hairbytauch-tampere",
+    "name": "HairbyTauch",
+    "area": "tampere-keskusta",
+    "address": "Hallituskatu 17, 33200 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113041633955755"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.49593,
+    "lng": 23.754057,
+    "facebook": "https://www.facebook.com/113041633955755",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "body-mind-aistikas-tampere",
+    "name": "Body & Mind Aistikas",
+    "area": "tampere-keskusta",
+    "address": "Hämeenpuisto 17, 33210 Tampere",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "http://www.aistikaskauneus.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358409693108",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aistikaskauneus.fi/",
+      "https://www.aistikaskauneus.fi/yhteystiedot",
+      "https://www.aistikaskauneus.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.500008,
+    "lng": 23.751762,
+    "facebook": "https://www.facebook.com/109708797056343",
+    "embed": false
+  },
+  {
+    "id": "tantawan-thaimaalainen-hieronta-tampere",
+    "name": "Tantawan Thaimaalainen Hieronta",
+    "area": "kaleva",
+    "address": "Sarvijaakonkatu 24, 33540 Tampere",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.tantawanhieronta.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tantawanhieronta.fi/",
+      "https://www.tantawanhieronta.fi/Yhteystiedot/",
+      "https://www.tantawanhieronta.fi/Hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.49242,
+    "lng": 23.813196,
+    "facebook": "https://www.facebook.com/104683868558722",
+    "embed": false
+  },
+  {
+    "id": "hyvan-ilman-hiushuone-tampere",
+    "name": "Hyvän Ilman Hiushuone",
+    "area": "tampere",
+    "address": "Kalevan puistotie 16, 33500 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://hyvanilmankampaamo.fi/search-by-city?city=Tampere",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hyvanilmankampaamo.fi/search-by-city?city=Tampere"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.502216,
+    "lng": 23.78665,
+    "facebook": "https://www.facebook.com/427618927836818",
+    "embed": false
+  },
+  {
+    "id": "unique-raikas-tampere",
+    "name": "Unique Raikas",
+    "area": "tampere-keskusta",
+    "address": "Satamakatu 1, 33200 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.uniqueraikas.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358401547047",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.uniquehairdressing.fi/",
+      "https://www.uniquehairdressing.fi/unique-hairdressing-yhteystiedot",
+      "https://www.uniquehairdressing.fi/unique-hairdressing-hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.495049,
+    "lng": 23.758314,
+    "facebook": "https://www.facebook.com/101955124641628",
+    "embed": false
+  },
+  {
+    "id": "sunhair-tampere",
+    "name": "SunHair",
+    "area": "tampere",
+    "address": "Kalevanpuistotie 17, 33500 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358469320868",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/294202890982074"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.501415,
+    "lng": 23.78722,
+    "facebook": "https://www.facebook.com/294202890982074",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "hyvinvointihoitola-kolibrin-kosketus-tampere",
+    "name": "Hyvinvointihoitola Kolibrin Kosketus",
+    "area": "tampere",
+    "address": "Viertokatu 20, 33730 Tampere",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.kolibrinkosketus.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358408363350",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://kolibrinkosketus.fi/",
+      "http://kolibrinkosketus.fi/yhteystiedot/",
+      "http://kolibrinkosketus.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.476715,
+    "lng": 23.926365,
+    "facebook": "https://www.facebook.com/1410079192542394",
+    "embed": false
+  },
+  {
+    "id": "hierontapiste-tampere",
+    "name": "Hierontapiste",
+    "area": "tampere-keskusta",
+    "address": "Hämeenkatu 27, 33200 Tampere",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.hieroja-tampere.fi/",
+    "bookingUrl": "https://slotti.fi/booking/hierontapiste",
+    "bookingPlatform": "other",
+    "phone": "+358503880886",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hieroja-tampere.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.497234,
+    "lng": 23.755266,
+    "facebook": "https://www.facebook.com/719670068049411",
+    "embed": true
+  },
+  {
+    "id": "studio-dome-tampere",
+    "name": "Studio Dome",
+    "area": "tampere-keskusta",
+    "address": "Rautatienkatu 9, 33100 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+3584578328460",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/271407552726107"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.502251,
+    "lng": 23.770842,
+    "facebook": "https://www.facebook.com/271407552726107",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "barturi-tampere",
+    "name": "Barturi",
+    "area": "tampere",
+    "address": "Kuokkamaantie 55, 33800 Tampere",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.barturi.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.barturi.fi/",
+      "https://www.barturi.fi/yhteystiedot",
+      "https://www.barturi.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.483059,
+    "lng": 23.801912,
+    "facebook": "https://www.facebook.com/101079896423906",
+    "embed": false
+  },
+  {
+    "id": "hair-stage-tampere",
+    "name": "Hair Stage",
+    "area": "tampere-keskusta",
+    "address": "Satakunnankatu 24, 33210 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358452303803",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/119901857693879"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.500492,
+    "lng": 23.755255,
+    "facebook": "https://www.facebook.com/119901857693879",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "jatkamo-tampere",
+    "name": "Jatkamo",
+    "area": "tampere-keskusta",
+    "address": "Tuomiokirkonkatu 10, 33100 Tampere",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.jatkamo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505711964",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jatkamo.fi/",
+      "https://www.jatkamo.fi/aukiolo",
+      "https://www.jatkamo.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.502522,
+    "lng": 23.7686,
+    "facebook": "https://www.facebook.com/330425977428360",
+    "embed": false
+  },
+  {
+    "id": "mr-and-mrs-beautybar-tampere",
+    "name": "Mr and Mrs BeautyBar",
+    "area": "kaleva",
+    "address": "Petsamonkatu 14, 33500 Tampere",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.beautybars.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405734554",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautybars.fi/",
+      "https://beautybars.fi/yhteystiedot/",
+      "https://beautybars.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.500542,
+    "lng": 23.791023,
+    "facebook": "https://www.facebook.com/350819595734212",
+    "embed": false
+  },
+  {
+    "id": "lacasadebarber-tampere",
+    "name": "Lacasadebarber",
+    "area": "tampere",
+    "address": "Vuoreksen Puistokatu 96, 33870 Tampere",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.lacasadebarber.fi/",
+    "bookingUrl": "https://www.fresha.com/fi/a/la-casa-de-barber-tampere-vuoreksen-puistokatu-96-k5uc1orr/booking?menu=true&dppub=true&pId=991404",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lacasadebarber.fi/",
+      "https://www.lacasadebarber.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.430973,
+    "lng": 23.811239,
+    "facebook": "https://www.facebook.com/112865631303803",
+    "embed": false
+  },
+  {
+    "id": "wellbe-werstas-hieronta-tampere",
+    "name": "Wellbe Werstas Hieronta",
+    "area": "tampere-keskusta",
+    "address": "Erkkilänkatu 11 A-rappu, 4.kerros(hissi, 33100 Tampere",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.wellbe.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wellbe.fi/",
+      "https://www.wellbe.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.503136,
+    "lng": 23.774929,
+    "facebook": "https://www.facebook.com/104039748625207",
+    "embed": false
+  },
+  {
+    "id": "omi-nails-tampere",
+    "name": "OMI nails",
+    "area": "tampere",
+    "address": "Insinöörinkatu 27, 33720 Tampere",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358453143475",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/229705230224556"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.449707,
+    "lng": 23.850687,
+    "facebook": "https://www.facebook.com/229705230224556",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "nailsby-riina-tampere",
+    "name": "Nailsby Riina",
+    "area": "tampere-keskusta",
+    "address": "Tuomiokirkonkatu 23, 33100 Tampere",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100890154952581"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.49617,
+    "lng": 23.770971,
+    "facebook": "https://www.facebook.com/100890154952581",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "atelje-kung-tampere",
+    "name": "Atelje Kung",
+    "area": "tampere",
+    "address": "Pyynikintori 8, 33230 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://ateljekung.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358406721182",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ateljekung.fi/",
+      "https://www.ateljekung.fi/yhteystiedot",
+      "https://www.ateljekung.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.497585,
+    "lng": 23.743082,
+    "facebook": "https://www.facebook.com/1101123916409969",
+    "embed": false
+  },
+  {
+    "id": "beauty-by-anni-tampere",
+    "name": "Beauty by Anni",
+    "area": "tampere-keskusta",
+    "address": "Mustanlahdenkatu 17, 33210 Tampere",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "http://www.beautybyanni.fi/",
+    "bookingUrl": "https://booksalon.fi/beauty-by-anni",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautybyanni.fi/",
+      "https://beautybyanni.fi/hinnasto/",
+      "https://beautybyanni.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.499573,
+    "lng": 23.749327,
+    "facebook": "https://www.facebook.com/463375227160119",
+    "embed": true
+  },
+  {
+    "id": "ripsikauppa-tampere",
+    "name": "Ripsikauppa",
+    "area": "tampere-keskusta",
+    "address": "Satamakatu 4, 33200 Tampere",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "http://www.ripsikauppa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505169232",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ripsikauppa.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.494709,
+    "lng": 23.754202,
+    "facebook": "https://www.facebook.com/137631602935267",
+    "embed": false
+  },
+  {
+    "id": "paaminella-tampere",
+    "name": "Paaminella",
+    "area": "tampere-keskusta",
+    "address": "Lapintie 3, 33100 Tampere",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://paaminella.fi/",
+    "bookingUrl": "https://timma.fi/yritys/hyvinvointinox",
+    "bookingPlatform": "timma",
+    "phone": "+358418116290",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://paaminella.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.50293,
+    "lng": 23.76519,
+    "facebook": "https://www.facebook.com/101367301507888",
+    "embed": true
+  },
+  {
+    "id": "beautia-tampere",
+    "name": "Beautia",
+    "area": "tampere-keskusta",
+    "address": "Satamakatu 6, 33200 Tampere",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "http://www.beautia.fi/",
+    "bookingUrl": "https://booksalon.fi/satamakadunlikat",
+    "bookingPlatform": "booksalon",
+    "phone": "+358406588112",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautia.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.495052,
+    "lng": 23.756207,
+    "facebook": "https://www.facebook.com/169376600114603",
+    "embed": true
+  },
+  {
+    "id": "thaibundee-tampere",
+    "name": "Thaibundee",
+    "area": "tampere-keskusta",
+    "address": "Lapintie 9, 33100 Tampere",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.thaibundee.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358449992550",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.thaibundee.com/",
+      "http://www.thaibundee.com/yhteystiedot.html",
+      "http://www.thaibundee.com/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.505013,
+    "lng": 23.76824,
+    "facebook": "https://www.facebook.com/248246275350137",
+    "embed": false
+  },
+  {
+    "id": "hiusmonsteri-oy-tampere",
+    "name": "Hiusmonsteri Oy",
+    "area": "tampere-keskusta",
+    "address": "Satamakatu 3, 33200 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiusmonsteri.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hiusmonsteri",
+    "bookingPlatform": "timma",
+    "phone": "+35832534007",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusmonsteri.fi/",
+      "https://www.hiusmonsteri.fi/policies/contact-information",
+      "https://www.hiusmonsteri.fi/pages/parturipalvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.4949,
+    "lng": 23.757427,
+    "facebook": "https://www.facebook.com/501249756413131",
+    "embed": true
+  },
+  {
+    "id": "yats-hair-oy-tampere",
+    "name": "Yats Hair Oy",
+    "area": "tampere-keskusta",
+    "address": "Pyhäjärvenkatu 5, 33200 Tampere",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.yatshair.fi/",
+    "bookingUrl": "https://varaa.timma.fi/yatshairoy",
+    "bookingPlatform": "timma",
+    "phone": "+358442357050",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://yatshair.fi/",
+      "https://yatshair.fi/yhteys",
+      "https://yatshair.fi/palvelut-1-1"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.491886,
+    "lng": 23.752678,
+    "facebook": "https://www.facebook.com/937811772740238",
+    "embed": true
+  },
+  {
+    "id": "studio-blok-tampere",
+    "name": "Studio Blok",
+    "area": "tampere-keskusta",
+    "address": "Näsilinnankatu 23, 33210 Tampere",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.studioblok.fi/",
+    "bookingUrl": "https://varaa.timma.fi/studioblok",
+    "bookingPlatform": "timma",
+    "phone": "+358449855425",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studioblok.fi/",
+      "https://www.studioblok.fi/yhteystiedot",
+      "https://www.studioblok.fi/palveluhinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.498199,
+    "lng": 23.75486,
+    "facebook": "https://www.facebook.com/102378662956946",
+    "embed": true
+  },
+  {
+    "id": "autumn-rose-beauty-tampere",
+    "name": "Autumn Rose Beauty",
+    "area": "tampere",
+    "address": "Kalevan puistotie 24, 33500 Tampere",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://autumnrosebeauty.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://autumnrosebeauty.fi/",
+      "https://autumnrosebeauty.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.500607,
+    "lng": 23.78672,
+    "facebook": "https://www.facebook.com/515712181620468",
+    "embed": false
+  },
+  {
+    "id": "hieroja-tara-tampere",
+    "name": "Hieroja Tara",
+    "area": "tampere-keskusta",
+    "address": "Erkkilänkatu 11 A, 33100 Tampere",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.taralautiainen.fi/hieroja-tara/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358405310181",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.taralautiainen.fi/hieroja-tara/",
+      "https://www.taralautiainen.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.503139,
+    "lng": 23.774916,
+    "facebook": "https://www.facebook.com/1846524578936855",
+    "embed": false
+  },
+  {
+    "id": "hair-by-jutta-tampere",
+    "name": "Hair by Jutta",
+    "area": "tampere-keskusta",
+    "address": "Lapintie 9, 33100 Tampere",
+    "services": [
+      "geelikynnet",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://Hiusaga.fi/",
+    "bookingUrl": "https://varaa.timma.fi/customergroupsite/hiusaga",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hiusaga.fi/",
+      "https://hiusaga.fi/yhteystiedot/",
+      "https://hiusaga.fi/hinnasto-ja-ajanvaraus/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.505013,
+    "lng": 23.76824,
+    "facebook": "https://www.facebook.com/103056951291113",
+    "embed": true
+  },
+  {
+    "id": "hier-oja-tampere",
+    "name": "Hier-Oja",
+    "area": "kaleva",
+    "address": "Sarvijaakonkatu 32, 33540 Tampere",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hier-oja.fi/",
+    "bookingUrl": "https://slotti.fi/booking/hier-oja/",
+    "bookingPlatform": "other",
+    "phone": "+358406537532",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hier-oja.fi/",
+      "https://www.hier-oja.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.492138,
+    "lng": 23.817144,
+    "facebook": "https://www.facebook.com/103606592216969",
+    "embed": true
+  },
+  {
+    "id": "hierontapro-tampere",
+    "name": "HierontaPro",
+    "area": "lielahti",
+    "address": "Sellukatu 5, 33400 Tampere",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.hierontapro.fi/",
+    "bookingUrl": "https://varaa.timma.fi/customergroup/hierontapro",
+    "bookingPlatform": "timma",
+    "phone": "+358405658795",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hierontapro.fi:443/",
+      "https://www.hierontapro.fi:443/hinnasto",
+      "https://www.hierontapro.fi:443/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.515026,
+    "lng": 23.673372,
+    "facebook": "https://www.facebook.com/702166149932744",
     "embed": true
   }
 ]

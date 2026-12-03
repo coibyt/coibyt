@@ -638,7 +638,8 @@
     "checkedAt": "2026-12-03",
     "lat": 62.792075,
     "lng": 22.867959,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/112186491473582"
   },
   {
     "id": "hair-house-seinajoki",
@@ -814,7 +815,8 @@
     "checkedAt": "2026-12-03",
     "lat": 62.793637,
     "lng": 22.836138,
-    "embed": false
+    "embed": false,
+    "facebook": "https://www.facebook.com/876848452188215"
   },
   {
     "id": "finncut-barbershop-seinajoki",
@@ -885,5 +887,306 @@
     "lat": 62.792915,
     "lng": 22.795809,
     "embed": true
+  },
+  {
+    "id": "lara-s-hair-beauty-seinajoki",
+    "name": "Lara's Hair & Beauty",
+    "area": "seinajoki",
+    "address": "Kalevankatu 12B A 4, 60100 Seinäjoki",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.laras.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://laras.fi/",
+      "https://laras.fi/yhteystiedot.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.78965,
+    "lng": 22.83778,
+    "facebook": "https://www.facebook.com/219944214765194",
+    "embed": false
+  },
+  {
+    "id": "hoitola-raija-seinajoki",
+    "name": "Hoitola Raija",
+    "area": "seinajoki",
+    "address": "Kiilletie 4, 60510 Seinäjoki",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "http://www.hoitolaraija.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hoitolaraija.com/",
+      "https://www.hoitolaraija.com/yhteystiedot",
+      "https://www.hoitolaraija.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.806641,
+    "lng": 22.886158,
+    "facebook": "https://www.facebook.com/934666296548461",
+    "embed": false
+  },
+  {
+    "id": "koria-hair-make-up-seinajoki",
+    "name": "KORIA Hair & Make-Up",
+    "area": "seinajoki",
+    "address": "Ruukintie 88, 60100 Seinäjoki",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.koriahairmakeup.fi/",
+    "bookingUrl": "https://booksalon.fi/koria-hair-and-make-up",
+    "bookingPlatform": "booksalon",
+    "phone": "+358505712172",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.koriahairmakeup.fi/",
+      "http://www.koriahairmakeup.fi/hinnastot/",
+      "http://www.koriahairmakeup.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.77589,
+    "lng": 22.853422,
+    "facebook": "https://www.facebook.com/172048283381245",
+    "embed": true
+  },
+  {
+    "id": "hyvanolon-hoitola-auringonkukka-seinajoki",
+    "name": "Hyvänolon Hoitola Auringonkukka",
+    "area": "seinajoki",
+    "address": "Nikolaintie 2, 61100 Seinäjoki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "http://www.luonnon-kaunis.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://luonnon-kaunis.fi/",
+      "https://luonnon-kaunis.fi/yhteystiedot/",
+      "https://luonnon-kaunis.fi/kasvohoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.562531,
+    "lng": 23.061733,
+    "facebook": "https://www.facebook.com/292748420889537",
+    "embed": false
+  },
+  {
+    "id": "kipina-beauty-seinajoki",
+    "name": "Kipinä Beauty",
+    "area": "seinajoki",
+    "address": "Vapaudentie 32-34, 60100 Seinäjoki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://kipinabeauty.fi/",
+    "bookingUrl": "https://booksalon.fi/kipina-beauty",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kipinabeauty.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.969177,
+    "lng": 23.02059,
+    "facebook": "https://www.facebook.com/1770477383215397",
+    "embed": true
+  },
+  {
+    "id": "royal-beauty-spa-seinajoki",
+    "name": "Royal Beauty Spa",
+    "area": "seinajoki",
+    "address": "Kauppakatu 12, 60100 Seinäjoki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.royalbeautyspa.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/royalbeautyspasjk/locations",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.royalbeautyspa.fi/",
+      "https://www.royalbeautyspa.fi/palvelut-1"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.789291,
+    "lng": 22.841507,
+    "facebook": "https://www.facebook.com/101176982881965",
+    "embed": true
+  },
+  {
+    "id": "baeby-seinajoki",
+    "name": "BAEBY",
+    "area": "seinajoki",
+    "address": "Ammattikoulunkatu 2, 60100 Seinäjoki",
+    "services": [
+      "geelikynnet",
+      "kampaamo"
+    ],
+    "website": "http://www.baeby.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358505573673",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://baeby.fi/",
+      "https://baeby.fi/kampaamopalvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.784782,
+    "lng": 22.842699,
+    "facebook": "https://www.facebook.com/548965638292524",
+    "embed": false
+  },
+  {
+    "id": "marzucca-hairstudio-seinajoki",
+    "name": "Marzucca Hairstudio",
+    "area": "seinajoki",
+    "address": "Kaukolanraitti 43, 61400 Seinäjoki",
+    "services": [
+      "kampaamo"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358451373730",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104070302556224"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.944653,
+    "lng": 22.525911,
+    "facebook": "https://www.facebook.com/104070302556224",
+    "openData": true,
+    "embed": false
+  },
+  {
+    "id": "glamart-seinajoki",
+    "name": "GlamArt",
+    "area": "seinajoki",
+    "address": "GlamArt Keskuskatu 11., 60100 Seinäjoki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "http://www.glamartboutique.fi/",
+    "bookingUrl": "https://booksalon.fi/glamart-boutique-kauneushoitola",
+    "bookingPlatform": "booksalon",
+    "phone": "+358413123447",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.glamartboutique.fi/",
+      "https://www.glamartboutique.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.790844,
+    "lng": 22.837488,
+    "facebook": "https://www.facebook.com/101861325264164",
+    "embed": true
+  },
+  {
+    "id": "pp-hieronta-seinajoki",
+    "name": "PP-Hieronta",
+    "area": "seinajoki",
+    "address": "Erkinraitti 4, 60200 Seinäjoki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://pp-hieronta.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pp-hieronta.fi/",
+      "https://pp-hieronta.fi/yhteystiedot/",
+      "https://pp-hieronta.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.767921,
+    "lng": 22.850227,
+    "facebook": "https://www.facebook.com/101728665705920",
+    "embed": false
+  },
+  {
+    "id": "lihaspaja-seinajoki",
+    "name": "Lihaspaja",
+    "area": "seinajoki",
+    "address": "Huhtalantie 2, 60220 Seinäjoki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.lihaspaja.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358415751478",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.lihaspaja.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.783108,
+    "lng": 22.822578,
+    "facebook": "https://www.facebook.com/332464329942641",
+    "embed": false
+  },
+  {
+    "id": "koulutettu-hieroja-jorma-nieminen-seinajoki",
+    "name": "Koulutettu hieroja Jorma Nieminen",
+    "area": "seinajoki",
+    "address": "Yrittäjäntie 12, 60100 Seinäjoki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.hierontanieminen.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358451562492",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hierontanieminen.fi/",
+      "https://www.hierontanieminen.fi/contact"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 62.78931,
+    "lng": 22.879614,
+    "facebook": "https://www.facebook.com/214285242593717",
+    "embed": false
   }
 ]
