@@ -19,6 +19,7 @@ import {
   PLATFORM_NAME,
   PROFILE_STRINGS,
   chatLink,
+  messengerLink,
   findListing,
   fmtDate,
   fmtMoney,
@@ -125,6 +126,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
               const chat = chatLink(m, l);
               return chat ? <ChatButton id={l.id} app={chat.app} href={chat.href} lang={lang} /> : null;
             })()}
+            {l.facebook && <ChatButton id={l.id} app="messenger" href={messengerLink(l) ?? l.facebook} lang={lang} />}
             {l.phone && (
               <a href={`tel:${l.phone.replace(/[^\d+]/g, "")}`} className="rounded-full border border-white/30 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/10">
                 {s.call} {l.phone}

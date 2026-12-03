@@ -14,11 +14,13 @@ import vantaa from "@/content/listings/vantaa.json";
 import daNang from "@/content/listings/da-nang.json";
 import haiPhong from "@/content/listings/hai-phong.json";
 import canTho from "@/content/listings/can-tho.json";
+import hue from "@/content/listings/hue.json";
+import vungTau from "@/content/listings/vung-tau.json";
 
 /** The kind of service; also the Finnish market's URL slug. */
 export type ServiceSlug = "ripsienpidennykset" | "geelikynnet" | "hieronta" | "kasvohoidot" | "kampaamo" | "parturi" | "meikkaus";
 export type Lang = "vi" | "en" | "fi";
-export type MarketId = "fi" | "vn" | "hn" | "dn" | "hp" | "ct" | "espoo" | "vantaa";
+export type MarketId = "fi" | "vn" | "hn" | "dn" | "hp" | "ct" | "hue" | "vt" | "espoo" | "vantaa";
 type L = Record<Lang, string>;
 
 export interface ListingPrice {
@@ -49,6 +51,8 @@ export interface Listing {
   lng?: number | null;
   /** The point is only known to be on the salon's street, not at its door. */
   approx?: boolean;
+  /** The salon's own Facebook page. */
+  facebook?: string;
   /** The booking page allows being shown in a frame (checked 2026-12-02); chat links never. */
   embed?: boolean;
 }
@@ -322,6 +326,7 @@ export const MARKETS: Record<MarketId, Market> = {
     currency: "VND",
     areas: ["le-chan", "ngo-quyen", "hong-bang", "hai-an"],
     services: {
+      "noi-mi": "ripsienpidennykset",
       "lam-nail": "geelikynnet",
       massage: "hieronta",
       "cham-soc-da-mat": "kasvohoidot",
@@ -345,6 +350,71 @@ export const MARKETS: Record<MarketId, Market> = {
       "hai-an": [20.835, 106.715],
     },
     cityTail: { vi: "Hải Phòng", en: "Hai Phong", fi: "Hai Phong" },
+    names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
+    phrases: { "lam-nail": { vi: "nail" } },
+  },
+  // Huế.
+  hue: {
+    id: "hue",
+    base: "/salon",
+    profileBase: "/tiem",
+    city: "hue",
+    currency: "VND",
+    areas: ["thuan-hoa", "phu-xuan"],
+    services: {
+      "noi-mi": "ripsienpidennykset",
+      "lam-nail": "geelikynnet",
+      massage: "hieronta",
+      "cham-soc-da-mat": "kasvohoidot",
+      "lam-toc": "kampaamo",
+      "cat-toc-nam": "parturi",
+    },
+    listings: hue as Listing[],
+    varaaai: {},
+    placeNames: {
+      hue: { vi: "Huế", en: "Hue", fi: "Hue" },
+      "thuan-hoa": { vi: "Thuận Hóa", en: "Thuan Hoa", fi: "Thuan Hoa" },
+      "phu-xuan": { vi: "Phú Xuân", en: "Phu Xuan", fi: "Phu Xuan" },
+    },
+    centers: {
+      hue: [16.463, 107.59],
+      "thuan-hoa": [16.457, 107.595],
+      "phu-xuan": [16.475, 107.577],
+    },
+    cityTail: { vi: "Huế", en: "Hue", fi: "Hue" },
+    names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
+    phrases: { "lam-nail": { vi: "nail" } },
+  },
+  // Vũng Tàu.
+  vt: {
+    id: "vt",
+    base: "/salon",
+    profileBase: "/tiem",
+    city: "vung-tau",
+    currency: "VND",
+    areas: ["trung-tam-vung-tau", "tam-thang", "rach-dua"],
+    services: {
+      "lam-nail": "geelikynnet",
+      massage: "hieronta",
+      "cham-soc-da-mat": "kasvohoidot",
+      "lam-toc": "kampaamo",
+      "cat-toc-nam": "parturi",
+    },
+    listings: vungTau as Listing[],
+    varaaai: {},
+    placeNames: {
+      "vung-tau": { vi: "Vũng Tàu", en: "Vung Tau", fi: "Vung Tau" },
+      "trung-tam-vung-tau": { vi: "Trung tâm Vũng Tàu", en: "Vung Tau centre", fi: "Vung Tau centre" },
+      "tam-thang": { vi: "Tam Thắng", en: "Tam Thang", fi: "Tam Thang" },
+      "rach-dua": { vi: "Rạch Dừa", en: "Rach Dua", fi: "Rach Dua" },
+    },
+    centers: {
+      "vung-tau": [10.355, 107.085],
+      "trung-tam-vung-tau": [10.346, 107.078],
+      "tam-thang": [10.362, 107.095],
+      "rach-dua": [10.4, 107.115],
+    },
+    cityTail: { vi: "Vũng Tàu", en: "Vung Tau", fi: "Vung Tau" },
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
     phrases: { "lam-nail": { vi: "nail" } },
   },
@@ -759,6 +829,8 @@ const CITY_MATCH: Record<MarketId, RegExp> = {
   dn: /[dđ][aà]\s*n[aẵ]ng/i,
   hp: /h[aả]i\s*ph[oò]ng/i,
   ct: /c[aầ]n\s*th[oơ]/i,
+  hue: /(^|[\s,])hu[eế](?=$|[\s,])/i,
+  vt: /v[uũ]ng\s*t[aà]u/i,
   vn: /h[oồ]\s*ch[ií]\s*minh|hcm|s[aà]i\s*g[oò]n/i,
 };
 
@@ -951,6 +1023,14 @@ export function chatLink(m: Market, l: Listing): { app: "zalo" | "whatsapp"; hre
   return /^358(4\d|50)\d{5,8}$/.test(d) ? { app: "whatsapp", href: `https://wa.me/${d}` } : null;
 }
 
+/** Opens a Messenger chat with the salon's Facebook page. */
+export function messengerLink(l: Listing): string | null {
+  if (!l.facebook) return null;
+  const u = new URL(l.facebook);
+  const page = u.searchParams.get("id") ?? u.pathname.split("/")[1];
+  return page ? `https://m.me/${page}` : null;
+}
+
 /** Where a map opened for this salon should center: the salon itself, else its area. */
 export function mapFocus(m: Market, l: Listing): [number, number] {
   return typeof l.lat === "number" && typeof l.lng === "number" ? [l.lat, l.lng] : (m.centers[l.area] ?? m.centers[m.city]);
@@ -966,7 +1046,7 @@ export function fiMarketForListing(id: string): "fi" | "espoo" | "vantaa" {
 }
 
 /** The Vietnamese cities besides Ho Chi Minh City ("vn"). */
-const OTHER_VN = ["hn", "dn", "hp", "ct"] as const;
+const OTHER_VN = ["hn", "dn", "hp", "ct", "hue", "vt"] as const;
 type VnMarketId = "vn" | (typeof OTHER_VN)[number];
 
 /** Which Vietnamese city a /salon/… place slug belongs to. */

@@ -201,7 +201,8 @@
     "checkedAt": "2026-12-03",
     "embed": false,
     "lat": 20.852349,
-    "lng": 106.683994
+    "lng": 106.683994,
+    "facebook": "https://www.facebook.com/truongthospa"
   },
   {
     "id": "tham-my-moc-linh-ngo-quyen",
@@ -240,6 +241,7 @@
     "embed": false,
     "lat": 20.864166,
     "lng": 106.695042,
+    "facebook": "https://www.facebook.com/100005730850057",
     "approx": true
   },
   {
@@ -302,6 +304,7 @@
     "embed": false,
     "lat": 20.82966,
     "lng": 106.719462,
+    "facebook": "https://www.facebook.com/100005730850057",
     "approx": true
   },
   {
@@ -345,6 +348,7 @@
     "embed": false,
     "lat": 20.832096,
     "lng": 106.690044,
+    "facebook": "https://www.facebook.com/herhaiphong",
     "approx": true
   },
   {
@@ -368,6 +372,7 @@
     "embed": false,
     "lat": 20.85111,
     "lng": 106.680414,
+    "facebook": "https://www.facebook.com/Thammykangnam",
     "approx": true
   },
   {
@@ -398,7 +403,8 @@
     "checkedAt": "2026-12-03",
     "embed": false,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "facebook": "https://www.facebook.com/thammyvienngocdungtm"
   },
   {
     "id": "menard-vincom-ngo-quyen",
@@ -428,6 +434,7 @@
     "embed": false,
     "lat": 20.866574,
     "lng": 106.701566,
+    "facebook": "https://www.facebook.com/1422088968011382",
     "approx": true
   },
   {
@@ -452,6 +459,7 @@
     "embed": false,
     "lat": 20.855861,
     "lng": 106.676684,
+    "facebook": "https://www.facebook.com/thammyviendrspiller",
     "approx": true
   },
   {
@@ -482,6 +490,7 @@
     "embed": false,
     "lat": 20.842341,
     "lng": 106.711277,
+    "facebook": "https://www.facebook.com/1422088968011382",
     "approx": true
   },
   {
@@ -526,6 +535,7 @@
     "embed": false,
     "lat": 20.852699,
     "lng": 106.678209,
+    "facebook": "https://www.facebook.com/profile.php?id=61574747708369",
     "approx": true
   },
   {
@@ -570,6 +580,7 @@
     "embed": true,
     "lat": 20.858224,
     "lng": 106.688652,
+    "facebook": "https://www.facebook.com/nhattamhairsalon",
     "approx": true
   },
   {
@@ -613,6 +624,7 @@
     "embed": true,
     "lat": 20.841355,
     "lng": 106.694023,
+    "facebook": "https://www.facebook.com/30shineofficial",
     "approx": true
   },
   {
@@ -656,6 +668,198 @@
     "embed": false,
     "lat": 20.852976,
     "lng": 106.678049,
+    "approx": true
+  },
+  {
+    "id": "chang-chic-noi-mi-le-chan",
+    "name": "Chang Chic Nối Mi",
+    "area": "le-chan",
+    "address": "SB 1.05 Vinhome Marina, An Biên, Hải Phòng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.facebook.com/ChangChicEyelash",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+84 85 599 9256",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/ChangChicEyelash"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "facebook": "https://www.facebook.com/ChangChicEyelash",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "hami-eyelash-noi-mi-dep-hai-phong-ngo-quyen",
+    "name": "HAMI Eyelash - Nối Mi Đẹp Hải Phòng",
+    "area": "ngo-quyen",
+    "address": "6/119 Trần Phú, Cầu Đất, Ngô Quyền, Hải Phòng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.facebook.com/eyelashbyhami",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/eyelashbyhami"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "facebook": "https://www.facebook.com/eyelashbyhami",
+    "lat": 20.8586,
+    "lng": 106.686667,
+    "approx": true
+  },
+  {
+    "id": "mm-beaute-eyelash-mom-miss-ngo-quyen",
+    "name": "Mm Beauté Eyelash - Móm Miss",
+    "area": "ngo-quyen",
+    "address": "89 Lê Lợi (ngã 3 Phạm Minh Đức), Hải Phòng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.facebook.com/mommisbeauty",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/mommisbeauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "facebook": "https://www.facebook.com/mommisbeauty",
+    "lat": 20.85634,
+    "lng": 106.69031,
+    "approx": true
+  },
+  {
+    "id": "nails-mi-design-hai-phong-le-chan",
+    "name": "Nails Mi Design Hải Phòng",
+    "area": "le-chan",
+    "address": "538 Thiên Lôi, Vĩnh Niệm, Lê Chân, Hải Phòng",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/EyelashThuMinh",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/EyelashThuMinh"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "facebook": "https://www.facebook.com/EyelashThuMinh",
+    "lat": 20.829173,
+    "lng": 106.679858,
+    "approx": true
+  },
+  {
+    "id": "thu-mi-eyelash-academy-le-chan",
+    "name": "Thu Mị Eyelash Academy",
+    "area": "le-chan",
+    "address": "Tầng 2, 207 Hàng Kênh, Hải Phòng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": "https://www.facebook.com/profile.php?id=100038029405117",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/profile.php?id=100038029405117"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "facebook": "https://www.facebook.com/profile.php?id=100038029405117",
+    "lat": 20.847773,
+    "lng": 106.685565,
+    "approx": true
+  },
+  {
+    "id": "annspa-goi-dau-massage-duong-sinh-hong-bang",
+    "name": "AnnSpa Gội Đầu Massage Dưỡng Sinh",
+    "area": "hong-bang",
+    "address": "Manhattan 14-06, Vinhomes Imperia, Thượng Lý, Hồng Bàng, Hải Phòng",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.facebook.com/annspagoidauduongsinh",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/annspagoidauduongsinh"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "facebook": "https://www.facebook.com/annspagoidauduongsinh",
+    "lat": 20.864693,
+    "lng": 106.662273,
+    "approx": true
+  },
+  {
+    "id": "nhat-tam-hair-salon-hai-phong-ngo-quyen",
+    "name": "Nhật Tâm Hair Salon Hải Phòng",
+    "area": "ngo-quyen",
+    "address": "113 Lương Khánh Thiện, Ngô Quyền, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/profile.php?id=61563365497600",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/profile.php?id=61563365497600"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "facebook": "https://www.facebook.com/profile.php?id=61563365497600",
+    "lat": 20.858224,
+    "lng": 106.688332,
+    "approx": true
+  },
+  {
+    "id": "van-uy-hair-salon-hai-an",
+    "name": "Văn Uy Hair Salon",
+    "area": "hai-an",
+    "address": "130 Phương Lưu 1, Đông Hải 1, Hải An, Hải Phòng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": "https://www.facebook.com/vanuyhairsalonhaiphong",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/vanuyhairsalonhaiphong"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "facebook": "https://www.facebook.com/vanuyhairsalonhaiphong",
+    "lat": 20.853791,
+    "lng": 106.713422,
     "approx": true
   }
 ]

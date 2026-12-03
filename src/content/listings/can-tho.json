@@ -28,6 +28,7 @@
     "embed": false,
     "lat": 10.032239,
     "lng": 105.781031,
+    "facebook": "https://www.facebook.com/thammyviennguyendu.vn",
     "approx": true
   },
   {
@@ -65,6 +66,7 @@
     "embed": false,
     "lat": 10.060169,
     "lng": 105.765339,
+    "facebook": "https://www.facebook.com/truong.thi.thanh.tam.335489",
     "approx": true
   },
   {
@@ -124,6 +126,7 @@
     "embed": false,
     "lat": 10.032366,
     "lng": 105.753733,
+    "facebook": "https://www.facebook.com/do.loan3769",
     "approx": true
   },
   {
@@ -353,6 +356,7 @@
     "embed": false,
     "lat": 10.044954,
     "lng": 105.775008,
+    "facebook": "https://www.facebook.com/tuspacantho",
     "approx": true
   },
   {
@@ -440,6 +444,7 @@
     "embed": false,
     "lat": 10.021283,
     "lng": 105.785045,
+    "facebook": "https://www.facebook.com/kimspabeautyrelax",
     "approx": true
   },
   {
@@ -502,6 +507,7 @@
     "embed": false,
     "lat": 10.042432,
     "lng": 105.782947,
+    "facebook": "https://www.facebook.com/spacanthomochoa",
     "approx": true
   },
   {
@@ -587,6 +593,7 @@
     "embed": false,
     "lat": 10.023002,
     "lng": 105.756063,
+    "facebook": "https://www.facebook.com/pattayathaispaduongsinh",
     "approx": true
   },
   {
@@ -629,7 +636,8 @@
     "checkedAt": "2026-12-03",
     "embed": false,
     "lat": 10.030658,
-    "lng": 105.787763
+    "lng": 105.787763,
+    "facebook": "https://www.facebook.com/100087440064081"
   },
   {
     "id": "spa-kim-ngan-cai-rang",
@@ -691,6 +699,7 @@
     "embed": false,
     "lat": 10.007557,
     "lng": 105.776888,
+    "facebook": "https://www.facebook.com/profile.php?id=61594707740461",
     "approx": true
   },
   {
@@ -756,6 +765,7 @@
     "embed": true,
     "lat": 10.032653,
     "lng": 105.774506,
+    "facebook": "https://www.facebook.com/trakyhair6868",
     "approx": true
   },
   {
@@ -867,7 +877,8 @@
     "checkedAt": "2026-12-03",
     "embed": true,
     "lat": 10.026188,
-    "lng": 105.776166
+    "lng": 105.776166,
+    "facebook": "https://www.facebook.com/30shineofficial"
   },
   {
     "id": "30shine-161-nguyen-van-cu-ninh-kieu",
@@ -910,6 +921,7 @@
     "embed": true,
     "lat": 10.032643,
     "lng": 105.753893,
+    "facebook": "https://www.facebook.com/30shineofficial",
     "approx": true
   },
   {
@@ -953,6 +965,7 @@
     "embed": false,
     "lat": 10.041239,
     "lng": 105.779818,
+    "facebook": "https://www.facebook.com/DongTayBarbershopTocNamDep",
     "approx": true
   },
   {
@@ -994,8 +1007,10 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": false,
-    "lat": null,
-    "lng": null
+    "lat": 10.020873,
+    "lng": 105.769717,
+    "facebook": "https://www.facebook.com/DongTayBarbershopTocNamDep",
+    "approx": true
   },
   {
     "id": "dong-tay-barbershop-77-pham-ngu-lao-ninh-kieu",
@@ -1038,6 +1053,7 @@
     "embed": false,
     "lat": 10.044954,
     "lng": 105.775328,
+    "facebook": "https://www.facebook.com/DongTayBarbershopTocNamDep",
     "approx": true
   },
   {
@@ -1081,6 +1097,7 @@
     "embed": false,
     "lat": 10.089553,
     "lng": 105.728748,
+    "facebook": "https://www.facebook.com/DongTayBarbershopTocNamDep",
     "approx": true
   },
   {
@@ -1121,8 +1138,10 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": true,
-    "lat": null,
-    "lng": null
+    "lat": 10.017474,
+    "lng": 105.761307,
+    "facebook": "https://www.facebook.com/huuthanhbarbershop",
+    "approx": true
   },
   {
     "id": "huu-thanh-barber-shop-mac-thien-tich-ninh-kieu",
@@ -1164,6 +1183,7 @@
     "embed": true,
     "lat": 10.028972,
     "lng": 105.777004,
+    "facebook": "https://www.facebook.com/huuthanhbarbershop",
     "approx": true
   },
   {
@@ -1187,8 +1207,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": true,
-    "lat": null,
-    "lng": null
+    "lat": 10.020873,
+    "lng": 105.770037,
+    "approx": true
   },
   {
     "id": "bb-barber-shop-mac-thien-tich-ninh-kieu",
@@ -1232,8 +1253,9 @@
     ],
     "checkedAt": "2026-12-03",
     "embed": false,
-    "lat": null,
-    "lng": null
+    "lat": 10.02115,
+    "lng": 105.769877,
+    "approx": true
   },
   {
     "id": "crewbarber-binh-thuy",
@@ -1256,6 +1278,31 @@
     "embed": false,
     "lat": 10.053997,
     "lng": 105.758715,
+    "approx": true
+  },
+  {
+    "id": "an-eyelash-ninh-kieu",
+    "name": "AN Eyelash",
+    "area": "ninh-kieu",
+    "address": "108/49/42 đường 30/4, phường An Phú, Ninh Kiều, Cần Thơ",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": "https://www.facebook.com/profile.php?id=100076197402252",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/profile.php?id=100076197402252"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "facebook": "https://www.facebook.com/profile.php?id=100076197402252",
+    "lat": 10.02115,
+    "lng": 105.769557,
     "approx": true
   }
 ]

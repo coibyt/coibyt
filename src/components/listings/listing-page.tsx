@@ -31,6 +31,7 @@ import {
   bannerFor,
   mapFocus,
   chatLink,
+  messengerLink,
   otherCityLinks,
   pageHeading,
   pagePath,
@@ -203,6 +204,7 @@ function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; servic
           const chat = chatLink(m, l);
           return chat ? <ChatButton id={l.id} app={chat.app} href={chat.href} lang={lang} /> : null;
         })()}
+        {l.facebook && <ChatButton id={l.id} app="messenger" href={messengerLink(l) ?? l.facebook} lang={lang} />}
         {l.phone && (
           <a href={`tel:${l.phone.replace(/[^\d+]/g, "")}`} className="rounded-full px-3 py-2 text-sm font-medium text-ink-600 hover:text-primary-700">
             {t.call} {l.phone}

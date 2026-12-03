@@ -1,0 +1,551 @@
+[
+  {
+    "id": "may-spa-trung-tam-vung-tau",
+    "name": "Mây Spa",
+    "area": "trung-tam-vung-tau",
+    "address": "33 Nam Kỳ Khởi Nghĩa, P Vũng Tàu, Tp Hồ Chí Minh",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": "https://massagevungtaumayspa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "02543513879",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Body Tinh Dầu 60 phút",
+        "amount": 300000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Body Đá Nóng 75 phút",
+        "amount": 380000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm Sóc Mặt Cơ Bản 60 phút",
+        "amount": 250000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://massagevungtaumayspa.com/",
+    "sourceUrls": [
+      "https://massagevungtaumayspa.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.348023,
+    "lng": 107.085005,
+    "facebook": "https://www.facebook.com/profile.php?id=100063699414394",
+    "approx": true
+  },
+  {
+    "id": "quyen-cat-spa-tam-thang",
+    "name": "Quyên Cát Vũng Tàu",
+    "area": "tam-thang",
+    "address": "209 Thống Nhất Mới, Phường Tam Thắng, TP Hồ Chí Minh",
+    "services": [
+      "massage"
+    ],
+    "website": "https://quyencat.com/",
+    "bookingUrl": "https://quyencat.com/#dat-lich",
+    "bookingPlatform": "own",
+    "phone": "0828499111",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage toàn thân tinh dầu 60 phút",
+        "amount": 299000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage toàn thân đá nóng 60 phút",
+        "amount": 329000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage chân 60 phút",
+        "amount": 289000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://quyencat.com/language/vi/bang-gia-massage-body-vung-tau/",
+    "sourceUrls": [
+      "https://quyencat.com/language/vi/bang-gia-massage-body-vung-tau/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.349738,
+    "lng": 107.084147,
+    "approx": true
+  },
+  {
+    "id": "quyen-cat-spa-chi-nhanh-2-trung-tam",
+    "name": "Quyên Cát Vũng Tàu, chi nhánh 2",
+    "area": "trung-tam-vung-tau",
+    "address": "17 Ba Cu, Phường Vũng Tàu, TP Hồ Chí Minh",
+    "services": [
+      "massage"
+    ],
+    "website": "https://quyencat.com/",
+    "bookingUrl": "https://quyencat.com/#dat-lich",
+    "bookingPlatform": "own",
+    "phone": "0828799111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://quyencat.com/language/vi/bang-gia-massage-body-vung-tau/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.35157,
+    "lng": 107.079576,
+    "approx": true
+  },
+  {
+    "id": "spa-88-tam-thang",
+    "name": "Spa 88",
+    "area": "tam-thang",
+    "address": "159 Thống Nhất, Vũng Tàu, Bà Rịa - Vũng Tàu",
+    "services": [
+      "massage"
+    ],
+    "website": "https://spa88vungtau.info/",
+    "bookingUrl": "https://spa88vungtau.info/",
+    "bookingPlatform": "own",
+    "phone": "0888281003",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage body 60 phút",
+        "amount": 290000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage body 90 phút",
+        "amount": 430000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://spa88vungtau.info/massage-body",
+    "sourceUrls": [
+      "https://spa88vungtau.info/massage-body"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.349738,
+    "lng": 107.084467,
+    "facebook": "https://www.facebook.com/massagevungtau.spa88",
+    "approx": true
+  },
+  {
+    "id": "lam-kieu-spa-trung-tam",
+    "name": "Lâm Kiều Spa & Beauty",
+    "area": "trung-tam-vung-tau",
+    "address": "221 Xô Viết Nghệ Tĩnh, P. Vũng Tàu, TP. Hồ Chí Minh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://www.lamkieuspa.com/",
+    "bookingUrl": "https://zalo.me/0985226564",
+    "bookingPlatform": "zalo",
+    "phone": "0985226564",
+    "prices": [
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da cơ bản 60 phút",
+        "amount": 250000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da kết hợp đá nóng 75 phút",
+        "amount": 300000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Chăm sóc da GlowTouch dẫn lưu bạch huyết 85 phút",
+        "amount": 350000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lamkieuspa.com/bang-gia",
+    "sourceUrls": [
+      "https://www.lamkieuspa.com/",
+      "https://www.lamkieuspa.com/bang-gia",
+      "https://www.lamkieuspa.com/spa-vung-tau/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.346143,
+    "lng": 107.086111,
+    "facebook": "https://www.facebook.com/LamKieuSpa",
+    "approx": true
+  },
+  {
+    "id": "roth-nail-studio-tam-thang",
+    "name": "ROTH Nail Studio by Quyên Cát",
+    "area": "tam-thang",
+    "address": "65 Thống Nhất, Vũng Tàu",
+    "services": [
+      "lam-nail"
+    ],
+    "website": "https://rothnail.com/",
+    "bookingUrl": "https://rothnail.com/#booking",
+    "bookingPlatform": "own",
+    "phone": "0828599111",
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "ROTH Natural Nail Combo",
+        "amount": 350000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Sơn gel hoặc sơn thạch",
+        "amount": 200000,
+        "from": false
+      },
+      {
+        "service": "lam-nail",
+        "label": "Nối móng Gel-X (chưa gồm sơn)",
+        "amount": 150000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rothnail.com/bang-gia/",
+    "sourceUrls": [
+      "https://rothnail.com/",
+      "https://rothnail.com/bang-gia/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.350015,
+    "lng": 107.084307,
+    "approx": true
+  },
+  {
+    "id": "tung-matthew-barber-rach-dua",
+    "name": "Tùng Matthew (Barber tóc nam Vũng Tàu)",
+    "area": "rach-dua",
+    "address": "1048 Đường 30/4, Phường 11, TP Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://tungtocnam.com/",
+    "bookingUrl": "https://zalo.me/0345234671",
+    "bookingPlatform": "zalo",
+    "phone": "0345234671",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt nhanh",
+        "amount": 70000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo 7 bước",
+        "amount": 90000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo VIP",
+        "amount": 200000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tungtocnam.com/",
+    "sourceUrls": [
+      "https://tungtocnam.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.399566,
+    "lng": 107.116575,
+    "facebook": "https://www.facebook.com/tungcfvn",
+    "approx": true
+  },
+  {
+    "id": "bi-roen-thong-nhat-tam-thang",
+    "name": "Bi Roen - Thống Nhất",
+    "area": "tam-thang",
+    "address": "518 Thống Nhất Mới, Phường 8, TP. Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://biroengroup.com/",
+    "bookingUrl": "https://zalo.me/0968203024",
+    "bookingPlatform": "zalo",
+    "phone": "0968203024",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://biroengroup.com/",
+      "https://biroengroup.com/bang-gia"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.350015,
+    "lng": 107.083987,
+    "facebook": "https://www.facebook.com/biroengroup",
+    "approx": true
+  },
+  {
+    "id": "bi-roen-30-4-rach-dua",
+    "name": "Bi Roen - 30/4",
+    "area": "rach-dua",
+    "address": "1127 Đường 30/4, P.11, TP. Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://biroengroup.com/",
+    "bookingUrl": "https://zalo.me/0968203024",
+    "bookingPlatform": "zalo",
+    "phone": "0968203024",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://biroengroup.com/",
+      "https://biroengroup.com/bang-gia"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.399566,
+    "lng": 107.116895,
+    "facebook": "https://www.facebook.com/biroengroup",
+    "approx": true
+  },
+  {
+    "id": "bi-roen-hoang-hoa-tham-trung-tam",
+    "name": "Bi Roen - Hoàng Hoa Thám",
+    "area": "trung-tam-vung-tau",
+    "address": "209 Hoàng Hoa Thám, Phường Thắng Tam, TP. Vũng Tàu",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://biroengroup.com/",
+    "bookingUrl": "https://zalo.me/0961891878",
+    "bookingPlatform": "zalo",
+    "phone": "0961891878",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://biroengroup.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.338705,
+    "lng": 107.084905,
+    "facebook": "https://www.facebook.com/biroengroup",
+    "approx": true
+  },
+  {
+    "id": "dong-tay-barbershop-144-ba-cu-trung-tam",
+    "name": "Đông Tây Barbershop 144 Ba cu",
+    "area": "trung-tam-vung-tau",
+    "address": "144 Ba cu, Phường 3, Vũng Tàu, BR-VT",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://dongtaybarbershop.com/",
+    "bookingUrl": "https://dongtaybarbershop.com/dat-lich?store=69b91d074e2d1d0c41e17db4",
+    "bookingPlatform": "own",
+    "phone": "0901602902",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt tóc",
+        "amount": 70000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn tóc",
+        "amount": 350000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Nhuộm tóc",
+        "amount": 350000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dongtaybarbershop.com/cua-hang/144-ba-cu-69b91d074e2d1d0c41e17db4",
+    "sourceUrls": [
+      "https://dongtaybarbershop.com/cua-hang/144-ba-cu-69b91d074e2d1d0c41e17db4"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.35157,
+    "lng": 107.079896,
+    "facebook": "https://www.facebook.com/DongTayBarbershopTocNamDep",
+    "approx": true
+  },
+  {
+    "id": "dong-tay-barbershop-184-ba-cu-trung-tam",
+    "name": "Đông Tây Barbershop 184 Bacu",
+    "area": "trung-tam-vung-tau",
+    "address": "184 Bacu, Phường 3, BR-VT",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://dongtaybarbershop.com/",
+    "bookingUrl": "https://dongtaybarbershop.com/dat-lich?store=685ee356251d93934d811b5c",
+    "bookingPlatform": "own",
+    "phone": "0901602902",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt tóc",
+        "amount": 80000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn tóc",
+        "amount": 350000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Nhuộm tóc",
+        "amount": 350000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dongtaybarbershop.com/cua-hang/184-bacu-phuong-3-685ee356251d93934d811b5c",
+    "sourceUrls": [
+      "https://dongtaybarbershop.com/cua-hang/184-bacu-phuong-3-685ee356251d93934d811b5c"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.351847,
+    "lng": 107.079736,
+    "facebook": "https://www.facebook.com/DongTayBarbershopTocNamDep",
+    "approx": true
+  },
+  {
+    "id": "dong-tay-barbershop-66-hoang-hoa-tham-trung-tam",
+    "name": "Đông Tây Barbershop 66 Hoàng Hoa Thám",
+    "area": "trung-tam-vung-tau",
+    "address": "66 Hoàng Hoa Thám, BR - VT (Vũng Tàu)",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://dongtaybarbershop.com/",
+    "bookingUrl": "https://dongtaybarbershop.com/dat-lich?store=685ee378251d93934d811c76",
+    "bookingPlatform": "own",
+    "phone": "0901602902",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt tóc",
+        "amount": 80000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn tóc",
+        "amount": 350000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Nhuộm tóc",
+        "amount": 350000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dongtaybarbershop.com/cua-hang/66-hoang-hoa-tham-685ee378251d93934d811c76",
+    "sourceUrls": [
+      "https://dongtaybarbershop.com/cua-hang/66-hoang-hoa-tham-685ee378251d93934d811c76"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.338705,
+    "lng": 107.085225,
+    "facebook": "https://www.facebook.com/DongTayBarbershopTocNamDep",
+    "approx": true
+  },
+  {
+    "id": "dong-tay-barbershop-9-trinh-hoai-duc-tam-thang",
+    "name": "Đông Tây Barbershop 9 Trịnh Hoài Đức",
+    "area": "tam-thang",
+    "address": "9 Trịnh Hoài Đức, Tam Thắng, Vũng Tàu (BR-VT)",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": "https://dongtaybarbershop.com/",
+    "bookingUrl": "https://dongtaybarbershop.com/dat-lich?store=68ffde15012abf1feb99266d",
+    "bookingPlatform": "own",
+    "phone": "0901602902",
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt tóc",
+        "amount": 70000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn tóc",
+        "amount": 350000,
+        "from": false
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Nhuộm tóc",
+        "amount": 350000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dongtaybarbershop.com/cua-hang/9-trinh-hoai-duc-68ffde15012abf1feb99266d",
+    "sourceUrls": [
+      "https://dongtaybarbershop.com/cua-hang/9-trinh-hoai-duc-68ffde15012abf1feb99266d"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.365536,
+    "lng": 107.083824,
+    "facebook": "https://www.facebook.com/DongTayBarbershopTocNamDep",
+    "approx": true
+  },
+  {
+    "id": "salon-toc-tt-tam-thang",
+    "name": "Salon Tóc T&T Vũng Tàu",
+    "area": "tam-thang",
+    "address": "76 Nguyễn An Ninh, Thành phố Vũng Tàu, Tỉnh Bà Rịa - Vũng Tàu (Phường 7)",
+    "services": [
+      "lam-toc",
+      "cat-toc-nam",
+      "lam-nail"
+    ],
+    "website": "https://salontocvungtau.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909403322",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salontocvungtau.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "embed": false,
+    "lat": 10.364269,
+    "lng": 107.091866,
+    "facebook": "https://www.facebook.com/salonTTvungtau",
+    "approx": true
+  }
+]
