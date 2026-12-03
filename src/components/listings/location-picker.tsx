@@ -16,6 +16,8 @@ import {
 
 const COUNTRY: Record<Market["id"], Record<Lang, string>> = {
   fi: { fi: "Suomi", en: "Finland", vi: "Phần Lan" },
+  espoo: { fi: "Suomi", en: "Finland", vi: "Phần Lan" },
+  vantaa: { fi: "Suomi", en: "Finland", vi: "Phần Lan" },
   vn: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam" },
   hn: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam" },
   dn: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam" },
@@ -28,7 +30,7 @@ const T = {
 } as const;
 
 /** Which country a market is in (Ho Chi Minh City and Hà Nội are both Vietnam). */
-export const MARKET_COUNTRY: Record<Market["id"], string> = { fi: "FI", vn: "VN", hn: "VN", dn: "VN" };
+export const MARKET_COUNTRY: Record<Market["id"], string> = { fi: "FI", espoo: "FI", vantaa: "FI", vn: "VN", hn: "VN", dn: "VN" };
 
 export function LocationPicker({ m, service, place, lang }: { m: Market; service: string; place: string; lang: Lang }) {
   const t = T[lang];

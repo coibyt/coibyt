@@ -80,7 +80,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
     name: l.name,
     url: localizedUrl(p.locale, profilePath(m, l.id)),
     ...(l.website ? { sameAs: [l.website] } : {}),
-    address: { "@type": "PostalAddress", streetAddress: l.address, addressCountry: m.id === "fi" ? "FI" : "VN" },
+    address: { "@type": "PostalAddress", streetAddress: l.address, addressCountry: m.currency === "EUR" ? "FI" : "VN" },
     ...(typeof l.lat === "number" && typeof l.lng === "number" ? { geo: { "@type": "GeoCoordinates", latitude: l.lat, longitude: l.lng } } : {}),
     ...(l.phone ? { telephone: l.phone } : {}),
   };

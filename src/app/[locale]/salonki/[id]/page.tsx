@@ -1,12 +1,16 @@
 import { SalonProfile, profileMetadata, type ProfileParams } from "@/components/listings/salon-profile";
+import { fiMarketForListing } from "@/lib/listings";
 
-// Finnish salon directory: one salon's page, /salonki/<id>.
+// Finnish salon directory: one salon's page, /salonki/<id> (Helsinki, Espoo
+// or Vantaa depending on the salon).
 export const revalidate = 3600;
 
-export function generateMetadata({ params }: { params: ProfileParams }) {
-  return profileMetadata("fi", params);
+export async function generateMetadata({ params }: { params: ProfileParams }) {
+  const { id } = await params;
+  return profileMetadata(fiMarketForListing(id), params);
 }
 
-export default function Page({ params }: { params: ProfileParams }) {
-  return <SalonProfile marketId="fi" params={params} />;
+export default async function Page({ params }: { params: ProfileParams }) {
+  const { id } = await params;
+  return <SalonProfile marketId={fiMarketForListing(id)} params={params} />;
 }

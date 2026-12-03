@@ -1,0 +1,1985 @@
+[
+  {
+    "id": "la-chica-myyrmanni-myyrmaki",
+    "name": "La Chica Myyrmanni",
+    "area": "myyrmaki",
+    "address": "Iskoskuja 3, 01600 Vantaa",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://lachica.fi/myyrmanni/",
+    "bookingUrl": "https://www.varaaheti.fi/lachica/fi/",
+    "bookingPlatform": "varaaheti",
+    "phone": "050 542 4111",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uusi klassinen ripsienpidennys",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet ripset, volyymi/hybridi, max 90 min",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Megavolyymiripset, max 3 h",
+        "amount": 189,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uusi geelilakkaus",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet, ilman lakkaa",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet, värigeelilakkauksella",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihon puhdistus",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hemmottelukasvohoito",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lachica.fi/hinnasto/",
+    "sourceUrls": [
+      "https://lachica.fi/myyrmanni/",
+      "https://lachica.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.260202,
+    "lng": 24.85349,
+    "embed": true
+  },
+  {
+    "id": "fame-beauty-tikkurila",
+    "name": "Fame Beauty",
+    "area": "tikkurila",
+    "address": "Kielotie 17 A, 01300 Vantaa",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://www.famebeauty.fi/",
+    "bookingUrl": "https://booksalon.fi/fi-fi/salon/parturikampaamo-luna",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset / Hybridiripset",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.famebeauty.fi/ripsipalvelut/",
+    "sourceUrls": [
+      "https://www.famebeauty.fi/ripsipalvelut/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.297075,
+    "lng": 25.040891,
+    "embed": true
+  },
+  {
+    "id": "hair-design-5-tikkurila",
+    "name": "Hair Design 5",
+    "area": "tikkurila",
+    "address": "Ratatie 11, 01300 Vantaa",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "meikkaus"
+    ],
+    "website": "https://www.hd5.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hairdesign5",
+    "bookingPlatform": "timma",
+    "phone": "+358 44 3339 427",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsipidennykset",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsipidennykset",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hd5.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.hd5.fi/palvelut/ripsistudio/",
+      "https://www.hd5.fi/hinnasto/",
+      "https://www.hd5.fi/",
+      "https://www.hd5.fi/palvelut/meikkaus/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.292733,
+    "lng": 25.043726,
+    "embed": true
+  },
+  {
+    "id": "spa-lotus-tikkurila",
+    "name": "Spa Lótus",
+    "area": "tikkurila",
+    "address": "Männistönpolku 1, 01300 Vantaa",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "https://www.spalotus.fi/",
+    "bookingUrl": "https://nettiaika.fi/spalotus",
+    "bookingPlatform": "other",
+    "phone": "+358 45 6135289",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridit ripsienpidennykset",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennykset",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Spa Lotus kasvohoito 45 min",
+        "amount": 89,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Rentoudu-kasvohoito 60 min",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.spalotus.fi/ripsien-pidennykset/",
+    "sourceUrls": [
+      "https://www.spalotus.fi/",
+      "https://www.spalotus.fi/ripsien-pidennykset/",
+      "https://www.spalotus.fi/kasvohoidot/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.293312,
+    "lng": 25.04215,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-place-tikkurila",
+    "name": "Kauneushoitola Place",
+    "area": "tikkurila",
+    "address": "Horsmakuja 8, 01300 Vantaa",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://www.kauneushoitolaplace.fi/",
+    "bookingUrl": "https://www.kauneushoitolaplace.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "045 182 0313",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 96,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 106,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushoitolaplace.fi/palvelut",
+    "sourceUrls": [
+      "https://www.kauneushoitolaplace.fi/yhteystiedot",
+      "https://www.kauneushoitolaplace.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.28866,
+    "lng": 25.032808,
+    "embed": true
+  },
+  {
+    "id": "sunlight-tikkurila",
+    "name": "Sunlight Tikkurila",
+    "area": "tikkurila",
+    "address": "Väritehtaankatu 8, 2. krs, 01300 Vantaa",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://sunlight.fi/",
+    "bookingUrl": "https://varaa.timma.fi/customergroupsite/sunlight",
+    "bookingPlatform": "timma",
+    "phone": "050 551 2296",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sunlight.fi/yhteystiedot/",
+      "https://sunlight.fi/nails-and-lashes/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.292931,
+    "lng": 25.046447,
+    "embed": true
+  },
+  {
+    "id": "sunlight-myyrmaki",
+    "name": "Sunlight Myyrmäki",
+    "area": "myyrmaki",
+    "address": "Iskoskuja 1, 01600 Vantaa",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://sunlight.fi/",
+    "bookingUrl": "https://varaa.timma.fi/customergroupsite/sunlight",
+    "bookingPlatform": "timma",
+    "phone": "050 551 2296",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sunlight.fi/yhteystiedot/",
+      "https://sunlight.fi/nails-and-lashes/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.259546,
+    "lng": 24.851607,
+    "embed": true
+  },
+  {
+    "id": "la-coco-myyrmaki",
+    "name": "La Coco",
+    "area": "myyrmaki",
+    "address": "Piikuja 3, 01600 Vantaa",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://www.lacoco.fi/",
+    "bookingUrl": "https://varaa.timma.fi/lacoco",
+    "bookingPlatform": "timma",
+    "phone": "0400 800 532",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 97,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lacoco.fi/palvelut",
+    "sourceUrls": [
+      "https://www.lacoco.fi/yhteystiedot",
+      "https://www.lacoco.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.259775,
+    "lng": 24.847365,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-adelin-myyrmaki",
+    "name": "Kauneushoitola Adelin",
+    "area": "myyrmaki",
+    "address": "Jönsaksenkuja 4, 01600 Vantaa",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.adelin.fi/",
+    "bookingUrl": "https://varaa.timma.fi/kauneushoitolaadelin",
+    "bookingPlatform": "timma",
+    "phone": "09-2416100",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsien pidennys n. 1,5-2h",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Shellac - kestolakkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "HydraClean hieronnalla 1 h",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "HydraClean ihonpuhdistus",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hydradermie 1000 hieronnalla",
+        "amount": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.adelin.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.adelin.fi/yhteystiedot",
+      "https://www.adelin.fi/hinnasto",
+      "https://www.adelin.fi/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.260279,
+    "lng": 24.858843,
+    "embed": true
+  },
+  {
+    "id": "shasha-beauty-nails-myyrmanni-myyrmaki",
+    "name": "Shasha Beauty Nails Myyrmanni",
+    "area": "myyrmaki",
+    "address": "Iskoskuja 3, 01600 Vantaa",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://www.shashabeautynails.fi/myyrmanni.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "044 777 7597",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, yksi väri",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet akryylillä (ilman lakkausta)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet UV-geelillä (ilman lakkausta)",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.shashabeautynails.fi/hinnasto.html",
+    "sourceUrls": [
+      "https://www.shashabeautynails.fi/myyrmanni.html",
+      "https://www.shashabeautynails.fi/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.260202,
+    "lng": 24.85349,
+    "embed": false
+  },
+  {
+    "id": "caro-kauneus-tikkurila",
+    "name": "Caro Kauneus",
+    "area": "tikkurila",
+    "address": "Tikkurilantie 55, 01300 Vantaa",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://carokauneus.fi/",
+    "bookingUrl": "https://booksalon.fi/caro-kauneus/step/1",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Uudet geelikynnet",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://carokauneus.fi/",
+    "sourceUrls": [
+      "https://carokauneus.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.289713,
+    "lng": 25.034726,
+    "embed": true
+  },
+  {
+    "id": "kauneusstudio-go-tikkurila",
+    "name": "KauneusStudio Go",
+    "area": "tikkurila",
+    "address": "Lummetie 1 G, 01300 Vantaa",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://kauneusstudiogo.fi/",
+    "bookingUrl": "https://varaa.timma.fi/kauneusstudiogo",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Uudet geelikynnet",
+        "amount": 91.5,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 55.7,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneusstudiogo.fi/hinnasto-ripsienpidennykset-rakennekynnet-geelikynnet-kampaamopalvelut/",
+    "sourceUrls": [
+      "https://kauneusstudiogo.fi/",
+      "https://kauneusstudiogo.fi/hinnasto-ripsienpidennykset-rakennekynnet-geelikynnet-kampaamopalvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.296014,
+    "lng": 25.043494,
+    "embed": true
+  },
+  {
+    "id": "lia-beauty-tikkurila",
+    "name": "Lia Beauty Tikkurila",
+    "area": "tikkurila",
+    "address": "Kultarikontie 1, 01300 Vantaa",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://www.liabeautytikkurila.fi/",
+    "bookingUrl": "https://varaa.timma.fi/liabeautytikkurila",
+    "bookingPlatform": "timma",
+    "phone": "+358 40 099 6741",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.liabeautytikkurila.fi/palvelut",
+    "sourceUrls": [
+      "https://www.liabeautytikkurila.fi/yhteystiedot",
+      "https://www.liabeautytikkurila.fi/",
+      "https://www.liabeautytikkurila.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.293993,
+    "lng": 25.030681,
+    "embed": true
+  },
+  {
+    "id": "glowe-kauneushoitola-tikkurila",
+    "name": "GloWe Kauneushoitola",
+    "area": "tikkurila",
+    "address": "Ratatie 11, 01300 Vantaa",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://www.glowekauneushoitola.com/",
+    "bookingUrl": "https://www.glowekauneushoitola.com/appointments",
+    "bookingPlatform": "own",
+    "phone": "+358 50 352 3031",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.glowekauneushoitola.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.292733,
+    "lng": 25.043726,
+    "embed": false
+  },
+  {
+    "id": "hierontaote-tikkurila",
+    "name": "Hierontaote Tikkurila",
+    "area": "tikkurila",
+    "address": "Lehdokkitie 2 B, 01300 Vantaa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hierontaote.fi/en/massage/tikkurila/",
+    "bookingUrl": "https://nettivaraus6.ajas.fi/en/15ed939dbfe6",
+    "bookingPlatform": "other",
+    "phone": "040 0877 911",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 30 min",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 45 min",
+        "amount": 61,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 60 min",
+        "amount": 76,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hierontaote.fi/en/pricing/",
+    "sourceUrls": [
+      "https://hierontaote.fi/en/massage/tikkurila/",
+      "https://hierontaote.fi/en/pricing/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.293901,
+    "lng": 25.037127,
+    "embed": true
+  },
+  {
+    "id": "rela-hierojat-tikkurila",
+    "name": "Rela-hierojat Tikkurila",
+    "area": "tikkurila",
+    "address": "Hertaksentie 2, 7. krs, 01300 Vantaa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.relahierojat.fi/hieronta/vantaa/hieronta-vantaa-tikkurila/",
+    "bookingUrl": "https://www.relahierojat.fi/hieronta/vantaa/hieronta-vantaa-tikkurila/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 25 min",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 75 min",
+        "amount": 99,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.relahierojat.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.relahierojat.fi/hieronta/vantaa/hieronta-vantaa-tikkurila/",
+      "https://www.relahierojat.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.290518,
+    "lng": 25.041796,
+    "embed": false
+  },
+  {
+    "id": "hierontaote-myyrmaki",
+    "name": "Hierontaote Myyrmäki",
+    "area": "myyrmaki",
+    "address": "Iskoskuja 3, Kauppakeskus Myyrmanni, 3. krs, 01600 Vantaa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hierontaote.fi/en/massage/myyrmaki/",
+    "bookingUrl": "https://nettivaraus6.ajas.fi/en/15ed939dbfe6",
+    "bookingPlatform": "other",
+    "phone": "040 0877 911",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 30 min",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 45 min",
+        "amount": 61,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 60 min",
+        "amount": 76,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hierontaote.fi/en/pricing/",
+    "sourceUrls": [
+      "https://hierontaote.fi/en/massage/myyrmaki/",
+      "https://hierontaote.fi/en/pricing/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.260202,
+    "lng": 24.85349,
+    "embed": true
+  },
+  {
+    "id": "rela-hierojat-myyrmaki",
+    "name": "Rela-hierojat Myyrmäki",
+    "area": "myyrmaki",
+    "address": "Liesikuja 4, 3. krs, 01600 Vantaa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.relahierojat.fi/hieronta/vantaa/hieronta-vantaa-myyrmaki/",
+    "bookingUrl": "https://www.relahierojat.fi/hieronta/vantaa/hieronta-vantaa-myyrmaki/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 25 min",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 75 min",
+        "amount": 99,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.relahierojat.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.relahierojat.fi/hieronta/vantaa/hieronta-vantaa-myyrmaki/",
+      "https://www.relahierojat.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.262497,
+    "lng": 24.853801,
+    "embed": false
+  },
+  {
+    "id": "urheiluhieroja-tony-koskinen-tikkurila",
+    "name": "Urheiluhieroja Tmi Tony Koskinen",
+    "area": "tikkurila",
+    "address": "Tikkurilantie 68 C (2. krs), 01300 Vantaa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hieronta-tk.fi/",
+    "bookingUrl": "https://hieronta-tk.fi/booking",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 30 min",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 45 min",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 60 min",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hieronta-tk.fi/catalogue",
+    "sourceUrls": [
+      "https://hieronta-tk.fi/",
+      "https://hieronta-tk.fi/catalogue"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "flexus-hieronta-myyrmaki",
+    "name": "Flexus Hieronta Myyrmäki",
+    "area": "myyrmaki",
+    "address": "Vaskivuorentie 12, 01600 Vantaa (Liesitori 3)",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.flexus.fi/hieronta-myyrm%C3%A4ki",
+    "bookingUrl": "https://www.flexus.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "+358 45 346 3050",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 30 min",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 45 min",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 60 min",
+        "amount": 67,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.flexus.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.flexus.fi/hieronta-myyrm%C3%A4ki",
+      "https://www.flexus.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.263262,
+    "lng": 24.852752,
+    "embed": true
+  },
+  {
+    "id": "hierontapiste-plintti-myyrmaki",
+    "name": "Hierontapiste Plintti",
+    "area": "myyrmaki",
+    "address": "Jönsaksentie 6, 01600 Vantaa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.plintti.fi/",
+    "bookingUrl": "https://www.plintti.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "040 0909009",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 30 min",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 45 min",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 60 min",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.plintti.fi/palveluhinnasto",
+    "sourceUrls": [
+      "https://www.plintti.fi/",
+      "https://www.plintti.fi/palveluhinnasto"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.26169,
+    "lng": 24.855775,
+    "embed": true
+  },
+  {
+    "id": "koulutettu-hieroja-sari-skogster-tikkurila",
+    "name": "Koulutettu hieroja Sari Skogster",
+    "area": "tikkurila",
+    "address": "Peltolantie 21, 01300 Vantaa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hierojasariskogster.fi/",
+    "bookingUrl": "https://vello.fi/koulutettuhierojasariskogster/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hierojasariskogster.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.294586,
+    "lng": 25.016292,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-flow-tikkurila",
+    "name": "Kauneushoitola Flow",
+    "area": "tikkurila",
+    "address": "Tikkurin kauppakeskus 2. krs, Asematie 4-10, 01300 Vantaa",
+    "services": [
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneushoitolaflow.fi/",
+    "bookingUrl": "https://varaa.timma.fi/kauneushoitolaflow",
+    "bookingPlatform": "timma",
+    "phone": "0400 285 634",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 93,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Fresh up -kasvohoito",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushoitolaflow.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.kauneushoitolaflow.fi/",
+      "https://www.kauneushoitolaflow.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.292107,
+    "lng": 25.042228,
+    "embed": true
+  },
+  {
+    "id": "corallia-tikkurila",
+    "name": "Kauneus- ja terveyshoitola Corallia",
+    "area": "tikkurila",
+    "address": "Kultarikontie 1, 01300 Vantaa",
+    "services": [
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.corallia.fi/",
+    "bookingUrl": "https://timma.fi/yritys/kauneus-ja-terveyshoitola-corallia",
+    "bookingPlatform": "timma",
+    "phone": "041-3296444",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito Täydellinen",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mekaaninen ihonpuhdistus",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Virkistyshoito kasvoille",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.corallia.fi/palvelut",
+    "sourceUrls": [
+      "https://www.corallia.fi/",
+      "https://www.corallia.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.293993,
+    "lng": 25.030681,
+    "embed": true
+  },
+  {
+    "id": "bombon-tikkurila-2",
+    "name": "Bombón – Tikkurila",
+    "area": "tikkurila",
+    "address": "Peltolantie 2, 01300 Vantaa",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot",
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "https://bombon.fi/",
+    "bookingUrl": "https://bombon.fi/bombon-tikkurila/varaa-aika/",
+    "bookingPlatform": "own",
+    "phone": "09 8745969",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Neostrata Classic",
+        "amount": 97,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mekaaninen ihonpuhdistus",
+        "amount": 97,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Nuorten ihonpuhdistus",
+        "amount": 76,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus kampaamotyönä (sis. pesu)",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri max. 2 cm (lyhyet hiukset)",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys 1 värillä (lyhyet hiukset)",
+        "amount": 107,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Kevyt päivämeikki",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Ilta-/juhlameikki",
+        "amount": 73,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. suunnittelun)",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset ripsienpidennykset",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymi ripsienpidennykset",
+        "amount": 145,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bombon.fi/bombon-tikkurila/hinnasto/",
+    "sourceUrls": [
+      "https://bombon.fi/",
+      "https://bombon.fi/bombon-tikkurila/hinnasto/",
+      "https://bombon.fi/bombon-tikkurila/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.293266,
+    "lng": 25.031318,
+    "embed": true
+  },
+  {
+    "id": "daylux-spa-clinic-tikkurila",
+    "name": "Daylux Spa Clinic",
+    "area": "tikkurila",
+    "address": "Kielotie 15 D, 01300 Vantaa",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://daylux.fi/",
+    "bookingUrl": "https://daylux.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "+358 50 577 5795",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kosteuttava kasvohoito 60 min",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mekaaninen ihonpuhdistus 45 min",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Pikakasvohoito Tsunami 30 min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://daylux.fi/hinnasto/",
+    "sourceUrls": [
+      "https://daylux.fi/yhteystiedot/",
+      "https://daylux.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.294841,
+    "lng": 25.038884,
+    "embed": true
+  },
+  {
+    "id": "donna-beauty-tikkurila",
+    "name": "Donna Beauty",
+    "area": "tikkurila",
+    "address": "Kielotie 4-6, 01300 Tikkurila",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://donnabeautyak.com/",
+    "bookingUrl": "https://varaa.timma.fi/donnabeauty",
+    "bookingPlatform": "timma",
+    "phone": "0406319266",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Rentouttava ja kosteuttava kasvohoito 60 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mekaaninen ihonpuhdistus 60 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Timanttihionta 60 min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://donnabeautyak.com/kasvohoidot",
+    "sourceUrls": [
+      "https://donnabeautyak.com/",
+      "https://donnabeautyak.com/kasvohoidot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.289927,
+    "lng": 25.03554,
+    "embed": true
+  },
+  {
+    "id": "beautyshaman-tikkurila",
+    "name": "BeautyShaman (Tikkurila)",
+    "area": "tikkurila",
+    "address": "Esikkotie 1 B 2, 01300 Vantaa",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://beautyshaman.fi/",
+    "bookingUrl": "https://beautyshaman.fi/varaa-hoitoaika/",
+    "bookingPlatform": "own",
+    "phone": "09 530 8700",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito 90 min",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus 60 min",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kosteuttava kasvohoito 45 min",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyshaman.fi/hinnasto/",
+    "sourceUrls": [
+      "https://beautyshaman.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.297472,
+    "lng": 25.041142,
+    "embed": true
+  },
+  {
+    "id": "beautyshaman-myyrmaki",
+    "name": "BeautyShaman (Myyrmäki)",
+    "area": "myyrmaki",
+    "address": "Liesikuja 4, 01600 Vantaa",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://beautyshaman.fi/",
+    "bookingUrl": "https://beautyshaman.fi/varaa-hoitoaika/",
+    "bookingPlatform": "own",
+    "phone": "09 530 8700",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito 90 min",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus 60 min",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kosteuttava kasvohoito 45 min",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyshaman.fi/hinnasto/",
+    "sourceUrls": [
+      "https://beautyshaman.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.262497,
+    "lng": 24.853801,
+    "embed": true
+  },
+  {
+    "id": "sarapia-myyrmaki",
+    "name": "Sarapia",
+    "area": "myyrmaki",
+    "address": "Paalukylänpolku 3, 01600 Vantaa",
+    "services": [
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://sarapia.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "050 3133 606",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito (kevyt hieronta)",
+        "amount": 110.4,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Basic-ihonpuhdistus",
+        "amount": 96.2,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Relax-hoito",
+        "amount": 81,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 70.9,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 86.1,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Morsiusmeikki (sis. koemeikkauksen)",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sarapia.fi/",
+    "sourceUrls": [
+      "https://sarapia.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.261936,
+    "lng": 24.854249,
+    "embed": false
+  },
+  {
+    "id": "kauneusstudio-hymy-myyrmaki",
+    "name": "Kauneusstudio Hymy",
+    "area": "myyrmaki",
+    "address": "Uomakuja 2 LH 2, 01600 Vantaa",
+    "services": [
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneusstudiohymy.fi/",
+    "bookingUrl": "https://www.kauneusstudiohymy.fi/",
+    "bookingPlatform": "own",
+    "phone": "+358 45 203 0304",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 119,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mekaaninen ihonpuhdistus",
+        "amount": 99,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänipuhdistus",
+        "amount": 99,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 146,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneusstudiohymy.fi/",
+    "sourceUrls": [
+      "https://www.kauneusstudiohymy.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.270429,
+    "lng": 24.848299,
+    "embed": true
+  },
+  {
+    "id": "carusell-tikkurila",
+    "name": "Carusell",
+    "area": "tikkurila",
+    "address": "Tikkurilantori 1, 01300 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://carusell.fi/",
+    "bookingUrl": "https://www.varaaheti.fi/carusell/fi/tikkurila/kampaamo",
+    "bookingPlatform": "varaaheti",
+    "phone": "010 320 5665",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus ja viimeistely 45 min",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys yhdellä värillä (sis. leikkaus ja viimeistely)",
+        "amount": 107,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat (sis. leikkaus ja viimeistely)",
+        "amount": 142,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus 30 min, sisältää pesun",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Konetyö, 15 min",
+        "amount": 19,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://carusell.fi/hinnasto/",
+    "sourceUrls": [
+      "https://carusell.fi/",
+      "https://carusell.fi/hinnasto/",
+      "https://carusell.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.293595,
+    "lng": 25.041519,
+    "embed": true
+  },
+  {
+    "id": "hiusstudio-3-myyrmaki",
+    "name": "Parturi-kampaamo HiusStudio 3",
+    "area": "myyrmaki",
+    "address": "Iskostie 2, 01600 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiusstudio3.fi/",
+    "bookingUrl": "https://booksalon.fi/hiusstudio-3",
+    "bookingPlatform": "booksalon",
+    "phone": "050 543 1148",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamo-leikkaus",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri yhdellä värillä",
+        "amount": 135,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus, 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus, fade, 45 min",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hiusstudio3.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.hiusstudio3.fi/",
+      "https://www.hiusstudio3.fi/hinnasto/",
+      "https://www.hiusstudio3.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.2595,
+    "lng": 24.850658,
+    "embed": true
+  },
+  {
+    "id": "tikkurilan-tukkakulma-tikkurila",
+    "name": "Tikkurilan Tukkakulma",
+    "area": "tikkurila",
+    "address": "Lehdokkitie 6 A 2, 01300 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.tikkurilantukkakulma.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/tikkurilantukkakulma",
+    "bookingPlatform": "timma",
+    "phone": "09 873 4207",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus, muotoonleikkaus 45 min",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyvivärjäys",
+        "amount": 86,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kestovärjäys/raidoitus lyhyet hiukset (sis. leikkaus ja kuivaus)",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 14,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 8,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tikkurilantukkakulma.fi/palvelut-ja-hinnasto",
+    "sourceUrls": [
+      "https://www.tikkurilantukkakulma.fi/yhteystiedot",
+      "https://www.tikkurilantukkakulma.fi/palvelut-ja-hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.293771,
+    "lng": 25.034829,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-josefina-tikkurila",
+    "name": "Parturi-kampaamo Josefina",
+    "area": "tikkurila",
+    "address": "Kielotie 15B, 01300 Vantaa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://salonjosefina.fi/",
+    "bookingUrl": "https://josefina.asioi.fi/ajanvaraus?language=fi&pob_id=1",
+    "bookingPlatform": "other",
+    "phone": "09 873 1854",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonjosefina.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.294841,
+    "lng": 25.038884,
+    "embed": true
+  },
+  {
+    "id": "imago-hair-design-tikkurila",
+    "name": "Imago Hair Design",
+    "area": "tikkurila",
+    "address": "Vehkapolku 10 a, 01300 Vantaa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.imagohairdesign.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/imagohairdesign",
+    "bookingPlatform": "timma",
+    "phone": "041 314 4486",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 61,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri ja leikkaus",
+        "amount": 126,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus (lyhyet hiukset)",
+        "amount": 144,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.imagohairdesign.fi/palvelut",
+    "sourceUrls": [
+      "https://www.imagohairdesign.fi/",
+      "https://www.imagohairdesign.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.292277,
+    "lng": 25.040128,
+    "embed": true
+  },
+  {
+    "id": "hiusmuotoilu-pieno-tikkurila",
+    "name": "Hiusmuotoilu Pieno",
+    "area": "tikkurila",
+    "address": "Talvikkitie 7 G, 01300 Vantaa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://pieno.fi/",
+    "bookingUrl": "https://pieno.avoinna24.fi/company/reservation",
+    "bookingPlatform": "other",
+    "phone": "09 281 828",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pieno.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.287788,
+    "lng": 25.032156,
+    "embed": true
+  },
+  {
+    "id": "tt-salonki-myyrmaki",
+    "name": "TT-Salonki",
+    "area": "myyrmaki",
+    "address": "Vuollemutka 9, 01600 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.tt-salonki.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "09 566 3822",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyvivärjäys (max. 2 cm)",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri + leikkaus, lyhyet hiukset",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Konetyö 20 min",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tt-salonki.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.tt-salonki.fi/yhteystiedot",
+      "https://www.tt-salonki.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.268517,
+    "lng": 24.852411,
+    "embed": false
+  },
+  {
+    "id": "tanssivat-saxet-myyrmaki",
+    "name": "Tanssivat Saxet",
+    "area": "myyrmaki",
+    "address": "Iskostie 2, 01600 Vantaa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.tanssivatsaxet.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/tanssivatsaxet",
+    "bookingPlatform": "timma",
+    "phone": "09 5043 342",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus 45 min",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus (lyhyet)",
+        "amount": 123,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 21,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu koneella",
+        "amount": 21,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tanssivatsaxet.fi/palvelut",
+    "sourceUrls": [
+      "https://www.tanssivatsaxet.fi/palvelut",
+      "https://www.tanssivatsaxet.fi/yhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.2595,
+    "lng": 24.850658,
+    "embed": true
+  },
+  {
+    "id": "kampaamo-sweet-myyrmaki",
+    "name": "Kampaamo Sweet",
+    "area": "myyrmaki",
+    "address": "Apajakuja 6 (sisäänkäynti Rajatorpantie 10), 01600 Vantaa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.pk-sweet.fi/",
+    "bookingUrl": "https://www.pk-sweet.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "041 329 2824",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus 60 min (sis. pesun)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri (max. 2 cm)",
+        "amount": 122,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus (lyhyet)",
+        "amount": 149,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.pk-sweet.fi/palvelut",
+    "sourceUrls": [
+      "https://www.pk-sweet.fi/yhteystiedot",
+      "https://www.pk-sweet.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.258758,
+    "lng": 24.848821,
+    "embed": true
+  },
+  {
+    "id": "new-hairstore-dixi-tikkurila",
+    "name": "New Hairstore Dixi",
+    "area": "tikkurila",
+    "address": "Ratatie 11, 01300 Vantaa",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://newhairstore.fi/salon/new-hairstore-dixi/",
+    "bookingUrl": "https://booksalon.fi/new-hairstore-dixi",
+    "bookingPlatform": "booksalon",
+    "phone": "044 239 3808",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://newhairstore.fi/salon/new-hairstore-dixi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.292733,
+    "lng": 25.043726,
+    "embed": true
+  },
+  {
+    "id": "m-room-tikkurila",
+    "name": "M Room Tikkurila",
+    "area": "tikkurila",
+    "address": "Asematie 4-10, 01300 Vantaa",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/en/shops/vantaa/tikkurila/",
+    "bookingUrl": "https://my.mroom.com/barbershop/36",
+    "bookingPlatform": "own",
+    "phone": "+358 40 7470370",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Cut XL",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/en/shops/vantaa/tikkurila/",
+    "sourceUrls": [
+      "https://mroom.com/fi/en/shops/vantaa/tikkurila/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.292107,
+    "lng": 25.042228,
+    "embed": true
+  },
+  {
+    "id": "m-room-myyrmanni-myyrmaki",
+    "name": "M Room Myyrmanni",
+    "area": "myyrmaki",
+    "address": "Iskoskuja 3, 01600 Vantaa",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/en/shops/vantaa/myyrmanni/",
+    "bookingUrl": "https://my.mroom.com/barbershop/37",
+    "bookingPlatform": "own",
+    "phone": "+358 40 748 0950",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Cut XL",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/en/shops/vantaa/myyrmanni/",
+    "sourceUrls": [
+      "https://mroom.com/fi/en/shops/vantaa/myyrmanni/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.260202,
+    "lng": 24.85349,
+    "embed": true
+  },
+  {
+    "id": "your-style-tikkurila",
+    "name": "Parturi Your Style",
+    "area": "tikkurila",
+    "address": "Kielotie 7, 01300 Vantaa",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.urstyle.fi/",
+    "bookingUrl": "https://nettiaika.fi/YourStyleparturikampaamo",
+    "bookingPlatform": "other",
+    "phone": "0440 255 251",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Leikkaus",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Leikkaus ja parran muotoilu",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo, koko pää",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.urstyle.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.urstyle.fi/",
+      "https://www.urstyle.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.289995,
+    "lng": 25.036202,
+    "embed": true
+  },
+  {
+    "id": "studio-west-myyrmaki",
+    "name": "Parturi-kampaamo Studio West",
+    "area": "myyrmaki",
+    "address": "Ruukkupolku 14, 01600 Vantaa",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://studiowest.fi/",
+    "bookingUrl": "https://booksalon.fi/parturi-kampaamo-studio-west",
+    "bookingPlatform": "booksalon",
+    "phone": "050 557 5157",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Fade/Mullet/Jenkkisiili",
+        "amount": 43,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 26,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://studiowest.fi/hinnasto/",
+    "sourceUrls": [
+      "https://studiowest.fi/",
+      "https://studiowest.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.262135,
+    "lng": 24.852195,
+    "embed": true
+  }
+]

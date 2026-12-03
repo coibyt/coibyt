@@ -1,0 +1,2630 @@
+[
+  {
+    "id": "la-chica-tapiola",
+    "name": "La Chica Tapiola",
+    "area": "tapiola",
+    "address": "Tapionaukio 1, 02100 Espoo",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://lachica.fi/la-chica-tapiola-ainoa/",
+    "bookingUrl": "https://www.varaaheti.fi/lachica/fi/",
+    "bookingPlatform": "varaaheti",
+    "phone": "050 308 4464",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uusi klassinen ripsienpidennys",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet ripset, volyymi/hybridi, max 90 min",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Megavolyymiripset, max 3 h",
+        "amount": 189,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uusi geelilakkaus",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet, ilman lakkaa",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet, värigeelilakkauksella",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihon puhdistus",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hemmottelukasvohoito",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lachica.fi/hinnasto/",
+    "sourceUrls": [
+      "https://lachica.fi/la-chica-tapiola-ainoa/",
+      "https://lachica.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.176255,
+    "lng": 24.805777,
+    "embed": true
+  },
+  {
+    "id": "la-chica-iso-omena-matinkyla",
+    "name": "La Chica Iso Omena",
+    "area": "matinkyla",
+    "address": "Piispansilta 11, 02230 Espoo",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://lachica.fi/iso-omena/",
+    "bookingUrl": "https://www.varaaheti.fi/lachica/fi/",
+    "bookingPlatform": "varaaheti",
+    "phone": "050 378 9955",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uusi klassinen ripsienpidennys",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet ripset, volyymi/hybridi, max 90 min",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Megavolyymiripset, max 3 h",
+        "amount": 189,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uusi geelilakkaus",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet, ilman lakkaa",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet, värigeelilakkauksella",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihon puhdistus",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hemmottelukasvohoito",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lachica.fi/hinnasto/",
+    "sourceUrls": [
+      "https://lachica.fi/iso-omena/",
+      "https://lachica.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.161285,
+    "lng": 24.738338,
+    "embed": true
+  },
+  {
+    "id": "new-life-beauty-tapiola",
+    "name": "New Life Beauty",
+    "area": "tapiola",
+    "address": "Tapiontori 3, 02100 Espoo",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://newlifebeauty.fi/",
+    "bookingUrl": "https://newlifebeauty.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "045 122 5969",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset Xtreme Lashes -ripsienpidennykset",
+        "amount": 137,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Xtreme Lashes -volyymiripset",
+        "amount": 151,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus yksivärisellä lakkauksella",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet lisäpituudella",
+        "amount": 118,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Line+ -kasvohoito",
+        "amount": 102,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Puhdistava -kasvohoito",
+        "amount": 117,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Nuorisopuhdistus",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://newlifebeauty.fi/hinnasto/",
+    "sourceUrls": [
+      "https://newlifebeauty.fi/",
+      "https://newlifebeauty.fi/hinnasto/",
+      "https://newlifebeauty.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.176866,
+    "lng": 24.803777,
+    "embed": false
+  },
+  {
+    "id": "ridals-beauty-tapiola",
+    "name": "Ridal's Beauty",
+    "area": "tapiola",
+    "address": "Kauppakeskus AINOA, 2. krs, Länsituuli 5, 02100 Espoo",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.ridalsbeauty.fi/",
+    "bookingUrl": "https://timma.fi/salonhothair",
+    "bookingPlatform": "timma",
+    "phone": "+358 457 835 5832",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus (uudet)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelivahvistus",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hemmotteleva kasvohoito 90 min",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mekaaninen ihonpuhdistus",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänipuhdistus",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ridalsbeauty.fi/kynnet-1",
+    "sourceUrls": [
+      "https://www.ridalsbeauty.fi/hinnasto",
+      "https://www.ridalsbeauty.fi/ripsetjakulmat",
+      "https://www.ridalsbeauty.fi/kynnet",
+      "https://www.ridalsbeauty.fi/kynnet-1",
+      "https://www.ridalsbeauty.fi/",
+      "https://www.ridalsbeauty.fi/kasvohoidot"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.176123,
+    "lng": 24.804955,
+    "embed": true
+  },
+  {
+    "id": "gaia-beauty-iso-omena-matinkyla",
+    "name": "Gaia Beauty Iso-Omena",
+    "area": "matinkyla",
+    "address": "Piispansilta 11, 02230 Espoo",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://gaiabeauty.fi/kauneushoitolat/espoo/",
+    "bookingUrl": "https://gaiabeauty.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "+358 45 171 2368",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys hybridi",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gaiabeauty.fi/kauneushoitolat/espoo/",
+    "sourceUrls": [
+      "https://gaiabeauty.fi/kauneushoitolat/espoo/",
+      "https://gaiabeauty.fi/palvelut-ja-hinnasto-espoo-iso-omena/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.161285,
+    "lng": 24.738338,
+    "embed": true
+  },
+  {
+    "id": "ihollesi-leppavaara",
+    "name": "Ihollesi",
+    "area": "leppavaara",
+    "address": "Lars Sonckin kaari 12, 02600 Espoo",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://ihollesi.com/",
+    "bookingUrl": "https://ihollesi.com/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "040 9528481",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridiripset",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset",
+        "amount": 125,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ihollesi.com/hinnasto/",
+    "sourceUrls": [
+      "https://ihollesi.com/ripsienpidennykset-espoo/",
+      "https://ihollesi.com/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.211275,
+    "lng": 24.817509,
+    "embed": true
+  },
+  {
+    "id": "fenix-kauneus-matinkyla",
+    "name": "Fenix Kauneus",
+    "area": "matinkyla",
+    "address": "Piispansilta 18, 02230 Espoo",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://fenixkauneus.fi/",
+    "bookingUrl": "https://fenixkauneus.fi/toimipisteiden-ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "+358 50 595 7979",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsipidennys, täyspidennys",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset tai hybridiripset, täyspidennys",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hemmottelu-kasvohoito 60 min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito 75 min",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus 60 min",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki (sis. ripsitupsut)",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus yksivärinen",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet geelikynnet, yksiväriset",
+        "amount": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fenixkauneus.fi/hinnasto/",
+    "sourceUrls": [
+      "https://fenixkauneus.fi/",
+      "https://fenixkauneus.fi/hinnasto/",
+      "https://fenixkauneus.fi/kauneushoitola-espoo-matinkyla/",
+      "https://fenixkauneus.fi/palvelut/kasvohoidot-helsinki-espoo-kauniainen/",
+      "https://fenixkauneus.fi/palvelut/meikkaus-espoo-kauniainen/",
+      "https://fenixkauneus.fi/toimipisteiden-ajanvaraus/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.162411,
+    "lng": 24.741965,
+    "embed": true
+  },
+  {
+    "id": "adam-eve-sello-leppavaara",
+    "name": "Adam & Eve",
+    "area": "leppavaara",
+    "address": "Kauppakeskus Sello, 3. kerros, Leppävaarankatu 3-9, 02600 Espoo",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://www.eve.fi/",
+    "bookingUrl": "https://www.eve.fi/palvelut",
+    "bookingPlatform": "own",
+    "phone": "040 523 4442",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset, uudet ripset",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset, uudet ripset",
+        "amount": 129,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.eve.fi/hinnasto",
+    "sourceUrls": [
+      "https://eve.fi/yhteystiedot",
+      "https://www.eve.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.218192,
+    "lng": 24.812256,
+    "embed": false
+  },
+  {
+    "id": "kauneuskeskus-saterinportti-leppavaara",
+    "name": "Kauneuskeskus Säterinportti",
+    "area": "leppavaara",
+    "address": "Linnoitustie 6 C, 02600 Espoo",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://kauneuskeskussaterinportti.fi/",
+    "bookingUrl": "https://kauneuskeskussaterinportti.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "041 315 0956",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset ripsienpidennykset",
+        "amount": 101,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymi ripsienpidennykset",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneuskeskussaterinportti.fi/hinnasto/",
+    "sourceUrls": [
+      "https://kauneuskeskussaterinportti.fi/",
+      "https://kauneuskeskussaterinportti.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.210834,
+    "lng": 24.813845,
+    "embed": true
+  },
+  {
+    "id": "astara-leppavaara",
+    "name": "Astara",
+    "area": "leppavaara",
+    "address": "Sokerilinnantie 4, 02600 Espoo",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "https://www.astara.fi/",
+    "bookingUrl": "https://www.astara.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "040 587 0201",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsienpidennys",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volume-ripset",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus 60 min",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Special Time -kasvohoito 75 min",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito 90 min",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.astara.fi/muut-kaunistavat-hoidot",
+    "sourceUrls": [
+      "https://www.astara.fi/",
+      "https://www.astara.fi/muut-kaunistavat-hoidot",
+      "https://www.astara.fi/kasvohoidot"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.216283,
+    "lng": 24.813668,
+    "embed": false
+  },
+  {
+    "id": "daisy-nails-tapiola",
+    "name": "Daisy Nails",
+    "area": "tapiola",
+    "address": "Länsituuli 10, 02100 Espoo",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://www.daisynails.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/daisynails",
+    "bookingPlatform": "timma",
+    "phone": "040 5488108",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet akryylilla tai geelillä sis. geelilakkaus",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.daisynails.fi/",
+    "sourceUrls": [
+      "https://www.daisynails.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.176081,
+    "lng": 24.803942,
+    "embed": true
+  },
+  {
+    "id": "shortcut-classic-tapiola",
+    "name": "Shortcut CLASSIC",
+    "area": "tapiola",
+    "address": "Tapionaukio 4, 02100 Espoo",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.shortcut.fi/kynsistudio-espoo-tapiola",
+    "bookingUrl": "https://www.shortcut.fi/varaa-aika",
+    "bookingPlatform": "own",
+    "phone": "09 455 8602",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "HydraFacial Signature Light",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "HydraFacial Signature",
+        "amount": 175,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "The Shortcut, kampaamoleikkaus (sis. pesu ja muotoilu)",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Deluxe Color, yksi väri (lyhyet hiukset)",
+        "amount": 169,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Signature Highlights, raitapaketti (lyhyet hiukset)",
+        "amount": 189,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Benchmark Cut (parturileikkaus)",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Men's Express (koneajo ja siistiminen)",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hair & Beard",
+        "amount": 64,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.shortcut.fi/hydrafacial-kasvohoito",
+    "sourceUrls": [
+      "https://www.shortcut.fi/kynsistudio-espoo-tapiola",
+      "https://www.shortcut.fi/kauneushoitola-kosmetologi-espoo-tapiola",
+      "https://www.shortcut.fi/hydrafacial-kasvohoito",
+      "https://www.shortcut.fi/etusivu/classic",
+      "https://www.shortcut.fi/palvelut",
+      "https://www.shortcut.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.174965,
+    "lng": 24.804467,
+    "embed": true
+  },
+  {
+    "id": "susannas-nail-beauty-salon-leppavaara",
+    "name": "Susanna’s Nail & Beauty Salon",
+    "area": "leppavaara",
+    "address": "Albergan Esplanadi 10, 02600 Espoo",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://www.kynsisalonki.fi/",
+    "bookingUrl": "https://varaa.timma.fi/customergroupsite/susannasnailsalonhelsinki",
+    "bookingPlatform": "timma",
+    "phone": "09 774 1008",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus kynsille",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet geelillä",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet akryylillä",
+        "amount": 67,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kynsisalonki.fi/",
+    "sourceUrls": [
+      "https://www.kynsisalonki.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.215165,
+    "lng": 24.812378,
+    "embed": true
+  },
+  {
+    "id": "shasha-beauty-nails-iso-omena-matinkyla",
+    "name": "Shasha Beauty Nails Iso Omena",
+    "area": "matinkyla",
+    "address": "Suomenlahdentie 1, 02230 Espoo",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://www.shashabeautynails.fi/iso-omena.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "040 809 9869",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, yksi väri",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet akryylillä (ilman lakkausta)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet UV-geelillä (ilman lakkausta)",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.shashabeautynails.fi/hinnasto.html",
+    "sourceUrls": [
+      "https://www.shashabeautynails.fi/iso-omena.html",
+      "https://www.shashabeautynails.fi/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.160155,
+    "lng": 24.739287,
+    "embed": false
+  },
+  {
+    "id": "chameleon-beauty-matinkyla",
+    "name": "Chameleon Beauty",
+    "area": "matinkyla",
+    "address": "Elsankuja 2, 02230 Espoo",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://chameleonbeauty.fi/",
+    "bookingUrl": "https://varaa.timma.fi/chameleonbeauty",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://chameleonbeauty.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.156061,
+    "lng": 24.743965,
+    "embed": true
+  },
+  {
+    "id": "hieronta-jous-tax-tapiola",
+    "name": "Hieronta Jous-Tax",
+    "area": "tapiola",
+    "address": "Länsituuli 1, 02100 Espoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.joustax.fi/",
+    "bookingUrl": "https://www.varaaheti.fi/hierontajoustax/fi",
+    "bookingPlatform": "varaaheti",
+    "phone": "+358 45 263 9761",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 45 min",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 75 min",
+        "amount": 87,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.joustax.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.joustax.fi/",
+      "https://www.joustax.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.175066,
+    "lng": 24.802204,
+    "embed": true
+  },
+  {
+    "id": "hieroja-jouni-hamalainen-tapiola",
+    "name": "Hieroja Jouni Hämäläinen",
+    "area": "tapiola",
+    "address": "Länsituuli 1 A, huone 257, 02100 Espoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hierontahamalainen.fi/",
+    "bookingUrl": "https://avoinna24.fi/hierontahamalainen",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hierontahamalainen.fi/",
+    "sourceUrls": [
+      "https://www.hierontahamalainen.fi/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.175892,
+    "lng": 24.804932,
+    "embed": true
+  },
+  {
+    "id": "eho-tapiola",
+    "name": "Eho Tapiola",
+    "area": "tapiola",
+    "address": "Itätuulenkuja 1 A, 02100 Espoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.eho.fi/hieronta-espoo",
+    "bookingUrl": "https://www.eho.fi/varaa",
+    "bookingPlatform": "other",
+    "phone": "044 494 8011",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.eho.fi/hieronta-espoo"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.174081,
+    "lng": 24.802083,
+    "embed": false
+  },
+  {
+    "id": "suomen-urheiluhierontakeskus-leppavaara",
+    "name": "Suomen Urheiluhierontakeskus Leppävaara",
+    "area": "leppavaara",
+    "address": "Upseerinkatu 1, C-porras, 2. krs, 02600 Espoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.suomenurheiluhierontakeskus.fi/fi/toimipiste/espoo-leppavaara/",
+    "bookingUrl": "https://www.suomenurheiluhierontakeskus.fi/fi/ajanvaraus/paikkakunta/espoo/",
+    "bookingPlatform": "own",
+    "phone": "046 920 1768",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta ja urheiluhieronta 30 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta ja urheiluhieronta 45 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta ja urheiluhieronta 60 min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.suomenurheiluhierontakeskus.fi/fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.suomenurheiluhierontakeskus.fi/fi/toimipiste/espoo-leppavaara/",
+      "https://www.suomenurheiluhierontakeskus.fi/fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.21665,
+    "lng": 24.819047,
+    "embed": false
+  },
+  {
+    "id": "hieronta-jouko-kokkonen-leppavaara",
+    "name": "Hieronta Jouko Kokkonen",
+    "area": "leppavaara",
+    "address": "Esikunnankatu 2, 02600 Espoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hieronta-kokkonen.fi/",
+    "bookingUrl": "https://www.hieronta-kokkonen.fi/ajanvaraus.html",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 25 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 50 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 100 min",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hieronta-kokkonen.fi/hieronta_hinnasto.html",
+    "sourceUrls": [
+      "https://www.hieronta-kokkonen.fi/",
+      "https://www.hieronta-kokkonen.fi/hieronta_hinnasto.html"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.216976,
+    "lng": 24.818519,
+    "embed": true
+  },
+  {
+    "id": "all-senses-leppavaara",
+    "name": "All Senses",
+    "area": "leppavaara",
+    "address": "Runoratsunkatu 3, 02600 Espoo",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "http://www.allsenses.fi/",
+    "bookingUrl": "https://booksalon.fi/kauneushoitola-all-senses",
+    "bookingPlatform": "booksalon",
+    "phone": "0400 212 289",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 45 min",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Classic kasvohoito 60 min",
+        "amount": 93,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Deluxe kasvohoito 90 min",
+        "amount": 118,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Nuorten kasvohoito (alle 18 v.) 60 min",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.allsenses.fi/hinnasto.html",
+    "sourceUrls": [
+      "http://www.allsenses.fi/",
+      "http://www.allsenses.fi/hinnasto.html",
+      "https://www.allsenses.fi/yhteystiedot.html",
+      "https://www.allsenses.fi/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.214637,
+    "lng": 24.826924,
+    "embed": true
+  },
+  {
+    "id": "wellnessroom-leppavaara",
+    "name": "WellnessRoom Leppävaara",
+    "area": "leppavaara",
+    "address": "Linnoitustie 6, 02600 Espoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://wellnessroom.fi/",
+    "bookingUrl": "https://wellnessroom.fi/varaa-aika/",
+    "bookingPlatform": "own",
+    "phone": "010 517 6720",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://wellnessroom.fi/hinnasto/",
+    "sourceUrls": [
+      "https://wellnessroom.fi/",
+      "https://wellnessroom.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.211173,
+    "lng": 24.814082,
+    "embed": true
+  },
+  {
+    "id": "sabai-wellness-spa-matinkyla",
+    "name": "Sabai Wellness Spa Iso Omena",
+    "area": "matinkyla",
+    "address": "Piispansilta 11, 02230 Espoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://sabaiwellness.fi/",
+    "bookingUrl": "https://sabaiwellnessspa.phorest.me/locations/",
+    "bookingPlatform": "other",
+    "phone": "050 552 8998",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 45 min",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Perinteinen thai-hieronta 60 min",
+        "amount": 94,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokovartalohieronta 60 min",
+        "amount": 94,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sabaiwellness.fi/hintalista/",
+    "sourceUrls": [
+      "https://sabaiwellness.fi/",
+      "https://sabaiwellness.fi/hintalista/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.161285,
+    "lng": 24.738338,
+    "embed": false
+  },
+  {
+    "id": "aquaverde-matinkyla",
+    "name": "Aquaverde",
+    "area": "matinkyla",
+    "address": "Piispantilankuja 4, 02240 Espoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.aquaverde.fi/",
+    "bookingUrl": "https://www.aquaverde.fi/nettiajanvaraus-hierontalahjakortit",
+    "bookingPlatform": "own",
+    "phone": "040 5247179",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 45 min",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 68,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.aquaverde.fi/hierontapalvelut-ja-hinnasto",
+    "sourceUrls": [
+      "https://www.aquaverde.fi/",
+      "https://www.aquaverde.fi/hierontapalvelut-ja-hinnasto"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.162232,
+    "lng": 24.724018,
+    "embed": true
+  },
+  {
+    "id": "hieronta-titta-karjalainen-matinkyla",
+    "name": "Hieronta Titta Karjalainen",
+    "area": "matinkyla",
+    "address": "Tiistilänkuja 3 C, 02230 Espoo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hierontatittakarjalainen.com/",
+    "bookingUrl": "https://nettivaraus6.ajas.fi/fi/adf3c38ded55",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 75 min",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hierontatittakarjalainen.com/hinnasto",
+    "sourceUrls": [
+      "https://www.hierontatittakarjalainen.com/",
+      "https://www.hierontatittakarjalainen.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.154866,
+    "lng": 24.737584,
+    "embed": true
+  },
+  {
+    "id": "house-of-wellness-matinkyla",
+    "name": "House of Wellness",
+    "area": "matinkyla",
+    "address": "Tiistilänkuja 3 C, 02230 Matinkylä",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.houseofwellness.fi/",
+    "bookingUrl": "https://varaa.timma.fi/houseofwellness",
+    "bookingPlatform": "timma",
+    "phone": "0466897933",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 45 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta / urheiluhieronta 60 min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.houseofwellness.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.houseofwellness.fi/",
+      "https://www.houseofwellness.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.154866,
+    "lng": 24.737584,
+    "embed": true
+  },
+  {
+    "id": "albergan-bella-rosette-leppavaara",
+    "name": "Albergan Bella Rosette",
+    "area": "leppavaara",
+    "address": "Alberganesplanadi 9 A, 02600 Espoo",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.bellarosette.com/",
+    "bookingUrl": "https://varaa.timma.fi/alberganbellarosette",
+    "bookingPlatform": "timma",
+    "phone": "09-510 2855",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "BR signature -kasvohoito",
+        "amount": 127,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "iS Clinical -kasvohoito",
+        "amount": 125,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bellarosette.com/hinnasto",
+    "sourceUrls": [
+      "https://www.bellarosette.com/",
+      "https://www.bellarosette.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.215103,
+    "lng": 24.810718,
+    "embed": true
+  },
+  {
+    "id": "hoitohuone-lampi-tapiola",
+    "name": "Hoitohuone Lampi",
+    "area": "tapiola",
+    "address": "Itätuulenkuja 1 B, 02100 Espoo",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://hoitohuonelampi.fi/",
+    "bookingUrl": "https://hoitohuonelampi.fi/#onlinebookings",
+    "bookingPlatform": "own",
+    "phone": "0500 839326",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito 60 min",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito 90 min",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus 60 min",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hoitohuonelampi.fi/hinnasto/",
+    "sourceUrls": [
+      "https://hoitohuonelampi.fi/yhteystiedot/",
+      "https://hoitohuonelampi.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.173473,
+    "lng": 24.803604,
+    "embed": false
+  },
+  {
+    "id": "skinique-matinkyla",
+    "name": "Skinique",
+    "area": "matinkyla",
+    "address": "Elsankuja 2 J, K-talo, 02230 Espoo",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://skinique.fi/",
+    "bookingUrl": "https://skinique.fi/varaa-aika",
+    "bookingPlatform": "own",
+    "phone": "+358 45 844 8066",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Klassinen kasvohoito 60 min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito 90 min",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mekaaninen ihonpuhdistus 75 min",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://skinique.fi/hinnasto",
+    "sourceUrls": [
+      "https://skinique.fi/",
+      "https://skinique.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.156096,
+    "lng": 24.743809,
+    "embed": false
+  },
+  {
+    "id": "kauneus-ja-komeuspalvelut-kk-matinkyla",
+    "name": "Sinun kauneus- ja komeuspalvelut K & K",
+    "area": "matinkyla",
+    "address": "Satukuja 1 H, 02230 Espoo, Matinkylä",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneuskauppa.com/",
+    "bookingUrl": "https://www.kauneuskauppa.com/kauneuspalvelut-naisille",
+    "bookingPlatform": "own",
+    "phone": "04578314450",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Syväpuhdistava kasvohoito 75 min",
+        "amount": 116,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Detox täydellinen kasvohoito 75 min",
+        "amount": 116,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänipuhdistus 75 min",
+        "amount": 116,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneuskauppa.com/kauneuspalvelut-naisille",
+    "sourceUrls": [
+      "https://www.kauneuskauppa.com/yhteystiedot",
+      "https://www.kauneuskauppa.com/kauneuspalvelut-naisille"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.156643,
+    "lng": 24.738184,
+    "embed": true
+  },
+  {
+    "id": "shortcut-flow-tapiola",
+    "name": "Shortcut FLOW",
+    "area": "tapiola",
+    "address": "Länsituuli 5, 02100 Espoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.shortcut.fi/etusivu/flow",
+    "bookingUrl": "https://www.shortcut.fi/ajanvaraus-shortcut-flow",
+    "bookingPlatform": "own",
+    "phone": "050 353 1111",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "The Shortcut, kampaamoleikkaus (sis. pesu ja muotoilu)",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Deluxe Color, yksi väri (lyhyet hiukset)",
+        "amount": 169,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Signature Highlights, raitapaketti (lyhyet hiukset)",
+        "amount": 189,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Benchmark Cut (parturileikkaus)",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Men's Express (koneajo ja siistiminen)",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hair & Beard",
+        "amount": 64,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.shortcut.fi/palvelut",
+    "sourceUrls": [
+      "https://www.shortcut.fi/etusivu/flow",
+      "https://www.shortcut.fi/palvelut",
+      "https://www.shortcut.fi/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.176123,
+    "lng": 24.804955,
+    "embed": true
+  },
+  {
+    "id": "shortcut-stockmann-tapiola",
+    "name": "Shortcut STOCKMANN",
+    "area": "tapiola",
+    "address": "Länsituulentie 7, 02100 Espoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.shortcut.fi/etusivu/stockmann",
+    "bookingUrl": "https://www.shortcut.fi/ajanvaraus-shortcut-stockmann",
+    "bookingPlatform": "own",
+    "phone": "09 1212 384",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "The Shortcut, kampaamoleikkaus (sis. pesu ja muotoilu)",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Deluxe Color, yksi väri (lyhyet hiukset)",
+        "amount": 169,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Signature Highlights, raitapaketti (lyhyet hiukset)",
+        "amount": 189,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Benchmark Cut (parturileikkaus)",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Men's Express (koneajo ja siistiminen)",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hair & Beard",
+        "amount": 64,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.shortcut.fi/palvelut",
+    "sourceUrls": [
+      "https://www.shortcut.fi/etusivu/stockmann",
+      "https://www.shortcut.fi/palvelut",
+      "https://www.shortcut.fi/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "salon-klipsi-sello-leppavaara",
+    "name": "Salon Klipsi Sello",
+    "area": "leppavaara",
+    "address": "Leppävaarankatu 3, 02600 Espoo",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://salonklipsi.fi/salon/espoo-sello-emotion/",
+    "bookingUrl": "https://klipsisello.phorest.me/book",
+    "bookingPlatform": "other",
+    "phone": "040 755 2310",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamotyö (leikkaus ilman pesua)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten värjäys, yksivärinen (lyhyet hiukset)",
+        "amount": 133,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri max 1,5 cm (lyhyet hiukset)",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturityö",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Fadeleikkaus",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Iltameikki/häämeikki",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Koemeikki",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonklipsi.fi/salon/espoo-sello-emotion/",
+    "sourceUrls": [
+      "https://salonklipsi.fi/salon/espoo-sello-emotion/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.218241,
+    "lng": 24.808763,
+    "embed": true
+  },
+  {
+    "id": "salon-klipsi-iso-omena-matinkyla",
+    "name": "Salon Klipsi Iso Omena",
+    "area": "matinkyla",
+    "address": "Piispansilta 9, 02230 Espoo",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://salonklipsi.fi/salon/espoo-iso-omena-emotion/",
+    "bookingUrl": "https://klipsiomena.phorest.me/book",
+    "bookingPlatform": "other",
+    "phone": "040 755 1154",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamotyö (leikkaus ilman pesua)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten värjäys, yksivärinen (lyhyet hiukset)",
+        "amount": 133,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri max 1,5 cm (lyhyet hiukset)",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturityö",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Fadeleikkaus",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Iltameikki/häämeikki",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Koemeikki",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonklipsi.fi/salon/espoo-iso-omena-emotion/",
+    "sourceUrls": [
+      "https://salonklipsi.fi/salon/espoo-iso-omena-emotion/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.162624,
+    "lng": 24.736456,
+    "embed": true
+  },
+  {
+    "id": "salon-hot-hair-tapiola",
+    "name": "Salon Hot Hair",
+    "area": "tapiola",
+    "address": "Länsituuli 5, 02100 Espoo",
+    "services": [
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "https://salonhothair.fi/",
+    "bookingUrl": "https://salonhothair.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "09 342 3015",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkauspaketti",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väripaketti lyhyet (sis. leikkauksen ja viimeistelyn)",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri",
+        "amount": 114,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Iltameikki",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 155,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonhothair.fi/palvelut-hinnasto/",
+    "sourceUrls": [
+      "https://salonhothair.fi/yhteystiedot-sijainti/",
+      "https://salonhothair.fi/palvelut-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.176123,
+    "lng": 24.804955,
+    "embed": false
+  },
+  {
+    "id": "modeface-tapiola",
+    "name": "Modeface",
+    "area": "tapiola",
+    "address": "Itätuulenkuja 5, 02100 Espoo",
+    "services": [
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "https://www.modeface.fi/",
+    "bookingUrl": "https://booksalon.fi/modeface",
+    "bookingPlatform": "booksalon",
+    "phone": "050 3230 824",
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Meikki",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.modeface.fi/pages/prices.html",
+    "sourceUrls": [
+      "https://www.modeface.fi/",
+      "https://www.modeface.fi/pages/prices.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.173686,
+    "lng": 24.80513,
+    "embed": true
+  },
+  {
+    "id": "salon-inkeri-harri-tapiola",
+    "name": "Salon Inkeri Harri",
+    "area": "tapiola",
+    "address": "Tapiontori 3 C, 02100 Espoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.inkeriharri.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "050 4711479",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (sis. kuivaus)",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kestoväri lyhyisiin hiuksiin (sis. leikkaus ja muotoonkuivaus)",
+        "amount": 142,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat lyhyisiin hiuksiin (sis. leikkaus ja muotoonkuivaus)",
+        "amount": 151,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.inkeriharri.fi/",
+    "sourceUrls": [
+      "https://www.inkeriharri.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.176669,
+    "lng": 24.803908,
+    "embed": false
+  },
+  {
+    "id": "new-hairstore-sello-leppavaara",
+    "name": "New Hairstore Sello",
+    "area": "leppavaara",
+    "address": "Leppävaarankatu 3-9, 02600 Espoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://newhairstore.fi/salon/new-hairstore-sello/",
+    "bookingUrl": "https://booksalon.fi/new-hairstore-sello",
+    "bookingPlatform": "booksalon",
+    "phone": "050 400 3447",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://newhairstore.fi/salon/new-hairstore-sello/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.218241,
+    "lng": 24.808763,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-anne-mira-leppavaara",
+    "name": "Parturi-kampaamo Anne & Mira",
+    "area": "leppavaara",
+    "address": "Leppävaarankatu 15, 02600 Espoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.parturi-kampaamoannemira.com/",
+    "bookingUrl": "https://www.parturi-kampaamoannemira.com/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "09 541 6633",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus (lyhyet)",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat ja leikkaus lyhyet hiukset",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.parturi-kampaamoannemira.com/palvelut",
+    "sourceUrls": [
+      "https://www.parturi-kampaamoannemira.com/",
+      "https://www.parturi-kampaamoannemira.com/palvelut",
+      "https://www.parturi-kampaamoannemira.com/yhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.217708,
+    "lng": 24.804767,
+    "embed": true
+  },
+  {
+    "id": "millan-hiusdesign-leppavaara",
+    "name": "Millan HiusDesign",
+    "area": "leppavaara",
+    "address": "Trillakatu 3, 02610 Espoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.hiusdesign.fi/",
+    "bookingUrl": "https://slotti.fi/booking/millanhiusdesign/",
+    "bookingPlatform": "other",
+    "phone": "044 972 6454",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusdesign.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.217524,
+    "lng": 24.786718,
+    "embed": true
+  },
+  {
+    "id": "vl-hair-beauty-leppavaara",
+    "name": "VL Hair & Beauty",
+    "area": "leppavaara",
+    "address": "Perkkaantie 3, 02600 Espoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://vl-hair.fi/",
+    "bookingUrl": "https://varaa.timma.fi/vlhair",
+    "bookingPlatform": "timma",
+    "phone": "045 326 0366",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaukset",
+        "amount": 43,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri max. 1,5 cm (sis. leikkauksen)",
+        "amount": 123,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väripaketti lyhyet hiukset (sis. leikkauksen)",
+        "amount": 134,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://vl-hair.fi/hinnasto",
+    "sourceUrls": [
+      "https://vl-hair.fi/",
+      "https://vl-hair.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.216633,
+    "lng": 24.821438,
+    "embed": true
+  },
+  {
+    "id": "salon-diana-leppavaara",
+    "name": "Salon Diana",
+    "area": "leppavaara",
+    "address": "Miekka 1 E, 02600 Espoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.salondiana.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/salondiana",
+    "bookingPlatform": "timma",
+    "phone": "040 773 9909",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus lyhyet hiukset",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salondiana.fi/palvelut",
+    "sourceUrls": [
+      "https://www.salondiana.fi/",
+      "https://www.salondiana.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.213998,
+    "lng": 24.824224,
+    "embed": true
+  },
+  {
+    "id": "piece-of-hair-matinkyla",
+    "name": "Piece of Hair Iso Omena",
+    "area": "matinkyla",
+    "address": "Piispansilta 9, 02230 Espoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.pieceofhair.fi/",
+    "bookingUrl": "https://varaa.timma.fi/customergroup/pieceofhair",
+    "bookingPlatform": "timma",
+    "phone": "09 4241 2073",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus kampaamo",
+        "amount": 71,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus",
+        "amount": 137,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidoitus (sis. teknisen suojan ja sävytyksen)",
+        "amount": 173,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.pieceofhair.fi/page/4/parturi-kampaamo",
+    "sourceUrls": [
+      "https://www.pieceofhair.fi/",
+      "https://www.pieceofhair.fi/page/4/parturi-kampaamo"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.162624,
+    "lng": 24.736456,
+    "embed": true
+  },
+  {
+    "id": "salon-janika-matinkyla",
+    "name": "Salon Janika",
+    "area": "matinkyla",
+    "address": "Mirjankuja 2, 02230 Espoo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.salonjanika.fi/",
+    "bookingUrl": "https://salonjanika.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "09 855 2757",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri 2 cm (+leikkaus)",
+        "amount": 122,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri lyhyet (+leikkaus)",
+        "amount": 137,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturi: leikkaus",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturi: koneleikkaus",
+        "amount": 23,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonjanika.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.salonjanika.fi/yhteystiedot",
+      "https://www.salonjanika.fi/hinnasto",
+      "https://salonjanika.fi/yhteystiedot",
+      "https://salonjanika.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.155471,
+    "lng": 24.739443,
+    "embed": true
+  },
+  {
+    "id": "blick-hair-design-matinkyla",
+    "name": "Blick Hair Design",
+    "area": "matinkyla",
+    "address": "Satukuja 1E, 02230 Espoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://blickhair.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/blickhairdesign",
+    "bookingPlatform": "timma",
+    "phone": "050 321 4570",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamopalvelu (sis. pesun ja muotoilun)",
+        "amount": 72,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri enintään 3 cm (sis. leikkauksen)",
+        "amount": 132,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raitapaketti (sis. leikkauksen)",
+        "amount": 158,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://blickhair.fi/palvelut-hinnasto/",
+    "sourceUrls": [
+      "https://blickhair.fi/",
+      "https://blickhair.fi/palvelut-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.156643,
+    "lng": 24.738184,
+    "embed": true
+  },
+  {
+    "id": "heidin-hius-ja-kauneus-matinkyla",
+    "name": "Heidin Hius ja Kauneus",
+    "area": "matinkyla",
+    "address": "Kalastajanmäki 1, 02230 Espoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.heidinhiusjakauneus.fi/",
+    "bookingUrl": "https://www.heidinhiusjakauneus.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "040 757 2788",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus (lyhyet)",
+        "amount": 135,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.heidinhiusjakauneus.fi/palvelut",
+    "sourceUrls": [
+      "https://www.heidinhiusjakauneus.fi/",
+      "https://www.heidinhiusjakauneus.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.154404,
+    "lng": 24.729383,
+    "embed": true
+  },
+  {
+    "id": "allure-zone-matinkyla",
+    "name": "Allure Zone",
+    "area": "matinkyla",
+    "address": "Kalastajantie 3, 02240 Espoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.allurezone.fi/",
+    "bookingUrl": "https://www.allurezone.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "044 984 4319",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (sis. pesun)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri",
+        "amount": 107,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus (lyhyet)",
+        "amount": 135,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.allurezone.fi/palvelut",
+    "sourceUrls": [
+      "https://www.allurezone.fi/",
+      "https://www.allurezone.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.162253,
+    "lng": 24.722144,
+    "embed": true
+  },
+  {
+    "id": "new-hairstore-iso-omena-matinkyla",
+    "name": "New Hairstore Iso Omena",
+    "area": "matinkyla",
+    "address": "Piispansilta 11, 02230 Espoo",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://newhairstore.fi/salon/new-hairstore-iso-omena/",
+    "bookingUrl": "https://booksalon.fi/new-hairstore-iso-omena",
+    "bookingPlatform": "booksalon",
+    "phone": "050 300 7522",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://newhairstore.fi/salon/new-hairstore-iso-omena/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.162621,
+    "lng": 24.736672,
+    "embed": true
+  },
+  {
+    "id": "m-room-tapiola",
+    "name": "M Room Tapiola",
+    "area": "tapiola",
+    "address": "Länsituuli 10, 02100 Espoo",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/en/shops/espoo/tapiola/",
+    "bookingUrl": "https://my.mroom.com/barbershop/84",
+    "bookingPlatform": "own",
+    "phone": "050 339 5212",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Cut XL",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/en/shops/espoo/tapiola/",
+    "sourceUrls": [
+      "https://mroom.com/fi/en/shops/espoo/tapiola/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.175943,
+    "lng": 24.803662,
+    "embed": true
+  },
+  {
+    "id": "m-room-panorama-tower-leppavaara",
+    "name": "M Room Panorama Tower",
+    "area": "leppavaara",
+    "address": "Hevosenkenkä 3, 02600 Espoo",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/en/shops/espoo/panorama-tower/",
+    "bookingUrl": "https://my.mroom.com/barbershop/25",
+    "bookingPlatform": "own",
+    "phone": "040 182 8258",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Cut XL",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/en/shops/espoo/panorama-tower/",
+    "sourceUrls": [
+      "https://mroom.com/fi/en/shops/espoo/panorama-tower/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.218203,
+    "lng": 24.814384,
+    "embed": true
+  },
+  {
+    "id": "m-room-matinkyla",
+    "name": "M Room Matinkylä",
+    "area": "matinkyla",
+    "address": "Piispansilta 12, 02230 Espoo",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/en/shops/espoo/matinkyla/",
+    "bookingUrl": "https://my.mroom.com/barbershop/20",
+    "bookingPlatform": "own",
+    "phone": "040 747 9535",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Cut XL",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/en/shops/espoo/matinkyla/",
+    "sourceUrls": [
+      "https://mroom.com/fi/en/shops/espoo/matinkyla/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.16199,
+    "lng": 24.73988,
+    "embed": true
+  },
+  {
+    "id": "cutters-ainoa-tapiola",
+    "name": "Cutters Ainoa",
+    "area": "tapiola",
+    "address": "Tapionaukio 4, 02100 Espoo",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.cutters.fi/fi/salonki/ainoa",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 34.99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cutters.fi/fi",
+    "sourceUrls": [
+      "https://www.cutters.fi/fi/salonki/ainoa",
+      "https://www.cutters.fi/fi"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.174965,
+    "lng": 24.804467,
+    "embed": false
+  },
+  {
+    "id": "cutters-sello-leppavaara",
+    "name": "Cutters Sello",
+    "area": "leppavaara",
+    "address": "Leppävaarankatu 3-9, 02600 Espoo",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.cutters.fi/fi/salonki/sello",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 34.99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cutters.fi/fi",
+    "sourceUrls": [
+      "https://www.cutters.fi/fi/salonki/sello",
+      "https://www.cutters.fi/fi"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.218241,
+    "lng": 24.808763,
+    "embed": false
+  },
+  {
+    "id": "cutters-iso-omena-matinkyla",
+    "name": "Cutters Iso Omena",
+    "area": "matinkyla",
+    "address": "Piispansilta 11, 02230 Espoo",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.cutters.fi/fi/salonki/iso-omena",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 34.99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cutters.fi/fi",
+    "sourceUrls": [
+      "https://www.cutters.fi/fi/salonki/iso-omena",
+      "https://www.cutters.fi/fi"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.162621,
+    "lng": 24.736672,
+    "embed": false
+  },
+  {
+    "id": "imago-parturi-matinkyla",
+    "name": "Imago Parturi",
+    "area": "matinkyla",
+    "address": "Tynnyritie 1 B, 02230 Espoo",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.imagoparturi.fi/",
+    "bookingUrl": "https://varaa.timma.fi/customergroup/imagoparturi",
+    "bookingPlatform": "timma",
+    "phone": "050 326 6664",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 10,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.imagoparturi.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.imagoparturi.fi/",
+      "https://www.imagoparturi.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.159605,
+    "lng": 24.736081,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-mrs-m-a-leppavaara",
+    "name": "Parturi-Kampaamo Mrs. M & A",
+    "area": "leppavaara",
+    "address": "Runoratsunkatu 3, 02600 Espoo",
+    "services": [
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://parturikampaamo-mrsma.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/parturikampaamomrsma",
+    "bookingPlatform": "timma",
+    "phone": "040 646 2244",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://parturikampaamo-mrsma.fi/",
+    "sourceUrls": [
+      "https://parturikampaamo-mrsma.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.214637,
+    "lng": 24.826924,
+    "embed": true
+  },
+  {
+    "id": "anndeelia-beauty-center-tapiola",
+    "name": "Anndeelia Beauty Center",
+    "area": "tapiola",
+    "address": "Tapiontori 3A, 02100 Espoo",
+    "services": [
+      "meikkaus"
+    ],
+    "website": "https://www.anndeelia-beauty.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 45 121 82 58",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.anndeelia-beauty.fi/"
+    ],
+    "checkedAt": "2026-12-02",
+    "lat": 60.176669,
+    "lng": 24.803908,
+    "embed": false
+  }
+]

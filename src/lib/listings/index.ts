@@ -9,12 +9,14 @@
 import helsinki from "@/content/listings/helsinki.json";
 import hoChiMinh from "@/content/listings/ho-chi-minh.json";
 import haNoi from "@/content/listings/ha-noi.json";
+import espoo from "@/content/listings/espoo.json";
+import vantaa from "@/content/listings/vantaa.json";
 import daNang from "@/content/listings/da-nang.json";
 
 /** The kind of service; also the Finnish market's URL slug. */
 export type ServiceSlug = "ripsienpidennykset" | "geelikynnet" | "hieronta" | "kasvohoidot" | "kampaamo" | "parturi" | "meikkaus";
 export type Lang = "vi" | "en" | "fi";
-export type MarketId = "fi" | "vn" | "hn" | "dn";
+export type MarketId = "fi" | "vn" | "hn" | "dn" | "espoo" | "vantaa";
 type L = Record<Lang, string>;
 
 export interface ListingPrice {
@@ -72,6 +74,17 @@ export interface Market {
   phrases?: Partial<Record<string, Partial<L>>>;
 }
 
+/** The Finnish markets' services (URL slug = kind of service). */
+const FI_SERVICES: Record<string, ServiceSlug> = {
+  ripsienpidennykset: "ripsienpidennykset",
+  geelikynnet: "geelikynnet",
+  hieronta: "hieronta",
+  kasvohoidot: "kasvohoidot",
+  kampaamo: "kampaamo",
+  parturi: "parturi",
+  meikkaus: "meikkaus",
+};
+
 export const MARKETS: Record<MarketId, Market> = {
   fi: {
     id: "fi",
@@ -80,15 +93,7 @@ export const MARKETS: Record<MarketId, Market> = {
     city: "helsinki",
     currency: "EUR",
     areas: ["kamppi", "hakaniemi", "sornainen", "kallio", "toolo", "itakeskus", "pasila"],
-    services: {
-      ripsienpidennykset: "ripsienpidennykset",
-      geelikynnet: "geelikynnet",
-      hieronta: "hieronta",
-      kasvohoidot: "kasvohoidot",
-      kampaamo: "kampaamo",
-      parturi: "parturi",
-      meikkaus: "meikkaus",
-    },
+    services: FI_SERVICES,
     listings: helsinki as Listing[],
     varaaai: {
       kamppi: ["moja-beauty"],
@@ -116,6 +121,54 @@ export const MARKETS: Record<MarketId, Market> = {
       toolo: [60.181, 24.922],
       itakeskus: [60.2105, 25.081],
       pasila: [60.1985, 24.934],
+    },
+  },
+  // Espoo and Vantaa: more Finnish cities, sharing /salongit/… and /salonki/…
+  // with Helsinki (the route picks the city by its place slugs / salon ids).
+  espoo: {
+    id: "espoo",
+    base: "/salongit",
+    profileBase: "/salonki",
+    city: "espoo",
+    currency: "EUR",
+    areas: ["tapiola", "leppavaara", "matinkyla"],
+    services: FI_SERVICES,
+    listings: espoo as Listing[],
+    varaaai: {},
+    placeNames: {
+      espoo: { fi: "Espoo", en: "Espoo", vi: "Espoo" },
+      tapiola: { fi: "Tapiola", en: "Tapiola", vi: "Tapiola" },
+      leppavaara: { fi: "Leppävaara", en: "Leppävaara", vi: "Leppävaara" },
+      matinkyla: { fi: "Matinkylä", en: "Matinkylä", vi: "Matinkylä" },
+    },
+    cityTail: { fi: "Espoo", en: "Espoo", vi: "Espoo" },
+    centers: {
+      espoo: [60.2055, 24.6559],
+      tapiola: [60.1757, 24.8052],
+      leppavaara: [60.219, 24.8132],
+      matinkyla: [60.1608, 24.7389],
+    },
+  },
+  vantaa: {
+    id: "vantaa",
+    base: "/salongit",
+    profileBase: "/salonki",
+    city: "vantaa",
+    currency: "EUR",
+    areas: ["tikkurila", "myyrmaki"],
+    services: FI_SERVICES,
+    listings: vantaa as Listing[],
+    varaaai: {},
+    placeNames: {
+      vantaa: { fi: "Vantaa", en: "Vantaa", vi: "Vantaa" },
+      tikkurila: { fi: "Tikkurila", en: "Tikkurila", vi: "Tikkurila" },
+      myyrmaki: { fi: "Myyrmäki", en: "Myyrmäki", vi: "Myyrmäki" },
+    },
+    cityTail: { fi: "Vantaa", en: "Vantaa", vi: "Vantaa" },
+    centers: {
+      vantaa: [60.2934, 25.0378],
+      tikkurila: [60.2925, 25.0441],
+      myyrmaki: [60.2611, 24.8545],
     },
   },
   vn: {
@@ -627,6 +680,8 @@ export function directoryHrefForCategory(categorySlug: string, country: string |
 
 const CITY_MATCH: Record<MarketId, RegExp> = {
   fi: /helsinki|helsingfors/i,
+  espoo: /espoo|esbo/i,
+  vantaa: /vantaa|vanda/i,
   hn: /h[aà]\s*n[oộ]i|hanoi/i,
   dn: /[dđ][aà]\s*n[aẵ]ng/i,
   vn: /h[oồ]\s*ch[ií]\s*minh|hcm|s[aà]i\s*g[oò]n/i,
@@ -824,6 +879,15 @@ export function chatLink(m: Market, l: Listing): { app: "zalo" | "whatsapp"; hre
 /** Where a map opened for this salon should center: the salon itself, else its area. */
 export function mapFocus(m: Market, l: Listing): [number, number] {
   return typeof l.lat === "number" && typeof l.lng === "number" ? [l.lat, l.lng] : (m.centers[l.area] ?? m.centers[m.city]);
+}
+
+/** Which Finnish city a /salongit/… place slug belongs to. */
+export function fiMarketForPlace(place: string): "fi" | "espoo" | "vantaa" {
+  return places(MARKETS.espoo).includes(place) ? "espoo" : places(MARKETS.vantaa).includes(place) ? "vantaa" : "fi";
+}
+/** Which Finnish city a /salonki/… salon id belongs to. */
+export function fiMarketForListing(id: string): "fi" | "espoo" | "vantaa" {
+  return MARKETS.espoo.listings.some((l) => l.id === id) ? "espoo" : MARKETS.vantaa.listings.some((l) => l.id === id) ? "vantaa" : "fi";
 }
 
 /** Which Vietnamese city a /salon/… place slug belongs to. */

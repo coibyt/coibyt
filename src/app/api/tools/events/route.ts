@@ -26,7 +26,7 @@ function listingEventOk(event: string) {
   const m = /^(out|claim|book|map|gmaps|profile|newtab|zalo|wa):([a-z0-9-]{2,80})$/.exec(event);
   if (!m) return false;
   if (m[1] === "map" && DIRECTORY_PAGES.has(m[2])) return true; // a directory page's map
-  if (m[1] === "map" && /^home-(fi|vn|hn)$/.test(m[2])) return true; // the home page map
+  if (m[1] === "map" && m[2].startsWith("home-") && m[2].slice(5) in MARKETS) return true; // the home page map
   return m[1] === "book" ? VARAAAI_SLUGS.has(m[2]) : LISTING_IDS.has(m[2]) || VARAAAI_SLUGS.has(m[2]);
 }
 
