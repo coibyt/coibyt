@@ -3,32 +3,39 @@
 import { useEffect, useRef, useState } from "react";
 import { trackListing } from "@/components/listings/track-link";
 
-// The salon's own Facebook, TikTok or Instagram page inside its profile (their
-// official embeds: photos, posts, phone). They set cookies, so without consent to
+// The salon's own Facebook, TikTok or Instagram page (their official embeds:
+// photos, posts, phone) or website inside its profile. They set cookies, so without consent to
 // them it loads only when the visitor asks for it.
 const S = {
   vi: { show: "Xem trang Facebook của tiệm", note: "Nội dung tải từ Facebook và có thể dùng cookie của Facebook." },
   en: { show: "Show the salon's Facebook page", note: "Loads from Facebook, which may use cookies." },
   fi: { show: "Näytä salongin Facebook-sivu", note: "Sisältö ladataan Facebookista, joka voi käyttää evästeitä." },
 } as const;
+const SITE = {
+  vi: { show: "Xem website của tiệm", note: "Nội dung tải từ website của tiệm và có thể dùng cookie." },
+  en: { show: "Show the salon's website", note: "Loads from the salon's website, which may use cookies." },
+  fi: { show: "Näytä salongin verkkosivut", note: "Sisältö ladataan salongin verkkosivuilta, jotka voivat käyttää evästeitä." },
+} as const;
 
-export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang }: { id: string; name: string; href: string; compact?: boolean; headerOnly?: boolean; embed?: { app: "tiktok" | "instagram"; src: string }; lang: keyof typeof S }) {
+export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang }: { id: string; name: string; href: string; compact?: boolean; headerOnly?: boolean; embed?: { app: "tiktok" | "instagram" | "website"; src: string }; lang: keyof typeof S }) {
   const box = useRef<HTMLDivElement>(null);
   const [width, setWidth] = useState(0);
   const [asked, setAsked] = useState(false);
 
   useEffect(() => {
     // Facebook draws the page between 180 and 500 px wide.
-    const measure = () => setWidth(Math.max(180, Math.min(500, Math.floor(box.current?.clientWidth ?? 340))));
-    measure();
-    window.addEventListener("resize", measure);
+    const el = box.current;
+    const watch = new ResizeObserver(() => {
+      if (el?.clientWidth) setWidth(Math.max(180, Math.min(500, el.clientWidth)));
+    });
+    if (el) watch.observe(el);
     const consent = (window as unknown as { __varaaaiConsent?: { granted: boolean } }).__varaaaiConsent;
     if (consent?.granted) setAsked(true);
-    return () => window.removeEventListener("resize", measure);
+    return () => watch.disconnect();
   }, []);
 
   // headerOnly: photo, phone and follow button without the posts, for pages not checked one by one.
-  const height = embed ? (embed.app === "tiktok" ? 520 : 400) : compact ? 132 : headerOnly ? 300 : 640;
+  const height = embed ? { tiktok: 520, instagram: 400, website: 640 }[embed.app] : compact ? 132 : headerOnly ? 300 : 640;
   const q = new URLSearchParams({
     href,
     tabs: compact || headerOnly ? "" : "timeline",
@@ -38,17 +45,21 @@ export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang 
     locale: lang === "vi" ? "vi_VN" : lang === "fi" ? "fi_FI" : "en_US",
   });
 
-  const app = embed ? (embed.app === "tiktok" ? "TikTok" : "Instagram") : "Facebook";
+  const site = embed?.app === "website";
+  const app = embed ? { tiktok: "TikTok", instagram: "Instagram", website: "Website" }[embed.app] : "Facebook";
   const named = (text: string) => text.replaceAll("Facebook", app);
+  const text = site ? SITE[lang] : S[lang];
 
   return (
-    <div ref={box} className="mt-5 w-full max-w-[500px]">
+    <div ref={box} className={`mt-5 w-full ${site ? "" : "max-w-[500px]"}`}>
       {asked && width > 0 ? (
         <iframe
           title={`${name} – ${app}`}
           src={embed ? embed.src : `https://www.facebook.com/plugins/page.php?${q}`}
-          width={width}
+          width={site ? "100%" : width}
           height={height}
+          // The salon's website may not take over this tab; a tap may still open a new one.
+          {...(site ? { sandbox: "allow-scripts allow-forms allow-same-origin allow-popups allow-popups-to-escape-sandbox", referrerPolicy: "strict-origin-when-cross-origin" as const } : {})}
           loading="lazy"
           className={`block max-w-full rounded-3xl border-0 ${headerOnly ? "" : "bg-white shadow-sm"}`}
           allow="encrypted-media; picture-in-picture; web-share"
@@ -63,9 +74,9 @@ export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang 
             }}
             className="rounded-full bg-primary-900 px-5 py-3 text-sm font-bold text-white shadow hover:bg-primary-800"
           >
-            {named(S[lang].show)}
+            {named(text.show)}
           </button>
-          <p className="mt-2 text-xs text-ink-500">{named(S[lang].note)}</p>
+          <p className="mt-2 text-xs text-ink-500">{named(text.note)}</p>
         </div>
       )}
     </div>

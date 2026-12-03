@@ -11,7 +11,8 @@ import { alternatesFor, jsonLd, localizedUrl, metaDescription, SEO_LOCALES } fro
 import { ogImage } from "@/lib/og-image";
 import { TrackLink } from "@/components/listings/track-link";
 import { ChatButton } from "@/components/listings/chat-button";
-import { FacebookPage } from "@/components/listings/facebook-page";
+import { SalonPages, type SalonPage } from "@/components/listings/salon-pages";
+import siteEmbeds from "@/content/salon-site-embeds.json";
 import { DirectoryMap } from "@/components/listings/directory-map";
 import { varaaaiMapBusinesses } from "@/lib/listings/varaaai-map";
 import {
@@ -111,6 +112,14 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
   const firstService = l.services[0];
   const mapOwn = await varaaaiMapBusinesses(m, null);
 
+  // The salon's own pages, shown in tabs. A website already shown above for booking isn't repeated.
+  const site = ownWebsite(l);
+  const pages: SalonPage[] = [
+    ...(l.facebook ? [{ app: "facebook" as const, href: l.facebook, compact: l.facebookCompact, headerOnly: l.openData }] : []),
+    ...socialPages(l).map((x) => ({ app: x.app, href: x.href, src: x.embed })),
+    ...(site && site !== l.bookingUrl ? [{ app: "website" as const, href: site, src: (siteEmbeds as Record<string, string>)[l.id] }] : []),
+  ];
+
   const structured = {
     "@context": "https://schema.org",
     "@type": "BeautySalon",
@@ -204,16 +213,9 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
           ) : (
             <p className="mt-2 text-sm text-ink-600">{l.facebook && !ownWebsite(l) ? (l.phone ? PHONE_OR_FACEBOOK : FACEBOOK_ONLY)[lang] : ownWebsite(l) ? SEE_WEBSITE[lang] : t.noOnline}</p>
           )}
-          <div className="mt-3 flex flex-wrap gap-3 text-sm">
-            {ownWebsite(l) && l.website !== l.bookingUrl && (
-              <TrackLink href={ownWebsite(l)!} event={`out:${l.id}`} external className="font-medium text-ink-600 hover:text-primary-700">
-                {s.website} ↗
-              </TrackLink>
-            )}
-          </div>
-          {l.facebook && !ownWebsite(l) && <FacebookPage id={l.id} name={l.name} href={l.facebook} compact={l.facebookCompact} headerOnly={l.openData} lang={lang} />}
-          {!l.facebook && !ownWebsite(l) && socialPages(l).slice(0, 1).map((x) => <FacebookPage key={x.app} id={l.id} name={l.name} href={x.href} embed={{ app: x.app, src: x.embed }} lang={lang} />)}
         </section>
+
+        {pages.length > 0 && <SalonPages id={l.id} name={l.name} pages={pages} lang={lang} />}
 
         {l.prices.length === 0 && l.services.some((sv) => referencePrice(m, sv, lang)) && (
           <section>
