@@ -39,7 +39,7 @@ export function SalonPages({ id, name, pages, lang }: { id: string; name: string
     <section>
       <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.title}</h2>
       {pages.length > 1 && (
-        <div role="tablist" aria-label={t.title} className="mt-4 flex gap-1 overflow-x-auto rounded-2xl border border-[#e8d3a6] bg-white p-1 sm:w-fit">
+        <div role="tablist" aria-label={t.title} className="mt-4 flex gap-0.5 overflow-x-auto rounded-2xl border border-[#e8d3a6] bg-white p-1 sm:w-fit">
           {pages.map((p, i) => (
             <button
               key={p.app}
@@ -60,7 +60,7 @@ export function SalonPages({ id, name, pages, lang }: { id: string; name: string
                 pick(next);
                 tabs.current[next]?.focus();
               }}
-              className={`min-h-11 flex-1 shrink-0 whitespace-nowrap rounded-xl px-4 text-sm font-bold transition-colors sm:flex-none ${
+              className={`min-h-11 flex-1 shrink-0 whitespace-nowrap rounded-xl px-1.5 text-sm sm:px-4 font-bold transition-colors sm:flex-none ${
                 i === active ? "bg-primary-900 text-white shadow" : "text-ink-600 hover:bg-mist-100"
               }`}
             >
