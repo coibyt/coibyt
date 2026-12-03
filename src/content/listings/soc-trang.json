@@ -1,0 +1,1822 @@
+[
+  {
+    "id": "phoc-house-phoc-barber-shop-soc-trang",
+    "name": "Phoc House - Phoc Barber Shop",
+    "area": "soc-trang",
+    "address": "17/ 3 Bùi Viện, Sóc Trăng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0988 332 659",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1261203400673612"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.605063,
+    "lng": 105.978127,
+    "facebook": "https://www.facebook.com/1261203400673612",
+    "openData": true
+  },
+  {
+    "id": "nha-barbershop-soc-trang",
+    "name": "NHA BarberShop",
+    "area": "soc-trang",
+    "address": "234 Trần Hưng Đạo, Sóc Trăng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0941 323 123",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109518813911004"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.587556,
+    "lng": 105.965218,
+    "facebook": "https://www.facebook.com/109518813911004",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-truong-khang-soc-trang",
+    "name": "Salon Tóc Trường Khang",
+    "area": "soc-trang",
+    "address": "169 Hùng Vương, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0388 031 081",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108791334983778"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.615196,
+    "lng": 105.966591,
+    "facebook": "https://www.facebook.com/108791334983778",
+    "openData": true
+  },
+  {
+    "id": "diem-my-beauty-spa-soc-trang",
+    "name": "DIỄM MY Beauty Spa",
+    "area": "soc-trang",
+    "address": "368 Đường Trần Hưng Đạo, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0886 335 333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108073965047567"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.585627,
+    "lng": 105.975777,
+    "facebook": "https://www.facebook.com/108073965047567",
+    "openData": true
+  },
+  {
+    "id": "tuan-hair-salon-soc-trang",
+    "name": "Tuấn Hair Salon",
+    "area": "soc-trang",
+    "address": "19 Ba Mươi Tháng Tư, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0982 187 713",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1633216173661149"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.602067,
+    "lng": 105.974846,
+    "facebook": "https://www.facebook.com/1633216173661149",
+    "openData": true
+  },
+  {
+    "id": "tung-barber-shop-soc-trang",
+    "name": "Tửng Barber Shop",
+    "area": "soc-trang",
+    "address": "84 Đường Mạc Đĩnh Chi, Sóc Trăng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 024 128",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105071831333547"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.601334,
+    "lng": 105.980522,
+    "facebook": "https://www.facebook.com/105071831333547",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tan-nhu-soc-trang-soc-trang",
+    "name": "Hair Salon Tan Nhu Soc Trang",
+    "area": "soc-trang",
+    "address": "193 Trương Công Định, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 517 047",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110515160465335"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.604643,
+    "lng": 105.963829,
+    "facebook": "https://www.facebook.com/110515160465335",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-nhat-soc-trang",
+    "name": "Hair salon Nhật",
+    "area": "soc-trang",
+    "address": "18 Tôn Đức Thắng, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 864 147",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1360627720636376"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.606956,
+    "lng": 105.976059,
+    "facebook": "https://www.facebook.com/1360627720636376",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-thao-lieu-soc-trang",
+    "name": "Hair Salon Thảo Liêu",
+    "area": "soc-trang",
+    "address": "69 Đường Lê Hồng Phong, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 220 034",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/661110344245672"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.598577,
+    "lng": 105.973785,
+    "facebook": "https://www.facebook.com/661110344245672",
+    "openData": true
+  },
+  {
+    "id": "tam-riah-hair-salon-soc-trang",
+    "name": "Tâm Riah Hair Salon",
+    "area": "soc-trang",
+    "address": "95 Lê Lợi, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0983 577 776",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106449707808705"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.594304,
+    "lng": 105.969856,
+    "facebook": "https://www.facebook.com/106449707808705",
+    "openData": true
+  },
+  {
+    "id": "nguyen-hair-salon-soc-trang",
+    "name": "Nguyên Hair Salon",
+    "area": "soc-trang",
+    "address": "144 Đường Trương Công Định, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0946 135 135",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113606454864936"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.60344,
+    "lng": 105.966927,
+    "facebook": "https://www.facebook.com/113606454864936",
+    "openData": true
+  },
+  {
+    "id": "quang-rau-barber-shop-soc-trang",
+    "name": "Quang Râu Barber Shop",
+    "area": "soc-trang",
+    "address": "41 Hùng Vương, Sóc Trăng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0338 016 843",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102830471057813"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.61144,
+    "lng": 105.969696,
+    "facebook": "https://www.facebook.com/102830471057813",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-hiep-hanh-soc-trang",
+    "name": "Hair Salon Hiep Hanh",
+    "area": "soc-trang",
+    "address": "125 Ngô Gia Tự, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 572 072",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/757360211031705"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.609365,
+    "lng": 105.97155,
+    "facebook": "https://www.facebook.com/757360211031705",
+    "openData": true
+  },
+  {
+    "id": "tien-barber-shop-soc-trang",
+    "name": "Tien Barber Shop",
+    "area": "soc-trang",
+    "address": "114 Mai Thanh Thế, Sóc Trăng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0582 292 222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101008055702538"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.60149,
+    "lng": 105.97879,
+    "facebook": "https://www.facebook.com/101008055702538",
+    "openData": true
+  },
+  {
+    "id": "stown-barbershop-soc-trang",
+    "name": "Stown Barbershop",
+    "area": "soc-trang",
+    "address": "53 Nguyễn Văn Cừ, Sóc Trăng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0974 364 616",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110395761991788"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.606056,
+    "lng": 105.973465,
+    "facebook": "https://www.facebook.com/110395761991788",
+    "openData": true
+  },
+  {
+    "id": "kia-barbershop-soc-trang",
+    "name": "KÍA Barbershop",
+    "area": "soc-trang",
+    "address": "Hẻm 197/6 Đường Lê Hồng Phong, Sóc Trăng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0774 755 075",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2201060680131221"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.594621,
+    "lng": 105.974556,
+    "facebook": "https://www.facebook.com/2201060680131221",
+    "openData": true
+  },
+  {
+    "id": "trang-tran-hair-soc-trang",
+    "name": "Trang Tran Hair",
+    "area": "soc-trang",
+    "address": "Hùng Vương_Khu Dân Cư Tuấn Lan_ LK2/19, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0986 586 058",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1618503638397929"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.60228,
+    "lng": 105.975754,
+    "facebook": "https://www.facebook.com/1618503638397929",
+    "openData": true
+  },
+  {
+    "id": "spa-a-dong-for-men-soc-trang",
+    "name": "Spa Á Đông - for Men",
+    "area": "soc-trang",
+    "address": "236 Đường Điện Biên Phủ, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0299 382 4721",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102529395692311"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.608629,
+    "lng": 105.968597,
+    "facebook": "https://www.facebook.com/102529395692311",
+    "openData": true
+  },
+  {
+    "id": "spa-phuong-nguyen-soc-trang",
+    "name": "Spa Phượng Nguyễn",
+    "area": "soc-trang",
+    "address": "29 Đinh Tiên Hoàng, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 276 213",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1946947942218770"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.605059,
+    "lng": 105.973763,
+    "facebook": "https://www.facebook.com/1946947942218770",
+    "openData": true
+  },
+  {
+    "id": "ty-barber-shop-soc-trang",
+    "name": "Tý BarBer Shop",
+    "area": "soc-trang",
+    "address": "59 Phạm Hùng, Sóc Trăng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 183 492",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104560278187368"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.609698,
+    "lng": 105.980759,
+    "facebook": "https://www.facebook.com/104560278187368",
+    "openData": true
+  },
+  {
+    "id": "thuan-barbershop-soc-trang",
+    "name": "THUAN barbershop",
+    "area": "soc-trang",
+    "address": "130 Đường Phạm Hùng, Sóc Trăng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0844 455 909",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104894558332815"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.61012,
+    "lng": 105.98291,
+    "facebook": "https://www.facebook.com/104894558332815",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-dang-nguyen-soc-trang",
+    "name": "Hair Salon Đăng Nguyễn",
+    "area": "soc-trang",
+    "address": "267 Phú Lợi, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0348 888 954",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105230034624745"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.598493,
+    "lng": 105.963242,
+    "facebook": "https://www.facebook.com/105230034624745",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-mk-hair-st-soc-trang",
+    "name": "Tiệm Tóc MK Hair ST",
+    "area": "soc-trang",
+    "address": "315 Đường 30/4, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0396 862 825",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/346149442926117"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.598449,
+    "lng": 105.978897,
+    "facebook": "https://www.facebook.com/346149442926117",
+    "openData": true
+  },
+  {
+    "id": "ho-ngoc-wellness-spa-soc-trang-soc-trang",
+    "name": "Hồ Ngọc Wellness Spa Sóc Trăng",
+    "area": "soc-trang",
+    "address": "12 Đường Số 6, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0965 469 626",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108187872098723"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.601785,
+    "lng": 105.998253,
+    "facebook": "https://www.facebook.com/108187872098723",
+    "openData": true
+  },
+  {
+    "id": "toc-thao-anh-soc-trang",
+    "name": "Tóc Thảo Anh",
+    "area": "soc-trang",
+    "address": "113 Đường Trương Công Định, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 806 649",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104143035681295"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.603414,
+    "lng": 105.966194,
+    "facebook": "https://www.facebook.com/104143035681295",
+    "openData": true
+  },
+  {
+    "id": "beauty-salon-tran-khoi-soc-trang",
+    "name": "Beauty Salon Trần Khởi",
+    "area": "soc-trang",
+    "address": "157 Trần Hưng Đạo, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 215 710",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/613627342390165"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.595537,
+    "lng": 105.970558,
+    "facebook": "https://www.facebook.com/613627342390165",
+    "openData": true
+  },
+  {
+    "id": "nhan-hair-salon-258-nguyen-van-linh-phuong-2-soc-t-soc-trang",
+    "name": "Nhân Hair Salon - 258 Nguyễn Văn Linh - Phường 2 , Sóc Trăng",
+    "area": "soc-trang",
+    "address": "259 Đường Nguyễn Văn Linh, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0349 546 245",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102592852605911"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.59621,
+    "lng": 105.967957,
+    "facebook": "https://www.facebook.com/102592852605911",
+    "openData": true
+  },
+  {
+    "id": "noi-mi-tuyen-anh-soc-trang",
+    "name": "Nối mi Tuyền Anh",
+    "area": "soc-trang",
+    "address": "63/21 Hẻm 63 Hùng Vương, Sóc Trăng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 373 494",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/196892744124655"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.613955,
+    "lng": 105.967644,
+    "facebook": "https://www.facebook.com/196892744124655",
+    "openData": true
+  },
+  {
+    "id": "thuy-dinh-spa-soc-trang",
+    "name": "Thúy Đinh Spa",
+    "area": "soc-trang",
+    "address": "1 Đường Trần Hưng Đạo, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 445 773",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/988514291230560"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.596956,
+    "lng": 105.970795,
+    "facebook": "https://www.facebook.com/988514291230560",
+    "openData": true
+  },
+  {
+    "id": "hairstylist-nhat-huy-soc-trang",
+    "name": "hairstylist Nhật Huy",
+    "area": "soc-trang",
+    "address": "235 Nguyễn Trung Trực, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0902 559 242",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/116921149035290"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.601333,
+    "lng": 105.970596,
+    "facebook": "https://www.facebook.com/116921149035290",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-q-hau-soc-trang",
+    "name": "Hair SaLon Q.Hậu",
+    "area": "soc-trang",
+    "address": "28 Đường Lê Duẩn, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 020 833",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1394154553997026"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.594686,
+    "lng": 105.971252,
+    "facebook": "https://www.facebook.com/1394154553997026",
+    "openData": true
+  },
+  {
+    "id": "nail-may-soc-trang-soc-trang",
+    "name": "Nail Mấy Sóc Trăng",
+    "area": "soc-trang",
+    "address": "30 Đường Đinh Tiên Hoàng, Sóc Trăng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 265 088",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/527546557431612"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.603929,
+    "lng": 105.973618,
+    "facebook": "https://www.facebook.com/527546557431612",
+    "openData": true
+  },
+  {
+    "id": "may-spa-soc-trang",
+    "name": "May Spa",
+    "area": "soc-trang",
+    "address": "2A Pasteur, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 308 303",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104593408361617"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.609533,
+    "lng": 105.979195,
+    "facebook": "https://www.facebook.com/104593408361617",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-khang-vo-soc-trang",
+    "name": "Hair Salon Khang Võ",
+    "area": "soc-trang",
+    "address": "258/1 Ba Mươi Tháng Tư, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0918 610 163",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102180291347945"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.598095,
+    "lng": 105.978554,
+    "facebook": "https://www.facebook.com/102180291347945",
+    "openData": true
+  },
+  {
+    "id": "salon-linh-the-soc-trang",
+    "name": "Salon Linh The",
+    "area": "soc-trang",
+    "address": "188b Trần Hưng Đạo, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 969 949",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/120376652687065"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.588934,
+    "lng": 105.966042,
+    "facebook": "https://www.facebook.com/120376652687065",
+    "openData": true
+  },
+  {
+    "id": "sieu-thi-toc-new-hair-soc-trang",
+    "name": "Sieu Thi Toc New Hair",
+    "area": "soc-trang",
+    "address": "71 Đường 30/4, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 062 123",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/542969819482385"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.60188,
+    "lng": 105.975708,
+    "facebook": "https://www.facebook.com/542969819482385",
+    "openData": true
+  },
+  {
+    "id": "quan-barber-shop-2-soc-trang",
+    "name": "QUAN barber shop 2",
+    "area": "soc-trang",
+    "address": "209/Lê Hồng Phong/p3/Sóc Trăng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0812 244 345",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100935395190679"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.609796,
+    "lng": 105.974136,
+    "facebook": "https://www.facebook.com/100935395190679",
+    "openData": true
+  },
+  {
+    "id": "din-barbershop-soc-trang",
+    "name": "Dĩn Barbershop",
+    "area": "soc-trang",
+    "address": "20 Đường Xô Viết Nghệ Tĩnh, Sóc Trăng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0903 152 025",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112270017268496"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.603627,
+    "lng": 105.972298,
+    "facebook": "https://www.facebook.com/112270017268496",
+    "openData": true
+  },
+  {
+    "id": "hai-yen-spa-soc-trang",
+    "name": "Hải Yến Spa",
+    "area": "soc-trang",
+    "address": "294 Quốc Lộ 1, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0941 411 883",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/195445901064769"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.62102,
+    "lng": 105.962372,
+    "facebook": "https://www.facebook.com/195445901064769",
+    "openData": true
+  },
+  {
+    "id": "new-hair-studio-205-le-hong-phong-soc-trang-soc-trang",
+    "name": "New Hair Studio - 205 Lê Hồng Phong , Sóc Trăng",
+    "area": "soc-trang",
+    "address": "205 Đường Lê Hồng Phong, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0334 410 093",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104112479106697"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.594401,
+    "lng": 105.974457,
+    "facebook": "https://www.facebook.com/104112479106697",
+    "openData": true
+  },
+  {
+    "id": "giau-spa-soc-trang-soc-trang",
+    "name": "Giàu Spa Sóc Trăng",
+    "area": "soc-trang",
+    "address": "LK5, 49/51, đường số 8, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 775 429",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1744438195571608"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.602908,
+    "lng": 106.003021,
+    "facebook": "https://www.facebook.com/1744438195571608",
+    "openData": true
+  },
+  {
+    "id": "salon-to-bang-soc-trang",
+    "name": "Salon Tô Bằng",
+    "area": "soc-trang",
+    "address": "38 Trần Hưng Đạo, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 664 991",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1800376873512946"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.595102,
+    "lng": 105.969963,
+    "facebook": "https://www.facebook.com/1800376873512946",
+    "openData": true
+  },
+  {
+    "id": "phuong-spa-soc-trang-soc-trang",
+    "name": "Phượng Spa SÓC TRĂNG",
+    "area": "soc-trang",
+    "address": "7 Đường Hùng Vương, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0912 118 831",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/671181673077606"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.614861,
+    "lng": 105.967682,
+    "facebook": "https://www.facebook.com/671181673077606",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-thanh-soc-trang",
+    "name": "Hair Salon Thanh",
+    "area": "soc-trang",
+    "address": "15 Calmette, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0922 147 553",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/481448455693878"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.608275,
+    "lng": 105.975182,
+    "facebook": "https://www.facebook.com/481448455693878",
+    "openData": true
+  },
+  {
+    "id": "nail-hang-soc-trang",
+    "name": "Nail Hằng",
+    "area": "soc-trang",
+    "address": "146 Phạm Hùng, Sóc Trăng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 742 874",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/230913940700705"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.61024,
+    "lng": 105.983101,
+    "facebook": "https://www.facebook.com/230913940700705",
+    "openData": true
+  },
+  {
+    "id": "an-house-spa-soc-trang",
+    "name": "An House Spa",
+    "area": "soc-trang",
+    "address": "40a Trần Quang Khải, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0968 460 100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/709772599475951"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.600996,
+    "lng": 105.957855,
+    "facebook": "https://www.facebook.com/709772599475951",
+    "openData": true
+  },
+  {
+    "id": "tina-nailroom-soc-trang",
+    "name": "Tina_nailroom",
+    "area": "soc-trang",
+    "address": "27 Nguyễn Trung Trực, Sóc Trăng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0563 549 893",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101008982526267"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.596969,
+    "lng": 105.968597,
+    "facebook": "https://www.facebook.com/101008982526267",
+    "openData": true
+  },
+  {
+    "id": "noi-mi-phuong-bui-soc-trang",
+    "name": "Nối Mi Phương Bùi",
+    "area": "soc-trang",
+    "address": "599 Quốc Lộ 1A, Sóc Trăng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 290 035",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108497441026747"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.603844,
+    "lng": 105.96032,
+    "facebook": "https://www.facebook.com/108497441026747",
+    "openData": true
+  },
+  {
+    "id": "hien-nguyen-nails-soc-trang",
+    "name": "Hiền Nguyễn Nails",
+    "area": "soc-trang",
+    "address": "87 Đường Lê Hồng Phong, Sóc Trăng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0354 329 718",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106307074102952"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.598192,
+    "lng": 105.973785,
+    "facebook": "https://www.facebook.com/106307074102952",
+    "openData": true
+  },
+  {
+    "id": "san-g-hair-soc-trang",
+    "name": "San_G hair",
+    "area": "soc-trang",
+    "address": "67 Đường Trương Công Định, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0375 721 722",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111070580597442"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.602989,
+    "lng": 105.968117,
+    "facebook": "https://www.facebook.com/111070580597442",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-bui-kha-soc-trang",
+    "name": "Hair SaLon Bui Kha",
+    "area": "soc-trang",
+    "address": "426 Nguyễn Văn Linh, Sóc Trăng",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0327 879 979",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106498112293547"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.590819,
+    "lng": 105.964607,
+    "facebook": "https://www.facebook.com/106498112293547",
+    "openData": true
+  },
+  {
+    "id": "nail-yen-duong-noi-mi-soc-trang",
+    "name": "Nail Yến Dương -Nối Mi",
+    "area": "soc-trang",
+    "address": "3 Đường Nguyễn Huệ, Sóc Trăng",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 244 116",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/439388149869501"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.60201,
+    "lng": 105.976387,
+    "facebook": "https://www.facebook.com/439388149869501",
+    "openData": true
+  },
+  {
+    "id": "to-thy-barber-soc-trang",
+    "name": "Tô Thy Barber",
+    "area": "soc-trang",
+    "address": "446 Đường Lê Duẩn, Sóc Trăng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0981 738 339",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106013411666621"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.601073,
+    "lng": 105.990318,
+    "facebook": "https://www.facebook.com/106013411666621",
+    "openData": true
+  },
+  {
+    "id": "khanh-duy-barbershop-soc-trang",
+    "name": "Khánh Duy barbershop",
+    "area": "soc-trang",
+    "address": "10 Đường Lê Duẩn, Sóc Trăng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0374 444 615",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/299761096549294"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.594909,
+    "lng": 105.970741,
+    "facebook": "https://www.facebook.com/299761096549294",
+    "openData": true
+  },
+  {
+    "id": "spa-bui-le-cham-soc-suc-khoe-va-sac-dep-soc-trang",
+    "name": "Spa Bùi Lê - chăm sóc sức khoẻ và sắc đẹp",
+    "area": "soc-trang",
+    "address": "4 Đường Phú Lợi, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0357 797 381",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/307363206841309"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.604875,
+    "lng": 105.97419,
+    "facebook": "https://www.facebook.com/307363206841309",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-nail-anh-dao-soc-trang",
+    "name": "Salon tóc nail anh đào",
+    "area": "soc-trang",
+    "address": "240 Mạc Đĩnh Chi, Sóc Trăng",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 019 989",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1842586622634878"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.599065,
+    "lng": 105.984657,
+    "facebook": "https://www.facebook.com/1842586622634878",
+    "openData": true
+  },
+  {
+    "id": "nail-linh-pham-soc-trang",
+    "name": "NAIL Linh Phạm",
+    "area": "soc-trang",
+    "address": "87 Phạm Hùng, Sóc Trăng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0963 113 661",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105727624687146"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.609989,
+    "lng": 105.981537,
+    "facebook": "https://www.facebook.com/105727624687146",
+    "openData": true
+  },
+  {
+    "id": "nhan-barber-shop-soc-trang",
+    "name": "Nhàn Barber Shop",
+    "area": "soc-trang",
+    "address": "2B Phạm Hùng, Sóc Trăng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0783 787 976",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104992724774254"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.609159,
+    "lng": 105.979393,
+    "facebook": "https://www.facebook.com/104992724774254",
+    "openData": true
+  },
+  {
+    "id": "spa-cheon-skin-soc-trang",
+    "name": "Spa Cheon Skin",
+    "area": "soc-trang",
+    "address": "3 Đường Phú Lợi, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 863 491",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/217621938789172"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.595349,
+    "lng": 105.969757,
+    "facebook": "https://www.facebook.com/217621938789172",
+    "openData": true
+  },
+  {
+    "id": "the-cici-beauty-and-spa-soc-trang",
+    "name": "The CiCi Beauty and Spa",
+    "area": "soc-trang",
+    "address": "13 Nguyễn Văn Linh, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0299 382 6918",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105345725436630"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.607549,
+    "lng": 105.96743,
+    "facebook": "https://www.facebook.com/105345725436630",
+    "openData": true
+  },
+  {
+    "id": "cam-loan-spa-soc-trang",
+    "name": "Cẩm Loan Spa",
+    "area": "soc-trang",
+    "address": "268 Đường Lê Hồng Phong, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 599 831",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/975862499226109"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.590073,
+    "lng": 105.975052,
+    "facebook": "https://www.facebook.com/975862499226109",
+    "openData": true
+  },
+  {
+    "id": "vi-beauty-spa-soc-trang",
+    "name": "Vi Beauty Spa",
+    "area": "soc-trang",
+    "address": "179A Mạc Đĩnh Chi, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 616 744",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104018138816986"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.599602,
+    "lng": 105.984146,
+    "facebook": "https://www.facebook.com/104018138816986",
+    "openData": true
+  },
+  {
+    "id": "pony-nails-soc-trang",
+    "name": "PONY Nails",
+    "area": "soc-trang",
+    "address": "108 Đường Nguyễn Văn Linh, Sóc Trăng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0899 161 683",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106318817433780"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.59213,
+    "lng": 105.964417,
+    "facebook": "https://www.facebook.com/106318817433780",
+    "openData": true
+  },
+  {
+    "id": "zen-spa-soc-trang",
+    "name": "Zen Spa",
+    "area": "soc-trang",
+    "address": "118/4 Trần Hưng Đạo, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0365 877 939",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103223441709288"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.592254,
+    "lng": 105.968071,
+    "facebook": "https://www.facebook.com/103223441709288",
+    "openData": true
+  },
+  {
+    "id": "que-anh-beauty-eyelash-soc-trang",
+    "name": "Quế Anh beauty & eyelash",
+    "area": "soc-trang",
+    "address": "207 Đường Trần Bình Trọng, Sóc Trăng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0344 757 616",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103765678159978"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.601269,
+    "lng": 105.969925,
+    "facebook": "https://www.facebook.com/103765678159978",
+    "openData": true
+  },
+  {
+    "id": "hang-spa-soc-trang",
+    "name": "Hằng Spa",
+    "area": "soc-trang",
+    "address": "7 Đường Nguyễn Huệ, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966 557 569",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104590657945467"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.596493,
+    "lng": 105.96846,
+    "facebook": "https://www.facebook.com/104590657945467",
+    "openData": true
+  },
+  {
+    "id": "spa-cat-tien-soc-trang",
+    "name": "Spa CÁT TiÊN",
+    "area": "soc-trang",
+    "address": "237 Đường Trần Hưng Đạo, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0327 574 488",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102744926087685"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.593719,
+    "lng": 105.96946,
+    "facebook": "https://www.facebook.com/102744926087685",
+    "openData": true
+  },
+  {
+    "id": "mi-xinh-spa-soc-trang",
+    "name": "Mi Xinh Spa",
+    "area": "soc-trang",
+    "address": "264 Đường Lê Hồng Phong, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0969 136 370",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1609173195996570"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.613955,
+    "lng": 105.967644,
+    "facebook": "https://www.facebook.com/1609173195996570",
+    "openData": true
+  },
+  {
+    "id": "kim-spa-soc-trang-soc-trang",
+    "name": "Kim Spa - Sóc Trăng",
+    "area": "soc-trang",
+    "address": "Hẻm 199/18 Trần Hưng Đạo, P3, TPST, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 848 919",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/126023412128164"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.59393,
+    "lng": 105.970291,
+    "facebook": "https://www.facebook.com/126023412128164",
+    "openData": true
+  },
+  {
+    "id": "tn-nails-soc-trang",
+    "name": "TN NAILS",
+    "area": "soc-trang",
+    "address": "37/25 Trương Công Định, Sóc Trăng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0931 067 432",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/517709788087281"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.601858,
+    "lng": 105.968933,
+    "facebook": "https://www.facebook.com/517709788087281",
+    "openData": true
+  },
+  {
+    "id": "luna-d-beaute-spa-soc-trang",
+    "name": "Luna D Beauté Spa",
+    "area": "soc-trang",
+    "address": "Đường số 6/42 LK76, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978 491 149",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109713027572667"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.598965,
+    "lng": 105.993309,
+    "facebook": "https://www.facebook.com/109713027572667",
+    "openData": true
+  },
+  {
+    "id": "son-luxury-beauty-spa-soc-trang",
+    "name": "Son Luxury Beauty Spa",
+    "area": "soc-trang",
+    "address": "126 Đường Nguyễn Trung Trực, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0918 812 727",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100531025750556"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.600152,
+    "lng": 105.970375,
+    "facebook": "https://www.facebook.com/100531025750556",
+    "openData": true
+  },
+  {
+    "id": "beauty-salon-spa-ngoc-kim-ngu-soc-trang",
+    "name": "Beauty salon & spa NGỌC KIM NGƯ",
+    "area": "soc-trang",
+    "address": "361 Đường Lê Duẩn, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0974 752 172",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/665851637198713"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.593863,
+    "lng": 105.982529,
+    "facebook": "https://www.facebook.com/665851637198713",
+    "openData": true
+  },
+  {
+    "id": "moc-tam-spa-soc-trang",
+    "name": "Mộc Tâm Spa",
+    "area": "soc-trang",
+    "address": "176 Đường Lê Duẩn, Sóc Trăng",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0328 686 929",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112875855147455"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.593014,
+    "lng": 105.979195,
+    "facebook": "https://www.facebook.com/112875855147455",
+    "openData": true
+  },
+  {
+    "id": "nail-ngoc-goi-duong-sinh-soc-trang-soc-trang",
+    "name": "Nail NgỌC-GỘI DƯỠNg Sinh SÓC TrĂNg",
+    "area": "soc-trang",
+    "address": "84 Nguyễn Thị Minh Khai, Sóc Trăng",
+    "services": [
+      "lam-nail",
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0355 412 859",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/312371085302415"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.598444,
+    "lng": 105.974396,
+    "facebook": "https://www.facebook.com/312371085302415",
+    "openData": true
+  },
+  {
+    "id": "noi-mi-nhung-tran-soc-trang",
+    "name": "Nối Mi Nhung Trần",
+    "area": "soc-trang",
+    "address": "74/38/11, đoàn thị điểm, phường 3, thành phố Sóc Trăng",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 732 252",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/458324201668216"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.585699,
+    "lng": 105.980827,
+    "facebook": "https://www.facebook.com/458324201668216",
+    "openData": true
+  },
+  {
+    "id": "nail-chi-soc-trang",
+    "name": "Nail Chi",
+    "area": "soc-trang",
+    "address": "132 Đường Bà Triệu, Sóc Trăng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0375 783 963",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1056725574421063"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.59993,
+    "lng": 105.971115,
+    "facebook": "https://www.facebook.com/1056725574421063",
+    "openData": true
+  },
+  {
+    "id": "kn-barber-studio-soc-trang",
+    "name": "KN Barber Studio",
+    "area": "soc-trang",
+    "address": "98 Nguyễn Trung Trực, Sóc Trăng",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0378 543 212",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/294791183710916"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.599373,
+    "lng": 105.970078,
+    "facebook": "https://www.facebook.com/294791183710916",
+    "openData": true
+  },
+  {
+    "id": "nail-hoang-dung-soc-trang",
+    "name": "Nail Hoàng Dung",
+    "area": "soc-trang",
+    "address": "187 Nguyễn Trung Trực, Sóc Trăng",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0367 663 869",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108607925005362"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 9.600475,
+    "lng": 105.970276,
+    "facebook": "https://www.facebook.com/108607925005362",
+    "openData": true
+  }
+]

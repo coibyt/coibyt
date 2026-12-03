@@ -1,0 +1,1777 @@
+[
+  {
+    "id": "john-barbershop-ha-tinh",
+    "name": "John Barbershop",
+    "area": "ha-tinh",
+    "address": "44 Nguyễn Huy Oánh, Hà Tĩnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0964 162 555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108217953867756"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.348644,
+    "lng": 105.891174,
+    "facebook": "https://www.facebook.com/108217953867756",
+    "openData": true
+  },
+  {
+    "id": "homies-barber-shop-ha-tinh",
+    "name": "Homies Barber Shop",
+    "area": "ha-tinh",
+    "address": "215 Hải Thượng Lãn Ông, Hà Tĩnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0946 221 198",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113666160268534"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.345154,
+    "lng": 105.901527,
+    "facebook": "https://www.facebook.com/113666160268534",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-hoang-thanh-ha-tinh",
+    "name": "Hair Salon Hoàng Thanh",
+    "area": "ha-tinh",
+    "address": "86 Đ. Xuân Diệu, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0969 354 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/960791703983235"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.345417,
+    "lng": 105.896843,
+    "facebook": "https://www.facebook.com/960791703983235",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tien-tran-ha-tinh",
+    "name": "Hair Salon Tiến Trần",
+    "area": "ha-tinh",
+    "address": "71 Lý Tự Trọng, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0854 898 933",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/662139013887387"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.342087,
+    "lng": 105.896675,
+    "facebook": "https://www.facebook.com/662139013887387",
+    "openData": true
+  },
+  {
+    "id": "king-s-barbershop-ha-tinh",
+    "name": "King's Barbershop",
+    "area": "ha-tinh",
+    "address": "148 Lê Duẩn, Hà Tĩnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966 977 795",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/115808548143240"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.336594,
+    "lng": 105.892479,
+    "facebook": "https://www.facebook.com/115808548143240",
+    "openData": true
+  },
+  {
+    "id": "kun-nail-80-ly-tu-trong-ha-tinh",
+    "name": "Kun Nail 80 Lý Tự Trọng",
+    "area": "ha-tinh",
+    "address": "80 Lý Tự Trọng, Hà Tĩnh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966 456 828",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111386544076416"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.341749,
+    "lng": 105.902122,
+    "facebook": "https://www.facebook.com/111386544076416",
+    "openData": true
+  },
+  {
+    "id": "toc-tien-hair-salon-ha-tinh",
+    "name": "Tóc Tiên Hair Salon",
+    "area": "ha-tinh",
+    "address": "218 Đường Trần Phú, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0969 934 444",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/838445519668774"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.349302,
+    "lng": 105.884964,
+    "facebook": "https://www.facebook.com/838445519668774",
+    "openData": true
+  },
+  {
+    "id": "galaxy-hair-salon-ha-tinh",
+    "name": "Galaxy Hair Salon",
+    "area": "ha-tinh",
+    "address": "55B Lý Tự Trọng, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0816 417 777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/587299388316169"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.341858,
+    "lng": 105.896019,
+    "facebook": "https://www.facebook.com/587299388316169",
+    "openData": true
+  },
+  {
+    "id": "ron-barbershop-ha-tinh",
+    "name": "Ron Barbershop",
+    "area": "ha-tinh",
+    "address": "26 La Sơn Phu Tử, Hà Tĩnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0973 371 131",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/301607557374335"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.345991,
+    "lng": 105.892166,
+    "facebook": "https://www.facebook.com/301607557374335",
+    "openData": true
+  },
+  {
+    "id": "foot-massage-gung-ha-tinh-ha-tinh",
+    "name": "Foot Massage Gừng - HÀ TĨNH",
+    "area": "ha-tinh",
+    "address": "3 Đường Đinh Nho Hoàn, Hà Tĩnh",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0239 389 5678",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103588741072224"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.33672,
+    "lng": 105.890968,
+    "facebook": "https://www.facebook.com/103588741072224",
+    "openData": true
+  },
+  {
+    "id": "galaxy-men-toc-nam-dep-ha-tinh-ha-tinh",
+    "name": "Galaxy Men - Tóc Nam Đẹp Hà Tĩnh",
+    "area": "ha-tinh",
+    "address": "40 Đường Hàm Nghi, Hà Tĩnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 848 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1215845385218106"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.345358,
+    "lng": 105.893181,
+    "facebook": "https://www.facebook.com/1215845385218106",
+    "openData": true
+  },
+  {
+    "id": "hoa-huyen-beauty-spa-ha-tinh-ha-tinh",
+    "name": "Hoa Huyền Beauty Spa Hà Tĩnh",
+    "area": "ha-tinh",
+    "address": "1 Ngõ 11 Đường Xuân Diệu, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0911 083 369",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/279246785983826"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.345699,
+    "lng": 105.897415,
+    "facebook": "https://www.facebook.com/279246785983826",
+    "openData": true
+  },
+  {
+    "id": "sir-of-barberland-ha-tinh",
+    "name": "Sir of Barberland",
+    "area": "ha-tinh",
+    "address": "50 Lê Duẩn, Hà Tĩnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 829 599",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109579554943626"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.338989,
+    "lng": 105.890259,
+    "facebook": "https://www.facebook.com/109579554943626",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-dung-ivan-ha-tinh",
+    "name": "Hair Salon Dũng Ivan",
+    "area": "ha-tinh",
+    "address": "107 Hải Thượng Lãn Ông, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0967 126 868",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/119957191789837"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.344381,
+    "lng": 105.897949,
+    "facebook": "https://www.facebook.com/119957191789837",
+    "openData": true
+  },
+  {
+    "id": "song-nga-nail-hairl-mi-ha-tinh",
+    "name": "Song nga Nail- Hairl - Mi",
+    "area": "ha-tinh",
+    "address": "153 Đường Lý Tự Trọng, Hà Tĩnh",
+    "services": [
+      "noi-mi",
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0979 111 146",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1147342655309198"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.342833,
+    "lng": 105.899902,
+    "facebook": "https://www.facebook.com/1147342655309198",
+    "openData": true
+  },
+  {
+    "id": "spa-dep-212-nguyen-du-tp-ht-ha-tinh",
+    "name": "Spa ĐẸP+ 212 Nguyễn Du - TP HT",
+    "area": "ha-tinh",
+    "address": "212 Đường Nguyễn Du, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 733 717",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1491690550863061"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.348953,
+    "lng": 105.896935,
+    "facebook": "https://www.facebook.com/1491690550863061",
+    "openData": true
+  },
+  {
+    "id": "hair-bar-duong-nguyen-ha-tinh",
+    "name": "Hair Bar Dương Nguyễn",
+    "area": "ha-tinh",
+    "address": "147 Đường Hải Thượng Lãn Ông, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0912 778 977",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/863772487149962"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.344574,
+    "lng": 105.899254,
+    "facebook": "https://www.facebook.com/863772487149962",
+    "openData": true
+  },
+  {
+    "id": "5-barber-shop-ha-tinh",
+    "name": "5 Barber Shop",
+    "area": "ha-tinh",
+    "address": "138 Hải Thượng Lãn Ông, Hà Tĩnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0989 207 786",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1974634536170117"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.344065,
+    "lng": 105.897781,
+    "facebook": "https://www.facebook.com/1974634536170117",
+    "openData": true
+  },
+  {
+    "id": "k-barber-shop-115-phan-dinh-giot-ha-tinh",
+    "name": "K Barber Shop - 115 Phan Đình Giót",
+    "area": "ha-tinh",
+    "address": "115 Đường Phan Đình Giót, Hà Tĩnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0964 477 616",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104928352558934"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.334217,
+    "lng": 105.900063,
+    "facebook": "https://www.facebook.com/104928352558934",
+    "openData": true
+  },
+  {
+    "id": "duy-quang-hair-salon-ha-tinh",
+    "name": "Duy Quang Hair Salon",
+    "area": "ha-tinh",
+    "address": "258 Đường Hải Thượng Lãn Ông, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0706 688 288",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113228781152984"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.347134,
+    "lng": 105.902084,
+    "facebook": "https://www.facebook.com/113228781152984",
+    "openData": true
+  },
+  {
+    "id": "toc-dubai-ha-tinh",
+    "name": "Tóc Dubai",
+    "area": "ha-tinh",
+    "address": "31 Lê Duẩn, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0346 490 326",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104754025700017"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.339733,
+    "lng": 105.890106,
+    "facebook": "https://www.facebook.com/104754025700017",
+    "openData": true
+  },
+  {
+    "id": "mam-spa-ha-tinh",
+    "name": "MẬM SPA",
+    "area": "ha-tinh",
+    "address": "138 Đường Nguyễn Du, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 597 777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/212308722909002"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.347019,
+    "lng": 105.895058,
+    "facebook": "https://www.facebook.com/212308722909002",
+    "openData": true
+  },
+  {
+    "id": "bao-khanh-spa-ha-tinh",
+    "name": "Bảo Khánh Spa",
+    "area": "ha-tinh",
+    "address": "197 Đường Nguyễn Du, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0984 843 499",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1947878765482954"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.349564,
+    "lng": 105.901337,
+    "facebook": "https://www.facebook.com/1947878765482954",
+    "openData": true
+  },
+  {
+    "id": "tuan38-barber-shop-ha-tinh",
+    "name": "Tuấn38 barber shop",
+    "area": "ha-tinh",
+    "address": "326 Đường Hải Thượng Lãn Ông, Hà Tĩnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0971 379 169",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106233298521572"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.345747,
+    "lng": 105.90612,
+    "facebook": "https://www.facebook.com/106233298521572",
+    "openData": true
+  },
+  {
+    "id": "phuong-nail-ha-tinh",
+    "name": "Phương Nail",
+    "area": "ha-tinh",
+    "address": "132 Nguyễn Huy Tự, Hà Tĩnh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0349 971 540",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/288464448608999"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.3466,
+    "lng": 105.899063,
+    "facebook": "https://www.facebook.com/288464448608999",
+    "openData": true
+  },
+  {
+    "id": "elite-hair-salon-ha-tinh",
+    "name": "Elite Hair Salon",
+    "area": "ha-tinh",
+    "address": "81 Đường Phan Đình Giót, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978 910 567",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107254438568095"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.335657,
+    "lng": 105.900589,
+    "facebook": "https://www.facebook.com/107254438568095",
+    "openData": true
+  },
+  {
+    "id": "my-hanh-spa-so-19-ngo-duc-ke-tp-ha-tinh-ha-tinh",
+    "name": "Mỹ Hạnh Spa - Số 19 Ngô Đức Kế,Tp Hà Tĩnh",
+    "area": "ha-tinh",
+    "address": "19 Đường Ngô Đức Kế, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0973 246 815",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107484918724550"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.332907,
+    "lng": 105.902382,
+    "facebook": "https://www.facebook.com/107484918724550",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tien-nguyen-ha-tinh",
+    "name": "Hair Salon Tiến Nguyễn",
+    "area": "ha-tinh",
+    "address": "99 Lý Tự Trọng, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0967 221 379",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1374533822631138"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.341711,
+    "lng": 105.898483,
+    "facebook": "https://www.facebook.com/1374533822631138",
+    "openData": true
+  },
+  {
+    "id": "xinh-spa-56-nguyen-huy-tu-tp-ha-tinh-ha-tinh",
+    "name": "XINH SPA- 56 Nguyễn Huy Tự- TP Hà Tĩnh",
+    "area": "ha-tinh",
+    "address": "56 Đường Nguyễn Huy Tự, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0931 786 899",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/699487236829497"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.341837,
+    "lng": 105.902084,
+    "facebook": "https://www.facebook.com/699487236829497",
+    "openData": true
+  },
+  {
+    "id": "melia-spa-re-nhat-ha-tinh-ha-tinh",
+    "name": "Melia Spa Rẻ nhất Hà Tĩnh",
+    "area": "ha-tinh",
+    "address": "149 Đ. Xuân Diệu, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0967 882 266",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/276331225562590"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.345886,
+    "lng": 105.896484,
+    "facebook": "https://www.facebook.com/276331225562590",
+    "openData": true
+  },
+  {
+    "id": "bin-barber-house-ha-tinh",
+    "name": "Bin BarBer House",
+    "area": "ha-tinh",
+    "address": "236 Nguyễn Công Trứ, Hà Tĩnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0374 873 313",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/143299015526274"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.347118,
+    "lng": 105.902306,
+    "facebook": "https://www.facebook.com/143299015526274",
+    "openData": true
+  },
+  {
+    "id": "binh-hue-hairsalon-lk5-khu-vinhomes-ha-tinh-ha-tinh",
+    "name": "BÌNH HUẾ HairSalon - LK5 Khu VinHomes Hà Tĩnh",
+    "area": "ha-tinh",
+    "address": "Liên khu 5 khu vinhomes, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0975 900 862",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/380254925167446"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.337057,
+    "lng": 105.89209,
+    "facebook": "https://www.facebook.com/380254925167446",
+    "openData": true
+  },
+  {
+    "id": "vien-toc-you-my-316-nguyen-cong-tru-tp-ha-tinh-ha-tinh",
+    "name": "Viện Tóc You My 316 Nguyễn Công Trứ,Tp Hà Tĩnh",
+    "area": "ha-tinh",
+    "address": "316 Đường Nguyễn Công Trứ, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0866 558 840",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104536804258705"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.350168,
+    "lng": 105.901398,
+    "facebook": "https://www.facebook.com/104536804258705",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-dieu-linh-ha-tinh",
+    "name": "Hair Salon Diệu Linh",
+    "area": "ha-tinh",
+    "address": "38 Hải Thượng Lãn Ông, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 992 707",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/357703111060924"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.342766,
+    "lng": 105.894203,
+    "facebook": "https://www.facebook.com/357703111060924",
+    "openData": true
+  },
+  {
+    "id": "hairsalon-hoang-225-nguyen-bieu-thanh-pho-ha-tinh-ha-tinh",
+    "name": "Hairsalon Hoàng- 225 Nguyễn Biểu- Thành Phố Hà Tĩnh",
+    "area": "ha-tinh",
+    "address": "225 Nguyễn biểu, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0359 037 124",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/441400879932030"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.3333,
+    "lng": 105.900002,
+    "facebook": "https://www.facebook.com/441400879932030",
+    "openData": true
+  },
+  {
+    "id": "le-tam-spa-ha-tinh",
+    "name": "Lê Tâm Spa",
+    "area": "ha-tinh",
+    "address": "số 09 Ngõ 9 Dương Vũ Quang, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0941 896 969",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107353994403514"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.33832,
+    "lng": 105.887215,
+    "facebook": "https://www.facebook.com/107353994403514",
+    "openData": true
+  },
+  {
+    "id": "tue-tinh-spa-ha-tinh",
+    "name": "Tuệ Tĩnh Spa",
+    "area": "ha-tinh",
+    "address": "5 Đường Vũ Quang, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0393 056 666",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107468955429145"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.338747,
+    "lng": 105.886337,
+    "facebook": "https://www.facebook.com/107468955429145",
+    "openData": true
+  },
+  {
+    "id": "home-barber-465-tran-phu-tp-ha-tinh-ha-tinh",
+    "name": "Home barber-465 trần phú tp hà tĩnh",
+    "area": "ha-tinh",
+    "address": "Home barber -465 trần phú tp hà tĩnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0965 797 440",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104179684714520"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.352713,
+    "lng": 105.881363,
+    "facebook": "https://www.facebook.com/104179684714520",
+    "openData": true
+  },
+  {
+    "id": "eagle-spa-ha-tinh",
+    "name": "Eagle Spa",
+    "area": "ha-tinh",
+    "address": "268 Đường Trần Phú, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 341 818",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110480623749198"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.351448,
+    "lng": 105.884178,
+    "facebook": "https://www.facebook.com/110480623749198",
+    "openData": true
+  },
+  {
+    "id": "yunly-spa-ha-tinh",
+    "name": "Yunly Spa",
+    "area": "ha-tinh",
+    "address": "24 Nguyễn Công Trứ, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0911 438 699",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100949662096192"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.339485,
+    "lng": 105.903542,
+    "facebook": "https://www.facebook.com/100949662096192",
+    "openData": true
+  },
+  {
+    "id": "xi-hoa-nail-ha-tinh",
+    "name": "Xị Hoa Nail",
+    "area": "ha-tinh",
+    "address": "12 Nguyễn Biểu, Hà Tĩnh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0973 865 258",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/447916406018400"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.335476,
+    "lng": 105.90564,
+    "facebook": "https://www.facebook.com/447916406018400",
+    "openData": true
+  },
+  {
+    "id": "duc-barber-shop-ha-tinh",
+    "name": "Duc Barber Shop",
+    "area": "ha-tinh",
+    "address": "126 Nguyễn Huy Tự, Hà Tĩnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0835 040 719",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110098618303239"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.346722,
+    "lng": 105.898964,
+    "facebook": "https://www.facebook.com/110098618303239",
+    "openData": true
+  },
+  {
+    "id": "vic-barber-house-135b-nguyen-huy-tu-ha-tinh",
+    "name": "Vic Barber House - 135B Nguyễn Huy Tự",
+    "area": "ha-tinh",
+    "address": "135B Nguyễn Huy Tự, Hà Tĩnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 704 073",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/397297483458961"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.346836,
+    "lng": 105.898781,
+    "facebook": "https://www.facebook.com/397297483458961",
+    "openData": true
+  },
+  {
+    "id": "mp-makeup-nails-bridal-ha-tinh-ha-tinh",
+    "name": "MP Makeup - Nails - Bridal Hà Tĩnh",
+    "area": "ha-tinh",
+    "address": "14b ngõ 442 đường Trần Phú, Hà Tĩnh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0977 155 257",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100410791985333"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.356642,
+    "lng": 105.885193,
+    "facebook": "https://www.facebook.com/100410791985333",
+    "openData": true
+  },
+  {
+    "id": "lucky-hair-dressing-83-tran-phu-tx-hong-linh-ha-ti-ha-tinh",
+    "name": "Lucky Hair Dressing - 83 Trần Phú TX Hồng Lĩnh Hà Tĩnh",
+    "area": "ha-tinh",
+    "address": "83 Đường Trần Phú, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0349 283 266",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/304288392757945"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.341579,
+    "lng": 105.892448,
+    "facebook": "https://www.facebook.com/304288392757945",
+    "openData": true
+  },
+  {
+    "id": "thien-an-nail-goi-dau-mat-xa-ha-tinh",
+    "name": "Thiên An Nail, Gội Đầu Mát Xa",
+    "area": "ha-tinh",
+    "address": "155 Đường Vũ Quang, Hà Tĩnh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0911 084 874",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1186702488165874"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.336857,
+    "lng": 105.896645,
+    "facebook": "https://www.facebook.com/1186702488165874",
+    "openData": true
+  },
+  {
+    "id": "may-anh-spa-ha-tinh",
+    "name": "Mây Anh spa",
+    "area": "ha-tinh",
+    "address": "120 Nguyễn Biểu, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0355 550 791",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101075408055563"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.331306,
+    "lng": 105.904922,
+    "facebook": "https://www.facebook.com/101075408055563",
+    "openData": true
+  },
+  {
+    "id": "spa-me-be-tran-yen-ha-tinh",
+    "name": "Spa Mẹ& Bé Trần Yến",
+    "area": "ha-tinh",
+    "address": "178 Đường Nguyễn Du, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0915 678 646",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/375724475861736"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.348124,
+    "lng": 105.89608,
+    "facebook": "https://www.facebook.com/375724475861736",
+    "openData": true
+  },
+  {
+    "id": "voga-spa-spa-cho-ca-gia-dinh-ha-tinh",
+    "name": "VoGa Spa( Spa cho cả gia đình)",
+    "area": "ha-tinh",
+    "address": "70 Đường Phan Đình Giót, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0973 075 213",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/399244253267167"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.336273,
+    "lng": 105.90081,
+    "facebook": "https://www.facebook.com/399244253267167",
+    "openData": true
+  },
+  {
+    "id": "trana-spa-ha-tinh",
+    "name": "TRANA SPA",
+    "area": "ha-tinh",
+    "address": "26 Đường Đào Tấn, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 774 977",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/554803028203331"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.34868,
+    "lng": 105.893013,
+    "facebook": "https://www.facebook.com/554803028203331",
+    "openData": true
+  },
+  {
+    "id": "linh-trang-spa-ha-tinh",
+    "name": "Linh Trang Spa",
+    "area": "ha-tinh",
+    "address": "32 Nguyễn Biểu, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0945 283 636",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104203757979013"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.334848,
+    "lng": 105.905533,
+    "facebook": "https://www.facebook.com/104203757979013",
+    "openData": true
+  },
+  {
+    "id": "minh-tuan-hair-salon-ha-tinh",
+    "name": "Minh Tuấn Hair Salon",
+    "area": "ha-tinh",
+    "address": "238 Nguyễn Công Trứ, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0358 749 680",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/575179419021072"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.347178,
+    "lng": 105.902321,
+    "facebook": "https://www.facebook.com/575179419021072",
+    "openData": true
+  },
+  {
+    "id": "beauty-salon-nguyet-nga-ha-tinh",
+    "name": "Beauty Salon Nguyệt Nga",
+    "area": "ha-tinh",
+    "address": "46 Trần Phú, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0393 856 748",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1895518157431428"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.341219,
+    "lng": 105.893341,
+    "facebook": "https://www.facebook.com/1895518157431428",
+    "openData": true
+  },
+  {
+    "id": "barber-shop-manh-quan-ha-tinh",
+    "name": "barber shop MẠNH QUÂN",
+    "area": "ha-tinh",
+    "address": "201 Đường Vũ Quang, Hà Tĩnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0708 961 686",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/978328915361780"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.33972,
+    "lng": 105.880508,
+    "facebook": "https://www.facebook.com/978328915361780",
+    "openData": true
+  },
+  {
+    "id": "spa-moc-lan-chuyen-gia-cham-soc-sac-dep-ha-tinh",
+    "name": "SPA MỘC LAN - Chuyên gia chăm sóc sắc đẹp",
+    "area": "ha-tinh",
+    "address": "32 Đường Nguyễn Biểu, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0964 946 889",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1641812162519680"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.334393,
+    "lng": 105.905357,
+    "facebook": "https://www.facebook.com/1641812162519680",
+    "openData": true
+  },
+  {
+    "id": "a-nam-hair-salon-ha-tinh",
+    "name": "A Nam-Hair salon",
+    "area": "ha-tinh",
+    "address": "59 Đường Nguyễn Huy Tự, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 243 848",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106330337442226"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.343204,
+    "lng": 105.898766,
+    "facebook": "https://www.facebook.com/106330337442226",
+    "openData": true
+  },
+  {
+    "id": "hoang-yen-beauty-spa-ha-tinh",
+    "name": "Hoàng Yến Beauty Spa",
+    "area": "ha-tinh",
+    "address": "98 Lê Duẩn, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0988 455 983",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103269771366374"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.337786,
+    "lng": 105.891411,
+    "facebook": "https://www.facebook.com/103269771366374",
+    "openData": true
+  },
+  {
+    "id": "nano-nails-ha-tinh",
+    "name": "NaNo Nails",
+    "area": "ha-tinh",
+    "address": "371 Nguyễn Du, Hà Tĩnh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0945 816 142",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108941777229923"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.351746,
+    "lng": 105.900543,
+    "facebook": "https://www.facebook.com/108941777229923",
+    "openData": true
+  },
+  {
+    "id": "ha-my-spa-ha-tinh",
+    "name": "Ha My Spa",
+    "area": "ha-tinh",
+    "address": "95 Nguyễn Du, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0984 883 882",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107371508983974"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.346075,
+    "lng": 105.893341,
+    "facebook": "https://www.facebook.com/107371508983974",
+    "openData": true
+  },
+  {
+    "id": "choki-nail-mi-ha-tinh-ha-tinh",
+    "name": "Choki nail mi - Hà Tĩnh",
+    "area": "ha-tinh",
+    "address": "18 Đường Hải Thượng Lãn Ông, Hà Tĩnh",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0979 489 822",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102669514878830"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.344259,
+    "lng": 105.901756,
+    "facebook": "https://www.facebook.com/102669514878830",
+    "openData": true
+  },
+  {
+    "id": "hom-nay-barbershop-tiem-toc-nam-167-nguyen-du-ha-tinh",
+    "name": "HÔM NAY BARBERSHOP- TIỆM TÓC NAM- 167 Nguyễn du",
+    "area": "ha-tinh",
+    "address": "167 Nguyễn Du, Hà Tĩnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0964 894 121",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1017485638113749"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.347668,
+    "lng": 105.895081,
+    "facebook": "https://www.facebook.com/1017485638113749",
+    "openData": true
+  },
+  {
+    "id": "my-spa-beauty-spa-ha-tinh",
+    "name": "Mỹ Spa - Beauty & Spa",
+    "area": "ha-tinh",
+    "address": "41 Đường Phan Đình Giót, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 052 310",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100952492531856"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.336737,
+    "lng": 105.901276,
+    "facebook": "https://www.facebook.com/100952492531856",
+    "openData": true
+  },
+  {
+    "id": "hoang-dung-nail-mi-ha-tinh",
+    "name": "Hoàng Dung Nail - Mi",
+    "area": "ha-tinh",
+    "address": "5 Đường Xuân Diệu, Hà Tĩnh",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0832 325 825",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1792759331040436"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.340412,
+    "lng": 105.897774,
+    "facebook": "https://www.facebook.com/1792759331040436",
+    "openData": true
+  },
+  {
+    "id": "bon-leather-spa-do-hieu-ha-tinh",
+    "name": "Bon Leather Spa Đồ Hiệu",
+    "area": "ha-tinh",
+    "address": "39 Đồng Quế, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0911 384 304",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/923873774133793"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.33437,
+    "lng": 105.903603,
+    "facebook": "https://www.facebook.com/923873774133793",
+    "openData": true
+  },
+  {
+    "id": "salon-aurora-ha-tinh-ha-tinh",
+    "name": "Salon Aurora Hà Tĩnh",
+    "area": "ha-tinh",
+    "address": "20 Trần Phú, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0796 781 005",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106367968955234"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.340664,
+    "lng": 105.893852,
+    "facebook": "https://www.facebook.com/106367968955234",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-ngoc-ha-ha-tinh",
+    "name": "Hair Salon Ngọc Hà",
+    "area": "ha-tinh",
+    "address": "114 Nguyễn Biểu, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0988 905 012",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/312650732400333"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.331491,
+    "lng": 105.904915,
+    "facebook": "https://www.facebook.com/312650732400333",
+    "openData": true
+  },
+  {
+    "id": "eva-spa-ha-tinh",
+    "name": "EVA SPA",
+    "area": "ha-tinh",
+    "address": "257 Đ. Hà Huy Tập, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0968 583 499",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/123444984191949"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.328043,
+    "lng": 105.905281,
+    "facebook": "https://www.facebook.com/123444984191949",
+    "openData": true
+  },
+  {
+    "id": "tinh-spa-296-hai-thuong-lan-ong-ha-tinh",
+    "name": "Tình spa - 296 Hải thượng lãn ông",
+    "area": "ha-tinh",
+    "address": "212 Đường Nguyễn Trung Thiên, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978 910 687",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/178875699467809"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.345446,
+    "lng": 105.904694,
+    "facebook": "https://www.facebook.com/178875699467809",
+    "openData": true
+  },
+  {
+    "id": "my-peace-spa-ha-tinh",
+    "name": "My Peace Spa",
+    "area": "ha-tinh",
+    "address": "50 Đ. Hà Huy Tập, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 789 762",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/477679482584680"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.337046,
+    "lng": 105.896683,
+    "facebook": "https://www.facebook.com/477679482584680",
+    "openData": true
+  },
+  {
+    "id": "massage-tri-lieu-duong-sinh-thong-kinh-lac-tai-tp-ha-tinh",
+    "name": "Massage trị liệu - Dưỡng sinh thông kinh lạc tại TP Hà Tĩnh",
+    "area": "ha-tinh",
+    "address": "32 Đường Lý Tự Trọng, Hà Tĩnh",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 824 345",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/503477197061803"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.341522,
+    "lng": 105.898926,
+    "facebook": "https://www.facebook.com/503477197061803",
+    "openData": true
+  },
+  {
+    "id": "tran-yen-spa-178-nguyen-du-tp-ha-tinh-ha-tinh",
+    "name": "Trần Yến Spa 178 Nguyễn Du Tp Hà Tĩnh",
+    "area": "ha-tinh",
+    "address": "178 Đường Nguyễn Du, Hà Tĩnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0848 127 998",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/966532949868500"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.3482,
+    "lng": 105.896286,
+    "facebook": "https://www.facebook.com/966532949868500",
+    "openData": true
+  },
+  {
+    "id": "bao-tin-saigon-hairsalon-50-xuan-dieu-tp-ha-tinh-ha-tinh",
+    "name": "Bảo Tín SaiGon HairSalon-50 Xuân Diệu TP Hà Tĩnh",
+    "area": "ha-tinh",
+    "address": "50 Đường Xuân Diệu, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0865 511 512",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/250599175621929"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.342739,
+    "lng": 105.897293,
+    "facebook": "https://www.facebook.com/250599175621929",
+    "openData": true
+  },
+  {
+    "id": "gi-o-hair-studio-ha-tinh",
+    "name": "Gi.O Hair Studio",
+    "area": "ha-tinh",
+    "address": "100 Đường Phan Đình Giót, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0857 809 777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/754004537792717"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.335428,
+    "lng": 105.900322,
+    "facebook": "https://www.facebook.com/754004537792717",
+    "openData": true
+  },
+  {
+    "id": "salon-hong-ngoc-ha-tinh",
+    "name": "Salon Hồng Ngọc",
+    "area": "ha-tinh",
+    "address": "36 Đường Đặng Dung, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0946 344 696",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2275696982697515"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.339329,
+    "lng": 105.907158,
+    "facebook": "https://www.facebook.com/2275696982697515",
+    "openData": true
+  },
+  {
+    "id": "toc-nam-dep-ha-tinh-ha-tinh",
+    "name": "Tóc Nam Đẹp Hà Tĩnh",
+    "area": "ha-tinh",
+    "address": "488 Đường Nguyễn Công Trứ, Hà Tĩnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 789 468",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106700231504465"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.355339,
+    "lng": 105.899979,
+    "facebook": "https://www.facebook.com/106700231504465",
+    "openData": true
+  },
+  {
+    "id": "dc-hair-for-man-ha-tinh",
+    "name": "DC Hair for Man",
+    "area": "ha-tinh",
+    "address": "15b Võ Liêm Sơn, Hà Tĩnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0373 028 706",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/135952072939435"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.337307,
+    "lng": 105.899071,
+    "facebook": "https://www.facebook.com/135952072939435",
+    "openData": true
+  },
+  {
+    "id": "toc-nam-ha-tinh-ha-tinh",
+    "name": "Tóc Nam Hà Tĩnh",
+    "area": "ha-tinh",
+    "address": "135 Đường Hải Thượng Lãn Ông, Hà Tĩnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0982 656 076",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/466218233890445"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 18.344519,
+    "lng": 105.898788,
+    "facebook": "https://www.facebook.com/466218233890445",
+    "openData": true
+  }
+]

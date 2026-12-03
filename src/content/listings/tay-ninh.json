@@ -1,0 +1,2361 @@
+[
+  {
+    "id": "hao-barber-house-tay-ninh",
+    "name": "Hao Barber House",
+    "area": "tay-ninh",
+    "address": "12 Phạm Văn Đồng, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0987 875 751",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/558273611370939"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.286427,
+    "lng": 106.125328,
+    "facebook": "https://www.facebook.com/558273611370939",
+    "openData": true
+  },
+  {
+    "id": "mr-hoang-barbershop-tay-ninh",
+    "name": "Mr . Hoàng barbershop",
+    "area": "tay-ninh",
+    "address": "804 Đường Cách Mạng Tháng 8, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0905 823 897",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/303039910419518"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.3079,
+    "lng": 106.117752,
+    "facebook": "https://www.facebook.com/303039910419518",
+    "openData": true
+  },
+  {
+    "id": "hair-nguyen-cuong-tay-ninh",
+    "name": "Hair Nguyễn Cường",
+    "area": "tay-ninh",
+    "address": "206 Âu Cơ, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 950 399",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1012787382175141"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.296993,
+    "lng": 106.11969,
+    "facebook": "https://www.facebook.com/1012787382175141",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-thanh-tay-ninh-tay-ninh",
+    "name": "Hair Salon Thanh Tây Ninh",
+    "area": "tay-ninh",
+    "address": "390 Cách Mạng Tháng 8, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 228 060",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/230557327629167"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.310853,
+    "lng": 106.102676,
+    "facebook": "https://www.facebook.com/230557327629167",
+    "openData": true
+  },
+  {
+    "id": "spa-kitty-tay-ninh",
+    "name": "Spa Kitty",
+    "area": "tay-ninh",
+    "address": "284 Huỳnh Công Giản, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0911 100 770",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/128882307565962"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.307044,
+    "lng": 106.1092,
+    "facebook": "https://www.facebook.com/128882307565962",
+    "openData": true
+  },
+  {
+    "id": "son-lee-barbershop-tay-ninh",
+    "name": "Sơn Lee Barbershop",
+    "area": "tay-ninh",
+    "address": "24 Phạm Văn Chiêu, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0343 909 368",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104385405510978"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.311211,
+    "lng": 106.087372,
+    "facebook": "https://www.facebook.com/104385405510978",
+    "openData": true
+  },
+  {
+    "id": "mommy-spa-chi-nhanh-tay-ninh-tay-ninh",
+    "name": "Mommy Spa - Chi Nhánh Tây Ninh",
+    "area": "tay-ninh",
+    "address": "78 Đặng Ngọc Chinh, KP1, Phường 3, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "http://mommyspa.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0904 005 363",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/383644742259745"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.312018,
+    "lng": 106.100517,
+    "facebook": "https://www.facebook.com/383644742259745",
+    "openData": true
+  },
+  {
+    "id": "thinh-barber-shop-tay-ninh",
+    "name": "Thịnh Barber Shop",
+    "area": "tay-ninh",
+    "address": "91 Đường số 6, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0968 529 472",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100408641765427"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.291951,
+    "lng": 106.108261,
+    "facebook": "https://www.facebook.com/100408641765427",
+    "openData": true
+  },
+  {
+    "id": "kim-spa-tay-ninh-tay-ninh",
+    "name": "Kim Spa Tây Ninh",
+    "area": "tay-ninh",
+    "address": "210 Nguyễn Chí Thanh, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0971 600 602",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111333667034544"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.321957,
+    "lng": 106.108841,
+    "facebook": "https://www.facebook.com/111333667034544",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-makeup-phong-nguyen-tay-ninh",
+    "name": "Tiệm tóc & makeup Phong Nguyễn",
+    "area": "tay-ninh",
+    "address": "186 Ng. Quyền, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0963 268 097",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/304494020194022"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.259169,
+    "lng": 106.145668,
+    "facebook": "https://www.facebook.com/304494020194022",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-minh-quan-tay-ninh",
+    "name": "Hair Salon Minh Quân",
+    "area": "tay-ninh",
+    "address": "156 Phạm Hồng Thái, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0988 711 044",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/116297499087076"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.287757,
+    "lng": 106.130409,
+    "facebook": "https://www.facebook.com/116297499087076",
+    "openData": true
+  },
+  {
+    "id": "barber-shop-dat-tay-ninh",
+    "name": "Barber Shop Đạt",
+    "area": "tay-ninh",
+    "address": "46 Phạm Văn Đồng, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0963 710 571",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/289226081986278"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.287291,
+    "lng": 106.124062,
+    "facebook": "https://www.facebook.com/289226081986278",
+    "openData": true
+  },
+  {
+    "id": "nhat-trung-hairsalon-premium-tay-ninh",
+    "name": "Nhật Trung Hairsalon Premium",
+    "area": "tay-ninh",
+    "address": "297-299 Huỳnh Công Giản, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0917 173 617",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1440121842981045"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.307807,
+    "lng": 106.107903,
+    "facebook": "https://www.facebook.com/1440121842981045",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tan-loc-con-tay-ninh",
+    "name": "Hair salon Tấn Lộc Con",
+    "area": "tay-ninh",
+    "address": "542 Cách Mạng Tháng 8, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0906 789 542",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1211256042262154"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.308636,
+    "lng": 106.107414,
+    "facebook": "https://www.facebook.com/1211256042262154",
+    "openData": true
+  },
+  {
+    "id": "salon-the-anh-hair-tay-ninh",
+    "name": "Salon The Anh Hair",
+    "area": "tay-ninh",
+    "address": "545 Cách Mạng Tháng 8, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 909 666",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/908137072700792"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.310036,
+    "lng": 106.104927,
+    "facebook": "https://www.facebook.com/908137072700792",
+    "openData": true
+  },
+  {
+    "id": "diep-thao-medi-spa-tay-ninh",
+    "name": "Diệp Thảo Medi-Spa",
+    "area": "tay-ninh",
+    "address": "730 Cách Mạng Tháng Tám, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "http://www.diepthao.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0276 392 2400",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/329741503877798"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.30851,
+    "lng": 106.114555,
+    "facebook": "https://www.facebook.com/329741503877798",
+    "openData": true
+  },
+  {
+    "id": "tuyen-le-house-beauty-spa-tay-ninh",
+    "name": "Tuyen Le House & Beauty Spa",
+    "area": "tay-ninh",
+    "address": "Hẻm 11 Châu Văn Liêm, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0961 949 120",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100503182409893"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.294432,
+    "lng": 106.132744,
+    "facebook": "https://www.facebook.com/100503182409893",
+    "openData": true
+  },
+  {
+    "id": "nail-linh-phung-tay-ninh",
+    "name": "Nail Linh Phụng",
+    "area": "tay-ninh",
+    "address": "183/43/1A 183, 183/43/1A Quốc Lộ 22b, Tây Ninh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 700 592",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/467683483720126"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.288454,
+    "lng": 106.11058,
+    "facebook": "https://www.facebook.com/467683483720126",
+    "openData": true
+  },
+  {
+    "id": "uon-toc-thanh-hang-tay-ninh",
+    "name": "Uốn tóc Thanh Hằng",
+    "area": "tay-ninh",
+    "address": "41 Trần Phú, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0396 804 478",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/451577985314127"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.279314,
+    "lng": 106.129677,
+    "facebook": "https://www.facebook.com/451577985314127",
+    "openData": true
+  },
+  {
+    "id": "n90-nghia-toc-hair-salon-cong-vien-hoa-thanh-tay-n-tay-ninh",
+    "name": "N90 Nghĩa Tóc - Hair Salon Công viên Hòa Thành,Tây Ninh",
+    "area": "tay-ninh",
+    "address": "2 Đường Phan Bội Châu, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 156 467",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/573248352875433"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.291379,
+    "lng": 106.127037,
+    "facebook": "https://www.facebook.com/573248352875433",
+    "openData": true
+  },
+  {
+    "id": "duy-linh-hair-salon-tay-ninh",
+    "name": "Duy Linh Hair Salon",
+    "area": "tay-ninh",
+    "address": "14 Đường Trưng Nữ Vương, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 666 269",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/229184934185562"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.30635,
+    "lng": 106.095398,
+    "facebook": "https://www.facebook.com/229184934185562",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-hung-pasteur-tay-ninh",
+    "name": "Hair Salon Hưng Pasteur",
+    "area": "tay-ninh",
+    "address": "2 Trần Quốc Toản, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0354 811 221",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/567534910015644"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.314126,
+    "lng": 106.090645,
+    "facebook": "https://www.facebook.com/567534910015644",
+    "openData": true
+  },
+  {
+    "id": "sandy-spa-tay-ninh-tay-ninh",
+    "name": "Sandy Spa TÂY Ninh",
+    "area": "tay-ninh",
+    "address": "109A, Phan Văn Đáng, Phường Long Thành Bắc, Hòa Thành, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0349 000 228",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2253987151538045"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.282887,
+    "lng": 106.135345,
+    "facebook": "https://www.facebook.com/2253987151538045",
+    "openData": true
+  },
+  {
+    "id": "spa-hanh-le-beautiful-tay-ninh-tay-ninh",
+    "name": "SPA HẠNH LÊ- beautiful Tây Ninh",
+    "area": "tay-ninh",
+    "address": "144 Đường Phạm Văn Đồng, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0792 986 672",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103721634568475"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.292747,
+    "lng": 106.115868,
+    "facebook": "https://www.facebook.com/103721634568475",
+    "openData": true
+  },
+  {
+    "id": "min-spa-tay-ninh",
+    "name": "Min Spa",
+    "area": "tay-ninh",
+    "address": "197 Nguyễn Trãi, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 474 338",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1835118316811713"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.30039,
+    "lng": 106.107178,
+    "facebook": "https://www.facebook.com/1835118316811713",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-nghia-tay-ninh",
+    "name": "Hair Salon NghĨA",
+    "area": "tay-ninh",
+    "address": "92 Nguyễn Thái Học, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 357 157",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/639426499585095"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.305099,
+    "lng": 106.102547,
+    "facebook": "https://www.facebook.com/639426499585095",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-hoang-long-tay-ninh",
+    "name": "Hair Salon Hoàng Long",
+    "area": "tay-ninh",
+    "address": "22 Hẻm 6 Quốc Lộ 22B, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0376 868 290",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/770007766465780"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.31959,
+    "lng": 106.080116,
+    "facebook": "https://www.facebook.com/770007766465780",
+    "openData": true
+  },
+  {
+    "id": "spa-hoa-nguyen-spahoanguyen-com-tay-ninh",
+    "name": "Spa Hoa Nguyễn - spahoanguyen.com",
+    "area": "tay-ninh",
+    "address": "Cửa 3 chợ Long Hoa , Thị Xã Hoà Thành , Tỉnh Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0708 777 998",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105262521171798"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.283237,
+    "lng": 106.125389,
+    "facebook": "https://www.facebook.com/105262521171798",
+    "openData": true
+  },
+  {
+    "id": "an-an-spa-tay-ninh",
+    "name": "An An Spa",
+    "area": "tay-ninh",
+    "address": "41 Đường Tôn Đức Thắng, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0337 464 568",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105248595518116"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.279998,
+    "lng": 106.129868,
+    "facebook": "https://www.facebook.com/105248595518116",
+    "openData": true
+  },
+  {
+    "id": "one-barber-house-tay-ninh",
+    "name": "One Barber House",
+    "area": "tay-ninh",
+    "address": "109 Đường Lê Lợi, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0798 323 770",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106381531378578"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.281255,
+    "lng": 106.126221,
+    "facebook": "https://www.facebook.com/106381531378578",
+    "openData": true
+  },
+  {
+    "id": "sam-hair-salon-tay-ninh",
+    "name": "SAM Hair Salon",
+    "area": "tay-ninh",
+    "address": "459 Đường Tôn Đức Thắng, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 909 600",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/270862240201708"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.262279,
+    "lng": 106.131638,
+    "facebook": "https://www.facebook.com/270862240201708",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-hoai-hao-tay-ninh",
+    "name": "Hair salon hoài hào",
+    "area": "tay-ninh",
+    "address": "730 Điện Biên Phủ, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0981 550 554",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1888505571475736"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.30861,
+    "lng": 106.13205,
+    "facebook": "https://www.facebook.com/1888505571475736",
+    "openData": true
+  },
+  {
+    "id": "spa-hong-lam-tay-ninh",
+    "name": "Spa Hồng Lam",
+    "area": "tay-ninh",
+    "address": "742 Điện Biên Phủ, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 909 520",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102374706767280"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.30819,
+    "lng": 106.132172,
+    "facebook": "https://www.facebook.com/102374706767280",
+    "openData": true
+  },
+  {
+    "id": "tho-makeup-nail-mi-tay-ninh",
+    "name": "Thơ Makeup Nail Mi",
+    "area": "tay-ninh",
+    "address": "Hẻm 29, đường Nguyễn Văn Linh dô 1 ngã tư quẹo phải, Trường Phước, Trường Tây, Hoà Thành, Tây Ninh",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0339 638 997",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108330964140395"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.281004,
+    "lng": 106.143158,
+    "facebook": "https://www.facebook.com/108330964140395",
+    "openData": true
+  },
+  {
+    "id": "anh-hong-spa-tay-ninh",
+    "name": "Ánh Hồng Spa",
+    "area": "tay-ninh",
+    "address": "144 Huỳnh Công Giản, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0974 102 101",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/628051473999993"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.304305,
+    "lng": 106.12262,
+    "facebook": "https://www.facebook.com/628051473999993",
+    "openData": true
+  },
+  {
+    "id": "tam-tong-spa-tay-ninh",
+    "name": "Tâm Tống Spa",
+    "area": "tay-ninh",
+    "address": "54 Nguyễn Thái Học, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0937 777 316",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/189854224959304"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.307068,
+    "lng": 106.101578,
+    "facebook": "https://www.facebook.com/189854224959304",
+    "openData": true
+  },
+  {
+    "id": "tham-my-mai-dep-spa-beauty-tay-ninh",
+    "name": "Thẩm Mỹ MAI ĐẸP Spa & Beauty",
+    "area": "tay-ninh",
+    "address": "14 Đường Huỳnh Tấn Phát, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 741 768",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/795127610675937"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.310263,
+    "lng": 106.124825,
+    "facebook": "https://www.facebook.com/795127610675937",
+    "openData": true
+  },
+  {
+    "id": "reney-spa-tay-ninh",
+    "name": "RENEY spa",
+    "area": "tay-ninh",
+    "address": "425 Điện Biên Phủ, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "https://evaviet.vn/reney-spa-tay-ninh-giu-gin-net-thanh-xuan-cho-phai-dep-c2200924/?fbclid=IwAR3plOszbzKJD0NFuAoiBglT20rCjfsplIUx6mQSJAGPCjNep9jDDXrqcOM",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0778 703 939",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105711125379984"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.321118,
+    "lng": 106.131027,
+    "facebook": "https://www.facebook.com/105711125379984",
+    "openData": true
+  },
+  {
+    "id": "the-barberhood-tay-ninh",
+    "name": "The BarberHood",
+    "area": "tay-ninh",
+    "address": "554 CMT8, khu phố 3, phường 3, Tp.Tây ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0336 575 535",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106398858760482"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.308364,
+    "lng": 106.107689,
+    "facebook": "https://www.facebook.com/106398858760482",
+    "openData": true
+  },
+  {
+    "id": "thuong-spa-cf-milano-tay-ninh-tay-ninh",
+    "name": "Thương Spa - Cf milano Tây Ninh",
+    "area": "tay-ninh",
+    "address": "43 Đường Trường Chinh, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 173 636",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104415262491242"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.32391,
+    "lng": 106.106277,
+    "facebook": "https://www.facebook.com/104415262491242",
+    "openData": true
+  },
+  {
+    "id": "moc-tam-chuyen-duong-sinh-tay-ninh",
+    "name": "Mộc Tâm chuyên Dưỡng Sinh",
+    "area": "tay-ninh",
+    "address": "Đường DT781 tổ 8 khu phố 3 thị trấn châu thành, Tây Ninh",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0337 352 425",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100882482672991"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.305015,
+    "lng": 106.020805,
+    "facebook": "https://www.facebook.com/100882482672991",
+    "openData": true
+  },
+  {
+    "id": "ngoc-hanh-spa-quan-6-binh-tan-binh-chanh-tay-ninh-tay-ninh",
+    "name": "Ngọc Hạnh Spa Quận 6,Bình Tân,Bình Chánh,Tây Ninh",
+    "area": "tay-ninh",
+    "address": "10 Đường Số 1 Quốc Lộ 22B, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 512 402",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/165646140462234"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.326599,
+    "lng": 106.077316,
+    "facebook": "https://www.facebook.com/165646140462234",
+    "openData": true
+  },
+  {
+    "id": "new-hair-studio-tay-ninh",
+    "name": "New Hair Studio",
+    "area": "tay-ninh",
+    "address": "58 Phạm Văn Đồng, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0362 521 083",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100835719466352"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.288702,
+    "lng": 106.122787,
+    "facebook": "https://www.facebook.com/100835719466352",
+    "openData": true
+  },
+  {
+    "id": "y-nails-tay-ninh",
+    "name": "Ý Nails",
+    "area": "tay-ninh",
+    "address": "24 Tôn Đức Thắng, Tây Ninh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0941 992 236",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/144388022708040"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.280896,
+    "lng": 106.129715,
+    "facebook": "https://www.facebook.com/144388022708040",
+    "openData": true
+  },
+  {
+    "id": "tran-hieu-hair-salon-tay-ninh",
+    "name": "Trần Hiếu Hair Salon",
+    "area": "tay-ninh",
+    "address": "Số 155 Nguyễn Huệ long mỹ long thành Bắc hoà thành tay ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0969 737 852",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/229253154501686"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.288743,
+    "lng": 106.131798,
+    "facebook": "https://www.facebook.com/229253154501686",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-bac-tran-tien-tay-ninh",
+    "name": "Hair Salon Bac Tran Tien",
+    "area": "tay-ninh",
+    "address": "594 Đường 30 tháng 4, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0969 426 626",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112437873784487"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.327477,
+    "lng": 106.103676,
+    "facebook": "https://www.facebook.com/112437873784487",
+    "openData": true
+  },
+  {
+    "id": "bao-trang-salon-hair-nail-tay-ninh-tay-ninh",
+    "name": "Bảo Trang Salon Hair & Nail Tây Ninh",
+    "area": "tay-ninh",
+    "address": "Đường 1/1 , Nail Bảo Trang _Phường Ninh Thạnh_Tây Ninh",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 050 668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/497175687288094"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.305831,
+    "lng": 106.141365,
+    "facebook": "https://www.facebook.com/497175687288094",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-huynh-my-tay-ninh",
+    "name": "Salon tóc Huỳnh My",
+    "area": "tay-ninh",
+    "address": "Hẻm 40 đường Điện Biên Phủ, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0868 737 957",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109032391963363"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.329871,
+    "lng": 106.133125,
+    "facebook": "https://www.facebook.com/109032391963363",
+    "openData": true
+  },
+  {
+    "id": "hair-korea-chau-tuan-tay-ninh",
+    "name": "Hair Korea Châu Tuấn",
+    "area": "tay-ninh",
+    "address": "116 Nguyễn Trãi, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0981 057 557",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105277298864658"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.302541,
+    "lng": 106.109222,
+    "facebook": "https://www.facebook.com/105277298864658",
+    "openData": true
+  },
+  {
+    "id": "tu-bean-barber-shop-tay-ninh",
+    "name": "TÚ Bean Barber SHOP",
+    "area": "tay-ninh",
+    "address": "207 Phạm Văn Đồng, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0335 071 712",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110623908315699"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.286515,
+    "lng": 106.124756,
+    "facebook": "https://www.facebook.com/110623908315699",
+    "openData": true
+  },
+  {
+    "id": "massage-hoang-thai-tay-ninh",
+    "name": "Massage Hoàng Thái",
+    "area": "tay-ninh",
+    "address": "111 Hoàng Lê Kha, Tây Ninh",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 279 438",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/452965681752656"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.305353,
+    "lng": 106.105713,
+    "facebook": "https://www.facebook.com/452965681752656",
+    "openData": true
+  },
+  {
+    "id": "loans-spa-tay-ninh",
+    "name": "Loan’s Spa",
+    "area": "tay-ninh",
+    "address": "41 Hẻm số 59 Cách Mạng Tháng 8, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 698 337",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103493261062680"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.312233,
+    "lng": 106.112144,
+    "facebook": "https://www.facebook.com/103493261062680",
+    "openData": true
+  },
+  {
+    "id": "zurie-spa-tay-ninh-tay-ninh",
+    "name": "Zurie Spa Tây Ninh",
+    "area": "tay-ninh",
+    "address": "4A, Đường số 7, Hùng Vương, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0924 242 457",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109530711187343"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.293371,
+    "lng": 106.129707,
+    "facebook": "https://www.facebook.com/109530711187343",
+    "openData": true
+  },
+  {
+    "id": "spa-canary-tay-ninh",
+    "name": "Spa Canary",
+    "area": "tay-ninh",
+    "address": "97 Âu Cơ, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0962 082 627",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/539980979379676"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.297151,
+    "lng": 106.123329,
+    "facebook": "https://www.facebook.com/539980979379676",
+    "openData": true
+  },
+  {
+    "id": "tam-rau-barber-shop-tay-ninh",
+    "name": "Tâm Râu Barber Shop",
+    "area": "tay-ninh",
+    "address": "134A Phạm Văn Đồng, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0366 724 397",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103095339268734"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.292424,
+    "lng": 106.116249,
+    "facebook": "https://www.facebook.com/103095339268734",
+    "openData": true
+  },
+  {
+    "id": "thuy-vy-spa-nails-makeup-mi-tay-ninh",
+    "name": "Thúy Vy Spa - Nails Makeup Mi",
+    "area": "tay-ninh",
+    "address": "Đ. tỉnh 781, Tây Ninh",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0972 617 252",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/140320130034397"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.305216,
+    "lng": 106.136932,
+    "facebook": "https://www.facebook.com/140320130034397",
+    "openData": true
+  },
+  {
+    "id": "thien-thao-spa-tay-ninh",
+    "name": "Thien Thao Spa",
+    "area": "tay-ninh",
+    "address": "11 Hàm Nghi, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0859 177 969",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1949405685368047"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.3113,
+    "lng": 106.094986,
+    "facebook": "https://www.facebook.com/1949405685368047",
+    "openData": true
+  },
+  {
+    "id": "moc-nhien-spa-goi-dau-duong-sinh-tay-ninh-tay-ninh",
+    "name": "Mộc Nhiên Spa-Gội Đầu Dưỡng Sinh Tây Ninh",
+    "area": "tay-ninh",
+    "address": "178 Nguyễn Văn Linh, Tây Ninh",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0915 144 049",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/597560307284257"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.281648,
+    "lng": 106.140076,
+    "facebook": "https://www.facebook.com/597560307284257",
+    "openData": true
+  },
+  {
+    "id": "one-home-barbershop-tay-ninh",
+    "name": "One Home Barbershop",
+    "area": "tay-ninh",
+    "address": "13 Đường Nguyễn Chí Thanh, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0338 728 731",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/296908816834935"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.31224,
+    "lng": 106.103058,
+    "facebook": "https://www.facebook.com/296908816834935",
+    "openData": true
+  },
+  {
+    "id": "massage-thanh-truc-2-tay-ninh",
+    "name": "Massage Thanh Truc 2",
+    "area": "tay-ninh",
+    "address": "71 Hoàng Lê Kha, Tây Ninh",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0975 690 309",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/215124868346465"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.306526,
+    "lng": 106.106659,
+    "facebook": "https://www.facebook.com/215124868346465",
+    "openData": true
+  },
+  {
+    "id": "salon-quoc-tay-ninh",
+    "name": "Salon Quốc",
+    "area": "tay-ninh",
+    "address": "108 Ng. Quyền, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0373 693 924",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109515760518235"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.258563,
+    "lng": 106.138626,
+    "facebook": "https://www.facebook.com/109515760518235",
+    "openData": true
+  },
+  {
+    "id": "truc-le-spa-tay-ninh",
+    "name": "TrÚC LÊ Spa",
+    "area": "tay-ninh",
+    "address": "Hẻm 7, Số 1, Phạm Văn Xuyên, Khu Phố 6, Phường 3, Thành Phố Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0339 049 728",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103864837923545"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.313513,
+    "lng": 106.107635,
+    "facebook": "https://www.facebook.com/103864837923545",
+    "openData": true
+  },
+  {
+    "id": "bao-ngoc-spa-tay-ninh",
+    "name": "Bảo Ngọc Spa",
+    "area": "tay-ninh",
+    "address": "179 Đường Nguyễn Văn Linh, Tây Ninh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 767 231",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/571661689589930"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.269588,
+    "lng": 106.133438,
+    "facebook": "https://www.facebook.com/571661689589930",
+    "openData": true
+  },
+  {
+    "id": "mi-a-hair-salon-tay-ninh",
+    "name": "Mi.A Hair Salon",
+    "area": "tay-ninh",
+    "address": "108 Đường Nguyễn Thái Học, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0868 365 864",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106681974993735"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.304648,
+    "lng": 106.102837,
+    "facebook": "https://www.facebook.com/106681974993735",
+    "openData": true
+  },
+  {
+    "id": "hairsalon-nguyen-hiep-tay-ninh",
+    "name": "Hairsalon Nguyễn Hiệp",
+    "area": "tay-ninh",
+    "address": "631 Đường Điện Biên Phủ, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0798 882 008",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111247337447288"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.31032,
+    "lng": 106.132271,
+    "facebook": "https://www.facebook.com/111247337447288",
+    "openData": true
+  },
+  {
+    "id": "hoang-hair-stylist-tay-ninh",
+    "name": "Hoàng hair Stylist",
+    "area": "tay-ninh",
+    "address": "60 Hoàng Lê Kha, Tây Ninh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 757 857",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/501365976391176"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.304165,
+    "lng": 106.104477,
+    "facebook": "https://www.facebook.com/501365976391176",
+    "openData": true
+  },
+  {
+    "id": "lily-nails-tay-ninh",
+    "name": "Lily Nails",
+    "area": "tay-ninh",
+    "address": "567 Đường Cách Mạng Tháng 8, Tây Ninh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0931 274 294",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/299366964289480"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.309193,
+    "lng": 106.106728,
+    "facebook": "https://www.facebook.com/299366964289480",
+    "openData": true
+  },
+  {
+    "id": "spa-nail-noi-mi-ngoc-quynh-tay-ninh",
+    "name": "Spa - Nail - Nối Mi NGỌC QUỲNH",
+    "area": "tay-ninh",
+    "address": "3 Đường Nguyễn Văn Rốp, Tây Ninh",
+    "services": [
+      "noi-mi",
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 044 527",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/144552696384498"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.306769,
+    "lng": 106.121727,
+    "facebook": "https://www.facebook.com/144552696384498",
+    "openData": true
+  },
+  {
+    "id": "nail-kim-tuyen-tay-ninh",
+    "name": "Nail Kim Tuyền",
+    "area": "tay-ninh",
+    "address": "286 Trần Hưng Đạo, Tây Ninh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0869 928 220",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103917931140527"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.321284,
+    "lng": 106.0989,
+    "facebook": "https://www.facebook.com/103917931140527",
+    "openData": true
+  },
+  {
+    "id": "pearly-nails22-tay-ninh",
+    "name": "Pearly.nails22",
+    "area": "tay-ninh",
+    "address": "171 Đường Nguyễn Thái Học, Tây Ninh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0969 166 846",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108204378156344"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.303598,
+    "lng": 106.103706,
+    "facebook": "https://www.facebook.com/108204378156344",
+    "openData": true
+  },
+  {
+    "id": "moon-saigon-nails-tay-ninh",
+    "name": "Moon Saigon Nails",
+    "area": "tay-ninh",
+    "address": "187 Đường Trần Hưng Đạo, Tây Ninh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0378 597 693",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/198313234337476"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.318608,
+    "lng": 106.096458,
+    "facebook": "https://www.facebook.com/198313234337476",
+    "openData": true
+  },
+  {
+    "id": "huy-barbershop-toc-nam-tan-chau-tay-ninh",
+    "name": "Huy BarberShop Tóc Nam Tân Châu",
+    "area": "tay-ninh",
+    "address": "138 Đường 30 Tháng 4, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0358 886 506",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111784240587741"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.299748,
+    "lng": 106.102486,
+    "facebook": "https://www.facebook.com/111784240587741",
+    "openData": true
+  },
+  {
+    "id": "brother-barbershop-tay-ninh",
+    "name": "Brother Barbershop",
+    "area": "tay-ninh",
+    "address": "55 Trương Tùng Quân, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0338 621 237",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/151730651365283"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.319656,
+    "lng": 106.102509,
+    "facebook": "https://www.facebook.com/151730651365283",
+    "openData": true
+  },
+  {
+    "id": "diem-nail-tay-ninh",
+    "name": "Diễm Nail",
+    "area": "tay-ninh",
+    "address": "63 Đường Thuyền, Tây Ninh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0903 011 557",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107444597715712"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.315784,
+    "lng": 106.130287,
+    "facebook": "https://www.facebook.com/107444597715712",
+    "openData": true
+  },
+  {
+    "id": "uyen79-nails-tay-ninh",
+    "name": "Uyên79.nails",
+    "area": "tay-ninh",
+    "address": "153 Đường Nguyễn Thái Học, Tây Ninh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0377 697 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108173960918186"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.304811,
+    "lng": 106.103043,
+    "facebook": "https://www.facebook.com/108173960918186",
+    "openData": true
+  },
+  {
+    "id": "salon-nail-ms-hien-tay-ninh",
+    "name": "Salon nail Ms' Hiền",
+    "area": "tay-ninh",
+    "address": "100 Đường Trưng Nữ Vương, Tây Ninh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0948 489 698",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/374601099385809"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.290793,
+    "lng": 106.134216,
+    "facebook": "https://www.facebook.com/374601099385809",
+    "openData": true
+  },
+  {
+    "id": "lily-nail-cn-tay-ninh-tay-ninh",
+    "name": "Lily Nail CN Tây Ninh",
+    "area": "tay-ninh",
+    "address": "161 Đường Chánh Môn A, Tây Ninh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 070 872",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103865021016782"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.303661,
+    "lng": 106.11599,
+    "facebook": "https://www.facebook.com/103865021016782",
+    "openData": true
+  },
+  {
+    "id": "cao-barbershop-tay-ninh",
+    "name": "Cao BarberShop",
+    "area": "tay-ninh",
+    "address": "852 Cách Mạng Tháng 8, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0902 907 079",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/861927110337619"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.30759,
+    "lng": 106.119164,
+    "facebook": "https://www.facebook.com/861927110337619",
+    "openData": true
+  },
+  {
+    "id": "thao-nguyen-1-hair-and-nail-salon-tay-ninh",
+    "name": "Thảo Nguyên 1-Hair and Nail salon",
+    "area": "tay-ninh",
+    "address": "739 Đường Cách Mạng Tháng 8, Tây Ninh",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 113 992",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/443604153111920"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.308848,
+    "lng": 106.112656,
+    "facebook": "https://www.facebook.com/443604153111920",
+    "openData": true
+  },
+  {
+    "id": "massage-thanh-truc-1-tay-ninh",
+    "name": "Massage THANH TRÚC 1",
+    "area": "tay-ninh",
+    "address": "016 Hàm Nghi, Tây Ninh",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0276 373 5222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/574058659617619"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.311968,
+    "lng": 106.094841,
+    "facebook": "https://www.facebook.com/574058659617619",
+    "openData": true
+  },
+  {
+    "id": "thao-moc-spa-duong-sinh-tay-ninh-tay-ninh",
+    "name": "Thảo Mộc spa Dưỡng Sinh Tây Ninh",
+    "area": "tay-ninh",
+    "address": "185 Đường Nguyễn Văn Rốp, Tây Ninh",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0941 824 524",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101738628990302"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.297838,
+    "lng": 106.111366,
+    "facebook": "https://www.facebook.com/101738628990302",
+    "openData": true
+  },
+  {
+    "id": "iran-barber-house-tay-ninh",
+    "name": "Iran Barber House",
+    "area": "tay-ninh",
+    "address": "355 Tôn Đức Thắng, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 112 253",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/482228794962780"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.267502,
+    "lng": 106.131187,
+    "facebook": "https://www.facebook.com/482228794962780",
+    "openData": true
+  },
+  {
+    "id": "kieu-nails-tay-ninh",
+    "name": "Kieu Nails",
+    "area": "tay-ninh",
+    "address": "62 Đường Lạc Long Quân, Tây Ninh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0784 258 903",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/962836456905939"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.29274,
+    "lng": 106.131317,
+    "facebook": "https://www.facebook.com/962836456905939",
+    "openData": true
+  },
+  {
+    "id": "myn-beauty-nails-tay-ninh",
+    "name": "Myn.Beauty.Nails",
+    "area": "tay-ninh",
+    "address": "98 Đường Nam Kỳ Khởi Nghĩa, Tây Ninh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966 290 697",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/116755786390600"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.317831,
+    "lng": 106.102707,
+    "facebook": "https://www.facebook.com/116755786390600",
+    "openData": true
+  },
+  {
+    "id": "nhi-tran-hair-makeup-nails-tay-ninh",
+    "name": "Nhi Tran Hair, Makeup, Nails",
+    "area": "tay-ninh",
+    "address": "318 Châu Văn Liêm, Tây Ninh",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 683 989",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103821202525800"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.294741,
+    "lng": 106.11882,
+    "facebook": "https://www.facebook.com/103821202525800",
+    "openData": true
+  },
+  {
+    "id": "thao-moc-spa-duong-sinh-chi-nhanh-2-tay-ninh",
+    "name": "Thảo Môc spa Dưỡng sinh chi nhánh 2",
+    "area": "tay-ninh",
+    "address": "PG2-16 Phường Tân Ninh Tây Ninh",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 494 327",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/716711731534204"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.301202,
+    "lng": 106.11499,
+    "facebook": "https://www.facebook.com/716711731534204",
+    "openData": true
+  },
+  {
+    "id": "goi-dau-duong-sinh-quynh-giao-tay-ninh",
+    "name": "Gội đầu Dưỡng Sinh Quỳnh Giao",
+    "area": "tay-ninh",
+    "address": "7a, hẻm 53 đường 57 khu phố Ninh thọ phường Bình Minh, Tây Ninh",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0786 668 357",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100580018205964"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.308616,
+    "lng": 106.108788,
+    "facebook": "https://www.facebook.com/100580018205964",
+    "openData": true
+  },
+  {
+    "id": "slimz-men-s-hair-studio-tay-ninh",
+    "name": "Slimz Men's Hair Studio",
+    "area": "tay-ninh",
+    "address": "215 Trưng Nữ Vương, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0365 559 793",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/900817746444122"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.310185,
+    "lng": 106.085289,
+    "facebook": "https://www.facebook.com/900817746444122",
+    "openData": true
+  },
+  {
+    "id": "gao-beauty-goi-dau-duong-sinh-tay-ninh-tay-ninh",
+    "name": "Gạo Beauty - Gội đầu dưỡng sinh Tây Ninh",
+    "area": "tay-ninh",
+    "address": "73 Đường Trường Chinh, Tây Ninh",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 996 246",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101558495898986"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.325051,
+    "lng": 106.104065,
+    "facebook": "https://www.facebook.com/101558495898986",
+    "openData": true
+  },
+  {
+    "id": "massage-for-men-tay-ninh-tay-ninh",
+    "name": "Massage For Men Tây Ninh",
+    "area": "tay-ninh",
+    "address": "39 Đường Trường Chinh, Tây Ninh",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0962 215 257",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/345318388674261"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.323858,
+    "lng": 106.106506,
+    "facebook": "https://www.facebook.com/345318388674261",
+    "openData": true
+  },
+  {
+    "id": "hem-barber-house-tay-ninh",
+    "name": "Hẻm BarBer House",
+    "area": "tay-ninh",
+    "address": "3 Đường Dương Minh Châu, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0343 622 693",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/429522843578409"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.305094,
+    "lng": 106.140717,
+    "facebook": "https://www.facebook.com/429522843578409",
+    "openData": true
+  },
+  {
+    "id": "t-nails-tay-ninh",
+    "name": "T. Nails",
+    "area": "tay-ninh",
+    "address": "34 Đường Phạm Tung, Tây Ninh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0386 247 479",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1834241743454466"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.315,
+    "lng": 106.103928,
+    "facebook": "https://www.facebook.com/1834241743454466",
+    "openData": true
+  },
+  {
+    "id": "thuy-tien-nails-mi-tay-ninh",
+    "name": "Thuỷ Tiên Nails Mi",
+    "area": "tay-ninh",
+    "address": "194 Hùng Vương, Tây Ninh",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0989 019 349",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101805331175664"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.292368,
+    "lng": 106.129082,
+    "facebook": "https://www.facebook.com/101805331175664",
+    "openData": true
+  },
+  {
+    "id": "tomo-barber-shop-tay-ninh",
+    "name": "TOMO Barber Shop",
+    "area": "tay-ninh",
+    "address": "153A đường 30 tháng 4, KP14, phường Tân Ninh, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0823 438 283",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/630051926865897"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.305333,
+    "lng": 106.098793,
+    "facebook": "https://www.facebook.com/630051926865897",
+    "openData": true
+  },
+  {
+    "id": "healing-spa-cham-soc-da-goi-dau-duong-sinh-body-th-tay-ninh",
+    "name": "Healing spa- Chăm sóc da - Gội đầu dưỡng sinh, body thư giãn",
+    "area": "tay-ninh",
+    "address": "hẻm 12 Huỳnh Tấn Phát, Tây Ninh",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0368 026 456",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1876029072666224"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.310354,
+    "lng": 106.125977,
+    "facebook": "https://www.facebook.com/1876029072666224",
+    "openData": true
+  },
+  {
+    "id": "nancy-nails-tay-ninh-tay-ninh-tay-ninh",
+    "name": "Nancy Nails Tây Ninh | Tây Ninh",
+    "area": "tay-ninh",
+    "address": "656 Điện Biên Phủ, Tây Ninh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0815 890 839",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1374523459485273"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.31168,
+    "lng": 106.131805,
+    "facebook": "https://www.facebook.com/1374523459485273",
+    "openData": true
+  },
+  {
+    "id": "nail-ngoc-diem-tay-ninh",
+    "name": "Nail Ngọc Diễm",
+    "area": "tay-ninh",
+    "address": "183 Đường Nguyễn Trãi, Tây Ninh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0937 199 299",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/802950239846716"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.301304,
+    "lng": 106.108025,
+    "facebook": "https://www.facebook.com/802950239846716",
+    "openData": true
+  },
+  {
+    "id": "thanh-nails-tay-ninh",
+    "name": "Thanh Nails",
+    "area": "tay-ninh",
+    "address": "515 Suối Muồn , Châu Thành , Tây Ninh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0354 724 957",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1776563299327855"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.31868,
+    "lng": 106.107109,
+    "facebook": "https://www.facebook.com/1776563299327855",
+    "openData": true
+  },
+  {
+    "id": "nail-spa-h99-tay-ninh",
+    "name": "Nail Spa H99",
+    "area": "tay-ninh",
+    "address": "54 Ngô Gia Tự, Tây Ninh",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0868 383 010",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/262895985570648"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.314733,
+    "lng": 106.089874,
+    "facebook": "https://www.facebook.com/262895985570648",
+    "openData": true
+  },
+  {
+    "id": "toc-mens-barber-shop-tay-ninh",
+    "name": "Tóc Men’s Barber shop",
+    "area": "tay-ninh",
+    "address": "128 Hoàng Lê Kha, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0825 570 379",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/327179230473408"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.300822,
+    "lng": 106.101936,
+    "facebook": "https://www.facebook.com/327179230473408",
+    "openData": true
+  },
+  {
+    "id": "kathy-s-nails-tay-ninh",
+    "name": "Kathy's Nails",
+    "area": "tay-ninh",
+    "address": "584 Đường 30 tháng 4, Tây Ninh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0969 712 719",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104487155493426"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.327052,
+    "lng": 106.103409,
+    "facebook": "https://www.facebook.com/104487155493426",
+    "openData": true
+  },
+  {
+    "id": "t96-barber-shop-tay-ninh",
+    "name": "T96 BarBer Shop",
+    "area": "tay-ninh",
+    "address": "221 Đường Nguyễn Văn Rốp, Tây Ninh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0393 944 412",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104614545613882"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.298228,
+    "lng": 106.11187,
+    "facebook": "https://www.facebook.com/104614545613882",
+    "openData": true
+  }
+]

@@ -1,0 +1,2244 @@
+[
+  {
+    "id": "hair-salon-hung-quang-ngai",
+    "name": "Hair Salon Hùng",
+    "area": "quang-ngai",
+    "address": "03 Phan Chu Trinh, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 011 414",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2060033427541380"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.122035,
+    "lng": 108.801636,
+    "facebook": "https://www.facebook.com/2060033427541380",
+    "openData": true
+  },
+  {
+    "id": "salon-song-hy-quang-ngai",
+    "name": "Salon Song Hỷ",
+    "area": "quang-ngai",
+    "address": "710 Đ. Quang Trung, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 001 104",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108216973855688"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.115387,
+    "lng": 108.807472,
+    "facebook": "https://www.facebook.com/108216973855688",
+    "openData": true
+  },
+  {
+    "id": "barber-shop-sinh-toc-tre-quang-ngai",
+    "name": "Barber Shop Sinh Tóc Trẻ",
+    "area": "quang-ngai",
+    "address": "135 Lê Thánh Tôn, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0362 626 889",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110421161593428"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.115271,
+    "lng": 108.813454,
+    "facebook": "https://www.facebook.com/110421161593428",
+    "openData": true
+  },
+  {
+    "id": "focus-barbershop-quang-ngai",
+    "name": "FOCUS barbershop",
+    "area": "quang-ngai",
+    "address": "199 Phan Đình Phùng, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0347 838 030",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/658040924290213"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.118175,
+    "lng": 108.802582,
+    "facebook": "https://www.facebook.com/658040924290213",
+    "openData": true
+  },
+  {
+    "id": "barbershop-long-sai-gon-quang-ngai",
+    "name": "Barbershop Long Sai Gon",
+    "area": "quang-ngai",
+    "address": "141Nguyễn Nghiêm Nguyễn Nghiêm, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0703 794 567",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/852959551529402"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.122176,
+    "lng": 108.807884,
+    "facebook": "https://www.facebook.com/852959551529402",
+    "openData": true
+  },
+  {
+    "id": "cuoc-song-toc-duy-quang-ngai",
+    "name": "Cuộc Sống Tóc Duy",
+    "area": "quang-ngai",
+    "address": "37 Chu Văn An, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0945 912 020",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108273413907905"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.117477,
+    "lng": 108.792747,
+    "facebook": "https://www.facebook.com/108273413907905",
+    "openData": true
+  },
+  {
+    "id": "beauty-salon-kiss-quang-ngai",
+    "name": "Beauty Salon Kiss",
+    "area": "quang-ngai",
+    "address": "265 Phan Đình Phùng, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0914 144 679",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1605040116422616"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.116589,
+    "lng": 108.802811,
+    "facebook": "https://www.facebook.com/1605040116422616",
+    "openData": true
+  },
+  {
+    "id": "mommy-spa-quang-ngai",
+    "name": "Mommy Spa",
+    "area": "quang-ngai",
+    "address": "580 Phan Đình Phùng, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0858 000 800",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102980441100025"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.101562,
+    "lng": 108.803185,
+    "facebook": "https://www.facebook.com/102980441100025",
+    "openData": true
+  },
+  {
+    "id": "byn-hair-salon-quang-ngai",
+    "name": "BYN Hair Salon",
+    "area": "quang-ngai",
+    "address": "489 Phan Đình Phùng, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0388 738 355",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101082642465047"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.108251,
+    "lng": 108.803413,
+    "facebook": "https://www.facebook.com/101082642465047",
+    "openData": true
+  },
+  {
+    "id": "spa-hoang-vy-quang-ngai",
+    "name": "Spa Hoàng Vy",
+    "area": "quang-ngai",
+    "address": "30 Đường Trương Định, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0911 388 544",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/443504962846812"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.126833,
+    "lng": 108.786293,
+    "facebook": "https://www.facebook.com/443504962846812",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-vui-tinh-quang-ngai",
+    "name": "Hair Salon Vui Tính",
+    "area": "quang-ngai",
+    "address": "221 Hùng Vương, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 824 839",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/315616342284776"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.121748,
+    "lng": 108.792252,
+    "facebook": "https://www.facebook.com/315616342284776",
+    "openData": true
+  },
+  {
+    "id": "yen-thao-nail-and-eyelash-quang-ngai",
+    "name": "Yen Thao Nail and Eyelash",
+    "area": "quang-ngai",
+    "address": "63 Lê Thánh Tôn, Quảng Ngãi",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0979 434 160",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/321185625394758"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.11411,
+    "lng": 108.810593,
+    "facebook": "https://www.facebook.com/321185625394758",
+    "openData": true
+  },
+  {
+    "id": "4cent-barbershop-quang-ngai",
+    "name": "4Cent BarBerShop",
+    "area": "quang-ngai",
+    "address": "453 Lê Lợi, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0349 307 021",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/244358885429579"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.113397,
+    "lng": 108.79483,
+    "facebook": "https://www.facebook.com/244358885429579",
+    "openData": true
+  },
+  {
+    "id": "beauty-salon-hair-chi-ho-quang-ngai",
+    "name": "Beauty SaLon Hair Chi Hồ",
+    "area": "quang-ngai",
+    "address": "125 Đường Nguyễn Thụy, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 556 674",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/280083446153280"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.118498,
+    "lng": 108.781929,
+    "facebook": "https://www.facebook.com/280083446153280",
+    "openData": true
+  },
+  {
+    "id": "salon-thu-thuy-nail-hair-quang-ngai",
+    "name": "Salon Thu Thùy - Nail & Hair",
+    "area": "quang-ngai",
+    "address": "307/7 Hẻm 307 Phan Bội Châu, Quảng Ngãi",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0708 040 545",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107736031500989"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.12119,
+    "lng": 108.798988,
+    "facebook": "https://www.facebook.com/107736031500989",
+    "openData": true
+  },
+  {
+    "id": "quang-dung-barbershop-quang-ngai",
+    "name": "Quang Dũng Barbershop",
+    "area": "quang-ngai",
+    "address": "125 Đường Nguyễn Văn Linh, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0982 193 152",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104525532659139"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.158938,
+    "lng": 108.796715,
+    "facebook": "https://www.facebook.com/104525532659139",
+    "openData": true
+  },
+  {
+    "id": "barbershop-pho-lam-quang-ngai",
+    "name": "Barbershop Phố Lâm",
+    "area": "quang-ngai",
+    "address": "Thôn 2, gần UBND, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0983 939 328",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111372613599951"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.128994,
+    "lng": 108.838577,
+    "facebook": "https://www.facebook.com/111372613599951",
+    "openData": true
+  },
+  {
+    "id": "kieu-linh-house-spa-quang-ngai",
+    "name": "Kiều Linh House spa",
+    "area": "quang-ngai",
+    "address": "166/35B Hai Bà Trưng, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 343 939",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/795306150547801"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.130191,
+    "lng": 108.795799,
+    "facebook": "https://www.facebook.com/795306150547801",
+    "openData": true
+  },
+  {
+    "id": "salon-quangdubai-584-nguyen-van-linh-quang-ngai",
+    "name": "Salon QuangDubai 584 nguyễn văn linh",
+    "area": "quang-ngai",
+    "address": "584 Đường Nguyễn Văn Linh, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0971 500 183",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112704220454675"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.144821,
+    "lng": 108.797905,
+    "facebook": "https://www.facebook.com/112704220454675",
+    "openData": true
+  },
+  {
+    "id": "barbershop-quangk-479-nguyen-cong-phuong-quang-ngai",
+    "name": "Barbershop QuangK 479 nguyễn công phương",
+    "area": "quang-ngai",
+    "address": "479 Đường Nguyễn Công Phương, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0965 228 570",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105584145609011"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.10747,
+    "lng": 108.789963,
+    "facebook": "https://www.facebook.com/105584145609011",
+    "openData": true
+  },
+  {
+    "id": "salon-linh-quang-ngai-quang-ngai",
+    "name": "Salon Lĩnh Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "249 Đường Lê Trung Đình, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0906 395 464",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/924161301085514"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.123357,
+    "lng": 108.804314,
+    "facebook": "https://www.facebook.com/924161301085514",
+    "openData": true
+  },
+  {
+    "id": "jasmine-spa-quang-ngai-quang-ngai",
+    "name": "Jasmine Spa Quang Ngai",
+    "area": "quang-ngai",
+    "address": "142 Đường Nguyễn Đình Chiểu, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 979 855",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/114322592551108"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.115114,
+    "lng": 108.786827,
+    "facebook": "https://www.facebook.com/114322592551108",
+    "openData": true
+  },
+  {
+    "id": "vien-toc-jen-toc-dep-quang-ngai-45-tran-quang-dieu-quang-ngai",
+    "name": "Viện Tóc Jen - Tóc Đẹp Quảng Ngãi - 45 Trần Quang Diệu",
+    "area": "quang-ngai",
+    "address": "45 Đường Trần Quang Diệu, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 310 101",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/920489417814369"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.118761,
+    "lng": 108.796066,
+    "facebook": "https://www.facebook.com/920489417814369",
+    "openData": true
+  },
+  {
+    "id": "quang-spa-quang-ngai",
+    "name": "Quảng Spa",
+    "area": "quang-ngai",
+    "address": "33/35 Lê Lợi, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0774 526 333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/763352400511249"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.11466,
+    "lng": 108.806175,
+    "facebook": "https://www.facebook.com/763352400511249",
+    "openData": true
+  },
+  {
+    "id": "salon-nhut-henry-152-nguyen-nghiem-tp-quang-ngai-quang-ngai",
+    "name": "Salon Nhựt Henry 152 Nguyễn Nghiêm Tp Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "152 Đường Nguyễn Nghiêm, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0868 345 152",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102347261718382"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.122232,
+    "lng": 108.808205,
+    "facebook": "https://www.facebook.com/102347261718382",
+    "openData": true
+  },
+  {
+    "id": "salon-duong-co-sai-gon-226-nguyen-nghiem-quang-ngai",
+    "name": "Salon Dương Cọ Sài Gòn - 226 Nguyễn Nghiêm",
+    "area": "quang-ngai",
+    "address": "226 Đường Nguyễn Nghiêm, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0385 431 136",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104256098708808"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.121899,
+    "lng": 108.806763,
+    "facebook": "https://www.facebook.com/104256098708808",
+    "openData": true
+  },
+  {
+    "id": "maris-spa-quang-ngai",
+    "name": "Maris Spa",
+    "area": "quang-ngai",
+    "address": "227 Trần Hưng Đạo, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0942 478 777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105926365904635"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.120862,
+    "lng": 108.797401,
+    "facebook": "https://www.facebook.com/105926365904635",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-phong-euro-quang-ngai",
+    "name": "Hair Salon Phong Euro",
+    "area": "quang-ngai",
+    "address": "37 Lê Khiết, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0708 444 439",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/117854461248727"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.120772,
+    "lng": 108.807312,
+    "facebook": "https://www.facebook.com/117854461248727",
+    "openData": true
+  },
+  {
+    "id": "queen-hairstudio-quang-ngai",
+    "name": "QUEEN Hairstudio",
+    "area": "quang-ngai",
+    "address": "49 Đường Nguyễn Công Phương, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0866 524 939",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104062604788892"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.11933,
+    "lng": 108.798851,
+    "facebook": "https://www.facebook.com/104062604788892",
+    "openData": true
+  },
+  {
+    "id": "an-yen-spa-quang-ngai",
+    "name": "An Yên Spa",
+    "area": "quang-ngai",
+    "address": "243 Nguyễn Công Phương, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0983 959 477",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/114841726613639"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.115179,
+    "lng": 108.795555,
+    "facebook": "https://www.facebook.com/114841726613639",
+    "openData": true
+  },
+  {
+    "id": "salon-thanhcong-cong-euro-quang-ngai",
+    "name": "Salon Thànhcông.Công Euro",
+    "area": "quang-ngai",
+    "address": "309 Đường Lê Lợi, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0967 645 492",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1816711901743825"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.113113,
+    "lng": 108.799461,
+    "facebook": "https://www.facebook.com/1816711901743825",
+    "openData": true
+  },
+  {
+    "id": "hb-spa-quang-ngai",
+    "name": "HB Spa",
+    "area": "quang-ngai",
+    "address": "29 Phan Đình Phùng, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0255 393 9998",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1547156771997441"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.125571,
+    "lng": 108.80188,
+    "facebook": "https://www.facebook.com/1547156771997441",
+    "openData": true
+  },
+  {
+    "id": "yenss-beauty-salon-quang-ngai-quang-ngai",
+    "name": "Yếnss Beauty Salon Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "2 Nguyễn Đình Chiểu, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0328 182 678",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100396412251119"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.120468,
+    "lng": 108.785423,
+    "facebook": "https://www.facebook.com/100396412251119",
+    "openData": true
+  },
+  {
+    "id": "cat-toc-tuan-phuong-quang-ngai",
+    "name": "Cắt tóc tuấn phương",
+    "area": "quang-ngai",
+    "address": "375 Đường Võ Nguyên Giáp, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0867 827 279",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107317073979517"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.150759,
+    "lng": 108.793343,
+    "facebook": "https://www.facebook.com/107317073979517",
+    "openData": true
+  },
+  {
+    "id": "hung-thoi-dai-hair-salon-145-le-trung-dinh-tp-quan-quang-ngai",
+    "name": "Hùng Thời Đại Hair Salon - 145 Lê Trung Đình - TP Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "145 Đường Lê Trung Đình, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0789 926 879",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1703519583237787"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.124249,
+    "lng": 108.806557,
+    "facebook": "https://www.facebook.com/1703519583237787",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-lucky-qn-quang-ngai",
+    "name": "Salon Tóc Lucky QN",
+    "area": "quang-ngai",
+    "address": "269 Đường Nguyễn Trãi, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 903 971",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/941744299309063"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.114347,
+    "lng": 108.794937,
+    "facebook": "https://www.facebook.com/941744299309063",
+    "openData": true
+  },
+  {
+    "id": "ngoc-beauty-spa-quang-ngai",
+    "name": "Ngoc Beauty spa",
+    "area": "quang-ngai",
+    "address": "179 Nguyễn Công Phương, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0962 781 516",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/660866187428476"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.116855,
+    "lng": 108.796761,
+    "facebook": "https://www.facebook.com/660866187428476",
+    "openData": true
+  },
+  {
+    "id": "ihair-salon-zeus-75a-chu-van-an-tp-quang-ngai-quang-ngai",
+    "name": "IHair Salon Zeus-75a Chu Văn An-Tp Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "75 Đường Chu Văn An, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 937 679",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107978614708066"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.116265,
+    "lng": 108.793045,
+    "facebook": "https://www.facebook.com/107978614708066",
+    "openData": true
+  },
+  {
+    "id": "salon-3man-quang-ngai",
+    "name": "Salon 3man",
+    "area": "quang-ngai",
+    "address": "778 Đ. Quang Trung, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0905 484 335",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101649545538021"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.11403,
+    "lng": 108.808144,
+    "facebook": "https://www.facebook.com/101649545538021",
+    "openData": true
+  },
+  {
+    "id": "tiem-cat-toc-ken-nguyen-barbershop-quang-ngai",
+    "name": "Tiệm Cắt Tóc Ken Nguyen Barbershop",
+    "area": "quang-ngai",
+    "address": "22 Hoàng Hoa Thám, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0358 951 169",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104092349399416"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.113526,
+    "lng": 108.778412,
+    "facebook": "https://www.facebook.com/104092349399416",
+    "openData": true
+  },
+  {
+    "id": "tiem-cat-toc-bin-chen-chen-quang-ngai",
+    "name": "Tiệm Cắt Tóc Bin Chen Chen",
+    "area": "quang-ngai",
+    "address": "131 Nguyễn Nghiêm, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0339 817 447",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106887421798699"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.12262,
+    "lng": 108.808693,
+    "facebook": "https://www.facebook.com/106887421798699",
+    "openData": true
+  },
+  {
+    "id": "tam-barber-shop-quang-ngai",
+    "name": "Tâm BarBer Shop",
+    "area": "quang-ngai",
+    "address": "113 Đường Ngô Sĩ Liên, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0961 607 045",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/290997478479103"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.125683,
+    "lng": 108.793709,
+    "facebook": "https://www.facebook.com/290997478479103",
+    "openData": true
+  },
+  {
+    "id": "beauty-salon-truc-dong-quang-ngai",
+    "name": "Beauty Salon Trúc Đông",
+    "area": "quang-ngai",
+    "address": "188 Nguyễn Công Phương, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 644 495",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2372874012753624"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.11661,
+    "lng": 108.796387,
+    "facebook": "https://www.facebook.com/2372874012753624",
+    "openData": true
+  },
+  {
+    "id": "chang-spa-chuyen-nan-mun-quang-ngai-quang-ngai",
+    "name": "Chang Spa - Chuyên Nặn Mụn Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "9 Đường Cẩm Thành, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0397 357 385",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/726895088029058"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.128124,
+    "lng": 108.807587,
+    "facebook": "https://www.facebook.com/726895088029058",
+    "openData": true
+  },
+  {
+    "id": "hany-nail-and-eyelash-quang-ngai",
+    "name": "Hany Nail and Eyelash",
+    "area": "quang-ngai",
+    "address": "252 Phan Đình Phùng, Quảng Ngãi",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0707 999 955",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/586518421724918"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.115912,
+    "lng": 108.802681,
+    "facebook": "https://www.facebook.com/586518421724918",
+    "openData": true
+  },
+  {
+    "id": "tuan-red-salon-395-le-loi-tp-quang-ngai-quang-ngai",
+    "name": "Tuấn Red Salon - 395 Lê Lợi, TP Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "395 Đường Lê Lợi, Quảng Ngãi",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0963 506 678",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/159543408014563"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.113314,
+    "lng": 108.796448,
+    "facebook": "https://www.facebook.com/159543408014563",
+    "openData": true
+  },
+  {
+    "id": "barbershop-trung-hoa-511-phan-dinh-phung-quang-nga-quang-ngai",
+    "name": "Barbershop TRUNG HOÀ - 511 Phan Đình Phùng - Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "511 Phan Đình Phùng, Quảng Ngãi, Việt Nam",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0971 034 279",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107964138594344"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.11483,
+    "lng": 108.803314,
+    "facebook": "https://www.facebook.com/107964138594344",
+    "openData": true
+  },
+  {
+    "id": "thaonails-artist-quang-ngai",
+    "name": "Thaonails Artist",
+    "area": "quang-ngai",
+    "address": "Sau Lưng Quảng Trường, 20 Nguyễn Năng Lự, Quảng Ngãi",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 433 843",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104348301282452"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.120385,
+    "lng": 108.809296,
+    "facebook": "https://www.facebook.com/104348301282452",
+    "openData": true
+  },
+  {
+    "id": "da-spa-quang-ngai-quang-ngai",
+    "name": "Đá Spa Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "05/19 Lê Lợi, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0971 927 211",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106433610951395"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.11423,
+    "lng": 108.806702,
+    "facebook": "https://www.facebook.com/106433610951395",
+    "openData": true
+  },
+  {
+    "id": "lee-giang-barber-shop-quang-ngai",
+    "name": "Lee Giang Barber Shop",
+    "area": "quang-ngai",
+    "address": "120 Đường Lê Đại Hành, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0382 767 814",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100126688487591"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.117172,
+    "lng": 108.797218,
+    "facebook": "https://www.facebook.com/100126688487591",
+    "openData": true
+  },
+  {
+    "id": "barbershop-mr-thao-quang-ngai",
+    "name": "BarberShop Mr.Thảo",
+    "area": "quang-ngai",
+    "address": "796 Đ. Quang Trung, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0964 788 652",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105009468343385"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.11279,
+    "lng": 108.808746,
+    "facebook": "https://www.facebook.com/105009468343385",
+    "openData": true
+  },
+  {
+    "id": "q-barber-shop-quang-ngai",
+    "name": "Q Barber Shop",
+    "area": "quang-ngai",
+    "address": "50 Lê Lợi, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 339 995",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107140101345683"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.113041,
+    "lng": 108.806931,
+    "facebook": "https://www.facebook.com/107140101345683",
+    "openData": true
+  },
+  {
+    "id": "trungbarber-195-tran-hung-dao-tp-quang-ngai-quang-ngai",
+    "name": "Trungbarber 195 - Trần Hưng Đạo - Tp. Quãng Ngãi",
+    "area": "quang-ngai",
+    "address": "195 Đường Trần Hưng Đạo, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0906 561 858",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104704125157298"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.121155,
+    "lng": 108.804436,
+    "facebook": "https://www.facebook.com/104704125157298",
+    "openData": true
+  },
+  {
+    "id": "flower-spa-cham-soc-da-chuyen-nghiep-quang-ngai",
+    "name": "Flower Spa - Chăm sóc da chuyên nghiệp",
+    "area": "quang-ngai",
+    "address": "Khu dân cư 577 phường trương quang trọng - Thành phố Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0329 190 191",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113349907039509"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.131984,
+    "lng": 108.794357,
+    "facebook": "https://www.facebook.com/113349907039509",
+    "openData": true
+  },
+  {
+    "id": "sulys-spa-924-quang-trung-quang-ngai-quang-ngai",
+    "name": "SULYS Spa 924 Quang Trung- Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "924 Đường Quang Trung, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 044 441",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/760176307429269"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.122511,
+    "lng": 108.797951,
+    "facebook": "https://www.facebook.com/760176307429269",
+    "openData": true
+  },
+  {
+    "id": "cam-spa-kdc-phuoc-thanh-quang-ngai-quang-ngai",
+    "name": "Cam Spa - KDC Phước Thạnh Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "Quang Ngai Computer, 557 Đường Nguyễn Văn Linh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0848 715 525",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109908185479981"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.108582,
+    "lng": 108.799751,
+    "facebook": "https://www.facebook.com/109908185479981",
+    "openData": true
+  },
+  {
+    "id": "gung-spa-quang-ngai-quang-ngai",
+    "name": "Gung Spa Quang Ngai",
+    "area": "quang-ngai",
+    "address": "122 Phạm Văn Đồng, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0973 105 773",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1401065966700392"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.114932,
+    "lng": 108.811638,
+    "facebook": "https://www.facebook.com/1401065966700392",
+    "openData": true
+  },
+  {
+    "id": "hue-nails-eyelash-quang-ngai",
+    "name": "Huệ Nails & Eyelash",
+    "area": "quang-ngai",
+    "address": "248 Đường Nguyễn Trãi, Quảng Ngãi",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0934 896 515",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/114570666909088"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.112679,
+    "lng": 108.786659,
+    "facebook": "https://www.facebook.com/114570666909088",
+    "openData": true
+  },
+  {
+    "id": "nail-room-quang-ngai",
+    "name": "Nail Room",
+    "area": "quang-ngai",
+    "address": "101 Lê Đại Hành, Quảng Ngãi",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966 592 292",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102263509194557"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.116977,
+    "lng": 108.797623,
+    "facebook": "https://www.facebook.com/102263509194557",
+    "openData": true
+  },
+  {
+    "id": "nhan-tam-spa-quang-ngai",
+    "name": "Nhân Tâm Spa",
+    "area": "quang-ngai",
+    "address": "174 Đường Phạm Văn Đồng, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0795 342 611",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103978259463264"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.111548,
+    "lng": 108.812538,
+    "facebook": "https://www.facebook.com/103978259463264",
+    "openData": true
+  },
+  {
+    "id": "chau-spa-quang-ngai",
+    "name": "Châu spa",
+    "area": "quang-ngai",
+    "address": "Cách bưu điện thi phổ(50m)xã đức thạnh huyện mộ Đức, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 266 717",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/143896429572284"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.102703,
+    "lng": 108.817177,
+    "facebook": "https://www.facebook.com/143896429572284",
+    "openData": true
+  },
+  {
+    "id": "lam-nguyen-barber-shop-quang-ngai",
+    "name": "Lâm Nguyễn Barber Shop",
+    "area": "quang-ngai",
+    "address": "56 Nguyễn Công Phương, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0906 448 236",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103474545369315"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.119374,
+    "lng": 108.798676,
+    "facebook": "https://www.facebook.com/103474545369315",
+    "openData": true
+  },
+  {
+    "id": "thuy-spa-quang-ngai",
+    "name": "THUỶ SPA",
+    "area": "quang-ngai",
+    "address": "256 Phan Đình Phùng, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0987 169 829",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/290618758129877"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.115829,
+    "lng": 108.802612,
+    "facebook": "https://www.facebook.com/290618758129877",
+    "openData": true
+  },
+  {
+    "id": "ha-linh-beauty-spa-24-ba-trieu-hoi-an-quang-ngai",
+    "name": "Hà Linh Beauty&Spa - 24 Bà Triệu Hội An",
+    "area": "quang-ngai",
+    "address": "24 Đường Bà Triệu, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0899 459 991",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107792037334830"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.13275,
+    "lng": 108.802307,
+    "facebook": "https://www.facebook.com/107792037334830",
+    "openData": true
+  },
+  {
+    "id": "thao-beauty-goi-dau-duong-sinh-quang-ngai-quang-ngai",
+    "name": "Thảo Beauty - Gội Đầu Dưỡng Sinh Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "984/9 Đường Huỳnh Thúc Kháng, Quảng Ngãi",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 605 602",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/467384843345807"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.10415,
+    "lng": 108.806068,
+    "facebook": "https://www.facebook.com/467384843345807",
+    "openData": true
+  },
+  {
+    "id": "spa-mini-kim-yen-quang-ngai-quang-ngai",
+    "name": "Spa Mini Kim Yến - Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "59/64 Hẻm 59 Chu Văn An, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0937 049 000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/350103315467765"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.117042,
+    "lng": 108.792923,
+    "facebook": "https://www.facebook.com/350103315467765",
+    "openData": true
+  },
+  {
+    "id": "barber-shop-tam-sai-gon-quang-ngai",
+    "name": "Barber Shop Tam Sai Gon",
+    "area": "quang-ngai",
+    "address": "470 Nguyễn Trãi, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0327 440 096",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/402562460530049"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.113305,
+    "lng": 108.780693,
+    "facebook": "https://www.facebook.com/402562460530049",
+    "openData": true
+  },
+  {
+    "id": "phoebe-nail-eyelash-microblading-quang-ngai",
+    "name": "Phoebe Nail _Eyelash_Microblading",
+    "area": "quang-ngai",
+    "address": "164 Đường Nguyễn Tự Tân, Quảng Ngãi",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 823 073",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/417167842438892"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.124398,
+    "lng": 108.797119,
+    "facebook": "https://www.facebook.com/417167842438892",
+    "openData": true
+  },
+  {
+    "id": "tulip-spa-quang-ngai",
+    "name": "Tulip Spa",
+    "area": "quang-ngai",
+    "address": "6 Đường Cách Mạng Tháng 8, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0366 457 201",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111350187143990"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.120488,
+    "lng": 108.808525,
+    "facebook": "https://www.facebook.com/111350187143990",
+    "openData": true
+  },
+  {
+    "id": "the-barber-quang-ngai",
+    "name": "The Barber",
+    "area": "quang-ngai",
+    "address": "234 Đ. Quang Trung, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0373 678 783",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/735406890183622"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.1269,
+    "lng": 108.802124,
+    "facebook": "https://www.facebook.com/735406890183622",
+    "openData": true
+  },
+  {
+    "id": "co-so-massage-chau-tuan-quang-ngai",
+    "name": "Cơ Sở Massage Châu Tuấn",
+    "area": "quang-ngai",
+    "address": "538/1 Hẻm 538 Quang Trung, Quảng Ngãi",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0905 339 602",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/757245854436251"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.116056,
+    "lng": 108.805244,
+    "facebook": "https://www.facebook.com/757245854436251",
+    "openData": true
+  },
+  {
+    "id": "an-spa-goi-dau-duong-sinh-me-ken-quang-ngai-quang-ngai",
+    "name": "An Spa - Gội đầu dưỡng sinh Mẹ Ken Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "261 Đường Nguyễn Tự Tân, Quảng Ngãi",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 246 874",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100694589466851"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.123046,
+    "lng": 108.788139,
+    "facebook": "https://www.facebook.com/100694589466851",
+    "openData": true
+  },
+  {
+    "id": "hoshi-spa-quang-ngai",
+    "name": "Hoshi Spa",
+    "area": "quang-ngai",
+    "address": "58 Nguyễn Công Phương, Quảng Ngãi",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0369 317 561",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106946021915784"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.119322,
+    "lng": 108.798676,
+    "facebook": "https://www.facebook.com/106946021915784",
+    "openData": true
+  },
+  {
+    "id": "may-nails-quang-ngai",
+    "name": "May Nails",
+    "area": "quang-ngai",
+    "address": "350 Đường Nguyễn Tự Tân, Quảng Ngãi",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0354 277 844",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109569140968922"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.126037,
+    "lng": 108.789566,
+    "facebook": "https://www.facebook.com/109569140968922",
+    "openData": true
+  },
+  {
+    "id": "a-phat-barbershop-cn3-quang-ngai",
+    "name": "A.phát BarberShop cn3",
+    "area": "quang-ngai",
+    "address": "116/2/1 Đường Lê Đại Hành, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0982 288 750",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103763128477920"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.117088,
+    "lng": 108.798828,
+    "facebook": "https://www.facebook.com/103763128477920",
+    "openData": true
+  },
+  {
+    "id": "at-barber-shop-quang-ngai",
+    "name": "At Barber Shop",
+    "area": "quang-ngai",
+    "address": "676 Nguyễn Văn Linh, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0973 118 895",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/668062109720823"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.142463,
+    "lng": 108.798553,
+    "facebook": "https://www.facebook.com/668062109720823",
+    "openData": true
+  },
+  {
+    "id": "yen-ly-nails-design-eyelash-quang-ngai",
+    "name": "Yen Ly Nails Design Eyelash",
+    "area": "quang-ngai",
+    "address": "297 Nguyễn Nghiêm, Quảng Ngãi",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0397 155 955",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/128301987042484"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.121039,
+    "lng": 108.80275,
+    "facebook": "https://www.facebook.com/128301987042484",
+    "openData": true
+  },
+  {
+    "id": "bao-ken-barbershop-quang-ngai",
+    "name": "Bảo Ken Barbershop",
+    "area": "quang-ngai",
+    "address": "673 Võ Nguyên Giáp, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0357 777 527",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100584349126114"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.151251,
+    "lng": 108.785553,
+    "facebook": "https://www.facebook.com/100584349126114",
+    "openData": true
+  },
+  {
+    "id": "hang-ho-nails-art-quang-ngai",
+    "name": "Hằng Hồ Nails Art",
+    "area": "quang-ngai",
+    "address": "18 Đường Trần Hưng Đạo, Quảng Ngãi",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 063 467",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100527678628615"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.12284,
+    "lng": 108.810349,
+    "facebook": "https://www.facebook.com/100527678628615",
+    "openData": true
+  },
+  {
+    "id": "sheen-spa-nail-quang-ngai",
+    "name": "Sheen Spa & Nail",
+    "area": "quang-ngai",
+    "address": "75 Võ Thị Sáu, Quảng Ngãi",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0354 053 047",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106194727734884"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.116625,
+    "lng": 108.805122,
+    "facebook": "https://www.facebook.com/106194727734884",
+    "openData": true
+  },
+  {
+    "id": "huy-barber-quang-ngai-quang-ngai",
+    "name": "Huy Barber Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "479 Đường Nguyễn Công Phương, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0366 454 479",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2499912086728304"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.10734,
+    "lng": 108.789917,
+    "facebook": "https://www.facebook.com/2499912086728304",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-nam-kim-hair-studio-quang-ngai",
+    "name": "TIỆM TÓC NAM Kim Hair Studio",
+    "area": "quang-ngai",
+    "address": "834 Đ. Quang Trung, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0358 891 718",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/745478221972031"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.11198,
+    "lng": 108.809105,
+    "facebook": "https://www.facebook.com/745478221972031",
+    "openData": true
+  },
+  {
+    "id": "massage-tri-lieu-tam-anh-quang-ngai",
+    "name": "Massage Trị Liệu Tâm Anh",
+    "area": "quang-ngai",
+    "address": "41 Nguyễn Năng Lự, Quảng Ngãi",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0342 995 268",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/646287125229298"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.12066,
+    "lng": 108.809464,
+    "facebook": "https://www.facebook.com/646287125229298",
+    "openData": true
+  },
+  {
+    "id": "vu-barbershop-935-vo-nguyen-giap-tp-quang-ngai-quang-ngai",
+    "name": "Vũ BarBerShop-935 Võ Nguyên Giáp-TP.Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "935 Võ Nguyên Giáp, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0358 085 420",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/398451236684360"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.151579,
+    "lng": 108.777481,
+    "facebook": "https://www.facebook.com/398451236684360",
+    "openData": true
+  },
+  {
+    "id": "tinh-beauty-nail-spa-phun-xam-quang-ngai",
+    "name": "TÌNH BEAUTY-Nail Spa Phun xăm",
+    "area": "quang-ngai",
+    "address": "69 Đường Phan Chu Trinh, Quảng Ngãi",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0905 397 776",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107265461923568"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.120978,
+    "lng": 108.800537,
+    "facebook": "https://www.facebook.com/107265461923568",
+    "openData": true
+  },
+  {
+    "id": "barber-shop-van-long-quang-ngai",
+    "name": "Barber Shop VÂN Long",
+    "area": "quang-ngai",
+    "address": "94a Phan Chu Trinh, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0936 999 119",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100584788060564"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.120502,
+    "lng": 108.800278,
+    "facebook": "https://www.facebook.com/100584788060564",
+    "openData": true
+  },
+  {
+    "id": "hai-binh-spa-cham-da-duong-sinh-body-nam-nu-quang-ngai",
+    "name": "Hải Bình Spa - Chăm da dưỡng sinh body nam nữ",
+    "area": "quang-ngai",
+    "address": "85 Đường Quang Trung, Quảng Ngãi",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 383 297",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/512526298605996"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.13048,
+    "lng": 108.801888,
+    "facebook": "https://www.facebook.com/512526298605996",
+    "openData": true
+  },
+  {
+    "id": "pi-barber-shop-quang-ngai",
+    "name": "Pi Barber Shop",
+    "area": "quang-ngai",
+    "address": "946 Trần Văn Trà\\n, Quảng Ngãi",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0968 828 352",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/437190933502470"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.144882,
+    "lng": 108.797897,
+    "facebook": "https://www.facebook.com/437190933502470",
+    "openData": true
+  },
+  {
+    "id": "duong-sinh-co-vai-gay-quang-ngai-quang-ngai",
+    "name": "Dưỡng Sinh Cổ Vai Gáy Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "157 Đường Lê Lợi, Quảng Ngãi",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0914 043 098",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/512070935314619"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.11331,
+    "lng": 108.802879,
+    "facebook": "https://www.facebook.com/512070935314619",
+    "openData": true
+  },
+  {
+    "id": "mint-goi-dau-duong-sinh-quang-ngai",
+    "name": "Mint - Gội Đầu Dưỡng Sinh",
+    "area": "quang-ngai",
+    "address": "581/5 Đ. Quang Trung, Quảng Ngãi",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0359 353 589",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/595281080343095"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.116693,
+    "lng": 108.807137,
+    "facebook": "https://www.facebook.com/595281080343095",
+    "openData": true
+  },
+  {
+    "id": "duong-sinh-nha-truc-quang-ngai",
+    "name": "Dưỡng sinh nhà Trúc",
+    "area": "quang-ngai",
+    "address": "5/5/3, 5 Lê Lợi, Quảng Ngãi",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0937 112 479",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103723412640885"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.114248,
+    "lng": 108.806694,
+    "facebook": "https://www.facebook.com/103723412640885",
+    "openData": true
+  },
+  {
+    "id": "quang-ngai-hoc-noi-mi-vao-day-co-thao-co-day-mi-quang-ngai",
+    "name": "Quảng Ngãi học nối mi vào đây - Cô Thảo có dạy mi",
+    "area": "quang-ngai",
+    "address": "241 Đường Nguyễn Trãi, Quảng Ngãi",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0935 588 697",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100235911368511"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.123433,
+    "lng": 108.789848,
+    "facebook": "https://www.facebook.com/100235911368511",
+    "openData": true
+  },
+  {
+    "id": "kim-nails-quang-ngai",
+    "name": "Kim Nails",
+    "area": "quang-ngai",
+    "address": "1087 Đường Quang Trung, Quảng Ngãi",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0914 750 528",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/185520457981985"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.10415,
+    "lng": 108.812828,
+    "facebook": "https://www.facebook.com/185520457981985",
+    "openData": true
+  },
+  {
+    "id": "nails-story-tiem-lam-mong-quang-ngai-quang-ngai",
+    "name": "NAILS STORY - Tiệm làm móng Quảng Ngãi",
+    "area": "quang-ngai",
+    "address": "194 Hai Bà Trưng, Quảng Ngãi",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0984 884 224",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/297314917091191"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.13204,
+    "lng": 108.795456,
+    "facebook": "https://www.facebook.com/297314917091191",
+    "openData": true
+  },
+  {
+    "id": "vien-vo-nail-quang-ngai",
+    "name": "Viễn Võ Nail",
+    "area": "quang-ngai",
+    "address": "Hẻm 187/19/6 Nguyễn Công Phương, Quảng Ngãi",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0704 456 477",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112220267218842"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.116614,
+    "lng": 108.796638,
+    "facebook": "https://www.facebook.com/112220267218842",
+    "openData": true
+  },
+  {
+    "id": "nail-spa-makeup-nhu-y-quang-ngai",
+    "name": "Nail Spa Makeup Nhu Y",
+    "area": "quang-ngai",
+    "address": "10 Nguyễn Bá Loan, Quảng Ngãi",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0918 644 749",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/884555245219187"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.126936,
+    "lng": 108.804665,
+    "facebook": "https://www.facebook.com/884555245219187",
+    "openData": true
+  },
+  {
+    "id": "thuy-duong-nailroom-quang-ngai",
+    "name": "Thuỳ Dương Nailroom",
+    "area": "quang-ngai",
+    "address": "8 Hẻm 1 Trần Quang Diệu, Quảng Ngãi",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0899 495 349",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101919568954495"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 15.118238,
+    "lng": 108.794762,
+    "facebook": "https://www.facebook.com/101919568954495",
+    "openData": true
+  }
+]

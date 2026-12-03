@@ -1,0 +1,2011 @@
+[
+  {
+    "id": "spa-vega-bao-loc",
+    "name": "Spa Vega",
+    "area": "bao-loc",
+    "address": "472 Nguyễn Văn Cừ, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0911 673 468",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/376606439337511"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.559693,
+    "lng": 107.840652,
+    "facebook": "https://www.facebook.com/376606439337511",
+    "openData": true
+  },
+  {
+    "id": "hoai-nam-hair-salon-bao-loc",
+    "name": "Hoài Nam Hair Salon",
+    "area": "bao-loc",
+    "address": "727 Trần Phú, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0822 222 836",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/238937179599429"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.543592,
+    "lng": 107.805099,
+    "facebook": "https://www.facebook.com/238937179599429",
+    "openData": true
+  },
+  {
+    "id": "salon-van-loc-phat-bao-loc",
+    "name": "Salon VAN ( LỘC PHÁT )",
+    "area": "bao-loc",
+    "address": "121 Trần Bình Trọng, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0977 937 500",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112527687028833"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.567222,
+    "lng": 107.84642,
+    "facebook": "https://www.facebook.com/112527687028833",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tu-bao-loc",
+    "name": "Hair Salon Tu",
+    "area": "bao-loc",
+    "address": "62 Lý Tự Trọng, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0263 386 6927",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/404960016614122"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.54451,
+    "lng": 107.805443,
+    "facebook": "https://www.facebook.com/404960016614122",
+    "openData": true
+  },
+  {
+    "id": "the-barber-shop-toc-dan-ong-bao-loc",
+    "name": "The Barber shop TÓC ĐÀN ÔNG",
+    "area": "bao-loc",
+    "address": "519 Nguyễn Văn Cừ, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978 205 020",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100141388328369"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.562305,
+    "lng": 107.838966,
+    "facebook": "https://www.facebook.com/100141388328369",
+    "openData": true
+  },
+  {
+    "id": "hazii-hair-salon-589a-tran-phu-bao-loc-bao-loc",
+    "name": "HAZii hair salon - 589A Trần Phú - Bảo Lộc",
+    "area": "bao-loc",
+    "address": "589A Trần Phú, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0839 779 007",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109137891534392"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.542861,
+    "lng": 107.810188,
+    "facebook": "https://www.facebook.com/109137891534392",
+    "openData": true
+  },
+  {
+    "id": "salon-chuong-bao-loc",
+    "name": "Salon Chương",
+    "area": "bao-loc",
+    "address": "714 Trần Phú, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0906 084 608",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/336271666884920"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.535986,
+    "lng": 107.785995,
+    "facebook": "https://www.facebook.com/336271666884920",
+    "openData": true
+  },
+  {
+    "id": "ngau-barber-shop-bao-loc",
+    "name": "Ngầu Barber Shop",
+    "area": "bao-loc",
+    "address": "298 Chu Văn An, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 101 207",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/791635341210185"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.562986,
+    "lng": 107.806465,
+    "facebook": "https://www.facebook.com/791635341210185",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-duc-my-bao-loc",
+    "name": "Hair Salon Đức Mỹ",
+    "area": "bao-loc",
+    "address": "359C Trần Phú, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0364 178 737",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100316135046236"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.534443,
+    "lng": 107.817825,
+    "facebook": "https://www.facebook.com/100316135046236",
+    "openData": true
+  },
+  {
+    "id": "thanh-nien-barber-shop-bao-loc",
+    "name": "Thanh Niên Barber Shop",
+    "area": "bao-loc",
+    "address": "62 QL20, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0789 202 099",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102642129320206"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.532947,
+    "lng": 107.872887,
+    "facebook": "https://www.facebook.com/102642129320206",
+    "openData": true
+  },
+  {
+    "id": "spa-vuon-duoc-lieu-bao-loc",
+    "name": "Spa Vườn Dược Liệu",
+    "area": "bao-loc",
+    "address": "88 Hoài Thanh, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0368 686 831",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103278209211212"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.519197,
+    "lng": 107.809341,
+    "facebook": "https://www.facebook.com/103278209211212",
+    "openData": true
+  },
+  {
+    "id": "nawan-barber-studio-bao-loc",
+    "name": "NAWAN Barber Studio",
+    "area": "bao-loc",
+    "address": "295 Nguyễn Văn Cừ, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0362 468 079",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102278974776178"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.554026,
+    "lng": 107.834869,
+    "facebook": "https://www.facebook.com/102278974776178",
+    "openData": true
+  },
+  {
+    "id": "minh-tu-barber-shop-chuyen-toc-nam-bao-loc-bao-loc",
+    "name": "Minh Tú Barber shop - Chuyên Tóc Nam Bảo Lộc",
+    "area": "bao-loc",
+    "address": "1B Nguyễn Khuyến, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0846 435 438",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/177935182951677"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.546982,
+    "lng": 107.803932,
+    "facebook": "https://www.facebook.com/177935182951677",
+    "openData": true
+  },
+  {
+    "id": "barber-shop-hoang-vu-bao-loc",
+    "name": "BarBer Shop Hoàng Vũ",
+    "area": "bao-loc",
+    "address": "59 Lý Tự Trọng, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0702 018 429",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101635161265137"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.544522,
+    "lng": 107.805481,
+    "facebook": "https://www.facebook.com/101635161265137",
+    "openData": true
+  },
+  {
+    "id": "uon-toc-thao-nhung-bao-loc",
+    "name": "Uốn Tóc Thảo Nhung",
+    "area": "bao-loc",
+    "address": "168 Hồ Tùng Mậu, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0389 503 338",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1366271070128442"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.559409,
+    "lng": 107.816338,
+    "facebook": "https://www.facebook.com/1366271070128442",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-duy-khanh-bao-loc",
+    "name": "Hair Salon Duy Khánh",
+    "area": "bao-loc",
+    "address": "548 Nguyễn Văn Cừ, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0359 665 810",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110249167261634"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.562564,
+    "lng": 107.839134,
+    "facebook": "https://www.facebook.com/110249167261634",
+    "openData": true
+  },
+  {
+    "id": "salon-hue-anh-hong-bao-loc",
+    "name": "Salon Hue Anh Hong",
+    "area": "bao-loc",
+    "address": "25 Đường Nguyễn Chí Thanh, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0775 078 600",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/185785405375551"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.559868,
+    "lng": 107.80452,
+    "facebook": "https://www.facebook.com/185785405375551",
+    "openData": true
+  },
+  {
+    "id": "chi-linh-chuyen-noi-toc-bao-loc-bao-loc",
+    "name": "Chí Linh - Chuyên Nối Tóc Bảo Lộc",
+    "area": "bao-loc",
+    "address": "40 Nguyễn Văn Trỗi, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 942 396",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/524392371350476"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.545896,
+    "lng": 107.804428,
+    "facebook": "https://www.facebook.com/524392371350476",
+    "openData": true
+  },
+  {
+    "id": "huyen-anh-spa-hair-bao-loc",
+    "name": "Huyền Anh Spa & Hair",
+    "area": "bao-loc",
+    "address": "4b Lê Văn Tám, Bảo Lộc",
+    "services": [
+      "lam-toc",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0345 223 793",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107457698360525"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.546823,
+    "lng": 107.806168,
+    "facebook": "https://www.facebook.com/107457698360525",
+    "openData": true
+  },
+  {
+    "id": "globe-barbershop-bao-loc",
+    "name": "GLOBE Barbershop",
+    "area": "bao-loc",
+    "address": "99 Duy Tân, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0357 892 107",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102783021262735"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.550375,
+    "lng": 107.815315,
+    "facebook": "https://www.facebook.com/102783021262735",
+    "openData": true
+  },
+  {
+    "id": "vit-nail-room-bao-loc",
+    "name": "Vịt - Nail Room",
+    "area": "bao-loc",
+    "address": "02 Trần Quốc Toản, Bảo Lộc",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0987 493 434",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/910903848921304"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.542976,
+    "lng": 107.808685,
+    "facebook": "https://www.facebook.com/910903848921304",
+    "openData": true
+  },
+  {
+    "id": "coco-spa-bao-loc-bao-loc",
+    "name": "Coco Spa Bảo Lộc",
+    "area": "bao-loc",
+    "address": "1 Đường Nguyễn Thái Học, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 911 118",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111370188141893"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.558639,
+    "lng": 107.805672,
+    "facebook": "https://www.facebook.com/111370188141893",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-kha-and-toc-yeu-bao-loc",
+    "name": "Hair Salon Kha and Toc Yeu",
+    "area": "bao-loc",
+    "address": "78 Lý Tự Trọng, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0962 187 509",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1992572004120039"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.544174,
+    "lng": 107.805054,
+    "facebook": "https://www.facebook.com/1992572004120039",
+    "openData": true
+  },
+  {
+    "id": "queen-n-spa-bao-loc",
+    "name": "Queen N Spa",
+    "area": "bao-loc",
+    "address": "34A Nguyễn Văn Cừ, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0383 373 595",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/328729924386879"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.536242,
+    "lng": 107.823257,
+    "facebook": "https://www.facebook.com/328729924386879",
+    "openData": true
+  },
+  {
+    "id": "sl-luxury-hair-salon-bao-loc",
+    "name": "SL Luxury Hair Salon",
+    "area": "bao-loc",
+    "address": "66 Hai Mươi Tám Tháng Ba, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0382 289 857",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110436315001870"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.54263,
+    "lng": 107.807945,
+    "facebook": "https://www.facebook.com/110436315001870",
+    "openData": true
+  },
+  {
+    "id": "spa-thu-hang-so-6-tran-quoc-toan-bao-loc",
+    "name": "Spa Thu Hằng - số 6 Trần Quốc Toản",
+    "area": "bao-loc",
+    "address": "6 Đường Trần Quốc Toản, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0969 888 079",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1673453399417885"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.542958,
+    "lng": 107.808708,
+    "facebook": "https://www.facebook.com/1673453399417885",
+    "openData": true
+  },
+  {
+    "id": "salon-sang-bao-loc",
+    "name": "Salon Sang",
+    "area": "bao-loc",
+    "address": "5 Đường Cù Chính Lan, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0789 297 949",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/132186644100348"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.55202,
+    "lng": 107.813805,
+    "facebook": "https://www.facebook.com/132186644100348",
+    "openData": true
+  },
+  {
+    "id": "spa-viet-han-bao-loc",
+    "name": "Spa ViỆT HÀN",
+    "area": "bao-loc",
+    "address": "495A Đường Trần Phú, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0906 664 820",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/305639793598984"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.538727,
+    "lng": 107.813194,
+    "facebook": "https://www.facebook.com/305639793598984",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-binh-bao-loc",
+    "name": "Hair Salon Bình",
+    "area": "bao-loc",
+    "address": "189/5c Nguyễn Công Trứ, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 939 492",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/178872332672685"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.556184,
+    "lng": 107.804764,
+    "facebook": "https://www.facebook.com/178872332672685",
+    "openData": true
+  },
+  {
+    "id": "lyn-nail-beauty-bao-loc",
+    "name": "Lyn Nail Beauty",
+    "area": "bao-loc",
+    "address": "103 Đường Huỳnh Thúc Kháng, Bảo Lộc",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0385 477 552",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/306310813410819"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.549008,
+    "lng": 107.798317,
+    "facebook": "https://www.facebook.com/306310813410819",
+    "openData": true
+  },
+  {
+    "id": "han-hair-studio-bao-loc",
+    "name": "HAN Hair Studio",
+    "area": "bao-loc",
+    "address": "41B Nguyễn Văn Trỗi, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0334 307 416",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/114298365085896"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.547718,
+    "lng": 107.804184,
+    "facebook": "https://www.facebook.com/114298365085896",
+    "openData": true
+  },
+  {
+    "id": "cali-nail-spa-bao-loc",
+    "name": "Cali Nail & Spa",
+    "area": "bao-loc",
+    "address": "24 Hồ Tùng Mậu, Bảo Lộc",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0386 389 467",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107971947377515"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.552113,
+    "lng": 107.813789,
+    "facebook": "https://www.facebook.com/107971947377515",
+    "openData": true
+  },
+  {
+    "id": "anna-hair-salon-bao-loc",
+    "name": "Anna Hair Salon",
+    "area": "bao-loc",
+    "address": "729/3 Trần Phú, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0828 822 333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102048078989830"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.543312,
+    "lng": 107.805038,
+    "facebook": "https://www.facebook.com/102048078989830",
+    "openData": true
+  },
+  {
+    "id": "spa-my-my-bao-loc",
+    "name": "Spa My My",
+    "area": "bao-loc",
+    "address": "471B Trần Phú, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 173 989",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/241125303043361"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.538137,
+    "lng": 107.813835,
+    "facebook": "https://www.facebook.com/241125303043361",
+    "openData": true
+  },
+  {
+    "id": "hair-thai-binh-toc-bao-loc",
+    "name": "HAiR THÁI BÌNH TÓC",
+    "area": "bao-loc",
+    "address": "59 Đường Nguyễn Văn Cừ, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0369 269 345",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/124721445592564"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.5407,
+    "lng": 107.824043,
+    "facebook": "https://www.facebook.com/124721445592564",
+    "openData": true
+  },
+  {
+    "id": "thanh-barber-bao-loc",
+    "name": "Thanh Barber",
+    "area": "bao-loc",
+    "address": "50 Đường Trần Phú, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0979 925 907",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113334823394541"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.533741,
+    "lng": 107.828934,
+    "facebook": "https://www.facebook.com/113334823394541",
+    "openData": true
+  },
+  {
+    "id": "linh-chi-beauty-and-spa-bao-loc",
+    "name": "Linh Chi Beauty and Spa",
+    "area": "bao-loc",
+    "address": "142 Lê Hồng Phong, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0917 784 949",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/397111260919897"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.544387,
+    "lng": 107.810646,
+    "facebook": "https://www.facebook.com/397111260919897",
+    "openData": true
+  },
+  {
+    "id": "ngoc-son-hair-salon-tp-bao-loc-bao-loc",
+    "name": "Ngọc Sơn Hair Salon-TP bảo lộc",
+    "area": "bao-loc",
+    "address": "167 Đường Hà Giang, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0822 222 084",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109038452179902"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.541382,
+    "lng": 107.820244,
+    "facebook": "https://www.facebook.com/109038452179902",
+    "openData": true
+  },
+  {
+    "id": "b-the-barber-bao-loc",
+    "name": "B The BarBer",
+    "area": "bao-loc",
+    "address": "5 Trần Quốc Toản, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0857 088 595",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104200694785130"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.542523,
+    "lng": 107.808823,
+    "facebook": "https://www.facebook.com/104200694785130",
+    "openData": true
+  },
+  {
+    "id": "sumi-spa-bao-loc-bao-loc",
+    "name": "Sumi Spa Bảo Lộc",
+    "area": "bao-loc",
+    "address": "141 Phan Bội Châu Phường 1, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0393 835 407",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/128992601129300"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.547029,
+    "lng": 107.810875,
+    "facebook": "https://www.facebook.com/128992601129300",
+    "openData": true
+  },
+  {
+    "id": "salon-trinh-bao-loc",
+    "name": "Salon Trình",
+    "area": "bao-loc",
+    "address": "93/47 Hà Giang, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0342 970 283",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1918666321572174"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.545619,
+    "lng": 107.815475,
+    "facebook": "https://www.facebook.com/1918666321572174",
+    "openData": true
+  },
+  {
+    "id": "salon-bu-toc-414-12-dinh-cong-trang-p3-bao-loc-bao-loc",
+    "name": "Salon Bu Tóc - 414/12 Đinh Công Tráng P3 Bảo Lộc",
+    "area": "bao-loc",
+    "address": "414/10 Đinh Công Tráng p3, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0798 160 798",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101112534570583"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.539894,
+    "lng": 107.802719,
+    "facebook": "https://www.facebook.com/101112534570583",
+    "openData": true
+  },
+  {
+    "id": "tri-nguyen-hair-salon-bao-loc",
+    "name": "Trí Nguyễn Hair salon",
+    "area": "bao-loc",
+    "address": "212 Chu Văn An, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0793 939 799",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/473711406448722"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.563079,
+    "lng": 107.808716,
+    "facebook": "https://www.facebook.com/473711406448722",
+    "openData": true
+  },
+  {
+    "id": "vy-nail-s-bao-loc",
+    "name": "VY NAIL'S",
+    "area": "bao-loc",
+    "address": "1241 Trần Phú, Bảo Lộc",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0338 118 213",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/212018062713968"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.532235,
+    "lng": 107.780212,
+    "facebook": "https://www.facebook.com/212018062713968",
+    "openData": true
+  },
+  {
+    "id": "hbn-kiraku-tokyo-spa-bao-loc",
+    "name": "HBN Kiraku Tokyo Spa",
+    "area": "bao-loc",
+    "address": "17 Hồng Bàng, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0799 208 799",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/115276528212478"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.55186,
+    "lng": 107.808075,
+    "facebook": "https://www.facebook.com/115276528212478",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-minh-thao-bao-loc",
+    "name": "Hair Salon Minh Thảo",
+    "area": "bao-loc",
+    "address": "295 Trần Phú, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0989 900 159",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102552389130060"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.534113,
+    "lng": 107.820671,
+    "facebook": "https://www.facebook.com/102552389130060",
+    "openData": true
+  },
+  {
+    "id": "kim-spa-bao-loc",
+    "name": "Kim Spa",
+    "area": "bao-loc",
+    "address": "06 Hồ Tùng Mậu, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": "http://kimspa.vn/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0263 392 8888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1617454728488783"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.551742,
+    "lng": 107.813637,
+    "facebook": "https://www.facebook.com/1617454728488783",
+    "openData": true
+  },
+  {
+    "id": "1993-s-nails-bao-loc",
+    "name": "1993's Nails",
+    "area": "bao-loc",
+    "address": "46 Hồ Tùng Mậu, Bảo Lộc",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0393 783 993",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101639314538262"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.552683,
+    "lng": 107.813942,
+    "facebook": "https://www.facebook.com/101639314538262",
+    "openData": true
+  },
+  {
+    "id": "gold-spa-cham-soc-suc-khoe-me-va-be-bao-loc",
+    "name": "Gold Spa Chăm Sóc Sức Khỏe Mẹ và Bé",
+    "area": "bao-loc",
+    "address": "1A Phạm Ngũ Lão, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0339 625 625",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104052008547763"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.552435,
+    "lng": 107.807953,
+    "facebook": "https://www.facebook.com/104052008547763",
+    "openData": true
+  },
+  {
+    "id": "ha-khuong-spa-bao-loc",
+    "name": "Hà Khương Spa",
+    "area": "bao-loc",
+    "address": "139 Hoàng Văn Thụ, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0386 516 155",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/382955248242983"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.543502,
+    "lng": 107.816917,
+    "facebook": "https://www.facebook.com/382955248242983",
+    "openData": true
+  },
+  {
+    "id": "goi-dau-duong-sinh-miss-tra-spa-bao-loc",
+    "name": "Gội Đầu Dưỡng Sinh - Miss Trà Spa",
+    "area": "bao-loc",
+    "address": "150P Đường Nguyễn Văn Cừ, Bảo Lộc",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0359 127 481",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106069864741817"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.541828,
+    "lng": 107.827057,
+    "facebook": "https://www.facebook.com/106069864741817",
+    "openData": true
+  },
+  {
+    "id": "dong-hoa-spa-massage-bao-loc",
+    "name": "Đông Hòa Spa & Massage",
+    "area": "bao-loc",
+    "address": "82 Nguyễn Văn Cừ, Bảo Lộc",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0858 737 475",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/268880156896001"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.539154,
+    "lng": 107.82325,
+    "facebook": "https://www.facebook.com/268880156896001",
+    "openData": true
+  },
+  {
+    "id": "minh-phuoc-hair-studio-bao-loc",
+    "name": "Minh Phước Hair Studio",
+    "area": "bao-loc",
+    "address": "84 Lê Lợi, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0975 374 714",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/730427233655972"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.550793,
+    "lng": 107.841011,
+    "facebook": "https://www.facebook.com/730427233655972",
+    "openData": true
+  },
+  {
+    "id": "minh-bac-king-hair-salon-bao-loc",
+    "name": "Minh Bắc King Hair Salon",
+    "area": "bao-loc",
+    "address": "14a Lê Lợi, xã Lộc Thanh, Bảo Lộc",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0937 770 166",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/826114994202584"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.553821,
+    "lng": 107.838074,
+    "facebook": "https://www.facebook.com/826114994202584",
+    "openData": true
+  },
+  {
+    "id": "spa-vuon-duoc-lieu-diem-nguyen-bao-loc",
+    "name": "Spa Vườn Dược Liệu - Diễm Nguyễn",
+    "area": "bao-loc",
+    "address": "104 Đường Hoài Thanh, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0985 307 818",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101345589429398"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.530258,
+    "lng": 107.813927,
+    "facebook": "https://www.facebook.com/101345589429398",
+    "openData": true
+  },
+  {
+    "id": "mai-anh-spa-bao-loc",
+    "name": "Mai Anh Spa",
+    "area": "bao-loc",
+    "address": "394 Nguyễn Văn Cừ, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 518 249",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105886521102993"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.556328,
+    "lng": 107.839462,
+    "facebook": "https://www.facebook.com/105886521102993",
+    "openData": true
+  },
+  {
+    "id": "linh-pham-spa-center-bao-loc",
+    "name": "Linh Phạm Spa Center",
+    "area": "bao-loc",
+    "address": "61B Hồng Bàng, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0783 979 777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106705758956825"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.550671,
+    "lng": 107.810013,
+    "facebook": "https://www.facebook.com/106705758956825",
+    "openData": true
+  },
+  {
+    "id": "lady-beauty-spa-than-tam-duong-sinh-bao-loc",
+    "name": "Lady Beauty Spa | thân tâm dưỡng sinh",
+    "area": "bao-loc",
+    "address": "80 Nguyễn Thái Học, Bảo Lộc",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0903 015 357",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/116127431407997"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.559135,
+    "lng": 107.80291,
+    "facebook": "https://www.facebook.com/116127431407997",
+    "openData": true
+  },
+  {
+    "id": "barber-shop-ttm-bao-loc",
+    "name": "Barber Shop TTM",
+    "area": "bao-loc",
+    "address": "91 Đường Hà Giang, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0867 855 667",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/248148585055562"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.540557,
+    "lng": 107.816322,
+    "facebook": "https://www.facebook.com/248148585055562",
+    "openData": true
+  },
+  {
+    "id": "thu-hue-spa-bao-loc",
+    "name": "Thu Huê Spa",
+    "area": "bao-loc",
+    "address": "41 Đường 1 Tháng 5, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966 795 079",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/327025927759655"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.539635,
+    "lng": 107.80262,
+    "facebook": "https://www.facebook.com/327025927759655",
+    "openData": true
+  },
+  {
+    "id": "genz-men-s-hair-studio-bao-loc",
+    "name": "GenZ Men's Hair Studio",
+    "area": "bao-loc",
+    "address": "12Nguyễn Văn Trỗi, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0857 021 640",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/125168084006764"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.54447,
+    "lng": 107.804405,
+    "facebook": "https://www.facebook.com/125168084006764",
+    "openData": true
+  },
+  {
+    "id": "doris-spa-bao-loc-bao-loc",
+    "name": "Doris Spa Bảo Lộc",
+    "area": "bao-loc",
+    "address": "1 Đường Trần Quốc Toản, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 897 179",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/558861407650953"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.53706,
+    "lng": 107.807625,
+    "facebook": "https://www.facebook.com/558861407650953",
+    "openData": true
+  },
+  {
+    "id": "thu-duong-beauty-spa-bao-loc",
+    "name": "Thu Dương Beauty Spa",
+    "area": "bao-loc",
+    "address": "2A Lê Phụng Hiểu, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0972 245 970",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101040791887138"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.524441,
+    "lng": 107.765083,
+    "facebook": "https://www.facebook.com/101040791887138",
+    "openData": true
+  },
+  {
+    "id": "an-thy-nail-bao-loc",
+    "name": "An Thy nail",
+    "area": "bao-loc",
+    "address": "31 Hẻm 24 Đường 1 Tháng 5, Bảo Lộc",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0378 716 196",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112067286805578"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.540709,
+    "lng": 107.802193,
+    "facebook": "https://www.facebook.com/112067286805578",
+    "openData": true
+  },
+  {
+    "id": "cha-nails-bao-loc",
+    "name": "Chà Nails",
+    "area": "bao-loc",
+    "address": "532 Nguyễn Văn Cừ, Bảo Lộc",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0937 256 240",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104712072280077"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.56197,
+    "lng": 107.839462,
+    "facebook": "https://www.facebook.com/104712072280077",
+    "openData": true
+  },
+  {
+    "id": "hip-barberhood-tiem-toc-nam-bao-loc",
+    "name": "Hip BarberHood - Tiệm tóc nam",
+    "area": "bao-loc",
+    "address": "58 Quang Trung, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0941 235 410",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/262387880295691"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.55814,
+    "lng": 107.80793,
+    "facebook": "https://www.facebook.com/262387880295691",
+    "openData": true
+  },
+  {
+    "id": "dai-thanh-barber-shop-bao-loc",
+    "name": "Đại Thành Barber shop",
+    "area": "bao-loc",
+    "address": "45B Nguyễn Văn Cừ, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0784 961 488",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108825902267126"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.539504,
+    "lng": 107.823044,
+    "facebook": "https://www.facebook.com/108825902267126",
+    "openData": true
+  },
+  {
+    "id": "le-khang-barbershop-bao-loc",
+    "name": "Le Khang Barbershop",
+    "area": "bao-loc",
+    "address": "1007 Nguyễn Văn Cừ, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0372 797 061",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100578775346812"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.596027,
+    "lng": 107.843445,
+    "facebook": "https://www.facebook.com/100578775346812",
+    "openData": true
+  },
+  {
+    "id": "n-lan-nail-bao-loc-bao-loc",
+    "name": "N.Lan Nail BẢO LỘC",
+    "area": "bao-loc",
+    "address": "49 Hồ Tùng Mậu, Bảo Lộc",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0854 845 078",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/299655127259267"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.555597,
+    "lng": 107.814629,
+    "facebook": "https://www.facebook.com/299655127259267",
+    "openData": true
+  },
+  {
+    "id": "uyen-do-beauty-spa-bao-loc",
+    "name": "Uyen Do Beauty & Spa",
+    "area": "bao-loc",
+    "address": "114/6 Đường Trần Phú, Bảo Lộc",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0708 904 848",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106568587414937"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.53525,
+    "lng": 107.822449,
+    "facebook": "https://www.facebook.com/106568587414937",
+    "openData": true
+  },
+  {
+    "id": "tram-nail-hairsalon-bao-loc",
+    "name": "Trâm Nail Hairsalon",
+    "area": "bao-loc",
+    "address": "9 Ngô Quyền, Bảo Lộc",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0792 379 473",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/428257090380167"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.559682,
+    "lng": 107.841438,
+    "facebook": "https://www.facebook.com/428257090380167",
+    "openData": true
+  },
+  {
+    "id": "vy-vy-nails-bao-loc",
+    "name": "Vy vy Nails",
+    "area": "bao-loc",
+    "address": "49 Hồ Tùng Mậu, Bảo Lộc",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0903 145 101",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/467612033616798"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.550425,
+    "lng": 107.813042,
+    "facebook": "https://www.facebook.com/467612033616798",
+    "openData": true
+  },
+  {
+    "id": "khoe-spa-chuyen-massage-tri-lieu-bao-loc",
+    "name": "Khỏe Spa- Chuyên massage Trị Liệu",
+    "area": "bao-loc",
+    "address": "131 Hẻm 133/133 Đường Hồ Tùng Mậu, Bảo Lộc",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0911 141 939",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108557825317760"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.557626,
+    "lng": 107.81559,
+    "facebook": "https://www.facebook.com/108557825317760",
+    "openData": true
+  },
+  {
+    "id": "khoa-barbershop-bao-loc",
+    "name": "Khoa BarberShop",
+    "area": "bao-loc",
+    "address": "1035 QL.20, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0982 903 193",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104574474752473"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.513699,
+    "lng": 107.752838,
+    "facebook": "https://www.facebook.com/104574474752473",
+    "openData": true
+  },
+  {
+    "id": "massage-168-bao-loc",
+    "name": "Massage 168",
+    "area": "bao-loc",
+    "address": "27 Trần Quốc Toản, Bảo Lộc",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0911 999 959",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/550526524821265"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.542008,
+    "lng": 107.808784,
+    "facebook": "https://www.facebook.com/550526524821265",
+    "openData": true
+  },
+  {
+    "id": "barbershop-duy-toc-bao-loc",
+    "name": "Barbershop Duy Tóc",
+    "area": "bao-loc",
+    "address": "747g Nguyễn Văn Cừ, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0784 102 804",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107023974530162"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.572439,
+    "lng": 107.839111,
+    "facebook": "https://www.facebook.com/107023974530162",
+    "openData": true
+  },
+  {
+    "id": "b-lao-barbershop-bao-loc",
+    "name": "B'Lao Barbershop",
+    "area": "bao-loc",
+    "address": "27 Đường Ngô Thì Nhậm, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966 966 478",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1042422512296388"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.54814,
+    "lng": 107.810165,
+    "facebook": "https://www.facebook.com/1042422512296388",
+    "openData": true
+  },
+  {
+    "id": "massage-an-huyet-tri-lieu-bao-loc-bao-loc",
+    "name": "Massage Ấn Huyệt Trị Liệu Bảo Lộc",
+    "area": "bao-loc",
+    "address": "270. Hoàng Văn Thụ.Phường 1, Bảo Lộc",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0797 172 671",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1160622303792796"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.55083,
+    "lng": 107.816475,
+    "facebook": "https://www.facebook.com/1160622303792796",
+    "openData": true
+  },
+  {
+    "id": "noi-mi-xinh-bao-loc-bao-loc",
+    "name": "Nối Mi Xinh Bảo Lộc",
+    "area": "bao-loc",
+    "address": "56 Đường Nguyễn Công Trứ, Bảo Lộc",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0849 345 168",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/114704113554114"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.547318,
+    "lng": 107.811234,
+    "facebook": "https://www.facebook.com/114704113554114",
+    "openData": true
+  },
+  {
+    "id": "hoang-an-barber-shop-bao-loc",
+    "name": "Hoàng Ân Barber Shop",
+    "area": "bao-loc",
+    "address": "6 Lê Văn Tám, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0944 952 671",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/672275606565326"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.546619,
+    "lng": 107.806076,
+    "facebook": "https://www.facebook.com/672275606565326",
+    "openData": true
+  },
+  {
+    "id": "steez-barber-shop-bao-loc",
+    "name": "Steez Barber Shop",
+    "area": "bao-loc",
+    "address": "93/24 Hà Giang, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0337 195 878",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108264084279792"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.545189,
+    "lng": 107.815483,
+    "facebook": "https://www.facebook.com/108264084279792",
+    "openData": true
+  },
+  {
+    "id": "nailroom-dinh-ngan-bao-loc",
+    "name": "Nailroom Đinh Ngân",
+    "area": "bao-loc",
+    "address": "40 Nguyễn Trung Trực, Bảo Lộc",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0336 607 218",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102658662859366"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.542774,
+    "lng": 107.794235,
+    "facebook": "https://www.facebook.com/102658662859366",
+    "openData": true
+  },
+  {
+    "id": "tram-nails-bao-loc",
+    "name": "Trâm Nails",
+    "area": "bao-loc",
+    "address": "132B Đường Nguyễn Đình Chiểu, Bảo Lộc",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0979 097 355",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109875417876583"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.56757,
+    "lng": 107.831848,
+    "facebook": "https://www.facebook.com/109875417876583",
+    "openData": true
+  },
+  {
+    "id": "tao-home-s-nail-bao-loc",
+    "name": "TÁO Home's NAIL",
+    "area": "bao-loc",
+    "address": "47 Đường 1 Tháng 5, Bảo Lộc",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0372 493 193",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/429197070276404"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.540819,
+    "lng": 107.807777,
+    "facebook": "https://www.facebook.com/429197070276404",
+    "openData": true
+  },
+  {
+    "id": "bao-barber-shop-formen-bao-loc",
+    "name": "Bảo Barber Shop Formen",
+    "area": "bao-loc",
+    "address": "16 Hà Giang, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0328 516 524",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/375553466612750"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.543463,
+    "lng": 107.813141,
+    "facebook": "https://www.facebook.com/375553466612750",
+    "openData": true
+  },
+  {
+    "id": "barber-1993-bao-loc",
+    "name": "BarBer 1993",
+    "area": "bao-loc",
+    "address": "2 Một Tháng Năm, Bảo Lộc",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0392 385 872",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/442222136155010"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.541961,
+    "lng": 107.801277,
+    "facebook": "https://www.facebook.com/442222136155010",
+    "openData": true
+  },
+  {
+    "id": "tina-nail-spa-bao-loc",
+    "name": "Tina Nail Spa",
+    "area": "bao-loc",
+    "address": "105A Phan Bội Châu, Bảo Lộc",
+    "services": [
+      "lam-nail",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0971 366 668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/279868329093852"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 11.547739,
+    "lng": 107.810799,
+    "facebook": "https://www.facebook.com/279868329093852",
+    "openData": true
+  }
+]

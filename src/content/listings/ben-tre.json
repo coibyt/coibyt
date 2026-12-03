@@ -1,0 +1,1804 @@
+[
+  {
+    "id": "salon-dung-sai-gon-ben-tre",
+    "name": "Salon Dũng Sài Gòn",
+    "area": "ben-tre",
+    "address": "280B Nguyễn Huệ, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0975 232 783",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/559990927498602"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.24373,
+    "lng": 106.379662,
+    "facebook": "https://www.facebook.com/559990927498602",
+    "openData": true
+  },
+  {
+    "id": "salon-nguyen-hoang-ben-tre",
+    "name": "Salon Nguyễn hoàng",
+    "area": "ben-tre",
+    "address": "83A Đường Trương Định, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0788 883 789",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103974355421883"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.24795,
+    "lng": 106.358192,
+    "facebook": "https://www.facebook.com/103974355421883",
+    "openData": true
+  },
+  {
+    "id": "salon-sang-ben-tre-ben-tre",
+    "name": "Salon Sáng Bến Tre",
+    "area": "ben-tre",
+    "address": "135/5 Mỹ An C, Mỹ Thạnh An, Thành Phố Bến Tre( qua cầu Bến Tre 2 bên trái)",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0345 567 179",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106107614301669"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.22579,
+    "lng": 106.362984,
+    "facebook": "https://www.facebook.com/106107614301669",
+    "openData": true
+  },
+  {
+    "id": "hairsalon-phuc-lien-ben-tre-ben-tre",
+    "name": "HairSalon Phúc Liên Bến Tre",
+    "area": "ben-tre",
+    "address": "349D1 Đ. Nguyễn Văn Tư, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0988 208 669",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109681047041374"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.234782,
+    "lng": 106.363922,
+    "facebook": "https://www.facebook.com/109681047041374",
+    "openData": true
+  },
+  {
+    "id": "tri-nguyen-hair-salon-ben-tre",
+    "name": "Trị Nguyễn Hair Salon",
+    "area": "ben-tre",
+    "address": "492 Đường Ca Văn Thỉnh, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 087 530",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110295977932538"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.249103,
+    "lng": 106.374962,
+    "facebook": "https://www.facebook.com/110295977932538",
+    "openData": true
+  },
+  {
+    "id": "kim-spa-ben-tre",
+    "name": "Kim Spa",
+    "area": "ben-tre",
+    "address": "165a Đường Đoàn Hoàng Minh, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0372 222 623",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/450638845461113"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.246487,
+    "lng": 106.361526,
+    "facebook": "https://www.facebook.com/450638845461113",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-loc-tho-ben-tre",
+    "name": "Hair Salon Lộc Thọ",
+    "area": "ben-tre",
+    "address": "34 đường số 02 Mỹ Thạnh An, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0933 481 009",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/386602011784117"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.226409,
+    "lng": 106.371979,
+    "facebook": "https://www.facebook.com/386602011784117",
+    "openData": true
+  },
+  {
+    "id": "duy-nhan-hair-salon-ben-tre",
+    "name": "Duy Nhân Hair Salon",
+    "area": "ben-tre",
+    "address": "305D Đường Nguyễn Văn Tư, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 820 169",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100335824783411"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.231764,
+    "lng": 106.359543,
+    "facebook": "https://www.facebook.com/100335824783411",
+    "openData": true
+  },
+  {
+    "id": "beauty-hair-salon-nghia-ben-tre",
+    "name": "Beauty Hair Salon Nghĩa",
+    "area": "ben-tre",
+    "address": "232A Đại Lộ Đồng Khởi, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0829 293 949",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/920399541313942"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.256521,
+    "lng": 106.365547,
+    "facebook": "https://www.facebook.com/920399541313942",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-kana-ben-tre",
+    "name": "Hair salon KANA",
+    "area": "ben-tre",
+    "address": "76 khu phố 2 Châu Thành .Bến Tre, Việt Nam",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0774 812 877",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111224891566537"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.23171,
+    "lng": 106.360336,
+    "facebook": "https://www.facebook.com/111224891566537",
+    "openData": true
+  },
+  {
+    "id": "thuy-hair-ben-tre",
+    "name": "Thuỳ Hair",
+    "area": "ben-tre",
+    "address": "105A5 Đại Lộ Đồng Khởi, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 228 393",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1868582266691912"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.253755,
+    "lng": 106.370819,
+    "facebook": "https://www.facebook.com/1868582266691912",
+    "openData": true
+  },
+  {
+    "id": "cat-toc-nam-an-huynh-ben-tre",
+    "name": "Cắt Tóc Nam An Huỳnh",
+    "area": "ben-tre",
+    "address": "4750 Nguyễn Huệ, Bến Tre",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 590 239",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100399131745643"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.252958,
+    "lng": 106.380684,
+    "facebook": "https://www.facebook.com/100399131745643",
+    "openData": true
+  },
+  {
+    "id": "lavita-beauty-and-spa-ben-tre-ben-tre",
+    "name": "LAVITA Beauty and Spa Bến Tre",
+    "area": "ben-tre",
+    "address": "17A19 Đồng Văn Cống, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 999 258",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102035495030124"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.246133,
+    "lng": 106.355583,
+    "facebook": "https://www.facebook.com/102035495030124",
+    "openData": true
+  },
+  {
+    "id": "luan-barber-shop-ben-tre",
+    "name": "Luân barber shop",
+    "area": "ben-tre",
+    "address": "53 Đường Tán Kế, Bến Tre",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 025 125",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/475269143040214"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.238196,
+    "lng": 106.373413,
+    "facebook": "https://www.facebook.com/475269143040214",
+    "openData": true
+  },
+  {
+    "id": "spa-my-tien-ben-tre-ben-tre",
+    "name": "Spa Mỹ Tiên Bến Tre",
+    "area": "ben-tre",
+    "address": "3 Đống Đa, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0975 207 881",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1100143626745883"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.23515,
+    "lng": 106.37677,
+    "facebook": "https://www.facebook.com/1100143626745883",
+    "openData": true
+  },
+  {
+    "id": "nam-quan-beauty-spa-ben-tre-ben-tre",
+    "name": "Nam Quân Beauty Spa - Bến Tre",
+    "area": "ben-tre",
+    "address": "509B Đại Lộ Đồng Khởi, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0899 795 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110351195235996"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.250398,
+    "lng": 106.373146,
+    "facebook": "https://www.facebook.com/110351195235996",
+    "openData": true
+  },
+  {
+    "id": "khoe-massage-ben-tre-ben-tre",
+    "name": "Khỏe Massage Bến Tre",
+    "area": "ben-tre",
+    "address": "491 Nguyễn Huệ, Bến Tre",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0917 419 606",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/231545427390371"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.251082,
+    "lng": 106.379951,
+    "facebook": "https://www.facebook.com/231545427390371",
+    "openData": true
+  },
+  {
+    "id": "mr-kho-barbershop-ben-tre",
+    "name": "Mr Khờ BarberShop",
+    "area": "ben-tre",
+    "address": "251A Trương Định, Bến Tre",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0386 785 995",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/126691133864908"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.247082,
+    "lng": 106.361984,
+    "facebook": "https://www.facebook.com/126691133864908",
+    "openData": true
+  },
+  {
+    "id": "hairsalon-nhan-nguyen-ben-tre-ben-tre",
+    "name": "Hairsalon Nhân Nguyễn - Bến Tre",
+    "area": "ben-tre",
+    "address": "297 Đường Phan Đình Phùng, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0981 226 946",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101672392081076"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.244038,
+    "lng": 106.378761,
+    "facebook": "https://www.facebook.com/101672392081076",
+    "openData": true
+  },
+  {
+    "id": "chat-barber-shop-ben-tre",
+    "name": "Chất Barber Shop",
+    "area": "ben-tre",
+    "address": "21C Đường Nguyễn Đình Chiểu, Bến Tre",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0766 520 282",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110067267000766"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.236818,
+    "lng": 106.385277,
+    "facebook": "https://www.facebook.com/110067267000766",
+    "openData": true
+  },
+  {
+    "id": "tiem-nails-cam-pha-ben-tre",
+    "name": "Tiệm Nails Cẩm Pha",
+    "area": "ben-tre",
+    "address": "9 Đường Lê Quí Đôn, Bến Tre",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 250 119",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1172171152885147"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.237791,
+    "lng": 106.379951,
+    "facebook": "https://www.facebook.com/1172171152885147",
+    "openData": true
+  },
+  {
+    "id": "nguyen-thao-spa-ben-tre",
+    "name": "Nguyên Thảo Spa",
+    "area": "ben-tre",
+    "address": "446C4 Nguyễn Huệ, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0946 152 429",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/149908572503654"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.249012,
+    "lng": 106.379631,
+    "facebook": "https://www.facebook.com/149908572503654",
+    "openData": true
+  },
+  {
+    "id": "huynh-nga-spa-beauty-ben-tre",
+    "name": "Huỳnh Nga spa & Beauty",
+    "area": "ben-tre",
+    "address": "599b3 Nguyễn Thị Định, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 902 832",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1196906683787130"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.254267,
+    "lng": 106.374451,
+    "facebook": "https://www.facebook.com/1196906683787130",
+    "openData": true
+  },
+  {
+    "id": "vu-ca-barber-shop-ben-tre",
+    "name": "Vũ Ca Barber Shop",
+    "area": "ben-tre",
+    "address": "75A Đại Lộ Đồng Khởi, Bến Tre",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0382 126 816",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105874288161542"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.255972,
+    "lng": 106.36705,
+    "facebook": "https://www.facebook.com/105874288161542",
+    "openData": true
+  },
+  {
+    "id": "nam-hair-salon-ben-tre-ben-tre",
+    "name": "Nam Hair Salon Bến Tre",
+    "area": "ben-tre",
+    "address": "490c5 Nguyễn Huệ, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0905 180 398",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/439115919442269"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.249188,
+    "lng": 106.379646,
+    "facebook": "https://www.facebook.com/439115919442269",
+    "openData": true
+  },
+  {
+    "id": "bling-bling-barber-shop-ben-tre",
+    "name": "Bling Bling Barber Shop",
+    "area": "ben-tre",
+    "address": "446C1 Nguyễn Huệ, Bến Tre",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0968 175 699",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110080295119980"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.248667,
+    "lng": 106.379379,
+    "facebook": "https://www.facebook.com/110080295119980",
+    "openData": true
+  },
+  {
+    "id": "piti-house-spa-ben-tre",
+    "name": "PiTi House Spa",
+    "area": "ben-tre",
+    "address": "82 Đường Tán Kế, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 239 697",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/753662551467432"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.238609,
+    "lng": 106.373253,
+    "facebook": "https://www.facebook.com/753662551467432",
+    "openData": true
+  },
+  {
+    "id": "salon-tre-ben-tre",
+    "name": "Salon TRẺ",
+    "area": "ben-tre",
+    "address": "183 Đường Nguyễn Đình Chiểu, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0917 702 806",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101520668330038"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.236019,
+    "lng": 106.376526,
+    "facebook": "https://www.facebook.com/101520668330038",
+    "openData": true
+  },
+  {
+    "id": "new-hair-salon-ben-tre",
+    "name": "New Hair Salon",
+    "area": "ben-tre",
+    "address": "91/2 Nguyễn Huệ, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0329 626 674",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108056285269119"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.24274,
+    "lng": 106.379768,
+    "facebook": "https://www.facebook.com/108056285269119",
+    "openData": true
+  },
+  {
+    "id": "truc-hair-salon-ben-tre",
+    "name": "Trực Hair Salon",
+    "area": "ben-tre",
+    "address": "112d Đường Đoàn Hoàng Minh, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0364 666 187",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/927009030798424"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.242372,
+    "lng": 106.364998,
+    "facebook": "https://www.facebook.com/927009030798424",
+    "openData": true
+  },
+  {
+    "id": "nhut-lan-hair-salon-ben-tre",
+    "name": "NhỰT Lan Hair Salon",
+    "area": "ben-tre",
+    "address": "185/1 xã sơn đông thành phố bến tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0972 159 413",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/650841835107957"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.249915,
+    "lng": 106.373093,
+    "facebook": "https://www.facebook.com/650841835107957",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-t-t-ben-tre",
+    "name": "Hair Salon T & T",
+    "area": "ben-tre",
+    "address": "130a10 Khu phố Bình Khởi, Phường 6,Thành phố Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0899 223 389",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104398478063684"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.248317,
+    "lng": 106.356697,
+    "facebook": "https://www.facebook.com/104398478063684",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-94style-ben-tre",
+    "name": "Hair Salon 94style",
+    "area": "ben-tre",
+    "address": "Đ. Nguyễn Văn Nguyễn/147D1 a, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0389 956 667",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105531454670847"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.228386,
+    "lng": 106.373863,
+    "facebook": "https://www.facebook.com/105531454670847",
+    "openData": true
+  },
+  {
+    "id": "hairsalon-huy-tran-ben-tre",
+    "name": "HairSalon HUY TRẦN",
+    "area": "ben-tre",
+    "address": "290A Khu phố 3, Phường Phú Tân,TP.Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0968 198 801",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1787509601333509"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.25654,
+    "lng": 106.364487,
+    "facebook": "https://www.facebook.com/1787509601333509",
+    "openData": true
+  },
+  {
+    "id": "salon-spa-huyen-trang-kcn-giao-long-ben-tre",
+    "name": "Salon Spa Huyền Trang kcn Giao Long",
+    "area": "ben-tre",
+    "address": "Ql57B Qưới Sơn Châu Thành\\n, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 070 123",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102446139324613"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.297465,
+    "lng": 106.390007,
+    "facebook": "https://www.facebook.com/102446139324613",
+    "openData": true
+  },
+  {
+    "id": "yuri-spa-goi-dau-duong-sinh-go-cong-ben-tre",
+    "name": "Yuri spa Gội đầu dưỡng sinh GÒ CÔNG",
+    "area": "ben-tre",
+    "address": "số 31 đường 12B .P5 .TP GÒ CÔNG .TIÊN GIANG, Bến Tre",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 261 818",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1969118896717109"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.257373,
+    "lng": 106.364334,
+    "facebook": "https://www.facebook.com/1969118896717109",
+    "openData": true
+  },
+  {
+    "id": "spa-trinh-phuong-ben-tre",
+    "name": "Spa Trịnh Phương",
+    "area": "ben-tre",
+    "address": "81K khu phố 3, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0275 383 8888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/452050665147376"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.254301,
+    "lng": 106.363159,
+    "facebook": "https://www.facebook.com/452050665147376",
+    "openData": true
+  },
+  {
+    "id": "nhan-barber-shop-ben-tre",
+    "name": "Nhân Barber Shop",
+    "area": "ben-tre",
+    "address": "ĐT884, Bến Tre",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0343 292 290",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103827385215754"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.267184,
+    "lng": 106.338181,
+    "facebook": "https://www.facebook.com/103827385215754",
+    "openData": true
+  },
+  {
+    "id": "lavanto-beauty-spa-ben-tre",
+    "name": "LAVANTO Beauty Spa",
+    "area": "ben-tre",
+    "address": "182/2 Trần Quốc Tuấn, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0931 070 348",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/807753742594188"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.243457,
+    "lng": 106.37571,
+    "facebook": "https://www.facebook.com/807753742594188",
+    "openData": true
+  },
+  {
+    "id": "cot-dien-barbershop-ben-tre",
+    "name": "Cột Điện Barbershop",
+    "area": "ben-tre",
+    "address": "56 Phan Ngọc Tòng, Bến Tre",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0837 351 686",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107208134744707"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.236562,
+    "lng": 106.37825,
+    "facebook": "https://www.facebook.com/107208134744707",
+    "openData": true
+  },
+  {
+    "id": "sk-spa-goi-dau-duong-sinh-foot-body-massage-ben-tre",
+    "name": "SK Spa - Gội Đầu Dưỡng Sinh - Foot & Body Massage",
+    "area": "ben-tre",
+    "address": "719 ĐT887, Bến Tre",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 299 938",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/394482513744159"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.208919,
+    "lng": 106.370369,
+    "facebook": "https://www.facebook.com/394482513744159",
+    "openData": true
+  },
+  {
+    "id": "shin-hair-salon-ben-tre",
+    "name": "Shin Hair Salon",
+    "area": "ben-tre",
+    "address": "77a2 Đại Lộ Đồng Khởi, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0355 117 447",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108409498000095"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.255938,
+    "lng": 106.36721,
+    "facebook": "https://www.facebook.com/108409498000095",
+    "openData": true
+  },
+  {
+    "id": "nha-spa-ben-tre-ben-tre",
+    "name": "Nhã Spa Bến Tre",
+    "area": "ben-tre",
+    "address": "53A7 , Tổ A3 Khu Phố 1, Phường Phú Tân ( Hẻm Hoa Lan ,kế Ủy ban phường phú tân , đối diện Yame Shop ), Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0964 021 237",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111091731562195"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.261356,
+    "lng": 106.374268,
+    "facebook": "https://www.facebook.com/111091731562195",
+    "openData": true
+  },
+  {
+    "id": "tram-nails-ben-tre",
+    "name": "Trâm Nails",
+    "area": "ben-tre",
+    "address": "68 Đ. Nguyễn Văn Tư, Bến Tre",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 825 268",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1119214248140176"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.23228,
+    "lng": 106.360992,
+    "facebook": "https://www.facebook.com/1119214248140176",
+    "openData": true
+  },
+  {
+    "id": "duyen-spa-goi-dau-duong-sinh-ben-tre-ben-tre",
+    "name": "DUYÊN SPA - Gội Đầu Dưỡng Sinh Bến Tre",
+    "area": "ben-tre",
+    "address": "Kiot43 khu chợ Phú Khương phường Phú Khương bến Tre",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0962 680 758",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106926878934309"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.249474,
+    "lng": 106.378281,
+    "facebook": "https://www.facebook.com/106926878934309",
+    "openData": true
+  },
+  {
+    "id": "duyen-spa-phun-xam-tham-my-goi-dau-duong-sinh-ben-tre",
+    "name": "DUYÊN SPA -PHUN XĂM THẪM MỸ - Gội đầu Dưỡng Sinh",
+    "area": "ben-tre",
+    "address": "123 B, Đồng Văn Cống, Phường 7, Thành phố Bến tre\\n",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 888 638",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104174626036244"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.262322,
+    "lng": 106.354111,
+    "facebook": "https://www.facebook.com/104174626036244",
+    "openData": true
+  },
+  {
+    "id": "salon-tuan-linh-ben-tre-ben-tre",
+    "name": "SALON Tuấn Linh Bến tre",
+    "area": "ben-tre",
+    "address": "98A Đường Đoàn Hoàng Minh, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0945 838 815",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/135271367079865"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.23712,
+    "lng": 106.369957,
+    "facebook": "https://www.facebook.com/135271367079865",
+    "openData": true
+  },
+  {
+    "id": "kaly-spa-ben-tre",
+    "name": "Kaly Spa",
+    "area": "ben-tre",
+    "address": "355F Nguyễn Thị Định, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0961 563 373",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100126964811903"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.257999,
+    "lng": 106.385513,
+    "facebook": "https://www.facebook.com/100126964811903",
+    "openData": true
+  },
+  {
+    "id": "shepa-goi-dau-duong-sinh-ben-tre",
+    "name": "Shepa Goi dau Duong Sinh",
+    "area": "ben-tre",
+    "address": "463B4 Ca Văn Thỉnh, Bến Tre",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 575 556",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1744940232424246"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.249343,
+    "lng": 106.375443,
+    "facebook": "https://www.facebook.com/1744940232424246",
+    "openData": true
+  },
+  {
+    "id": "snip-men-hair-studio-ben-tre",
+    "name": "Snip men hair studio",
+    "area": "ben-tre",
+    "address": "379 Nguyễn Thị Định, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0396 068 905",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/117014831338164"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.258197,
+    "lng": 106.385071,
+    "facebook": "https://www.facebook.com/117014831338164",
+    "openData": true
+  },
+  {
+    "id": "hai-hair-salon-ben-tre-ben-tre",
+    "name": "Hải Hair Salon - Bến Tre",
+    "area": "ben-tre",
+    "address": "257D Đ. Nguyễn Văn Tư, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0362 216 400",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/615913384943899"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.235044,
+    "lng": 106.364586,
+    "facebook": "https://www.facebook.com/615913384943899",
+    "openData": true
+  },
+  {
+    "id": "vladimir-beauty-ly-spa-ben-tre",
+    "name": "Vladimir Beauty Ly Spa",
+    "area": "ben-tre",
+    "address": "93D Đường Đoàn Hoàng Minh, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0915 409 319",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/513790345657555"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.241769,
+    "lng": 106.365471,
+    "facebook": "https://www.facebook.com/513790345657555",
+    "openData": true
+  },
+  {
+    "id": "massage-thuong-hai-ben-tre",
+    "name": "Massage Thượng Hải",
+    "area": "ben-tre",
+    "address": "104 Đường Võ Văn Khánh, Bến Tre",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0275 354 5888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/483015532083067"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.235178,
+    "lng": 106.357727,
+    "facebook": "https://www.facebook.com/483015532083067",
+    "openData": true
+  },
+  {
+    "id": "bao-duy-hair-salon-ben-tre",
+    "name": "Bảo Duy Hair Salon",
+    "area": "ben-tre",
+    "address": "148D Đ. Nguyễn Văn Nguyễn, Bến Tre",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0965 759 754",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110755414708127"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.228705,
+    "lng": 106.374847,
+    "facebook": "https://www.facebook.com/110755414708127",
+    "openData": true
+  },
+  {
+    "id": "salon-massage-toan-khang-ben-tre",
+    "name": "Salon Massage Toàn Khang",
+    "area": "ben-tre",
+    "address": "90/3E, An Thuận B,Mỹ Thạnh An,thành phố Bến Tre",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0786 162 038",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2323640011210801"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.231682,
+    "lng": 106.376915,
+    "facebook": "https://www.facebook.com/2323640011210801",
+    "openData": true
+  },
+  {
+    "id": "spa-cam-nhung-ben-tre",
+    "name": "Spa Cẩm Nhung",
+    "area": "ben-tre",
+    "address": "453C Đường Nguyễn Huệ, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0978 343 575",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105335574712083"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.25017,
+    "lng": 106.37738,
+    "facebook": "https://www.facebook.com/105335574712083",
+    "openData": true
+  },
+  {
+    "id": "nails-mi-mi-ben-tre",
+    "name": "Nails Mi Mi",
+    "area": "ben-tre",
+    "address": "98/50 Hẻm 98 Tán Kế, Bến Tre",
+    "services": [
+      "noi-mi",
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 397 288",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/520919604741711"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.238753,
+    "lng": 106.373634,
+    "facebook": "https://www.facebook.com/520919604741711",
+    "openData": true
+  },
+  {
+    "id": "spa-nguyen-thanh-ben-tre-ben-tre",
+    "name": "Spa Nguyen Thanh - Ben Tre",
+    "area": "ben-tre",
+    "address": "105 Đồng Văn Cống, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0333 064 085",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/495895577603190"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.238043,
+    "lng": 106.357162,
+    "facebook": "https://www.facebook.com/495895577603190",
+    "openData": true
+  },
+  {
+    "id": "toc-nail-phuc-nhi-ben-tre",
+    "name": "Tóc Nail Phúc Nhi",
+    "area": "ben-tre",
+    "address": "479 Nguyễn Huệ, Bến Tre",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0817 235 313",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/179142385289587"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.250979,
+    "lng": 106.380104,
+    "facebook": "https://www.facebook.com/179142385289587",
+    "openData": true
+  },
+  {
+    "id": "barber-shop-duy-nb-ben-tre",
+    "name": "Barber SHOP DUY NB",
+    "area": "ben-tre",
+    "address": "Quốc lộ 60, Bến Tre",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 080 871",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/197409973466144"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.231954,
+    "lng": 106.383438,
+    "facebook": "https://www.facebook.com/197409973466144",
+    "openData": true
+  },
+  {
+    "id": "icee-barber-shop-ben-tre",
+    "name": "Icee barber shop",
+    "area": "ben-tre",
+    "address": "25 Đại Lộ Đồng Khởi, Bến Tre",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 256 648",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/220358561168693"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.246644,
+    "lng": 106.375305,
+    "facebook": "https://www.facebook.com/220358561168693",
+    "openData": true
+  },
+  {
+    "id": "rose-spa-va-hoang-kim-spa-ben-tre",
+    "name": "ROSE SPA và HOÀNG KIM SPA",
+    "area": "ben-tre",
+    "address": "12B3 Đường Đoàn Hoàng Minh, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0336 611 914",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105546221407822"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.25097,
+    "lng": 106.366386,
+    "facebook": "https://www.facebook.com/105546221407822",
+    "openData": true
+  },
+  {
+    "id": "lam-tram-lam-dep-nail-lam-ben-tre",
+    "name": "Lam - trạm làm đẹp (Nail LAM)",
+    "area": "ben-tre",
+    "address": "493C3 Nguyễn Huệ, Bến Tre",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0985 114 633",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/129792014228673"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.249259,
+    "lng": 106.379478,
+    "facebook": "https://www.facebook.com/129792014228673",
+    "openData": true
+  },
+  {
+    "id": "456m-barbershop-ben-tre",
+    "name": "456m Barbershop",
+    "area": "ben-tre",
+    "address": "11 Đường Tán Kế, Bến Tre",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0917 709 178",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/808603739002452"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.238149,
+    "lng": 106.375084,
+    "facebook": "https://www.facebook.com/808603739002452",
+    "openData": true
+  },
+  {
+    "id": "ben-tre-nails-26b-doan-hoang-minh-tp-ben-tre-ben-tre",
+    "name": "Bến Tre Nails 26b Đoàn Hoàng Minh,tp Bến Tre",
+    "area": "ben-tre",
+    "address": "26B Đường Đoàn Hoàng Minh, Bến Tre",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 245 008",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109002747374988"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.252057,
+    "lng": 106.368904,
+    "facebook": "https://www.facebook.com/109002747374988",
+    "openData": true
+  },
+  {
+    "id": "massage-song-khoe-ben-tre-ben-tre",
+    "name": "Massage sống khỏe Bến Tre",
+    "area": "ben-tre",
+    "address": "437C2 Đường Nguyễn Huệ, Bến Tre",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0903 564 164",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1103211763184620"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.24723,
+    "lng": 106.379066,
+    "facebook": "https://www.facebook.com/1103211763184620",
+    "openData": true
+  },
+  {
+    "id": "dieu-thuyen-massage-ben-tre",
+    "name": "Điêu Thuyền Massage",
+    "area": "ben-tre",
+    "address": "18a3 Trương Định, Bến Tre",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0971 098 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/247927695063418"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.247851,
+    "lng": 106.3563,
+    "facebook": "https://www.facebook.com/247927695063418",
+    "openData": true
+  },
+  {
+    "id": "tran-nails-ben-tre",
+    "name": "Trân Nails",
+    "area": "ben-tre",
+    "address": "49 Lộ số 4, Bến Tre",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0966 546 546",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2190708581167795"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.239566,
+    "lng": 106.377426,
+    "facebook": "https://www.facebook.com/2190708581167795",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-nam-mk-ben-tre",
+    "name": "Salon Tóc Nam MK",
+    "area": "ben-tre",
+    "address": "125 A8 QL60, Bến Tre",
+    "services": [
+      "cat-toc-nam",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0397 941 239",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/392125720648547"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.249521,
+    "lng": 106.356361,
+    "facebook": "https://www.facebook.com/392125720648547",
+    "openData": true
+  },
+  {
+    "id": "trinh-nails-and-mi-ben-tre",
+    "name": "Trinh Nails and Mi",
+    "area": "ben-tre",
+    "address": "387A QL60, Bến Tre",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 253 685",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100694511611642"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.239755,
+    "lng": 106.341446,
+    "facebook": "https://www.facebook.com/100694511611642",
+    "openData": true
+  },
+  {
+    "id": "salon-toc-nam-nhu-quynh-ben-tre",
+    "name": "Salon tóc nam Như Quỳnh",
+    "area": "ben-tre",
+    "address": "khu phố 4/06B10 Đoàn Hoàng Minh, Bến Tre",
+    "services": [
+      "cat-toc-nam",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0911 636 861",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103073304777327"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.25006,
+    "lng": 106.364731,
+    "facebook": "https://www.facebook.com/103073304777327",
+    "openData": true
+  },
+  {
+    "id": "2t-barber-shop-ben-tre",
+    "name": "2t Barber Shop",
+    "area": "ben-tre",
+    "address": "324C Nguyễn Đình Chiểu, Bến Tre",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0336 127 901",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/241345982404132"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.237097,
+    "lng": 106.388046,
+    "facebook": "https://www.facebook.com/241345982404132",
+    "openData": true
+  },
+  {
+    "id": "ut-xoan-spa-ben-tre",
+    "name": "Út Xoan Spa",
+    "area": "ben-tre",
+    "address": "Số 279 Đường Võ Văn Phẩm Xã Bình Phú, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0945 496 639",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2228116834098739"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.248541,
+    "lng": 106.352684,
+    "facebook": "https://www.facebook.com/2228116834098739",
+    "openData": true
+  },
+  {
+    "id": "spa-phun-xam-tham-my-dat-thao-beauty-ben-tre",
+    "name": "Spa & Phun Xăm Thẩm Mỹ Đạt Thảo Beauty",
+    "area": "ben-tre",
+    "address": "167D Đường Trương Vĩnh Ký, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0387 668 973",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111626556896606"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.22925,
+    "lng": 106.371246,
+    "facebook": "https://www.facebook.com/111626556896606",
+    "openData": true
+  },
+  {
+    "id": "minie-nail-ben-tre",
+    "name": "Minie Nail",
+    "area": "ben-tre",
+    "address": "Đường Nguyễn Ngọc Nhựt , phường 4,TPBT, Bến Tre",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0853 600 398",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/300273507323277"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.236047,
+    "lng": 106.365334,
+    "facebook": "https://www.facebook.com/300273507323277",
+    "openData": true
+  },
+  {
+    "id": "chang-beauty-and-spa-ben-tre",
+    "name": "Chang Beauty and Spa",
+    "area": "ben-tre",
+    "address": "492c Ca Văn Thỉnh, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0339 600 688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/174602359072553"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.250587,
+    "lng": 106.378899,
+    "facebook": "https://www.facebook.com/174602359072553",
+    "openData": true
+  },
+  {
+    "id": "tuong-barber-shop-ben-tre",
+    "name": "Tuong Barber shop",
+    "area": "ben-tre",
+    "address": "7 A1, Bến Tre",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 776 596",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2164030643678786"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.2106,
+    "lng": 106.395462,
+    "facebook": "https://www.facebook.com/2164030643678786",
+    "openData": true
+  },
+  {
+    "id": "hai-chi-em-spa-ben-tre",
+    "name": "Hai ChỊ Em Spa",
+    "area": "ben-tre",
+    "address": "223 Đại Lộ Đồng Khởi, Bến Tre",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0379 522 784",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100845189424990"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.257006,
+    "lng": 106.365265,
+    "facebook": "https://www.facebook.com/100845189424990",
+    "openData": true
+  }
+]

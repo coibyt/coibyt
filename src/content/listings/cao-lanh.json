@@ -1,0 +1,1729 @@
+[
+  {
+    "id": "tri-ly-hairsalon-cao-lanh",
+    "name": "Trí Ly Hairsalon",
+    "area": "cao-lanh",
+    "address": "241 Ngô Thì Nhậm, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 997 007",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101214905061006"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.461162,
+    "lng": 105.638947,
+    "facebook": "https://www.facebook.com/101214905061006",
+    "openData": true
+  },
+  {
+    "id": "spa-nhung-cao-lanh",
+    "name": "Spa Nhung",
+    "area": "cao-lanh",
+    "address": "748 Phạm Hữu Lầu, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 991 910",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/310416606312795"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.428049,
+    "lng": 105.634926,
+    "facebook": "https://www.facebook.com/310416606312795",
+    "openData": true
+  },
+  {
+    "id": "toan-barber-shop-cao-lanh",
+    "name": "Toàn Barber Shop",
+    "area": "cao-lanh",
+    "address": "713 Phạm Hữu Lầu, Cao Lãnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0336 228 924",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111569680449486"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.427742,
+    "lng": 105.635452,
+    "facebook": "https://www.facebook.com/111569680449486",
+    "openData": true
+  },
+  {
+    "id": "kim-spa-cao-lanh",
+    "name": "Kim Spa",
+    "area": "cao-lanh",
+    "address": "04 Bùi Thị Xuân, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0976 762 120",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1781217715497037"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.452805,
+    "lng": 105.634712,
+    "facebook": "https://www.facebook.com/1781217715497037",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-tan-do-cao-lanh",
+    "name": "Hair Salon Tấn Đỗ",
+    "area": "cao-lanh",
+    "address": "02 Đ. Nguyễn Huệ, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0989 505 653",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/169784810259726"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.460089,
+    "lng": 105.642715,
+    "facebook": "https://www.facebook.com/169784810259726",
+    "openData": true
+  },
+  {
+    "id": "mk-hair-salon-cao-lanh",
+    "name": "MK Hair Salon",
+    "area": "cao-lanh",
+    "address": "45 Nguyễn Du, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0917 800 900",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/394802684310890"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.455061,
+    "lng": 105.637634,
+    "facebook": "https://www.facebook.com/394802684310890",
+    "openData": true
+  },
+  {
+    "id": "salon-kenpi-cao-lanh",
+    "name": "Salon Kenpi",
+    "area": "cao-lanh",
+    "address": "123 Tôn Đức Thắng, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0774 040 448",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1699767863657026"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.46569,
+    "lng": 105.634834,
+    "facebook": "https://www.facebook.com/1699767863657026",
+    "openData": true
+  },
+  {
+    "id": "may-beauty-spa-cao-lanh-cn1-cao-lanh",
+    "name": "Mây Beauty Spa - Cao Lãnh - CN1",
+    "area": "cao-lanh",
+    "address": "26 Đường Trương Định, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0704 887 678",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101668815819973"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.457507,
+    "lng": 105.63517,
+    "facebook": "https://www.facebook.com/101668815819973",
+    "openData": true
+  },
+  {
+    "id": "toc-dep-cao-lanh",
+    "name": "Toc Dep",
+    "area": "cao-lanh",
+    "address": "135 Nguyễn Đình Chiểu, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0946 381 368",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/293930095393635"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.45459,
+    "lng": 105.636307,
+    "facebook": "https://www.facebook.com/293930095393635",
+    "openData": true
+  },
+  {
+    "id": "tan-tai-barbershop-cao-lanh",
+    "name": "Tấn Tài barberShop",
+    "area": "cao-lanh",
+    "address": "345 Lê Đại Hành, Cao Lãnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0775 899 996",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108590951716730"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.462749,
+    "lng": 105.647751,
+    "facebook": "https://www.facebook.com/108590951716730",
+    "openData": true
+  },
+  {
+    "id": "hao-n-barber-house-cao-lanh",
+    "name": "Hao N Barber House",
+    "area": "cao-lanh",
+    "address": "820/6 Nguyễn Thái Học, Cao Lãnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0327 674 652",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112093451879390"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.470634,
+    "lng": 105.621971,
+    "facebook": "https://www.facebook.com/112093451879390",
+    "openData": true
+  },
+  {
+    "id": "spa-hoa-anh-cao-lanh-cao-lanh",
+    "name": "Spa Hoà Anh Cao Lãnh",
+    "area": "cao-lanh",
+    "address": "20 Điện Biên Phủ, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0972 549 489",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/117691725309883"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.463367,
+    "lng": 105.644623,
+    "facebook": "https://www.facebook.com/117691725309883",
+    "openData": true
+  },
+  {
+    "id": "barber-shop-nguyen-hau-cao-lanh",
+    "name": "Barber Shop Nguyễn Hậu",
+    "area": "cao-lanh",
+    "address": "395 Điện Biên Phủ, Cao Lãnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 999 399",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/490897641683312"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.475599,
+    "lng": 105.646118,
+    "facebook": "https://www.facebook.com/490897641683312",
+    "openData": true
+  },
+  {
+    "id": "lam-khanh-barbershop-cao-lanh",
+    "name": "Lâm Khánh Barbershop",
+    "area": "cao-lanh",
+    "address": "5 Đường Thủ Khoa Huân, Cao Lãnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0763 977 494",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103595332443422"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.465531,
+    "lng": 105.644402,
+    "facebook": "https://www.facebook.com/103595332443422",
+    "openData": true
+  },
+  {
+    "id": "anarchy-barbershop-cao-lanh",
+    "name": "Anarchy Barbershop",
+    "area": "cao-lanh",
+    "address": "27 Đường Lý Tự Trọng, Cao Lãnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0839 995 383",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109390301983147"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.456113,
+    "lng": 105.638641,
+    "facebook": "https://www.facebook.com/109390301983147",
+    "openData": true
+  },
+  {
+    "id": "hofa-barber-house-cao-lanh",
+    "name": "Hofa Barber House",
+    "area": "cao-lanh",
+    "address": "17/25 Hòa Đông, Cao Lãnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0984 795 523",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105105455886753"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.460763,
+    "lng": 105.628235,
+    "facebook": "https://www.facebook.com/105105455886753",
+    "openData": true
+  },
+  {
+    "id": "barbershop-le-nhan-cao-lanh",
+    "name": "BarberShop Lê Nhân",
+    "area": "cao-lanh",
+    "address": "383 Phạm Hữu Lầu, Cao Lãnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0706 960 443",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103975594731815"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.437499,
+    "lng": 105.632355,
+    "facebook": "https://www.facebook.com/103975594731815",
+    "openData": true
+  },
+  {
+    "id": "helen-spa-cao-lanh",
+    "name": "Helen Spa",
+    "area": "cao-lanh",
+    "address": "137 Thiên Hộ D., Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 901 319",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/747532288725492"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.457163,
+    "lng": 105.62899,
+    "facebook": "https://www.facebook.com/747532288725492",
+    "openData": true
+  },
+  {
+    "id": "spa-phuong-thao-cao-lanh",
+    "name": "SPA Phương THẢO",
+    "area": "cao-lanh",
+    "address": "16/2 Đường Bà Huyện Thanh Quan, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 039 439",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112622350258392"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.444654,
+    "lng": 105.630539,
+    "facebook": "https://www.facebook.com/112622350258392",
+    "openData": true
+  },
+  {
+    "id": "salon-tu-tai-cao-lanh",
+    "name": "Salon Tú Tài",
+    "area": "cao-lanh",
+    "address": "1000 Phạm Hữu Lầu, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0358 559 080",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/214465710586266"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.421863,
+    "lng": 105.640793,
+    "facebook": "https://www.facebook.com/214465710586266",
+    "openData": true
+  },
+  {
+    "id": "dai-phong-hair-cao-lanh",
+    "name": "Đại Phong Hair",
+    "area": "cao-lanh",
+    "address": "82 Hùng Vương, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 279 272",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106668301478350"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.455051,
+    "lng": 105.635284,
+    "facebook": "https://www.facebook.com/106668301478350",
+    "openData": true
+  },
+  {
+    "id": "hm-spa-massage-cao-lanh",
+    "name": "Hm Spa & Massage",
+    "area": "cao-lanh",
+    "address": "24 Đường Số 2, Cao Lãnh",
+    "services": [
+      "massage",
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0907 665 089",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105432638824142"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.465372,
+    "lng": 105.632957,
+    "facebook": "https://www.facebook.com/105432638824142",
+    "openData": true
+  },
+  {
+    "id": "tiem-phun-xam-noi-mi-cua-truc-cao-lanh",
+    "name": "Tiệm Phun Xăm - Nối Mi của Trúc",
+    "area": "cao-lanh",
+    "address": "414B Đường Phù Đổng, Cao Lãnh",
+    "services": [
+      "noi-mi"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0943 442 219",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/149767734867036"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.452976,
+    "lng": 105.655357,
+    "facebook": "https://www.facebook.com/149767734867036",
+    "openData": true
+  },
+  {
+    "id": "hair-salon-hoang-phuc-cao-lanh",
+    "name": "Hair SaLon Hoàng Phúc",
+    "area": "cao-lanh",
+    "address": "15 Phùng Hưng, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 184 791",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104635208699618"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.454549,
+    "lng": 105.631165,
+    "facebook": "https://www.facebook.com/104635208699618",
+    "openData": true
+  },
+  {
+    "id": "huyen-beauty-spa-cao-lanh",
+    "name": "Huyền Beauty Spa",
+    "area": "cao-lanh",
+    "address": "728 ấp đông bình xã hoà an , TP Cao Lãnh\\n\\n",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 823 634",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100814581586753"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.443099,
+    "lng": 105.61525,
+    "facebook": "https://www.facebook.com/100814581586753",
+    "openData": true
+  },
+  {
+    "id": "nam-phuong-spa-cao-lanh-cao-lanh",
+    "name": "Nam Phương spa Cao Lãnh",
+    "area": "cao-lanh",
+    "address": "250 Đường Ngô Thì Nhậm, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 696 739",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/239705743456035"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.455367,
+    "lng": 105.642426,
+    "facebook": "https://www.facebook.com/239705743456035",
+    "openData": true
+  },
+  {
+    "id": "foot-massage-cao-lanh",
+    "name": "Foot Massage",
+    "area": "cao-lanh",
+    "address": "124 Hùng Vương, Cao Lãnh",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0932 833 417",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/148927474981592"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.456632,
+    "lng": 105.638245,
+    "facebook": "https://www.facebook.com/148927474981592",
+    "openData": true
+  },
+  {
+    "id": "thuy-dan-spa-cao-lanh",
+    "name": "Thuỷ Đan Spa",
+    "area": "cao-lanh",
+    "address": "328/24A Đường 30/4 \\n Phường 1 TP Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0869 150 551",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/114013220504140"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.466545,
+    "lng": 105.627502,
+    "facebook": "https://www.facebook.com/114013220504140",
+    "openData": true
+  },
+  {
+    "id": "spa-moc-hien-cao-lanh-cao-lanh",
+    "name": "Spa Mộc Hiền - Cao Lãnh",
+    "area": "cao-lanh",
+    "address": "Số 1E , Đường Trần Thị Nhượng , Phường Cao Lãnh Đồng Tháp",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 016 989",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107933595165323"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.450346,
+    "lng": 105.625801,
+    "facebook": "https://www.facebook.com/107933595165323",
+    "openData": true
+  },
+  {
+    "id": "salon-danh-designer-cao-lanh",
+    "name": "Salon Danh Designer",
+    "area": "cao-lanh",
+    "address": "864 Phạm Hữu Lầu, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0378 917 721",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109139658654965"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.424956,
+    "lng": 105.637863,
+    "facebook": "https://www.facebook.com/109139658654965",
+    "openData": true
+  },
+  {
+    "id": "spa-huynh-huynh-cao-lanh",
+    "name": "Spa Huỳnh Huỳnh",
+    "area": "cao-lanh",
+    "address": "11 Hai Bà Trưng, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0779 719 500",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/116214610223771"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.454055,
+    "lng": 105.633369,
+    "facebook": "https://www.facebook.com/116214610223771",
+    "openData": true
+  },
+  {
+    "id": "phuong-dang-hair-salon-cao-lanh",
+    "name": "Phương Đặng Hair Salon",
+    "area": "cao-lanh",
+    "address": "251 Tân Việt Hòa, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0971 149 768",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109916477241545"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.429412,
+    "lng": 105.638191,
+    "facebook": "https://www.facebook.com/109916477241545",
+    "openData": true
+  },
+  {
+    "id": "t98-barbershop-cao-lanh",
+    "name": "T98 Barbershop",
+    "area": "cao-lanh",
+    "address": "394Nguyễn Thái Học, Cao Lãnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0788 995 279",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110426384837465"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.461859,
+    "lng": 105.628769,
+    "facebook": "https://www.facebook.com/110426384837465",
+    "openData": true
+  },
+  {
+    "id": "hs-specialized-barber-shop-cao-lanh",
+    "name": "HS Specialized Barber Shop",
+    "area": "cao-lanh",
+    "address": "325 Tôn Đức Thắng, Cao Lãnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 629 298",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112793293851485"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.469388,
+    "lng": 105.641304,
+    "facebook": "https://www.facebook.com/112793293851485",
+    "openData": true
+  },
+  {
+    "id": "toc-dep-cao-lanh-truong-paris-cao-lanh",
+    "name": "Tóc Đẹp Cao Lãnh - Trường Paris",
+    "area": "cao-lanh",
+    "address": "13 Đường Thiên Hộ Dương, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 951 071",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2069264350055107"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.453967,
+    "lng": 105.630859,
+    "facebook": "https://www.facebook.com/2069264350055107",
+    "openData": true
+  },
+  {
+    "id": "na-spa-cao-lanh",
+    "name": "Na Spa",
+    "area": "cao-lanh",
+    "address": "237 Hùng Vương, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0796 966 363",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/911760102365977"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.457747,
+    "lng": 105.639938,
+    "facebook": "https://www.facebook.com/911760102365977",
+    "openData": true
+  },
+  {
+    "id": "kim-spa-beauty-cao-lanh",
+    "name": "Kim Spa & Beauty",
+    "area": "cao-lanh",
+    "address": "163 QL30, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0328 003 916",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106834142188756"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.445679,
+    "lng": 105.68895,
+    "facebook": "https://www.facebook.com/106834142188756",
+    "openData": true
+  },
+  {
+    "id": "rom-barbershop-cao-lanh",
+    "name": "RÒM BarberShop",
+    "area": "cao-lanh",
+    "address": "9 Tôn Đức Thắng, Cao Lãnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 413 936",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/804870122706045"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.463026,
+    "lng": 105.631058,
+    "facebook": "https://www.facebook.com/804870122706045",
+    "openData": true
+  },
+  {
+    "id": "diris-beauty-and-spa-cao-lanh",
+    "name": "Diris Beauty and Spa",
+    "area": "cao-lanh",
+    "address": "109 Đường Trần Thị Nhượng, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0901 647 499",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101930511610519"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.45719,
+    "lng": 105.627052,
+    "facebook": "https://www.facebook.com/101930511610519",
+    "openData": true
+  },
+  {
+    "id": "spa-tham-my-louis-tuan-pham-cao-lanh",
+    "name": "Spa Thẩm Mỹ Louis Tuấn Phạm",
+    "area": "cao-lanh",
+    "address": "105 Đường Trần Thị Nhượng, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0947 230 697",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106691731513060"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.457019,
+    "lng": 105.627403,
+    "facebook": "https://www.facebook.com/106691731513060",
+    "openData": true
+  },
+  {
+    "id": "salon-minh-tien-cao-lanh",
+    "name": "Salon Minh Tiến",
+    "area": "cao-lanh",
+    "address": "84 Điện Biên Phủ, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0984 889 543",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/370101776191823"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.467316,
+    "lng": 105.645203,
+    "facebook": "https://www.facebook.com/370101776191823",
+    "openData": true
+  },
+  {
+    "id": "a-sun-hair-salon-cao-lanh",
+    "name": "A SŨN Hair Salon",
+    "area": "cao-lanh",
+    "address": "04 Đốc Binh Kiều, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0389 678 438",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102674305909140"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.454969,
+    "lng": 105.634918,
+    "facebook": "https://www.facebook.com/102674305909140",
+    "openData": true
+  },
+  {
+    "id": "spa-vuong-phi-cao-lanh",
+    "name": "Spa Vương Phi",
+    "area": "cao-lanh",
+    "address": "100 Lê Quí Đôn, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0949 990 949",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/265113986973923"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.456822,
+    "lng": 105.635262,
+    "facebook": "https://www.facebook.com/265113986973923",
+    "openData": true
+  },
+  {
+    "id": "spa-thao-moc-cao-lanh",
+    "name": "Spa Thảo Mộc",
+    "area": "cao-lanh",
+    "address": "46 Đường Đống Đa, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0912 866 376",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107348770748332"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.452576,
+    "lng": 105.636551,
+    "facebook": "https://www.facebook.com/107348770748332",
+    "openData": true
+  },
+  {
+    "id": "spa-suong-suong-cao-lanh",
+    "name": "Spa Sương Sương",
+    "area": "cao-lanh",
+    "address": "đường 30/4, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0344 951 637",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106254421181053"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.478198,
+    "lng": 105.595741,
+    "facebook": "https://www.facebook.com/106254421181053",
+    "openData": true
+  },
+  {
+    "id": "kaga-spa-cao-lanh",
+    "name": "Kaga Spa",
+    "area": "cao-lanh",
+    "address": "344 Lê Đại Hành, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0365 515 759",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/380836922649938"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.468112,
+    "lng": 105.646782,
+    "facebook": "https://www.facebook.com/380836922649938",
+    "openData": true
+  },
+  {
+    "id": "dao-spa-cao-lanh",
+    "name": "Đào Spa",
+    "area": "cao-lanh",
+    "address": "10 Đường Tân Việt Hòa, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0849 979 949",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100669225719621"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.495828,
+    "lng": 105.656143,
+    "facebook": "https://www.facebook.com/100669225719621",
+    "openData": true
+  },
+  {
+    "id": "spa-huong-sen-cao-lanh",
+    "name": "Spa Hương Sen",
+    "area": "cao-lanh",
+    "address": "19 Nguyễn Trường Tộ, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0919 317 993",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1255029514623006"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.457802,
+    "lng": 105.633705,
+    "facebook": "https://www.facebook.com/1255029514623006",
+    "openData": true
+  },
+  {
+    "id": "salon-quy-cao-lanh",
+    "name": "Salon quý",
+    "area": "cao-lanh",
+    "address": "33 Nguyễn Quang Diêu, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0917 568 045",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105137124259669"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.461728,
+    "lng": 105.630997,
+    "facebook": "https://www.facebook.com/105137124259669",
+    "openData": true
+  },
+  {
+    "id": "ha-spa-cao-lanh",
+    "name": "Hà Spa",
+    "area": "cao-lanh",
+    "address": "129 Điện Biên Phủ, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0383 331 518",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110422070383514"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.467635,
+    "lng": 105.644913,
+    "facebook": "https://www.facebook.com/110422070383514",
+    "openData": true
+  },
+  {
+    "id": "tiem-nail-thuy-tien-cao-lanh",
+    "name": "Tiệm Nail Thúy Tiên",
+    "area": "cao-lanh",
+    "address": "18 Lê Anh Xuân, Cao Lãnh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0347 996 973",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/441384093058393"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.455154,
+    "lng": 105.638847,
+    "facebook": "https://www.facebook.com/441384093058393",
+    "openData": true
+  },
+  {
+    "id": "salon-bao-thien-cao-lanh",
+    "name": "Salon BẢO ThiÊN",
+    "area": "cao-lanh",
+    "address": "529Thiên hộ dương phường cao lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0373 765 297",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1017468951456126"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.454174,
+    "lng": 105.630753,
+    "facebook": "https://www.facebook.com/1017468951456126",
+    "openData": true
+  },
+  {
+    "id": "salon-minh-ngoc-cao-lanh",
+    "name": "Salon Minh Ngọc",
+    "area": "cao-lanh",
+    "address": "174 Đường Ngô Quyền, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0357 239 779",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/293456931156257"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.454814,
+    "lng": 105.648132,
+    "facebook": "https://www.facebook.com/293456931156257",
+    "openData": true
+  },
+  {
+    "id": "hairsalon-thanh-chi-cao-lanh",
+    "name": "HairSalon Thanh Chi",
+    "area": "cao-lanh",
+    "address": "765 Phạm Hữu Lầu, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0939 896 446",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100444858227752"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.423108,
+    "lng": 105.639984,
+    "facebook": "https://www.facebook.com/100444858227752",
+    "openData": true
+  },
+  {
+    "id": "hidden-hair-atelier-cao-lanh",
+    "name": "Hidden Hair Atelier",
+    "area": "cao-lanh",
+    "address": "Pg2-17 khu vincom Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0868 063 879",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/985847524939921"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.467092,
+    "lng": 105.644989,
+    "facebook": "https://www.facebook.com/985847524939921",
+    "openData": true
+  },
+  {
+    "id": "now-s-hair-studio-cao-lanh",
+    "name": "Now's Hair Studio",
+    "area": "cao-lanh",
+    "address": "180 Ngô Thì Nhậm, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0826 860 612",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/167040839822234"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.458005,
+    "lng": 105.640816,
+    "facebook": "https://www.facebook.com/167040839822234",
+    "openData": true
+  },
+  {
+    "id": "duong-sinh-xuan-y-cao-lanh-cao-lanh",
+    "name": "Dưỡng Sinh Xuân Y - Cao Lãnh",
+    "area": "cao-lanh",
+    "address": "47 Lê Thị Hường, phường Cao Lãnh, Đồng Tháp",
+    "services": [
+      "massage"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0931 032 386",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102178978976341"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.456518,
+    "lng": 105.639015,
+    "facebook": "https://www.facebook.com/102178978976341",
+    "openData": true
+  },
+  {
+    "id": "barber-shop-duy-anh-cao-lanh",
+    "name": "Barber Shop: Duy anh",
+    "area": "cao-lanh",
+    "address": "86 Đường Trần Hưng Đạo, Cao Lãnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0908 390 875",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104904192111234"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.469863,
+    "lng": 105.625793,
+    "facebook": "https://www.facebook.com/104904192111234",
+    "openData": true
+  },
+  {
+    "id": "spa-sinh-vien-cao-lanh",
+    "name": "Spa Sinh Viên",
+    "area": "cao-lanh",
+    "address": "1026 Phạm Hữu Lầu, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0865 673 758",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/701303249723413"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.421371,
+    "lng": 105.641205,
+    "facebook": "https://www.facebook.com/701303249723413",
+    "openData": true
+  },
+  {
+    "id": "may-hair-salon-tp-cao-lanh-cao-lanh",
+    "name": "MÂY Hair Salon - Tp Cao LÃNh",
+    "area": "cao-lanh",
+    "address": "90 Đ. Nguyễn Huệ, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0979 528 338",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/575184335680120"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.455835,
+    "lng": 105.635689,
+    "facebook": "https://www.facebook.com/575184335680120",
+    "openData": true
+  },
+  {
+    "id": "tiem-toc-nhan-tokyo-558-my-hiep-cao-lanh",
+    "name": "Tiệm Tóc NHÂN TOKYO 558 MỸ HIỆP",
+    "area": "cao-lanh",
+    "address": "558 ấp 1, Mỹ Hiệp, Cao Lãnh, Đồng Tháp",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0865 494 426",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/658536164007734"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.459319,
+    "lng": 105.631645,
+    "facebook": "https://www.facebook.com/658536164007734",
+    "openData": true
+  },
+  {
+    "id": "vivi-beauty-spa-cao-lanh",
+    "name": "ViVi Beauty& Spa",
+    "area": "cao-lanh",
+    "address": "349 Tôn Đức Thắng, Cao Lãnh",
+    "services": [
+      "cham-soc-da-mat"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0703 954 694",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/670517002818094"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.471469,
+    "lng": 105.645142,
+    "facebook": "https://www.facebook.com/670517002818094",
+    "openData": true
+  },
+  {
+    "id": "nails-hair-salon-thi-tien-cao-lanh",
+    "name": "Nails & Hair Salon Thi Tiến",
+    "area": "cao-lanh",
+    "address": "173 Rạch Đất Sét, An Hoà, Mỹ An Hưng, Cao Lãnh",
+    "services": [
+      "lam-nail",
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0704 900 613",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/856192354234889"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.464259,
+    "lng": 105.632019,
+    "facebook": "https://www.facebook.com/856192354234889",
+    "openData": true
+  },
+  {
+    "id": "tiem-nails-minh-anh-cao-lanh",
+    "name": "Tiệm Nails Minh Anh",
+    "area": "cao-lanh",
+    "address": "694 Phạm Hữu Lầu, Cao Lãnh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0898 845 945",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1061065713757592"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.42974,
+    "lng": 105.634155,
+    "facebook": "https://www.facebook.com/1061065713757592",
+    "openData": true
+  },
+  {
+    "id": "quoc-studio-tiem-lam-toc-pham-huu-lau-cao-lanh",
+    "name": "QUOC STUDIO- Tiệm làm tóc - Phạm hữu lầu",
+    "area": "cao-lanh",
+    "address": "488 Phạm Hữu Lầu, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0357 639 262",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/929287456945393"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.435472,
+    "lng": 105.632355,
+    "facebook": "https://www.facebook.com/929287456945393",
+    "openData": true
+  },
+  {
+    "id": "nhan-barber-shop-cao-lanh",
+    "name": "NHÂN Barber Shop",
+    "area": "cao-lanh",
+    "address": "774 Phạm Hữu Lầu, Cao Lãnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0909 886 853",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101397665983920"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.427935,
+    "lng": 105.635002,
+    "facebook": "https://www.facebook.com/101397665983920",
+    "openData": true
+  },
+  {
+    "id": "hot-toc-nam-nhung-nguyen-cao-lanh",
+    "name": "Hớt Tóc Nam Nhung Nguyễn",
+    "area": "cao-lanh",
+    "address": "233 Điện Biên Phủ, Cao Lãnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0766 891 189",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107036485564485"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.470401,
+    "lng": 105.645317,
+    "facebook": "https://www.facebook.com/107036485564485",
+    "openData": true
+  },
+  {
+    "id": "salon-le-trinh-cao-lanh",
+    "name": "Salon Lê Trinh",
+    "area": "cao-lanh",
+    "address": "62 Đường Bà Huyện Thanh Quan, Cao Lãnh",
+    "services": [
+      "lam-toc"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0782 858 668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106106950730010"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.444131,
+    "lng": 105.628418,
+    "facebook": "https://www.facebook.com/106106950730010",
+    "openData": true
+  },
+  {
+    "id": "red-nail-cao-lanh",
+    "name": "Red Nail",
+    "area": "cao-lanh",
+    "address": "80 Đường Lê Anh Xuân, Cao Lãnh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0903 065 056",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/338552206711251"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.45616,
+    "lng": 105.639908,
+    "facebook": "https://www.facebook.com/338552206711251",
+    "openData": true
+  },
+  {
+    "id": "ngoc-huyen-nail-beauty-cao-lanh",
+    "name": "Ngọc Huyền Nail & Beauty",
+    "area": "cao-lanh",
+    "address": "14 Đường Trần Thị Thu, Cao Lãnh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0399 297 116",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/808679245662749"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.453649,
+    "lng": 105.631088,
+    "facebook": "https://www.facebook.com/808679245662749",
+    "openData": true
+  },
+  {
+    "id": "hihi-nails-cao-lanh",
+    "name": "HiHi Nails",
+    "area": "cao-lanh",
+    "address": "431 Phạm Hữu Lầu, Cao Lãnh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0704 665 952",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/628802273659837"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.436324,
+    "lng": 105.632858,
+    "facebook": "https://www.facebook.com/628802273659837",
+    "openData": true
+  },
+  {
+    "id": "nail-khanh-nhung-cao-lanh",
+    "name": "Nail Khánh nhung",
+    "area": "cao-lanh",
+    "address": "139 Lê Lợi, Cao Lãnh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0961 266 664",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101556345466023"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.454692,
+    "lng": 105.638847,
+    "facebook": "https://www.facebook.com/101556345466023",
+    "openData": true
+  },
+  {
+    "id": "tiem-nail-xinh-by-tien-kim-cao-lanh",
+    "name": "Tiệm nail xinh by Tien Kim",
+    "area": "cao-lanh",
+    "address": "30 Đường số 7, Cao Lãnh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0938 122 631",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/192402557281616"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.465622,
+    "lng": 105.633659,
+    "facebook": "https://www.facebook.com/192402557281616",
+    "openData": true
+  },
+  {
+    "id": "quoc-binh-barbershop-cao-lanh",
+    "name": "Quốc Bình BarBerShop",
+    "area": "cao-lanh",
+    "address": "165 Nguyễn Trãi, Cao Lãnh",
+    "services": [
+      "cat-toc-nam"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0937 443 113",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/161538971232351"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.45528,
+    "lng": 105.640236,
+    "facebook": "https://www.facebook.com/161538971232351",
+    "openData": true
+  },
+  {
+    "id": "nhung-nail-cao-lanh",
+    "name": "Nhung Nail",
+    "area": "cao-lanh",
+    "address": "842 Phạm Hữu Lầu, Cao Lãnh",
+    "services": [
+      "lam-nail"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0903 768 084",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/127852081264091"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 10.42336,
+    "lng": 105.639389,
+    "facebook": "https://www.facebook.com/127852081264091",
+    "openData": true
+  }
+]
