@@ -1,0 +1,1657 @@
+[
+  {
+    "id": "hoitola-woman-turku-keskusta",
+    "name": "Hoitola Woman",
+    "area": "turku-keskusta",
+    "address": "Eerikinkatu 4, 20100 Turku",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "https://www.hoitolawoman.fi/",
+    "bookingUrl": "https://www.hoitolawoman.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "02 250 5056",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsienpidennys",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridi ripsienpidennys",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset",
+        "amount": 145,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito 30 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito 60 min",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito 90 min",
+        "amount": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hoitolawoman.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.hoitolawoman.fi/beauty/ripsienpidennykset/",
+      "https://www.hoitolawoman.fi/hinnasto/",
+      "https://www.hoitolawoman.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.452155,
+    "lng": 22.272292,
+    "embed": true
+  },
+  {
+    "id": "aurea-beauty-salon-turku-keskusta",
+    "name": "Auréa Beauty Salon",
+    "area": "turku-keskusta",
+    "address": "Puistokatu 17b, 20100 Turku",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://www.aureabeautysalon.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/aureabeauty",
+    "bookingPlatform": "other",
+    "phone": "+358 40 751 2900",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys hybridi",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 109,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.aureabeautysalon.fi/palvelut-ja-hinnasto",
+    "sourceUrls": [
+      "https://www.aureabeautysalon.fi/palvelut-ja-hinnasto",
+      "https://www.aureabeautysalon.fi/yhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.450596,
+    "lng": 22.248128,
+    "embed": true
+  },
+  {
+    "id": "reve-beauty-turku-keskusta",
+    "name": "Réve Beauty Studio",
+    "area": "turku-keskusta",
+    "address": "Uudenmaankatu 15, 20500 Turku",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.revebeauty.fi/",
+    "bookingUrl": "https://www.revebeauty.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys hybridi",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen vahvistus",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet lyhyet/keskipitkät",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Räätälöity kasvohoito",
+        "amount": 79,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito 75 min",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.revebeauty.fi/palvelut-ja-hinnasto/",
+    "sourceUrls": [
+      "https://www.revebeauty.fi/",
+      "https://www.revebeauty.fi/palvelut-ja-hinnasto/",
+      "https://www.revebeauty.fi/kynnet/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.446962,
+    "lng": 22.282588,
+    "embed": true
+  },
+  {
+    "id": "iflow-turku-keskusta",
+    "name": "I Flow Kauneus",
+    "area": "turku-keskusta",
+    "address": "Yliopistonkatu 23 A, 3.kerros, 20100 Turku",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://www.iflowkauneus.fi/",
+    "bookingUrl": "https://www.iflowkauneus.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "0400407857",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.iflowkauneus.fi/",
+      "https://www.iflowkauneus.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.451809,
+    "lng": 22.263974,
+    "embed": true
+  },
+  {
+    "id": "lux-lashes-turku-keskusta",
+    "name": "Lux Lashes",
+    "area": "turku-keskusta",
+    "address": "Maariankatu 1, 20100 Turku",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://www.luxlashes.fi/",
+    "bookingUrl": "https://www.luxlashes.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.luxlashes.fi/",
+      "https://www.luxlashes.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.454267,
+    "lng": 22.267103,
+    "embed": true
+  },
+  {
+    "id": "angel-glow-turku-keskusta",
+    "name": "Angel Glow Turku",
+    "area": "turku-keskusta",
+    "address": "Aninkaistenkatu 12, 20100 Turku",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://www.angelglow.fi/",
+    "bookingUrl": "https://varaa.timma.fi/angelglowturku",
+    "bookingPlatform": "timma",
+    "phone": "040-3240173",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.angelglow.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.454642,
+    "lng": 22.270812,
+    "embed": true
+  },
+  {
+    "id": "mandarine-kupittaa",
+    "name": "Kauneushoitola Mandarine",
+    "area": "kupittaa",
+    "address": "Kaivokatu 18 A, 20520 Turku",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.mandarine.fi/",
+    "bookingUrl": "https://booksalon.fi/kauneushoitola-mandarine",
+    "bookingPlatform": "booksalon",
+    "phone": "040 187 1881",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mandarine.fi/ripset-ja-kulmat",
+      "https://www.mandarine.fi/",
+      "https://www.mandarine.fi/kynnet-ja-kaedet",
+      "https://www.mandarine.fi/yhteystiedot",
+      "https://www.mandarine.fi/kasvohoidot",
+      "https://www.mandarine.fi/parturi-kampaamo",
+      "https://www.mandarine.fi/meikkaus-ja-ryhmaet"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.448495,
+    "lng": 22.29073,
+    "embed": true
+  },
+  {
+    "id": "butik-kynsistudio-turku-keskusta",
+    "name": "Butik Kynsistudio",
+    "area": "turku-keskusta",
+    "address": "Brahenkatu 1B, 20100 Turku",
+    "services": [
+      "geelikynnet",
+      "meikkaus"
+    ],
+    "website": "https://www.butikturku.fi/kynsistudio",
+    "bookingUrl": "https://varaa.timma.fi/butikkynsistudio",
+    "bookingPlatform": "timma",
+    "phone": "02 233 3534",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Uudet kynnet",
+        "amount": 112,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus PLUS",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Iltameikki",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki ilman koemeikkiä",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.butikturku.fi/kynsistudio",
+    "sourceUrls": [
+      "https://www.butikturku.fi/kynsistudio",
+      "https://www.butikturku.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.453276,
+    "lng": 22.269592,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "tp-art-nails-turku-keskusta",
+    "name": "TP Art & Nails",
+    "area": "turku-keskusta",
+    "address": "Läntinen Pitkäkatu 20, 20100 Turku",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://www.tpartnails.fi/",
+    "bookingUrl": "https://varaa.timma.fi/tpartnails",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tpartnails.fi/",
+      "https://www.tpartnails.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.453688,
+    "lng": 22.257293,
+    "embed": true
+  },
+  {
+    "id": "million-dollar-babes-turku-keskusta",
+    "name": "Million Dollar Babes",
+    "area": "turku-keskusta",
+    "address": "Kerttulinkatu 12, 20500 Turku",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://www.milliondollarbabes.fi/",
+    "bookingUrl": "https://booksalon.fi/million-dollar-babes-oy",
+    "bookingPlatform": "booksalon",
+    "phone": "+358 44 373 7976",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uusi (kädet)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Akryyli-rakennekynnet, uudet – lyhyet",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Gel-X-rakennekynnet, uudet – lyhyet",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.milliondollarbabes.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.milliondollarbabes.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.450875,
+    "lng": 22.284161,
+    "embed": true
+  },
+  {
+    "id": "soma-beauty-clinic-turku-keskusta",
+    "name": "Soma Beauty Clinic",
+    "area": "turku-keskusta",
+    "address": "Läntinen Pitkäkatu 26, 20100 Turku",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://somabeauty.fi/",
+    "bookingUrl": "https://somabeauty.fi/varaa-aika/",
+    "bookingPlatform": "own",
+    "phone": "0400 510 250",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://somabeauty.fi/palvelu/kynnet/",
+      "https://somabeauty.fi/yhteystiedot/",
+      "https://somabeauty.fi/",
+      "https://somabeauty.fi/kasvohoidot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.45278,
+    "lng": 22.254533,
+    "embed": true
+  },
+  {
+    "id": "salon-ihana-turku-keskusta",
+    "name": "Salon Ihana",
+    "area": "turku-keskusta",
+    "address": "Kristiinankatu 4, 20100 Turku",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://ihanakauneushoitola.fi/",
+    "bookingUrl": "https://ihanakauneushoitola.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "044 240 9672",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Uudet geelikynnet",
+        "amount": 112,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet akryylikynnet",
+        "amount": 112,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus yksivärinen",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ihanakauneushoitola.fi/hinnasto/",
+    "sourceUrls": [
+      "https://ihanakauneushoitola.fi/hinnasto/",
+      "https://ihanakauneushoitola.fi/palvelut/kynnet/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.448885,
+    "lng": 22.264429,
+    "embed": true
+  },
+  {
+    "id": "studio-olo-turku-keskusta",
+    "name": "Studio OLO",
+    "area": "turku-keskusta",
+    "address": "Linnankatu 6, 20100 Turku",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.studioolo.fi/",
+    "bookingUrl": "https://www.studioolo.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "02 536 9777",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Uudet geelikynnet (yksivärinen)",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelaus (yksivärinen)",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus (yksivärinen)",
+        "amount": 47,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studioolo.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.studioolo.fi/hinnasto",
+      "https://www.studioolo.fi/kynnet",
+      "https://www.studioolo.fi/",
+      "https://www.studioolo.fi/hoitolapalvelut/kasvohoidot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.450139,
+    "lng": 22.269919,
+    "embed": false
+  },
+  {
+    "id": "rela-hierojat-turku-keskusta",
+    "name": "Rela-hierojat Turku Eerikinkatu",
+    "area": "turku-keskusta",
+    "address": "Eerikinkatu 27, 20100 Turku",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.relahierojat.fi/hieronta/turku/hieronta-turku-eerikinkatu/",
+    "bookingUrl": "https://www.relahierojat.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 25 min",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 75 min",
+        "amount": 99,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.relahierojat.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.relahierojat.fi/hieronta/turku/hieronta-turku-eerikinkatu/",
+      "https://www.relahierojat.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.448242,
+    "lng": 22.258937,
+    "embed": false
+  },
+  {
+    "id": "spatti-turku-keskusta",
+    "name": "SPåTTI",
+    "area": "turku-keskusta",
+    "address": "Käsityöläiskatu 14, 20100 Turku",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://spattiturku.fi/",
+    "bookingUrl": "https://spattiturku.fi/ota-yhteytta/#varaa-aika",
+    "bookingPlatform": "own",
+    "phone": "050 308 0086",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 83,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://spattiturku.fi/hinnasto/",
+    "sourceUrls": [
+      "https://spattiturku.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.451397,
+    "lng": 22.254383,
+    "embed": false
+  },
+  {
+    "id": "full-body-turku-keskusta",
+    "name": "Full Body",
+    "area": "turku-keskusta",
+    "address": "Eerikinkatu 38, 20100 Turku",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.fullbody.fi/",
+    "bookingUrl": "https://varaa.timma.fi/fullbody",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 73,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fullbody.fi/hinnat-ja-ajanvaraus",
+    "sourceUrls": [
+      "https://www.fullbody.fi/hinnat-ja-ajanvaraus"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.44618,
+    "lng": 22.253887,
+    "embed": true
+  },
+  {
+    "id": "modern-movement-clinic-turku-keskusta",
+    "name": "Modern Movement Clinic",
+    "area": "turku-keskusta",
+    "address": "Verkatehtaankatu 4, 20100 Turku",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://mmclinic.fi/",
+    "bookingUrl": "https://mmclinic.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 82,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mmclinic.fi/hieronta/",
+    "sourceUrls": [
+      "https://mmclinic.fi/hieronta/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.457193,
+    "lng": 22.273705,
+    "embed": false
+  },
+  {
+    "id": "virea-portsa-turku-keskusta",
+    "name": "Vireä Portsa",
+    "area": "turku-keskusta",
+    "address": "Puutarhakatu 30, 20100 Turku",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://virea.fi/toimipisteet/portsa",
+    "bookingUrl": "https://virea.fi/varaa-aika",
+    "bookingPlatform": "own",
+    "phone": "045 898 0801",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 84,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://virea.fi/hinnasto/hieronta",
+    "sourceUrls": [
+      "https://virea.fi/toimipisteet/portsa",
+      "https://virea.fi/hinnasto/hieronta"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.447675,
+    "lng": 22.247295,
+    "embed": false
+  },
+  {
+    "id": "virea-linja-autoasema-turku-keskusta",
+    "name": "Vireä Linja-autoasema",
+    "area": "turku-keskusta",
+    "address": "Ratapihankatu 12, 20100 Turku",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://virea.fi/toimipisteet/linja-autoasema",
+    "bookingUrl": "https://virea.fi/varaa-aika",
+    "bookingPlatform": "own",
+    "phone": "045 898 0801",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 84,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://virea.fi/hinnasto/hieronta",
+    "sourceUrls": [
+      "https://virea.fi/toimipisteet/linja-autoasema",
+      "https://virea.fi/hinnasto/hieronta"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.456823,
+    "lng": 22.26424,
+    "embed": false
+  },
+  {
+    "id": "johannan-klinikka-turku-keskusta",
+    "name": "Johannan Klinikka",
+    "area": "turku-keskusta",
+    "address": "Yliopistonkatu 13 A, Turku",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://johannanklinikka.fi/",
+    "bookingUrl": "https://johannanklinikka.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta ja urheiluhieronta 30 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta ja urheiluhieronta 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta ja urheiluhieronta 90 min",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://johannanklinikka.fi/hinnasto",
+    "sourceUrls": [
+      "https://johannanklinikka.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.453261,
+    "lng": 22.269077,
+    "embed": true
+  },
+  {
+    "id": "turun-fysiokulma-kupittaa",
+    "name": "Turun Fysiokulma",
+    "area": "kupittaa",
+    "address": "Kupittaankuja 2 D, 20520 Turku",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.turunfysiokulma.fi/",
+    "bookingUrl": "https://www.nordhealth.fi/fi/yritys/turun-fysiokulma?tab=appointments",
+    "bookingPlatform": "other",
+    "phone": "050 4645 605",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta ja urheiluhieronta 30 min",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta ja urheiluhieronta 60 min",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta ja urheiluhieronta 90 min",
+        "amount": 101,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.turunfysiokulma.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.turunfysiokulma.fi/hieronta",
+      "https://www.turunfysiokulma.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.447236,
+    "lng": 22.293795,
+    "embed": false
+  },
+  {
+    "id": "linnan-salonki-turku-keskusta",
+    "name": "Kauneushoitola Linnan Salonki",
+    "area": "turku-keskusta",
+    "address": "Linnankatu 37 A, 20100 Turku",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://linnansalonki.fi/",
+    "bookingUrl": "https://linnansalonki.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "050 466 7997",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "HydraClean-kasvohoito 50 min",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Guinot klassinen kasvohoito 60 min",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hydradermie 1000, kasvot ja kaula 75 min",
+        "amount": 129,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://linnansalonki.fi/hinnasto/",
+    "sourceUrls": [
+      "https://linnansalonki.fi/",
+      "https://linnansalonki.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.445511,
+    "lng": 22.255416,
+    "embed": true
+  },
+  {
+    "id": "hoitola-lilium-turku-keskusta",
+    "name": "Hoitola Lilium",
+    "area": "turku-keskusta",
+    "address": "Kauppiaskatu 1, sisäpiha, 20100 Turku",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://hoitolalilium.fi/",
+    "bookingUrl": "https://hoitolalilium.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "045 278 9442",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Comfort Zone Express -kasvohoito 45 min",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Comfort Zone -ihonpuhdistus 60 min",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Comfort Zone -kasvohoito 75 min",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hoitolalilium.fi/palvelut/kasvohoidot/comfort-zone-kasvohoidot/",
+    "sourceUrls": [
+      "https://hoitolalilium.fi/",
+      "https://hoitolalilium.fi/yleiset/yhteystiedot/",
+      "https://hoitolalilium.fi/palvelut/kasvohoidot/comfort-zone-kasvohoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.449746,
+    "lng": 22.271618,
+    "embed": true
+  },
+  {
+    "id": "kauneushuone-sirpa-jyrkkanen-turku-keskusta",
+    "name": "Kauneushuone Sirpa Jyrkkänen",
+    "area": "turku-keskusta",
+    "address": "Humalistonkatu 15 A, 20100 Turku",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://kosmetologiturku.fi/",
+    "bookingUrl": "https://kosmetologiturku.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Tutustumishoito",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetologiturku.fi/hinnasto/",
+    "sourceUrls": [
+      "https://kosmetologiturku.fi/",
+      "https://kosmetologiturku.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.453149,
+    "lng": 22.256039,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-pop-in-turku-keskusta",
+    "name": "Parturi-kampaamo Pop in",
+    "area": "turku-keskusta",
+    "address": "Maariankatu 3 A, 20100 Turku",
+    "services": [
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "https://www.popin.fi/",
+    "bookingUrl": "https://timma.fi/reservation/popinhairbeautyoy",
+    "bookingPlatform": "timma",
+    "phone": "(02) 232 1387",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus ja väri (lyhyet hiukset)",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus ja raidat (lyhyet hiukset)",
+        "amount": 104,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Iltameikki / juhlameikki",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 160,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.popin.fi/",
+    "sourceUrls": [
+      "https://www.popin.fi/",
+      "https://www.popin.fi/yhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.45379,
+    "lng": 22.265945,
+    "embed": true
+  },
+  {
+    "id": "kauniit-ja-ruskeat-turku-keskusta",
+    "name": "Kauniit ja Ruskeat Turku",
+    "area": "turku-keskusta",
+    "address": "Eerikinkatu 13 C, 3. krs, 20100 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://kauniitjaruskeat.fi/",
+    "bookingUrl": "https://phorest.com/book/salons/kauniit",
+    "bookingPlatform": "other",
+    "phone": "02-2333215",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 45 min",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väripaketti sis. leikkauksen (lyhyet hiukset)",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauniitjaruskeat.fi/parturi-kampaamo",
+    "sourceUrls": [
+      "https://kauniitjaruskeat.fi/",
+      "https://kauniitjaruskeat.fi/parturi-kampaamo"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.450555,
+    "lng": 22.265546,
+    "embed": true
+  },
+  {
+    "id": "yazz-hair-turku-keskusta",
+    "name": "Yazz Hair",
+    "area": "turku-keskusta",
+    "address": "Humalistonkatu 14, 20100 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.yazzhair.fi/",
+    "bookingUrl": "https://varaa.timma.fi/yazzhair",
+    "bookingPlatform": "timma",
+    "phone": "(02) 233 7983",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri (lyhyet hiukset)",
+        "amount": 105,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Yazzy Highlights (lyhyet hiukset)",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.yazzhair.fi/",
+    "sourceUrls": [
+      "https://www.yazzhair.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.4521,
+    "lng": 22.256771,
+    "embed": true
+  },
+  {
+    "id": "avantgarde-hair-fashion-turku-keskusta",
+    "name": "Avantgarde Hair Fashion",
+    "area": "turku-keskusta",
+    "address": "Humalistonkatu 13, Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.avantgarde.fi/",
+    "bookingUrl": "https://avoinna24.fi/avantgarde/reservation",
+    "bookingPlatform": "other",
+    "phone": "02 2500 246",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus (lyhyet hiukset)",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat ja leikkaus (lyhyet hiukset)",
+        "amount": 115,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.avantgarde.fi/",
+    "sourceUrls": [
+      "https://www.avantgarde.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.452842,
+    "lng": 22.256427,
+    "embed": true
+  },
+  {
+    "id": "oona-hoo-turku-keskusta",
+    "name": "Oona Hoo",
+    "area": "turku-keskusta",
+    "address": "Uudenmaankatu 16, 20500 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.oonahoo.fi/",
+    "bookingUrl": "https://www.oonahoo.fi/ajanvaraus/",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri tai raidat ja leikkaus (lyhyet)",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.oonahoo.fi/",
+    "sourceUrls": [
+      "https://www.oonahoo.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.447232,
+    "lng": 22.283264,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-flame-kupittaa",
+    "name": "Parturi-Kampaamo Flame",
+    "area": "kupittaa",
+    "address": "Kaivokatu 16 A, 20520 Turku",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.parturikampaamoflame.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "02 232 0710",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat ja leikkaus",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.parturikampaamoflame.fi/parturi-kampaamopalvelut",
+    "sourceUrls": [
+      "https://www.parturikampaamoflame.fi/",
+      "https://www.parturikampaamoflame.fi/parturi-kampaamopalvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.449061,
+    "lng": 22.28979,
+    "embed": false
+  },
+  {
+    "id": "tukka-hyvin-kupittaa",
+    "name": "Tukka Hyvin",
+    "area": "kupittaa",
+    "address": "Kalevantie 41, 20520 Turku",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.tukkahyvin.fi/",
+    "bookingUrl": "https://www.tukkahyvin.fi/nettiajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "02 2377573",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus",
+        "amount": 34,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys ja leikkaus (lyhyt)",
+        "amount": 101,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Moniväri/raidat ja leikkaus (lyhyt)",
+        "amount": 119,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.tukkahyvin.fi/palvelut",
+    "sourceUrls": [
+      "https://www.tukkahyvin.fi/",
+      "https://www.tukkahyvin.fi/palvelut",
+      "https://www.tukkahyvin.fi/yhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.446395,
+    "lng": 22.323052,
+    "embed": true
+  },
+  {
+    "id": "groom-aura-turku-keskusta",
+    "name": "GROOM Aura",
+    "area": "turku-keskusta",
+    "address": "Maariankatu 6, 20100 Turku",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://groom.fi/en/barbershops/barber-turku/",
+    "bookingUrl": "https://groom.fi/en/book-an-appointment/?location_url=parturi_turku",
+    "bookingPlatform": "own",
+    "phone": "050 466 8872",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Basic haircut",
+        "amount": 39.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Buzzcut",
+        "amount": 22.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Beard and moustache shaping",
+        "amount": 39.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://groom.fi/en/palvelut/",
+    "sourceUrls": [
+      "https://groom.fi/en/barber-location/turku/",
+      "https://groom.fi/en/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.454166,
+    "lng": 22.268015,
+    "embed": true
+  },
+  {
+    "id": "bandido-parturi-turku-keskusta",
+    "name": "Bandido Parturi",
+    "area": "turku-keskusta",
+    "address": "Eerikinkatu 9 B, 20101 Turku",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://bandidoparturi.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "041 311 1219",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bandidoparturi.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.452165,
+    "lng": 22.270232,
+    "embed": false
+  },
+  {
+    "id": "hiusnova-turku-keskusta",
+    "name": "HiusNova",
+    "area": "turku-keskusta",
+    "address": "Kerttulinkatu 12, Turku",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.hiusnova.fi/",
+    "bookingUrl": "https://nettiaika.fi/hiusnova",
+    "bookingPlatform": "other",
+    "phone": "+358 41 326 8689",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiusten leikkaus",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran ajo/muotoilu koneella",
+        "amount": 10,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hiusnova.fi/",
+    "sourceUrls": [
+      "https://www.hiusnova.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.450875,
+    "lng": 22.284161,
+    "embed": true
+  },
+  {
+    "id": "m-room-puutarhakatu-turku-keskusta",
+    "name": "M Room Puutarhakatu",
+    "area": "turku-keskusta",
+    "address": "Puutarhakatu 10, 20100 Turku",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/en/shops/turku/puutarhakatu/",
+    "bookingUrl": "https://my.mroom.com/barbershop/39",
+    "bookingPlatform": "own",
+    "phone": "050 339 0751",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Buzz Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/en/shops/turku/puutarhakatu/",
+    "sourceUrls": [
+      "https://mroom.com/fi/en/shops/turku/puutarhakatu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.451106,
+    "lng": 22.25749,
+    "embed": true
+  },
+  {
+    "id": "m-room-maariankatu-turku-keskusta",
+    "name": "M Room Maariankatu",
+    "area": "turku-keskusta",
+    "address": "Maariankatu 3, 20100 Turku",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/en/shops/turku/maariankatu/",
+    "bookingUrl": "https://my.mroom.com/barbershop/19",
+    "bookingPlatform": "own",
+    "phone": "050 331 4579",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Buzz Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/en/shops/turku/maariankatu/",
+    "sourceUrls": [
+      "https://mroom.com/fi/en/shops/turku/maariankatu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.45379,
+    "lng": 22.265945,
+    "embed": true
+  },
+  {
+    "id": "originals-turku-keskusta",
+    "name": "Originals",
+    "area": "turku-keskusta",
+    "address": "Yliopistonkatu 13, 20100 Turku",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://theoriginals.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "040 324 1305",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://theoriginals.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.453261,
+    "lng": 22.269077,
+    "embed": false
+  },
+  {
+    "id": "ydin-turku-turku-keskusta",
+    "name": "YDIN-Turku",
+    "area": "turku-keskusta",
+    "address": "Maariankatu 10, 20100 Turku",
+    "services": [
+      "meikkaus"
+    ],
+    "website": "https://www.ydinturku.fi/",
+    "bookingUrl": "https://www.ydinturku.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "044 2313007",
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki koemeikillä",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ydinturku.fi/parturi-kampaamo/",
+    "sourceUrls": [
+      "https://www.ydinturku.fi/parturi-kampaamo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.453165,
+    "lng": 22.264951,
+    "embed": true
+  },
+  {
+    "id": "tukkapaja-turku-turku-keskusta",
+    "name": "Tukkapaja Turku",
+    "area": "turku-keskusta",
+    "address": "Puutarhakatu 16, 20100 Turku",
+    "services": [
+      "meikkaus"
+    ],
+    "website": "https://www.sarintukkapaja.fi/",
+    "bookingUrl": "https://www.sarintukkapaja.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "044 975 8339",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sarintukkapaja.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.4502,
+    "lng": 22.254745,
+    "embed": true
+  },
+  {
+    "id": "kampaamo-turku-turku-keskusta",
+    "name": "Kampaamo Turku",
+    "area": "turku-keskusta",
+    "address": "Koulukatu 16, Turku",
+    "services": [
+      "meikkaus"
+    ],
+    "website": "https://www.kampaamoturku.fi/",
+    "bookingUrl": "https://www.kampaamoturku.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "02 231 6534",
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Iltameikki",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kampaamoturku.fi/kampaaja-parturi-hinnasto/",
+    "sourceUrls": [
+      "https://www.kampaamoturku.fi/kampaaja-parturi-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.450527,
+    "lng": 22.249837,
+    "embed": true
+  },
+  {
+    "id": "salon-balance-turku-keskusta",
+    "name": "Salon Balance",
+    "area": "turku-keskusta",
+    "address": "Brahenkatu 16, 20100 Turku",
+    "services": [
+      "meikkaus"
+    ],
+    "website": "https://www.salonbalance.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 45 783 84160",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonbalance.fi/",
+      "https://www.salonbalance.fi/en"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.454918,
+    "lng": 22.266967,
+    "embed": false
+  },
+  {
+    "id": "studio-haiven-turku-keskusta",
+    "name": "Studio Haiven",
+    "area": "turku-keskusta",
+    "address": "Henrikinkatu 10, Turku",
+    "services": [
+      "meikkaus"
+    ],
+    "website": "https://studiohaiven.fi/",
+    "bookingUrl": "https://timma.fi/yritys/haiven",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiohaiven.fi/parturi-kampaamo/",
+    "sourceUrls": [
+      "https://studiohaiven.fi/parturi-kampaamo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.452521,
+    "lng": 22.280253,
+    "embed": true
+  }
+]

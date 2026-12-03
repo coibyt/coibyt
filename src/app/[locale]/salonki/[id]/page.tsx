@@ -1,8 +1,7 @@
 import { SalonProfile, profileMetadata, type ProfileParams } from "@/components/listings/salon-profile";
 import { fiMarketForListing } from "@/lib/listings";
 
-// Finnish salon directory: one salon's page, /salonki/<id> (Helsinki, Espoo
-// or Vantaa depending on the salon).
+// Finnish salon directory: one salon's page, /salonki/<id>; the salon decides the city.
 export const revalidate = 3600;
 
 export async function generateMetadata({ params }: { params: ProfileParams }) {

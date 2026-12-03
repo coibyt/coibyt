@@ -1,0 +1,1697 @@
+[
+  {
+    "id": "bellahelena-oulu-keskusta",
+    "name": "Kauneushoitola BellaHelena",
+    "area": "oulu-keskusta",
+    "address": "Hallituskatu 10 B (2. krs), 90100 Oulu",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://bellahelena.fi/",
+    "bookingUrl": "https://bellahelena.fi/varaa-aika/",
+    "bookingPlatform": "own",
+    "phone": "044 5522 802",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "LashLovers klassiset pidennykset",
+        "amount": 103,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "LashLovers volyymiripsipidennykset",
+        "amount": 132,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Dr. Eckstein rasvaisen ihon kasvohoito 75 min",
+        "amount": 84,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Dr. Eckstein Collagen kasvohoito 75 min",
+        "amount": 101.21,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Sothys Hydra Booster -kasvohoito 75 min",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki 60 min",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki 60 min",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. suunnittelun ja koemeikin)",
+        "amount": 88,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bellahelena.fi/hinnasto/",
+    "sourceUrls": [
+      "https://bellahelena.fi/hinnasto/",
+      "https://bellahelena.fi/ota-yhteytta/",
+      "https://bellahelena.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.013687,
+    "lng": 25.471084,
+    "embed": true
+  },
+  {
+    "id": "uusi-kirsikka-oulu-keskusta",
+    "name": "Kauneushoitola Uusi Kirsikka",
+    "area": "oulu-keskusta",
+    "address": "Kauppurienkatu 12, Pekurinkulma 4.krs, 90100 Oulu",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://www.uusikirsikka.fi/",
+    "bookingUrl": "https://timma.fi/kauneushoitolauusikirsikka",
+    "bookingPlatform": "timma",
+    "phone": "040 187 6818",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.uusikirsikka.fi/",
+      "https://www.uusikirsikka.fi/yhteys/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011939,
+    "lng": 25.469416,
+    "embed": true
+  },
+  {
+    "id": "feelingit-oulu-keskusta",
+    "name": "Feeling it",
+    "area": "oulu-keskusta",
+    "address": "Harjapäänkatu 18, 90120 Oulu",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://feelingit.fi/",
+    "bookingUrl": "https://feelingit.fi/#onlinebookings",
+    "bookingPlatform": "own",
+    "phone": "044 521 1442",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset, uudet",
+        "amount": 102,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymit, uudet",
+        "amount": 122,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus yksivärinen",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet",
+        "amount": 95,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito, perushoito",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://feelingit.fi/hinnasto/",
+    "sourceUrls": [
+      "https://feelingit.fi/hinnasto/",
+      "https://feelingit.fi/yhteystiedot/",
+      "https://feelingit.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.002741,
+    "lng": 25.469818,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "kauneussalonki-oulu-keskusta",
+    "name": "Kauneussalonki Oulu",
+    "area": "oulu-keskusta",
+    "address": "Torikatu 15, 90100 Oulu",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://kauneussalonkioulu.fi/",
+    "bookingUrl": "https://kauneussalonkioulu.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "044 575 7057",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset ripsien pidennykset",
+        "amount": 108,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsipidennys luonnollinen volyymi",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymiripsipidennykset",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus yksivärinen",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihana Rento -kasvohoito ihotyypin mukaan",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mekaaninen ihonpuhdistus",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Natural-kasvohoito luonnonkosmetiikalla",
+        "amount": 98,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneussalonkioulu.fi/palvelut/",
+    "sourceUrls": [
+      "https://kauneussalonkioulu.fi/",
+      "https://kauneussalonkioulu.fi/palvelut/",
+      "https://kauneussalonkioulu.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011746,
+    "lng": 25.468399,
+    "embed": true
+  },
+  {
+    "id": "beauty-atelje-oulu-keskusta",
+    "name": "The Beauty Ateljé",
+    "area": "oulu-keskusta",
+    "address": "Rautatienkatu 1, 90100 Oulu",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://www.beautyatelje.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 129,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyatelje.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.beautyatelje.fi/ripsipidennykset-oulu/",
+      "https://www.beautyatelje.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.012501,
+    "lng": 25.485414,
+    "embed": false
+  },
+  {
+    "id": "blue-lagoon-oulu-keskusta",
+    "name": "Blue Lagoon Oulu",
+    "area": "oulu-keskusta",
+    "address": "Rautatienkatu 1 A, Oulu",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://bluelagoon.fi/liikkeet/oulu/",
+    "bookingUrl": "https://ajanvaraus.bluelagoonpos.com/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bluelagoon.fi/liikkeet/oulu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.012501,
+    "lng": 25.485414,
+    "embed": true
+  },
+  {
+    "id": "kidea-haukipudas",
+    "name": "Kauneushoitola Kidea",
+    "area": "haukipudas",
+    "address": "Takomotie 1 L1, 90830 Haukipudas",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://kauneushoitolakidea.fi/",
+    "bookingUrl": "https://kauneushoitolakidea.fi/#onlinebookings",
+    "bookingPlatform": "own",
+    "phone": "044 242 5001",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennys",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelaus, värigeeli",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Unna Nordic Metsän Hetki -kasvohoito 30 min",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ekopharma Marjamatka peruskasvohoito 60 min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Unna Nordic -kasvohoito 60 min",
+        "amount": 84,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Kaunistava meikki 60 min",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki 75 min",
+        "amount": 88,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneushoitolakidea.fi/ripset-ja-kulmat/",
+    "sourceUrls": [
+      "https://kauneushoitolakidea.fi/",
+      "https://kauneushoitolakidea.fi/ripset-ja-kulmat/",
+      "https://kauneushoitolakidea.fi/kadet-ja-kynnet/",
+      "https://kauneushoitolakidea.fi/kasvohoidot/",
+      "https://kauneushoitolakidea.fi/meikkaus/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.165522,
+    "lng": 25.342091,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "kauneus-ja-kynsistudio-mimi-oulu-keskusta",
+    "name": "Kauneus- ja kynsistudio Mimi",
+    "area": "oulu-keskusta",
+    "address": "Kirkkokatu 23–25 A 3, 2. krs, 90100 Oulu",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://www.studiomimi.net/",
+    "bookingUrl": "https://varaa.timma.fi/kynsistudiomimi",
+    "bookingPlatform": "timma",
+    "phone": "+358 45 130 0383",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet geelillä",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen kevyt geelivahvistus",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiomimi.net/palvelumme/hinnasto/",
+    "sourceUrls": [
+      "https://www.studiomimi.net/palvelumme/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011319,
+    "lng": 25.470075,
+    "embed": true
+  },
+  {
+    "id": "oulun-torni-oulu-keskusta",
+    "name": "Oulun Torni",
+    "area": "oulu-keskusta",
+    "address": "Hallituskatu 26, 90100 Oulu",
+    "services": [
+      "geelikynnet",
+      "meikkaus"
+    ],
+    "website": "https://ouluntorni.fi/",
+    "bookingUrl": "https://ouluntorni.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "044 747 8000",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus yhdellä värillä",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Akryylikynnet natural (rakennekynnet)",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen kevyt vahvistus + lakkaus",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki (sis. ripsitupsut)",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. suunnittelun)",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki Premium (sis. koemeikin)",
+        "amount": 189,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ouluntorni.fi/kauneus/",
+    "sourceUrls": [
+      "https://ouluntorni.fi/kauneus/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011439,
+    "lng": 25.478567,
+    "embed": false
+  },
+  {
+    "id": "beauty-spot-oulu-keskusta",
+    "name": "Kauneushoitola Beauty Spot",
+    "area": "oulu-keskusta",
+    "address": "Kirkkokatu 16, 6. kerros, 90100 Oulu",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.beautyspot.fi/",
+    "bookingUrl": "https://beautyspot.avoinna24.fi/",
+    "bookingPlatform": "other",
+    "phone": "040 502 3854",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Shellac-kestolakkaus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Cleansing-kasvohoito ihonpuhdistuksella",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Soothing-kasvohoito herkälle iholle",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Miehen kasvohoito",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki 30 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyspot.fi/palveluhinnasto/",
+    "sourceUrls": [
+      "https://www.beautyspot.fi/palveluhinnasto/",
+      "https://www.beautyspot.fi/yhteystiedot/",
+      "https://www.beautyspot.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011185,
+    "lng": 25.468771,
+    "embed": true
+  },
+  {
+    "id": "studio-uleaborg-oulu-keskusta",
+    "name": "Studio Uleåborg",
+    "area": "oulu-keskusta",
+    "address": "Torikatu 42, 90100 Oulu",
+    "services": [
+      "geelikynnet",
+      "meikkaus"
+    ],
+    "website": "https://studiouleaborg.fi/",
+    "bookingUrl": "https://varaa.timma.fi/studiouleaborg",
+    "bookingPlatform": "timma",
+    "phone": "044 553 3098",
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki sis. koemeikin",
+        "amount": 145,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiouleaborg.fi/kampaamo/",
+    "sourceUrls": [
+      "https://studiouleaborg.fi/",
+      "https://studiouleaborg.fi/yhteystiedot/",
+      "https://studiouleaborg.fi/kampaamo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.009832,
+    "lng": 25.464257,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-eloisa-haukipudas",
+    "name": "Kauneushoitola Eloisa",
+    "area": "haukipudas",
+    "address": "Revontie 15, 90830 Haukipudas",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://kauneushoitolaeloisa.fi/",
+    "bookingUrl": "https://varaa.timma.fi/kauneushoitolaeloisa",
+    "bookingPlatform": "timma",
+    "phone": "+358 41 318 4289",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "CND Shellac geelilakkaus, yksivärinen",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito Classic",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Erikoiskasvohoito",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneushoitolaeloisa.fi/hinnasto/",
+    "sourceUrls": [
+      "https://kauneushoitolaeloisa.fi/hinnasto/",
+      "https://kauneushoitolaeloisa.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.170247,
+    "lng": 25.346258,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "rela-hierojat-oulu-keskusta",
+    "name": "Rela-hierojat Oulu Rotuaari",
+    "area": "oulu-keskusta",
+    "address": "Torikatu 15, 90100 Oulu",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.relahierojat.fi/hieronta/oulu/hieronta-oulu-rotuaari/",
+    "bookingUrl": "https://www.relahierojat.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 25 min",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 75 min",
+        "amount": 99,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.relahierojat.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.relahierojat.fi/hieronta/oulu/hieronta-oulu-rotuaari/",
+      "https://www.relahierojat.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011746,
+    "lng": 25.468399,
+    "embed": false
+  },
+  {
+    "id": "salon-sara-oulu-keskusta",
+    "name": "Salon Sara",
+    "area": "oulu-keskusta",
+    "address": "Isokatu 16 B, 90100 Oulu",
+    "services": [
+      "hieronta",
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "https://www.salonsara.net/",
+    "bookingUrl": "https://www.salonsara.net/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "010 582 1895",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 90 min",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri (lyhyet)",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat (lyhyet, sis. sävytys)",
+        "amount": 159.9,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki 45 min",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki 75 min (sis. irtoripset)",
+        "amount": 109,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 279,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonsara.net/hieronta/",
+    "sourceUrls": [
+      "https://www.salonsara.net/hieronta/",
+      "https://www.salonsara.net/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.012412,
+    "lng": 25.472882,
+    "embed": true
+  },
+  {
+    "id": "hyvinvointi-visio-oulu-keskusta",
+    "name": "Hyvinvointi Visio",
+    "area": "oulu-keskusta",
+    "address": "Isokatu 11, 90100 Oulu",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hyvinvointivisio.fi/",
+    "bookingUrl": "https://hyvinvointivisio.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen ja urheiluhieronta 30 min",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen ja urheiluhieronta 60 min",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen ja urheiluhieronta 90 min",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hyvinvointivisio.fi/hinnasto/",
+    "sourceUrls": [
+      "https://hyvinvointivisio.fi/",
+      "https://hyvinvointivisio.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.014381,
+    "lng": 25.47704,
+    "embed": true
+  },
+  {
+    "id": "kivut-on-oulu-keskusta",
+    "name": "Kivut-ON",
+    "area": "oulu-keskusta",
+    "address": "Kirkkokatu 19 A 2krs, 90100 Oulu",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://kivut-on.fi/",
+    "bookingUrl": "https://booksalon.fi/kivut-on-hieronta-ja-hyvinvointipalvelut-biz",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Selkähieronta 50 min",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta 50 min",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokovartalohieronta 110 min",
+        "amount": 108,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kivut-on.fi/hinnasto-2/",
+    "sourceUrls": [
+      "https://kivut-on.fi/",
+      "https://kivut-on.fi/hinnasto-2/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011926,
+    "lng": 25.470749,
+    "embed": true
+  },
+  {
+    "id": "easymove-kirkkotie-haukipudas",
+    "name": "Easymove Kuntoutus Haukipudas",
+    "area": "haukipudas",
+    "address": "Kirkkotie 4, 90830 Haukipudas",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://easymove.fi/kuntoutus/kuntoutuspalvelut-haukipudas",
+    "bookingUrl": "https://www.nordhealth.fi/fi/yritys/easymove?tab=appointments&page=1&size=20",
+    "bookingPlatform": "other",
+    "phone": "020 734 2090",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://easymove.fi/fi-fi/tietoja/hinnasto/532/",
+    "sourceUrls": [
+      "https://easymove.fi/kuntoutus/kuntoutuspalvelut-haukipudas",
+      "https://easymove.fi/fi-fi/tietoja/hinnasto/532/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.176688,
+    "lng": 25.352031,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "easymove-jokelantie-haukipudas",
+    "name": "Easymove Lääkärikeskus Haukipudas",
+    "area": "haukipudas",
+    "address": "Jokelantie 1, 90830 Haukipudas",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://easymove.fi/kuntoutus/kuntoutuspalvelut-haukipudas",
+    "bookingUrl": "https://www.nordhealth.fi/fi/yritys/easymove?tab=appointments&page=1&size=20",
+    "bookingPlatform": "other",
+    "phone": "020 734 2090",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://easymove.fi/fi-fi/tietoja/hinnasto/532/",
+    "sourceUrls": [
+      "https://easymove.fi/kuntoutus/kuntoutuspalvelut-haukipudas",
+      "https://easymove.fi/fi-fi/tietoja/hinnasto/532/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.17988,
+    "lng": 25.379722,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "hyvinvointi-avaava-haukipudas",
+    "name": "Hyvinvointi Avaava Oy",
+    "area": "haukipudas",
+    "address": "Takomotie 1, 90830 Haukipudas",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hyvinvointiavaava.fi/",
+    "bookingUrl": "https://www.vello.fi/hyvinvointiavaava",
+    "bookingPlatform": "other",
+    "phone": "045 787 35683",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 25 min",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 50 min",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 75 min",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hyvinvointiavaava.fi/palvelut/",
+    "sourceUrls": [
+      "https://hyvinvointiavaava.fi/",
+      "https://hyvinvointiavaava.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.165522,
+    "lng": 25.342091,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "kauneushoitola-phuong-oulu-keskusta",
+    "name": "Kauneushoitola Phuong",
+    "area": "oulu-keskusta",
+    "address": "Hallituskatu 30, 90100 Oulu",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneushoitolaphuong.fi/",
+    "bookingUrl": "https://slotti.fi/booking/kauneushoitolaphuong/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus + timanttikuorinta",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito Classic",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Erikoiskasvohoito",
+        "amount": 96,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushoitolaphuong.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.kauneushoitolaphuong.fi/",
+      "https://www.kauneushoitolaphuong.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011207,
+    "lng": 25.479512,
+    "embed": true
+  },
+  {
+    "id": "ihanainen-oulu-keskusta",
+    "name": "Kauneushoitola Ihanainen",
+    "area": "oulu-keskusta",
+    "address": "Kauppurienkatu 23, 90100 Oulu",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneushoitolaihanainen.com/",
+    "bookingUrl": "https://www.sunsun.fi/ajanvaraus/hierojat/ajanvaraus.php?liike=14485",
+    "bookingPlatform": "other",
+    "phone": "044 055 6962",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Rentouttava kasvohoito 60 min",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Perusteellinen kasvohoito 80 min",
+        "amount": 76,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito 90 min",
+        "amount": 86,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushoitolaihanainen.com/",
+    "sourceUrls": [
+      "https://www.kauneushoitolaihanainen.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.010524,
+    "lng": 25.475921,
+    "embed": true
+  },
+  {
+    "id": "salon-laser-oulu-keskusta",
+    "name": "Salon Laser",
+    "area": "oulu-keskusta",
+    "address": "Kirkkokatu 29, 90100 Oulu",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.salonlaser.fi/",
+    "bookingUrl": "https://booksalon.fi/salon-laser/step/1",
+    "bookingPlatform": "booksalon",
+    "phone": "041 318 0163",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonlaser.fi/",
+      "https://www.salonlaser.fi/yhteystiedot",
+      "https://www.salonlaser.fi/hoidot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.010747,
+    "lng": 25.469305,
+    "embed": true
+  },
+  {
+    "id": "kuurankukka-haukipudas",
+    "name": "Hyvinvointistudio KuuranKukka",
+    "area": "haukipudas",
+    "address": "Jokelantie 1 L2, 90830 Haukipudas",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://sites.booksalon.fi/hyvinvointistudio-kuurankukka",
+    "bookingUrl": "https://sites.booksalon.fi/hyvinvointistudio-kuurankukka",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sites.booksalon.fi/hyvinvointistudio-kuurankukka"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.17988,
+    "lng": 25.379722,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "place-diva-oulu-keskusta",
+    "name": "Place Diva",
+    "area": "oulu-keskusta",
+    "address": "Saaristonkatu 9, Kauppakortteli Pekuri 4. krs, 90100 Oulu",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.placediva.fi/",
+    "bookingUrl": "https://www.placediva.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "08 311 1103",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus kampaamotyö",
+        "amount": 64,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri (lyhyet)",
+        "amount": 115,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat/Balayage (lyhyet)",
+        "amount": 147,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.placediva.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.placediva.fi/",
+      "https://www.placediva.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011588,
+    "lng": 25.467845,
+    "embed": true
+  },
+  {
+    "id": "goalas-oulu-keskusta",
+    "name": "Goalas",
+    "area": "oulu-keskusta",
+    "address": "Asemakatu 17, 90100 Oulu",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://goalas.fi/",
+    "bookingUrl": "https://timma.fi/goalas",
+    "bookingPlatform": "timma",
+    "phone": "(08) 311 9939",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri (lyhyet)",
+        "amount": 106,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat (lyhyet hiukset)",
+        "amount": 174,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://goalas.fi/palvelut-ja-hinnasto/",
+    "sourceUrls": [
+      "https://goalas.fi/",
+      "https://goalas.fi/palvelut-ja-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.013547,
+    "lng": 25.476556,
+    "embed": true
+  },
+  {
+    "id": "sitruuna-oulu-keskusta",
+    "name": "Sitruuna Oulu",
+    "area": "oulu-keskusta",
+    "address": "Hallituskatu 19, 90100 Oulu",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://sitruuna.fi/",
+    "bookingUrl": "https://www.varaaheti.fi/sitruuna/fi",
+    "bookingPlatform": "varaaheti",
+    "phone": "044 461 5003",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamo hiustenleikkaus",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys yhdellä värillä (lyhyet)",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidoitus / monivärivärjäys (lyhyet)",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sitruuna.fi/hinnasto/",
+    "sourceUrls": [
+      "https://sitruuna.fi/",
+      "https://sitruuna.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.012297,
+    "lng": 25.477209,
+    "embed": true
+  },
+  {
+    "id": "kampaamo-la-felicita-oulu-keskusta",
+    "name": "Kampaamo La Felicita",
+    "area": "oulu-keskusta",
+    "address": "Pakkahuoneenkatu 10, 90100 Oulu",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.lafelicita.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/lafelicita",
+    "bookingPlatform": "timma",
+    "phone": "08 379 984",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys yhdellä värillä (lyhyet)",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat/monisävyväri (lyhyet)",
+        "amount": 139,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lafelicita.fi/",
+    "sourceUrls": [
+      "https://www.lafelicita.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.01286,
+    "lng": 25.4701,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-tiuku-haukipudas",
+    "name": "Parturi-Kampaamo Tiuku",
+    "area": "haukipudas",
+    "address": "Revontie 2 D, 90830 Haukipudas",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://kampaamotiuku.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "(08) 517 777",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Muotoleikkaus ja föönaus",
+        "amount": 44.5,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys, leikkaus ja muotoilu (lyhyet hiukset)",
+        "amount": 104.5,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Miesten leikkaus ja kuivaus",
+        "amount": 31.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Miesten koneleikkaus",
+        "amount": 21.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kampaamotiuku.fi/",
+    "sourceUrls": [
+      "https://kampaamotiuku.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.176021,
+    "lng": 25.350744,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-lahella-haukipudas",
+    "name": "Parturi-kampaamo Lähellä",
+    "area": "haukipudas",
+    "address": "Revontie 5, Haukipudas",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://lahella.net/",
+    "bookingUrl": "https://www.varaaheti.fi/lahella",
+    "bookingPlatform": "varaaheti",
+    "phone": "041 536 5541",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Muotoonleikkaus",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri (lyhyet hiukset)",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat (lyhyet hiukset)",
+        "amount": 106,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parranajo/muotoilu koneella",
+        "amount": 9,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://lahella.net/hinnasto1.html",
+    "sourceUrls": [
+      "https://lahella.net/",
+      "http://lahella.net/hinnasto1.html",
+      "https://lahella.net/hinnasto1.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.170247,
+    "lng": 25.346258,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "m-room-hallituskatu-oulu-keskusta",
+    "name": "M Room Hallituskatu",
+    "area": "oulu-keskusta",
+    "address": "Hallituskatu 26, 90100 Oulu",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/en/shops/oulu/hallituskatu/",
+    "bookingUrl": "https://my.mroom.com/barbershop/11",
+    "bookingPlatform": "own",
+    "phone": "040 096 9621",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Buzz Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/en/shops/oulu/hallituskatu/",
+    "sourceUrls": [
+      "https://mroom.com/fi/en/shops/oulu/hallituskatu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011439,
+    "lng": 25.478567,
+    "embed": true
+  },
+  {
+    "id": "city-barbershop-oulu-keskusta",
+    "name": "City Barbershop",
+    "area": "oulu-keskusta",
+    "address": "Hallituskatu 27 M 2, 90100 Oulu",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://citybarbershop.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "041 364 49 28",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiusten leikkaus",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 17,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://citybarbershop.fi/",
+    "sourceUrls": [
+      "https://citybarbershop.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011732,
+    "lng": 25.47931,
+    "embed": false
+  },
+  {
+    "id": "nova-barbershop-oulu-keskusta",
+    "name": "Nova Barbershop",
+    "area": "oulu-keskusta",
+    "address": "Isokatu 39 M 2, 90100 Oulu",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://novabarbershopoulu.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "045 354 4889",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://novabarbershopoulu.fi/",
+    "sourceUrls": [
+      "https://novabarbershopoulu.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.009721,
+    "lng": 25.470338,
+    "embed": false
+  },
+  {
+    "id": "aleksanteri-barbershop-oulu-keskusta",
+    "name": "Aleksanteri Barbershop",
+    "area": "oulu-keskusta",
+    "address": "Aleksanterinkatu 21, 90100 Oulu",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.aleksanteribarbershop.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 50 4400 146",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Miesten hiustenleikkaus",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran siistiminen",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.aleksanteribarbershop.com/",
+    "sourceUrls": [
+      "https://www.aleksanteribarbershop.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.012314,
+    "lng": 25.46665,
+    "embed": false
+  },
+  {
+    "id": "oulun-parturi-oulu-keskusta",
+    "name": "Oulun Parturi",
+    "area": "oulu-keskusta",
+    "address": "Isokatu 41 M8, 90100 Oulu",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.oulun-parturi.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Normaali hiusten leikkaus",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Skin Fade leikkaus",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Lyhyen parran muotoilu",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.oulun-parturi.fi/",
+    "sourceUrls": [
+      "https://www.oulun-parturi.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.009372,
+    "lng": 25.469818,
+    "embed": false
+  },
+  {
+    "id": "platinum-haircut-oulu-keskusta",
+    "name": "Platinum haircut",
+    "area": "oulu-keskusta",
+    "address": "Kirkkokatu 23-25 M6, 90100 Oulu",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.platinumhaircut.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "040 716 3133",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 15,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.platinumhaircut.fi/",
+    "sourceUrls": [
+      "https://www.platinumhaircut.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011319,
+    "lng": 25.470075,
+    "embed": false
+  },
+  {
+    "id": "lucky-barbershop-oulu-keskusta",
+    "name": "Lucky Barbershop Keskusta",
+    "area": "oulu-keskusta",
+    "address": "Uusikatu 23, 90100 Oulu",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://luckybarbershop.fi/en/home/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 50 336 8624",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://luckybarbershop.fi/en/home/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011848,
+    "lng": 25.476486,
+    "embed": false
+  },
+  {
+    "id": "lucky-barbershop-haukipudas",
+    "name": "Lucky Barbershop Haukipudas",
+    "area": "haukipudas",
+    "address": "Jokelantie 1 L 6, 90830 Haukipudas",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://luckybarbershop.fi/en/home/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 44 236 2931",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://luckybarbershop.fi/en/home/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.17988,
+    "lng": 25.379722,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "joro-jukka-oulu-keskusta",
+    "name": "Parturi-Kampaamo Jörö-Jukka",
+    "area": "oulu-keskusta",
+    "address": "Kirkkokatu 21, 90100 Oulu",
+    "services": [
+      "meikkaus"
+    ],
+    "website": "https://www.joro-jukka.fi/",
+    "bookingUrl": "https://www.joro-jukka.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "010-376 5260",
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Morsiusmeikki sis. koemeikin",
+        "amount": 215,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.joro-jukka.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.joro-jukka.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.011481,
+    "lng": 25.47053,
+    "embed": true
+  }
+]

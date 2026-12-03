@@ -11,6 +11,9 @@ import hoChiMinh from "@/content/listings/ho-chi-minh.json";
 import haNoi from "@/content/listings/ha-noi.json";
 import espoo from "@/content/listings/espoo.json";
 import vantaa from "@/content/listings/vantaa.json";
+import tampere from "@/content/listings/tampere.json";
+import turku from "@/content/listings/turku.json";
+import oulu from "@/content/listings/oulu.json";
 import daNang from "@/content/listings/da-nang.json";
 import haiPhong from "@/content/listings/hai-phong.json";
 import canTho from "@/content/listings/can-tho.json";
@@ -20,7 +23,7 @@ import vungTau from "@/content/listings/vung-tau.json";
 /** The kind of service; also the Finnish market's URL slug. */
 export type ServiceSlug = "ripsienpidennykset" | "geelikynnet" | "hieronta" | "kasvohoidot" | "kampaamo" | "parturi" | "meikkaus";
 export type Lang = "vi" | "en" | "fi";
-export type MarketId = "fi" | "vn" | "hn" | "dn" | "hp" | "ct" | "hue" | "vt" | "espoo" | "vantaa";
+export type MarketId = "fi" | "vn" | "hn" | "dn" | "hp" | "ct" | "hue" | "vt" | "espoo" | "vantaa" | "tampere" | "turku" | "oulu";
 type L = Record<Lang, string>;
 
 export interface ListingPrice {
@@ -177,6 +180,75 @@ export const MARKETS: Record<MarketId, Market> = {
       vantaa: [60.2934, 25.0378],
       tikkurila: [60.2925, 25.0441],
       myyrmaki: [60.2611, 24.8545],
+    },
+  },
+  // Tampere, Turku and Oulu.
+  tampere: {
+    id: "tampere",
+    base: "/salongit",
+    profileBase: "/salonki",
+    city: "tampere",
+    currency: "EUR",
+    areas: ["tampere-keskusta", "kaleva", "lielahti"],
+    services: FI_SERVICES,
+    listings: tampere as Listing[],
+    varaaai: {},
+    placeNames: {
+      tampere: { fi: "Tampere", en: "Tampere", vi: "Tampere" },
+      "tampere-keskusta": { fi: "Tampereen keskusta", en: "Tampere city centre", vi: "Trung tâm Tampere" },
+      kaleva: { fi: "Kaleva", en: "Kaleva", vi: "Kaleva" },
+      lielahti: { fi: "Lielahti", en: "Lielahti", vi: "Lielahti" },
+    },
+    cityTail: { fi: "Tampere", en: "Tampere", vi: "Tampere" },
+    centers: {
+      tampere: [61.4978, 23.761],
+      "tampere-keskusta": [61.498, 23.764],
+      kaleva: [61.4985, 23.807],
+      lielahti: [61.518, 23.669],
+    },
+  },
+  turku: {
+    id: "turku",
+    base: "/salongit",
+    profileBase: "/salonki",
+    city: "turku",
+    currency: "EUR",
+    areas: ["turku-keskusta", "kupittaa"],
+    services: FI_SERVICES,
+    listings: turku as Listing[],
+    varaaai: {},
+    placeNames: {
+      turku: { fi: "Turku", en: "Turku", vi: "Turku" },
+      "turku-keskusta": { fi: "Turun keskusta", en: "Turku city centre", vi: "Trung tâm Turku" },
+      kupittaa: { fi: "Kupittaa", en: "Kupittaa", vi: "Kupittaa" },
+    },
+    cityTail: { fi: "Turku", en: "Turku", vi: "Turku" },
+    centers: {
+      turku: [60.4518, 22.2666],
+      "turku-keskusta": [60.4515, 22.267],
+      kupittaa: [60.449, 22.296],
+    },
+  },
+  oulu: {
+    id: "oulu",
+    base: "/salongit",
+    profileBase: "/salonki",
+    city: "oulu",
+    currency: "EUR",
+    areas: ["oulu-keskusta", "haukipudas"],
+    services: FI_SERVICES,
+    listings: oulu as Listing[],
+    varaaai: {},
+    placeNames: {
+      oulu: { fi: "Oulu", en: "Oulu", vi: "Oulu" },
+      "oulu-keskusta": { fi: "Oulun keskusta", en: "Oulu city centre", vi: "Trung tâm Oulu" },
+      haukipudas: { fi: "Haukipudas", en: "Haukipudas", vi: "Haukipudas" },
+    },
+    cityTail: { fi: "Oulu", en: "Oulu", vi: "Oulu" },
+    centers: {
+      oulu: [65.0121, 25.4651],
+      "oulu-keskusta": [65.0125, 25.4685],
+      haukipudas: [65.1765, 25.3525],
     },
   },
   vn: {
@@ -523,6 +595,11 @@ export function pagePath(m: Market, service: string, place: string) {
 export function langOf(locale: string): Lang {
   return locale === "fi" || locale === "en" ? locale : "vi";
 }
+/** "Kamppi, Helsinki"; a city centre's name already includes its city. */
+export function placeInCity(m: Market, place: string, lang: Lang) {
+  const p = placeName(m, place, lang);
+  return place === m.city || place === `${m.city}-keskusta` ? p : `${p}, ${m.cityTail[lang]}`;
+}
 export function placeName(m: Market, place: string, lang: Lang) {
   return m.placeNames[place]?.[lang] ?? place;
 }
@@ -567,7 +644,7 @@ export const PLATFORM_NAME: Record<string, string> = {
 export function pageHeading(m: Market, service: string, place: string, lang: Lang) {
   const s = serviceName(m, service, lang);
   const p = placeName(m, place, lang);
-  const full = place === m.city ? p : `${p}, ${m.cityTail[lang]}`;
+  const full = placeInCity(m, place, lang);
   if (lang === "fi") return `${s} ${p}`;
   if (lang === "en") return `${s} in ${full}`;
   return m.currency === "VND" ? `${s} ${full}` : `${s} tại ${full}`;
@@ -825,6 +902,9 @@ const CITY_MATCH: Record<MarketId, RegExp> = {
   fi: /helsinki|helsingfors/i,
   espoo: /espoo|esbo/i,
   vantaa: /vantaa|vanda/i,
+  tampere: /tampere|tammerfors/i,
+  turku: /turku|^åbo/i,
+  oulu: /\boulu\b|uleåborg/i,
   hn: /h[aà]\s*n[oộ]i|hanoi/i,
   dn: /[dđ][aà]\s*n[aẵ]ng/i,
   hp: /h[aả]i\s*ph[oò]ng/i,
@@ -972,7 +1052,7 @@ export const FROM_LABEL: Record<Lang, string> = { fi: "alk.", en: "from", vi: "t
 export function bannerFor(m: Market, l: Listing, lang: Lang, service?: string | null) {
   const amounts = l.prices.filter((p) => !service || p.service === service).map((p) => p.amount);
   return {
-    area: `${placeName(m, l.area, lang)}, ${m.cityTail[lang]}`,
+    area: placeInCity(m, l.area, lang),
     services: l.services.map((s) => serviceName(m, s, lang)),
     fromPrice: amounts.length ? fmtMoney(Math.min(...amounts), m.currency, lang) : null,
     fromLabel: FROM_LABEL[lang],
@@ -1036,13 +1116,17 @@ export function mapFocus(m: Market, l: Listing): [number, number] {
   return typeof l.lat === "number" && typeof l.lng === "number" ? [l.lat, l.lng] : (m.centers[l.area] ?? m.centers[m.city]);
 }
 
+/** The Finnish cities besides Helsinki ("fi"). */
+const OTHER_FI = ["espoo", "vantaa", "tampere", "turku", "oulu"] as const;
+type FiMarketId = "fi" | (typeof OTHER_FI)[number];
+
 /** Which Finnish city a /salongit/… place slug belongs to. */
-export function fiMarketForPlace(place: string): "fi" | "espoo" | "vantaa" {
-  return places(MARKETS.espoo).includes(place) ? "espoo" : places(MARKETS.vantaa).includes(place) ? "vantaa" : "fi";
+export function fiMarketForPlace(place: string): FiMarketId {
+  return OTHER_FI.find((id) => places(MARKETS[id]).includes(place)) ?? "fi";
 }
 /** Which Finnish city a /salonki/… salon id belongs to. */
-export function fiMarketForListing(id: string): "fi" | "espoo" | "vantaa" {
-  return MARKETS.espoo.listings.some((l) => l.id === id) ? "espoo" : MARKETS.vantaa.listings.some((l) => l.id === id) ? "vantaa" : "fi";
+export function fiMarketForListing(listingId: string): FiMarketId {
+  return OTHER_FI.find((id) => MARKETS[id].listings.some((l) => l.id === listingId)) ?? "fi";
 }
 
 /** The Vietnamese cities besides Ho Chi Minh City ("vn"). */

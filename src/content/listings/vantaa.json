@@ -340,7 +340,8 @@
     "checkedAt": "2026-12-02",
     "lat": 60.259775,
     "lng": 24.847365,
-    "embed": true
+    "embed": true,
+    "approx": true
   },
   {
     "id": "kauneushoitola-adelin-myyrmaki",
@@ -777,8 +778,8 @@
       "https://hieronta-tk.fi/catalogue"
     ],
     "checkedAt": "2026-12-02",
-    "lat": null,
-    "lng": null,
+    "lat": 60.2903,
+    "lng": 25.023419,
     "embed": true
   },
   {
