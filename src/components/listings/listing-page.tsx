@@ -9,7 +9,7 @@ import { alternatesFor, faqJsonLd, jsonLd, localizedUrl, metaDescription, SEO_LO
 import { ogImage } from "@/lib/og-image";
 import { TrackLink } from "@/components/listings/track-link";
 import { SalonBanner } from "@/components/listings/salon-banner";
-import { ChatButton } from "@/components/listings/chat-button";
+import { QuietIcon } from "@/components/listings/chat-button";
 import { LocationPicker } from "@/components/listings/location-picker";
 import { DirectoryMap, ShowOnMapButton } from "@/components/listings/directory-map";
 import { varaaaiMapBusinesses } from "@/lib/listings/varaaai-map";
@@ -187,7 +187,7 @@ function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; servic
         </TrackLink>
       )}
       {prices.length > 0 && <p className="mt-2 text-[11px] leading-snug text-ink-400">{t.priceSource(fmtDate(l.checkedAt, lang))}</p>}
-      <div className="mt-4 flex flex-wrap gap-2">
+      <div className="mt-4 flex flex-wrap items-center gap-2">
         {/* Booking goes through the salon's page on VaraaAi, which shows its booking page. */}
         <TrackLink
           href={l.bookingUrl ? `${profile}#varaus` : profile}
@@ -198,19 +198,17 @@ function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; servic
           {l.bookingUrl ? t.bookThere : t.details}
           <ArrowRight className="h-4 w-4 text-[#e8d3a6] transition-transform group-hover:translate-x-0.5" aria-hidden />
         </TrackLink>
-        {ownWebsite(l) && l.website !== l.bookingUrl && (
-          <TrackLink href={ownWebsite(l)!} event={`out:${l.id}`} external className="rounded-full px-3 py-2 text-sm font-medium text-ink-600 hover:text-primary-700">
-            {t.website} ↗
-          </TrackLink>
-        )}
-        {(() => {
-          const chat = chatLink(m, l);
-          return chat ? <ChatButton id={l.id} app={chat.app} href={chat.href} lang={lang} /> : null;
-        })()}
-        {l.facebook && <ChatButton id={l.id} app="facebook" href={l.facebook} lang={lang} />}
-        {socialPages(l).map((x) => (
-          <ChatButton key={x.app} id={l.id} app={x.app} href={x.href} lang={lang} />
-        ))}
+        <div className="flex items-center">
+          {(() => {
+            const chat = chatLink(m, l);
+            return chat ? <QuietIcon id={l.id} app={chat.app} profile={profile} chatHref={chat.href} lang={lang} /> : null;
+          })()}
+          {l.facebook && <QuietIcon id={l.id} app="facebook" profile={profile} lang={lang} />}
+          {socialPages(l).map((x) => (
+            <QuietIcon key={x.app} id={l.id} app={x.app} profile={profile} lang={lang} />
+          ))}
+          {ownWebsite(l) && ownWebsite(l) !== l.bookingUrl && <QuietIcon id={l.id} app="website" profile={profile} lang={lang} />}
+        </div>
         {l.phone && (
           <a href={`tel:${l.phone.replace(/[^\d+]/g, "")}`} className="rounded-full px-3 py-2 text-sm font-medium text-ink-600 hover:text-primary-700">
             {t.call} {l.phone}

@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { FacebookPage } from "@/components/listings/facebook-page";
 import { TrackLink, trackListing } from "@/components/listings/track-link";
 
@@ -27,7 +27,18 @@ export function SalonPages({ id, name, pages, lang }: { id: string; name: string
   const t = T[lang];
   const [active, setActive] = useState(0);
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
+  const section = useRef<HTMLElement>(null);
   const page = pages[active];
+
+  // The icons on the area pages link to one tab: /tiem/<id>#xem-instagram
+  useEffect(() => {
+    const i = pages.findIndex((p) => location.hash === `#xem-${p.app}`);
+    if (i < 0) return;
+    setActive(i);
+    section.current?.scrollIntoView();
+    // Only on arrival.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const label = (p: SalonPage) => (p.app === "website" ? t.website : NAME[p.app]);
 
   function pick(i: number) {
@@ -36,7 +47,7 @@ export function SalonPages({ id, name, pages, lang }: { id: string; name: string
   }
 
   return (
-    <section>
+    <section ref={section} className="scroll-mt-20">
       <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.title}</h2>
       {pages.length > 1 && (
         <div role="tablist" aria-label={t.title} className="mt-4 flex gap-0.5 overflow-x-auto rounded-2xl border border-[#e8d3a6] bg-white p-1 sm:w-fit">
