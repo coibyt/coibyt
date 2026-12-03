@@ -101,6 +101,28 @@ const TEXT = {
 } as const;
 type ErrorCode = keyof (typeof TEXT)["vi"]["errors"];
 
+/** Ready-made comments to tap: what was good (4–5 stars) or could be better (1–3). */
+const PHRASES = {
+  vi: {
+    good: ["Làm rất đẹp", "Nhân viên thân thiện", "Sạch sẽ", "Đúng giờ", "Giá hợp lý", "Không gian đẹp", "Tư vấn kỹ", "Làm nhẹ tay"],
+    bad: ["Làm chưa đẹp", "Phải chờ lâu", "Nhân viên chưa thân thiện", "Chưa sạch sẽ", "Giá hơi cao", "Không bền", "Tư vấn chưa kỹ", "Làm mạnh tay"],
+    goodTitle: "Bạn ấn tượng về điều gì?",
+    badTitle: "Tiệm cần cải thiện điều gì?",
+  },
+  en: {
+    good: ["Beautiful result", "Friendly staff", "Clean", "On time", "Fair prices", "Lovely place", "Good advice", "Gentle hands"],
+    bad: ["Not happy with the result", "Long wait", "Unfriendly staff", "Not clean enough", "A bit expensive", "Didn't last", "Little advice", "Too rough"],
+    goodTitle: "What did you like?",
+    badTitle: "What could be better?",
+  },
+  fi: {
+    good: ["Kaunis lopputulos", "Ystävällinen palvelu", "Siisti paikka", "Aikataulu piti", "Sopiva hinta", "Viihtyisä tila", "Hyvät neuvot", "Hellävarainen käsittely"],
+    bad: ["Lopputulos ei miellyttänyt", "Pitkä odotus", "Palvelu ei ollut ystävällistä", "Siisteydessä parannettavaa", "Hieman kallis", "Ei kestänyt", "Vähän neuvontaa", "Kovakourainen käsittely"],
+    goodTitle: "Mistä pidit?",
+    badTitle: "Mitä voisi parantaa?",
+  },
+} as const;
+
 const ICONS = ["😍", "🥰", "😂", "😊", "👍", "👏", "❤️", "💖", "✨", "🌸", "💅", "💇‍♀️", "💆‍♀️", "🎉", "🙏", "😢", "😡"];
 const FIELD = "mt-1 w-full rounded-2xl border border-ink-200 bg-white px-4 py-3 text-base font-normal text-ink-900 outline-none focus:border-[#b08a3e] focus:ring-1 focus:ring-[#b08a3e]";
 const WHO = "varaaai_review_who";
@@ -153,6 +175,7 @@ export function ReviewForm({ listingId, parentId, lang, onSent }: { listingId: s
   const text = useRef<HTMLTextAreaElement>(null);
   const form = useRef<HTMLFormElement>(null);
   const [rating, setRating] = useState(0);
+  const [picked, setPicked] = useState<string[]>([]);
   const [sticker, setSticker] = useState<ReviewSticker | null>(null);
   const [photos, setPhotos] = useState<{ blob: Blob; url: string }[]>([]);
   const [video, setVideo] = useState<{ file: File; url: string } | null>(null);
@@ -170,6 +193,12 @@ export function ReviewForm({ listingId, parentId, lang, onSent }: { listingId: s
       }
     } catch {}
   }, []);
+
+  function rate(n: number) {
+    // Praise and complaints are different phrases.
+    if (n >= 4 !== rating >= 4) setPicked([]);
+    setRating(n);
+  }
 
   function addIcon(icon: string) {
     const el = text.current!;
@@ -203,6 +232,9 @@ export function ReviewForm({ listingId, parentId, lang, onSent }: { listingId: s
     try {
       data.set("id", listingId);
       if (parentId) data.set("parentId", parentId);
+      // "Làm rất đẹp, sạch sẽ" on its own line above what the visitor typed.
+      const phrases = picked.map((x, i) => (i ? x.charAt(0).toLowerCase() + x.slice(1) : x)).join(", ");
+      data.set("comment", [phrases, String(data.get("comment") ?? "").trim()].filter(Boolean).join("\n"));
       if (sticker) data.set("sticker", sticker);
       photos.forEach((p) => data.append("photo", p.blob, "photo.jpg"));
       if (video) data.set("videoId", await uploadVideo(video.file, setProgress));
@@ -241,9 +273,30 @@ export function ReviewForm({ listingId, parentId, lang, onSent }: { listingId: s
           <div className="mt-1 flex">
             {[1, 2, 3, 4, 5].map((n) => (
               <label key={n} className="grid h-12 w-12 cursor-pointer place-items-center rounded-full has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#b08a3e]">
-                <input type="radio" name="rating" value={n} checked={rating === n} onChange={() => setRating(n)} className="sr-only" aria-label={t.stars(n)} />
+                <input type="radio" name="rating" value={n} checked={rating === n} onChange={() => rate(n)} className="sr-only" aria-label={t.stars(n)} />
                 <Star aria-hidden className={`h-8 w-8 ${n <= rating ? "fill-[#c79a3f] text-[#c79a3f]" : "text-ink-300"}`} />
               </label>
+            ))}
+          </div>
+        </fieldset>
+      )}
+
+      {!parentId && rating > 0 && (
+        <fieldset>
+          <legend className="text-sm font-semibold">{rating >= 4 ? PHRASES[lang].goodTitle : PHRASES[lang].badTitle}</legend>
+          <div className="mt-2 flex flex-wrap gap-2">
+            {PHRASES[lang][rating >= 4 ? "good" : "bad"].map((x) => (
+              <button
+                key={x}
+                type="button"
+                aria-pressed={picked.includes(x)}
+                onClick={() => setPicked((p) => (p.includes(x) ? p.filter((y) => y !== x) : [...p, x]))}
+                className={`min-h-[44px] rounded-full border px-4 text-sm font-medium ${
+                  picked.includes(x) ? "border-[#b08a3e] bg-[#f6ecd5] text-[#6b4f1a]" : "border-ink-200 bg-white text-ink-700 hover:border-[#b08a3e]"
+                }`}
+              >
+                {x}
+              </button>
             ))}
           </div>
         </fieldset>
@@ -252,7 +305,7 @@ export function ReviewForm({ listingId, parentId, lang, onSent }: { listingId: s
       <div>
         <label className="block text-sm font-semibold">
           {parentId ? t.comment : t.review}
-          <textarea ref={text} name="comment" maxLength={2000} rows={parentId ? 2 : 4} className={FIELD} />
+          <textarea ref={text} name="comment" maxLength={1700} rows={parentId ? 2 : 4} className={FIELD} />
         </label>
         <div role="group" aria-label={t.icons} className="mt-1 flex overflow-x-auto">
           {ICONS.map((i) => (
