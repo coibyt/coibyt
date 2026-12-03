@@ -30,6 +30,12 @@ import lappeenranta from "@/content/listings/lappeenranta.json";
 import jarvenpaa from "@/content/listings/jarvenpaa.json";
 import hyvinkaa from "@/content/listings/hyvinkaa.json";
 import lohja from "@/content/listings/lohja.json";
+import salo from "@/content/listings/salo.json";
+import rauma from "@/content/listings/rauma.json";
+import mikkeli from "@/content/listings/mikkeli.json";
+import kotka from "@/content/listings/kotka.json";
+import kerava from "@/content/listings/kerava.json";
+import kirkkonummi from "@/content/listings/kirkkonummi.json";
 import daNang from "@/content/listings/da-nang.json";
 import haiPhong from "@/content/listings/hai-phong.json";
 import canTho from "@/content/listings/can-tho.json";
@@ -46,7 +52,7 @@ export type ServiceSlug = "ripsienpidennykset" | "geelikynnet" | "hieronta" | "k
 export type Lang = "vi" | "en" | "fi";
 export type MarketId = "fi" | "vn" | "hn" | "dn" | "hp" | "ct" | "hue" | "vt" | "nt" | "bh" | "espoo" | "vantaa" | "tampere" | "turku" | "oulu" | OnePageFi | OnePageVn;
 /** Finnish cities with one page per service for the whole city, no areas. */
-export const ONE_PAGE_FI = ["lahti", "kuopio", "jyvaskyla", "pori", "hameenlinna", "rovaniemi", "joensuu", "seinajoki", "vaasa", "kokkola", "kouvola", "porvoo", "lappeenranta", "jarvenpaa", "hyvinkaa", "lohja"] as const;
+export const ONE_PAGE_FI = ["lahti", "kuopio", "jyvaskyla", "pori", "hameenlinna", "rovaniemi", "joensuu", "seinajoki", "vaasa", "kokkola", "kouvola", "porvoo", "lappeenranta", "jarvenpaa", "hyvinkaa", "lohja", "salo", "rauma", "mikkeli", "kotka", "kerava", "kirkkonummi"] as const;
 export type OnePageFi = (typeof ONE_PAGE_FI)[number];
 type L = Record<Lang, string>;
 
@@ -341,6 +347,12 @@ export const MARKETS: Record<MarketId, Market> = {
   jarvenpaa: onePageCity("jarvenpaa", "Järvenpää", jarvenpaa as Listing[], [60.4737, 25.0899]),
   hyvinkaa: onePageCity("hyvinkaa", "Hyvinkää", hyvinkaa as Listing[], [60.6307, 24.8597]),
   lohja: onePageCity("lohja", "Lohja", lohja as Listing[], [60.2487, 24.0654]),
+  salo: onePageCity("salo", "Salo", salo as Listing[], [60.3843, 23.1263]),
+  rauma: onePageCity("rauma", "Rauma", rauma as Listing[], [61.1272, 21.5113]),
+  mikkeli: onePageCity("mikkeli", "Mikkeli", mikkeli as Listing[], [61.6886, 27.2723]),
+  kotka: onePageCity("kotka", "Kotka", kotka as Listing[], [60.4664, 26.9458]),
+  kerava: onePageCity("kerava", "Kerava", kerava as Listing[], [60.4034, 25.105]),
+  kirkkonummi: onePageCity("kirkkonummi", "Kirkkonummi", kirkkonummi as Listing[], [60.1236, 24.4384]),
   vn: {
     id: "vn",
     base: "/salon",
@@ -1085,6 +1097,12 @@ const CITY_MATCH: Record<MarketId, RegExp> = {
   jarvenpaa: /j[aä]rvenp[aä][aä]|tr[aä]skända/i,
   hyvinkaa: /hyvink[aä][aä]|hyvinge/i,
   lohja: /lohja|\blojo\b/i,
+  salo: /\bsalo\b/i,
+  rauma: /\brauma\b|\braumo\b/i,
+  mikkeli: /mikkeli/i,
+  kotka: /\bkotka\b/i,
+  kerava: /kerava|\bkervo\b/i,
+  kirkkonummi: /kirkkonummi|kyrkslätt/i,
   hn: /h[aà]\s*n[oộ]i|hanoi/i,
   dn: /[dđ][aà]\s*n[aẵ]ng/i,
   hp: /h[aả]i\s*ph[oò]ng/i,

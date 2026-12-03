@@ -183,7 +183,9 @@
       "https://www.kaamoskauneus.fi/palvelut/kynsipalvelut",
       "https://www.kaamoskauneus.fi/palvelut/kasvohoidot",
       "https://www.kaamoskauneus.fi/palvelut/ehostuspalvelut",
-      "https://www.kaamoskauneus.fi/palvelut/hemmotteluhoidot"
+      "https://www.kaamoskauneus.fi/palvelut/hemmotteluhoidot",
+      "https://www.instagram.com/kaamos.kauneus/",
+      "https://www.tiktok.com/@kaamos.kauneus"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/profile.php?id=61556638139583",
@@ -281,7 +283,8 @@
     "priceSourceUrl": "https://elamyshoitolausva.fi/hinnasto/",
     "sourceUrls": [
       "https://elamyshoitolausva.fi/hinnasto/",
-      "https://elamyshoitolausva.fi/"
+      "https://elamyshoitolausva.fi/",
+      "https://www.instagram.com/elamyshoitolausva/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.793971,
@@ -379,7 +382,8 @@
       "https://www.kauneushetkemme.fi/",
       "https://www.kauneushetkemme.fi/yhteystiedot/",
       "https://www.kauneushetkemme.fi/palvelut/",
-      "https://www.kauneushetkemme.fi/yritys/"
+      "https://www.kauneushetkemme.fi/yritys/",
+      "https://www.instagram.com/kauneushetkemme/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/kauneushetkemme",
@@ -423,7 +427,8 @@
     "priceSourceUrl": "https://www.seesday.fi/hieronta",
     "sourceUrls": [
       "https://www.seesday.fi/hieronta",
-      "https://www.seesday.fi/kasvohoidot"
+      "https://www.seesday.fi/kasvohoidot",
+      "https://www.instagram.com/seesday.fi/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/profile.php?id=100089634906963",
@@ -465,7 +470,8 @@
     ],
     "priceSourceUrl": "https://www.tuomasrintamaki.fi/",
     "sourceUrls": [
-      "https://www.tuomasrintamaki.fi/"
+      "https://www.tuomasrintamaki.fi/",
+      "https://www.instagram.com/urheiluhieroja_tuomasrintamaki/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.757606,
@@ -520,7 +526,8 @@
     ],
     "priceSourceUrl": "https://viphius.fi/",
     "sourceUrls": [
-      "https://viphius.fi/"
+      "https://viphius.fi/",
+      "https://www.instagram.com/vip_hius/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/profile.php?id=100057495457926",
@@ -633,7 +640,8 @@
     ],
     "priceSourceUrl": "https://sweetandfabhair.fi/",
     "sourceUrls": [
-      "https://sweetandfabhair.fi/"
+      "https://sweetandfabhair.fi/",
+      "https://www.instagram.com/sweetandfabhair/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.792075,
@@ -713,7 +721,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://www.hairlekiini.fi/parturi-kampaamot/seinajoki-epstori/"
+      "https://www.hairlekiini.fi/parturi-kampaamot/seinajoki-epstori/",
+      "https://www.instagram.com/hairlekiini/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.789914,
@@ -810,7 +819,9 @@
     ],
     "priceSourceUrl": "https://www.renmabarberclub.fi/",
     "sourceUrls": [
-      "https://www.renmabarberclub.fi/"
+      "https://www.renmabarberclub.fi/",
+      "https://www.instagram.com/r_barberclub/",
+      "https://www.tiktok.com/@renmabarberclub"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.793637,
@@ -905,37 +916,13 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://laras.fi/",
-      "https://laras.fi/yhteystiedot.html"
+      "https://laras.fi/yhteystiedot.html",
+      "https://www.instagram.com/larashairbeauty/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.78965,
     "lng": 22.83778,
     "facebook": "https://www.facebook.com/219944214765194",
-    "embed": false
-  },
-  {
-    "id": "hoitola-raija-seinajoki",
-    "name": "Hoitola Raija",
-    "area": "seinajoki",
-    "address": "Kiilletie 4, 60510 Seinäjoki",
-    "services": [
-      "kasvohoidot"
-    ],
-    "website": "http://www.hoitolaraija.com/",
-    "bookingUrl": null,
-    "bookingPlatform": null,
-    "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
-    "sourceUrls": [
-      "https://www.hoitolaraija.com/",
-      "https://www.hoitolaraija.com/yhteystiedot",
-      "https://www.hoitolaraija.com/hinnasto"
-    ],
-    "checkedAt": "2026-12-03",
-    "lat": 62.806641,
-    "lng": 22.886158,
-    "facebook": "https://www.facebook.com/934666296548461",
     "embed": false
   },
   {
@@ -957,7 +944,8 @@
     "sourceUrls": [
       "http://www.koriahairmakeup.fi/",
       "http://www.koriahairmakeup.fi/hinnastot/",
-      "http://www.koriahairmakeup.fi/palvelut/"
+      "http://www.koriahairmakeup.fi/palvelut/",
+      "https://www.instagram.com/koriahairmakeup/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.77589,
@@ -1008,7 +996,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://kipinabeauty.fi/"
+      "https://kipinabeauty.fi/",
+      "https://www.instagram.com/kipinabeauty/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.969177,
@@ -1059,7 +1048,9 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://baeby.fi/",
-      "https://baeby.fi/kampaamopalvelut/"
+      "https://baeby.fi/kampaamopalvelut/",
+      "https://www.instagram.com/baeby.bty/",
+      "https://www.tiktok.com/@baeby.fi"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.784782,
@@ -1118,31 +1109,6 @@
     "embed": true
   },
   {
-    "id": "pp-hieronta-seinajoki",
-    "name": "PP-Hieronta",
-    "area": "seinajoki",
-    "address": "Erkinraitti 4, 60200 Seinäjoki",
-    "services": [
-      "hieronta"
-    ],
-    "website": "https://pp-hieronta.fi/",
-    "bookingUrl": null,
-    "bookingPlatform": null,
-    "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
-    "sourceUrls": [
-      "https://pp-hieronta.fi/",
-      "https://pp-hieronta.fi/yhteystiedot/",
-      "https://pp-hieronta.fi/hinnasto/"
-    ],
-    "checkedAt": "2026-12-03",
-    "lat": 62.767921,
-    "lng": 22.850227,
-    "facebook": "https://www.facebook.com/101728665705920",
-    "embed": false
-  },
-  {
     "id": "lihaspaja-seinajoki",
     "name": "Lihaspaja",
     "area": "seinajoki",
@@ -1157,7 +1123,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "http://www.lihaspaja.fi/"
+      "http://www.lihaspaja.fi/",
+      "https://www.instagram.com/lihaspaja.fi/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.783108,

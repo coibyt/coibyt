@@ -1,0 +1,646 @@
+[
+  {
+    "id": "beautyland-kirkkonummi",
+    "name": "BeautyLand Oy",
+    "area": "kirkkonummi",
+    "address": "Ervastintie 3, 02400 Kirkkonummi",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://beautyland.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "050 353 8681",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus yhdellä värillä",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus geelivahvistuksella",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "30 min hieronta",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "60 min hieronta",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "90 min hieronta",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Biodroga pikakasvohoito 30 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Organique peruskasvohoito 60 min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Biodroga peruskasvohoito 60 min",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivä- tai arkimeikki",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Ilta- tai juhlameikki",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Morsiusmeikki",
+        "amount": 125,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyland.fi/palvelut/",
+    "sourceUrls": [
+      "https://beautyland.fi/",
+      "https://beautyland.fi/palvelut/",
+      "https://beautyland.fi/yhteystiedot/",
+      "https://www.instagram.com/beautyland_suomi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.122485,
+    "lng": 24.440317,
+    "embed": false
+  },
+  {
+    "id": "beis-kirkkonummi",
+    "name": "BEIS",
+    "area": "kirkkonummi",
+    "address": "Tolsankuja 4, 02400 Kirkkonummi",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.beis.fi/",
+    "bookingUrl": "https://varaa.timma.fi/beis",
+    "bookingPlatform": "timma",
+    "phone": "040 141 0108",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta/Urheiluhieronta (30 min)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta/Urheiluhieronta (60 min)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta/Urheiluhieronta (90 min)",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beis.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.beis.fi/",
+      "https://www.beis.fi/hinnasto",
+      "https://www.instagram.com/beis.beauty/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/beis.beauty",
+    "lat": 60.120106,
+    "lng": 24.471981,
+    "embed": true
+  },
+  {
+    "id": "hairstyle4-kirkkonummi",
+    "name": "HairStyle4",
+    "area": "kirkkonummi",
+    "address": "Kirkkotallintie 4 13 B, 02400 Kirkkonummi",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hairstyle4.com/",
+    "bookingUrl": "https://www.hairstyle4.com/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "050 382 0668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairstyle4.com/palvelut",
+      "https://www.hairstyle4.com/ajanvaraus"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.123186,
+    "lng": 24.438853,
+    "embed": true
+  },
+  {
+    "id": "pk-studio83-kirkkonummi",
+    "name": "PK Studio83",
+    "area": "kirkkonummi",
+    "address": "Grandalantie 2b12, 02400 Kirkkonummi",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://studio83.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "046 931 0394",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studio83.fi/",
+      "https://studio83.fi/en",
+      "https://www.instagram.com/pk_studio83/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/pkstudio83",
+    "lat": 60.127267,
+    "lng": 24.436196,
+    "embed": false
+  },
+  {
+    "id": "tukkataiturit-kirkkonummi",
+    "name": "Parturi-Kampaamo Kirkkonummen Tukkataiturit",
+    "area": "kirkkonummi",
+    "address": "Grandalantie 2 A 2, 02400 Kirkkonummi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.tukkataiturit.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "09 298 1720",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Muotoiluleikkaus n. 60 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Muotoiluleikkaus enint. 30 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiusten poisto koneella",
+        "amount": 25.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tukkataiturit.fi/yhteystiedot-ja-hinnasto/",
+    "sourceUrls": [
+      "https://www.tukkataiturit.fi/",
+      "https://www.tukkataiturit.fi/yhteystiedot-ja-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.127267,
+    "lng": 24.436196,
+    "embed": false
+  },
+  {
+    "id": "toritien-salonki-kirkkonummi",
+    "name": "Toritien Salonki",
+    "area": "kirkkonummi",
+    "address": "Pitäjäntuvanpolku 3, 02400 Kirkkonummi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.kampaajasusanne.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "050 326 6727",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kampaajasusanne.com/",
+      "https://www.instagram.com/hairbysusannel/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/toritiensalonki",
+    "lat": 60.125115,
+    "lng": 24.435641,
+    "embed": false
+  },
+  {
+    "id": "rogo-barbershop-kirkkonummi",
+    "name": "Rogo Barbershop",
+    "area": "kirkkonummi",
+    "address": "Kirkkotallintie 4, Kirkkonummi",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://rogo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Lapset",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parranmuotoilu, perus",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rogo.fi/",
+    "sourceUrls": [
+      "https://rogo.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.123186,
+    "lng": 24.438853,
+    "embed": false
+  },
+  {
+    "id": "salon-satuhanna-kirkkonummi",
+    "name": "Salon Satuhanna",
+    "area": "kirkkonummi",
+    "address": "Gesterbyntie 41, 02400 Kirkkonummi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://salonsatuhanna.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "040 667 3989",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonsatuhanna.fi/",
+      "https://salonsatuhanna.fi/en",
+      "https://www.instagram.com/salonsatuhanna/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.128045,
+    "lng": 24.446717,
+    "embed": false
+  },
+  {
+    "id": "studio-hiuskia-kirkkonummi",
+    "name": "Parturi-kampaamo Studio HiusKia",
+    "area": "kirkkonummi",
+    "address": "Tinantorinkuja 2, 02430 Masala",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://hiuskia.fi/",
+    "bookingUrl": "https://hiuskia.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "0400 483 123",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutos",
+        "amount": 61,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hiuskia.fi/hinnasto/",
+    "sourceUrls": [
+      "https://hiuskia.fi/",
+      "https://hiuskia.fi/hinnasto/",
+      "https://www.instagram.com/studiohiuskia/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.159522,
+    "lng": 24.535016,
+    "embed": true
+  },
+  {
+    "id": "tuula-sivonen-kirkkonummi",
+    "name": "Parturi-Kampaamo Tuula Sivonen / Kauneushoitola",
+    "area": "kirkkonummi",
+    "address": "Pyssysepänkaari 3, 02430 Masala",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.pktuulasivonen.fi/",
+    "bookingUrl": "https://www.pktuulasivonen.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "09 297 5660",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.pktuulasivonen.fi/",
+      "https://www.pktuulasivonen.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.161609,
+    "lng": 24.534102,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "asan-hiuspalvelut-kirkkonummi",
+    "name": "Åsa'N Hiuspalvelut",
+    "area": "kirkkonummi",
+    "address": "Tinantie 1B 30, 02430 Masala",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.xn--sanhiuspalvelut-glb.fi/",
+    "bookingUrl": "https://www.xn--sanhiuspalvelut-glb.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.xn--sanhiuspalvelut-glb.fi/",
+      "https://www.xn--sanhiuspalvelut-glb.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.1588,
+    "lng": 24.534283,
+    "embed": true
+  },
+  {
+    "id": "mariannen-salonki-kirkkonummi",
+    "name": "Mariannen Salonki",
+    "area": "kirkkonummi",
+    "address": "Eerikinkartanontie 2, 02880 Veikkola",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.mariannensalonki.com/",
+    "bookingUrl": "https://booksalon.fi/parturi-kampaamo-mariannen-salonki",
+    "bookingPlatform": "booksalon",
+    "phone": "040 668 5582",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamotyö",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturityö/tasaus",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Fadeleikkaus",
+        "amount": 46,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mariannensalonki.com/hinnasto",
+    "sourceUrls": [
+      "http://www.mariannensalonki.com/",
+      "https://www.mariannensalonki.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/people/Mariannen-Salonki/100063582400705/",
+    "lat": 60.269809,
+    "lng": 24.44265,
+    "embed": true
+  },
+  {
+    "id": "alonia-kirkkonummi",
+    "name": "Alonia kampaamo",
+    "area": "kirkkonummi",
+    "address": "Turuntie 555, 02880 Veikkola",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://aloniaecohair.com/pages/alonia-kampaamo",
+    "bookingUrl": "https://booksalon.fi/alonia",
+    "bookingPlatform": "booksalon",
+    "phone": "0400 406 885",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus (sis. pesun ja föönauksen)",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus, muodonmuutos",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kasvivärjäys ja leikkaus, lyhyet hiukset",
+        "amount": 125,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://aloniaecohair.com/pages/alonia-kampaamo-hinnat",
+    "sourceUrls": [
+      "https://aloniaecohair.com/pages/alonia-kampaamo",
+      "https://aloniaecohair.com/pages/alonia-kampaamo-hinnat",
+      "https://www.instagram.com/aloniaecohair/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100087936330536",
+    "lat": 60.274202,
+    "lng": 24.423229,
+    "embed": true
+  },
+  {
+    "id": "hierontakulma-veikkola-kirkkonummi",
+    "name": "Hierontakulma Veikkola",
+    "area": "kirkkonummi",
+    "address": "Koskentie 3, 02880 Veikkola",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hierontakulma.fi/",
+    "bookingUrl": "https://www.hierontakulma.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "044 333 3977",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta ja urheiluhieronta 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta ja urheiluhieronta 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta ja urheiluhieronta 90 min",
+        "amount": 91,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hierontakulma.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.hierontakulma.fi/",
+      "https://www.hierontakulma.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "http://www.facebook.com/hierontakulmaveikkola",
+    "lat": 60.269499,
+    "lng": 24.443645,
+    "embed": true
+  },
+  {
+    "id": "hoitohuone-cepheus-kirkkonummi",
+    "name": "Hoitohuone Cepheus",
+    "area": "kirkkonummi",
+    "address": "Hirsalantie 11, 02420 Kirkkonummi",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://cepheus.fi/",
+    "bookingUrl": "https://cepheus.fi/sahkoinen-ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "045 227 8422",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cepheus.fi/services-rates/",
+    "sourceUrls": [
+      "https://cepheus.fi/",
+      "https://cepheus.fi/services-rates/",
+      "https://cepheus.fi/sijainti-ja-yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.130688,
+    "lng": 24.51396,
+    "embed": true
+  }
+]

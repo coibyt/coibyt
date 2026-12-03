@@ -1,0 +1,838 @@
+[
+  {
+    "id": "fire-head-kerava",
+    "name": "Parturi Kampaamo Fire Head Oy",
+    "area": "kerava",
+    "address": "Kauppakaari 6, 04200 Kerava",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.firehead.fi/",
+    "bookingUrl": "https://www.firehead.fi/ajanvaraus",
+    "bookingPlatform": "other",
+    "phone": "09 275 2995",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsienpidennys",
+        "amount": 122,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennys",
+        "amount": 145,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelirakennekynnet",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuuma-/kylmäkivihieronta 45 min",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuuma-/kylmäkivihieronta 60 min",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Pikakasvohoito 45 min",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Puhdistava kasvohoito 60 min",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito 120 min",
+        "amount": 112,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Super Cut, naiset",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Trend Cut, naiset",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Express Cut, miehet",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Super Cut, miehet",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki 45 min",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Ilta-/juhlameikki 1 h",
+        "amount": 64,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki 1 h (sis. koemeikin)",
+        "amount": 98,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.firehead.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.firehead.fi/",
+      "https://www.firehead.fi/hinnasto",
+      "https://www.firehead.fi/documents/Fire_Head_Menu_Hinnasto_2026.pdf",
+      "https://www.firehead.fi/kerava"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/FireHeadOy/",
+    "lat": 60.403028,
+    "lng": 25.101221,
+    "embed": true
+  },
+  {
+    "id": "meribel-beauty-kerava",
+    "name": "Meribel Beauty",
+    "area": "kerava",
+    "address": "Kirvesmiehentie 3, Kerava",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://meribelbeauty.com/",
+    "bookingUrl": "https://meribelbeauty.com/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "045 349 8700",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset ripsienpidennykset",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset uudet",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uudet",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet, lyhyt",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Imukuppihieronta 30 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Intialainen päähieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hemmotteleva kasvohoito",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 129,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://meribelbeauty.com/hinnasto/",
+    "sourceUrls": [
+      "https://meribelbeauty.com/",
+      "https://meribelbeauty.com/hinnasto/",
+      "https://meribelbeauty.com/ota-yhteytta/",
+      "https://www.instagram.com/meribelbeauty/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/meribelbeauty/",
+    "lat": 60.405785,
+    "lng": 25.092665,
+    "embed": true
+  },
+  {
+    "id": "geishan-kynnet-kauneus-kerava",
+    "name": "Geishan Kynnet Kauneus",
+    "area": "kerava",
+    "address": "Aleksis Kiven tie 14, 04200 Kerava",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.geishankynnet.fi/",
+    "bookingUrl": "https://varaa.timma.fi/geishankynnetkauneus",
+    "bookingPlatform": "timma",
+    "phone": "040 151 8525",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet/huolto",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Niska-hartiaseudun hieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Koko selän hieronta 75 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokovartalohieronta 90 min",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Phytomer Hydra Originel syväkosteuttava erikoiskasvohoito",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.geishankynnet.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.geishankynnet.fi/",
+      "https://www.geishankynnet.fi/hinnasto/",
+      "https://www.instagram.com/geishankynnetkauneus/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/geishankynnet.fi",
+    "lat": 60.40092,
+    "lng": 25.098586,
+    "embed": true
+  },
+  {
+    "id": "midas-ihonhoitokeskus-kerava",
+    "name": "MiDaS Ihonhoitokeskus",
+    "area": "kerava",
+    "address": "Paasikivenkatu 14, 04200 Kerava",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.midas.fi/",
+    "bookingUrl": "https://www.midas.fi/index.php/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "010 3200 410",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Midas Touch",
+        "amount": 99,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Nuorisokasvohoito",
+        "amount": 79,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Bioline Primaluce",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Shellac kestolakkaus",
+        "amount": 59,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.midas.fi/index.php/palvelut/perinteiset-kasvohoidot",
+    "sourceUrls": [
+      "https://www.midas.fi/",
+      "https://www.midas.fi/index.php/palvelut/perinteiset-kasvohoidot",
+      "https://www.midas.fi/index.php/palvelut/manikyyrit-ja-pedikyyrit"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.406,
+    "lng": 25.103663,
+    "embed": false
+  },
+  {
+    "id": "las-nails-kerava",
+    "name": "LaS-nails",
+    "area": "kerava",
+    "address": "Koulukuja 1, 04200 Kerava",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://las-nails.fi/",
+    "bookingUrl": "https://booksalon.fi/las-nails",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, sis. manikyyri",
+        "amount": 76,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet + geelilakkaus",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://las-nails.fi/hinnasto/",
+    "sourceUrls": [
+      "https://las-nails.fi/",
+      "https://las-nails.fi/hinnasto/",
+      "https://www.instagram.com/las_nails_kerava/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/LaS-nails-206855636425361",
+    "lat": 60.405094,
+    "lng": 25.097248,
+    "embed": true
+  },
+  {
+    "id": "hairlekiini-karuselli-kerava",
+    "name": "Hairlekiini Kerava",
+    "area": "kerava",
+    "address": "Kauppakaari 10, 04200 Kerava",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hairlekiini.fi/parturi-kampaamot/kerava",
+    "bookingUrl": "https://booksalon.fi/hairlekiini-kerava",
+    "bookingPlatform": "booksalon",
+    "phone": "010 279 0877",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten siistimisleikkaus, sis. hiusten pesun",
+        "amount": 54,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyvivärjäys, sis. leikkauksen",
+        "amount": 112,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus, sis. hiusten pesun",
+        "amount": 37.9,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairlekiini.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.hairlekiini.fi/parturi-kampaamot/kerava",
+      "https://www.hairlekiini.fi/hinnasto/",
+      "https://www.instagram.com/hairlekiini/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Hairlekiini/",
+    "lat": 60.402986,
+    "lng": 25.099473,
+    "embed": true
+  },
+  {
+    "id": "steluxe-kerava",
+    "name": "Kampaamo Steluxe",
+    "area": "kerava",
+    "address": "Sibeliuksentie 21, 04200 Kerava",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.steluxe.fi/",
+    "bookingUrl": "https://www.steluxe.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "046 620 7859",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.steluxe.fi/",
+      "https://www.steluxe.fi/palvelut",
+      "https://www.instagram.com/steluxe_kampaamo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hairbykairita",
+    "lat": 60.406357,
+    "lng": 25.096301,
+    "embed": true
+  },
+  {
+    "id": "saletti-kerava",
+    "name": "Saletti parturi-kampaamo",
+    "area": "kerava",
+    "address": "Santaniitynkatu 4, 04250 Kerava",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.salettiparturikampaamo.com/",
+    "bookingUrl": "https://www.salettiparturikampaamo.com/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "040 741 4809",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Muotoon leikkaus",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturointi",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Arkimeikki",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhla-/iltameikki",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salettiparturikampaamo.com/palvelut-ja-hinnasto",
+    "sourceUrls": [
+      "https://www.salettiparturikampaamo.com/",
+      "https://www.salettiparturikampaamo.com/palvelut-ja-hinnasto",
+      "https://www.instagram.com/salettiparturikampaamo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://facebook.com/salettiparturikampaamo",
+    "lat": 60.397731,
+    "lng": 25.109808,
+    "embed": false
+  },
+  {
+    "id": "hiustalo-kerava",
+    "name": "Hiustalo Kerava",
+    "area": "kerava",
+    "address": "Nikonkatu 1, 04200 Kerava",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiustalo.fi/liikkeet/hiustalo-kerava",
+    "bookingUrl": "https://www.varaaheti.fi/hiustalo/fi/kerava/kampaamo",
+    "bookingPlatform": "varaaheti",
+    "phone": "09 274 2700",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiustalo.fi/liikkeet/hiustalo-kerava",
+      "https://www.instagram.com/hiustalo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Hiustalo-1104111579618356/",
+    "lat": 60.400236,
+    "lng": 25.101335,
+    "embed": true
+  },
+  {
+    "id": "hiusstudio13-kerava",
+    "name": "HiusStudio13",
+    "area": "kerava",
+    "address": "Eerontie 3, 04200 Kerava",
+    "services": [
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "https://www.hiusstudio13.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hiusstudio13",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusstudio13.fi/",
+      "https://www.hiusstudio13.fi/tietoa-meista/",
+      "https://www.instagram.com/hiusstudio13/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.401565,
+    "lng": 25.09928,
+    "embed": true
+  },
+  {
+    "id": "jonnan-hiuskulma-kerava",
+    "name": "Jonnan Hiuskulma",
+    "area": "kerava",
+    "address": "Ratatie 24, 04220 Kerava",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.jonnanhiuskulma.fi/",
+    "bookingUrl": "https://www.jonnanhiuskulma.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jonnanhiuskulma.fi/",
+      "https://www.jonnanhiuskulma.fi/palvelut",
+      "https://www.instagram.com/jonnanhiuskulma/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Jonnan-Hiuskulma-510968816352445/",
+    "lat": 60.401866,
+    "lng": 25.146925,
+    "embed": true
+  },
+  {
+    "id": "vision-kerava",
+    "name": "Parturi-kampaamo Vision Kerava",
+    "area": "kerava",
+    "address": "Kauppakaari 8, 04200 Kerava",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.parturikampaamovision.fi/",
+    "bookingUrl": "https://www.parturikampaamovision.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "09 294 7191",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.parturikampaamovision.fi/palvelut",
+      "https://www.instagram.com/visionkerava/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.403207,
+    "lng": 25.100115,
+    "embed": true,
+    "facebook": "https://www.facebook.com/visionkerava"
+  },
+  {
+    "id": "parturi-kampaamo-anne-wallenius-kerava",
+    "name": "Parturi-kampaamo Anne Wallenius",
+    "area": "kerava",
+    "address": "Paasikivenkatu 13, 04200 Kerava",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://wallet.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Naisten leikkaus",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Naisten leikkaus (pesulla)",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Miesten hiustenleikkaus",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Miesten hiustenleikkaus (pesulla)",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://wallet.fi/",
+    "sourceUrls": [
+      "https://wallet.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.405704,
+    "lng": 25.104327,
+    "embed": false
+  },
+  {
+    "id": "la-boutiq-kerava",
+    "name": "Kampaamo-Parturi La Boutiq",
+    "area": "kerava",
+    "address": "Paasikivenkatu 4, 04200 Kerava",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.laboutiq.fi/",
+    "bookingUrl": "https://timma.fi/reservation/www.laboutiq.fi",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värit",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.laboutiq.fi/kampaamo-parturi",
+    "sourceUrls": [
+      "https://www.laboutiq.fi/",
+      "https://www.laboutiq.fi/kampaamo-parturi"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/La-Boutiq-282069465256512/",
+    "lat": 60.403926,
+    "lng": 25.101285,
+    "embed": true
+  },
+  {
+    "id": "hyvan-olon-polku-kerava",
+    "name": "Hyvän Olon Polku",
+    "area": "kerava",
+    "address": "Kuparisepänkatu 2, 04250 Kerava",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hyvanolonpolku.fi/",
+    "bookingUrl": "https://hyvanolonpolku.fi/yhteystiedot/",
+    "bookingPlatform": "own",
+    "phone": "040 583 7210",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 50 min",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 75 min",
+        "amount": 87,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hyvanolonpolku.fi/hinnasto/",
+    "sourceUrls": [
+      "https://hyvanolonpolku.fi/",
+      "https://hyvanolonpolku.fi/hinnasto/",
+      "https://www.instagram.com/hyvanolonpolku/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hyvanolonpolkufi/",
+    "lat": 60.402135,
+    "lng": 25.109433,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "hierontabox-kerava",
+    "name": "Hierontabox",
+    "area": "kerava",
+    "address": "Kauppakaari 8, 2. krs, Kerava",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.hierontabox.fi/",
+    "bookingUrl": "https://vello.fi/hierontabox/hierontabox",
+    "bookingPlatform": "other",
+    "phone": "040 128 1386",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 84,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.hierontabox.fi/",
+    "sourceUrls": [
+      "http://www.hierontabox.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100077066466539",
+    "lat": 60.403207,
+    "lng": 25.100115,
+    "embed": true
+  },
+  {
+    "id": "etela-suomen-hierontapalvelu-kerava",
+    "name": "Etelä-Suomen Hierontapalvelu",
+    "area": "kerava",
+    "address": "Prisma 2. krs, Kauppakaari 2, 04200 Kerava",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.etelasuomenhierontapalvelu.fi/",
+    "bookingUrl": "https://vello.fi/etela-suomen-hierontapalvelu",
+    "bookingPlatform": "other",
+    "phone": "040 578 3526",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen/urheiluhieronta 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen/urheiluhieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen/urheiluhieronta 90 min",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.etelasuomenhierontapalvelu.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.etelasuomenhierontapalvelu.fi/hinnasto",
+      "https://www.etelasuomenhierontapalvelu.fi/yhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.401603,
+    "lng": 25.103576,
+    "embed": true
+  }
+]

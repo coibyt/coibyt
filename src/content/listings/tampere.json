@@ -33,7 +33,9 @@
     ],
     "priceSourceUrl": "https://ilash.fi/pricelist/",
     "sourceUrls": [
-      "https://ilash.fi/pricelist/"
+      "https://ilash.fi/pricelist/",
+      "https://www.instagram.com/ilash_tampere/",
+      "https://www.tiktok.com/@ilashtampere"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.497978,
@@ -75,7 +77,8 @@
     "priceSourceUrl": "https://www.8aisti.com/ripsipidennykset/",
     "sourceUrls": [
       "https://www.8aisti.com/ripsipidennykset/",
-      "https://www.8aisti.com/nettiajanvaraus/"
+      "https://www.8aisti.com/nettiajanvaraus/",
+      "https://www.instagram.com/kahdeksasaisti/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.502777,
@@ -179,12 +182,14 @@
     "priceSourceUrl": "https://hiletampere.fi/ripset-kulmat-kynsipalvelut",
     "sourceUrls": [
       "https://hiletampere.fi/ripset-kulmat-kynsipalvelut",
-      "https://hiletampere.fi/kampaukset-ja-meikkaukset"
+      "https://hiletampere.fi/kampaukset-ja-meikkaukset",
+      "https://www.instagram.com/hiletampere/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.495032,
     "lng": 23.753564,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/hiletampere"
   },
   {
     "id": "changling-tampere-keskusta",
@@ -235,12 +240,14 @@
     "sourceUrls": [
       "https://www.changling.fi/kasvot/ripsienpidennykset/",
       "https://www.changling.fi/hinnasto/",
-      "https://www.changling.fi/yhteystiedot/"
+      "https://www.changling.fi/yhteystiedot/",
+      "https://www.instagram.com/changlingtampere/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.499512,
     "lng": 23.754369,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/163715896987449"
   },
   {
     "id": "7-taivas-tampere-keskusta",
@@ -276,7 +283,8 @@
     ],
     "priceSourceUrl": "https://www.7-taivas.com/ripset/",
     "sourceUrls": [
-      "https://www.7-taivas.com/ripset/"
+      "https://www.7-taivas.com/ripset/",
+      "https://www.instagram.com/7taivas/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.49675,
@@ -366,7 +374,8 @@
     ],
     "priceSourceUrl": "https://studiosara.fi/",
     "sourceUrls": [
-      "https://studiosara.fi/"
+      "https://studiosara.fi/",
+      "https://www.instagram.com/kauneusstudiosara/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.497318,
@@ -459,7 +468,9 @@
     ],
     "priceSourceUrl": "https://bluelagoon.fi/liikkeet/tampere/blue-lagoon-tampere-kaleva/",
     "sourceUrls": [
-      "https://bluelagoon.fi/liikkeet/tampere/blue-lagoon-tampere-kaleva/"
+      "https://bluelagoon.fi/liikkeet/tampere/blue-lagoon-tampere-kaleva/",
+      "https://www.instagram.com/bluelagoonbeauty/",
+      "https://www.tiktok.com/@bluelagoonbeautyfi"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.493611,
@@ -563,7 +574,8 @@
       "https://jadeia.fi/kynsi-ja-kasihoitotampereen-lielahdessa/",
       "https://jadeia.fi/hieronta-tampereen-lielahdessa/",
       "https://jadeia.fi/",
-      "https://jadeia.fi/kasvohoito-tampere-lielahti/"
+      "https://jadeia.fi/kasvohoito-tampere-lielahti/",
+      "https://www.instagram.com/kauneushoitolajadeia/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.517329,
@@ -628,7 +640,9 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://www.velvetbeautylounge.fi/kynsipalvelut"
+      "https://www.velvetbeautylounge.fi/kynsipalvelut",
+      "https://www.instagram.com/velvetbeautylounge.tre/",
+      "https://www.tiktok.com/@velvetbeautylounge.tre"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.499608,
@@ -669,7 +683,9 @@
     ],
     "priceSourceUrl": "https://margaretbeautycare.fi/services/kynnet.html",
     "sourceUrls": [
-      "https://margaretbeautycare.fi/services/kynnet.html"
+      "https://margaretbeautycare.fi/services/kynnet.html",
+      "https://www.instagram.com/margaretkaunis/",
+      "https://www.tiktok.com/@margaretbeautycare"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.494894,
@@ -744,7 +760,8 @@
     "priceSourceUrl": "https://www.beautybakery.fi/hinnasto",
     "sourceUrls": [
       "https://www.beautybakery.fi/hinnasto",
-      "https://www.beautybakery.fi/"
+      "https://www.beautybakery.fi/",
+      "https://www.instagram.com/kauneushoitolabeautybakery/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.500708,
@@ -767,7 +784,9 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://mysticbeauty.fi/kynsipalvelut/"
+      "https://mysticbeauty.fi/kynsipalvelut/",
+      "https://www.instagram.com/maibeauty.fi/",
+      "https://www.tiktok.com/@maibeautyshop"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.501041,
@@ -873,7 +892,8 @@
     ],
     "priceSourceUrl": "https://www.moverest.fi/palvelut/hieronta-tampere",
     "sourceUrls": [
-      "https://www.moverest.fi/palvelut/hieronta-tampere"
+      "https://www.moverest.fi/palvelut/hieronta-tampere",
+      "https://www.instagram.com/moverestfi/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.493158,
@@ -915,7 +935,8 @@
     ],
     "priceSourceUrl": "https://www.moverest.fi/palvelut/hieronta-tampere",
     "sourceUrls": [
-      "https://www.moverest.fi/palvelut/hieronta-tampere"
+      "https://www.moverest.fi/palvelut/hieronta-tampere",
+      "https://www.instagram.com/moverestfi/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.496136,
@@ -998,7 +1019,8 @@
     ],
     "priceSourceUrl": "https://www.japlin.fi/hinnasto",
     "sourceUrls": [
-      "https://www.japlin.fi/hinnasto"
+      "https://www.japlin.fi/hinnasto",
+      "https://www.instagram.com/hoitolajaplin/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.498032,
@@ -1041,7 +1063,8 @@
     "priceSourceUrl": "https://fysioavain.fi/hinnasto/",
     "sourceUrls": [
       "https://fysioavain.fi/hinnasto/",
-      "https://fysioavain.fi/fysioavain-yhteystiedot/"
+      "https://fysioavain.fi/fysioavain-yhteystiedot/",
+      "https://www.instagram.com/fysioavain.oy/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.519954,
@@ -1247,7 +1270,8 @@
     "priceSourceUrl": "https://www.relahierojat.fi/hinnasto/",
     "sourceUrls": [
       "https://www.relahierojat.fi/hieronta/tampere/hieronta-tampere-tullintori-2-krs/",
-      "https://www.relahierojat.fi/hinnasto/"
+      "https://www.relahierojat.fi/hinnasto/",
+      "https://www.instagram.com/relahierojat/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.496931,
@@ -1289,7 +1313,8 @@
     "priceSourceUrl": "https://www.relahierojat.fi/hinnasto/",
     "sourceUrls": [
       "https://www.relahierojat.fi/hieronta/tampere/hieronta-tampere-kaleva/",
-      "https://www.relahierojat.fi/hinnasto/"
+      "https://www.relahierojat.fi/hinnasto/",
+      "https://www.instagram.com/relahierojat/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.497392,
@@ -1393,7 +1418,8 @@
     "priceSourceUrl": "https://www.hehkunlahde.fi/hinnasto/",
     "sourceUrls": [
       "https://www.hehkunlahde.fi/",
-      "https://www.hehkunlahde.fi/hinnasto/"
+      "https://www.hehkunlahde.fi/hinnasto/",
+      "https://www.instagram.com/hehkunlahde/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.499384,
@@ -1521,7 +1547,8 @@
     "priceSourceUrl": "https://kauneushuoneomenankukka.fi/hinnasto/",
     "sourceUrls": [
       "https://kauneushuoneomenankukka.fi/",
-      "https://kauneushuoneomenankukka.fi/hinnasto/"
+      "https://kauneushuoneomenankukka.fi/hinnasto/",
+      "https://www.instagram.com/kauneushuoneomenankukka/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.500386,
@@ -1676,7 +1703,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.studiocava.fi/",
-      "https://www.studiocava.fi/palvelut"
+      "https://www.studiocava.fi/palvelut",
+      "https://www.instagram.com/studiocavaoy/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.500044,
@@ -1737,7 +1765,8 @@
     ],
     "priceSourceUrl": "https://esce.fi/",
     "sourceUrls": [
-      "https://esce.fi/"
+      "https://esce.fi/",
+      "https://www.instagram.com/escehair/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.498764,
@@ -1780,7 +1809,8 @@
     "priceSourceUrl": "https://koreus.fi/hinnasto/",
     "sourceUrls": [
       "https://koreus.fi/",
-      "https://koreus.fi/hinnasto/"
+      "https://koreus.fi/hinnasto/",
+      "https://www.instagram.com/koreusdesignhair/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.499178,
@@ -1860,12 +1890,14 @@
     "priceSourceUrl": "https://www.hiusstudiokristiina.fi/kampaamo/",
     "sourceUrls": [
       "https://www.hiusstudiokristiina.fi/",
-      "https://www.hiusstudiokristiina.fi/kampaamo/"
+      "https://www.hiusstudiokristiina.fi/kampaamo/",
+      "https://www.instagram.com/hiusstudio_kristiina/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.49601,
     "lng": 23.807996,
-    "embed": true
+    "embed": true,
+    "facebook": "https://www.facebook.com/profile.php?id=100027948925920"
   },
   {
     "id": "factory-hair-and-beauty-kaleva",
@@ -1921,7 +1953,8 @@
     "priceSourceUrl": "https://factoryhairbeauty.fi/hinnasto/",
     "sourceUrls": [
       "https://factoryhairbeauty.fi/",
-      "https://factoryhairbeauty.fi/hinnasto/"
+      "https://factoryhairbeauty.fi/hinnasto/",
+      "https://www.instagram.com/factoryhairbeauty/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.497318,
@@ -1944,7 +1977,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://www.tukkasampo.fi/"
+      "https://www.tukkasampo.fi/",
+      "https://www.instagram.com/tukkasampo_/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.497774,
@@ -1982,7 +2016,8 @@
     "sourceUrls": [
       "https://prismaparturikampaamo.fi/",
       "https://prismaparturikampaamo.fi/hinnasto",
-      "https://prismaparturikampaamo.fi/toimipaikat"
+      "https://prismaparturikampaamo.fi/toimipaikat",
+      "https://www.instagram.com/kampaamopok/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.490982,
@@ -2020,7 +2055,8 @@
     "sourceUrls": [
       "https://prismaparturikampaamo.fi/",
       "https://prismaparturikampaamo.fi/hinnasto",
-      "https://prismaparturikampaamo.fi/toimipaikat"
+      "https://prismaparturikampaamo.fi/toimipaikat",
+      "https://www.instagram.com/kampaamopok/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.519852,
@@ -2082,7 +2118,8 @@
     "priceSourceUrl": "https://www.parturikampaamodiva.fi/hinnasto",
     "sourceUrls": [
       "https://www.parturikampaamodiva.fi/",
-      "https://www.parturikampaamodiva.fi/hinnasto"
+      "https://www.parturikampaamodiva.fi/hinnasto",
+      "https://www.instagram.com/parturikampaamodiva/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.518036,
@@ -2132,7 +2169,8 @@
     "priceSourceUrl": "https://www.hiustalo.fi/media/tiedostot/pdf/hinnasto_hiustalo-tampere-lielahti.pdf",
     "sourceUrls": [
       "https://www.hiustalo.fi/liikkeet/hiustalo-tampere-lielahti",
-      "https://www.hiustalo.fi/media/tiedostot/pdf/hinnasto_hiustalo-tampere-lielahti.pdf"
+      "https://www.hiustalo.fi/media/tiedostot/pdf/hinnasto_hiustalo-tampere-lielahti.pdf",
+      "https://www.instagram.com/hiustalo/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.514882,
@@ -2175,7 +2213,8 @@
     "priceSourceUrl": "https://hiusaga.fi/hinnasto-ja-ajanvaraus/",
     "sourceUrls": [
       "https://hiusaga.fi/",
-      "https://hiusaga.fi/hinnasto-ja-ajanvaraus/"
+      "https://hiusaga.fi/hinnasto-ja-ajanvaraus/",
+      "https://www.instagram.com/hiusaga/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.523595,
@@ -2283,7 +2322,9 @@
     "priceSourceUrl": "https://groom.fi/en/palvelut/",
     "sourceUrls": [
       "https://groom.fi/en/barber-location/tampere/",
-      "https://groom.fi/en/palvelut/"
+      "https://groom.fi/en/palvelut/",
+      "https://www.instagram.com/groomparturit/",
+      "https://www.tiktok.com/@groombarbers"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.497461,
@@ -2326,7 +2367,9 @@
     "priceSourceUrl": "https://groom.fi/en/palvelut/",
     "sourceUrls": [
       "https://groom.fi/en/barber-location/tampere/",
-      "https://groom.fi/en/palvelut/"
+      "https://groom.fi/en/palvelut/",
+      "https://www.instagram.com/groomparturit/",
+      "https://www.tiktok.com/@groombarbers"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.495089,
@@ -2612,7 +2655,8 @@
     "priceSourceUrl": "https://www.bronde.fi/palvelut",
     "sourceUrls": [
       "https://www.bronde.fi/palvelut",
-      "https://www.bronde.fi/yhteys"
+      "https://www.bronde.fi/yhteys",
+      "https://www.instagram.com/bronde.fi/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.496234,
@@ -2655,7 +2699,8 @@
     "priceSourceUrl": "https://glohair.fi/hinnasto/tampere/",
     "sourceUrls": [
       "https://glohair.fi/liikkeet/tampere/",
-      "https://glohair.fi/hinnasto/tampere/"
+      "https://glohair.fi/hinnasto/tampere/",
+      "https://www.instagram.com/glohairofficial/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.497005,
@@ -2698,7 +2743,8 @@
     "priceSourceUrl": "https://glohair.fi/hinnasto/tampere/",
     "sourceUrls": [
       "https://glohair.fi/liikkeet/tampere/",
-      "https://glohair.fi/hinnasto/tampere/"
+      "https://glohair.fi/hinnasto/tampere/",
+      "https://www.instagram.com/glohairofficial/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.504162,
@@ -2740,7 +2786,8 @@
     ],
     "priceSourceUrl": "https://studiominola.fi/palvelut/",
     "sourceUrls": [
-      "https://studiominola.fi/palvelut/"
+      "https://studiominola.fi/palvelut/",
+      "https://www.instagram.com/studiominola/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.494957,
@@ -2764,7 +2811,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.provo.fi/",
-      "https://www.provo.fi/palvelut-ja-hinnasto"
+      "https://www.provo.fi/palvelut-ja-hinnasto",
+      "https://www.instagram.com/provobeautylounge/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.494366,
@@ -2789,7 +2837,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.turkishbarber.fi/",
-      "https://www.turkishbarber.fi/our-services/"
+      "https://www.turkishbarber.fi/our-services/",
+      "https://www.instagram.com/turkish.barbershop/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.496319,
@@ -2812,7 +2861,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://holyboys.fi/"
+      "https://holyboys.fi/",
+      "https://www.instagram.com/holyboysbarbershop/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.496376,
@@ -2838,7 +2888,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://todayspa.fi/",
-      "https://todayspa.fi/kasvohoidot/"
+      "https://todayspa.fi/kasvohoidot/",
+      "https://www.instagram.com/todayspa_fi/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.501331,
@@ -2914,7 +2965,8 @@
     "sourceUrls": [
       "https://www.lumopiste.fi/",
       "https://www.lumopiste.fi/yhteystiedot/",
-      "https://www.lumopiste.fi/palvelut-ja-hinnasto/"
+      "https://www.lumopiste.fi/palvelut-ja-hinnasto/",
+      "https://www.instagram.com/lumopiste/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.496994,
@@ -2939,7 +2991,8 @@
     "sourceUrls": [
       "https://kampaamoiisa.fi/",
       "https://kampaamoiisa.fi/yhteystiedot/",
-      "https://kampaamoiisa.fi/hinnasto/"
+      "https://kampaamoiisa.fi/hinnasto/",
+      "https://www.instagram.com/kampaamoiisa/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.501499,
@@ -2965,7 +3018,8 @@
     "sourceUrls": [
       "https://hehkumo.com/",
       "https://hehkumo.com/yhteystiedot/",
-      "https://hehkumo.com/hoidot-naisille/"
+      "https://hehkumo.com/hoidot-naisille/",
+      "https://www.instagram.com/hehkumo_tampere/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.495174,
@@ -2991,7 +3045,8 @@
     "sourceUrls": [
       "https://www.jonesbarber.fi/",
       "https://www.jonesbarber.fi/yhteystiedot",
-      "https://www.jonesbarber.fi/palvelut"
+      "https://www.jonesbarber.fi/palvelut",
+      "https://www.instagram.com/jonesmiestenparturi/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.499268,
@@ -3016,7 +3071,9 @@
     "sourceUrls": [
       "https://mroom.com/fi/parturit/tampere/hervanta/",
       "https://mroom.com/brand/fi/yhteystiedot/",
-      "https://mroom.com/fi/palvelut/"
+      "https://mroom.com/fi/palvelut/",
+      "https://www.instagram.com/mroom_official/",
+      "https://www.tiktok.com/@mroom_official"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.451744,
@@ -3041,7 +3098,8 @@
     "sourceUrls": [
       "https://www.hairlekiini.fi/parturi-kampaamot/tampere-duo/",
       "https://www.hairlekiini.fi/yhteystiedot/",
-      "https://www.hairlekiini.fi/hinnasto/"
+      "https://www.hairlekiini.fi/hinnasto/",
+      "https://www.instagram.com/hairlekiini/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.450706,
@@ -3066,7 +3124,8 @@
     "sourceUrls": [
       "https://www.hiustalo.fi/",
       "https://www.hiustalo.fi/yhteystiedot",
-      "https://www.hiustalo.fi/palvelut"
+      "https://www.hiustalo.fi/palvelut",
+      "https://www.instagram.com/hiustalo/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.476158,
@@ -3166,7 +3225,8 @@
     "sourceUrls": [
       "https://www.hiustaikapiiri.com/",
       "https://www.hiustaikapiiri.com/yhteystiedot.html",
-      "https://www.hiustaikapiiri.com/hinnasto.html"
+      "https://www.hiustaikapiiri.com/hinnasto.html",
+      "https://www.instagram.com/hiusjakauneushuonetaikapiiri/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.504799,
@@ -3190,7 +3250,9 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://thebladehair.com/"
+      "https://thebladehair.com/",
+      "https://www.instagram.com/thebladehairlounge/",
+      "https://www.tiktok.com/@blade.hair"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.473293,
@@ -3213,7 +3275,9 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://timelessbarbershop.fi/"
+      "https://timelessbarbershop.fi/",
+      "https://www.instagram.com/timeless.barbershop/",
+      "https://www.tiktok.com/@timeless.barbersh"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.496861,
@@ -3262,7 +3326,8 @@
     "sourceUrls": [
       "https://www.elinak.fi/",
       "https://www.elinak.fi/yhteystiedot/",
-      "https://www.elinak.fi/hinnasto/"
+      "https://www.elinak.fi/hinnasto/",
+      "https://www.instagram.com/meikkistudioelinak/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.496868,
@@ -3289,7 +3354,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.estradi.net/",
-      "https://www.estradi.net/palvelut"
+      "https://www.estradi.net/palvelut",
+      "https://www.instagram.com/estradi_tampere/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.497952,
@@ -3339,7 +3405,8 @@
     "sourceUrls": [
       "https://hoitolakajo.fi/",
       "https://hoitolakajo.fi/yhteystiedot/",
-      "https://hoitolakajo.fi/hinnasto/"
+      "https://hoitolakajo.fi/hinnasto/",
+      "https://www.instagram.com/hoitolakajo/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.483009,
@@ -3387,7 +3454,8 @@
     "sourceUrls": [
       "https://ekokampaamohavu.fi/",
       "https://ekokampaamohavu.fi/yhteystiedot/",
-      "https://ekokampaamohavu.fi/hinnasto/"
+      "https://ekokampaamohavu.fi/hinnasto/",
+      "https://www.instagram.com/ekokampaamo_havu/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.500462,
@@ -3411,7 +3479,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://www.studiohue.fi/"
+      "https://www.studiohue.fi/",
+      "https://www.instagram.com/studiohuetampere/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.47427,
@@ -3436,7 +3505,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://www.ekoparturikampaamokoivu.com/"
+      "https://www.ekoparturikampaamokoivu.com/",
+      "https://www.instagram.com/ekoparturikampaamokoivu/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.497795,
@@ -3486,7 +3556,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://okishairstyle.fi/",
-      "https://okishairstyle.fi/yhteystiedot/"
+      "https://okishairstyle.fi/yhteystiedot/",
+      "https://www.instagram.com/okishairstyle/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.496181,
@@ -3513,7 +3584,8 @@
     "sourceUrls": [
       "https://www.thespotlight.fi/",
       "https://www.thespotlight.fi/yhteystiedot",
-      "https://www.thespotlight.fi/palvelut"
+      "https://www.thespotlight.fi/palvelut",
+      "https://www.instagram.com/thespotlight_tre/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.495674,
@@ -3565,7 +3637,8 @@
     "sourceUrls": [
       "https://www.ekokampaamolahde.com/",
       "https://www.ekokampaamolahde.com/yhteystiedot",
-      "https://www.ekokampaamolahde.com/hinnasto"
+      "https://www.ekokampaamolahde.com/hinnasto",
+      "https://www.instagram.com/ekokampaamolahde/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.495636,
@@ -3640,7 +3713,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.kauneuslaakso.fi/",
-      "https://www.kauneuslaakso.fi/palvelut-ja-hinnasto"
+      "https://www.kauneuslaakso.fi/palvelut-ja-hinnasto",
+      "https://www.instagram.com/kauneuslaakso/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.502064,
@@ -3665,7 +3739,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://zeni.fi/"
+      "https://zeni.fi/",
+      "https://www.instagram.com/zeni_hair_beauty/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.497963,
@@ -3689,7 +3764,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.salonroce.com/",
-      "https://www.salonroce.com/yhteystiedot"
+      "https://www.salonroce.com/yhteystiedot",
+      "https://www.instagram.com/salonroce/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.501072,
@@ -3719,7 +3795,9 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.studiofeelit.fi/",
-      "https://www.studiofeelit.fi/hinnasto/levi/"
+      "https://www.studiofeelit.fi/hinnasto/levi/",
+      "https://www.instagram.com/studiofeelit/",
+      "https://www.tiktok.com/@studiofeelit"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.500595,
@@ -3743,7 +3821,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://studiobling.fi/",
-      "https://studiobling.fi/palvelut/"
+      "https://studiobling.fi/palvelut/",
+      "https://www.instagram.com/studioblingtampere/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.500214,
@@ -3767,7 +3846,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.kauneuspistemilva.com/",
-      "https://www.kauneuspistemilva.com/contact"
+      "https://www.kauneuspistemilva.com/contact",
+      "https://www.instagram.com/kauneuspistemilva/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.498188,
@@ -3792,7 +3872,8 @@
     "sourceUrls": [
       "https://klinikkakariniemi.fi/",
       "https://klinikkakariniemi.fi/yhteystiedot/",
-      "https://klinikkakariniemi.fi/palvelut/"
+      "https://klinikkakariniemi.fi/palvelut/",
+      "https://www.instagram.com/ihonhoitoklinikkakariniemi/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.500591,
@@ -3843,7 +3924,8 @@
     "sourceUrls": [
       "https://www.stylegravity.fi/",
       "https://www.stylegravity.fi/hinnasto",
-      "https://www.stylegravity.fi/palvelut"
+      "https://www.stylegravity.fi/palvelut",
+      "https://www.instagram.com/stylegravity/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.47678,
@@ -3894,7 +3976,8 @@
     "sourceUrls": [
       "https://www.studioanastasia.fi/",
       "https://www.studioanastasia.fi/hinnasto/",
-      "https://www.studioanastasia.fi/palvelut/"
+      "https://www.studioanastasia.fi/palvelut/",
+      "https://www.instagram.com/studioanastasiatampere/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.502239,
@@ -3918,7 +4001,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.saritamattila.com/varaa",
-      "https://www.saritamattila.com/hoidot"
+      "https://www.saritamattila.com/hoidot",
+      "https://www.instagram.com/kosmetologi_sarita/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.496845,
@@ -3968,7 +4052,8 @@
     "sourceUrls": [
       "https://www.beauteinkeri.fi/",
       "https://www.beauteinkeri.fi/yhteystiedot",
-      "https://www.beauteinkeri.fi/palvelut"
+      "https://www.beauteinkeri.fi/palvelut",
+      "https://www.instagram.com/beautealainkeri/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.498158,
@@ -3993,7 +4078,8 @@
     "sourceUrls": [
       "https://www.laroca.fi/",
       "https://www.laroca.fi/yhteystiedot",
-      "https://www.laroca.fi/kampaamopalvelut"
+      "https://www.laroca.fi/kampaamopalvelut",
+      "https://www.instagram.com/laroca.fi/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.505123,
@@ -4042,7 +4128,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "http://www.circleofexcellence.rocks/varaa-aika/",
-      "https://www.circleofexcellence.rocks/hinnasto/"
+      "https://www.circleofexcellence.rocks/hinnasto/",
+      "https://www.instagram.com/circle_of_excellence_tampere/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.49445,
@@ -4069,7 +4156,8 @@
     "sourceUrls": [
       "https://www.nicestyle.fi/",
       "https://www.nicestyle.fi/hinnasto.html",
-      "https://www.nicestyle.fi/hoidot-kahdelle.html"
+      "https://www.nicestyle.fi/hoidot-kahdelle.html",
+      "https://www.instagram.com/nicestyle_tampere/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.471664,
@@ -4147,7 +4235,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.lumova.fi/",
-      "https://www.lumova.fi/palvelut-ja-hinnat/"
+      "https://www.lumova.fi/palvelut-ja-hinnat/",
+      "https://www.instagram.com/lumovakk/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.491394,
@@ -4172,7 +4261,8 @@
     "sourceUrls": [
       "https://www.fanfaari.fi/",
       "https://www.fanfaari.fi/yhteystiedot/",
-      "https://www.fanfaari.fi/palvelut/"
+      "https://www.fanfaari.fi/palvelut/",
+      "https://www.instagram.com/fanfaari_tre/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.497463,
@@ -4219,7 +4309,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://studioalessi.fi/"
+      "https://studioalessi.fi/",
+      "https://www.instagram.com/studio_alessi_/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.449654,
@@ -4269,7 +4360,9 @@
     "sourceUrls": [
       "https://www.mimasbeauty.com/wordpress/",
       "https://www.mimasbeauty.com/wordpress/hinnasto/",
-      "https://www.mimasbeauty.com/wordpress/palvelut/"
+      "https://www.mimasbeauty.com/wordpress/palvelut/",
+      "https://www.instagram.com/mimasbeauty/",
+      "https://www.tiktok.com/@mimasbeautyfinland"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.496151,
@@ -4318,7 +4411,9 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.beautifulyou.fi/",
-      "https://www.beautifulyou.fi/index.php/hydrafacial-tampere-hoidot-ja-hinnat-beautiful-you/"
+      "https://www.beautifulyou.fi/index.php/hydrafacial-tampere-hoidot-ja-hinnat-beautiful-you/",
+      "https://www.instagram.com/beautifulyou.fi/",
+      "https://www.tiktok.com/@beautifulyou.fi"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.496143,
@@ -4344,7 +4439,8 @@
     "sourceUrls": [
       "https://www.xn--nikinbeautypyskki-3qb.fi/",
       "https://www.xn--nikinbeautypyskki-3qb.fi/yhteystiedot",
-      "https://www.xn--nikinbeautypyskki-3qb.fi/palvelut"
+      "https://www.xn--nikinbeautypyskki-3qb.fi/palvelut",
+      "https://www.instagram.com/nikin_beautypysakki/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.465813,
@@ -4395,7 +4491,8 @@
     "sourceUrls": [
       "https://www.salonkung.fi/",
       "https://www.salonkung.fi/kung-yhteys/",
-      "https://www.salonkung.fi/hinnasto/"
+      "https://www.salonkung.fi/hinnasto/",
+      "https://www.instagram.com/salonkung/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.495903,
@@ -4491,7 +4588,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.etnosaari.fi/site/etnosalon/",
-      "https://www.etnosaari.fi/site/palvelut/"
+      "https://www.etnosaari.fi/site/palvelut/",
+      "https://www.instagram.com/etnosalon/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.50943,
@@ -4589,7 +4687,8 @@
     "sourceUrls": [
       "https://www.flowbymij.fi/",
       "https://www.flowbymij.fi/yhteystiedot",
-      "https://www.flowbymij.fi/palvelut"
+      "https://www.flowbymij.fi/palvelut",
+      "https://www.instagram.com/flowbymij/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.499397,
@@ -4613,7 +4712,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://www.zigzag.fi/"
+      "https://www.zigzag.fi/",
+      "https://www.instagram.com/parturikampaamozigzag/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.495911,
@@ -4661,7 +4761,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://broparturi.fi/"
+      "https://broparturi.fi/",
+      "https://www.instagram.com/broparturi/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.499077,
@@ -4710,7 +4811,8 @@
     "sourceUrls": [
       "https://www.puhc.fi/",
       "https://www.puhc.fi/hinnasto/",
-      "https://www.puhc.fi/palvelut/"
+      "https://www.puhc.fi/palvelut/",
+      "https://www.instagram.com/urheiluhierontacenter/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.498211,
@@ -4734,7 +4836,9 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://dickjohnson.fi/pages/barbershop",
-      "https://dickjohnson.fi/pages/hinnasto-barbershop"
+      "https://dickjohnson.fi/pages/hinnasto-barbershop",
+      "https://www.instagram.com/dickjohnson.cult/",
+      "https://www.tiktok.com/@djohnson.cult"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.496391,
@@ -4758,7 +4862,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "http://www.turkkilainenparturi.fi/"
+      "http://www.turkkilainenparturi.fi/",
+      "https://www.instagram.com/turkkilainenparturikenantampre/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.499435,
@@ -4783,7 +4888,8 @@
     "sourceUrls": [
       "https://www.hyvinvointipalvelutvelnessi.fi/",
       "https://www.hyvinvointipalvelutvelnessi.fi/hinnasto.html",
-      "https://hyvinvointipalvelutvelnessi.fi/"
+      "https://hyvinvointipalvelutvelnessi.fi/",
+      "https://www.instagram.com/velnessi/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.492527,
@@ -4835,7 +4941,8 @@
     "sourceUrls": [
       "https://www.aistikaskauneus.fi/",
       "https://www.aistikaskauneus.fi/yhteystiedot",
-      "https://www.aistikaskauneus.fi/palvelut"
+      "https://www.aistikaskauneus.fi/palvelut",
+      "https://www.instagram.com/aistikaskauneus/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.500008,
@@ -4982,7 +5089,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://www.hieroja-tampere.fi/"
+      "https://www.hieroja-tampere.fi/",
+      "https://www.instagram.com/hierontapistehyvaolo/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.497234,
@@ -5031,7 +5139,8 @@
     "sourceUrls": [
       "https://www.barturi.fi/",
       "https://www.barturi.fi/yhteystiedot",
-      "https://www.barturi.fi/palvelut"
+      "https://www.barturi.fi/palvelut",
+      "https://www.instagram.com/barturi.suomi/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.483059,
@@ -5080,7 +5189,8 @@
     "sourceUrls": [
       "https://www.jatkamo.fi/",
       "https://www.jatkamo.fi/aukiolo",
-      "https://www.jatkamo.fi/hinnasto"
+      "https://www.jatkamo.fi/hinnasto",
+      "https://www.instagram.com/jatkamo/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.502522,
@@ -5106,7 +5216,8 @@
     "sourceUrls": [
       "https://beautybars.fi/",
       "https://beautybars.fi/yhteystiedot/",
-      "https://beautybars.fi/hinnasto/"
+      "https://beautybars.fi/hinnasto/",
+      "https://www.instagram.com/beautybarsfi/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.500542,
@@ -5130,7 +5241,9 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.lacasadebarber.fi/",
-      "https://www.lacasadebarber.fi/palvelut/"
+      "https://www.lacasadebarber.fi/palvelut/",
+      "https://www.instagram.com/lacasadebarber.fi/",
+      "https://www.tiktok.com/@lacasadebarber.fi"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.430973,
@@ -5154,7 +5267,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.wellbe.fi/",
-      "https://www.wellbe.fi/hinnasto"
+      "https://www.wellbe.fi/hinnasto",
+      "https://www.instagram.com/wellbe.werstas/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.503136,
@@ -5228,7 +5342,8 @@
     "sourceUrls": [
       "https://www.ateljekung.fi/",
       "https://www.ateljekung.fi/yhteystiedot",
-      "https://www.ateljekung.fi/palvelut"
+      "https://www.ateljekung.fi/palvelut",
+      "https://www.instagram.com/ateljekung/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.497585,
@@ -5253,7 +5368,8 @@
     "sourceUrls": [
       "https://beautybyanni.fi/",
       "https://beautybyanni.fi/hinnasto/",
-      "https://beautybyanni.fi/palvelut/"
+      "https://beautybyanni.fi/palvelut/",
+      "https://www.instagram.com/kauneushoitola_beautybyanni/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.499573,
@@ -5299,7 +5415,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://paaminella.fi/"
+      "https://paaminella.fi/",
+      "https://www.instagram.com/paaminella/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.50293,
@@ -5323,7 +5440,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://www.beautia.fi/"
+      "https://www.beautia.fi/",
+      "https://www.instagram.com/beautia.lashes/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.495052,
@@ -5374,7 +5492,8 @@
     "sourceUrls": [
       "https://www.hiusmonsteri.fi/",
       "https://www.hiusmonsteri.fi/policies/contact-information",
-      "https://www.hiusmonsteri.fi/pages/parturipalvelut"
+      "https://www.hiusmonsteri.fi/pages/parturipalvelut",
+      "https://www.instagram.com/hiusmonsteri/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.4949,
@@ -5399,7 +5518,8 @@
     "sourceUrls": [
       "https://yatshair.fi/",
       "https://yatshair.fi/yhteys",
-      "https://yatshair.fi/palvelut-1-1"
+      "https://yatshair.fi/palvelut-1-1",
+      "https://www.instagram.com/yatshair/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.491886,
@@ -5476,7 +5596,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.taralautiainen.fi/hieroja-tara/",
-      "https://www.taralautiainen.fi/hinnasto/"
+      "https://www.taralautiainen.fi/hinnasto/",
+      "https://www.instagram.com/hierojatara/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.503139,
@@ -5503,7 +5624,8 @@
     "sourceUrls": [
       "https://hiusaga.fi/",
       "https://hiusaga.fi/yhteystiedot/",
-      "https://hiusaga.fi/hinnasto-ja-ajanvaraus/"
+      "https://hiusaga.fi/hinnasto-ja-ajanvaraus/",
+      "https://www.instagram.com/hiusaga/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 61.505013,

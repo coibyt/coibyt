@@ -1,0 +1,828 @@
+[
+  {
+    "id": "tinos-hair-design-rauma",
+    "name": "Tinos Hair Design",
+    "area": "rauma",
+    "address": "Kuninkaankatu 17, Rauma",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.tinoshair.fi/",
+    "bookingUrl": "https://varaa.timma.fi/tinoshairdesign",
+    "bookingPlatform": "timma",
+    "phone": "(02) 822 5542",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 64,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus (mallinmuutos)",
+        "amount": 84,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus + väri, lyhyet",
+        "amount": 142,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 49,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.tinoshair.fi/palveluhinnasto",
+    "sourceUrls": [
+      "http://www.tinoshair.fi/",
+      "https://www.tinoshair.fi/palveluhinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.12865,
+    "lng": 21.511017,
+    "embed": true
+  },
+  {
+    "id": "rauman-tukkanuotta-rauma",
+    "name": "Rauman Tukkanuotta",
+    "area": "rauma",
+    "address": "Satamakatu 1 a, 26100 Rauma",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.raumantukkanuotta.fi",
+    "bookingUrl": "https://timma.fi/yritys/rauman-tukkanuotta",
+    "bookingPlatform": "timma",
+    "phone": "02 824 0043",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.raumantukkanuotta.fi",
+      "http://www.raumantukkanuotta.fi/palvelut",
+      "https://www.instagram.com/raumantukkanuotta/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Rauman-Tukkanuotta-338246073314/",
+    "lat": 61.130659,
+    "lng": 21.499842,
+    "embed": true
+  },
+  {
+    "id": "kampaamo-filoras-rauma",
+    "name": "Kampaamo Filoras",
+    "area": "rauma",
+    "address": "Seminaarinkatu 5, 26100 Rauma",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "http://www.kampaamofiloras.fi/",
+    "bookingUrl": "http://www.kampaamofiloras.fi/Saehkoeinen-ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "040 540 3366",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kampaamofiloras.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.129477,
+    "lng": 21.498184,
+    "embed": true
+  },
+  {
+    "id": "ihoklinikka-leila-rauma",
+    "name": "Ihoklinikka Leila",
+    "area": "rauma",
+    "address": "Savilankatu 13, 26100 Rauma",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.leila.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/kauneusjaterveyshoitolaleila",
+    "bookingPlatform": "other",
+    "phone": "02 822 9028",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kosmetologin suosittelema hoito",
+        "amount": 109,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hoito ilman laitetta",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Signature Light Hydrafacial",
+        "amount": 121,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Relax Hot Stone",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.leila.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.leila.fi/yhteystiedot",
+      "https://www.leila.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/ihoklinikkaleila",
+    "lat": 61.125636,
+    "lng": 21.506527,
+    "embed": true
+  },
+  {
+    "id": "liisan-kauneusmaa-rauma",
+    "name": "Liisan Kauneusmaa",
+    "area": "rauma",
+    "address": "Syväraumankatu 6, 26100 Rauma",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://liisankauneusmaa.fi/",
+    "bookingUrl": "https://varaa.timma.fi/liisankauneusmaa",
+    "bookingPlatform": "timma",
+    "phone": "044 0828415",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kauneusmaan kasvohoito 90 min",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito puhdistuksella 60 min",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Nuorten kasvohoito 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 107,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Shellac sormiin, yksi väri",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennysten huolto",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://liisankauneusmaa.fi/hinnasto/",
+    "sourceUrls": [
+      "http://www.liisankauneusmaa.fi/",
+      "https://liisankauneusmaa.fi/hinnasto/",
+      "https://www.instagram.com/liisankauneusmaa/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/LiisanKauneusmaa/",
+    "lat": 61.134218,
+    "lng": 21.492647,
+    "embed": true
+  },
+  {
+    "id": "luxe-hair-beauty-lounge-rauma",
+    "name": "LUXE Hair & Beauty Lounge",
+    "area": "rauma",
+    "address": "Kauppakatu 15, 26100 Rauma",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kampaamo"
+    ],
+    "website": "https://luxe-hair.fi/",
+    "bookingUrl": "https://varaa.timma.fi/luxehairbeauty",
+    "bookingPlatform": "timma",
+    "phone": "050 5510 094",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus 45 min",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus 60 min",
+        "amount": 67,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus geelivahvistuksella",
+        "amount": 62,
+        "from": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsihuolto klassinen",
+        "amount": 62,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://luxe-hair.fi/hinnasto",
+    "sourceUrls": [
+      "https://luxe-hair.fi/",
+      "https://luxe-hair.fi/hinnasto",
+      "https://www.instagram.com/luxe.hairbeautylounge/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.127875,
+    "lng": 21.511935,
+    "embed": true
+  },
+  {
+    "id": "k-studio-rauma",
+    "name": "K.Studio",
+    "area": "rauma",
+    "address": "Kuninkaankatu 5, 26100 Rauma",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.kstudio.fi/",
+    "bookingUrl": "https://timma.fi/kstudio",
+    "bookingPlatform": "timma",
+    "phone": "+358 44 714 7414",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus, lyhyet",
+        "amount": 107,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kstudio.fi/hinnasto",
+    "sourceUrls": [
+      "http://www.kstudio.fi/",
+      "https://www.kstudio.fi/hinnasto",
+      "https://www.instagram.com/k.studiorauma/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.128667,
+    "lng": 21.510357,
+    "embed": true
+  },
+  {
+    "id": "kauneussalonki-ladybird-rauma",
+    "name": "Kauneussalonki Ladybird",
+    "area": "rauma",
+    "address": "Tehtaankatu 4, 26100 Rauma",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.ladybird.fi/",
+    "bookingUrl": "https://varaa.timma.fi/kauneussalonkiladybird",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus 50 min",
+        "amount": 73,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Janssen Cosmetics -kasvohoito 60 min",
+        "amount": 79,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Nuorisokasvohoito / pikakasvohoito 45 min",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelaus",
+        "amount": 71,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsipidennys / hybridi",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsipidennys",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsihuolto 3 vko (45 min)",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 30 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60 min",
+        "amount": 67,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ladybird.fi/kulmat/",
+    "sourceUrls": [
+      "http://www.ladybird.fi/",
+      "https://www.ladybird.fi/kasvot/",
+      "https://www.ladybird.fi/kynnet/",
+      "https://www.ladybird.fi/kulmat/",
+      "https://www.ladybird.fi/palvelut2/",
+      "https://www.instagram.com/kauneussalonkiladybird/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneussalonkiladybird/",
+    "lat": 61.130571,
+    "lng": 21.503818,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-vanessa-rauma",
+    "name": "Kauneushoitola Vanessa",
+    "area": "rauma",
+    "address": "Tehtaankatu 4, 26100 Rauma",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneushoitolavanessa.fi/",
+    "bookingUrl": "https://timma.fi/kauneushoitolavanessa",
+    "bookingPlatform": "timma",
+    "phone": "(02) 821 1354",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Perinteinen kasvohoito",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kosteuttava kasvohoito",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Shellac-kestolakkaus yhdellä värillä",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelaus yhdellä värillä",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Ilta-/juhlameikki (75 min)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki (1 h)",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushoitolavanessa.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.kauneushoitolavanessa.fi/kynnet-ja-ripset",
+      "https://www.kauneushoitolavanessa.fi/kasvohoidot",
+      "https://www.kauneushoitolavanessa.fi/hinnasto",
+      "https://www.instagram.com/kauneushoitolavanessa/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneushoitolavanessa",
+    "lat": 61.130571,
+    "lng": 21.503818,
+    "embed": true
+  },
+  {
+    "id": "kauneusmeri-rauma",
+    "name": "Kauneusmeri",
+    "area": "rauma",
+    "address": "Syväraumankatu 22, 26100 Rauma",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneusmeri.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "045 8522775",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys, lyhyet hiukset (sis. leikkauksen)",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Perinteinen ihonpuhdistus 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito 60/90 min",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus, yksi väri",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Ilta-/juhlameikki",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Morsiusmeikki, sis. koemeikin",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneusmeri.com/kauneushoitola",
+    "sourceUrls": [
+      "https://www.kauneusmeri.com/kauneushoitola",
+      "https://www.kauneusmeri.com/parturi-kampaamo"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://facebook.com/Parturi-Kampaamo-Kauneushoitola-Kauneusmeri-287811044619106/",
+    "lat": 61.142562,
+    "lng": 21.482611,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-raumhair-rauma",
+    "name": "Parturi-Kampaamo RaumHair",
+    "area": "rauma",
+    "address": "Äyhönjärventie 1, Rauma",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://raumhair.fi/",
+    "bookingUrl": "https://varaa.timma.fi/raumhair",
+    "bookingPlatform": "timma",
+    "phone": "0500 416 630",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys (sis. leikkaus)",
+        "amount": 95,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 17,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsihuolto",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://raumhair.fi/",
+    "sourceUrls": [
+      "https://raumhair.fi/",
+      "https://www.instagram.com/raumhair/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/PK.RaumHair",
+    "lat": 61.131917,
+    "lng": 21.538379,
+    "embed": true
+  },
+  {
+    "id": "rela-hierojat-rauma",
+    "name": "Rela-hierojat Rauma",
+    "area": "rauma",
+    "address": "Kuninkaankatu 3, 26100 Rauma",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.relahierojat.fi/hieronta/rauma/hieronta-rauma/",
+    "bookingUrl": "https://www.relahierojat.fi/vastaanottomme/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 25 min",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 75 min",
+        "amount": 99,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.relahierojat.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.relahierojat.fi/hieronta/rauma/hieronta-rauma/",
+      "https://www.relahierojat.fi/hinnasto/",
+      "https://www.instagram.com/relahierojat/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.128811,
+    "lng": 21.506785,
+    "embed": false
+  },
+  {
+    "id": "hyvinvoinnin-walimo-rauma",
+    "name": "Hyvinvoinnin Walimo",
+    "area": "rauma",
+    "address": "Kalliokatu 2, 26100 Rauma",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://walimo.fi/",
+    "bookingUrl": "https://kauppa.walimo.fi/cg/hieronta/142/hieronta/",
+    "bookingPlatform": "own",
+    "phone": "+358 50 522 5388",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 63,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 87,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://walimo.fi/hieronta",
+    "sourceUrls": [
+      "https://walimo.fi/hieronta",
+      "https://www.instagram.com/hyvinvoinninwalimo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.128347,
+    "lng": 21.503981,
+    "embed": false,
+    "facebook": "https://www.facebook.com/profile.php?id=100063591249589"
+  },
+  {
+    "id": "parturi-rauma",
+    "name": "Parturi Rauma (Parturiliike Nina Jussinoja)",
+    "area": "rauma",
+    "address": "Tehtaankatu 6, 26100 Rauma",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://parturirauma.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus (perus)",
+        "amount": 26,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 14,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Partapalvelut",
+        "amount": 12,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://parturirauma.com/hinnasto",
+    "sourceUrls": [
+      "https://parturirauma.com/",
+      "https://parturirauma.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.130963,
+    "lng": 21.503139,
+    "embed": false
+  },
+  {
+    "id": "hius-ja-kauneuskulma-susannas-rauma",
+    "name": "Hius- ja kauneuskulma Susanna's",
+    "area": "rauma",
+    "address": "Syväraumankatu 6, 26100 Rauma",
+    "services": [
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.hius-ja-kauneuskulma.com/",
+    "bookingUrl": "https://varaa.timma.fi/hiusjakauneuskulmasusannas",
+    "bookingPlatform": "timma",
+    "phone": "02 824 0143",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Klapp perusihonpuhdistus",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Klapp C pure -hoitosetti",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Klapp immun",
+        "amount": 77,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.hius-ja-kauneuskulma.com/kauneuspankin-hinnasto/",
+    "sourceUrls": [
+      "http://www.hius-ja-kauneuskulma.com/parturi-kampaamon-hinnasto/",
+      "http://www.hius-ja-kauneuskulma.com/kauneuspankin-hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.134218,
+    "lng": 21.492647,
+    "embed": true
+  }
+]

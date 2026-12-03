@@ -1,0 +1,926 @@
+[
+  {
+    "id": "parturi-naava-salo",
+    "name": "Parturi Naava",
+    "area": "salo",
+    "address": "Katrineholminkatu 9, Salo",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://parturinaava.fi/",
+    "bookingUrl": "https://parturinaava.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus basic",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran trimmaus",
+        "amount": 27.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Lasten hiustenleikkaus (alle 7 v.)",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://parturinaava.fi/palvelut/",
+    "sourceUrls": [
+      "https://parturinaava.fi/",
+      "https://parturinaava.fi/palvelut/",
+      "https://www.instagram.com/parturinaava/",
+      "https://www.tiktok.com/@parturinaava"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61553897587175",
+    "lat": 60.388128,
+    "lng": 23.122638,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "m-room-parturi-salo",
+    "name": "M Room Parturi Salo",
+    "area": "salo",
+    "address": "Turuntie 2, 24100 Salo",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/parturit/salo-salo/",
+    "bookingUrl": "https://my.mroom.com/barbershop/76",
+    "bookingPlatform": "own",
+    "phone": "050 307 8085",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Buzz Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard parranmuotoilu",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/parturit/salo-salo/",
+    "sourceUrls": [
+      "https://mroom.com/fi/parturit/salo-salo/",
+      "https://www.instagram.com/mroom_official/",
+      "https://www.tiktok.com/@mroom_official"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.386483,
+    "lng": 23.127551,
+    "embed": true,
+    "facebook": "https://www.facebook.com/mroomfinland"
+  },
+  {
+    "id": "salon-beauty-spa-lounge-salo",
+    "name": "Salon Beauty & Spa Lounge",
+    "area": "salo",
+    "address": "Vilhonkatu 23, 24240 Salo",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.salonspa.fi/",
+    "bookingUrl": "https://booksalon.fi/salon-beauty-and-spa-lounge",
+    "bookingPlatform": "booksalon",
+    "phone": "040 2211072",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Source Marine, kosteuttava kasvohoito 1 h",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Purete Marine, ihonpuhdistus 45 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito 1,5 h",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Rentouttava kokovartalohieronta 1 h",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Selkä-, niska- ja hartiahieronta 30 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta, koko vartalo 75 min",
+        "amount": 78,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonspa.fi/hoidot-ja-hinnasto/",
+    "sourceUrls": [
+      "https://www.salonspa.fi/",
+      "https://www.salonspa.fi/hoidot-ja-hinnasto/",
+      "https://www.instagram.com/salonbeautyspalounge/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.388933,
+    "lng": 23.119446,
+    "embed": true
+  },
+  {
+    "id": "hiusstudio-sarilla-salo",
+    "name": "Hiusstudio Sarilla",
+    "area": "salo",
+    "address": "Annankatu 8, 24100 Salo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiusstudiosarilla.fi/",
+    "bookingUrl": "http://www.hiusstudiosarilla.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "040 3559703",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.hiusstudiosarilla.fi/",
+      "http://www.hiusstudiosarilla.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.387346,
+    "lng": 23.123392,
+    "embed": true
+  },
+  {
+    "id": "balsamia-salo",
+    "name": "Kauneus- ja Luontaishoitola Balsamia",
+    "area": "salo",
+    "address": "Helsingintie 4, 24100 Salo",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.balsamia.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito",
+        "amount": 88,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Luomukasvohoito",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Miesten ihonpuhdistus",
+        "amount": 76,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Aromaterapiahieronta, lyhyt",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Aromaterapiahieronta, pitkä",
+        "amount": 93,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 1,5 h",
+        "amount": 93,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.balsamia.net/hoidot/kasvohoidot/",
+    "sourceUrls": [
+      "https://www.balsamia.net/yhteystiedot/",
+      "https://www.balsamia.net/hoidot/kasvohoidot/",
+      "https://www.balsamia.net/hoidot/vartalohoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Kauneus-ja-luontaishoitola-Balsamia-425106537594139/",
+    "lat": 60.38664,
+    "lng": 23.130581,
+    "embed": false
+  },
+  {
+    "id": "natalia-piispa-salo",
+    "name": "Kauneushoitola Natalia Piispa",
+    "area": "salo",
+    "address": "Katrineholminkatu 9, LH 3, 24240 Salo",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "http://www.nataliapiispa.fi/",
+    "bookingUrl": "https://avoinna24.fi/nataliapiispa/reservation",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Ella Baché Hydra Repulp 90 min",
+        "amount": 128,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ella Baché Detox 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ella Baché BeautyExpress 30 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Rentouttava kokovartalohieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Aromaterapiahieronta 60 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hot Stone -hieronta 60 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus, yksivärinen",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Morsiusmeikki, sis. koemeikin",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.nataliapiispa.fi/hinnasto",
+    "sourceUrls": [
+      "http://www.nataliapiispa.fi/",
+      "http://www.nataliapiispa.fi/hinnasto",
+      "https://www.instagram.com/nataliapiispa/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneushoitolanataliapiispa/",
+    "lat": 60.388128,
+    "lng": 23.122638,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "studio-lookatme-salo",
+    "name": "Studio Look@Me",
+    "area": "salo",
+    "address": "Länsiranta 8, 24100 Salo",
+    "services": [
+      "geelikynnet",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.studiolookatme.fi/",
+    "bookingUrl": "https://varaa.timma.fi/studiolookme",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus, sis. pesun",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus naiset",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri (lyhyet hiukset)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu koneella",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus, yksivärinen",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus, yksivärinen, huolto",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Morsiusmeikki",
+        "amount": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiolookatme.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.studiolookatme.fi/",
+      "https://studiolookatme.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.385933,
+    "lng": 23.127032,
+    "embed": true
+  },
+  {
+    "id": "hierontahuone-hoiva-salo",
+    "name": "Hierontahuone Hoiva",
+    "area": "salo",
+    "address": "Vilhonkatu 23 (Hyvinvointikeidas), 24240 Salo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hierontahuonehoiva.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Perinteinen hieronta 30 min",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Perinteinen hieronta 60 min",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Perinteinen hieronta 90 min",
+        "amount": 99,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hierontahuonehoiva.fi/en",
+    "sourceUrls": [
+      "https://www.hierontahuonehoiva.fi/en"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.388933,
+    "lng": 23.119446,
+    "embed": false
+  },
+  {
+    "id": "hierontapalvelu-antti-utriainen-salo",
+    "name": "Hierontapalvelu Antti Utriainen",
+    "area": "salo",
+    "address": "Turuntie 6, 24100 Salo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hierontapalveluanttiutriainen.com/",
+    "bookingUrl": "https://www.hierontapalveluanttiutriainen.com/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 83,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hierontapalveluanttiutriainen.com/hinnasto",
+    "sourceUrls": [
+      "https://www.hierontapalveluanttiutriainen.com/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/HierontapalveluAnttiUtriainen/",
+    "lat": 60.387864,
+    "lng": 23.126383,
+    "embed": true
+  },
+  {
+    "id": "hieroja-saku-heikurinen-salo",
+    "name": "Hieroja Saku Heikurinen",
+    "area": "salo",
+    "address": "Helsingintie 22, 24100 Salo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hierojasaku.com/",
+    "bookingUrl": "https://slotti.fi/booking/hierojasakuheikurinen/#/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 90 min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hierojasaku.com/palvelut",
+    "sourceUrls": [
+      "https://hierojasaku.com/",
+      "https://hierojasaku.com/palvelut",
+      "https://www.instagram.com/hierojisaku/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/HierojaSakuH",
+    "lat": 60.386858,
+    "lng": 23.139232,
+    "embed": true
+  },
+  {
+    "id": "rela-hierojat-salo",
+    "name": "Rela-hierojat Salo",
+    "area": "salo",
+    "address": "Turuntie 12, 2. kerros, 24240 Salo",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.relahierojat.fi/hieronta/salo/hieronta-salo/",
+    "bookingUrl": "https://www.relahierojat.fi/vastaanottomme/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 25 min",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 75 min",
+        "amount": 99,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.relahierojat.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.relahierojat.fi/hieronta/salo/hieronta-salo/",
+      "https://www.relahierojat.fi/hinnasto/",
+      "https://www.instagram.com/relahierojat/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.388175,
+    "lng": 23.123947,
+    "embed": false
+  },
+  {
+    "id": "pk-blandos-salo",
+    "name": "Pk Blandos",
+    "area": "salo",
+    "address": "Katrineholminkatu 9, 24240 Salo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.blandos.fi/",
+    "bookingUrl": "https://avoinna24.fi/blandos/reservation",
+    "bookingPlatform": "other",
+    "phone": "050 322 9954",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 35.5,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väripaketti, sis. pesu, leikkaus, föönaus",
+        "amount": 109,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 32.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.blandos.fi/palvelut-hinnasto",
+    "sourceUrls": [
+      "https://www.blandos.fi/",
+      "https://www.blandos.fi/palvelut-hinnasto",
+      "https://www.instagram.com/blandos.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://fi-fi.facebook.com/pk.blandos/",
+    "lat": 60.388128,
+    "lng": 23.122638,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-mielle-salo",
+    "name": "Parturi-kampaamo MIELLE",
+    "area": "salo",
+    "address": "Helsingintie 4, 24100 Salo",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.parturikampaamomielle.com/",
+    "bookingUrl": "https://booksalon.fi/parturi-kampaamo-mielle",
+    "bookingPlatform": "booksalon",
+    "phone": "050 360 3929",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 58,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.parturikampaamomielle.com/hinnasto",
+    "sourceUrls": [
+      "http://www.parturikampaamomielle.com/",
+      "https://www.parturikampaamomielle.com/hinnasto",
+      "https://www.instagram.com/parturikampaamomielle/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Parturi-kampaamo-Mielle-105734982273953/",
+    "lat": 60.38664,
+    "lng": 23.130581,
+    "embed": true
+  },
+  {
+    "id": "headline-parturi-kampaamo-salo",
+    "name": "Headline Parturi-kampaamo Salo",
+    "area": "salo",
+    "address": "Turuntie 4, 24100 Salo",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.headline.ac/liikkeet/parturi-kampaamo-salo",
+    "bookingUrl": "https://www.varaaheti.fi/headline/fi",
+    "bookingPlatform": "varaaheti",
+    "phone": "02 731 2241",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Muotoiluleikkaus + fön",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 66,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Leikkaus (sis. hiusten pesun)",
+        "amount": 28.4,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiusten ajo koneella",
+        "amount": 16.2,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.headline.ac/palvelut/hiustenleikkaus",
+    "sourceUrls": [
+      "https://www.headline.ac/liikkeet/parturi-kampaamo-salo",
+      "https://www.headline.ac/palvelut/hiustenleikkaus",
+      "https://www.instagram.com/salon.headline/",
+      "https://www.tiktok.com/@salonheadline"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/salonheadline",
+    "lat": 60.386759,
+    "lng": 23.127057,
+    "embed": true
+  },
+  {
+    "id": "beauty-headline-salo",
+    "name": "Kauneushoitola Beauty Headline",
+    "area": "salo",
+    "address": "Turuntie 4, 24100 Salo",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.headline.ac/liikkeet/kauneushoitola-beauty-headline-salo",
+    "bookingUrl": "https://www.varaaheti.fi/headline/fi",
+    "bookingPlatform": "varaaheti",
+    "phone": "02 733 3780",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 103,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridiripset",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus omille kynsille",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynsien huolto",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Klassinen kasvohoito",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Nuorten kasvohoito",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikki",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Morsiusmeikki (sis. koemeikin)",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.headline.ac/palvelut/ripset-kulmat",
+    "sourceUrls": [
+      "https://www.headline.ac/liikkeet/kauneushoitola-beauty-headline-salo",
+      "https://www.headline.ac/palvelut/ripset-kulmat",
+      "https://www.headline.ac/palvelut/kynnet",
+      "https://www.headline.ac/palvelut/kasvohoidot",
+      "https://www.headline.ac/palvelut/meikkaus",
+      "https://www.instagram.com/salon.headline/",
+      "https://www.tiktok.com/@salonheadline"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/salonheadline",
+    "lat": 60.386759,
+    "lng": 23.127057,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-salon-salonki-salo",
+    "name": "Kauneushoitola Salon Salonki",
+    "area": "salo",
+    "address": "Vilhonkatu 11-13, 2. krs, 24100 Salo",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.salonsalonki.fi/",
+    "bookingUrl": "https://phorest.com/book/salons/salonsalonki",
+    "bookingPlatform": "other",
+    "phone": "(02) 7333 555",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kosteuttava kasvohoito",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "NeoStrata Perushoito",
+        "amount": 94,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Sonoscrub ultraääni-ihonpuhdistus",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Lämminkivihieronta selälle",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonsalonki.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.salonsalonki.fi/yhteystiedot/",
+      "https://www.salonsalonki.fi/hinnasto/",
+      "https://www.instagram.com/salon_salonki/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://facebook.com/salonsalonki",
+    "lat": 60.387495,
+    "lng": 23.12278,
+    "embed": true
+  },
+  {
+    "id": "beauty-studio-anna-salo",
+    "name": "Beauty Studio Anna",
+    "area": "salo",
+    "address": "Katrineholminkatu 6, 24240 Salo",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.beautystudioanna.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Mekaaninen ihonpuhdistus",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänipuhdistus",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Triple Power Fresh Up",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautystudioanna.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.beautystudioanna.fi/",
+      "https://www.beautystudioanna.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/beautystudioanna/",
+    "lat": 60.387962,
+    "lng": 23.122126,
+    "embed": false
+  }
+]

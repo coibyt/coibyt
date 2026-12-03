@@ -116,7 +116,9 @@
       "https://cendre.fi/kosmetologipalvelut/",
       "https://cendre.fi/kynsipalvelut/",
       "https://cendre.fi/ripsijakulmapalvelut/",
-      "https://cendre.fi/morsiuspalvelut/"
+      "https://cendre.fi/morsiuspalvelut/",
+      "https://www.instagram.com/studio_cendre/",
+      "https://www.tiktok.com/@studiocendre"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/studiocendre",
@@ -145,7 +147,9 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.studiotaika.fi/",
-      "https://www.studiotaika.fi/palvelut"
+      "https://www.studiotaika.fi/palvelut",
+      "https://www.instagram.com/studiotaikakouvola/",
+      "https://www.tiktok.com/@studiotaikakouvola"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/profile.php?id=61557559113266",
@@ -171,7 +175,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://www.parturikampaamosalonevira.fi/"
+      "https://www.parturikampaamosalonevira.fi/",
+      "https://www.instagram.com/parturikampaamo_salonevira/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/SalonEvira",
@@ -196,7 +201,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.pksoolo.fi/",
-      "https://www.pksoolo.fi/palvelut"
+      "https://www.pksoolo.fi/palvelut",
+      "https://www.instagram.com/parturikampaamosoolo/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/kampaamosoolo",
@@ -221,7 +227,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.boostkouvola.fi/",
-      "https://www.boostkouvola.fi/hinnasto-ajanvaraus/"
+      "https://www.boostkouvola.fi/hinnasto-ajanvaraus/",
+      "https://www.instagram.com/boostkouvola/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/boostkouvola",
@@ -475,7 +482,8 @@
     "sourceUrls": [
       "https://beautyanniinakouvola.fi/",
       "https://beautyanniinakouvola.fi/kasvohoidot-kouvola",
-      "https://beautyanniinakouvola.fi/ripsienpidennykset-kouvola"
+      "https://beautyanniinakouvola.fi/ripsienpidennykset-kouvola",
+      "https://www.instagram.com/beautyanniina/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/BeautyAnniina",
@@ -671,7 +679,8 @@
     ],
     "priceSourceUrl": "https://www.tiinamaija.com/",
     "sourceUrls": [
-      "https://www.tiinamaija.com/"
+      "https://www.tiinamaija.com/",
+      "https://www.instagram.com/tiinamaija.hieroja/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 60.870956,
@@ -694,7 +703,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://www.relahierojat.fi/hieronta/kouvola/hieronta-kouvola/"
+      "https://www.relahierojat.fi/hieronta/kouvola/hieronta-kouvola/",
+      "https://www.instagram.com/relahierojat/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/relahierojat1",
@@ -779,7 +789,8 @@
     "priceSourceUrl": "https://www.urheiluhierojaelina.fi/Hinnasto/",
     "sourceUrls": [
       "https://www.urheiluhierojaelina.fi/",
-      "https://www.urheiluhierojaelina.fi/Hinnasto/"
+      "https://www.urheiluhierojaelina.fi/Hinnasto/",
+      "https://www.instagram.com/urheiluhierojaelina/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/61555020519343",
@@ -803,7 +814,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://www.hiushuoneinci.fi/"
+      "https://www.hiushuoneinci.fi/",
+      "https://www.instagram.com/hiushuoneinci/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 60.873238,
@@ -853,7 +865,8 @@
     "sourceUrls": [
       "https://www.hairlekiini.fi/parturi-kampaamot/kouvola/",
       "https://www.hairlekiini.fi/yhteystiedot/",
-      "https://www.hairlekiini.fi/hinnasto/"
+      "https://www.hairlekiini.fi/hinnasto/",
+      "https://www.instagram.com/hairlekiini/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 60.876953,
@@ -902,37 +915,14 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://hiushuonepixie.com/"
+      "https://hiushuonepixie.com/",
+      "https://www.instagram.com/hiusjakauneushuonepixie/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 60.908085,
     "lng": 26.623812,
     "facebook": "https://www.facebook.com/220664034790829",
     "embed": false
-  },
-  {
-    "id": "hiustropiikki-kouvola",
-    "name": "Hiustropiikki",
-    "area": "kouvola",
-    "address": "Tervasharjunkatu 1, 45720 Kouvola",
-    "services": [
-      "parturi"
-    ],
-    "website": "http://hiustropiikki.fi/",
-    "bookingUrl": "https://avoinna24.fi/hiustropiikki/reservation?branch_id=08d23e16-37e6-11e3-8427-a7e46b9a635d",
-    "bookingPlatform": "other",
-    "phone": "+35853110302",
-    "prices": [],
-    "priceSourceUrl": null,
-    "sourceUrls": [
-      "http://hiustropiikki.fi/",
-      "http://hiustropiikki.fi/yhteystiedot"
-    ],
-    "checkedAt": "2026-12-03",
-    "lat": 60.875927,
-    "lng": 26.652811,
-    "facebook": "https://www.facebook.com/224959140933211",
-    "embed": true
   },
   {
     "id": "ekoputiikki-ja-kauneussalonki-puro-kouvola",
@@ -952,7 +942,8 @@
     "sourceUrls": [
       "http://www.ekoputiikkipuro.fi/",
       "https://www.ekoputiikkipuro.fi/yhteystiedot/",
-      "https://www.ekoputiikkipuro.fi/palvelut/"
+      "https://www.ekoputiikkipuro.fi/palvelut/",
+      "https://www.instagram.com/ekoputiikkipuro/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 60.872799,
@@ -977,7 +968,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://hiuspistekouvola.fi/"
+      "https://hiuspistekouvola.fi/",
+      "https://www.instagram.com/hiuspistekouvola/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 60.870834,
@@ -1024,7 +1016,9 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://bardurilla.fi/"
+      "https://bardurilla.fi/",
+      "https://www.instagram.com/citybardurilla/",
+      "https://www.tiktok.com/@citybardurilla"
     ],
     "checkedAt": "2026-12-03",
     "lat": 60.861942,
@@ -1072,7 +1066,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.rautainenolo.fi/",
-      "https://www.rautainenolo.fi/hinnasto"
+      "https://www.rautainenolo.fi/hinnasto",
+      "https://www.instagram.com/rautainenolo/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 60.867092,
@@ -1101,7 +1096,8 @@
     "sourceUrls": [
       "https://joannasbeauty.fi/",
       "https://joannasbeauty.fi/yhteystiedot/",
-      "https://joannasbeauty.fi/palvelut/kasvohoidot/"
+      "https://joannasbeauty.fi/palvelut/kasvohoidot/",
+      "https://www.instagram.com/joannasbeautyfi/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 60.90205,
@@ -1157,7 +1153,8 @@
     "sourceUrls": [
       "https://kauneuskeskusp2b.wordpress.com/",
       "https://kauneuskeskusp2b.wordpress.com/ajanvaraus-hinnasto/",
-      "https://kauneuskeskusp2b.wordpress.com/palvelut/"
+      "https://kauneuskeskusp2b.wordpress.com/palvelut/",
+      "https://www.instagram.com/kauneuskeskus.p2b/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 60.907227,
@@ -1207,7 +1204,8 @@
     "sourceUrls": [
       "http://www.trendispa.fi/",
       "https://www.trendispa.fi/yhteystiedot/",
-      "https://www.trendispa.fi/hinnastot/"
+      "https://www.trendispa.fi/hinnastot/",
+      "https://www.instagram.com/trendi_spa.shop/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 60.87048,
@@ -1312,7 +1310,9 @@
     "sourceUrls": [
       "https://www.studiopihla.fi/",
       "https://www.studiopihla.fi/yhteystiedot",
-      "https://www.studiopihla.fi/palvelut"
+      "https://www.studiopihla.fi/palvelut",
+      "https://www.instagram.com/studiopihla/",
+      "https://www.tiktok.com/@studiopihla"
     ],
     "checkedAt": "2026-12-03",
     "lat": 60.867405,
@@ -1339,7 +1339,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.dayspaolivia.com/palvelut",
-      "https://www.dayspaolivia.com/yhteystiedot"
+      "https://www.dayspaolivia.com/yhteystiedot",
+      "https://www.instagram.com/dayspaolivia/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 60.87101,
@@ -1389,7 +1390,8 @@
     "sourceUrls": [
       "https://ekoeloa.fi/",
       "https://ekoeloa.fi/yhteystiedot/",
-      "https://ekoeloa.fi/vartalohoidot-hieronnat/"
+      "https://ekoeloa.fi/vartalohoidot-hieronnat/",
+      "https://www.instagram.com/ekoeloa_/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 60.871098,
@@ -1416,7 +1418,8 @@
     "sourceUrls": [
       "https://www.hoitolaunique.fi/",
       "https://www.hoitolaunique.fi/yhteystiedot",
-      "https://www.hoitolaunique.fi/palvelut"
+      "https://www.hoitolaunique.fi/palvelut",
+      "https://www.instagram.com/hoitolaunique/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 60.721832,
@@ -1515,7 +1518,8 @@
     "sourceUrls": [
       "https://www.myplacepalmu.com/",
       "https://www.myplacepalmu.com/yhteystiedot",
-      "https://www.myplacepalmu.com/hinnasto"
+      "https://www.myplacepalmu.com/hinnasto",
+      "https://www.instagram.com/myplacepalmu/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 60.866577,
@@ -1588,7 +1592,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://imagoal.fi/",
-      "https://imagoal.fi/yhteystiedot/"
+      "https://imagoal.fi/yhteystiedot/",
+      "https://www.instagram.com/imagoal_kouvola/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 60.866791,

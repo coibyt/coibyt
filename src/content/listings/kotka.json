@@ -1,0 +1,671 @@
+[
+  {
+    "id": "karhulan-kauneusstudio-kotka",
+    "name": "Karhulan Kauneusstudio",
+    "area": "kotka",
+    "address": "Vesitorninkatu 2, 48600 Kotka",
+    "services": [
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.karhulankauneusstudio.fi/",
+    "bookingUrl": "https://evaraus.fi/kauneushoitola-Miia",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Virkistävä kasvohoito",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 145,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.karhulankauneusstudio.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.karhulankauneusstudio.fi/",
+      "https://www.karhulankauneusstudio.fi/meikkauspalvelu",
+      "http://www.karhulankauneusstudio.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.51545,
+    "lng": 26.934027,
+    "embed": true
+  },
+  {
+    "id": "m-room-kotka",
+    "name": "M Room Kotka",
+    "area": "kotka",
+    "address": "Ruununmaankatu 3, 48200 Kotka",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/parturit/kotka/",
+    "bookingUrl": "https://my.mroom.com",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard parranmuotoilu",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/palvelut/",
+    "sourceUrls": [
+      "https://mroom.com/fi/parturit/kotka/",
+      "https://mroom.com/fi/palvelut/",
+      "https://www.instagram.com/mroom_official/",
+      "https://www.tiktok.com/@mroom_official"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/MRoomFinland/",
+    "lat": 60.47141,
+    "lng": 26.92303,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "hairlekiini-pasaati-kotka",
+    "name": "Hairlekiini Kotka Pasaati",
+    "area": "kotka",
+    "address": "Keskuskatu 10, 48100 Kotka",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hairlekiini.fi/parturi-kampaamot/kotka",
+    "bookingUrl": "https://www.varaaheti.fi/hairlekiini/fi/kotka",
+    "bookingPlatform": "varaaheti",
+    "phone": "010 327 2044",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten siistimisleikkaus, sis. pesun",
+        "amount": 54,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyvivärjäys, sis. leikkauksen",
+        "amount": 112,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus, sis. pesun",
+        "amount": 37.9,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairlekiini.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.hairlekiini.fi/parturi-kampaamot/kotka",
+      "https://www.hairlekiini.fi/hinnasto/",
+      "https://www.instagram.com/hairlekiini/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Hairlekiini/",
+    "lat": 60.467766,
+    "lng": 26.948786,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "studio-cutpoint-kotka",
+    "name": "Studio Cutpoint",
+    "area": "kotka",
+    "address": "Kirkkokatu 3, 48100 Kotka",
+    "services": [
+      "geelikynnet",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://studiocutpoint.com/",
+    "bookingUrl": "https://studiocutpoint.com/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "045 861 2551",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiocutpoint.com/",
+      "https://studiocutpoint.com/palvelut",
+      "https://www.instagram.com/studiocutpoint_kotka/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/StudioCutPoint/",
+    "lat": null,
+    "lng": null,
+    "embed": true
+  },
+  {
+    "id": "bella-nonna-kotka",
+    "name": "Bella Nonna",
+    "area": "kotka",
+    "address": "Korkeavuorenkatu 15, 48100 Kotka",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.bellanonna.fi/",
+    "bookingUrl": "https://www.bellanonna.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "+358 50 525 3872",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bellanonna.fi/",
+      "https://www.bellanonna.fi/palvelut",
+      "https://www.bellanonna.fi/yhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.464305,
+    "lng": 26.934559,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "beam-kotka",
+    "name": "Beam Kotka",
+    "area": "kotka",
+    "address": "Kirkkokatu 19, 48100 Kotka",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.beamkotka.com/",
+    "bookingUrl": "https://www.beamkotka.com/varaa-aika",
+    "bookingPlatform": "own",
+    "phone": "045 140 8801",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, huolto",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelaus",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hartiahieronta 30 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokovartalohieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60 min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kustomoitava kasvohoito 60 min",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Luxuskasvohoito 90 min",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus 45 min",
+        "amount": 59,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beamkotka.com/",
+    "sourceUrls": [
+      "https://www.beamkotka.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.46701,
+    "lng": 26.943375,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "pura-hair-design-kotka",
+    "name": "PURA hair design",
+    "area": "kotka",
+    "address": "Kotkankatu 14, 48100 Kotka",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.purahair.fi/",
+    "bookingUrl": "https://pura.asioi.fi/ajanvaraus/phase-one/pob_id/1",
+    "bookingPlatform": "other",
+    "phone": "044 750 6522",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.purahair.fi/",
+      "https://www.instagram.com/purahairdesign/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hairdesignproffi",
+    "lat": 60.463556,
+    "lng": 26.937047,
+    "embed": true
+  },
+  {
+    "id": "kauneusmeri-kotka",
+    "name": "Kauneusmeri",
+    "area": "kotka",
+    "address": "Myrskykatu 1, 48910 Kotka",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneusmeri.fi/",
+    "bookingUrl": "https://www.kauneusmeri.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneusmeri.fi/",
+      "https://www.kauneusmeri.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/www.kauneusmeri.fi",
+    "lat": 60.492275,
+    "lng": 26.979606,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "soma-kotka",
+    "name": "SOMA",
+    "area": "kotka",
+    "address": "Vuorelankulma 2, 48100 Kotka",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.somahiukset.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.somahiukset.fi/",
+      "https://www.instagram.com/soma_hiukset/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/somahiukset/",
+    "lat": 60.464997,
+    "lng": 26.935827,
+    "embed": false
+  },
+  {
+    "id": "riviera-kotka",
+    "name": "Riviera",
+    "area": "kotka",
+    "address": "Eteläinen Karjalantie 7, 48600 Kotka",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://rivierakotka.fi/",
+    "bookingUrl": "https://booksalon.fi/riviera",
+    "bookingPlatform": "booksalon",
+    "phone": "040 660 4228",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rivierakotka.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.515666,
+    "lng": 26.93347,
+    "embed": true
+  },
+  {
+    "id": "ergo-selkaklinikka-kotka",
+    "name": "Ergo Selkäklinikka",
+    "area": "kotka",
+    "address": "Keskuskatu 11, 3. krs, 48100 Kotka",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.ergoselkaklinikka.fi/i/varaa-aika",
+    "bookingUrl": "https://ajanvaraus.acute.fi/0410_FTErgo_WebRes/",
+    "bookingPlatform": "other",
+    "phone": "05 219 7300",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ergoselkaklinikka.fi/i/hinnasto",
+    "sourceUrls": [
+      "https://www.ergoselkaklinikka.fi/i/varaa-aika",
+      "https://www.ergoselkaklinikka.fi/i/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://fi-fi.facebook.com/ergoselkaklinikka/",
+    "lat": 60.466439,
+    "lng": 26.945992,
+    "embed": true
+  },
+  {
+    "id": "royal-beauty-kotka",
+    "name": "Royal Beauty",
+    "area": "kotka",
+    "address": "Keskuskatu 35, 48100 Kotka",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://royalbeauty3.webnode.fi/",
+    "bookingUrl": "https://royalbeauty3.webnode.fi/varaukset/",
+    "bookingPlatform": "own",
+    "phone": "046 682 1440",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennykset",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassisten ripsienpidennysten huolto",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Pikakasvohoito",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mekaaninen ihonpuhdistus",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://royalbeauty3.webnode.fi/hintalista/",
+    "sourceUrls": [
+      "https://royalbeauty3.webnode.fi/",
+      "https://royalbeauty3.webnode.fi/yhteystiedot/",
+      "https://royalbeauty3.webnode.fi/hintalista/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.462428,
+    "lng": 26.936039,
+    "embed": false
+  },
+  {
+    "id": "kauneushoitola-blanc-kotka",
+    "name": "Kauneushoitola Blanc",
+    "area": "kotka",
+    "address": "Karhulantie 71-73, 48600 Kotka",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.blanckotka.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 44 2993 410",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet (lyhyet/medium)",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "BDR rentouttava kasvohoito",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "BDR mekaaninen ihonpuhdistus",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Signature Glam -meikki",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki + koemeikki 60 min",
+        "amount": 199,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.blanckotka.fi/index.php/hinnasto/",
+    "sourceUrls": [
+      "https://www.blanckotka.fi/",
+      "https://www.blanckotka.fi/index.php/hinnasto/",
+      "https://www.instagram.com/blanc_kotka/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/blanckotka/",
+    "lat": 60.516016,
+    "lng": 26.929338,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "ritual-n-kotka",
+    "name": "Ritual N",
+    "area": "kotka",
+    "address": "Vuorelankulma 2 LH7, 48100 Kotka",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.ritualn.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ritualn.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.464997,
+    "lng": 26.935827,
+    "embed": false
+  },
+  {
+    "id": "karhulan-hierontaklinikka-kotka",
+    "name": "Karhulan Hierontaklinikka",
+    "area": "kotka",
+    "address": "Eteläinen Karjalantie 5, 48600 Kotka",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.karhulanhierontaklinikka.fi/",
+    "bookingUrl": "https://www.karhulanhierontaklinikka.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.karhulanhierontaklinikka.fi/",
+    "sourceUrls": [
+      "https://www.karhulanhierontaklinikka.fi/",
+      "https://www.karhulanhierontaklinikka.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.51556,
+    "lng": 26.932803,
+    "embed": true
+  },
+  {
+    "id": "mia-kainulainen-kotka",
+    "name": "Kosmetologinen Hoitola Mia Kainulainen",
+    "area": "kotka",
+    "address": "Eteläinen Karjalantie 5, 48600 Kotka",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://miakainulainen.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito 75 min",
+        "amount": 92,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Perinteinen ihonpuhdistus 60 min",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihoa kirkastava kasvohoito 30 min",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://miakainulainen.fi/hinnasto",
+    "sourceUrls": [
+      "https://miakainulainen.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.51556,
+    "lng": 26.932803,
+    "embed": false
+  }
+]

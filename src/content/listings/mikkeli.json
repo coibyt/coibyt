@@ -1,0 +1,918 @@
+[
+  {
+    "id": "hairlekiini-stella-mikkeli",
+    "name": "Hairlekiini Mikkeli Stella",
+    "area": "mikkeli",
+    "address": "Savilahdenkatu 8, 50100 Mikkeli",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hairlekiini.fi/parturi-kampaamot/mikkeli/",
+    "bookingUrl": "https://www.varaaheti.fi/hairlekiini/fi/mikkeli_stella/",
+    "bookingPlatform": "varaaheti",
+    "phone": "010 229 0278",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten siistimisleikkaus, sis. pesun",
+        "amount": 54,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyvivärjäys, sis. leikkauksen",
+        "amount": 112,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus, sis. pesun",
+        "amount": 37.9,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairlekiini.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.hairlekiini.fi/parturi-kampaamot/mikkeli/",
+      "https://www.hairlekiini.fi/hinnasto/",
+      "https://www.instagram.com/hairlekiini/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Hairlekiini/",
+    "lat": 61.689741,
+    "lng": 27.271614,
+    "embed": true
+  },
+  {
+    "id": "babo-barber-mikkeli",
+    "name": "Babo Barber",
+    "area": "mikkeli",
+    "address": "Hallituskatu 7-9, 50100 Mikkeli",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://babobarber.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 44 972 7155",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus + parranmuotoilu",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parranmuotoilu",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://babobarber.fi/",
+    "sourceUrls": [
+      "https://babobarber.fi/",
+      "https://www.instagram.com/babo_barber_mikkeli/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/babobarber.fi/",
+    "lat": 61.688852,
+    "lng": 27.271765,
+    "embed": false
+  },
+  {
+    "id": "m-room-savilahdenkatu-mikkeli",
+    "name": "M Room Savilahdenkatu",
+    "area": "mikkeli",
+    "address": "Savilahdenkatu 5-7, 50100 Mikkeli",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/parturit/mikkeli-savilahdenkatu/",
+    "bookingUrl": "https://my.mroom.com/barbershop/73",
+    "bookingPlatform": "own",
+    "phone": "044 978 3334",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard parranmuotoilu",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/parturit/mikkeli-savilahdenkatu/",
+    "sourceUrls": [
+      "https://mroom.com/fi/parturit/mikkeli-savilahdenkatu/",
+      "https://www.instagram.com/mroom_official/",
+      "https://www.tiktok.com/@mroom_official"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/MRoomFinland/",
+    "lat": 61.690145,
+    "lng": 27.272521,
+    "embed": true
+  },
+  {
+    "id": "estetica-mikkeli",
+    "name": "Hyvinvointi- ja kauneuskeskus Estetica",
+    "area": "mikkeli",
+    "address": "Porrassalmenkatu 22, 50100 Mikkeli",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "http://www.estetica.fi/",
+    "bookingUrl": "https://phorest.com/book/salons/hyvinvointijakauneusestetica",
+    "bookingPlatform": "other",
+    "phone": "0440 201 402",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsien pidennykset, uudet",
+        "amount": 164,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsien pidennykset, huolto",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus pohjustustöineen",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 1 h",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 1,5 h",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 107,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 154,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.estetica.fi/",
+    "sourceUrls": [
+      "http://www.estetica.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.691186,
+    "lng": 27.276161,
+    "embed": true
+  },
+  {
+    "id": "groove-style-mikkeli",
+    "name": "Parturi-Kampaamo Groove Style",
+    "area": "mikkeli",
+    "address": "Sammonkatu 22, 50130 Mikkeli",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://groovestyle.fi/",
+    "bookingUrl": "https://groovestyle.fi/nettiajanvaraus-mikkeli/",
+    "bookingPlatform": "own",
+    "phone": "040 352 1516",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamopalvelu 45 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamopalvelu 60 min",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys, lyhyet hiukset",
+        "amount": 72,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturipalvelu 30 min",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu 30 min",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajelu",
+        "amount": 16,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://groovestyle.fi/hinnasto-mikkeli/",
+    "sourceUrls": [
+      "https://groovestyle.fi/",
+      "https://groovestyle.fi/yhteystiedot/",
+      "https://groovestyle.fi/hinnasto-mikkeli/",
+      "https://www.instagram.com/groovestylemikkeli/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/groovestylemikkeli/",
+    "lat": 61.684068,
+    "lng": 27.252868,
+    "embed": false
+  },
+  {
+    "id": "studio-emmiina-mikkeli",
+    "name": "Studio Emmiina",
+    "area": "mikkeli",
+    "address": "Porrassalmenkatu 22, 50100 Mikkeli",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.studioemmiina.fi/",
+    "bookingUrl": "https://varaa.timma.fi/studioemmiina",
+    "bookingPlatform": "timma",
+    "phone": "045 7837 2893",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys, klassinen",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys, volyymi/hybridi",
+        "amount": 139,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 51,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri",
+        "amount": 89,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Perusväri",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parranmuotoilu",
+        "amount": 22,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 22,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.studioemmiina.fi/wp-content/uploads/2026/03/hinnasto_maaliskuu26.png",
+    "sourceUrls": [
+      "https://www.studioemmiina.fi/",
+      "https://www.studioemmiina.fi/wp-content/uploads/2026/03/hinnasto_maaliskuu26.png",
+      "https://www.instagram.com/studioemmiina/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/studioemmiina",
+    "lat": 61.691186,
+    "lng": 27.276161,
+    "embed": true
+  },
+  {
+    "id": "kauneusstudio-mimis-mikkeli",
+    "name": "Kauneusstudio Mimi's",
+    "area": "mikkeli",
+    "address": "Maaherrankatu 7, 50100 Mikkeli",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "http://www.mimisnailart.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsien pidennys",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset",
+        "amount": 165,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Huolto",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, naturel",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynsien huolto, naturel",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen vahvistus geelillä, yksivärinen",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hemmottelukasvohoito",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikki",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.mimisnailart.com/hinnasto/ripsihinnasto.html",
+    "sourceUrls": [
+      "http://www.mimisnailart.com/",
+      "http://www.mimisnailart.com/hinnasto/kosmetologihoidot.html",
+      "http://www.mimisnailart.com/hinnasto/ripsihinnasto.html",
+      "https://www.instagram.com/kauneusstudio_mimis/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Kauneusstudiomimis",
+    "lat": 61.685937,
+    "lng": 27.271058,
+    "embed": false
+  },
+  {
+    "id": "pihla-mikkeli",
+    "name": "Kauneus- ja Hyvinvointipalvelut Pihla",
+    "area": "mikkeli",
+    "address": "Kauppatie 13, 50600 Mikkeli",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "http://www.khpihla.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.khpihla.fi/",
+      "https://www.instagram.com/khpihla/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100051569632919",
+    "lat": 61.677294,
+    "lng": 27.208935,
+    "embed": false
+  },
+  {
+    "id": "vh-hieronta-mikkeli",
+    "name": "VH-hieronta",
+    "area": "mikkeli",
+    "address": "Kunnanmäki 7, 50600 Mikkeli",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hierontamikkeli.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 73,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hierontamikkeli.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.hierontamikkeli.fi/",
+      "https://www.hierontamikkeli.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hierontamikkeli/",
+    "lat": 61.675637,
+    "lng": 27.195073,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-mix-mikkeli",
+    "name": "Parturi-kampaamo Mix",
+    "area": "mikkeli",
+    "address": "Maaherrankatu 32, 50100 Mikkeli",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.parturi-kampaamomix.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys, lyhyet hiukset",
+        "amount": 93.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.parturi-kampaamomix.fi/tuotteet-ja-palvelut/",
+    "sourceUrls": [
+      "https://www.parturi-kampaamomix.fi/",
+      "https://www.parturi-kampaamomix.fi/yritys-ja-yhteystiedot/",
+      "https://www.parturi-kampaamomix.fi/tuotteet-ja-palvelut/",
+      "https://www.instagram.com/parturikampaamo_mix/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kampaamomix/",
+    "lat": 61.691807,
+    "lng": 27.273922,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-mobin-mikkeli",
+    "name": "Parturi-Kampaamo Mobin",
+    "area": "mikkeli",
+    "address": "Porrassalmenkatu 27 (toimitila 2), 50100 Mikkeli",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://mobin.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "044 9745 538",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyvivärjäys + leikkaus",
+        "amount": 95,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran ja viiksien muotoilu",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki, sis. koemeikin",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://mobin.fi/",
+    "sourceUrls": [
+      "https://mobin.fi/",
+      "https://www.instagram.com/mobinparturi/",
+      "https://www.tiktok.com/@mobinparturi"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.689216,
+    "lng": 27.276347,
+    "embed": false
+  },
+  {
+    "id": "emis-beauty-house-mikkeli",
+    "name": "Emi's Beauty House",
+    "area": "mikkeli",
+    "address": "Maaherrankatu 17, 50100 Mikkeli",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.emisbeauty.fi/",
+    "bookingUrl": "https://booksalon.fi/emis-beauty-house",
+    "bookingPlatform": "booksalon",
+    "phone": "040 646 8885",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänipuhdistus 60 min",
+        "amount": 86,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hydra Beauty Facial 60 min",
+        "amount": 108,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mekaaninen ihonpuhdistus 75 min",
+        "amount": 107,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.emisbeauty.fi/kosmetologi-kasvohoidot",
+    "sourceUrls": [
+      "https://www.emisbeauty.fi/",
+      "https://www.emisbeauty.fi/ripset-ja-kulmat",
+      "https://www.emisbeauty.fi/kadet-ja-kynnet",
+      "https://www.emisbeauty.fi/hieronta",
+      "https://www.emisbeauty.fi/kosmetologi-kasvohoidot",
+      "https://www.instagram.com/emis_beauty_house/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/emis.beauty.house",
+    "lat": 61.691329,
+    "lng": 27.274491,
+    "embed": true
+  },
+  {
+    "id": "glow-kauneuspalvelut-mikkeli",
+    "name": "Glow Kauneuspalvelut",
+    "area": "mikkeli",
+    "address": "Mikonkatu 8, 50100 Mikkeli",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.glowkauneuspalvelut.com/",
+    "bookingUrl": "https://booksalon.fi/glow-kauneuspalvelut",
+    "bookingPlatform": "booksalon",
+    "phone": "040 580 1790",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.glowkauneuspalvelut.com/",
+      "https://www.glowkauneuspalvelut.com/services-4",
+      "https://www.glowkauneuspalvelut.com/services-7",
+      "https://www.instagram.com/glowkauneuspalvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/GlowKauneuspalvelut/",
+    "lat": 61.689526,
+    "lng": 27.269597,
+    "embed": true
+  },
+  {
+    "id": "hairgame-mikkeli",
+    "name": "Hairgame Mikkeli",
+    "area": "mikkeli",
+    "address": "Maaherrankatu 30, 50100 Mikkeli",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hairgame.fi/",
+    "bookingUrl": "https://varaa.timma.fi/customergroup/hairgame",
+    "bookingPlatform": "timma",
+    "phone": "050 569 6830",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 45-60 min",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyvivärjäys + leikkaus",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys + leikkaus",
+        "amount": 105,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairgame.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.hairgame.fi/",
+      "https://www.hairgame.fi/hinnasto",
+      "https://www.instagram.com/hairgame_mikkeli/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Hair-Game-131983503498684",
+    "lat": 61.691488,
+    "lng": 27.273723,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-juniper-mikkeli",
+    "name": "Parturi-Kampaamo Juniper",
+    "area": "mikkeli",
+    "address": "Otavankatu 18, 50130 Mikkeli",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://parturikampaamojuniper.com/en",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 15 228022",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://parturikampaamojuniper.com/en"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.685457,
+    "lng": 27.253784,
+    "embed": false
+  },
+  {
+    "id": "tanjan-hierontahuone-mikkeli",
+    "name": "Tanjan Hierontahuone",
+    "area": "mikkeli",
+    "address": "Porrassalmenkatu 26, 50100 Mikkeli",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.tanjanhierontahuone.fi/",
+    "bookingUrl": "https://www.tanjanhierontahuone.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tanjanhierontahuone.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.692238,
+    "lng": 27.276459,
+    "embed": true
+  },
+  {
+    "id": "hoitola-laguna-mikkeli",
+    "name": "Hoitola Laguna",
+    "area": "mikkeli",
+    "address": "Maaherrankatu 34, 50100 Mikkeli",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://hoitola-laguna.fi/",
+    "bookingUrl": "https://hoitola-laguna.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "040 769 6414",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 114,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennykset",
+        "amount": 124,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus, yksivärinen",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Rentouttava kasvohoito 60 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Timanttikasvohoito 70-80 min",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 63,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hoitola-laguna.fi/hinnasto/",
+    "sourceUrls": [
+      "https://hoitola-laguna.fi/",
+      "https://hoitola-laguna.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/HoitolaLaguna",
+    "lat": 61.685759,
+    "lng": 27.270658,
+    "approx": true,
+    "embed": true
+  }
+]

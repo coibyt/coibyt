@@ -35,7 +35,8 @@
     "priceSourceUrl": "https://www.kampaamokuopio.fi/hinnasto/",
     "sourceUrls": [
       "https://www.kampaamokuopio.fi/",
-      "https://www.kampaamokuopio.fi/hinnasto/"
+      "https://www.kampaamokuopio.fi/hinnasto/",
+      "https://www.instagram.com/hairdesignkuopio/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/kampaamoKuopio",
@@ -174,7 +175,8 @@
     "priceSourceUrl": "https://mmkauneusstudio.fi/hinnasto/",
     "sourceUrls": [
       "https://mmkauneusstudio.fi/",
-      "https://mmkauneusstudio.fi/hinnasto/"
+      "https://mmkauneusstudio.fi/hinnasto/",
+      "https://www.instagram.com/mmkauneusstudio/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/profile.php?id=61554146184651",
@@ -298,7 +300,8 @@
     ],
     "priceSourceUrl": "https://www.be-beauty.fi/",
     "sourceUrls": [
-      "https://www.be-beauty.fi/"
+      "https://www.be-beauty.fi/",
+      "https://www.instagram.com/bebeautykuopio/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/BeBeautyKuopio",
@@ -373,7 +376,8 @@
     ],
     "priceSourceUrl": "https://www.kauneustalo.fi/fi/Hinnasto.html",
     "sourceUrls": [
-      "https://www.kauneustalo.fi/fi/Hinnasto.html"
+      "https://www.kauneustalo.fi/fi/Hinnasto.html",
+      "https://www.instagram.com/kuopionkauneustalo/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/kuopionkauneustalo",
@@ -429,7 +433,8 @@
     "priceSourceUrl": "https://www.studiosabelie.com/hinnasto",
     "sourceUrls": [
       "https://www.studiosabelie.com/",
-      "https://www.studiosabelie.com/hinnasto"
+      "https://www.studiosabelie.com/hinnasto",
+      "https://www.instagram.com/studiosabelie/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/studiosabelie",
@@ -493,7 +498,8 @@
     "sourceUrls": [
       "https://www.soposalonki.fi/",
       "https://www.soposalonki.fi/hinnasto/",
-      "https://www.soposalonki.fi/yhteystiedot/"
+      "https://www.soposalonki.fi/yhteystiedot/",
+      "https://www.instagram.com/soposalonki/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.892505,
@@ -563,7 +569,8 @@
     "priceSourceUrl": "https://www.beautyrockers.com/kauneushoitola/",
     "sourceUrls": [
       "https://www.beautyrockers.com/kauneushoitola/",
-      "https://www.beautyrockers.com/hinnasto/"
+      "https://www.beautyrockers.com/hinnasto/",
+      "https://www.instagram.com/beauty_rockers/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/beautyrockers",
@@ -773,7 +780,8 @@
     ],
     "priceSourceUrl": "https://goldenhair.fi/",
     "sourceUrls": [
-      "https://goldenhair.fi/"
+      "https://goldenhair.fi/",
+      "https://www.instagram.com/golden__hair9/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/profile.php?id=61556193202319",
@@ -815,7 +823,8 @@
     ],
     "priceSourceUrl": "https://www.hyvinvointikeskustaika.fi/Hinnasto/",
     "sourceUrls": [
-      "https://www.hyvinvointikeskustaika.fi/Hinnasto/"
+      "https://www.hyvinvointikeskustaika.fi/Hinnasto/",
+      "https://www.instagram.com/hyvinvointikeskustaika/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/HyvinvointikeskusTAIKA",
@@ -857,7 +866,8 @@
     ],
     "priceSourceUrl": "https://kuopionfysioterapia.fi/hinnasto/",
     "sourceUrls": [
-      "https://kuopionfysioterapia.fi/hinnasto/"
+      "https://kuopionfysioterapia.fi/hinnasto/",
+      "https://www.instagram.com/kuopion_fysioterapia/"
     ],
     "checkedAt": "2026-12-03",
     "facebook": "https://www.facebook.com/kuopionfysioterapia",
@@ -957,7 +967,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://bohair.fi/",
-      "https://bohair.fi/hinnasto/"
+      "https://bohair.fi/hinnasto/",
+      "https://www.instagram.com/studiobohair/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.89312,
@@ -982,7 +993,8 @@
     "sourceUrls": [
       "https://www.hairlekiini.fi/parturi-kampaamot/kuopio-aapeli/",
       "https://www.hairlekiini.fi/yhteystiedot/",
-      "https://www.hairlekiini.fi/hinnasto/"
+      "https://www.hairlekiini.fi/hinnasto/",
+      "https://www.instagram.com/hairlekiini/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.891541,
@@ -1038,30 +1050,6 @@
     "lat": 62.893814,
     "lng": 27.663057,
     "facebook": "https://www.facebook.com/128247013910018",
-    "embed": false
-  },
-  {
-    "id": "hiusstudio-queen-kuopio",
-    "name": "Hiusstudio Queen",
-    "area": "kuopio",
-    "address": "Soikkokuja 12, 70780 Kuopio",
-    "services": [
-      "kampaamo"
-    ],
-    "website": null,
-    "bookingUrl": null,
-    "bookingPlatform": null,
-    "phone": "+358401608989",
-    "prices": [],
-    "priceSourceUrl": null,
-    "sourceUrls": [
-      "https://www.facebook.com/108567719175977"
-    ],
-    "checkedAt": "2026-12-03",
-    "lat": 62.854576,
-    "lng": 27.640985,
-    "facebook": "https://www.facebook.com/108567719175977",
-    "openData": true,
     "embed": false
   },
   {
@@ -1130,7 +1118,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://studioblanko.fi/",
-      "https://studioblanko.fi/palvelut/"
+      "https://studioblanko.fi/palvelut/",
+      "https://www.instagram.com/studioblanko/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.894646,
@@ -1251,7 +1240,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://hiusstudiolumoava.fi/"
+      "https://hiusstudiolumoava.fi/",
+      "https://www.instagram.com/hiusstudiolumoava/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.834663,
@@ -1301,7 +1291,8 @@
     "sourceUrls": [
       "https://hyvanolonlaituri.fi/",
       "https://hyvanolonlaituri.fi/yhteystiedot/",
-      "https://hyvanolonlaituri.fi/hinnasto/"
+      "https://hyvanolonlaituri.fi/hinnasto/",
+      "https://www.instagram.com/hyvanolonlaituri/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.884277,
@@ -1353,7 +1344,8 @@
     "sourceUrls": [
       "https://luxurypmuart.wixsite.com/ninanaukkarinen",
       "https://luxurypmuart.wixsite.com/ninanaukkarinen/yhteystiedot",
-      "https://luxurypmuart.wixsite.com/ninanaukkarinen/hinnasto"
+      "https://luxurypmuart.wixsite.com/ninanaukkarinen/hinnasto",
+      "https://www.instagram.com/luxury_pmu_art/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.894417,
@@ -1425,7 +1417,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://www.triinsaagimbeauty.com/"
+      "https://www.triinsaagimbeauty.com/",
+      "https://www.instagram.com/triinsaagimbeauty/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.892166,
@@ -1448,7 +1441,8 @@
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
-      "https://www.gentlemens.fi/"
+      "https://www.gentlemens.fi/",
+      "https://www.instagram.com/gentlemens_livingroom/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.897888,
@@ -1520,7 +1514,8 @@
     "sourceUrls": [
       "https://www.beautyloungearina.fi/",
       "https://www.beautyloungearina.fi/yhteystiedot",
-      "https://www.beautyloungearina.fi/palvelut"
+      "https://www.beautyloungearina.fi/palvelut",
+      "https://www.instagram.com/beautyloungearina/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.899952,
@@ -1571,7 +1566,8 @@
     "priceSourceUrl": null,
     "sourceUrls": [
       "https://www.hierontahko.com/",
-      "https://www.hierontahko.com/palvelut/"
+      "https://www.hierontahko.com/palvelut/",
+      "https://www.instagram.com/hierontahko/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 63.291023,
@@ -1644,7 +1640,8 @@
     "sourceUrls": [
       "https://www.fysiomaker.fi/ajanvaraus/",
       "https://www.fysiomaker.fi/yhteystiedot/",
-      "https://www.fysiomaker.fi/hinnasto/"
+      "https://www.fysiomaker.fi/hinnasto/",
+      "https://www.instagram.com/fysiomaker/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 63.066765,
@@ -1669,7 +1666,8 @@
     "sourceUrls": [
       "https://www.hierontahuoneraparperitaivas.fi/",
       "https://www.hierontahuoneraparperitaivas.fi/yhteystiedot",
-      "https://www.hierontahuoneraparperitaivas.fi/palvelut"
+      "https://www.hierontahuoneraparperitaivas.fi/palvelut",
+      "https://www.instagram.com/hierontahuone_raparperitaivas/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.89642,
@@ -1697,7 +1695,8 @@
     "sourceUrls": [
       "https://www.hetita.fi/",
       "https://www.hetita.fi/yhteystiedot/",
-      "https://www.hetita.fi/palvelut-ja-hinnat/"
+      "https://www.hetita.fi/palvelut-ja-hinnat/",
+      "https://www.instagram.com/hetitakuopio/"
     ],
     "checkedAt": "2026-12-03",
     "lat": 62.888123,
