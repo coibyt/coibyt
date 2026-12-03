@@ -365,7 +365,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
           <section>
             <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.bookNowTitle}</h2>
             <p className="mt-1 text-sm text-ink-500">{t.bookNowSub}</p>
-            <ul className="mt-4 grid gap-4">
+            <ul className="mt-4 grid grid-cols-1 gap-4">
               {own.map((o) => (
                 <li key={o.slug} className="overflow-hidden rounded-3xl border-2 border-[#e8d3a6] bg-white shadow-md">
                   <div className="flex flex-col gap-4 p-5 sm:flex-row">
@@ -422,13 +422,13 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
                     <span className="text-xs font-medium text-ink-400">{t.areaCount(g.items.length)}</span>
                   </h3>
                 )}
-                <ul className="grid gap-4">
+                <ul className="grid grid-cols-1 gap-4">
                   {g.items.slice(0, FULL_CARDS).map((l) => (
                     <OtherSalonCard key={l.id} l={l} m={m} service={service} lang={lang} rating={ratings.get(l.id)} />
                   ))}
                 </ul>
                 {g.items.length > FULL_CARDS && (
-                  <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+                  <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
                     {g.items.slice(FULL_CARDS).map((l) => (
                       <li key={l.id}>
                         <Link href={profilePath(m, l.id)} className="block rounded-2xl border border-ink-100 bg-white px-4 py-3 hover:border-primary-200">
@@ -448,7 +448,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
         {guides.length > 0 && (
           <section>
             <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.guidesTitle}</h2>
-            <ul className="mt-4 grid gap-4 sm:grid-cols-2">
+            <ul className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
               {guides.map((g) => (
                 <li key={g.slug}>
                   <Link href={`/wiki/${g.slug}`} className="group flex h-full gap-3 rounded-2xl border border-ink-100 bg-white p-3 hover:border-primary-200">

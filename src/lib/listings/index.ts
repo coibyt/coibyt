@@ -603,6 +603,7 @@ export const MARKETS: Record<MarketId, Market> = {
     currency: "VND",
     areas: ["trung-tam-vung-tau", "tam-thang", "rach-dua"],
     services: {
+      "noi-mi": "ripsienpidennykset",
       "lam-nail": "geelikynnet",
       massage: "hieronta",
       "cham-soc-da-mat": "kasvohoidot",
@@ -835,7 +836,7 @@ const SERVICE_NAME: Record<ServiceSlug, L> = {
   meikkaus: { fi: "Meikkaus", en: "Make-up", vi: "Trang điểm" },
 };
 export function serviceName(m: Market, service: string, lang: Lang) {
-  return m.names?.[service]?.[lang] ?? SERVICE_NAME[kindOf(m, service)][lang];
+  return m.names?.[service]?.[lang] ?? SERVICE_NAME[kindOf(m, service)]?.[lang] ?? service;
 }
 
 /** The service inside a sentence ("tekee ripsienpidennyksiä"). */
