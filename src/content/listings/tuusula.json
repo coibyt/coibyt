@@ -1,0 +1,731 @@
+[
+  {
+    "id": "oxid-tuusula",
+    "name": "Kauneushoitola Oxid",
+    "area": "tuusula",
+    "address": "Ostosraitti 1, 04300 Tuusula (Hyrylä)",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.oxid.fi/",
+    "bookingUrl": "https://avoinna24.fi/oxid",
+    "bookingPlatform": "other",
+    "phone": "045 265 9426",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset, uudet",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset, uudet",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus omalle kynnelle",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geeli omalle kynnelle, yksi väri",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelipidennykset, yksi väri",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Rentouttava selkähieronta 30 min",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.oxid.fi/kynsistudio.html",
+    "sourceUrls": [
+      "https://www.oxid.fi/yhteystiedot.html",
+      "https://www.oxid.fi/kynsistudio.html",
+      "https://www.oxid.fi/kauneushoitola.html",
+      "https://www.oxid.fi/hyvinvointipalvelut.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/pages/Kampaamo-kauneushoitola-kynsistudio-Oxid/128435337201603",
+    "lat": 60.398015,
+    "lng": 25.02187,
+    "embed": true
+  },
+  {
+    "id": "hiusshop-tuusula",
+    "name": "Hiusshop",
+    "area": "tuusula",
+    "address": "K-Liikekeskus Hyrrä, Autoasemankatu 1, 04300 Tuusula",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiusshop.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/hiusshop",
+    "bookingPlatform": "timma",
+    "phone": "040 620 8777",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamo, muotoonleikkaus",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri + leikkaus, lyhyt tukka",
+        "amount": 135,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturi, muotoonleikkaus",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus koneella",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Classic-ripsienpidennykset, uudet",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybrid-ripsienpidennykset, uudet",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volume-ripsienpidennykset, uudet",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hiusshop.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.hiusshop.fi/",
+      "https://www.hiusshop.fi/hinnasto/",
+      "https://www.instagram.com/hiusshop/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/ParturiKampaamoHiusshop",
+    "lat": 60.402135,
+    "lng": 25.029943,
+    "embed": true
+  },
+  {
+    "id": "the-lounge-tuusula",
+    "name": "The Lounge Tuusula",
+    "area": "tuusula",
+    "address": "Kauppatie 4, 04300 Tuusula",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://loungesalongit.fi/Kampaamo-Tuusula",
+    "bookingUrl": "https://booksalon.fi/the-lounge-tuusula",
+    "bookingPlatform": "booksalon",
+    "phone": "050 543 5335",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 112,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://loungesalongit.fi/Kampaamo-Tuusula",
+    "sourceUrls": [
+      "https://loungesalongit.fi/Kampaamo-Tuusula"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.399258,
+    "lng": 25.021041,
+    "embed": true
+  },
+  {
+    "id": "ritas-tuusula",
+    "name": "RitaS kauneushoitola",
+    "area": "tuusula",
+    "address": "Ostosraitti 1, 04300 Hyrylä, Tuusula",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://ritas.fi/",
+    "bookingUrl": "https://avoinna24.fi/oxid/reservation?branch_id=266d9438-bf31-11e4-b710-373b665c2a40&user_id=8ab79920-b998-11ec-8e02-fa163ec26693",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Rentouttava klassinen kasvohoito 60 min",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Pikakasvohoito 40 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Shellac-kestolakkaus sormille",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Rentouttava selkähieronta 30 min",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki n. 60 min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Arkimeikki n. 30 min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ritas.fi/hinnasto/",
+    "sourceUrls": [
+      "https://ritas.fi/",
+      "https://www.ritas.fi/hinnasto/",
+      "https://www.instagram.com/ritaskauneushoitola/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/ritaskauneushoitola/",
+    "lat": 60.398015,
+    "lng": 25.02187,
+    "embed": true
+  },
+  {
+    "id": "k2k-kosmetologi-tuusula",
+    "name": "K2K Kosmetologi",
+    "area": "tuusula",
+    "address": "Kauppatie 10, 04300 Tuusula",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://k2k.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/k2kkosmetologi",
+    "bookingPlatform": "other",
+    "phone": "050 572 9715",
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Kevyt päivämeikki",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 76,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Shellac-kestolakkaus",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ensikosketus-kasvohoito n. 30 min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://k2k.fi/hinnasto/meikkaus-ja-lakkaus/",
+    "sourceUrls": [
+      "https://k2k.fi/yhteystiedot/",
+      "https://k2k.fi/hinnasto/yleiset-hoidot/",
+      "https://k2k.fi/hinnasto/meikkaus-ja-lakkaus/",
+      "https://www.instagram.com/k2kkosmetologi/",
+      "https://www.tiktok.com/@k2kkosmetologi"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/k2k.kosmetologi",
+    "lat": 60.400515,
+    "lng": 25.021971,
+    "embed": true
+  },
+  {
+    "id": "studio-linja-tuusula",
+    "name": "Studio Linja",
+    "area": "tuusula",
+    "address": "Haukantie 2, 04320 Tuusula",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.studiolinja.fi/",
+    "bookingUrl": "https://josefina.asioi.fi/ajanvaraus?language=fi&pob_id=2",
+    "bookingPlatform": "other",
+    "phone": "040 822 2777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiolinja.fi/",
+      "https://studiolinja.fi/hinnasto/",
+      "https://www.instagram.com/studiolinja/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/StudioLinja/",
+    "lat": 60.374249,
+    "lng": 25.017822,
+    "embed": true
+  },
+  {
+    "id": "studio-valo-tuusula",
+    "name": "Hius- ja kauneusstudio Valo",
+    "area": "tuusula",
+    "address": "Sällintie 1A, 04500 Kellokoski",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.studiovalo.fi/",
+    "bookingUrl": "https://www.studiovalo.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "045 869 3343",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiovalo.fi/",
+      "https://www.studiovalo.fi/palvelut",
+      "https://www.instagram.com/_studiovalo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.520782,
+    "lng": 25.100307,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-tuulia-tuusula",
+    "name": "Parturi-kampaamo Tuulia Hyrylä",
+    "area": "tuusula",
+    "address": "Koskenmäenpolku 1, Hyrylä, 04300 Tuusula",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.pktuulia.fi/",
+    "bookingUrl": "http://www.pktuulia.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "045 854 8254",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.pktuulia.fi/",
+      "http://www.pktuulia.fi/palvelut",
+      "https://www.instagram.com/parturikampaamotuulia/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/pktuulia/",
+    "lat": 60.402661,
+    "lng": 25.02711,
+    "embed": true
+  },
+  {
+    "id": "salon-colorcut-tuusula",
+    "name": "Salon Colorcut",
+    "area": "tuusula",
+    "address": "Nahkurintie 2, Hyrylä, 04300 Tuusula",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.colorcut.fi/",
+    "bookingUrl": "https://www.colorcut.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "044 971 0417",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.colorcut.fi/",
+      "https://www.colorcut.fi/palvelut",
+      "https://www.instagram.com/saloncolorcut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/SalonColorCut/",
+    "lat": 60.400407,
+    "lng": 25.020071,
+    "embed": true
+  },
+  {
+    "id": "hyrylan-hiusshop-tuusula",
+    "name": "Hyrylän Hiusshop",
+    "area": "tuusula",
+    "address": "Sahankulman kauppakeskus, Moukarinkuja 4 B 7, 04300 Tuusula",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://hyrylanhiusshop.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "09 275 3008",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri + leikkaus, lyhyet hiukset",
+        "amount": 125,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 34,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 18,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hyrylanhiusshop.fi/hinnasto/",
+    "sourceUrls": [
+      "https://hyrylanhiusshop.fi/yhteystiedot/",
+      "https://hyrylanhiusshop.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://fi-fi.facebook.com/hiusshop",
+    "lat": 60.387437,
+    "lng": 25.024086,
+    "embed": false
+  },
+  {
+    "id": "studio-me-tuusula",
+    "name": "Studio Me",
+    "area": "tuusula",
+    "address": "Kauppatie 8 / Hyryläntie 5 (sisäänkäynti), 04300 Tuusula",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.studiome.fi/",
+    "bookingUrl": "https://timma.fi/yritys/studio-me",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiome.fi/yhteydenotto/",
+      "https://www.studiome.fi/henkilokunta/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/StudioME.fi",
+    "lat": 60.400051,
+    "lng": 25.021434,
+    "embed": true
+  },
+  {
+    "id": "kampaamo-pilke-tuusula",
+    "name": "Kampaamo Pilke",
+    "area": "tuusula",
+    "address": "Puistokuja 4, 05400 Jokela",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://kampaamopilke.fi/",
+    "bookingUrl": "https://www.hallinnoija.fi/kampaamopilke/",
+    "bookingPlatform": "other",
+    "phone": "050 589 8895",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys tai raidat",
+        "amount": 103,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneella ajo",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kampaamopilke.fi/hinnasto/",
+    "sourceUrls": [
+      "https://kampaamopilke.fi/",
+      "https://kampaamopilke.fi/hinnasto/",
+      "https://www.instagram.com/pilkekampaamo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://facebook.com/kampaamopilke/",
+    "lat": 60.551823,
+    "lng": 24.967023,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-armida-tuusula",
+    "name": "Kauneushoitola Armida",
+    "area": "tuusula",
+    "address": "Keskustie 10, 05400 Jokela",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://kauneushoitolaarmida.fi/",
+    "bookingUrl": "https://kauneushoitolaarmida.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Rentouttava kokovartalohieronta",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikkaus",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikkaus",
+        "amount": 67,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneushoitolaarmida.fi/hinnasto/",
+    "sourceUrls": [
+      "https://kauneushoitolaarmida.fi/yhteystiedot/",
+      "https://kauneushoitolaarmida.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.551972,
+    "lng": 24.96572,
+    "embed": true
+  },
+  {
+    "id": "hetki-sinulle-tuusula",
+    "name": "Hetki Sinulle",
+    "area": "tuusula",
+    "address": "Keskustie 10, Jokela, 05400 Tuusula",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.hetkisinulle.fi/",
+    "bookingUrl": "https://www.hetkisinulle.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hetkisinulle.fi/",
+      "https://www.hetkisinulle.fi/palvelut",
+      "https://www.instagram.com/hetki_sinulle/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.551972,
+    "lng": 24.96572,
+    "embed": true
+  },
+  {
+    "id": "studio-evii-tuusula",
+    "name": "Studio Evii",
+    "area": "tuusula",
+    "address": "Vanha valtatie 190, rak. 11, 04500 Kellokoski",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "http://www.studioevii.fi/",
+    "bookingUrl": "http://www.studioevii.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.studioevii.fi/",
+      "http://www.studioevii.fi/palvelut",
+      "https://www.instagram.com/studioevii/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.530828,
+    "lng": 25.106969,
+    "embed": true
+  },
+  {
+    "id": "timeless-beauty-tuusula",
+    "name": "Esteettinen klinikka Timeless Beauty",
+    "area": "tuusula",
+    "address": "Kauppatie 13, 04300 Tuusula",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.timelessbeauty.fi/",
+    "bookingUrl": "https://www.timelessbeauty.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "040 721 7066",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Mikroneulaus",
+        "amount": 149,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "pHformula-kuorinta",
+        "amount": 119,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.timelessbeauty.fi/hinnastot/",
+    "sourceUrls": [
+      "https://www.timelessbeauty.fi/",
+      "https://www.timelessbeauty.fi/hinnastot/",
+      "https://www.instagram.com/ktimelessbeauty/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/p/Kauneuskeskus-Timeless-Beauty-100089891694353/",
+    "lat": 60.400971,
+    "lng": 25.023224,
+    "embed": true
+  },
+  {
+    "id": "hierontapalvelut-dreams-tuusula",
+    "name": "Hierontapalvelut Dreams",
+    "area": "tuusula",
+    "address": "Moukarinkuja 2, Sahankulman kauppakeskus, Tuusula",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hierontapalvelutdreams.fi/",
+    "bookingUrl": "https://vello.fi/hierontapalvelutdreams/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hierontapalvelutdreams.fi/hinnasto/",
+    "sourceUrls": [
+      "https://hierontapalvelutdreams.fi/",
+      "https://hierontapalvelutdreams.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/HierontapalvelutDreams",
+    "lat": 60.388459,
+    "lng": 25.022302,
+    "embed": true
+  }
+]

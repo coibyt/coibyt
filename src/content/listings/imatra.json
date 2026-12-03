@@ -1,0 +1,664 @@
+[
+  {
+    "id": "hiusmuotoilu-fuxia-imatra",
+    "name": "Hiusmuotoilu Fuxia",
+    "area": "imatra",
+    "address": "Tainionkoskentie 10, 55100 Imatra",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.hiusmuotoilufuxia.com/",
+    "bookingUrl": "https://varaa.timma.fi/hiusmuotoilufuxia",
+    "bookingPlatform": "timma",
+    "phone": "045 258 5228",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus alle 1 h",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutos",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri, lyhyet hiukset",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 23,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hiusmuotoilufuxia.com/",
+    "sourceUrls": [
+      "https://www.hiusmuotoilufuxia.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/HiusmuotoiluFuxia/",
+    "lat": 61.171875,
+    "lng": 28.773381,
+    "embed": true
+  },
+  {
+    "id": "kauneussalonki-magnolia-imatra",
+    "name": "Kauneussalonki Magnolia",
+    "area": "imatra",
+    "address": "Purjekuja 2, 55420 Imatra",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneussalonkimagnolia.fi/",
+    "bookingUrl": "https://webshop.imatrankylpyla.fi/reservations/category/",
+    "bookingPlatform": "other",
+    "phone": "+358 50 302 1821",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Mary Cohr Derma ph kasvohoito 60 min",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Age Firming kasvohoito 60 min",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Age Signs Reverse kasvohoito",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Aromahieronta 60 min",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta (selkä) 30 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta (koko vartalo) 60 min",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneussalonkimagnolia.fi/services-4-1",
+    "sourceUrls": [
+      "https://www.kauneussalonkimagnolia.fi/",
+      "https://www.kauneussalonkimagnolia.fi/services-4-1"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.212024,
+    "lng": 28.725431,
+    "embed": false
+  },
+  {
+    "id": "fysioniska-imatra",
+    "name": "FysioNiska",
+    "area": "imatra",
+    "address": "Vuoksenniskantie 76, 55800 Imatra",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://fysioniska.fi/",
+    "bookingUrl": "https://fysioniska.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "044 243 8154",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fysioniska.fi/hinnasto/",
+    "sourceUrls": [
+      "https://fysioniska.fi/",
+      "https://fysioniska.fi/hinnasto/",
+      "https://www.instagram.com/fysioniskafi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61562194349078",
+    "lat": 61.224293,
+    "lng": 28.831463,
+    "embed": true
+  },
+  {
+    "id": "vt-salon-imatra",
+    "name": "Parturi-Kampaamo VT Salon",
+    "area": "imatra",
+    "address": "Lappeentie 14, 55100 Imatra",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.vtsalon.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "05 436 7905",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vtsalon.net/",
+      "https://www.vtsalon.net/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.171102,
+    "lng": 28.767587,
+    "embed": false
+  },
+  {
+    "id": "kauneushoitola-mirror-imatra",
+    "name": "Kauneushoitola MIRROR",
+    "area": "imatra",
+    "address": "Karhumäenkatu 1, 55120 Imatra (Prisma Imatra)",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneushoitolamirror.fi/",
+    "bookingUrl": "https://www.kauneushoitolamirror.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "050 4999 433",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset",
+        "amount": 128,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Normaali klassinen ripsihuolto",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "SHELLAC-kestolakkaus (yksivärinen)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kevyt HUBISLAB-kasvohoito 45 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen HUBISLAB-kasvohoito 75 min",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushoitolamirror.fi/palvelut/",
+    "sourceUrls": [
+      "https://www.kauneushoitolamirror.fi/palvelut/",
+      "https://www.kauneushoitolamirror.fi/ripsienpidennykset/",
+      "https://www.kauneushoitolamirror.fi/kadetkynnet/",
+      "https://www.kauneushoitolamirror.fi/kasvohoidot/",
+      "https://www.instagram.com/kauneushoitolamirror/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.189256,
+    "lng": 28.765937,
+    "embed": false,
+    "facebook": "https://www.facebook.com/kauneushoitolamirror"
+  },
+  {
+    "id": "kauneushoitola-dreams-imatra",
+    "name": "Kauneushoitola Dreams",
+    "area": "imatra",
+    "address": "Lappeentie 14, 55100 Imatra",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneushoitoladreams.fi/",
+    "bookingUrl": "https://phorest.com/book/salons/kauneushoitoladreams",
+    "bookingPlatform": "other",
+    "phone": "045 183 8489",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset ripsienpidennykset",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymiripset",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Shellac-kestolakkaus yksivärinen",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelivahvistus luonnonkynnelle yksivärisenä",
+        "amount": 66,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Detox, puhdistava kasvohoito",
+        "amount": 81,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Moisturising, kosteuttava kasvohoito",
+        "amount": 86,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Aromahieronta 30 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Aromahieronta 1 h",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushoitoladreams.fi/services-1",
+    "sourceUrls": [
+      "https://www.kauneushoitoladreams.fi/",
+      "https://www.kauneushoitoladreams.fi/services-1",
+      "https://www.instagram.com/kauneushoitoladreams/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneushoitoladreams/",
+    "lat": 61.171102,
+    "lng": 28.767587,
+    "embed": true
+  },
+  {
+    "id": "kauneuden-vuoksi-imatra",
+    "name": "Kauneuden Vuoksi",
+    "area": "imatra",
+    "address": "Linnalankuja 1, 55120 Imatra",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://kauneudenvuoksi.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kauneudenvuoksi.fi/en"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.188615,
+    "lng": 28.768407,
+    "embed": false
+  },
+  {
+    "id": "kauneushoitola-paula-imatra",
+    "name": "Kauneushoitola Paula",
+    "area": "imatra",
+    "address": "Lappeentie 16, 55100 Imatra",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://kauneushoitolapaula.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "044 970 9523",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "SHELLAC-kestolakkaus",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus 60 min",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito 90 min",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Ilta-/juhlameikki, meikkausopastus",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki sis. koemeikin",
+        "amount": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneushoitolapaula.fi/hinnasto/",
+    "sourceUrls": [
+      "https://kauneushoitolapaula.fi/hinnasto/",
+      "https://kauneushoitolapaula.fi/info/",
+      "https://www.instagram.com/kauneushoitolapaula/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100059938313953",
+    "lat": 61.171224,
+    "lng": 28.766499,
+    "embed": false
+  },
+  {
+    "id": "hiusassat-prisma-imatra",
+    "name": "Hiusässät Prisma Imatra",
+    "area": "imatra",
+    "address": "Karhumäenkatu 1, 55120 Imatra",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://hiusassat.fi/",
+    "bookingUrl": "https://phorest.com/book/salons/hiusassatimatra",
+    "bookingPlatform": "other",
+    "phone": "0107620222",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus max. 45 min",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Leikkaus max. 30 min",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parranajo/muotoilu koneella",
+        "amount": 18,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikkaus 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikkaus 60 min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hiusassat.fi/hinnastot/hiusassat-prisma-imatra",
+    "sourceUrls": [
+      "https://hiusassat.fi/hinnastot/hiusassat-prisma-imatra",
+      "https://hiusassat.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/pages/Hiusässät/830677397029664",
+    "lat": 61.189256,
+    "lng": 28.765937,
+    "embed": true
+  },
+  {
+    "id": "hiushuone-taiga-imatra",
+    "name": "Hiushuone Taiga",
+    "area": "imatra",
+    "address": "Koskenparras 10, 55100 Imatra",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiushuonetaiga.fi/",
+    "bookingUrl": "https://booksalon.fi/hiushuone-taiga",
+    "bookingPlatform": "booksalon",
+    "phone": "050-3625825",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Muotoonleikkaus (kampaamo)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutos (kampaamo)",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys, lyhyt",
+        "amount": 71,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Muotoonleikkaus (parturi)",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Mallinmuutos (parturi)",
+        "amount": 34,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hiushuonetaiga.fi/hinnasto-2024/",
+    "sourceUrls": [
+      "https://www.hiushuonetaiga.fi/",
+      "https://www.hiushuonetaiga.fi/hinnasto-2024/",
+      "https://www.instagram.com/hiushuonetaiga/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/p/Hiushuone-Taiga-100063561344467/",
+    "lat": 61.170959,
+    "lng": 28.769091,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-doris-imatra",
+    "name": "Parturi-Kampaamo Doris",
+    "area": "imatra",
+    "address": "Lappeentie 34, 55100 Imatra",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.parturikampaamo-doris.fi/",
+    "bookingUrl": "https://www.parturikampaamo-doris.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "0401291144",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.parturikampaamo-doris.fi/",
+      "https://www.parturikampaamo-doris.fi/palvelut",
+      "https://www.instagram.com/parturikampaamo_doris/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/share/128my9zJSAK/",
+    "lat": 61.17148,
+    "lng": 28.759702,
+    "embed": true
+  },
+  {
+    "id": "hairteam-imatra",
+    "name": "HairteaM",
+    "area": "imatra",
+    "address": "Koskenparras 7, 55100 Imatra",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.hairteam.fi/",
+    "bookingUrl": "https://www.hairteam.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "050 505 0551",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairteam.fi/",
+      "https://www.hairteam.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/HairteaMimatra",
+    "lat": 61.171405,
+    "lng": 28.768688,
+    "embed": true
+  },
+  {
+    "id": "kehopro-imatra",
+    "name": "KehoPro",
+    "area": "imatra",
+    "address": "Mansikankuja 2, 55120 Imatra",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.kehopro.fi/",
+    "bookingUrl": "https://vello.fi/kehopro/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kehopro.fi/hieronta/",
+    "sourceUrls": [
+      "https://www.kehopro.fi/hieronta/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/KehoPro/",
+    "lat": 61.197575,
+    "lng": 28.774582,
+    "embed": true
+  },
+  {
+    "id": "terveystalo-rela-hierojat-imatra",
+    "name": "Terveystalo Rela-hierojat Imatra",
+    "area": "imatra",
+    "address": "Tainionkoskentie 68, 55120 Imatra",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.relahierojat.fi/hieronta/imatra/hieronta-imatra/",
+    "bookingUrl": "https://www.relahierojat.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.relahierojat.fi/hieronta/imatra/hieronta-imatra/",
+      "https://www.instagram.com/relahierojat/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.190216,
+    "lng": 28.775922,
+    "embed": false
+  },
+  {
+    "id": "hiustalo-imatra",
+    "name": "Hiustalo Imatra",
+    "area": "imatra",
+    "address": "Tietäjänkatu 2, 55120 Imatra (Citymarket Imatra)",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiustalo.fi/liikkeet/hiustalo-imatra",
+    "bookingUrl": "https://www.varaaheti.fi/hiustalo/fi/imatra/kampaamo",
+    "bookingPlatform": "varaaheti",
+    "phone": "05 437 7100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiustalo.fi/liikkeet/hiustalo-imatra",
+      "https://www.instagram.com/hiustalo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Hiustalo-1104111579618356/",
+    "lat": 61.18784,
+    "lng": 28.771517,
+    "embed": true
+  }
+]

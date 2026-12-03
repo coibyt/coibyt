@@ -1,0 +1,749 @@
+[
+  {
+    "id": "diosa-raisio",
+    "name": "Kampaamo-Kauneushoitola Diosa",
+    "area": "raisio",
+    "address": "Tasalanaukio 5, 21200 Raisio",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.diosa.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/diosa",
+    "bookingPlatform": "timma",
+    "phone": "02 438 0877",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet ripset, klassinen",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet ripset, sekoitus",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet ripset, volyymi",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelirakennekynnet, luonnolliset",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelirakennekynnet, geelilakkaus",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Tunnin kasvohoito",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Pesu, leikkaus ja föönaus",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.diosa.fi/kauneushoitola/",
+    "sourceUrls": [
+      "https://www.diosa.fi/",
+      "https://www.diosa.fi/kauneushoitola/",
+      "https://www.diosa.fi/kampaamo/",
+      "https://www.diosa.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100054614102768",
+    "lat": 60.485003,
+    "lng": 22.165118,
+    "embed": true
+  },
+  {
+    "id": "sininen-hetki-raisio",
+    "name": "Kauneushoitola Sininen Hetki",
+    "area": "raisio",
+    "address": "Tasalanaukio 10, 21200 Raisio",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://sininenhetki.net/",
+    "bookingUrl": "https://booksalon.fi/kauneushoitola-sininen-hetki/",
+    "bookingPlatform": "booksalon",
+    "phone": "044 9858 116",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennykset, klassiset",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennykset, hybridi",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus, kädet",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Rentouttava hieronta 40 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Rentouttava hieronta 70 min",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Pikakasvohoito",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Kevyt/päivämeikki",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sininenhetki.net/hinnasto-ja-tarjoukset/",
+    "sourceUrls": [
+      "https://sininenhetki.net/",
+      "https://sininenhetki.net/hinnasto-ja-tarjoukset/",
+      "https://sininenhetki.net/ripset-kulmat-ja-kauneus/",
+      "https://sininenhetki.net/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.48527,
+    "lng": 22.164003,
+    "embed": true
+  },
+  {
+    "id": "studio-fresa-raisio",
+    "name": "Studio Fresa",
+    "area": "raisio",
+    "address": "Tuotekatu 13, Raisio",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://studiofresa.fi/",
+    "bookingUrl": "https://studiofresa.fi/varaa-aika/",
+    "bookingPlatform": "own",
+    "phone": "045 353 2642",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennykset, klassiset",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennykset, hybridit",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennykset, volyymi",
+        "amount": 117,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus omille kynsille",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 90 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus ja pesu 60 min (kampaamoleikkaus)",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Leikkaus ja pesu 45 min (parturileikkaus)",
+        "amount": 38,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiofresa.fi/hinnasto/",
+    "sourceUrls": [
+      "https://studiofresa.fi/",
+      "https://studiofresa.fi/hinnasto/",
+      "https://studiofresa.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.494216,
+    "lng": 22.198467,
+    "embed": true
+  },
+  {
+    "id": "adamantas-raisio",
+    "name": "Kauneuskeskus Adamantas",
+    "area": "raisio",
+    "address": "Keonkatu 5, 21200 Raisio",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "https://www.adamantas.fi/",
+    "bookingUrl": "https://www.adamantas.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "0405680822",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.adamantas.fi/",
+      "https://www.adamantas.fi/palvelut",
+      "https://www.adamantas.fi/yhteystiedot",
+      "https://www.instagram.com/kauneuskeskus_adamantas/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/KauneuskeskusAdamantas",
+    "lat": 60.488601,
+    "lng": 22.169302,
+    "embed": true
+  },
+  {
+    "id": "hoitola-ihanina-raisio",
+    "name": "Hoitola IhaNina",
+    "area": "raisio",
+    "address": "Hulvelankatu 20, 21200 Raisio",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://ihanina.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "040 541 5979",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ihanina.fi/",
+      "https://www.instagram.com/hoitola_ihanina/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hoitolaihanina",
+    "lat": 60.488998,
+    "lng": 22.159818,
+    "embed": false
+  },
+  {
+    "id": "ihoklinikka-lumi-raisio",
+    "name": "Ihoklinikka Lumi",
+    "area": "raisio",
+    "address": "Huuhkajantie 2, 21210 Raisio",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.ihoklinikkalumi.fi/",
+    "bookingUrl": "https://www.ihoklinikkalumi.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "044 238 8877",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 45 min",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Lumin kasvohoito 60 min",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Lumin kasvohoito 80 min",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ihoklinikkalumi.fi/hieronta-raisio/",
+    "sourceUrls": [
+      "https://www.ihoklinikkalumi.fi/",
+      "https://www.ihoklinikkalumi.fi/hoitola/",
+      "https://www.ihoklinikkalumi.fi/kasvohoidot/",
+      "https://ihoklinikkalumi.fi/hieronta-raisio/",
+      "https://www.instagram.com/ihoklinikkalumi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Ihoklinikkalumi/",
+    "lat": 60.483974,
+    "lng": 22.092621,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "next-raisio",
+    "name": "Next parturi-kampaamo",
+    "area": "raisio",
+    "address": "Kauppakuja 2, 21200 Raisio",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.parturikampaamonext.fi/",
+    "bookingUrl": "https://www.parturikampaamonext.fi/ajanvaraus.html",
+    "bookingPlatform": "own",
+    "phone": "045 874 8686",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus",
+        "amount": 36.5,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri (sis. leikkauksen)",
+        "amount": 105,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Juhlakampaus",
+        "amount": 59,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiusten leikkaus",
+        "amount": 31.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus 0-9 mm",
+        "amount": 20.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 21,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.parturikampaamonext.fi/hinnasto.html",
+    "sourceUrls": [
+      "https://www.parturikampaamonext.fi/",
+      "https://www.parturikampaamonext.fi/hinnasto.html",
+      "https://www.parturikampaamonext.fi/palvelut.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.487228,
+    "lng": 22.167124,
+    "embed": true
+  },
+  {
+    "id": "hairlekiini-raisio",
+    "name": "Hairlekiini",
+    "area": "raisio",
+    "address": "Myllynkatu 1, 21280 Raisio",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hairlekiini.fi/parturi-kampaamot/raisio",
+    "bookingUrl": "https://www.varaaheti.fi/hairlekiini/fi/raisio",
+    "bookingPlatform": "varaaheti",
+    "phone": "010 327 2090",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairlekiini.fi/parturi-kampaamot/raisio",
+      "https://www.hairlekiini.fi/palvelut/",
+      "https://www.instagram.com/hairlekiini/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Hairlekiini/",
+    "lat": 60.490373,
+    "lng": 22.20035,
+    "embed": true
+  },
+  {
+    "id": "studio-naava-raisio",
+    "name": "Studio Naava",
+    "area": "raisio",
+    "address": "Kapponkatu 17, 21210 Raisio",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://studionaava.fi/",
+    "bookingUrl": "https://studionaava.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "0413158979",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studionaava.fi/",
+      "https://studionaava.fi/parturi-kampaamo",
+      "https://studionaava.fi/yhteystiedot",
+      "https://www.instagram.com/studio.naava/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/studionaava",
+    "lat": 60.489976,
+    "lng": 22.104468,
+    "embed": false
+  },
+  {
+    "id": "foogi-raisio",
+    "name": "Parturi-kampaamo Föögi",
+    "area": "raisio",
+    "address": "Tasalanaukio 5, 21200 Raisio",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://föögiparturikampaamo.fi/",
+    "bookingUrl": "https://föögiparturikampaamo.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "0400888911",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://föögiparturikampaamo.fi/",
+      "https://föögiparturikampaamo.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/foogit",
+    "lat": 60.485003,
+    "lng": 22.165118,
+    "embed": false
+  },
+  {
+    "id": "ihalan-parturi-kampaamo-raisio",
+    "name": "Ihalan Parturi-kampaamo",
+    "area": "raisio",
+    "address": "Ihalantie 54, 21260 Raisio",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.ihalanparturikampaamo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0445 333 003",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ihalanparturikampaamo.fi/",
+      "https://www.instagram.com/ihalanparturikampaamo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.468818,
+    "lng": 22.175337,
+    "embed": false
+  },
+  {
+    "id": "extensia-raisio",
+    "name": "Extensia Hyvinvointikeskus",
+    "area": "raisio",
+    "address": "Tuijussuontie 5, 21280 Raisio",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.extensia.fi/",
+    "bookingUrl": "https://booksalon.fi/extensia-hyvinvointikeskus",
+    "bookingPlatform": "booksalon",
+    "phone": "045-6473817",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen-/urheiluhieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen-/urheiluhieronta 60 min",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen-/urheiluhieronta 90 min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.extensia.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.extensia.fi/",
+      "https://www.extensia.fi/hinnasto/",
+      "https://www.extensia.fi/yhteystiedot/",
+      "https://www.instagram.com/extensia_hyvinvointikeskus/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://facebook.com/extensia.fi",
+    "lat": 60.477206,
+    "lng": 22.197744,
+    "embed": true
+  },
+  {
+    "id": "hieroja-harri-nevalainen-raisio",
+    "name": "Hieroja Harri Nevalainen",
+    "area": "raisio",
+    "address": "Tasalanaukio 3, 21200 Raisio",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hierojaharrinevalainen.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hierojaharrinevalainen.com/",
+    "sourceUrls": [
+      "https://hierojaharrinevalainen.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.485142,
+    "lng": 22.165769,
+    "embed": false
+  },
+  {
+    "id": "hieroja-ilkka-isotahdon-raisio",
+    "name": "Hieroja Ilkka Isotahdon",
+    "area": "raisio",
+    "address": "Purokatu 2, 21200 Raisio",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://isotahdon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://isotahdon.com/",
+    "sourceUrls": [
+      "https://isotahdon.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.479423,
+    "lng": 22.157203,
+    "embed": false
+  },
+  {
+    "id": "matias-pakarinen-raisio",
+    "name": "Tmi Matias Pakarinen",
+    "area": "raisio",
+    "address": "Pernontie 4, 21260 Raisio",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hierojaraisio.fi/",
+    "bookingUrl": "https://nettivaraus6.ajas.fi/fi/b3c06923177c",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hierojaraisio.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.hierojaraisio.fi/",
+      "https://www.hierojaraisio.fi/hinnasto",
+      "https://www.instagram.com/hierojamatiaspakarinen/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100083005433814",
+    "lat": 60.472012,
+    "lng": 22.160178,
+    "embed": true
+  }
+]

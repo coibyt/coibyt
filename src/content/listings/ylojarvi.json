@@ -1,0 +1,755 @@
+[
+  {
+    "id": "hiusstudio-winella-ylojarvi",
+    "name": "Hiusstudio Winella",
+    "area": "ylojarvi",
+    "address": "Kauraslaaksontie 4, 33480 Ylöjärvi",
+    "services": [
+      "geelikynnet",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://www.winella.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hiusstudiowinella",
+    "bookingPlatform": "timma",
+    "phone": "040-510 7869",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamotyö sis. pesu",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutos",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturityö sis. pesu",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelaus",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaushuolto",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 52,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.winella.fi/hintalista/",
+    "sourceUrls": [
+      "http://www.winella.fi/",
+      "http://www.winella.fi/yhteystiedot/",
+      "http://www.winella.fi/hintalista/",
+      "https://www.instagram.com/hiusstudiowinella/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hiusstudiowinella",
+    "lat": 61.571905,
+    "lng": 23.603958,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "ylojarven-hiuskulma-ylojarvi",
+    "name": "Ylöjärven Hiuskulma",
+    "area": "ylojarvi",
+    "address": "Rauhalantie 4B 112, 33480 Ylöjärvi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.ylojarvenhiuskulma.fi/",
+    "bookingUrl": "http://www.ylojarvenhiuskulma.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "0504338228",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.ylojarvenhiuskulma.fi/",
+      "http://www.ylojarvenhiuskulma.fi/palvelut",
+      "http://www.ylojarvenhiuskulma.fi/yhteystiedot",
+      "https://www.instagram.com/ylojarvenhiuskulma/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/ylojarvenhiuskulma",
+    "lat": 61.565144,
+    "lng": 23.594398,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "kenan-parturi-ylojarvi",
+    "name": "Kenan Parturi Ylöjärvi",
+    "area": "ylojarvi",
+    "address": "Mastontie 4, 33470 Ylöjärvi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://kenanparturi.fi/ylojarvi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "050 5169694",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Miesten hiustenleikkaus",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tasausleikkaus",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutos",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kenanparturi.fi/ylojarvi/",
+    "sourceUrls": [
+      "https://kenanparturi.fi/ylojarvi/",
+      "https://www.instagram.com/kenanparturi2/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kenanparturiylojarvi",
+    "lat": 61.538279,
+    "lng": 23.60316,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "kauneusstudio-jewels-ylojarvi",
+    "name": "Kauneusstudio Jewels",
+    "area": "ylojarvi",
+    "address": "Mastontie 6, 33470 Ylöjärvi",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneusstudiojewels.fi/",
+    "bookingUrl": "https://www.kauneusstudiojewels.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "040 687 3272",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneusstudiojewels.fi/",
+      "https://www.kauneusstudiojewels.fi/palvelut",
+      "https://www.instagram.com/kauneusstudio_jewels/",
+      "https://www.tiktok.com/@kauneusstudiojewels"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/p/Kauneusstudio-Jewels-100072241072186",
+    "lat": 61.548201,
+    "lng": 23.591851,
+    "embed": true
+  },
+  {
+    "id": "liia-beauty-co-ylojarvi",
+    "name": "Liia Beauty & Co",
+    "area": "ylojarvi",
+    "address": "Rauhalantie 4, 33480 Ylöjärvi",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://liiabeauty.fi/",
+    "bookingUrl": "https://phorest.com/book/salons/liiabeautyco",
+    "bookingPlatform": "other",
+    "phone": "050 521 1122",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassisten ripsienpidennysten huolto",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Sormien geelilakkaus",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Sormien geelilakkaus ja vanhan geelin poisto",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Tyyni-kasvohoito 60 min",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Karpalo Clear -kasvohoito 60 min",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60 min",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki, sis. koemeikin",
+        "amount": 105,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://liiabeauty.fi/palvelut-ja-hinnasto/",
+    "sourceUrls": [
+      "https://liiabeauty.fi/",
+      "https://liiabeauty.fi/palvelut-ja-hinnasto/",
+      "https://www.instagram.com/liiabeautyco/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Liia-Beauty-Co-106866920929256",
+    "lat": 61.565144,
+    "lng": 23.594398,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-rubiini-ylojarvi",
+    "name": "Kauneushoitola Rubiini",
+    "area": "ylojarvi",
+    "address": "Rauhalantie 2, 33480 Ylöjärvi",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneushoitolarubiini.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsien pidennykset",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymi ripsien pidennykset",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, oman kynnen lakkaus (kädet)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Virkistävä kasvohoito",
+        "amount": 84,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänikasvohoito",
+        "amount": 83,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hot Stones Kuumakivihieronta 90 min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Täydellinen vartalohierontahoito 120 min",
+        "amount": 128,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Kevyempi ehostus päivään",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki, sis. harjoitusmeikkauksen",
+        "amount": 119,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushoitolarubiini.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.kauneushoitolarubiini.fi/",
+      "https://www.kauneushoitolarubiini.fi/yhteystiedot",
+      "https://www.kauneushoitolarubiini.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.565144,
+    "lng": 23.594398,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "hairhouse-lumo-ylojarvi",
+    "name": "Kauneushoitola & HairHouse Lumo",
+    "area": "ylojarvi",
+    "address": "Soppeentie 2 B 11, 33470 Ylöjärvi",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.hairhouselumo.fi/",
+    "bookingUrl": "https://timma.fi/kauneushoitolahairhouselumo",
+    "bookingPlatform": "timma",
+    "phone": "040 564 1457",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 53,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Iltameikki",
+        "amount": 73,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Pikakasvohoito",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänikasvohoito",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kynsien kestolakkaus",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkauksien huolto",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokovartaloaromahieronta",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Aromaattinen selkähieronta",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairhouselumo.fi/parturi-kampaamo",
+    "sourceUrls": [
+      "https://www.hairhouselumo.fi/",
+      "https://www.hairhouselumo.fi/kauneushoitola",
+      "https://www.hairhouselumo.fi/parturi-kampaamo",
+      "https://www.instagram.com/kauneushoitola_hairhouselumo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Kauneushoitola-Hairhouse-Lumo-178875528833262/",
+    "lat": 61.549227,
+    "lng": 23.594932,
+    "embed": true
+  },
+  {
+    "id": "good-feelings-center-ylojarvi",
+    "name": "Good Feelings Center",
+    "area": "ylojarvi",
+    "address": "Mastontie 2, 33470 Ylöjärvi",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.goodfc.fi/",
+    "bookingUrl": "https://booksalon.fi/good-feelings-center",
+    "bookingPlatform": "booksalon",
+    "phone": "044 3344 277",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.goodfc.fi/",
+      "https://www.goodfc.fi/yhteystiedot/",
+      "https://www.goodfc.fi/parturi-kampaamo-palvelut-ylojarvi/",
+      "https://www.goodfc.fi/ripsien-pidennykset/",
+      "https://www.goodfc.fi/geelikynnet-ja-kestolakkaus/",
+      "https://www.instagram.com/goodfeelingscenter/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Good-Feelings-Center-1951348728415204/",
+    "lat": 61.548821,
+    "lng": 23.593568,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-solido-ylojarvi",
+    "name": "Kauneushoitola Solido",
+    "area": "ylojarvi",
+    "address": "Pajulantie 1, 33470 Ylöjärvi",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://kauneushoitolasolido.fi/",
+    "bookingUrl": "https://varaa.timma.fi/kauneushoitolasolido",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Perinteinen kasvohoito 90 min",
+        "amount": 97,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Syväpuhdistava kasvohoito 70 min",
+        "amount": 88,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kosteuttava kasvohoito 60 min",
+        "amount": 87,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta koko vartalolle 75 min",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 78,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneushoitolasolido.fi/hinnasto/",
+    "sourceUrls": [
+      "https://kauneushoitolasolido.fi/",
+      "https://kauneushoitolasolido.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneushoitolasolido/",
+    "lat": 61.560766,
+    "lng": 23.583745,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "new-hairstore-elovainio-ylojarvi",
+    "name": "New Hairstore Elovainio",
+    "area": "ylojarvi",
+    "address": "Elotie 1, 33470 Ylöjärvi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://newhairstore.fi/salon/new-hairstore-elovainio/",
+    "bookingUrl": "https://booksalon.fi/new-hairstore-elovainio",
+    "bookingPlatform": "booksalon",
+    "phone": "045 212 1257",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus arkisin",
+        "amount": 19.9,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://newhairstore.fi/salon/new-hairstore-elovainio/",
+    "sourceUrls": [
+      "https://newhairstore.fi/salon/new-hairstore-elovainio/",
+      "https://www.instagram.com/newhairstoreketju/",
+      "https://www.tiktok.com/@newhairstoreketju"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hairstoreelovainio/",
+    "lat": 61.558167,
+    "lng": 23.571698,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-sami-ylojarvi",
+    "name": "Parturi-kampaamo Sami",
+    "area": "ylojarvi",
+    "address": "Mikkolantie 6, 33470 Ylöjärvi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://parturikampaamosami.fi/",
+    "bookingUrl": "https://fiivu.fi/yritykset/parturi-kampaamo-sami/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://parturikampaamosami.fi/palvelut/",
+    "sourceUrls": [
+      "https://parturikampaamosami.fi/yhteystiedot/",
+      "https://parturikampaamosami.fi/palvelut/",
+      "https://www.instagram.com/parturikampaamosami/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/parturikampaamosami/",
+    "lat": 61.539746,
+    "lng": 23.614144,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "ylojarven-osteopatiakeskus-ylojarvi",
+    "name": "Ylöjärven Osteopatiakeskus",
+    "area": "ylojarvi",
+    "address": "Rauhalantie 4 b, Ylöjärvi",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://ylojarvenosteopatiakeskus.fi/",
+    "bookingUrl": "https://nettivaraus5.ajas.fi/ajanvaraus.php?lid=db966d3fc9db",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ylojarvenosteopatiakeskus.fi/",
+    "sourceUrls": [
+      "https://ylojarvenosteopatiakeskus.fi/",
+      "https://www.instagram.com/ylojarvenosteopatiakeskus/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61555811305023",
+    "lat": 61.565144,
+    "lng": 23.594398,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "hop2fit-ylojarvi",
+    "name": "Hop2Fit",
+    "area": "ylojarvi",
+    "address": "Soppeentie 2, Ylöjärvi",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hop2fit.fi/hieroja-ylojarvi-kuru/",
+    "bookingUrl": "https://varaa.timma.fi/customergroup/hop2fit",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hop2fit.fi/hieroja-ylojarvi-kuru/",
+    "sourceUrls": [
+      "https://hop2fit.fi/hieroja-ylojarvi-kuru/",
+      "https://www.instagram.com/hop2fit/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Hop2Fit-818795104826571/",
+    "lat": 61.549227,
+    "lng": 23.594932,
+    "embed": true
+  }
+]

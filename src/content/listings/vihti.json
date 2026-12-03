@@ -1,0 +1,575 @@
+[
+  {
+    "id": "kauneushoitola-olohuone-vihti",
+    "name": "Kauneushoitola Olohuone",
+    "area": "vihti",
+    "address": "Vihdintie 3, 03100 Nummela",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.olohuone.info/",
+    "bookingUrl": "https://www.olohuone.info/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "092223660",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.olohuone.info/",
+      "https://www.olohuone.info/palvelut",
+      "https://www.instagram.com/kauneushoitolaolohuone/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.335362,
+    "lng": 24.321458,
+    "embed": true
+  },
+  {
+    "id": "ori-g-nails-vihti",
+    "name": "Ori-g-Nails",
+    "area": "vihti",
+    "address": "Kyläaukio 2, 03400 Vihti",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.orignails.fi/",
+    "bookingUrl": "https://www.orignails.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "0503304044",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.orignails.fi/",
+      "https://www.orignails.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Orignails/",
+    "lat": 60.417229,
+    "lng": 24.321774,
+    "embed": true
+  },
+  {
+    "id": "hiusatelje-monica-heiskari-vihti",
+    "name": "Hiusateljé Monica Heiskari",
+    "area": "vihti",
+    "address": "Tuusantie 1, 03100 Nummela",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://hiusatelje.fi/",
+    "bookingUrl": "https://hiusatelje.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "020 792 8780",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hiusatelje.fi/",
+      "https://hiusatelje.fi/kampaamopalvelut/",
+      "https://hiusatelje.fi/parturipalvelut/",
+      "https://hiusatelje.fi/kauneuspalvelut/",
+      "https://www.instagram.com/hiusateljemh/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hiusatelje/",
+    "lat": 60.332831,
+    "lng": 24.325893,
+    "embed": false
+  },
+  {
+    "id": "studio-ny-gloss-vihti",
+    "name": "Studio Ný Gloss",
+    "area": "vihti",
+    "address": "Asemantie 1 B, 03100 Nummela",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://studiogloss.fi/",
+    "bookingUrl": "https://studiogloss.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "041 326 3397",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiogloss.fi/palvelut/",
+      "https://studiogloss.fi/palvelut/kauneudenhoitopalvelut/",
+      "https://studiogloss.fi/palvelut/kampaamopalvelut/",
+      "https://www.instagram.com/studionygloss/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/share/1ETsWPc1M3/",
+    "lat": 60.333838,
+    "lng": 24.320155,
+    "embed": true
+  },
+  {
+    "id": "valoa-hair-vihti",
+    "name": "VALOA hair",
+    "area": "vihti",
+    "address": "Pisteenpolku 4, 03100 Nummela",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://valoahair.fi/",
+    "bookingUrl": "https://valoahair.fi/ajanvaraus.html",
+    "bookingPlatform": "own",
+    "phone": "044 355 4214",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamopalvelu 60 min",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri (max 2 cm)",
+        "amount": 109,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys, lyhyt",
+        "amount": 128,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturipalvelu 45 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturimallinmuutos 60 min",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikki",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikki)",
+        "amount": 182,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://valoahair.fi/hinnasto.html",
+    "sourceUrls": [
+      "https://valoahair.fi/yhteystiedot.html",
+      "https://valoahair.fi/hinnasto.html",
+      "https://www.instagram.com/valoahair/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.334416,
+    "lng": 24.318573,
+    "embed": true
+  },
+  {
+    "id": "salon-klipsi-nummela-vihti",
+    "name": "Salon Klipsi Nummela",
+    "area": "vihti",
+    "address": "Vihdintie 1 B, 03100 Nummela",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://salonklipsi.fi/salon/nummela/",
+    "bookingUrl": "https://klipsinummela2.phorest.me/book",
+    "bookingPlatform": "other",
+    "phone": "+358 9 2273780",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Yksivärinen värjäys, lyhyet",
+        "amount": 133,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonklipsi.fi/salon/nummela/",
+    "sourceUrls": [
+      "https://salonklipsi.fi/salon/nummela/",
+      "https://www.instagram.com/salonklipsi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/salonklipsi/",
+    "lat": 60.33455,
+    "lng": 24.321128,
+    "embed": true
+  },
+  {
+    "id": "vihdin-hiushuolto-vihti",
+    "name": "Vihdin Hiushuolto",
+    "area": "vihti",
+    "address": "Vaunukuja 1C, 03400 Vihti",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.vihdinhiushuolto.net/",
+    "bookingUrl": "https://avoinna24.fi/vihdinhiushuolto/reservation?branch_id=99bad6b4-bab1-11e4-ad8a-fb0dc7ac713a&user_id=aaafe6f8-b4d1-11e8-9d40-fa163ed6bf75",
+    "bookingPlatform": "other",
+    "phone": "+358 45 1465 201",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys, lyhyet hiukset",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Leikkaus sekä parta",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.vihdinhiushuolto.net/hinnasto",
+    "sourceUrls": [
+      "https://www.vihdinhiushuolto.net/",
+      "https://www.vihdinhiushuolto.net/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.416553,
+    "lng": 24.324934,
+    "embed": true
+  },
+  {
+    "id": "hius-studio-lumoisa-vihti",
+    "name": "Hius Studio Lumoisa",
+    "area": "vihti",
+    "address": "Pisteenkaari 4, 03100 Nummela",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiusstudiolumoisa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 451254700",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusstudiolumoisa.fi/en",
+      "https://www.instagram.com/studiolumoisa/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/studiolumoisa",
+    "lat": 60.335018,
+    "lng": 24.318889,
+    "embed": false
+  },
+  {
+    "id": "kauneushoitola-fredos-vihti",
+    "name": "Kauneushoitola Fredos",
+    "area": "vihti",
+    "address": "Vihdintie 11, 03100 Nummela",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://fredos.fi/",
+    "bookingUrl": "https://fredos.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "0400 904 200",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennykset, klassinen",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennykset, hybridi",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennykset, volyymi",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, huolto",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 45 min",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Juuri se oikea kasvohoito 60 min",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänipuhdistus",
+        "amount": 82,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fredos.fi/hoidot-ja-hinnat/",
+    "sourceUrls": [
+      "https://fredos.fi/",
+      "https://fredos.fi/hoidot-ja-hinnat/",
+      "https://www.instagram.com/kauneushoitolafredos/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Kauneushoitola-Fredos-285956488469082",
+    "lat": 60.336994,
+    "lng": 24.321257,
+    "embed": true
+  },
+  {
+    "id": "jalka-ja-kauneushoitola-tyyni-vihti",
+    "name": "Jalka- ja Kauneushoitola Tyyni",
+    "area": "vihti",
+    "address": "Keskikuja 4, 03100 Nummela",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://tyynihoitola.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tyynihoitola.fi/en",
+      "https://www.instagram.com/hoitola.tyyni/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100090992972615",
+    "lat": 60.334383,
+    "lng": 24.318467,
+    "embed": false
+  },
+  {
+    "id": "kauneushoitola-my-spa-vihti",
+    "name": "Kauneushoitola My Spa",
+    "area": "vihti",
+    "address": "Ratastie 11, 03100 Nummela",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://kauneushoitolamyspa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 44 300 1037",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kauneushoitolamyspa.fi/en",
+      "https://www.instagram.com/kauneushoitolamyspa/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/share/g5Eiv5ETmbH9yT58/",
+    "lat": 60.351548,
+    "lng": 24.321104,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "pandora-esthetics-vihti",
+    "name": "Pandora Esthetics",
+    "area": "vihti",
+    "address": "Helsingintie 1, Vihti",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://pandoraesthetics.fi/",
+    "bookingUrl": "https://booksalon.fi/pandora",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset ripset",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet hybridiripset",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymiripset",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pandoraesthetics.fi/palvelut-ja-hinnat/",
+    "sourceUrls": [
+      "https://pandoraesthetics.fi/",
+      "https://pandoraesthetics.fi/palvelut-ja-hinnat/",
+      "https://www.instagram.com/pandoraesthetics/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61567825955156",
+    "lat": 60.413963,
+    "lng": 24.330223,
+    "embed": true
+  },
+  {
+    "id": "flowtila-vihti",
+    "name": "Flowtila hieronta & ihonhoito",
+    "area": "vihti",
+    "address": "Pisteenpolku 4, 03100 Nummela",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.flowtila.fi/",
+    "bookingUrl": "https://www.flowtila.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.flowtila.fi/",
+      "https://www.flowtila.fi/palvelut",
+      "https://www.instagram.com/flowtila_soili/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/flowtilaSoili/",
+    "lat": 60.334416,
+    "lng": 24.318573,
+    "embed": true
+  },
+  {
+    "id": "fysiotalent-vihti",
+    "name": "FysioTalent",
+    "area": "vihti",
+    "address": "Tuusantie 1, 03100 Nummela",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://fysiotalent.fi/",
+    "bookingUrl": "https://fysiotalent.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fysiotalent.fi/hinnasto/",
+    "sourceUrls": [
+      "https://fysiotalent.fi/",
+      "https://fysiotalent.fi/hinnasto/",
+      "https://www.instagram.com/fysiotalent/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/FysioTalent/",
+    "lat": 60.332831,
+    "lng": 24.325893,
+    "embed": true
+  }
+]

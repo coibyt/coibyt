@@ -1,0 +1,576 @@
+[
+  {
+    "id": "kenan-parturi-nokia",
+    "name": "Kenan parturi Nokia",
+    "area": "nokia",
+    "address": "Välikatu 17, 37100 Nokia",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://kenanparturinokia.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "050 5522310",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kenanparturinokia.fi/",
+      "https://www.instagram.com/kenanparturinokia/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kenanparturinokia",
+    "lat": 61.478075,
+    "lng": 23.512045,
+    "embed": false
+  },
+  {
+    "id": "m-room-nokia",
+    "name": "M Room Parturi Välikatu, Nokia",
+    "area": "nokia",
+    "address": "Välikatu 17, 37100 Nokia",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/parturit/nokia/valikatu/",
+    "bookingUrl": "https://my.mroom.com/barbershop/33",
+    "bookingPlatform": "own",
+    "phone": "0451479179",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Buzz Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/parturit/nokia/valikatu/",
+    "sourceUrls": [
+      "https://mroom.com/fi/parturit/nokia/valikatu/",
+      "https://www.instagram.com/mroom_official/",
+      "https://www.tiktok.com/@mroom_official"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/MRoomFinland/",
+    "lat": 61.478075,
+    "lng": 23.512045,
+    "embed": true
+  },
+  {
+    "id": "studio-safiiri-nokia",
+    "name": "Studio Safiiri",
+    "area": "nokia",
+    "address": "Korkeemäenkatu 5 lh13, 37100 Nokia",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://studio-safiiri.fi/",
+    "bookingUrl": "https://booksalon.fi/studio-safiiri-parturikampaamo",
+    "bookingPlatform": "booksalon",
+    "phone": "0458951443",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten muotoonleikkaus 45 min",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäykset",
+        "amount": 105,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiusten muotoonleikkaus 30 min",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studio-safiiri.fi/hintalista/",
+    "sourceUrls": [
+      "https://studio-safiiri.fi/",
+      "https://studio-safiiri.fi/varaus/",
+      "https://studio-safiiri.fi/hintalista/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/StudioSafiiri/",
+    "lat": 61.480735,
+    "lng": 23.508094,
+    "embed": true
+  },
+  {
+    "id": "kaunis-iho-nokia",
+    "name": "Ihoterapiakeskus Kaunis Iho",
+    "area": "nokia",
+    "address": "Härkitie 8, Nokia",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kaunisiho.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/kaunisiho",
+    "bookingPlatform": "other",
+    "phone": "050 5898552",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "ProSkin60 60min kasvohoito",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus UUDET",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus huolto",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Varpaankynsien geelilakkaus",
+        "amount": 54,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kaunisiho.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.kaunisiho.fi/",
+      "https://www.kaunisiho.fi/hinnasto/",
+      "https://www.instagram.com/kaunisiho/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/KaunisIho/",
+    "lat": 61.478553,
+    "lng": 23.508713,
+    "embed": true
+  },
+  {
+    "id": "freya-beauty-nokia",
+    "name": "FREYA Beauty",
+    "area": "nokia",
+    "address": "Pirkkalaistori 8, LH 16, 37100 Nokia",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.freyabeauty.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/hyvinvointihoitolafreya",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "FREYA Signature Skin Therapy 60 min",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "FREYA Signature Skin Peel 45 min",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "FREYA Signature Relax & Glow 60 min",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.freyabeauty.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.freyabeauty.fi/",
+      "https://www.freyabeauty.fi/yhteystiedot",
+      "https://www.freyabeauty.fi/hinnasto",
+      "https://www.instagram.com/freyabeauty.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hoitolafreya/",
+    "lat": 61.478068,
+    "lng": 23.512387,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-selene-nokia",
+    "name": "Kauneushoitola Selene",
+    "area": "nokia",
+    "address": "Harju Center, Härkitie 2-4, 37100 Nokia",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneushoitolaselene.fi/",
+    "bookingUrl": "https://varaa.timma.fi/kauneushoitolaselene",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsipidennykset",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsipidennykset",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridiripsipidennykset",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Express",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Classic",
+        "amount": 94,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "De Luxe",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushoitolaselene.fi/jb-lashes",
+    "sourceUrls": [
+      "https://www.kauneushoitolaselene.fi/",
+      "https://www.kauneushoitolaselene.fi/2",
+      "https://www.kauneushoitolaselene.fi/uusi-hinnasto",
+      "https://www.kauneushoitolaselene.fi/jb-lashes"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.477198,
+    "lng": 23.509719,
+    "embed": true
+  },
+  {
+    "id": "liikuntamaailma-nokia",
+    "name": "Liikuntamaailma Nokia",
+    "area": "nokia",
+    "address": "Härkitie 2-4, 37100 Nokia",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://liikuntamaailma.fi/palvelut/hieronta-nokia/",
+    "bookingUrl": "https://varaa.timma.fi/hierojasamu",
+    "bookingPlatform": "timma",
+    "phone": "050 598 2444",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://liikuntamaailma.fi/palvelut/hieronta-nokia/",
+    "sourceUrls": [
+      "https://liikuntamaailma.fi/palvelut/hieronta-nokia/",
+      "https://www.instagram.com/liikuntamaailmanokia/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/nokianliikuntamaailma/",
+    "lat": 61.477198,
+    "lng": 23.509719,
+    "embed": true
+  },
+  {
+    "id": "kehonhuolto-mannala-nokia",
+    "name": "Kehonhuolto Mannala",
+    "area": "nokia",
+    "address": "Yrittäjäkatu 24, 2. kerros, 37100 Nokia",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.mannala.fi/",
+    "bookingUrl": "https://timma.fi/yritys/mannala",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mannala.fi/",
+      "https://www.mannala.fi/yhteystiedot",
+      "https://www.mannala.fi/palvelut",
+      "https://www.instagram.com/kehonhuoltomannala/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://facebook.com/kehonhuoltomannala/",
+    "lat": 61.479496,
+    "lng": 23.52602,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "hieroja-nokia",
+    "name": "Hieroja Nokia",
+    "area": "nokia",
+    "address": "Härkitie 10, 37100 Nokia",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hierojanokia.fi/",
+    "bookingUrl": "https://slotti.fi/booking/hierojanokia/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 1 h",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 1 h 30 min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hierojanokia.fi/palvelut/hinnasto/",
+    "sourceUrls": [
+      "https://www.hierojanokia.fi/",
+      "https://www.hierojanokia.fi/vastaanotot/",
+      "https://www.hierojanokia.fi/palvelut/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.478874,
+    "lng": 23.508937,
+    "embed": true
+  },
+  {
+    "id": "hiushuone-huuma-nokia",
+    "name": "Hiushuone Huuma",
+    "area": "nokia",
+    "address": "Kyyninkatu 20, 37100 Nokia",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "http://hiushuonehuuma.fi/",
+    "bookingUrl": "https://www.varaaheti.fi/hiushuonehuuma/fi/nokia_hiushuone_huuma/services",
+    "bookingPlatform": "varaaheti",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://hiushuonehuuma.fi/",
+      "http://hiushuonehuuma.fi/palvelut/",
+      "http://hiushuonehuuma.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.481536,
+    "lng": 23.505923,
+    "approx": true,
+    "embed": true,
+    "facebook": "https://www.facebook.com/197494372329"
+  },
+  {
+    "id": "ms-hair-salon-nokia",
+    "name": "M&S Hair Salon",
+    "area": "nokia",
+    "address": "Välimäenkatu 12 LH 4, 37100 Nokia",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://mshairsalon.fi/",
+    "bookingUrl": "https://mshairsalon.fi/varaa/",
+    "bookingPlatform": "own",
+    "phone": "050 373 7894",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Juhlakampaus",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mshairsalon.fi/palvelut/",
+    "sourceUrls": [
+      "https://mshairsalon.fi/",
+      "https://mshairsalon.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.480522,
+    "lng": 23.517674,
+    "embed": true
+  },
+  {
+    "id": "unicos-nokia",
+    "name": "Parturi-kampaamo Unicos",
+    "area": "nokia",
+    "address": "Härkitie 2-4, 37100 Nokia",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.unicos.fi/",
+    "bookingUrl": "https://varaa.timma.fi/parturi-kampaamo%20unicos",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.unicos.fi/",
+      "https://www.instagram.com/parturikampaamounicos/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/ParturiKampaamoUnicos",
+    "lat": 61.477198,
+    "lng": 23.509719,
+    "embed": true
+  },
+  {
+    "id": "kauneuskeskus-anubis-nokia",
+    "name": "Kauneuskeskus Anubis",
+    "area": "nokia",
+    "address": "Tyttölänkatu 3, 37100 Nokia",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneuskeskus-anubis.fi/",
+    "bookingUrl": "https://booksalon.fi/kauneuskeskus-anubis",
+    "bookingPlatform": "booksalon",
+    "phone": "045 118 0300",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennykset, full set klassinen / hybridi tai volyymi",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennysten huolto 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kynsien kestolakkaus yksivärinen",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Sormenkynsien kestolakkaus huolto",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Express Beauty kasvohoito",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen aromahieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Intialainen päähieronta 45 min",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneuskeskus-anubis.fi/51",
+    "sourceUrls": [
+      "https://www.kauneuskeskus-anubis.fi/",
+      "https://www.kauneuskeskus-anubis.fi/2",
+      "https://www.kauneuskeskus-anubis.fi/52",
+      "https://www.kauneuskeskus-anubis.fi/26",
+      "https://www.kauneuskeskus-anubis.fi/30",
+      "https://www.kauneuskeskus-anubis.fi/51"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.483344,
+    "lng": 23.509535,
+    "approx": true,
+    "embed": true
+  }
+]

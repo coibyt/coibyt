@@ -1,0 +1,830 @@
+[
+  {
+    "id": "salonki-henrietta-forssa",
+    "name": "Kauneushoitola Salonki Henrietta",
+    "area": "forssa",
+    "address": "Tapulikuja 6, 30100 Forssa",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.salonkihenrietta.fi/",
+    "bookingUrl": "http://varaa.timma.fi/salonkihenrietta",
+    "bookingPlatform": "timma",
+    "phone": "044 230 4003",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennykset alusta",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelaus",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Heleyttävä fresh up -kasvohoito",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänipuhdistus/kasvohoito",
+        "amount": 73,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus 1 h 30 min",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikkipaketti (sis. koemeikin)",
+        "amount": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonkihenrietta.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.salonkihenrietta.fi/",
+      "https://www.salonkihenrietta.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/KauneushoitolaHenrietta/",
+    "lat": 60.812241,
+    "lng": 23.635838,
+    "embed": true
+  },
+  {
+    "id": "lumottu-salonki-forssa",
+    "name": "Kauneushoitola Lumottu Salonki",
+    "area": "forssa",
+    "address": "Kartanonkatu 12, 30100 Forssa",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.lumottusalonki.net/",
+    "bookingUrl": "https://slotti.fi/booking/kauneushoitolalumottusalonki/",
+    "bookingPlatform": "other",
+    "phone": "040 964 6902",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassisten alkulaitto",
+        "amount": 104,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridiripsien alkulaitto",
+        "amount": 109,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymien alkulaitto",
+        "amount": 109,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelaus",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet",
+        "amount": 88,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Virkistävä kasvohoito",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lumottusalonki.net/ripsienpidennykset",
+    "sourceUrls": [
+      "https://www.lumottusalonki.net/",
+      "https://www.lumottusalonki.net/ripsienpidennykset",
+      "https://www.lumottusalonki.net/kynnet-kadet",
+      "https://www.lumottusalonki.net/kasvohoidot",
+      "https://www.instagram.com/lumottusalonki/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "http://www.facebook.com/KauneushoitolaLumottuSalonki",
+    "lat": 60.817354,
+    "lng": 23.62759,
+    "embed": true
+  },
+  {
+    "id": "kauneuskeskus-marisa-forssa",
+    "name": "Kauneuskeskus Marisa",
+    "area": "forssa",
+    "address": "Kartanonkatu 10 B, 30100 Forssa",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneuskeskusmarisa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "050 559 1414",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneuskeskusmarisa.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.816836,
+    "lng": 23.62672,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-emilia-forssa",
+    "name": "Parturi-Kampaamo Emilia",
+    "area": "forssa",
+    "address": "Turuntie 2, 30100 Forssa",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.kampaamoforssa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "03 422 2000",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsien kokopidennys",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus n. 40 min",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus alle 20 min",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 82,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kampaamoforssa.fi/sivut/hinnasto.html",
+    "sourceUrls": [
+      "https://www.kampaamoforssa.fi/",
+      "https://www.kampaamoforssa.fi/sivut/hinnasto.html",
+      "https://www.kampaamoforssa.fi/sivut/contact.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.813285,
+    "lng": 23.620005,
+    "embed": false,
+    "facebook": "https://www.facebook.com/186959278010038"
+  },
+  {
+    "id": "kauneus-ja-hyvinvointikeskus-me-forssa",
+    "name": "Kauneus- ja hyvinvointikeskus M.E",
+    "area": "forssa",
+    "address": "Kartanonkatu 5, 30100 Forssa",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://m-e.fi/",
+    "bookingUrl": "https://m-e.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "040 7352030",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://m-e.fi/",
+      "https://www.m-e.fi/yhteystiedot.html",
+      "https://m-e.fi/kauneushoitola/",
+      "https://m-e.fi/hieronta/",
+      "https://m-e.fi/kampaus-ja-meikki/",
+      "https://www.instagram.com/parturikampaamome/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/ParturiKampaamoME/",
+    "lat": 60.81741,
+    "lng": 23.628301,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "tazzi-forssa",
+    "name": "Parturi-kampaamo Tazzi",
+    "area": "forssa",
+    "address": "Aleksinkatu 6 A, 30100 Forssa",
+    "services": [
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://tazzi.fi/",
+    "bookingUrl": "https://avoinna24.fi/tazzi/reservation",
+    "bookingPlatform": "other",
+    "phone": "(03) 422 5225",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 45-60 min",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus n. 30 min",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikkaus",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. suunnittelukäynnin)",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Virkistävä kasvohoito",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Perusihonpuhdistus",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus ja täydellinen kasvohoito",
+        "amount": 98,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tazzi.fi/parturi-kampaamot/hinnasto-forssa/",
+    "sourceUrls": [
+      "https://tazzi.fi/",
+      "https://tazzi.fi/parturi-kampaamot/hinnasto-forssa/",
+      "https://tazzi.fi/pumpulilikan-kauneushoitola/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.822667,
+    "lng": 23.626943,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "bellahelmi-forssa",
+    "name": "BellaHelmi",
+    "area": "forssa",
+    "address": "Kartanonkatu 10 A, 30100 Forssa",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.bellahelmi.fi/",
+    "bookingUrl": "https://timma.fi/bellahelmi",
+    "bookingPlatform": "timma",
+    "phone": "03 422 0760",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Klassinen kasvohoito",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Klassinen kasvohoito + ihonpuhdistus",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Anti-age kasvohoito",
+        "amount": 84,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bellahelmi.fi/hoidot/kasvohoidot/",
+    "sourceUrls": [
+      "https://www.bellahelmi.fi/",
+      "https://www.bellahelmi.fi/hoidot/",
+      "https://www.bellahelmi.fi/hoidot/kasvohoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/SpaHelmi/",
+    "lat": 60.816836,
+    "lng": 23.62672,
+    "embed": true
+  },
+  {
+    "id": "ihonhoito-glow-forssa",
+    "name": "Ihonhoito Glow",
+    "area": "forssa",
+    "address": "Hämeentie 2, 30100 Forssa",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://ihonhoitoglow.fi/",
+    "bookingUrl": "https://booksalon.fi/ihonhoito-glow",
+    "bookingPlatform": "booksalon",
+    "phone": "044 700 4222",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Neostrata Glow Up",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Neostrata Basic",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "HydraFacial Signature",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ihonhoitoglow.fi/hinnasto",
+    "sourceUrls": [
+      "https://ihonhoitoglow.fi/",
+      "https://ihonhoitoglow.fi/hinnasto",
+      "https://www.instagram.com/ihonhoitoglow/",
+      "https://www.tiktok.com/@ihonhoitoglow"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/ihonhoitoglow/",
+    "lat": 60.814785,
+    "lng": 23.625539,
+    "embed": true
+  },
+  {
+    "id": "studio-halo-forssa",
+    "name": "Studio Halo",
+    "area": "forssa",
+    "address": "Myllykatu 1, 30100 Forssa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.studiohalo.fi/",
+    "bookingUrl": "https://varaa.timma.fi/studiohalo",
+    "bookingPlatform": "timma",
+    "phone": "040 689 6524",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri ja leikkaus",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiohalo.fi/palvelut-ja-hinnasto",
+    "sourceUrls": [
+      "https://www.studiohalo.fi/",
+      "https://www.studiohalo.fi/palvelut-ja-hinnasto",
+      "https://www.instagram.com/studiohalo_/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/studiohaloforssa",
+    "lat": 60.815732,
+    "lng": 23.616045,
+    "embed": true
+  },
+  {
+    "id": "studiokuus-forssa",
+    "name": "Parturi-kampaamo StudioKuus",
+    "area": "forssa",
+    "address": "Torikatu 6, 30100 Forssa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.studiokuus.fi/",
+    "bookingUrl": "https://www.studiokuus.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "041 313 6653",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiokuus.fi/",
+      "https://www.studiokuus.fi/palvelut",
+      "https://www.instagram.com/studiokuus/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/studiokuus",
+    "lat": 60.81535,
+    "lng": 23.626246,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-pauliita-forssa",
+    "name": "Parturi-kampaamo Pauliita",
+    "area": "forssa",
+    "address": "Pekolankatu 3, 30100 Forssa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.parturikampaamopauliita.fi/",
+    "bookingUrl": "https://slotti.fi/booking/parturi-kampaamo-pauliita/#/",
+    "bookingPlatform": "other",
+    "phone": "0400 803 020",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus alle 40 min",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus alle 60 min, mallin muutos",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Morsiuskampaus",
+        "amount": 95,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Leikkaus alle 20 min",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.parturikampaamopauliita.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.parturikampaamopauliita.fi/",
+      "https://www.parturikampaamopauliita.fi/hinnasto/",
+      "https://www.instagram.com/parturikampaamopauliita/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.818159,
+    "lng": 23.627297,
+    "embed": true
+  },
+  {
+    "id": "hiustalo-forssa",
+    "name": "Hiustalo Forssa",
+    "area": "forssa",
+    "address": "Kutomonkuja 1, 30100 Forssa",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.hiustalo.fi/liikkeet/hiustalo-forssa",
+    "bookingUrl": "https://www.varaaheti.fi/hiustalo/fi/forssa/kampaamo",
+    "bookingPlatform": "varaaheti",
+    "phone": "03 433 0100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.hiustalo.fi/liikkeet/hiustalo-forssa",
+      "https://www.hiustalo.fi/",
+      "https://www.instagram.com/hiustalo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Hiustalo-1104111579618356/",
+    "lat": 60.808446,
+    "lng": 23.630458,
+    "embed": true
+  },
+  {
+    "id": "m-room-forssa",
+    "name": "M Room Forssa",
+    "area": "forssa",
+    "address": "Kauppakatu 2, 30100 Forssa",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/parturit/forssa-forssa/",
+    "bookingUrl": "https://my.mroom.com/barbershop/48",
+    "bookingPlatform": "own",
+    "phone": "0504621838",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Buzz Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard parranmuotoilu",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/parturit/forssa-forssa/",
+    "sourceUrls": [
+      "https://mroom.com/fi/parturit/forssa-forssa/",
+      "https://www.instagram.com/mroom_official/",
+      "https://www.tiktok.com/@mroom_official"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/MRoomFinland/",
+    "lat": 60.813107,
+    "lng": 23.621769,
+    "embed": true
+  },
+  {
+    "id": "ekokampaamo-aura-forssa",
+    "name": "Ekokampaamo AuRa",
+    "area": "forssa",
+    "address": "Hämeentie 1 C, 30100 Forssa",
+    "services": [
+      "hieronta",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.ekokampaamoaura.fi/",
+    "bookingUrl": "https://varaa.timma.fi/ekokampaamoaura",
+    "bookingPlatform": "timma",
+    "phone": "050 5331592",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.ekokampaamoaura.fi/",
+      "http://www.ekokampaamoaura.fi/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.814183,
+    "lng": 23.624416,
+    "embed": true
+  },
+  {
+    "id": "rentouttamo-forssa",
+    "name": "Rentouttamo",
+    "area": "forssa",
+    "address": "Kartanonkatu 20, 30100 Forssa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://rentouttamo.fi/",
+    "bookingUrl": "https://vello.fi/rentouttamo/",
+    "bookingPlatform": "other",
+    "phone": "050 583 6560",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rentouttamo.fi/?page_id=196",
+    "sourceUrls": [
+      "https://rentouttamo.fi/",
+      "https://rentouttamo.fi/?page_id=196",
+      "https://www.instagram.com/rentouttamo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/rentouttamon",
+    "lat": 60.8191,
+    "lng": 23.629873,
+    "embed": true
+  },
+  {
+    "id": "fysioretki-forssa",
+    "name": "FysioRetki",
+    "area": "forssa",
+    "address": "Torikatu 10, 30100 Forssa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.fysioretki.fi/",
+    "bookingUrl": "https://www.nordhealth.fi/fi/yritys/fysioretki",
+    "bookingPlatform": "other",
+    "phone": "050 084 7553",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 98,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fysioretki.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.fysioretki.fi/",
+      "https://www.fysioretki.fi/hinnasto/",
+      "https://www.instagram.com/fysioretki/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/fysioretki/",
+    "lat": 60.816677,
+    "lng": 23.630157,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "wellness-training-saari-forssa",
+    "name": "Wellness & Training Saari",
+    "area": "forssa",
+    "address": "Sortohaankatu 3, 30100 Forssa",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hierontasaari.fi/",
+    "bookingUrl": "https://booksalon.fi/wellness-and-training-saari-oy-biz",
+    "bookingPlatform": "booksalon",
+    "phone": "050 411 6173",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hierontasaari.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.hierontasaari.fi/",
+      "https://www.hierontasaari.fi/hinnasto/",
+      "https://www.instagram.com/wellness_and_training_saari/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/wtsaari/",
+    "lat": 60.820323,
+    "lng": 23.630173,
+    "embed": true
+  }
+]

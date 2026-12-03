@@ -1,0 +1,470 @@
+[
+  {
+    "id": "kauneusbreikki-nurmijarvi",
+    "name": "Kauneusbreikki",
+    "area": "nurmijarvi",
+    "address": "Seurantie 1, 01800 Klaukkala",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneusbreikki.fi/",
+    "bookingUrl": "https://www.kauneusbreikki.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "0400 474 919",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneusbreikki.fi/",
+      "https://www.kauneusbreikki.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/KauneusBreikki-1507874076138166/",
+    "lat": 60.378346,
+    "lng": 24.755336,
+    "embed": true
+  },
+  {
+    "id": "kauneushuone-livia-nurmijarvi",
+    "name": "Kauneushuone Livia",
+    "area": "nurmijarvi",
+    "address": "Pratikankuja 2, 01900 Nurmijärvi",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneushuonelivia.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "050 373 2784",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneushuonelivia.fi/",
+      "https://www.instagram.com/kauneushuone_livia/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.46234,
+    "lng": 24.80484,
+    "embed": false
+  },
+  {
+    "id": "kampaamo-love-nurmijarvi",
+    "name": "Kampaamo Love",
+    "area": "nurmijarvi",
+    "address": "Pratikankuja 7, 01900 Nurmijärvi",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.kampaamolove.fi/",
+    "bookingUrl": "https://love.asioi.fi/ajanvaraus?language=fi&pob_id=1",
+    "bookingPlatform": "other",
+    "phone": "09 221 1140",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamo, mallin ylläpitoleikkaus",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri + leikkaus, lyhyet hiukset",
+        "amount": 122,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Klassinen kasvohoito",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistuskasvohoito",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kampaamolove.fi/kampaamopalvelut-ja-hinnasto/",
+    "sourceUrls": [
+      "https://www.kampaamolove.fi/",
+      "https://www.kampaamolove.fi/kampaamopalvelut-ja-hinnasto/",
+      "https://www.kampaamolove.fi/loven-kosmetologipalvelut/",
+      "https://www.instagram.com/kampaamolove/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/tyylinurmijarvi",
+    "lat": 60.461341,
+    "lng": 24.802335,
+    "embed": true
+  },
+  {
+    "id": "silver-beauty-nurmijarvi",
+    "name": "Kauneussalonki Silver Beauty",
+    "area": "nurmijarvi",
+    "address": "Viirin Kauppakeskus, 2 krs., Klaukkalantie 55, 01800 Klaukkala",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://silverbeauty.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus, uudet",
+        "amount": 58,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet",
+        "amount": 122,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://silverbeauty.fi/pages/kynsipalvelut",
+    "sourceUrls": [
+      "https://silverbeauty.fi/pages/contact",
+      "https://silverbeauty.fi/pages/kynsipalvelut",
+      "https://silverbeauty.fi/pages/kosmetologin-palvelut",
+      "https://www.instagram.com/silverbeauty_verkkokauppa/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/p/Silver-Beauty-100063619030700/",
+    "lat": 60.377911,
+    "lng": 24.758159,
+    "embed": false
+  },
+  {
+    "id": "salon-rina-nurmijarvi",
+    "name": "Parturi-kampaamo Salon Rina",
+    "area": "nurmijarvi",
+    "address": "Keskustie 3, 01900 Nurmijärvi",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.salonrina.fi/",
+    "bookingUrl": "https://www.salonrina.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "09 2509 800",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus yli 30 min (sis. muotoilu ja föönaus)",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri, leikkaus ja muotoilu, lyhyet hiukset",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus alle 30 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 15.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonrina.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.salonrina.fi/",
+      "https://www.salonrina.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.462919,
+    "lng": 24.8059,
+    "embed": true
+  },
+  {
+    "id": "rajamaen-hiuskeidas-nurmijarvi",
+    "name": "Rajamäen Hiuskeidas",
+    "area": "nurmijarvi",
+    "address": "Kiljavantie 3, 05200 Rajamäki",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.rajamaenhiuskeidas.fi/",
+    "bookingUrl": "https://www.rajamaenhiuskeidas.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "09 290 3773",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rajamaenhiuskeidas.fi/",
+      "https://www.rajamaenhiuskeidas.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.528322,
+    "lng": 24.750234,
+    "embed": true
+  },
+  {
+    "id": "eleganni-nurmijarvi",
+    "name": "Eleganni",
+    "area": "nurmijarvi",
+    "address": "Viirintie 8, 01800 Klaukkala, Nurmijärvi",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://eleganni.fi/",
+    "bookingUrl": "https://phore.st/eALto",
+    "bookingPlatform": "other",
+    "phone": "050 453 4946",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Täsmähoito kasvoille 30 min",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kokonaisvaltainen kasvohoito 60 min",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Nuoren kasvohoito",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://eleganni.fi/hinnasto/",
+    "sourceUrls": [
+      "https://eleganni.fi/yhteystiedot/",
+      "https://eleganni.fi/hinnasto/",
+      "https://www.instagram.com/eleganni/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/eleganni/",
+    "lat": 60.379207,
+    "lng": 24.760255,
+    "embed": true
+  },
+  {
+    "id": "vetree-nurmijarvi",
+    "name": "Vetree",
+    "area": "nurmijarvi",
+    "address": "Pratikankuja 3, 01900 Nurmijärvi",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://vetree.fi/",
+    "bookingUrl": "https://vetree.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "050 469 1438",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://vetree.fi/hinnasto/",
+    "sourceUrls": [
+      "https://vetree.fi/",
+      "https://vetree.fi/hinnasto/",
+      "https://www.instagram.com/vetreefit/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/p/Vetree-100083568031822/",
+    "lat": 60.46279,
+    "lng": 24.804442,
+    "embed": true
+  },
+  {
+    "id": "hieronta-m-latvala-nurmijarvi",
+    "name": "Hieronta M. Latvala",
+    "area": "nurmijarvi",
+    "address": "Lepsämäntie 1, 01800 Klaukkala",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hierontamlatvala.com/",
+    "bookingUrl": "https://booksalon.fi/tmi-hieronta-m-latvala",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 25 min",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 55 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 84,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hierontamlatvala.com/hinnoittelu/",
+    "sourceUrls": [
+      "https://www.hierontamlatvala.com/yhteydenotto/",
+      "https://www.hierontamlatvala.com/hinnoittelu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.382025,
+    "lng": 24.747657,
+    "embed": true
+  },
+  {
+    "id": "viirinhius-nurmijarvi",
+    "name": "Viirinhius",
+    "area": "nurmijarvi",
+    "address": "Kauppakeskus Viiri, 2. krs, Klaukkalantie 55, 01800 Klaukkala",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.viirinhius.fi/",
+    "bookingUrl": "https://www.viirinhius.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "09 879 6600",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.viirinhius.fi/ajanvaraus",
+      "https://www.viirinhius.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Viirinhius/",
+    "lat": 60.377911,
+    "lng": 24.758159,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-ps-nurmijarvi",
+    "name": "Parturi-Kampaamo P.S",
+    "area": "nurmijarvi",
+    "address": "Kauppatalo, Kuonomäentie 1, Klaukkala",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.pskampaamo.fi/",
+    "bookingUrl": "https://varaa.timma.fi/parturikampaamops",
+    "bookingPlatform": "timma",
+    "phone": "050 594 2583",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus, kampaaja",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus, parturi",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 21,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.pskampaamo.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.pskampaamo.fi/",
+      "https://www.pskampaamo.fi/hinnasto/",
+      "https://www.instagram.com/parturikampaamo.ps/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/p/Parturi-Kampaamo-PS-100063695765196/",
+    "lat": 60.379242,
+    "lng": 24.753607,
+    "embed": true
+  }
+]

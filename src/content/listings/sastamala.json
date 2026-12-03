@@ -1,0 +1,616 @@
+[
+  {
+    "id": "pr-salonki-sastamala",
+    "name": "PR Salonki",
+    "area": "sastamala",
+    "address": "Puistokatu 7, 38200 Sastamala",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.prsalonki.com/",
+    "bookingUrl": "https://phorest.com/book/salons/prsalonki",
+    "bookingPlatform": "other",
+    "phone": "044 241 0894",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Yksivärivärjäys",
+        "amount": 105,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidoitus",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsipidennys",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsihuolto",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kirkastava kasvohoito",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mandelac-kuorinta",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30–90 min",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 105 min",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.prsalonki.com/hintalista/",
+    "sourceUrls": [
+      "https://www.prsalonki.com/",
+      "https://www.prsalonki.com/hintalista/",
+      "https://www.prsalonki.com/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.342512,
+    "lng": 22.907577,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "studio-kimallus-sastamala",
+    "name": "Studio Kimallus",
+    "area": "sastamala",
+    "address": "Puistokatu 21, 38200 Sastamala",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://studiokimallus.fi/www/",
+    "bookingUrl": "https://varaa.timma.fi/studiokimallus",
+    "bookingPlatform": "timma",
+    "phone": "040 525 0265",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus sormiin, uusi",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, uudet",
+        "amount": 78,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynsien huolto",
+        "amount": 54,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Klassinen kasvohoito",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kemiallinen kuorinta",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Lämmin bambuhieronta 45 min",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Lämmin bambuhieronta 90 min",
+        "amount": 87,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiokimallus.fi/www/",
+    "sourceUrls": [
+      "https://studiokimallus.fi/www/",
+      "https://www.studiokimallus.fi/services/",
+      "https://www.instagram.com/studiokimallus/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100063462493197",
+    "lat": 61.338286,
+    "lng": 22.914552,
+    "embed": true
+  },
+  {
+    "id": "hiuslinja-sastamala",
+    "name": "Parturi-kampaamo ja kauneushoitola Hiuslinja",
+    "area": "sastamala",
+    "address": "Onkiniemenkatu 4, 38200 Sastamala",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.hiuslinja.com/",
+    "bookingUrl": "https://www.hiuslinja.com/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "03 5112 910",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiuslinja.com/",
+      "https://www.hiuslinja.com/palvelut",
+      "https://www.instagram.com/hiuslinja/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Parturi-kampaamo-Hiuslinja-322586821118318/",
+    "lat": 61.340602,
+    "lng": 22.90786,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-dami-sastamala",
+    "name": "Parturi-kampaamo Dami",
+    "area": "sastamala",
+    "address": "Puistokatu 9, 38200 Sastamala",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.dami.fi/web/",
+    "bookingUrl": "https://www.dami.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "040 7444 674",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus (alle 60 min)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys, lyhyet hiukset",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys, puolipitkät hiukset",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus 20–30 min",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymiripsienpidennykset",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsihuolto 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkauksen huolto",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.dami.fi/web/hinnasto/",
+    "sourceUrls": [
+      "https://www.dami.fi/web/",
+      "https://www.dami.fi/web/hinnasto/",
+      "https://www.instagram.com/damikampaamo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Dami-247774625253947/",
+    "lat": 61.340177,
+    "lng": 22.910873,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "bjuuti-sastamala",
+    "name": "BJUUTI.",
+    "area": "sastamala",
+    "address": "Päätie 20, 32740 Sastamala",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://kauneushoitolabjuuti.com/",
+    "bookingUrl": "https://booksalon.fi/bjuuti/step/1",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset, uudet",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennykset, uudet",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridiripsienpidennykset, uudet",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kynsien kestolakkaus",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Virkistävä kasvohoito",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänikasvohoito",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Timanttihionta",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen kokovartalohieronta 1 h",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Niska ja hartiat 30 min",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten pesu ja föönaus",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneushoitolabjuuti.com/hinnasto/",
+    "sourceUrls": [
+      "https://kauneushoitolabjuuti.com/hinnasto/",
+      "https://kauneushoitolabjuuti.com/hiuspalvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/bjuuti.",
+    "lat": 61.285848,
+    "lng": 22.699568,
+    "embed": true
+  },
+  {
+    "id": "hyvinvoiva-terve-iho-sastamala",
+    "name": "Kauneushoitola Hyvinvoiva Terve Iho",
+    "area": "sastamala",
+    "address": "Marttilankatu 26, 38200 Sastamala",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.terveiho.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "ProSkin30-kasvohoito 30 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "ProSkin60-kasvohoito 60 min",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikki",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.terveiho.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.terveiho.fi/",
+      "https://www.terveiho.fi/hinnasto",
+      "https://www.terveiho.fi/yhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Kauneushoitola-Hyvinvoiva-Terve-Iho-105534239521343/",
+    "lat": 61.3417,
+    "lng": 22.913636,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "kauneushoitola-kuvastin-sastamala",
+    "name": "Kauneushoitola Kuvastin",
+    "area": "sastamala",
+    "address": "Puistokatu 8, 38200 Sastamala",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneuskuvastin.net/",
+    "bookingUrl": "https://www.kauneuskuvastin.net/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "050 3796720",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneuskuvastin.net/",
+      "https://www.kauneuskuvastin.net/palvelut",
+      "https://www.instagram.com/kauneuskuvastin/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneuskuvastin",
+    "lat": 61.340655,
+    "lng": 22.910294,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "hoitola-daily-sastamala",
+    "name": "Hoitola Daily",
+    "area": "sastamala",
+    "address": "Torikatu 1, Sastamala",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.hoitoladaily.fi/",
+    "bookingUrl": "https://varaa.timma.fi/dailyspalounge",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hoitoladaily.fi/",
+      "https://www.hoitoladaily.fi/hoitolat/",
+      "https://www.hoitoladaily.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/ellivuorenhoitola",
+    "lat": 61.3402,
+    "lng": 22.909266,
+    "embed": true
+  },
+  {
+    "id": "kehoisa-sastamala",
+    "name": "Kehoisa",
+    "area": "sastamala",
+    "address": "Vammaksentie 1, 38210 Sastamala",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://kehoisa.fi/",
+    "bookingUrl": "https://www.varaaheti.fi/kehoisa/fi",
+    "bookingPlatform": "varaaheti",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Rentoutushieronta 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Rentoutushieronta 90 min",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Purentalihashieronta 30 min",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kehoisa.fi/hinnasto/",
+    "sourceUrls": [
+      "https://kehoisa.fi",
+      "https://kehoisa.fi/hinnasto/",
+      "https://www.instagram.com/kehoisa/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61581972781099",
+    "lat": 61.355786,
+    "lng": 22.884542,
+    "embed": true
+  },
+  {
+    "id": "hius-marjaana-sastamala",
+    "name": "hius.marjaana",
+    "area": "sastamala",
+    "address": "Itsenäisyydentie 8, 38200 Sastamala",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiusmarjaana.fi/",
+    "bookingUrl": "https://booksalon.fi/studio-copper",
+    "bookingPlatform": "booksalon",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusmarjaana.fi/",
+      "https://www.hiusmarjaana.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.334465,
+    "lng": 22.920417,
+    "approx": true,
+    "embed": true
+  }
+]

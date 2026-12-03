@@ -1,0 +1,658 @@
+[
+  {
+    "id": "ruutanan-parturi-kampaamo-kangasala",
+    "name": "Ruutanan Parturi-Kampaamo",
+    "area": "kangasala",
+    "address": "Ruutanantie 869, 36110 Kangasala",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.ruutananparturikampaamo.fi/",
+    "bookingUrl": "https://booksalon.fi/ruutanan-parturikampaamo",
+    "bookingPlatform": "booksalon",
+    "phone": "03 376 1271",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus",
+        "amount": 115,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Pitkien hiusten juhlakampaus",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo tai pikafixaus",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ruutananparturikampaamo.fi/",
+    "sourceUrls": [
+      "https://www.ruutananparturikampaamo.fi/",
+      "https://www.instagram.com/ruutananparturikampaamo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Ruutananparturikampaamo/",
+    "lat": 61.526951,
+    "lng": 24.017264,
+    "embed": true
+  },
+  {
+    "id": "kauneushuone-hella-kangasala",
+    "name": "Kauneushuone Hellä",
+    "area": "kangasala",
+    "address": "Tiihalantie 19, 36200 Kangasala",
+    "services": [
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneushuonehella.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/kauneushuonehella",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Klassinen kasvohoito",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänikasvohoito",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Timanttihionta",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta, puolivartalo 60 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta, koko vartalo 75 min",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushuonehella.fi/kasvohoidot",
+    "sourceUrls": [
+      "https://www.kauneushuonehella.fi/",
+      "https://www.kauneushuonehella.fi/kasvohoidot",
+      "https://www.kauneushuonehella.fi/hieronnat",
+      "https://www.kauneushuonehella.fi/meikkaus",
+      "https://www.instagram.com/kauneushuonehella/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/p/Kauneushuone-Hell%C3%A4-61550869373315/",
+    "lat": 61.445197,
+    "lng": 24.100925,
+    "embed": true
+  },
+  {
+    "id": "hiusmesta-kangasala",
+    "name": "Parturi-kampaamo Hiusmesta",
+    "area": "kangasala",
+    "address": "Keskusaukio 2b, Kangasala",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiusmesta.com/",
+    "bookingUrl": "https://varaa.timma.fi/hiusmestakangasala",
+    "bookingPlatform": "timma",
+    "phone": "045 1222 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiusmesta.com/",
+      "https://hiusmesta.com/yhteystiedot",
+      "https://www.instagram.com/hiusmestamonika/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://fi-fi.facebook.com/HiusmestaMonikaTormala",
+    "lat": 61.46287,
+    "lng": 24.072577,
+    "embed": true
+  },
+  {
+    "id": "kauneussalonki-esters-beauty-kangasala",
+    "name": "Kauneussalonki Ester's Beauty",
+    "area": "kangasala",
+    "address": "Keskusaukio 2, 36200 Kangasala",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneussalonkiesters.com/",
+    "bookingUrl": "https://slotti.fi/booking/kauneussalonkiestersbeauty/#/",
+    "bookingPlatform": "other",
+    "phone": "044 244 0479",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys, klassinen",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys, volyymi",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennysten huolto 1 h",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus sormiin / varpaisiin",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkauksen huolto",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Puhdistava kasvohoito",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hemmotteleva kasvohoito",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänikasvohoito",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Arkimeikki",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 122,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 45 min",
+        "amount": 47,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneussalonkiesters.com/hinnasto",
+    "sourceUrls": [
+      "https://www.kauneussalonkiesters.com/",
+      "https://www.kauneussalonkiesters.com/hinnasto",
+      "https://www.instagram.com/kauneussalonkiesters/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneussalonkiesters/",
+    "lat": 61.46287,
+    "lng": 24.072577,
+    "embed": true
+  },
+  {
+    "id": "satusalonki-kangasala",
+    "name": "SatuSalonki",
+    "area": "kangasala",
+    "address": "Kangasalantie 1123 lh 3, 36200 Kangasala",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "http://www.satusalonki.com/",
+    "bookingUrl": "https://booksalon.fi/kh",
+    "bookingPlatform": "booksalon",
+    "phone": "044 33 22 144",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset ripsipidennykset 90 min",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymiripset 120 min",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsien perushuolto 60 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus sormiin tai varpaisiin",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkauksen huolto",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelivahvistus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Environ Vitamiinihoito",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Environ Cool Peel -kasvohoito",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Arkimeikki",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Selän ja hartioiden kuumakivihieronta ja kasvohieronta 60 min",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Koko kehon kuumakivihieronta 90 min",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.satusalonki.com/hinnasto",
+    "sourceUrls": [
+      "http://www.satusalonki.com/",
+      "https://www.satusalonki.com/yhteystiedot",
+      "http://www.satusalonki.com/hinnasto",
+      "http://www.satusalonki.com/kuumakivihieronnat-1",
+      "https://www.instagram.com/satusalonki/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/pages/SatuSalonki/169387329828379",
+    "lat": 61.463865,
+    "lng": 24.065566,
+    "embed": true
+  },
+  {
+    "id": "studio-lux-kangasala",
+    "name": "Studio LUX",
+    "area": "kangasala",
+    "address": "Sahalahdentie 1273, 36420 Sahalahti",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.studio-lux.fi/",
+    "bookingUrl": "http://booksalon.fi/studio-lux",
+    "bookingPlatform": "booksalon",
+    "phone": "040 966 6687",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studio-lux.fi/",
+      "https://www.studio-lux.fi/yhteystiedot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.45889,
+    "lng": 24.156445,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "iholle-kauneushoitola-kangasala",
+    "name": "Iholle Kauneushoitola",
+    "area": "kangasala",
+    "address": "Tampereentie 1, Kopinkulma 2. krs, 36200 Kangasala",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://iholle.com/",
+    "bookingUrl": "https://vello.fi/kauneushoitolaiholle",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://iholle.com/",
+      "https://iholle.com/muutpalvelut",
+      "https://www.instagram.com/kauneushoitola.iholle/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/iholle/",
+    "lat": 61.463506,
+    "lng": 24.072125,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-beauty-ocean-kangasala",
+    "name": "Kauneushoitola Beauty Ocean",
+    "area": "kangasala",
+    "address": "Aakkulantie 32, 36220 Kangasala",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://beautyocean.fi/",
+    "bookingUrl": "https://beautyocean.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "041 317 3006",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hydrogen-kasvohoito",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "RF-kasvohoito",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyocean.fi/palvelut-hinnat/",
+    "sourceUrls": [
+      "https://www.beautyocean.fi/",
+      "https://beautyocean.fi/palvelut-hinnat/",
+      "https://www.instagram.com/kauneushoitolabeautyocean/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneushoitolabeautyocean/",
+    "lat": 61.469475,
+    "lng": 24.012238,
+    "embed": true
+  },
+  {
+    "id": "hiusstudio-touch-kangasala",
+    "name": "Hiusstudio Touch",
+    "area": "kangasala",
+    "address": "Vatialantie 2, 36240 Kangasala",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiusstudio-touch.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "044 7411380",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus",
+        "amount": 34,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus, lyhyet hiukset",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaukset",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hiusstudio-touch.com/hinnasto/",
+    "sourceUrls": [
+      "https://www.hiusstudio-touch.com/palveluni/",
+      "https://www.hiusstudio-touch.com/hinnasto/",
+      "https://www.instagram.com/hiusstudiotouch/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://facebook.com/Hiusstudiotouch/",
+    "lat": 61.475078,
+    "lng": 23.945619,
+    "embed": false
+  },
+  {
+    "id": "hair-by-m-kangasala",
+    "name": "Hair by M",
+    "area": "kangasala",
+    "address": "Torikatu 5, Kangasala",
+    "services": [
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "https://www.hairbym.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hairbym",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairbym.fi/",
+      "https://www.hairbym.fi/yhteystiedot/",
+      "https://www.instagram.com/hairbymjenni/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://fi-fi.facebook.com/Hairbym.fi/",
+    "lat": 61.462236,
+    "lng": 24.073992,
+    "embed": true
+  },
+  {
+    "id": "hiushuoltamo-helga-kangasala",
+    "name": "Hiushuoltamo Helga",
+    "area": "kangasala",
+    "address": "Kuohunharjuntie 10 lh 1B, 36200 Kangasala",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiushuoltamohelga.fi/",
+    "bookingUrl": "https://www.hiushuoltamohelga.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hiushuoltamohelga.fi",
+      "https://www.hiushuoltamohelga.fi/palvelut",
+      "https://www.instagram.com/helgahiushuoltamo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/HiushuoltamoHelga/",
+    "lat": 61.463178,
+    "lng": 24.074023,
+    "embed": true
+  },
+  {
+    "id": "brothers-parturi-kangasala",
+    "name": "Brothers Parturi Kangasala",
+    "area": "kangasala",
+    "address": "Lentolantie 2, 36220 Kangasala",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.brothersparturi.fi/en/branches/kangasala",
+    "bookingUrl": "https://calendar.app.google/Ycq63kqt9CqRCH4y8",
+    "bookingPlatform": "other",
+    "phone": "050 350 7990",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 25.9,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Opiskelijan hiustenleikkaus",
+        "amount": 22.9,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 25.9,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.brothersparturi.fi/en/branches/kangasala",
+    "sourceUrls": [
+      "https://www.brothersparturi.fi/en/branches/kangasala"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.472343,
+    "lng": 23.991146,
+    "embed": true
+  },
+  {
+    "id": "hieronta-kangasala",
+    "name": "Hieronta Kangasala",
+    "area": "kangasala",
+    "address": "Ristitie 2A LH 2, 36220 Kangasala",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hierontakangasala.fi/",
+    "bookingUrl": "https://hierontakangasala.fi/ajanvaraus.php",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 68,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hierontakangasala.fi/hinnasto.php",
+    "sourceUrls": [
+      "https://hierontakangasala.fi",
+      "https://hierontakangasala.fi/hinnasto.php"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Hieronta-Kangasala-148650835924762/",
+    "lat": 61.471485,
+    "lng": 24.011332,
+    "approx": true,
+    "embed": true
+  }
+]

@@ -1,0 +1,681 @@
+[
+  {
+    "id": "kauneusstudio-maria-tornio",
+    "name": "Kauneusstudio Maria",
+    "area": "tornio",
+    "address": "Länsiranta 10, Tornio (Kauppakeskus Rajalla På Gränsen)",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneusstudiomaria.com/",
+    "bookingUrl": "https://www.kauneusstudiomaria.com/varaa-aika/",
+    "bookingPlatform": "timma",
+    "phone": "040 516 8992",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsienpidennys",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennys",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Huolto, klassinen",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kynsien kestolakkaus käsihoidon yhteydessä",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Rentouttava vartalohieronta",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Klassinen kasvohoito",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihonpuhdistus",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hydrafacial Signature",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 165,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneusstudiomaria.com/ksmaria-hoidot/",
+    "sourceUrls": [
+      "https://www.kauneusstudiomaria.com/",
+      "https://www.kauneusstudiomaria.com/ksmaria-hoidot/",
+      "https://www.kauneusstudiomaria.com/ksmaria-yhteystiedot/",
+      "https://www.instagram.com/kauneusstudiomaria/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneusstudiomaria",
+    "lat": 65.843038,
+    "lng": 24.143435,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-eerika-tornio",
+    "name": "Kauneushoitola Eerika",
+    "area": "tornio",
+    "address": "Hallituskatu 5, 95400 Tornio",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "https://kauneuseerika.fi/",
+    "bookingUrl": "https://phorest.com/salon/kauneushoitolaeerika",
+    "bookingPlatform": "other",
+    "phone": "040 579 9733",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripsienpidennykset",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Huolto, klassiset",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Klassinen kasvohoito 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Erikoiskasvohoito 75 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Timanttihionta 45 min",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneuseerika.fi/palvelut-ja-hinnasto/",
+    "sourceUrls": [
+      "https://kauneuseerika.fi/",
+      "https://kauneuseerika.fi/palvelut-ja-hinnasto/",
+      "https://kauneuseerika.fi/yhteystiedot/",
+      "https://www.instagram.com/kauneuseerika/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://m.facebook.com/pages/category/nail-salon/Kauneushoitola-Eerika-146521685378378/photos/",
+    "lat": 65.844559,
+    "lng": 24.147376,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-my-day-tornio",
+    "name": "Kauneushoitola My Day",
+    "area": "tornio",
+    "address": "Kemintie 11, 95420 Tornio",
+    "services": [
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "http://www.kauneushoitolamyday.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "040 589 5311",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultrakasvohoito",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvojen pikapiristys",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikkaus",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikkiopastus",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki sis. koemeikin",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.kauneushoitolamyday.com/wordpress/hinnasto",
+    "sourceUrls": [
+      "http://www.kauneushoitolamyday.com/",
+      "http://www.kauneushoitolamyday.com/wordpress/hinnasto",
+      "http://www.kauneushoitolamyday.com/wordpress/yhteystiedot"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Kauneushoitola-My-Day-140737636663294/",
+    "lat": 65.843031,
+    "lng": 24.170873,
+    "embed": false
+  },
+  {
+    "id": "kauneusholvi-tornio",
+    "name": "Kauneusholvi",
+    "area": "tornio",
+    "address": "Eliaksenkatu 16, 95400 Tornio",
+    "services": [
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneusholvi.com/",
+    "bookingUrl": "https://www.kauneusholvi.com/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "044 263 7729",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneusholvi.com/",
+      "https://www.kauneusholvi.com/palvelut",
+      "https://www.instagram.com/kauneusholvi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneusholvi",
+    "lat": 65.845508,
+    "lng": 24.146686,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "glowmed-tornio",
+    "name": "GlowMed",
+    "area": "tornio",
+    "address": "Hallituskatu 3 L 3, 95400 Tornio",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://glowmed.fi/",
+    "bookingUrl": "https://phorest.com/book/salons/glowmed",
+    "bookingPlatform": "other",
+    "phone": "044 248 2600",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 50 min",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 75 min",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 90 min",
+        "amount": 81,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "pHformula pinnoitushoito 50 min",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "NovaPro 448 -kasvohoito",
+        "amount": 179,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://glowmed.fi/hinnasto/",
+    "sourceUrls": [
+      "https://glowmed.fi/",
+      "https://glowmed.fi/hinnasto/",
+      "https://glowmed.fi/yhteystiedot/",
+      "https://www.instagram.com/glowmedtornio/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/glowmedtornio",
+    "lat": 65.84377,
+    "lng": 24.146406,
+    "embed": true
+  },
+  {
+    "id": "tornion-kuntoutus-tornio",
+    "name": "Tornion Kuntoutus Oy",
+    "area": "tornio",
+    "address": "Laivurinkatu 10, 95400 Tornio",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.tornionkuntoutus.fi/",
+    "bookingUrl": "https://www.tornionkuntoutus.fi/ajanvarausohjeet",
+    "bookingPlatform": "own",
+    "phone": "050 471 1686",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tornionkuntoutus.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.tornionkuntoutus.fi/",
+      "https://www.tornionkuntoutus.fi/hinnasto",
+      "https://www.tornionkuntoutus.fi/hieronta-ja-fasciakasittely"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/tornionkuntoutus",
+    "lat": 65.846423,
+    "lng": 24.147682,
+    "embed": true
+  },
+  {
+    "id": "hieroja-kimmo-pitkanen-tornio",
+    "name": "Hieroja Kimmo Pitkänen",
+    "area": "tornio",
+    "address": "Varikonkatu 3, 95420 Tornio",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hierojakp.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hierojakimmopitkanen",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 105,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hierojakp.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.hierojakp.fi/",
+      "https://www.hierojakp.fi/hinnasto",
+      "https://www.instagram.com/hieroja_kimmo_pitkanen/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61555643927078",
+    "lat": 65.845767,
+    "lng": 24.174702,
+    "embed": true
+  },
+  {
+    "id": "koulutettu-hieroja-anniina-tuisku-tornio",
+    "name": "Koulutettu hieroja Anniina Tuisku",
+    "area": "tornio",
+    "address": "Mäkikalliontie 2, 95420 Tornio",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://sites.google.com/view/hierojaanniinatuisku",
+    "bookingUrl": "https://slotti.fi/booking/koulutettuhierojaanniinatuisku",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sites.google.com/view/hierojaanniinatuisku"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/tmianniinatuisku",
+    "lat": 65.836113,
+    "lng": 24.201057,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "parturimo-aria-tornio",
+    "name": "Parturimo Aria",
+    "area": "tornio",
+    "address": "Laivurinkatu 14, 95400 Tornio",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.parturimo-aria.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "016 481 458",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus",
+        "amount": 39,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kestoväri, lyhyt",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Juhlakampaus",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturityö",
+        "amount": 24,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.parturimo-aria.fi/",
+    "sourceUrls": [
+      "https://www.parturimo-aria.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.846879,
+    "lng": 24.146155,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-la-belle-tornio",
+    "name": "Parturi-Kampaamo La Belle",
+    "area": "tornio",
+    "address": "Hallituskatu 2, 95400 Tornio",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.labelle.fi/",
+    "bookingUrl": "https://nettiaika.fi/labelle",
+    "bookingPlatform": "other",
+    "phone": "050 436 4068",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus, lyhyet hiukset",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Juhlakampaus",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.labelle.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.labelle.fi/",
+      "https://www.labelle.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.846142,
+    "lng": 24.149977,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "hair4u-tornio",
+    "name": "Hyvän ilman kampaamo Hair4U",
+    "area": "tornio",
+    "address": "Holmantie 2, 95450 Tornio",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://hair4u.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "050 372 7111",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus, naiset",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kestoväri, lyhyet hiukset tai tyvi",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kestoväri ja leikkaus, lyhyet hiukset",
+        "amount": 88,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Leikkaus, miehet",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hair4u.fi/hinnasto/",
+    "sourceUrls": [
+      "https://hair4u.fi/",
+      "https://hair4u.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/HyvanIlmanKampaamoHair4U/",
+    "lat": 65.825894,
+    "lng": 24.169776,
+    "embed": false
+  },
+  {
+    "id": "the-kampaamo-tornio",
+    "name": "The Kampaamo Tornio",
+    "area": "tornio",
+    "address": "Satamakatu 6, 95400 Tornio",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.thekampaamo.fi/tornio",
+    "bookingUrl": "https://www.thekampaamo.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "050 313 6012",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys",
+        "amount": 62,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat, enintään 20 liuskaa",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thekampaamo.fi/palvelut",
+    "sourceUrls": [
+      "https://www.thekampaamo.fi/tornio",
+      "https://www.thekampaamo.fi/palvelut",
+      "https://www.instagram.com/thekampaamo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/thekampaamo/",
+    "lat": 65.847336,
+    "lng": 24.147112,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "konehuone-tornio",
+    "name": "Konehuone Tornio",
+    "area": "tornio",
+    "address": "Länsiranta 10, Tornio",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://parturikonehuone.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "041 311 1639",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 17,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://parturikonehuone.fi/",
+    "sourceUrls": [
+      "https://parturikonehuone.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.843038,
+    "lng": 24.143435,
+    "embed": false,
+    "facebook": "https://www.facebook.com/961161787262565"
+  }
+]

@@ -1,0 +1,708 @@
+[
+  {
+    "id": "beauty-lounge-arina-iisalmi",
+    "name": "Beauty Lounge Arina",
+    "area": "iisalmi",
+    "address": "Ilvolankatu 3, 74100 Iisalmi",
+    "services": [
+      "ripsienpidennykset"
+    ],
+    "website": "https://www.beautyloungearina.fi/",
+    "bookingUrl": "https://www.beautyloungearina.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyloungearina.fi/",
+      "https://www.beautyloungearina.fi/palvelut",
+      "https://www.beautyloungearina.fi/yhteystiedot",
+      "https://www.instagram.com/beautyloungearina/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100083791630987",
+    "lat": 63.555531,
+    "lng": 27.186594,
+    "embed": true
+  },
+  {
+    "id": "kauneuskeskus-hymy-in-iisalmi",
+    "name": "Kauneuskeskus Hymy.in",
+    "area": "iisalmi",
+    "address": "Louhenkatu 9 B, 74100 Iisalmi",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hymyin.fi/",
+    "bookingUrl": "https://www.hymyin.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "044 293 5100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hymyin.fi/",
+      "https://www.hymyin.fi/palvelut",
+      "https://www.instagram.com/hymyin/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://facebook.com/hymyin/",
+    "lat": 63.559122,
+    "lng": 27.188156,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-peili-iisalmi",
+    "name": "Parturi-Kampaamo Peili",
+    "area": "iisalmi",
+    "address": "Louhenkatu 9 B, 74100 Iisalmi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.parturikampaamopeili.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "050 541 8200",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Muotoiluleikkaus ja föön (max 45 min)",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus, lyhyet hiukset",
+        "amount": 125,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiusten leikkaus (20–30 min)",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiusten leikkaus ja parran muotoilu",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.parturikampaamopeili.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.parturikampaamopeili.fi/hinnasto",
+      "https://www.instagram.com/parturikampaamopeili/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/parturikampaamopeili/",
+    "lat": 63.559122,
+    "lng": 27.188156,
+    "embed": false
+  },
+  {
+    "id": "hiuk-set-iisalmi",
+    "name": "Hiuk-Set Iisalmi",
+    "area": "iisalmi",
+    "address": "Kauppakatu 17, 74100 Iisalmi",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://www.hiuk-set.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "017 825 400",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiuk-set.fi/",
+      "https://www.hiuk-set.fi/hinnasto",
+      "https://www.instagram.com/hiukset_iisalmi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/HiuksetIisalmi/",
+    "lat": 63.557719,
+    "lng": 27.190255,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-hiustaiturit-iisalmi",
+    "name": "Parturi-kampaamo Hiustaiturit",
+    "area": "iisalmi",
+    "address": "Kotiteollisuuskuja 3, Iisalmi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://ysao.fi/studying-in-ysao/parturi-kampaamo-hiustaiturit/?lang=en",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "040 177 8525",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus (opiskelijatyö)",
+        "amount": 16,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Juhlakampaus (opiskelijatyö)",
+        "amount": 21,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus (opiskelijatyö)",
+        "amount": 16,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ysao.fi/studying-in-ysao/parturi-kampaamo-hiustaiturit/?lang=en",
+    "sourceUrls": [
+      "https://ysao.fi/studying-in-ysao/parturi-kampaamo-hiustaiturit/?lang=en",
+      "https://www.instagram.com/ysaoinsta/",
+      "https://www.tiktok.com/@ysao_tiktok"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.556111,
+    "lng": 27.214718,
+    "embed": false,
+    "facebook": "https://www.facebook.com/ysao.fi"
+  },
+  {
+    "id": "hyvanolon-helmi-iisalmi",
+    "name": "Hyvänolon Helmi",
+    "area": "iisalmi",
+    "address": "Louhenkatu 5 (2. krs), 74100 Iisalmi",
+    "services": [
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://hyvanolonhelmi.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "040 7518 111",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Perinteinen kasvohoito (60 min)",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hemmotteleva kasvohoito (75 min)",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänipuhdistus-kasvohoito (90 min)",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki (sis. koemeikin)",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Arkimeikki",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hyvanolonhelmi.fi/palvelut-ja-hinnat/",
+    "sourceUrls": [
+      "https://hyvanolonhelmi.fi/",
+      "https://hyvanolonhelmi.fi/palvelut-ja-hinnat/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hyvanolonhelmi",
+    "lat": 63.557952,
+    "lng": 27.189125,
+    "embed": false
+  },
+  {
+    "id": "gentle-touch-iisalmi",
+    "name": "Gentle Touch",
+    "area": "iisalmi",
+    "address": "Kirkkopuistonkatu 15, 74100 Iisalmi",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.gentletouch.fi/",
+    "bookingUrl": "https://vello.fi/gentletouch",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 1 h 30 min",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gentletouch.fi/esittely",
+    "sourceUrls": [
+      "https://www.gentletouch.fi/",
+      "https://www.gentletouch.fi/esittely"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://fi-fi.facebook.com/hierontapalvelugentletouch/",
+    "lat": 63.560202,
+    "lng": 27.191883,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "amalia-beauty-iisalmi",
+    "name": "Amalia Beauty",
+    "area": "iisalmi",
+    "address": "Louhenkatu 5, 74100 Iisalmi",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.amaliabeauty.fi/",
+    "bookingUrl": "https://www.amaliabeauty.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "0449754377",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.amaliabeauty.fi/yhteystiedot",
+      "https://www.amaliabeauty.fi/palvelut",
+      "https://www.instagram.com/amaliabeautyy/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/p/Amalia-Beauty-100089446720482/",
+    "lat": 63.557952,
+    "lng": 27.189125,
+    "embed": true
+  },
+  {
+    "id": "anzelikan-kauneushuone-iisalmi",
+    "name": "Anzelikan kauneushuone",
+    "area": "iisalmi",
+    "address": "Louhenkatu 5, 74100 Iisalmi",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://www.anzelikankauneushuone.com/",
+    "bookingUrl": "https://www.anzelikankauneushuone.com/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.anzelikankauneushuone.com/yhteystiedot",
+      "https://www.anzelikankauneushuone.com/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.557952,
+    "lng": 27.189125,
+    "embed": true
+  },
+  {
+    "id": "beauty-parlour-iisalmi",
+    "name": "Beauty Parlour",
+    "area": "iisalmi",
+    "address": "Kauppakatu 10 LH 3, 74100 Iisalmi",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "https://www.beautyparlour.fi/",
+    "bookingUrl": "https://www.beautyparlour.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyparlour.fi/yhteystiedot",
+      "https://www.beautyparlour.fi/palvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.556939,
+    "lng": 27.185763,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "rela-hierojat-iisalmi",
+    "name": "Rela-hierojat Iisalmi",
+    "area": "iisalmi",
+    "address": "Savonkatu 22 L1, 74100 Iisalmi",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.relahierojat.fi/vastaanotot/hieronta-iisalmi/",
+    "bookingUrl": "https://www.relahierojat.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 25 min",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 75 min",
+        "amount": 99,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.relahierojat.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.relahierojat.fi/vastaanotot/hieronta-iisalmi/",
+      "https://www.relahierojat.fi/hinnasto/",
+      "https://www.instagram.com/relahierojat/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://fi-fi.facebook.com/relahierojat1/",
+    "lat": 63.559081,
+    "lng": 27.19245,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "fysikaalinen-hoitolaitos-karvonen-iisalmi",
+    "name": "Fysikaalinen Hoitolaitos Karvonen",
+    "area": "iisalmi",
+    "address": "Pohjolankatu 10, 74100 Iisalmi",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://fhlkarvonen.com/",
+    "bookingUrl": "https://varaa.nettiajat.fi/1779/",
+    "bookingPlatform": "other",
+    "phone": "044 570 6700",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 25 min",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 55 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 85 min",
+        "amount": 97,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fhlkarvonen.com/hierontapalvelut/",
+    "sourceUrls": [
+      "https://fhlkarvonen.com/hierontapalvelut/",
+      "https://fhlkarvonen.com/yhteys/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.555773,
+    "lng": 27.193894,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "iisalmen-fysiopiste-iisalmi",
+    "name": "Iisalmen Fysiopiste",
+    "area": "iisalmi",
+    "address": "Karjalankatu 24, 74100 Iisalmi",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.iisalmenfysiopiste.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "044-73 65 863",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.iisalmenfysiopiste.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.iisalmenfysiopiste.fi/",
+      "https://www.iisalmenfysiopiste.fi/hieronta",
+      "https://www.iisalmenfysiopiste.fi/hinnasto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.569974,
+    "lng": 27.186405,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "fysihalo-iisalmi",
+    "name": "FysiHalo",
+    "area": "iisalmi",
+    "address": "Kirkkopuistonkatu 15 A, 74100 Iisalmi",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.fysihalo.fi/",
+    "bookingUrl": "https://vello.fi/fysihalo/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fysihalo.fi/palvelut-ja-hinnasto",
+    "sourceUrls": [
+      "https://www.fysihalo.fi/",
+      "https://www.fysihalo.fi/palvelut-ja-hinnasto",
+      "https://www.instagram.com/fysihalo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/people/FysiHalo/100090097743260/",
+    "lat": 63.560202,
+    "lng": 27.191883,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-piakonttori-iisalmi",
+    "name": "Parturi-kampaamo Piäkonttori",
+    "area": "iisalmi",
+    "address": "Kirkkopuistonkatu 19, Iisalmi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.piakonttori.fi/",
+    "bookingUrl": "https://varaa.timma.fi/parturikampaamopiakonttori",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (naiset)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus",
+        "amount": 109,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus (miehet)",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.piakonttori.fi/wp-content/uploads/2026/04/Anun-hinnasto-kahdella-sivulla-2026.pdf",
+    "sourceUrls": [
+      "https://www.piakonttori.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 63.560202,
+    "lng": 27.191883,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "hairlekiini-citymarket-iisalmi",
+    "name": "Hairlekiini Iisalmi Citymarket",
+    "area": "iisalmi",
+    "address": "Eteläntie 4, 74130 Iisalmi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hairlekiini.fi/parturi-kampaamot/iisalmi/",
+    "bookingUrl": "https://www.varaaheti.fi/hairlekiini/fi/iisalmi_cm",
+    "bookingPlatform": "varaaheti",
+    "phone": "010 229 0275",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairlekiini.fi/parturi-kampaamot/iisalmi/",
+      "https://www.instagram.com/hairlekiini/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Hairlekiini/",
+    "lat": 63.550032,
+    "lng": 27.217165,
+    "embed": true
+  },
+  {
+    "id": "rimmaamo-prisma-iisalmi",
+    "name": "Rimmaamo Iisalmi, Prisma",
+    "area": "iisalmi",
+    "address": "Parkatintie 3, 74120 Iisalmi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://rimmaamo.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "050 356 9384",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus (45 min)",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus (60 min)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus (30 min)",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus (15 min)",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rimmaamo.fi/hinnasto/hinnasto-rimmaamo-iisalmi/",
+    "sourceUrls": [
+      "https://rimmaamo.fi/toimipaikat/",
+      "https://rimmaamo.fi/hinnasto/hinnasto-rimmaamo-iisalmi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=61572080854421",
+    "lat": 63.579723,
+    "lng": 27.204466,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "hiusstudio-tiina-k-iisalmi",
+    "name": "Hiusstudio Tiina K.",
+    "area": "iisalmi",
+    "address": "Savonkatu 22, 74100 Iisalmi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiusstudiotiinak.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Pesu, leikkaus ja föönaus 45 min",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus, värjäys, föönaus",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Leikkaus 30 min",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hiusstudiotiinak.fi/palveluhinnasto/",
+    "sourceUrls": [
+      "https://www.hiusstudiotiinak.fi/",
+      "https://www.hiusstudiotiinak.fi/palveluhinnasto/",
+      "https://www.instagram.com/hiusstudiotiinak/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://web.facebook.com/Hiusstudio-Tiina-K-229842237629378/",
+    "lat": 63.559081,
+    "lng": 27.19245,
+    "approx": true,
+    "embed": false
+  }
+]

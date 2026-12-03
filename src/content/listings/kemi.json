@@ -1,0 +1,761 @@
+[
+  {
+    "id": "parturimo-herman-kemi",
+    "name": "Parturimo Herman",
+    "area": "kemi",
+    "address": "Keskuspuistokatu 3, 94100 Kemi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://parturimoherman.fi/",
+    "bookingUrl": "https://booksalon.fi/parturimo-herman/step/1",
+    "bookingPlatform": "booksalon",
+    "phone": "040 841 9215",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://parturimoherman.fi/",
+      "https://parturimoherman.fi/palvelut/",
+      "https://parturimoherman.fi/yhteystiedot/",
+      "https://www.instagram.com/parturimo_herman/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/parturimoherman/",
+    "lat": 65.736845,
+    "lng": 24.56229,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-kivalo-kemi",
+    "name": "Parturi-kampaamo Kivalo",
+    "area": "kemi",
+    "address": "Pohjoisrantakatu 16, 94100 Kemi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://parturikampaamokivalo.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "040 745 6020",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus yli 30 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys & leikkaus, lyhyet hiukset",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Leikkaus max. 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parta (koneajo)",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://parturikampaamokivalo.com/tietoja/",
+    "sourceUrls": [
+      "https://parturikampaamokivalo.com/",
+      "http://parturikampaamokivalo.com/tietoja/",
+      "https://www.instagram.com/parturikampaamokivalo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://facebook.com/parturikampaamokivalo",
+    "lat": 65.737373,
+    "lng": 24.563272,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "casanova-parturi-kampaamo-kemi",
+    "name": "Casanova Parturi-kampaamo",
+    "area": "kemi",
+    "address": "Pohjoisrantakatu 20, 94100 Kemi",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://kampaamocasanova.fi/",
+    "bookingUrl": "https://booksalon.fi/parturi-kampaamo-casanova",
+    "bookingPlatform": "booksalon",
+    "phone": "050 462 8973",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 39,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys, lyhyet hiukset",
+        "amount": 72,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Juhlakampaus",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Siistimisleikkaus",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kampaamocasanova.fi/",
+    "sourceUrls": [
+      "https://kampaamocasanova.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.736498,
+    "lng": 24.561495,
+    "embed": true
+  },
+  {
+    "id": "the-parturi-kemi",
+    "name": "The Parturi Kemi",
+    "area": "kemi",
+    "address": "Keskuspuistokatu 11, 94100 Kemi",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://www.theparturi.com/kemi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0400 802 622",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 29.9,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Leikkaus & parta",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Konetyöt",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theparturi.com/palvelut",
+    "sourceUrls": [
+      "https://www.theparturi.com/kemi",
+      "https://www.theparturi.com/palvelut",
+      "https://www.theparturi.com/liikkeemme",
+      "https://www.instagram.com/theparturi/",
+      "https://www.tiktok.com/@theparturi"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.735169,
+    "lng": 24.565424,
+    "embed": false
+  },
+  {
+    "id": "the-kampaamo-kemi",
+    "name": "The Kampaamo Kemi",
+    "area": "kemi",
+    "address": "Keskuspuistokatu 28, 94100 Kemi",
+    "services": [
+      "kampaamo"
+    ],
+    "website": "https://www.thekampaamo.fi/kemi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys",
+        "amount": 62,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidat, enintään 20 liuskaa",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thekampaamo.fi/palvelut",
+    "sourceUrls": [
+      "https://www.thekampaamo.fi/kemi",
+      "https://www.thekampaamo.fi/palvelut",
+      "https://www.instagram.com/thekampaamo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/thekampaamo/",
+    "lat": 65.735388,
+    "lng": 24.567027,
+    "embed": false
+  },
+  {
+    "id": "nama-kemi",
+    "name": "NaMa",
+    "area": "kemi",
+    "address": "Keskuspuistokatu 30, 94100 Kemi",
+    "services": [
+      "kampaamo",
+      "meikkaus"
+    ],
+    "website": "https://www.namahyvinvointi.fi/",
+    "bookingUrl": "https://www.namahyvinvointi.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "041 314 1060",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.namahyvinvointi.fi/",
+      "https://www.namahyvinvointi.fi/yhteystiedot",
+      "https://www.instagram.com/namavirallinen/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/namavirallinen/",
+    "lat": 65.735197,
+    "lng": 24.567462,
+    "embed": true
+  },
+  {
+    "id": "kauneushuone-villa-verona-kemi",
+    "name": "Kauneushuone Villa-Verona",
+    "area": "kemi",
+    "address": "Keskuspuistokatu 9, 94100 Kemi",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "https://www.kauneushuonevillaverona.fi/",
+    "bookingUrl": "https://slotti.fi/booking/kauneushuonevilla-verona/",
+    "bookingPlatform": "other",
+    "phone": "040 756 9699",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Huolto 3-4 viikkoa, klassiset",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihollesi räätälöity kasvohoito",
+        "amount": 93,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Syväpuhdistava ultraäänikasvohoito",
+        "amount": 93,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Pikavirkistys kasvoille",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushuonevillaverona.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.kauneushuonevillaverona.fi/",
+      "https://www.kauneushuonevillaverona.fi/hinnasto/",
+      "https://www.instagram.com/kauneushuonevillaverona/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://facebook.com/102327667814782",
+    "lat": 65.735608,
+    "lng": 24.565116,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-valkea-kemi",
+    "name": "Kauneushoitola Valkea",
+    "area": "kemi",
+    "address": "Valtakatu 25, 94100 Kemi",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneushoitolavalkea.fi/",
+    "bookingUrl": "https://www.kauneushoitolavalkea.fi/nettiajanvaraus/",
+    "bookingPlatform": "other",
+    "phone": "040 544 5185",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelikynnet S, yksiväri (ei pidennystä)",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelikynnet M, yksiväri (ei pidennystä)",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelikynnet L, yksiväri (pidennys)",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Unique Skin, yksilöity kasvohoito",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänipuhdistus",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Pure Skin, kasvohoito nuorelle iholle",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushoitolavalkea.fi/kynnet/",
+    "sourceUrls": [
+      "https://www.kauneushoitolavalkea.fi/",
+      "https://www.kauneushoitolavalkea.fi/kynnet/",
+      "https://www.kauneushoitolavalkea.fi/kasvohoidot/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.736273,
+    "lng": 24.567155,
+    "embed": true
+  },
+  {
+    "id": "kauneusstudio-beautyq-kemi",
+    "name": "Kauneusstudio BeautyQ",
+    "area": "kemi",
+    "address": "Keskuspuistokatu 13, 94100 Kemi",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://beautyq.fi/",
+    "bookingUrl": "https://kosmetologipalvelutminnaliuttu.avoinna24.fi/reservation",
+    "bookingPlatform": "other",
+    "phone": "050 326 8883",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsienpidennykset",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Huolto, klassiset",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Shellac-kestolakkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "PlexiGel oman kynnen vahvistus",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkauksen huolto",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60 min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Phyris yksilöity kasvohoito 60 min",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "HydraHyal 60 min",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kultakasvohoito 60 min",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki ja koemeikki",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikinopastus",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyq.fi/hoidot-ja-hinnat/",
+    "sourceUrls": [
+      "https://beautyq.fi/",
+      "https://beautyq.fi/hoidot-ja-hinnat/",
+      "https://beautyq.fi/varaa-aika/",
+      "https://beautyq.fi/kulmat-ja-ripset/",
+      "https://beautyq.fi/kadet-ja-kynnet/",
+      "https://beautyq.fi/vartalohoidot/",
+      "https://beautyq.fi/kasvohoidot/",
+      "https://beautyq.fi/meikkaukset/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneusstudiobeautyq/",
+    "lat": 65.734891,
+    "lng": 24.566664,
+    "embed": true
+  },
+  {
+    "id": "hoitohuone-perinne-kemi",
+    "name": "Hoitohuone Perinne",
+    "area": "kemi",
+    "address": "Keskuspuistokatu 9 L 4, 94100 Kemi",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.hoitohuoneperinne.fi/",
+    "bookingUrl": "https://slotti.fi/booking/hoitohuoneperinne/#?resource=2",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Aromaattinen hieronta n. 90 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kiinalainen päähieronta n. 60 min",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hoitohuoneperinne.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.hoitohuoneperinne.fi/",
+      "https://www.hoitohuoneperinne.fi/hinnasto/",
+      "https://www.hoitohuoneperinne.fi/yhteystiedot-ajanvaraus/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100089323549848",
+    "lat": 65.735608,
+    "lng": 24.565116,
+    "embed": true
+  },
+  {
+    "id": "rela-hierojat-kemi",
+    "name": "Rela-hierojat Kemi",
+    "area": "kemi",
+    "address": "Kauppakatu 8, 2. kerros, 94100 Kemi",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.relahierojat.fi/hieronta/kemi/hieronta-kemi/",
+    "bookingUrl": "https://www.relahierojat.fi/vastaanottomme/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 25 min",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 75 min",
+        "amount": 99,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.relahierojat.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.relahierojat.fi/hieronta/kemi/hieronta-kemi/",
+      "https://www.relahierojat.fi/hinnasto/",
+      "https://www.instagram.com/relahierojat/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.736687,
+    "lng": 24.565848,
+    "embed": false
+  },
+  {
+    "id": "lihashuolto-kuukasjarvi-kemi",
+    "name": "Lihashuolto Kuukasjärvi",
+    "area": "kemi",
+    "address": "Keskuspuistokatu 1, 2. kerros, Kemi",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.lihashuoltokuukasjarvi.com/",
+    "bookingUrl": "https://vello.fi/lihashuolto-kuukasjarvi",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 90 min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lihashuoltokuukasjarvi.com/",
+    "sourceUrls": [
+      "https://www.lihashuoltokuukasjarvi.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.737138,
+    "lng": 24.561045,
+    "embed": true
+  },
+  {
+    "id": "merja-hernetkoski-hieronta-kemi",
+    "name": "Merja Hernetkoski - Hieronta Kemi",
+    "area": "kemi",
+    "address": "Lapintie 1, 94100 Kemi",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.lihashuolto.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 45 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 90 min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lihashuolto.com/",
+    "sourceUrls": [
+      "https://www.lihashuolto.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.740903,
+    "lng": 24.566457,
+    "embed": false
+  },
+  {
+    "id": "fysio-i-s-kemi",
+    "name": "FYSIO I-S",
+    "area": "kemi",
+    "address": "Asemakatu 9, 94100 Kemi",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://www.fysioi-s.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 45 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fysioi-s.fi/",
+    "sourceUrls": [
+      "https://www.fysioi-s.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.738431,
+    "lng": 24.566945,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "beauty-by-tiia-r-kemi",
+    "name": "Beauty by Tiia R",
+    "area": "kemi",
+    "address": "Meripuistokatu 14 lh 1, 94100 Kemi",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://www.beautybytiiar.fi/",
+    "bookingUrl": "https://www.beautybytiiar.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautybytiiar.fi/",
+      "https://www.beautybytiiar.fi/palvelut",
+      "https://www.beautybytiiar.fi/yhteystiedot",
+      "https://www.instagram.com/beautyby_tiiar/",
+      "https://www.tiktok.com/@beauty.by.tiiar"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 65.734015,
+    "lng": 24.566842,
+    "embed": true
+  },
+  {
+    "id": "kauneus-kolibri-kemi",
+    "name": "Kauneus Kolibri",
+    "area": "kemi",
+    "address": "Pohjoisrantakatu 18, 94100 Kemi",
+    "services": [
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.kauneuskolibri.fi/",
+    "bookingUrl": "https://nettiaika.fi/kauneuskolibri",
+    "bookingPlatform": "other",
+    "phone": "0400 519 500",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kauneuskolibri.fi/",
+      "https://www.kauneuskolibri.fi/lcn-rakennekynnet/",
+      "https://www.kauneuskolibri.fi/ehostus/",
+      "https://www.kauneuskolibri.fi/kasvohoito/",
+      "https://www.kauneuskolibri.fi/vartalohoito/",
+      "https://www.kauneuskolibri.fi/yhteystiedot/",
+      "https://www.instagram.com/hoitolakauneuskolibri/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneuskolibri",
+    "lat": 65.737373,
+    "lng": 24.563272,
+    "approx": true,
+    "embed": true
+  }
+]

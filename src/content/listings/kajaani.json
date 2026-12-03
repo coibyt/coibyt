@@ -1,0 +1,731 @@
+[
+  {
+    "id": "m-room-kauppakatu-kajaani",
+    "name": "M Room Parturi Kauppakatu",
+    "area": "kajaani",
+    "address": "Kauppakatu 1, 87100 Kajaani",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/parturit/kajaani-kauppakatu/",
+    "bookingUrl": "https://my.mroom.com/barbershop/74",
+    "bookingPlatform": "own",
+    "phone": "0503065819",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Buzz Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/parturit/kajaani-kauppakatu/",
+    "sourceUrls": [
+      "https://mroom.com/fi/parturit/kajaani-kauppakatu/",
+      "https://www.instagram.com/mroom_official/",
+      "https://www.tiktok.com/@mroom_official"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 64.223435,
+    "lng": 27.737108,
+    "embed": true,
+    "facebook": "https://www.facebook.com/mroomfinland"
+  },
+  {
+    "id": "muoti-tukka-kajaani",
+    "name": "Muoti-Tukka Kajaani",
+    "area": "kajaani",
+    "address": "Koivukoskenkatu 15, 87100 Kajaani",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.muoti-tukka.fi/",
+    "bookingUrl": "https://booksalon.fi/muoti-tukka-kajaani",
+    "bookingPlatform": "booksalon",
+    "phone": "08 6121702",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.muoti-tukka.fi/yhteystiedot/",
+      "https://www.muoti-tukka.fi/etusivu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "http://www.facebook.com/MuotitukkaKajaani/",
+    "lat": 64.225982,
+    "lng": 27.733169,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "tukkapuoti-kajaani",
+    "name": "Tukkapuoti",
+    "area": "kajaani",
+    "address": "Kauppakatu 18, 87100 Kajaani",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.tukkapuoti.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "08 629 204",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tukkapuoti.fi/",
+      "https://www.instagram.com/tukkapuoti/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://facebook.com/Tukkapuoti",
+    "lat": 64.224932,
+    "lng": 27.732243,
+    "embed": false
+  },
+  {
+    "id": "studio-vehkaoja-kajaani",
+    "name": "Studio Vehkaoja",
+    "area": "kajaani",
+    "address": "Kauppakatu 38, 87100 Kajaani",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://studiovehkaoja.fi/",
+    "bookingUrl": "https://booksalon.fi/studio-vehkaoja",
+    "bookingPlatform": "booksalon",
+    "phone": "044 0490 919",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikkaus 1h (iltameikki/juhlameikki)",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki Standardi (ei sis. koemeikkiä)",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki Premium (sis. koemeikin)",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiovehkaoja.fi/hinnasto/",
+    "sourceUrls": [
+      "https://studiovehkaoja.fi/",
+      "https://studiovehkaoja.fi/hinnasto/",
+      "https://www.instagram.com/studiovehkaoja/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://facebook.com/studiovehkaoja",
+    "lat": 64.227699,
+    "lng": 27.726924,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-mia-komulainen-kajaani",
+    "name": "Parturi-Kampaamo Mia Komulainen",
+    "area": "kajaani",
+    "address": "Pohjolankatu 15, 87100 Kajaani",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.miakomulainen.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Naisten hiusten muotoilu",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Miesten klassinen hiustenleikkaus",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Miesten hiusten muotoilu",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran ja hiusten muotoilu",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.miakomulainen.fi/parturi-kampaamopalvelut",
+    "sourceUrls": [
+      "https://miakomulainen.fi",
+      "https://www.miakomulainen.fi/parturi-kampaamopalvelut"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Parturi-kampaamo-Mia-Komulainen-145694742133149/",
+    "lat": 64.225293,
+    "lng": 27.729578,
+    "approx": true,
+    "embed": false
+  },
+  {
+    "id": "sokos-hyva-olo-parturi-kampaamo-kajaani",
+    "name": "Sokos Hyvä Olo -parturi-kampaamo",
+    "area": "kajaani",
+    "address": "Kauppakatu 30, Kajaani",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://maakunta.fi/palvelut/kampaamo",
+    "bookingUrl": "https://phorest.com/book/salons/sokoskajaani",
+    "bookingPlatform": "other",
+    "phone": "01076 36107",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://maakunta.fi/palvelut/kampaamo",
+      "https://www.instagram.com/osuuskauppamaakunta/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 64.2264,
+    "lng": 27.728658,
+    "embed": true,
+    "facebook": "https://www.facebook.com/osuuskauppamaakunta"
+  },
+  {
+    "id": "kauneusvoimala-kajaani",
+    "name": "Kauneusvoimala",
+    "area": "kajaani",
+    "address": "Kauppakatu 25, 87100 Kajaani",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot"
+    ],
+    "website": "https://kauneusvoimala.com/",
+    "bookingUrl": "https://timma.fi/reservation/kauneusvoimala",
+    "bookingPlatform": "timma",
+    "phone": "045-1191812",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsienpidennys, full set",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridi pidennys",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymi ripsienpidennys, full set",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Luksus kasvohoito",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraääni ihonpuhdistus",
+        "amount": 78,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneusvoimala.com/47-2/",
+    "sourceUrls": [
+      "http://www.kauneusvoimala.com/",
+      "https://kauneusvoimala.com/47-2/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 64.227782,
+    "lng": 27.727768,
+    "embed": true
+  },
+  {
+    "id": "studio-nemesis-kajaani",
+    "name": "StudioNemesis",
+    "area": "kajaani",
+    "address": "Välikatu 11, 87100 Kajaani",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet"
+    ],
+    "website": "https://studionemesis.fi/",
+    "bookingUrl": "https://studionemesis.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "050 3844 861",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsienpidennys",
+        "amount": 117,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridi ripsienpidennys",
+        "amount": 123,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymi ripsienpidennys",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet XS/S",
+        "amount": 96,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Omankynnen vahvistus",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studionemesis.fi/palvelut/kynsipalvelut/",
+    "sourceUrls": [
+      "https://studionemesis.fi/",
+      "https://studionemesis.fi/palvelut/kynsipalvelut/",
+      "https://studionemesis.fi/palvelut/ripsienpidennykset/",
+      "https://www.instagram.com/studionemesis/",
+      "https://www.tiktok.com/@studionemesis"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/profile.php?id=100091403463145",
+    "lat": 64.228022,
+    "lng": 27.728803,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "nails-tan-by-hanna-mari-kajaani",
+    "name": "Nails & Tan by Hanna-Mari",
+    "area": "kajaani",
+    "address": "Brahenkatu 20, 87100 Kajaani",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://www.nailsbyhannamari.fi/",
+    "bookingUrl": "https://varaa.timma.fi/nailsbyhannamari",
+    "bookingPlatform": "timma",
+    "phone": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelirakennekynnet, uudet XS/S",
+        "amount": 99,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Huolto XS/S",
+        "amount": 87,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Luonnonkynnen vahvistus, uusi",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nailsbyhannamari.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.nailsbyhannamari.fi/",
+      "https://www.nailsbyhannamari.fi/hinnasto",
+      "https://www.instagram.com/nailsbyhannamari/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/nailsbyhannamari/",
+    "lat": 64.228081,
+    "lng": 27.73036,
+    "embed": true
+  },
+  {
+    "id": "mk-clinic-kajaani",
+    "name": "MK Clinic",
+    "area": "kajaani",
+    "address": "Välikatu 1, 87100 Kajaani",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://mkclinic.fi/",
+    "bookingUrl": "https://timma.fi/yritys/mk-clinic",
+    "bookingPlatform": "timma",
+    "phone": "050 5561 612",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta 30 min",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta 60 min",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta 90 min",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito I (n. 60 min)",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito II (n. 90 min)",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "HydraFacial-kasvohoito",
+        "amount": 108,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mkclinic.fi/hinnasto/vartalohoidot/",
+    "sourceUrls": [
+      "https://mkclinic.fi/hinnasto/vartalohoidot/",
+      "https://mkclinic.fi/palvelumme/kosmetologiset-hoidot/kasvohoidot/",
+      "https://www.instagram.com/mkclinic_/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/MK-Clinic-956157657747190/",
+    "lat": 64.225438,
+    "lng": 27.735102,
+    "embed": true
+  },
+  {
+    "id": "aki-luukkonen-koulutettu-hieroja-kajaani",
+    "name": "Aki Luukkonen, koulutettu hieroja",
+    "area": "kajaani",
+    "address": "Jokikatu 5, 87100 Kajaani",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.akiluukkonen.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Osahieronta",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Puolihieronta",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokohieronta",
+        "amount": 78,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.akiluukkonen.fi/",
+    "sourceUrls": [
+      "http://www.akiluukkonen.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 64.225639,
+    "lng": 27.742511,
+    "embed": false
+  },
+  {
+    "id": "hoitola-tenkkapoo-kajaani",
+    "name": "Hoitola Tenkkapoo",
+    "area": "kajaani",
+    "address": "Kirkkokatu 22, 87100 Kajaani",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://tenkkapoo.fi/",
+    "bookingUrl": "https://vello.fi/hoitolatenkkapoo/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Puolihieronta (n. 45 min)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokohieronta (n. 90 min)",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tenkkapoo.fi/hinnasto/",
+    "sourceUrls": [
+      "https://www.tenkkapoo.fi",
+      "https://tenkkapoo.fi/yhteystiedot/",
+      "https://tenkkapoo.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hoitolatenkkapoo/",
+    "lat": 64.226192,
+    "lng": 27.729584,
+    "embed": true
+  },
+  {
+    "id": "kao-hius-kauneus-kajaani",
+    "name": "KAO Hius-Kauneus",
+    "area": "kajaani",
+    "address": "Vuorikatu 2, 87100 Kajaani",
+    "services": [
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://kao.fi/asiakastyot-ja-palvelut/parturi-ja-kampaamopalvelut/kao-hius-kauneus-kajaani/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "044 797 0489",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kao.fi/asiakastyot-ja-palvelut/parturi-ja-kampaamopalvelut/kao-hius-kauneus-kajaani/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 64.220182,
+    "lng": 27.723167,
+    "embed": false
+  },
+  {
+    "id": "eve-spa-kajaani",
+    "name": "Eve Spa",
+    "area": "kajaani",
+    "address": "Kauppakatu 20, 87100 Kajaani (Original Sokos Hotel Valjus)",
+    "services": [
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://evespa.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0400 822 520",
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito (75 min)",
+        "amount": 86,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Wellness-kasvohoito (40 min)",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Luksus Spa -kasvohoito (90 min)",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hot Stone -lämminkivihieronta (60 min)",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Intialainen päänhieronta (25 min)",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://evespa.fi/naisille/",
+    "sourceUrls": [
+      "https://evespa.fi/ota-yhteytta/",
+      "https://evespa.fi/naisille/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 64.224905,
+    "lng": 27.732882,
+    "embed": false
+  },
+  {
+    "id": "parturi-kampaamo-pia-kyllonen-kajaani",
+    "name": "Parturi-kampaamo Pia Kyllönen",
+    "area": "kajaani",
+    "address": "Menninkäisentie 1, 87700 Kajaani",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://piakyllonen.fi/",
+    "bookingUrl": "https://piakyllonen.fi/nettiajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Muotoiluleikkaus (saksilla)",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väripaketti, lyhyet hiukset (sis. leikkauksen)",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus (koneella)",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlakampaukset ja -meikit, tunti",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://piakyllonen.fi/palvelut/",
+    "sourceUrls": [
+      "https://piakyllonen.fi/palvelut/",
+      "https://piakyllonen.fi/parturi-kampaamo-kajaani/",
+      "https://www.instagram.com/pk.piakyllonen/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 64.220721,
+    "lng": 27.674489,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-kupari-kajaani",
+    "name": "Parturi-kampaamo Kupari",
+    "area": "kajaani",
+    "address": "Välikatu 5, 87100 Kajaani",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://pkkupari.fi/",
+    "bookingUrl": "https://pkkupari.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "0413176378",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten värjäys ja vaalennus",
+        "amount": 88,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 31,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Skinfade-leikkaus",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran ja viiksien muotoilu",
+        "amount": 31,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pkkupari.fi/",
+    "sourceUrls": [
+      "https://pkkupari.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 64.228022,
+    "lng": 27.728803,
+    "approx": true,
+    "embed": true
+  }
+]

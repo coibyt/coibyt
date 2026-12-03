@@ -1,0 +1,590 @@
+[
+  {
+    "id": "hiustalo-savonlinna",
+    "name": "Hiustalo Savonlinna",
+    "area": "savonlinna",
+    "address": "Tulliportinkatu 10, 57100 Savonlinna (Citymarket Savonlinna)",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hiustalo.fi/liikkeet/hiustalo-savonlinna",
+    "bookingUrl": "https://www.varaaheti.fi/hiustalo/fi/savonlinna/kampaamo",
+    "bookingPlatform": "varaaheti",
+    "phone": "0400 249 500",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiustalo.fi/liikkeet/hiustalo-savonlinna",
+      "https://www.instagram.com/hiustalo/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Hiustalo-1104111579618356/",
+    "lat": 61.868264,
+    "lng": 28.868855,
+    "embed": true
+  },
+  {
+    "id": "boho-lifestyle-tanen-parturi-kampaamo-savonlinna",
+    "name": "Boho Lifestyle & Tanen parturi-kampaamo",
+    "area": "savonlinna",
+    "address": "Kirkkokatu 7, 57100 Savonlinna",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.boholifestyle.fi/",
+    "bookingUrl": "https://www.phorest.com/salon/tanenpkjaboholifestyle",
+    "bookingPlatform": "other",
+    "phone": "050 4441966",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet kevyet volyymit",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus sis. koristelut",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Rentouttava kasvohoito 45 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito 90 min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus (kampaamo)",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värikäsittelyt (yhdellä värillä)",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus (parturi)",
+        "amount": 26,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.boholifestyle.fi/hintalista/",
+    "sourceUrls": [
+      "https://www.boholifestyle.fi/",
+      "https://www.boholifestyle.fi/hintalista/",
+      "https://www.boholifestyle.fi/yhteystiedot/",
+      "https://www.tanenparturikampaamo.fi/",
+      "https://www.tanenparturikampaamo.fi/hintalista/",
+      "https://www.tanenparturikampaamo.fi/ajanvaraus/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.868992,
+    "lng": 28.879155,
+    "embed": true
+  },
+  {
+    "id": "kauneuskeskus-ruusunen-savonlinna",
+    "name": "Hyvänolon Kauneuskeskus Ruusunen",
+    "area": "savonlinna",
+    "address": "Olavinkatu 44, 57100 Savonlinna",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://ruusunen.info/",
+    "bookingUrl": "https://phorest.com/book/salons/ruusunen",
+    "bookingPlatform": "other",
+    "phone": "0400 959 477",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripset",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta",
+        "amount": 39,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Niska-hartiahieronta",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokovartalohieronta",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "TakeTen",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (sis. pesun)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri (lyhyet)",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus (sis. pesun)",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 129,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ruusunen.info/",
+    "sourceUrls": [
+      "https://ruusunen.info/",
+      "https://ruusunen.info/parturi-kampaamo-savonlinna",
+      "https://ruusunen.info/hoidot-savonlinna/kynnet",
+      "https://ruusunen.info/hoidot-savonlinna/ripsien-pidennykset-ja-kestotaivutus",
+      "https://ruusunen.info/hoidot-savonlinna/hieronta",
+      "https://www.instagram.com/kauneuskeskusruusunen/",
+      "https://www.tiktok.com/@ruusunen.savonlinna"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/KauneuskeskusRuusunen",
+    "lat": 61.869489,
+    "lng": 28.880167,
+    "embed": true
+  },
+  {
+    "id": "room304-savonlinna",
+    "name": "ROOM304",
+    "area": "savonlinna",
+    "address": "Olavinkatu 46, 57100 Savonlinna",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://room304.fi/",
+    "bookingUrl": "https://room304.fi/nettiajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": "050 499 3983",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://room304.fi/",
+      "https://room304.fi/ripsipidennykset/",
+      "https://room304.fi/hieronnat-savonlinna/",
+      "https://room304.fi/meikkaukset-savonlinna/",
+      "https://www.instagram.com/room304sln/",
+      "https://www.tiktok.com/@room304sln"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Room304sln/",
+    "lat": 61.870048,
+    "lng": 28.878712,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "milinna-savonlinna",
+    "name": "MILINNA.",
+    "area": "savonlinna",
+    "address": "Olavinkatu 30, 57130 Savonlinna",
+    "services": [
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.milinnasavonlinna.fi/",
+    "bookingUrl": "https://www.milinnasavonlinna.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "0449886701",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.milinnasavonlinna.fi/",
+      "https://www.milinnasavonlinna.fi/palvelut",
+      "https://www.instagram.com/milinnasavonlinna/",
+      "https://www.tiktok.com/@milinnasavonlinna"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/milinnasavonlinna",
+    "lat": 61.866784,
+    "lng": 28.891492,
+    "embed": true
+  },
+  {
+    "id": "beauty-mafia-co-savonlinna",
+    "name": "Beauty Mafia Co. Savonlinna",
+    "area": "savonlinna",
+    "address": "Olavinkatu 56 LT 4, 57100 Savonlinna",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot",
+      "meikkaus"
+    ],
+    "website": "https://www.beautymafiacosln.fi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 44 340 4942",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautymafiacosln.fi/en",
+      "https://www.instagram.com/beautymafiacosln/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/beautymafiacosln/",
+    "lat": 61.87038,
+    "lng": 28.875531,
+    "embed": false
+  },
+  {
+    "id": "ilme-hair-and-beauty-savonlinna",
+    "name": "ILME hair and beauty",
+    "area": "savonlinna",
+    "address": "Linnankatu 33 LH 1, 57130 Savonlinna",
+    "services": [
+      "geelikynnet",
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://kampaamosavonlinna.fi/",
+    "bookingUrl": "https://varaa.timma.fi/reservation/ilmehairbeauty",
+    "bookingPlatform": "timma",
+    "phone": "041 3175999",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus yhdellä värillä",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Muotoonleikkaus",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri, lyhyet hiukset",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Perusleikkaus (parturipalvelu)",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 94,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kampaamosavonlinna.fi/kampaukset",
+    "sourceUrls": [
+      "https://kampaamosavonlinna.fi/rakennekynnet",
+      "https://kampaamosavonlinna.fi/kampaukset",
+      "https://kampaamosavonlinna.fi/meikkaus"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/people/Ilme-Hair-Beauty-Savonlinna/100063486345839/",
+    "lat": 61.865769,
+    "lng": 28.887714,
+    "embed": true
+  },
+  {
+    "id": "lagom-beauty-savonlinna",
+    "name": "Lagom Beauty",
+    "area": "savonlinna",
+    "address": "Satamakatu 3 Lh 1, 57130 Savonlinna",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.lagombeauty.fi/",
+    "bookingUrl": "https://www.lagombeauty.fi/ajanvaraus",
+    "bookingPlatform": "timma",
+    "phone": "0442400099",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lagombeauty.fi/palvelut",
+      "https://www.instagram.com/lagombeautysln/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.866458,
+    "lng": 28.888594,
+    "embed": true,
+    "facebook": "https://www.facebook.com/lagombeautysln"
+  },
+  {
+    "id": "huoltamo-savonlinna",
+    "name": "Huoltamo Savonlinna",
+    "area": "savonlinna",
+    "address": "Olavinkatu 32, Savonlinna",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://huoltamosavonlinna.fi/",
+    "bookingUrl": "https://nettiaika.fi/huoltamosavonlinna",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://huoltamosavonlinna.fi/hieronnat/",
+    "sourceUrls": [
+      "https://huoltamosavonlinna.fi/hieronnat/",
+      "https://www.instagram.com/huoltamosavonlinna/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://m.facebook.com/100089777881429/",
+    "lat": 61.866873,
+    "lng": 28.889377,
+    "embed": true
+  },
+  {
+    "id": "hyvinvointi-ja-hius-hehku-savonlinna",
+    "name": "Hyvinvointi ja Hius HEHKU",
+    "area": "savonlinna",
+    "address": "Ilokallionkatu 4, 57200 Savonlinna",
+    "services": [
+      "hieronta",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.hyvinvointijahiushehku.com/",
+    "bookingUrl": "http://Vello.fi/hyvinvointi-ja-hius-hehku",
+    "bookingPlatform": "other",
+    "phone": "0413147755",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hyvinvointijahiushehku.com/hieronta/",
+    "sourceUrls": [
+      "https://www.hyvinvointijahiushehku.com/",
+      "https://www.hyvinvointijahiushehku.com/hieronta/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/hyvinvointijahiushehku/",
+    "lat": 61.869869,
+    "lng": 28.921242,
+    "embed": true
+  },
+  {
+    "id": "parturi-kampaamo-sigrid-savonlinna",
+    "name": "Parturi-Kampaamo Sigrid",
+    "area": "savonlinna",
+    "address": "Karjalantie 8, Savonlinna",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://parturikampaamosigrid.fi/",
+    "bookingUrl": "https://varaa.timma.fi/parturikampaamosigridoy",
+    "bookingPlatform": "timma",
+    "phone": "050-377 8826",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri, lyhyet hiukset",
+        "amount": 63,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 28.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://parturikampaamosigrid.fi/hinnasto.html",
+    "sourceUrls": [
+      "https://parturikampaamosigrid.fi/",
+      "https://parturikampaamosigrid.fi/hinnasto.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.867135,
+    "lng": 28.919518,
+    "embed": true,
+    "facebook": "https://www.facebook.com/174615776003675"
+  },
+  {
+    "id": "hiusassa-savonlinna",
+    "name": "Hiusässä Savonlinna",
+    "area": "savonlinna",
+    "address": "Nojanmaantie 15, Savonlinna",
+    "services": [
+      "kampaamo",
+      "parturi",
+      "meikkaus"
+    ],
+    "website": "https://suursavokampaamot.fi/hiusassa/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "010 764 0350",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Muotoonleikkaus max 45 min",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri, lyhyet hiukset",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturointileikkaus max 30 min",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikkaus, 1 tunti",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://suursavokampaamot.fi/hiusassa/",
+    "sourceUrls": [
+      "https://suursavokampaamot.fi/hiusassa/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 61.876424,
+    "lng": 28.948143,
+    "embed": false
+  }
+]

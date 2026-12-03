@@ -1,0 +1,809 @@
+[
+  {
+    "id": "edit-beauty-lounge-riihimaki",
+    "name": "Edit Beauty Lounge",
+    "area": "riihimaki",
+    "address": "Hämeenkatu 23, 11100 Riihimäki",
+    "services": [
+      "ripsienpidennykset",
+      "kasvohoidot",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://editbeauty.fi/",
+    "bookingUrl": "https://www.varaaheti.fi/editbeauty",
+    "bookingPlatform": "varaaheti",
+    "phone": "050 321 1328",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymiripset",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsihuolto, 2 viikkoa",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsihuolto, 3 viikkoa",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Glow Up pikakasvohoito",
+        "amount": 76,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "pHformula hemmottelukasvohoito",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mekaaninen ihonpuhdistus",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus, lyhyet",
+        "amount": 122,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturityö",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 19,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://editbeauty.fi/hinnasto/parturi-kampaamo/",
+    "sourceUrls": [
+      "https://editbeauty.fi/",
+      "https://editbeauty.fi/hinnasto/parturi-kampaamo/",
+      "https://editbeauty.fi/hinnasto/ripsi-kulmapalvelut/",
+      "https://editbeauty.fi/hinnasto/ihonhoitopalvelut/",
+      "https://www.instagram.com/editbeautylounge/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Edit-Beauty-Lounge-101098758658786",
+    "lat": 60.739001,
+    "lng": 24.77386,
+    "embed": true
+  },
+  {
+    "id": "adelian-beauty-riihimaki",
+    "name": "Adelia'n Beauty",
+    "area": "riihimaki",
+    "address": "Valtakatu 3, 11130 Riihimäki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://www.adelianbeauty.fi/",
+    "bookingUrl": "https://www.adelianbeauty.fi/ajanvaraus",
+    "bookingPlatform": "own",
+    "phone": "+358 45 7832 5807",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset ripsienpidennykset",
+        "amount": 106,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys hybridi",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymiripsienpidennykset",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet",
+        "amount": 115,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynsien huolto",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Intialainen päähieronta 45 min",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60 min",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Räätälöity kasvohoito 1 h 15 min",
+        "amount": 92,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänipuhdistus 1 h 15 min",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Quick Peel 45 min",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.adelianbeauty.fi/hinnasto",
+    "sourceUrls": [
+      "https://www.adelianbeauty.fi/",
+      "https://www.adelianbeauty.fi/hinnasto",
+      "https://www.adelianbeauty.fi/yhteystiedot",
+      "https://www.instagram.com/adelianbeauty/",
+      "https://www.tiktok.com/@adelianbeauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/adelianbeauty",
+    "lat": 60.739253,
+    "lng": 24.776412,
+    "embed": true
+  },
+  {
+    "id": "kauneushoitola-bees-riihimaki",
+    "name": "Kauneushoitola Bees",
+    "area": "riihimaki",
+    "address": "Välikatu 6, 11100 Riihimäki",
+    "services": [
+      "ripsienpidennykset",
+      "geelikynnet",
+      "kasvohoidot"
+    ],
+    "website": "https://kauneushoitolabees.fi/",
+    "bookingUrl": "https://kauneushoitolabees.fi/otayhteytta/",
+    "bookingPlatform": "own",
+    "phone": "045-1622760",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset ripsienpidennykset",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymi- tai hybridiripset",
+        "amount": 109,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus sormiin (sis. pikamanikyyrin)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakan poisto ja uusi geelilakkaus",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Syväkosteuttava kasvohoito 1 h 30 min",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito 1 h 30 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihon syväpuhdistus 60 min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneushoitolabees.fi/hinnasto/",
+    "sourceUrls": [
+      "https://kauneushoitolabees.fi/",
+      "https://kauneushoitolabees.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kauneushoitolabees/",
+    "lat": 60.738768,
+    "lng": 24.775069,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "aetz-nailzz-riihimaki",
+    "name": "Aetz Nailzz",
+    "area": "riihimaki",
+    "address": "Valtakatu 3 LH 8-9, 11130 Riihimäki",
+    "services": [
+      "geelikynnet"
+    ],
+    "website": "https://aetznailzz.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+358 40 723 2344",
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Luonnonkynnen geelilakkaus",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen vahvistukset, uudet",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, lyhyet",
+        "amount": 125,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://aetznailzz.fi/palvelut/",
+    "sourceUrls": [
+      "https://aetznailzz.fi/yhteystiedot/",
+      "https://aetznailzz.fi/palvelut/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.739253,
+    "lng": 24.776412,
+    "embed": false
+  },
+  {
+    "id": "kehonhuolto-jumissa-riihimaki",
+    "name": "Kehonhuolto Jumissa Riihimäki",
+    "area": "riihimaki",
+    "address": "Keskuskatu 16 A, 11100 Riihimäki",
+    "services": [
+      "ripsienpidennykset",
+      "hieronta",
+      "kasvohoidot"
+    ],
+    "website": "https://jumissa.fi/riihimaki/",
+    "bookingUrl": "https://jumissa.fi/ajanvaraus/",
+    "bookingPlatform": "other",
+    "phone": "044 970 5192",
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 90 min",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvojen ihonpuhdistus",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito ihotyypin mukaan",
+        "amount": 88,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://jumissa.fi/riihimaki/",
+    "sourceUrls": [
+      "https://jumissa.fi/riihimaki/",
+      "https://jumissa.fi/ajanvaraus/",
+      "https://www.instagram.com/kehonhuoltojumissa/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/kehonhuoltojumissa/",
+    "lat": 60.738629,
+    "lng": 24.771967,
+    "embed": true
+  },
+  {
+    "id": "vastarakin-hiuspalvelu-riihimaki",
+    "name": "Västäräkin Hiuspalvelu",
+    "area": "riihimaki",
+    "address": "Kauppakatu 9, Liiketila L7, 11130 Riihimäki",
+    "services": [
+      "ripsienpidennykset",
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://www.vastarakinhiuspalvelu.com/",
+    "bookingUrl": "https://booksalon.fi/parturikampaamo-vastarakin-hiuspalvelu-oy",
+    "bookingPlatform": "booksalon",
+    "phone": "019 734999",
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennykset, klassiset",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennykset, volyymi",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus, max 45 min",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kestoväri, lyhyet hiukset",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus, max 30 min",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu koneella",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.vastarakinhiuspalvelu.com/hinnasto-382026-alkaen.html",
+    "sourceUrls": [
+      "https://www.vastarakinhiuspalvelu.com/yhteystiedot.html",
+      "https://www.vastarakinhiuspalvelu.com/hinnasto-382026-alkaen.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/V%C3%A4st%C3%A4r%C3%A4kin-Hiuspalvelu-oy-142246419201626/",
+    "lat": 60.739166,
+    "lng": 24.776519,
+    "embed": true
+  },
+  {
+    "id": "kampaamo-sininen-helmi-riihimaki",
+    "name": "Parturi-Kampaamo Sininen Helmi",
+    "area": "riihimaki",
+    "address": "Hämeenkatu 44, 11100 Riihimäki",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://kampaamosininenhelmi.fi/",
+    "bookingUrl": "https://timma.fi/pakasininenhelmi",
+    "bookingPlatform": "timma",
+    "phone": "019 720687",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Yksiväri ja leikkaus, lyhyet",
+        "amount": 101,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 16,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kampaamosininenhelmi.fi/",
+    "sourceUrls": [
+      "https://kampaamosininenhelmi.fi/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/Parturi-Kampaamo-Sininen-Helmi-245535215493755/",
+    "lat": 60.740386,
+    "lng": 24.774884,
+    "embed": true
+  },
+  {
+    "id": "hiusmesta-pink-riihimaki",
+    "name": "Hiusmesta Pink.",
+    "area": "riihimaki",
+    "address": "Keskuskatu 1 LH 2, 11130 Riihimäki",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://hiusmestapink.fi/",
+    "bookingUrl": "https://varaa.timma.fi/hiusmestapink",
+    "bookingPlatform": "timma",
+    "phone": "019 739 833",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Muotoleikkaus",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus, lyhyet",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hiusmestapink.fi/hinnasto/",
+    "sourceUrls": [
+      "https://hiusmestapink.fi/",
+      "https://hiusmestapink.fi/hinnasto/",
+      "https://hiusmestapink.fi/ajanvaraus/",
+      "https://www.instagram.com/hiusmesta_pink/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.737826,
+    "lng": 24.775917,
+    "embed": true
+  },
+  {
+    "id": "voxyhair-riihimaki",
+    "name": "Voxyhair Riihimäki",
+    "area": "riihimaki",
+    "address": "Voimalankatu 2, 11100 Riihimäki",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "https://voxyhair.fi/pages/voxyhair-riihimaki",
+    "bookingUrl": "https://booksalon.fi/voxyhair-riihimaki",
+    "bookingPlatform": "booksalon",
+    "phone": "040 684 5443",
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus, sis. pesu ja föönaus max 45 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri + leikkaus, lyhyet",
+        "amount": 114,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiustenleikkaus, sis. pesu max 30 min",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo max 15 min",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://voxyhair.fi/pages/voxyhair-riihimaki",
+    "sourceUrls": [
+      "https://voxyhair.fi/pages/voxyhair-riihimaki",
+      "https://voxyhair.fi/pages/contact"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.73145,
+    "lng": 24.776914,
+    "embed": true
+  },
+  {
+    "id": "flame-riihimaki",
+    "name": "Flame Riihimäki",
+    "area": "riihimaki",
+    "address": "Hämeenkatu 36, 11100 Riihimäki",
+    "services": [
+      "kampaamo",
+      "parturi"
+    ],
+    "website": "http://www.flameriihimaki.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "041 318 5847",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.flameriihimaki.fi/",
+      "https://www.instagram.com/flameriihimaki/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/flameriihimaki",
+    "lat": 60.739348,
+    "lng": 24.773692,
+    "embed": false
+  },
+  {
+    "id": "parturi-takku-riihimaki",
+    "name": "Parturi Takku",
+    "area": "riihimaki",
+    "address": "Hämeenkatu 9-15, Riihimäki",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.parturi-takku.fi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "019 719 133",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 12,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.parturi-takku.fi/",
+    "sourceUrls": [
+      "http://www.parturi-takku.fi/",
+      "https://www.instagram.com/parturitakku/"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/ParturiTakku",
+    "lat": 60.737664,
+    "lng": 24.77228,
+    "embed": false
+  },
+  {
+    "id": "the-parturi-riihimaki",
+    "name": "The Parturi Riihimäki",
+    "area": "riihimaki",
+    "address": "Keskuskatu 7, 11100 Riihimäki",
+    "services": [
+      "parturi"
+    ],
+    "website": "http://www.theparturi.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0400 802 726",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 29.9,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Leikkaus & Parta",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Konetyöt",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.theparturi.com/",
+    "sourceUrls": [
+      "http://www.theparturi.com/",
+      "https://www.instagram.com/theparturi/",
+      "https://www.tiktok.com/@theparturi"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.738495,
+    "lng": 24.774503,
+    "embed": false
+  },
+  {
+    "id": "m-room-riihimaki",
+    "name": "M Room Riihimäki",
+    "area": "riihimaki",
+    "address": "Keskuskatu 9 A 1, 11100 Riihimäki",
+    "services": [
+      "parturi"
+    ],
+    "website": "https://mroom.com/fi/en/shops/riihimaki/keskuskatu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "050 304 9899",
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "M Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Buzz Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "M Beard",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mroom.com/fi/en/shops/riihimaki/keskuskatu/",
+    "sourceUrls": [
+      "https://mroom.com/fi/en/shops/riihimaki/keskuskatu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.738507,
+    "lng": 24.773578,
+    "embed": false
+  },
+  {
+    "id": "eino-heikkinen-riihimaki",
+    "name": "Eino Heikkinen",
+    "area": "riihimaki",
+    "address": "Hämeenkatu 24-26, 3. kerros, 11130 Riihimäki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "https://hierojariihimaki.fi/",
+    "bookingUrl": "https://hierojariihimaki.fi/ajanvaraus/",
+    "bookingPlatform": "own",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 30 min",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Intialainen päähieronta 60 min",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hierojariihimaki.fi/hinnasto/",
+    "sourceUrls": [
+      "https://hierojariihimaki.fi/",
+      "https://hierojariihimaki.fi/hinnasto/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 60.737936,
+    "lng": 24.772069,
+    "embed": true
+  },
+  {
+    "id": "soilen-pieni-hierontahuone-riihimaki",
+    "name": "Soilen Pieni Hierontahuone",
+    "area": "riihimaki",
+    "address": "Lopentie 6-8, Riihimäki",
+    "services": [
+      "hieronta"
+    ],
+    "website": "http://www.sphierontahuone.fi/",
+    "bookingUrl": "https://nettivaraus6.ajas.fi/fi/8d876c041dca?offices=1&employees=1",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 25 min",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta 80 min",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.sphierontahuone.fi/hieronta_riihimaki.html",
+    "sourceUrls": [
+      "http://www.sphierontahuone.fi/",
+      "http://www.sphierontahuone.fi/hieronta_riihimaki.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "facebook": "https://www.facebook.com/p/Soilen-Pieni-Hierontahuone-tmi-100066640601853/",
+    "lat": 60.733789,
+    "lng": 24.767189,
+    "embed": true
+  }
+]
