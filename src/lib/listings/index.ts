@@ -1285,9 +1285,21 @@ export function chatLink(m: Market, l: Listing): { app: "zalo" | "whatsapp"; hre
   return /^358(4\d|50)\d{5,8}$/.test(d) ? { app: "whatsapp", href: `https://wa.me/${d}` } : null;
 }
 
-/** The salon's own website; a Facebook page isn't one (it has its own button). */
+/** The salon's own website; a Facebook, TikTok or Instagram page isn't one (they have their own buttons). */
 export function ownWebsite(l: Listing): string | null {
-  return l.website && !/^https?:\/\/([a-z-]+\.)?(facebook|fb)\.com\//i.test(l.website) ? l.website : null;
+  return l.website && !/^https?:\/\/([a-z-]+\.)?(facebook|fb|tiktok|instagram)\.com\//i.test(l.website) ? l.website : null;
+}
+
+/** The salon's own TikTok and Instagram pages, with the address each can be embedded from. */
+export function socialPages(l: Listing): { app: "tiktok" | "instagram"; href: string; embed: string }[] {
+  const urls = [l.website ?? "", ...l.sourceUrls];
+  const find = (re: RegExp) => urls.map((u) => re.exec(u)?.[1]).find(Boolean);
+  const tiktok = find(/^https?:\/\/(?:www\.)?tiktok\.com\/@([\w.]+)/i);
+  const instagram = find(/^https?:\/\/(?:www\.)?instagram\.com\/(?!(?:p|reel|reels|explore|stories)\/)([\w.]+)/i);
+  return [
+    ...(tiktok ? [{ app: "tiktok" as const, href: `https://www.tiktok.com/@${tiktok}`, embed: `https://www.tiktok.com/embed/@${tiktok}` }] : []),
+    ...(instagram ? [{ app: "instagram" as const, href: `https://www.instagram.com/${instagram}/`, embed: `https://www.instagram.com/${instagram}/embed/` }] : []),
+  ];
 }
 
 const referenceCache = new Map<string, [number, number] | null>();

@@ -1223,8 +1223,55 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "0333337274",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt tóc học sinh – sinh viên",
+        "amount": 50000
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt tóc người lớn",
+        "amount": 60000
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo cắt + gội + tạo kiểu",
+        "amount": 60000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Uốn tóc",
+        "amount": 250000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Duỗi tóc",
+        "amount": 150000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Nhuộm màu thời trang",
+        "amount": 250000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Tẩy tóc",
+        "amount": 250000,
+        "from": true
+      },
+      {
+        "service": "cat-toc-nam",
+        "label": "Ép side",
+        "amount": 150000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.tiktok.com/@bbbarbercantho",
     "sourceUrls": [
       "https://www.tiktok.com/@bbbarbercantho"
     ],

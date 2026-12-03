@@ -23,6 +23,7 @@ import {
   chatLink,
   ownWebsite,
   referencePrice,
+  socialPages,
   findListing,
   fmtDate,
   fmtMoney,
@@ -149,6 +150,9 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
               return chat ? <ChatButton id={l.id} app={chat.app} href={chat.href} lang={lang} /> : null;
             })()}
             {l.facebook && <ChatButton id={l.id} app="facebook" href={l.facebook} lang={lang} />}
+            {socialPages(l).map((x) => (
+              <ChatButton key={x.app} id={l.id} app={x.app} href={x.href} lang={lang} />
+            ))}
             {l.phone && (
               <a href={`tel:${l.phone.replace(/[^\d+]/g, "")}`} className="rounded-full border border-white/30 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/10">
                 {s.call} {l.phone}
@@ -202,6 +206,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
             )}
           </div>
           {l.facebook && !ownWebsite(l) && <FacebookPage id={l.id} name={l.name} href={l.facebook} compact={l.facebookCompact} headerOnly={l.openData} lang={lang} />}
+          {!l.facebook && !ownWebsite(l) && socialPages(l).slice(0, 1).map((x) => <FacebookPage key={x.app} id={l.id} name={l.name} href={x.href} embed={{ app: x.app, src: x.embed }} lang={lang} />)}
         </section>
 
         {l.prices.length === 0 && l.services.some((sv) => referencePrice(m, sv, lang)) && (

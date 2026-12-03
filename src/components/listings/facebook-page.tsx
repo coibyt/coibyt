@@ -3,8 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { trackListing } from "@/components/listings/track-link";
 
-// The salon's own Facebook page inside its profile (Facebook's official page
-// embed: photos, posts, phone). Facebook sets cookies, so without consent to
+// The salon's own Facebook, TikTok or Instagram page inside its profile (their
+// official embeds: photos, posts, phone). They set cookies, so without consent to
 // them it loads only when the visitor asks for it.
 const S = {
   vi: { show: "Xem trang Facebook của tiệm", note: "Nội dung tải từ Facebook và có thể dùng cookie của Facebook." },
@@ -12,7 +12,7 @@ const S = {
   fi: { show: "Näytä salongin Facebook-sivu", note: "Sisältö ladataan Facebookista, joka voi käyttää evästeitä." },
 } as const;
 
-export function FacebookPage({ id, name, href, compact, headerOnly, lang }: { id: string; name: string; href: string; compact?: boolean; headerOnly?: boolean; lang: keyof typeof S }) {
+export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang }: { id: string; name: string; href: string; compact?: boolean; headerOnly?: boolean; embed?: { app: "tiktok" | "instagram"; src: string }; lang: keyof typeof S }) {
   const box = useRef<HTMLDivElement>(null);
   const [width, setWidth] = useState(0);
   const [asked, setAsked] = useState(false);
@@ -28,7 +28,7 @@ export function FacebookPage({ id, name, href, compact, headerOnly, lang }: { id
   }, []);
 
   // headerOnly: photo, phone and follow button without the posts, for pages not checked one by one.
-  const height = compact ? 132 : headerOnly ? 300 : 640;
+  const height = embed ? (embed.app === "tiktok" ? 520 : 400) : compact ? 132 : headerOnly ? 300 : 640;
   const q = new URLSearchParams({
     href,
     tabs: compact || headerOnly ? "" : "timeline",
@@ -38,12 +38,15 @@ export function FacebookPage({ id, name, href, compact, headerOnly, lang }: { id
     locale: lang === "vi" ? "vi_VN" : lang === "fi" ? "fi_FI" : "en_US",
   });
 
+  const app = embed ? (embed.app === "tiktok" ? "TikTok" : "Instagram") : "Facebook";
+  const named = (text: string) => text.replaceAll("Facebook", app);
+
   return (
     <div ref={box} className="mt-5 w-full max-w-[500px]">
       {asked && width > 0 ? (
         <iframe
-          title={`${name} – Facebook`}
-          src={`https://www.facebook.com/plugins/page.php?${q}`}
+          title={`${name} – ${app}`}
+          src={embed ? embed.src : `https://www.facebook.com/plugins/page.php?${q}`}
           width={width}
           height={height}
           loading="lazy"
@@ -60,9 +63,9 @@ export function FacebookPage({ id, name, href, compact, headerOnly, lang }: { id
             }}
             className="rounded-full bg-primary-900 px-5 py-3 text-sm font-bold text-white shadow hover:bg-primary-800"
           >
-            {S[lang].show}
+            {named(S[lang].show)}
           </button>
-          <p className="mt-2 text-xs text-ink-500">{S[lang].note}</p>
+          <p className="mt-2 text-xs text-ink-500">{named(S[lang].note)}</p>
         </div>
       )}
     </div>

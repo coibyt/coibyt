@@ -33,6 +33,7 @@ import {
   chatLink,
   ownWebsite,
   referencePrice,
+  socialPages,
   REFERENCE_STRINGS,
   otherCityLinks,
   pageHeading,
@@ -207,6 +208,9 @@ function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; servic
           return chat ? <ChatButton id={l.id} app={chat.app} href={chat.href} lang={lang} /> : null;
         })()}
         {l.facebook && <ChatButton id={l.id} app="facebook" href={l.facebook} lang={lang} />}
+        {socialPages(l).map((x) => (
+          <ChatButton key={x.app} id={l.id} app={x.app} href={x.href} lang={lang} />
+        ))}
         {l.phone && (
           <a href={`tel:${l.phone.replace(/[^\d+]/g, "")}`} className="rounded-full px-3 py-2 text-sm font-medium text-ink-600 hover:text-primary-700">
             {t.call} {l.phone}
