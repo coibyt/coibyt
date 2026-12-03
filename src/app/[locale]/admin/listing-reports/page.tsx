@@ -1,0 +1,65 @@
+import { Link } from "@/i18n/navigation";
+import { prisma } from "@/lib/prisma";
+import { MARKETS, profilePath } from "@/lib/listings";
+import { ReportHandledButton } from "@/components/listings/report-handled-button";
+
+export const dynamic = "force-dynamic";
+
+/** Admin: salons that visitors of the directory say have closed. */
+export default async function AdminListingReportsPage() {
+  const [open, withPhoto] = await Promise.all([
+    prisma.listingReport.findMany({
+      where: { handledAt: null },
+      select: { id: true, listingId: true, createdAt: true },
+      orderBy: { createdAt: "desc" },
+      take: 500,
+    }),
+    prisma.listingReport.findMany({ where: { handledAt: null, photo: { not: null } }, select: { id: true }, take: 500, orderBy: { createdAt: "desc" } }),
+  ]);
+  const photoIds = new Set(withPhoto.map((r) => r.id));
+  const groups = new Map<string, typeof open>();
+  for (const r of open) groups.set(r.listingId, [...(groups.get(r.listingId) ?? []), r]);
+  const date = new Intl.DateTimeFormat("vi-VN", { dateStyle: "short", timeStyle: "short", timeZone: "Europe/Helsinki" });
+
+  return (
+    <div>
+      <h1 className="text-2xl font-bold text-ink-900">Báo tiệm đóng cửa</h1>
+      <p className="mt-1 text-sm text-ink-500">Khách xem trang tiệm báo rằng tiệm đã đóng cửa. Tiệm vẫn hiện trên website cho đến khi được gỡ.</p>
+      {groups.size === 0 && <p className="mt-6 rounded-2xl border border-ink-100 bg-white p-6 text-sm text-ink-500">Chưa có báo cáo nào cần xem.</p>}
+      <ul className="mt-6 space-y-4">
+        {[...groups].map(([listingId, reports]) => {
+          const market = Object.values(MARKETS).find((m) => m.listings.some((l) => l.id === listingId));
+          const salon = market?.listings.find((l) => l.id === listingId);
+          const photos = reports.filter((r) => photoIds.has(r.id));
+          return (
+            <li key={listingId} className="rounded-2xl border border-ink-100 bg-white p-5 shadow-sm">
+              <p className="font-bold text-ink-900">{salon?.name ?? listingId}</p>
+              {salon && <p className="mt-0.5 text-sm text-ink-500">{[salon.address, salon.phone].filter(Boolean).join(" · ")}</p>}
+              <p className="mt-2 text-sm text-ink-700">
+                {reports.length} lượt báo, mới nhất {date.format(reports[0].createdAt)}
+              </p>
+              {photos.length > 0 && (
+                <div className="mt-3 flex flex-wrap gap-2">
+                  {photos.map((r) => (
+                    <a key={r.id} href={`/api/admin/listing-reports/${r.id}`} target="_blank" rel="noopener">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={`/api/admin/listing-reports/${r.id}`} alt="Ảnh khách gửi" loading="lazy" className="h-28 w-28 rounded-xl object-cover" />
+                    </a>
+                  ))}
+                </div>
+              )}
+              <div className="mt-4 flex flex-wrap items-center gap-3">
+                <ReportHandledButton id={reports[0].id} />
+                {market && salon && (
+                  <Link href={profilePath(market, salon.id)} className="inline-flex min-h-[44px] items-center text-sm font-semibold text-ink-700 underline">
+                    Xem trang tiệm
+                  </Link>
+                )}
+              </div>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}

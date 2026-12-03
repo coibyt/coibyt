@@ -2182,6 +2182,82 @@ model ToolEvent {
   @@index([tool, createdAt, visitorId])
 }
 
+/// A visitor's "this salon has closed" report from the salon directory
+/// (/salongit). `listingId` is an id in src/content/listings. Hides nothing by itself.
+model ListingReport {
+  id        String    @id @default(cuid())
+  listingId String    @db.VarChar(100)
+  photo     Bytes?    @db.MediumBlob
+  createdAt DateTime  @default(now())
+  handledAt DateTime?
+
+  @@index([handledAt, createdAt])
+  @@index([listingId])
+}
+
+/// A visitor's review of a salon in the directory (src/content/listings), or a
+/// comment under one (parentId set; no rating, month or video). No account:
+/// email and nickname only, one review per email, salon and calendar month.
+/// Shown at once; flaggedAt is set when a visitor reports it, and the admin
+/// then keeps it or sets status HIDDEN.
+model ListingReview {
+  id          String    @id @default(cuid())
+  listingId   String    @db.VarChar(100)
+  parentId    String?
+  parent      ListingReview?  @relation("ListingReviewReplies", fields: [parentId], references: [id], onDelete: Cascade)
+  replies     ListingReview[] @relation("ListingReviewReplies")
+  nickname    String    @db.VarChar(60)
+  email       String    @db.VarChar(191)
+  emailPublic Boolean   @default(false)
+  rating      Int? // 1–5
+  comment     String?   @db.Text
+  month       String?   @db.VarChar(7) // "2026-12"
+  sticker     String?   @db.VarChar(20) // src/lib/listings/review-stickers.ts
+  status      String    @default("VISIBLE") @db.VarChar(10) // VISIBLE | HIDDEN
+  flaggedAt   DateTime?
+  checkedAt   DateTime?
+  createdAt   DateTime  @default(now())
+
+  photos ListingReviewPhoto[]
+  video  ListingReviewVideo?
+
+  @@unique([listingId, email, month])
+  @@index([listingId, status])
+  @@index([status, createdAt])
+  @@index([parentId])
+}
+
+model ListingReviewPhoto {
+  id       String        @id @default(cuid())
+  reviewId String
+  review   ListingReview @relation(fields: [reviewId], references: [id], onDelete: Cascade)
+  data     Bytes         @db.MediumBlob
+
+  @@index([reviewId])
+}
+
+/// A review's video, uploaded in pieces before the review is sent (reviewId null until then).
+model ListingReviewVideo {
+  id        String         @id @default(cuid())
+  reviewId  String?        @unique
+  review    ListingReview? @relation(fields: [reviewId], references: [id], onDelete: Cascade)
+  mimeType  String         @db.VarChar(40)
+  size      Int
+  chunkSize Int
+  createdAt DateTime       @default(now())
+
+  chunks ListingReviewVideoChunk[]
+}
+
+model ListingReviewVideoChunk {
+  videoId String
+  video   ListingReviewVideo @relation(fields: [videoId], references: [id], onDelete: Cascade)
+  idx     Int
+  data    Bytes              @db.MediumBlob
+
+  @@id([videoId, idx])
+}
+
 /// Loyalty Lite (/loyalty-lite, src/lib/loyalty-lite.ts): a free stamp card a
 /// salon can try with just its name and email, before signing up as a full
 /// VaraaAi salon. Signed in with a link/cookie holding accessToken; on

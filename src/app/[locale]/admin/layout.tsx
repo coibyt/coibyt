@@ -3,6 +3,7 @@ import { redirect } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
 import { DashboardSidebar } from "@/components/dashboard-sidebar";
 import { adminSupportUnreadCount } from "@/lib/support";
+import { prisma } from "@/lib/prisma";
 
 export default async function AdminLayout({
   children,
@@ -28,6 +29,16 @@ export default async function AdminLayout({
     { href: "/admin/marketing-email", label: locale === "vi" ? "Hộp thư email marketing" : locale === "fi" ? "Markkinoinnin postilaatikko" : "Marketing mailbox" },
     { href: "/admin/vara-points", label: locale === "vi" ? "Điểm Vara & email" : locale === "fi" ? "Vara-pisteet ja sähköposti" : "Vara points & email" },
     { href: "/admin/loyalty-lite", label: locale === "vi" ? "Thẻ tích điểm miễn phí" : locale === "fi" ? "Ilmaiset kanta-asiakaskortit" : "Free loyalty cards" },
+    {
+      href: "/admin/listing-reviews",
+      label: locale === "vi" ? "Đánh giá tiệm" : locale === "fi" ? "Salonkiarvostelut" : "Salon reviews",
+      badge: await prisma.listingReview.count({ where: { flaggedAt: { not: null } } }),
+    },
+    {
+      href: "/admin/listing-reports",
+      label: locale === "vi" ? "Báo tiệm đóng cửa" : locale === "fi" ? "Ilmoitukset suljetuista" : "Closed-salon reports",
+      badge: (await prisma.listingReport.groupBy({ by: ["listingId"], where: { handledAt: null } })).length,
+    },
     { href: "/admin/academy", label: locale === "vi" ? "Học viện: người học" : locale === "fi" ? "Akatemian opiskelijat" : "Academy learners" },
     {
       href: "/admin/support",

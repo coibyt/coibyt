@@ -1,0 +1,350 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { ImagePlus, Loader2, Star, X } from "lucide-react";
+import { shrinkPhoto } from "@/lib/shrink-photo";
+import { MAX_REVIEW_PHOTOS, MAX_REVIEW_VIDEO, REVIEW_STICKERS, type ReviewSticker } from "@/lib/listings/review-stickers";
+
+type Lang = "vi" | "en" | "fi";
+
+const TEXT = {
+  vi: {
+    rating: "Bạn chấm tiệm mấy sao?",
+    stars: (n: number) => `${n} sao`,
+    nickname: "Biệt danh",
+    email: "Email",
+    emailHide: "Ẩn email",
+    emailShow: "Công khai email",
+    review: "Nhận xét (không bắt buộc)",
+    comment: "Bình luận của bạn",
+    icons: "Thêm biểu tượng",
+    sticker: "Chọn hình vui (không bắt buộc)",
+    media: "Thêm ảnh hoặc video",
+    mediaHint: "Tối đa 3 ảnh và 1 video 50 MB",
+    photos: "Thêm ảnh (tối đa 3)",
+    remove: "Bỏ",
+    sendReview: "Đăng đánh giá",
+    sendComment: "Đăng bình luận",
+    sending: "Đang gửi…",
+    errors: {
+      RATING: "Bạn chọn số sao nhé.",
+      EMPTY: "Bạn viết bình luận, chọn hình vui hoặc thêm ảnh nhé.",
+      MONTH: "Email này đã đánh giá tiệm trong tháng này. Tháng sau bạn đánh giá tiếp được nhé.",
+      LINK: "Biệt danh và nội dung không được chứa đường link.",
+      PHOTO: "Không dùng được ảnh này. Bạn thử ảnh khác nhé.",
+      VIDEO: "Không dùng được video này. Video cần là MP4, MOV hoặc WebM, tối đa 50 MB.",
+      VIDEO_FULL: "Hiện chưa nhận thêm video. Bạn gửi đánh giá không kèm video nhé.",
+      LATER: "Bạn gửi hơi nhiều. Bạn thử lại sau một tiếng nhé.",
+      FAILED: "Chưa gửi được. Bạn thử lại nhé.",
+    },
+  },
+  en: {
+    rating: "How many stars?",
+    stars: (n: number) => (n === 1 ? "1 star" : `${n} stars`),
+    nickname: "Nickname",
+    email: "Email",
+    emailHide: "Hide my email",
+    emailShow: "Show my email",
+    review: "Your review (optional)",
+    comment: "Your comment",
+    icons: "Add an emoji",
+    sticker: "Pick a sticker (optional)",
+    media: "Add photos or a video",
+    mediaHint: "Up to 3 photos and one 50 MB video",
+    photos: "Add photos (up to 3)",
+    remove: "Remove",
+    sendReview: "Post review",
+    sendComment: "Post comment",
+    sending: "Sending…",
+    errors: {
+      RATING: "Please choose the stars.",
+      EMPTY: "Please write a comment, pick a sticker or add a photo.",
+      MONTH: "This email has already reviewed the salon this month. You can review it again next month.",
+      LINK: "Nicknames and posts can't contain links.",
+      PHOTO: "This photo can't be used. Please try another one.",
+      VIDEO: "This video can't be used. It must be MP4, MOV or WebM, up to 50 MB.",
+      VIDEO_FULL: "We can't take more videos right now. Please send your review without one.",
+      LATER: "That's a lot of posts. Please try again in an hour.",
+      FAILED: "It wasn't sent. Please try again.",
+    },
+  },
+  fi: {
+    rating: "Montako tähteä annat?",
+    stars: (n: number) => (n === 1 ? "1 tähti" : `${n} tähteä`),
+    nickname: "Nimimerkki",
+    email: "Sähköposti",
+    emailHide: "Piilota sähköposti",
+    emailShow: "Näytä sähköposti",
+    review: "Arvostelusi (valinnainen)",
+    comment: "Kommenttisi",
+    icons: "Lisää emoji",
+    sticker: "Valitse tarra (valinnainen)",
+    media: "Lisää kuvia tai video",
+    mediaHint: "Enintään 3 kuvaa ja yksi 50 Mt:n video",
+    photos: "Lisää kuvia (enintään 3)",
+    remove: "Poista",
+    sendReview: "Julkaise arvostelu",
+    sendComment: "Julkaise kommentti",
+    sending: "Lähetetään…",
+    errors: {
+      RATING: "Valitse tähdet.",
+      EMPTY: "Kirjoita kommentti, valitse tarra tai lisää kuva.",
+      MONTH: "Tällä sähköpostilla on jo arvosteltu salonki tässä kuussa. Voit arvostella sen uudelleen ensi kuussa.",
+      LINK: "Nimimerkissä tai tekstissä ei voi olla linkkejä.",
+      PHOTO: "Kuvaa ei voi käyttää. Kokeile toista kuvaa.",
+      VIDEO: "Videota ei voi käyttää. Sen pitää olla MP4, MOV tai WebM, enintään 50 Mt.",
+      VIDEO_FULL: "Emme voi nyt ottaa vastaan lisää videoita. Lähetä arvostelu ilman videota.",
+      LATER: "Olet lähettänyt jo monta viestiä. Yritä uudelleen tunnin kuluttua.",
+      FAILED: "Lähetys ei onnistunut. Yritä uudelleen.",
+    },
+  },
+} as const;
+type ErrorCode = keyof (typeof TEXT)["vi"]["errors"];
+
+const ICONS = ["😍", "🥰", "😂", "😊", "👍", "👏", "❤️", "💖", "✨", "🌸", "💅", "💇‍♀️", "💆‍♀️", "🎉", "🙏", "😢", "😡"];
+const FIELD = "mt-1 w-full rounded-2xl border border-ink-200 bg-white px-4 py-3 text-base font-normal text-ink-900 outline-none focus:border-[#b08a3e] focus:ring-1 focus:ring-[#b08a3e]";
+const WHO = "varaaai_review_who";
+
+class SendError extends Error {}
+async function check(res: Response | null) {
+  if (res?.ok) return res;
+  throw new SendError((await res?.json().catch(() => null))?.error ?? "FAILED");
+}
+
+/** Sends the video in pieces and returns its id; `onProgress` gets 0–100. */
+async function uploadVideo(file: File, onProgress: (p: number) => void): Promise<string> {
+  const res = await check(
+    await fetch("/api/listing-reviews/video", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ mimeType: file.type, size: file.size }),
+    }).catch(() => null),
+  );
+  const { id, chunkSize } = (await res.json()) as { id: string; chunkSize: number };
+  for (let i = 0; i * chunkSize < file.size; i++) {
+    const put = () => fetch(`/api/listing-reviews/video/${id}?idx=${i}`, { method: "PUT", body: file.slice(i * chunkSize, (i + 1) * chunkSize) }).catch(() => null);
+    const first = await put();
+    if (!first?.ok) await check(first?.status === 400 ? first : await put());
+    onProgress(Math.round((Math.min(file.size, (i + 1) * chunkSize) / file.size) * 100));
+  }
+  return id;
+}
+
+export function Sticker({ id, lang, small = false }: { id: string; lang: Lang; small?: boolean }) {
+  const s = REVIEW_STICKERS[id as ReviewSticker];
+  if (!s) return null;
+  return (
+    <span className="inline-flex flex-col items-center">
+      <span aria-hidden className={`${small ? "text-3xl" : "text-6xl motion-safe:animate-[bounce_1.4s_ease-in-out_2]"} leading-none drop-shadow-[0_2px_3px_rgba(0,0,0,0.2)]`}>
+        {s.emoji}
+      </span>
+      <span
+        className={`${small ? "mt-1 text-[11px]" : "-mt-1 px-3 py-1 text-sm"} -rotate-3 whitespace-nowrap rounded-full border-2 border-white bg-[#e8d3a6] px-2 py-0.5 font-extrabold text-ink-900 shadow`}
+      >
+        {s[lang]}
+      </span>
+    </span>
+  );
+}
+
+/** A new review of a salon or, with parentId, a comment under a review or another comment. */
+export function ReviewForm({ listingId, parentId, lang, onSent }: { listingId: string; parentId?: string; lang: Lang; onSent: () => void }) {
+  const t = TEXT[lang];
+  const text = useRef<HTMLTextAreaElement>(null);
+  const form = useRef<HTMLFormElement>(null);
+  const [rating, setRating] = useState(0);
+  const [sticker, setSticker] = useState<ReviewSticker | null>(null);
+  const [photos, setPhotos] = useState<{ blob: Blob; url: string }[]>([]);
+  const [video, setVideo] = useState<{ file: File; url: string } | null>(null);
+  const [progress, setProgress] = useState<number | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<ErrorCode | null>(null);
+
+  // The name and email typed last time on this device.
+  useEffect(() => {
+    try {
+      const who = JSON.parse(localStorage.getItem(WHO) ?? "{}");
+      for (const k of ["nickname", "email"]) {
+        const el = form.current?.elements.namedItem(k);
+        if (el instanceof HTMLInputElement && typeof who[k] === "string") el.value = who[k];
+      }
+    } catch {}
+  }, []);
+
+  function addIcon(icon: string) {
+    const el = text.current!;
+    el.setRangeText(icon, el.selectionStart, el.selectionEnd, "end");
+  }
+
+  async function add(files: File[]) {
+    setError(null);
+    let room = MAX_REVIEW_PHOTOS - photos.length;
+    for (const f of files) {
+      if (f.type.startsWith("video/")) {
+        if (parentId || f.size > MAX_REVIEW_VIDEO || !/^video\/(mp4|webm|quicktime)$/.test(f.type)) setError("VIDEO");
+        else setVideo({ file: f, url: URL.createObjectURL(f) });
+        continue;
+      }
+      if (room-- <= 0) continue;
+      try {
+        const blob = await shrinkPhoto(f);
+        const url = URL.createObjectURL(blob);
+        setPhotos((p) => [...p, { blob, url }]);
+      } catch {
+        setError("PHOTO");
+      }
+    }
+  }
+
+  async function send(data: FormData) {
+    if (!parentId && !rating) return setError("RATING");
+    setBusy(true);
+    setError(null);
+    try {
+      data.set("id", listingId);
+      if (parentId) data.set("parentId", parentId);
+      if (sticker) data.set("sticker", sticker);
+      photos.forEach((p) => data.append("photo", p.blob, "photo.jpg"));
+      if (video) data.set("videoId", await uploadVideo(video.file, setProgress));
+      await check(await fetch("/api/listing-reviews", { method: "POST", body: data }).catch(() => null));
+      try {
+        localStorage.setItem(WHO, JSON.stringify({ nickname: data.get("nickname"), email: data.get("email") }));
+      } catch {}
+      onSent();
+    } catch (e) {
+      const code = e instanceof SendError ? e.message : "FAILED";
+      setError(code in t.errors ? (code as ErrorCode) : "FAILED");
+    } finally {
+      setBusy(false);
+      setProgress(null);
+    }
+  }
+
+  const removeButton = (onClick: () => void) => (
+    <button type="button" aria-label={t.remove} disabled={busy} onClick={onClick} className="absolute right-1 top-1 grid h-10 w-10 place-items-center rounded-full bg-white/95 text-ink-900 shadow">
+      <X className="h-4 w-4" aria-hidden />
+    </button>
+  );
+
+  return (
+    <form
+      ref={form}
+      className="space-y-4"
+      onSubmit={(e) => {
+        e.preventDefault();
+        void send(new FormData(e.currentTarget));
+      }}
+    >
+      {!parentId && (
+        <fieldset>
+          <legend className="text-sm font-semibold">{t.rating}</legend>
+          <div className="mt-1 flex">
+            {[1, 2, 3, 4, 5].map((n) => (
+              <label key={n} className="grid h-12 w-12 cursor-pointer place-items-center rounded-full has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#b08a3e]">
+                <input type="radio" name="rating" value={n} checked={rating === n} onChange={() => setRating(n)} className="sr-only" aria-label={t.stars(n)} />
+                <Star aria-hidden className={`h-8 w-8 ${n <= rating ? "fill-[#c79a3f] text-[#c79a3f]" : "text-ink-300"}`} />
+              </label>
+            ))}
+          </div>
+        </fieldset>
+      )}
+
+      <div>
+        <label className="block text-sm font-semibold">
+          {parentId ? t.comment : t.review}
+          <textarea ref={text} name="comment" maxLength={2000} rows={parentId ? 2 : 4} className={FIELD} />
+        </label>
+        <div role="group" aria-label={t.icons} className="mt-1 flex overflow-x-auto">
+          {ICONS.map((i) => (
+            <button key={i} type="button" onClick={() => addIcon(i)} className="grid h-11 w-11 shrink-0 place-items-center rounded-full text-2xl hover:bg-ink-50">
+              {i}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <fieldset className="min-w-0">
+        <legend className="text-sm font-semibold">{t.sticker}</legend>
+        <div className="mt-2 flex gap-2 overflow-x-auto pb-2">
+          {(Object.keys(REVIEW_STICKERS) as ReviewSticker[]).map((k) => (
+            <button
+              key={k}
+              type="button"
+              aria-pressed={sticker === k}
+              onClick={() => setSticker(sticker === k ? null : k)}
+              className={`shrink-0 rounded-2xl border-2 px-3 py-2 ${sticker === k ? "border-[#b08a3e] bg-[#fdfaf2]" : "border-transparent hover:bg-ink-50"}`}
+            >
+              <Sticker id={k} lang={lang} small />
+            </button>
+          ))}
+        </div>
+      </fieldset>
+
+      {(photos.length > 0 || video) && (
+        <div className="grid grid-cols-3 gap-2">
+          {photos.map((p) => (
+            <div key={p.url} className="relative">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={p.url} alt="" className="aspect-square w-full rounded-2xl object-cover" />
+              {removeButton(() => setPhotos((all) => all.filter((x) => x !== p)))}
+            </div>
+          ))}
+          {video && (
+            <div className="relative">
+              <video src={`${video.url}#t=0.1`} muted playsInline preload="metadata" className="aspect-square w-full rounded-2xl bg-black object-cover" />
+              {removeButton(() => setVideo(null))}
+            </div>
+          )}
+        </div>
+      )}
+      <label className="flex min-h-[56px] cursor-pointer items-center gap-3 rounded-2xl border border-dashed border-[#d9c48f] bg-[#fdfaf2] px-4 py-2 focus-within:ring-2 focus-within:ring-[#b08a3e]">
+        <ImagePlus className="h-5 w-5 shrink-0 text-[#b08a3e]" aria-hidden />
+        <span>
+          <span className="block text-sm font-semibold">{parentId ? t.photos : t.media}</span>
+          {!parentId && <span className="block text-xs text-ink-500">{t.mediaHint}</span>}
+        </span>
+        <input
+          type="file"
+          accept={parentId ? "image/*" : "image/*,video/mp4,video/quicktime,video/webm"}
+          multiple
+          disabled={busy}
+          className="sr-only"
+          onChange={(e) => {
+            const files = [...(e.target.files ?? [])];
+            e.target.value = "";
+            void add(files);
+          }}
+        />
+      </label>
+
+      <div className="grid gap-4 sm:grid-cols-2">
+        <label className="block text-sm font-semibold">
+          {t.nickname}
+          <input name="nickname" required minLength={2} maxLength={60} autoComplete="nickname" className={FIELD} />
+        </label>
+        <label className="block text-sm font-semibold">
+          {t.email}
+          <input name="email" type="email" required maxLength={191} autoComplete="email" className={FIELD} />
+        </label>
+      </div>
+      <div className="flex flex-wrap gap-x-6 text-sm">
+        {(["0", "1"] as const).map((v) => (
+          <label key={v} className="inline-flex min-h-[44px] cursor-pointer items-center gap-2">
+            <input type="radio" name="emailPublic" value={v} defaultChecked={v === "0"} className="h-5 w-5 accent-[#b08a3e]" />
+            {v === "0" ? t.emailHide : t.emailShow}
+          </label>
+        ))}
+      </div>
+
+      {error && (
+        <p role="alert" className="text-sm font-medium text-red-700">
+          {t.errors[error]}
+        </p>
+      )}
+      <button disabled={busy} className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-ink-900 px-6 text-sm font-semibold text-white disabled:opacity-60">
+        {busy && <Loader2 className="h-4 w-4 animate-spin" aria-hidden />}
+        {busy ? `${t.sending}${progress === null ? "" : ` ${progress}%`}` : parentId ? t.sendComment : t.sendReview}
+      </button>
+    </form>
+  );
+}

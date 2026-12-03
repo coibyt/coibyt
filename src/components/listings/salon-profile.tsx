@@ -13,6 +13,7 @@ import { TrackLink } from "@/components/listings/track-link";
 import { ChatButton } from "@/components/listings/chat-button";
 import { SalonPages, type SalonPage } from "@/components/listings/salon-pages";
 import { ReportClosed } from "@/components/listings/report-closed";
+import { SalonReviews } from "@/components/listings/salon-reviews";
 import siteEmbeds from "@/content/salon-site-embeds.json";
 import facebookEmbeds from "@/content/facebook-embeds.json";
 import { DirectoryMap } from "@/components/listings/directory-map";
@@ -305,8 +306,10 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
                 }))}
             />
           </div>
-          <ReportClosed id={l.id} lang={lang} />
+          <ReportClosed id={l.id} name={l.name} lang={lang} />
         </section>
+
+        <SalonReviews id={l.id} name={l.name} lang={lang} />
 
         {nearby.length > 0 && (
           <section>
