@@ -191,8 +191,51 @@
     "bookingUrl": "https://www.hairstyle4.com/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "050 382 0668",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (Lyhyet hiukset)",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus puolipitkät hiukset",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus yli 12 viikkoa edellisestä leikkausksesta",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairstyle4.com/palvelut",
     "sourceUrls": [
       "https://www.hairstyle4.com/palvelut",
       "https://www.hairstyle4.com/ajanvaraus"
@@ -216,8 +259,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "046 931 0394",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Piristä päivääsi kevyellä ja raikkaalla päivämeikillä",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studio83.fi/",
     "sourceUrls": [
       "https://studio83.fi/",
       "https://studio83.fi/en",
@@ -426,8 +476,33 @@
     "bookingUrl": "https://www.pktuulasivonen.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "09 297 5660",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus sis.pesu",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 34,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.pktuulasivonen.fi/palvelut",
     "sourceUrls": [
       "https://www.pktuulasivonen.fi/",
       "https://www.pktuulasivonen.fi/palvelut"
@@ -451,8 +526,39 @@
     "bookingUrl": "https://www.xn--sanhiuspalvelut-glb.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamohiustenleikkaus",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus, sis. pesun",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturihiustenleikkaus sis.hiustenpesun",
+        "amount": 53,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.xn--sanhiuspalvelut-glb.fi/palvelut",
     "sourceUrls": [
       "https://www.xn--sanhiuspalvelut-glb.fi/",
       "https://www.xn--sanhiuspalvelut-glb.fi/palvelut"

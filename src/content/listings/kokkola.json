@@ -443,8 +443,27 @@
     "bookingUrl": "https://www.varaaheti.fi/hairlekiini/fi/kokkola",
     "bookingPlatform": "varaaheti",
     "phone": "010 327 2042",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus, sis. hiusten pesun",
+        "amount": 37.9,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten muotoonleikkaus, sis. hiusten pesun",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus, sis. hiusten pesun",
+        "amount": 73,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairlekiini.fi/hinnasto/",
     "sourceUrls": [
       "https://www.hairlekiini.fi/parturi-kampaamot/kokkola/",
       "https://www.instagram.com/hairlekiini/"
@@ -701,8 +720,45 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Naisten hiusten leikkaus",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Muotoleikkaus",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Miesten leikkaus",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikkaus",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki + tupsuripset",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://parturikampaamo-sn.fi/hinnasto/",
     "sourceUrls": [
       "https://parturikampaamo-sn.fi/",
       "https://parturikampaamo-sn.fi/hinnasto/"
@@ -725,8 +781,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358400543002",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theparturi.com/",
     "sourceUrls": [
       "https://www.theparturi.com/",
       "https://www.theparturi.com/yhteystiedot",
@@ -829,8 +892,33 @@
     "bookingUrl": "https://timma.fi/ekokampaamokaisa",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 71,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Energialeikkaus",
+        "amount": 112,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 38,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://ekokampaamokaisa.com/hinnasto/",
     "sourceUrls": [
       "https://ekokampaamokaisa.com/",
       "https://ekokampaamokaisa.com/yhteystiedot/",
@@ -858,8 +946,81 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus ranskalainen",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Rentouttava kasvohoito",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Minikasvohoito",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutos +",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus mallinmuutos",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kertukka.fi/palvelut",
     "sourceUrls": [
       "https://www.kertukka.fi/",
       "https://www.kertukka.fi/yhteystiedot",

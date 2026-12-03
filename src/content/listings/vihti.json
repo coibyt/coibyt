@@ -15,8 +15,99 @@
     "bookingUrl": "https://www.olohuone.info/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "092223660",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys hybridi",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus yhdellä värillä",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus ranskalainen",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus hileillä/koristeilla",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta (60 min)",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta (60 min)",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Aromahieronta, 1 h",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "BTB13 Effective Lifting Therapy -kiinteyttävä kasvohoito",
+        "amount": 94,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "BTB13 Skin Relief Tratment -rauhoittava kasvohoito",
+        "amount": 84,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "BTB13 Intense Hydration -kosteuttava kasvohoito",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 87,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.olohuone.info/palvelut",
     "sourceUrls": [
       "https://www.olohuone.info/",
       "https://www.olohuone.info/palvelut",
@@ -43,8 +134,93 @@
     "bookingUrl": "https://www.orignails.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "0503304044",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 121,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi valmisviuhkoilla",
+        "amount": 137,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennys hybridi valmisviuhkoilla",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Pitkät Rakennekynnet, yksiväri",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Aromahieronta (60 min)",
+        "amount": 83,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Hieronta (60 min)",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta (60 min)",
+        "amount": 91,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "RF-Kasvohoito tai Ultraääni Kasvohoito",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito juuri sinulle. 1h",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hehkuva Iho-kasvohoito",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 76,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.orignails.fi/palvelut",
     "sourceUrls": [
       "https://www.orignails.fi/",
       "https://www.orignails.fi/palvelut"
@@ -297,8 +473,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358 451254700",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 18.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hiusstudiolumoisa.fi/",
     "sourceUrls": [
       "https://www.hiusstudiolumoisa.fi/en",
       "https://www.instagram.com/studiolumoisa/"
@@ -515,8 +698,33 @@
     "bookingUrl": "https://www.flowtila.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "60 min hieronta",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Pika kasvohoito",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Perus kasvohoito",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.flowtila.fi/palvelut",
     "sourceUrls": [
       "https://www.flowtila.fi/",
       "https://www.flowtila.fi/palvelut",

@@ -11,8 +11,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "0989 100 419",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Combo cắt + gội",
+        "amount": 110000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thaibarber.net/",
     "sourceUrls": [
       "https://www.facebook.com/109932117025498"
     ],

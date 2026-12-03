@@ -241,8 +241,27 @@
     "bookingUrl": "https://www.kauneusholvi.com/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "044 263 7729",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Hydrafacial™ DELUXE –kasvohoito",
+        "amount": 185,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hydrafacial™ SIGNATURE –kasvohoito",
+        "amount": 155,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hydrafacial™ SIGNATURE LIGHT –kasvohoito",
+        "amount": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneusholvi.com/palvelut",
     "sourceUrls": [
       "https://www.kauneusholvi.com/",
       "https://www.kauneusholvi.com/palvelut",

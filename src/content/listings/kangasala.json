@@ -416,8 +416,15 @@
     "bookingUrl": "https://vello.fi/kauneushoitolaiholle",
     "bookingPlatform": "other",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Acne Free kasvohoito",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.iholle.com/kasvohoidot",
     "sourceUrls": [
       "https://iholle.com/",
       "https://iholle.com/muutpalvelut",
@@ -557,8 +564,27 @@
     "bookingUrl": "https://www.hiushuoltamohelga.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus hiuspohjan kuorinnalla ja tehohoidolla",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus ja hiustenpesu",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 54,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hiushuoltamohelga.fi/palvelut",
     "sourceUrls": [
       "https://hiushuoltamohelga.fi",
       "https://www.hiushuoltamohelga.fi/palvelut",

@@ -462,8 +462,21 @@
     "bookingUrl": "https://timma.fi/yritys/hieronta-ja-kehonhuolto-ako",
     "bookingPlatform": "timma",
     "phone": "0403583535",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta (60 min)",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta (60 min)",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.akohieronta.fi/palvelut",
     "sourceUrls": [
       "https://www.akohieronta.fi/"
     ],
@@ -608,8 +621,15 @@
     "bookingUrl": "https://booksalon.fi/marenki-lounge",
     "bookingPlatform": "booksalon",
     "phone": "045 197 3663",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kaikki kasvohoitomme sopivat niin miehille kuin naisillekin .",
+        "amount": 99,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.marenkilounge.fi/kasvohoidot",
     "sourceUrls": [
       "https://www.marenkilounge.fi/"
     ],
@@ -631,8 +651,15 @@
     "bookingUrl": "https://varaa.timma.fi/dimehair",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutos",
+        "amount": 67,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dime-hair.fi/",
     "sourceUrls": [
       "https://dime-hair.fi/"
     ],
@@ -654,8 +681,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358400959712",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sohair.fi/palvelut",
     "sourceUrls": [
       "https://www.sohair.fi/",
       "https://www.sohair.fi/yhteystiedot",
@@ -705,8 +739,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+35819325495",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 34,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tukka25.fi/palvelut",
     "sourceUrls": [
       "https://www.tukka25.fi/",
       "https://www.tukka25.fi/yhteystiedot",
@@ -860,8 +913,57 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358413125956",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys hybridi",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kosteuttava kasvohoito Golden Moment",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Suklaakasvohoito",
+        "amount": 88,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Herkän ihon kasvohoito",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.naturiana.fi/palvelut",
     "sourceUrls": [
       "https://www.naturiana.fi/",
       "https://www.naturiana.fi/palvelut",

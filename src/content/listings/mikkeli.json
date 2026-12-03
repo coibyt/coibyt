@@ -468,8 +468,21 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Oman luonnonkynnen kestolakkaus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.khpihla.fi/",
     "sourceUrls": [
       "http://www.khpihla.fi/",
       "https://www.instagram.com/khpihla/"
@@ -822,8 +835,21 @@
     "bookingUrl": "https://www.tanjanhierontahuone.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta (60 min)",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta (60 min)",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tanjanhierontahuone.fi/palvelut",
     "sourceUrls": [
       "https://www.tanjanhierontahuone.fi/"
     ],

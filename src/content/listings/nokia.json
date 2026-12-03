@@ -326,8 +326,21 @@
     "bookingUrl": "https://timma.fi/yritys/mannala",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Rentoutusohjaus+hieronta yhdistelmähoito 60 minuuttia",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mannala.fi/palvelut",
     "sourceUrls": [
       "https://www.mannala.fi/",
       "https://www.mannala.fi/yhteystiedot",
@@ -398,8 +411,15 @@
     "bookingUrl": "https://www.varaaheti.fi/hiushuonehuuma/fi/nokia_hiushuone_huuma/services",
     "bookingPlatform": "varaaheti",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hiushuonehuuma.fi/hintalista/",
     "sourceUrls": [
       "http://hiushuonehuuma.fi/",
       "http://hiushuonehuuma.fi/palvelut/",

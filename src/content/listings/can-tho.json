@@ -1931,8 +1931,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "0773 347 755",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "MASSAGE FOOT - BODY",
+        "amount": 600000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://massagegiadinhcantho.com/",
     "sourceUrls": [
       "https://www.facebook.com/109938558275933"
     ],
@@ -2023,8 +2030,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "0399 271 227",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt Tóc",
+        "amount": 70000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://dongtaybarbershop.com/",
     "sourceUrls": [
       "https://www.facebook.com/101546412913997",
       "https://www.instagram.com/dongtaybarbershop/"
@@ -4238,8 +4252,21 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "0839 211 196",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Combo Massage 1",
+        "amount": 399000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Combo Massage 2",
+        "amount": 359000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://spanamcantho.com/",
     "sourceUrls": [
       "https://www.facebook.com/1444259342486709"
     ],

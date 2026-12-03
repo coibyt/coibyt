@@ -442,8 +442,33 @@
     "bookingUrl": "https://www.steluxe.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "046 620 7859",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus (ei pesua)",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.steluxe.fi/palvelut",
     "sourceUrls": [
       "https://www.steluxe.fi/",
       "https://www.steluxe.fi/palvelut",
@@ -582,8 +607,27 @@
     "bookingUrl": "https://www.jonnanhiuskulma.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 38,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jonnanhiuskulma.fi/palvelut",
     "sourceUrls": [
       "https://www.jonnanhiuskulma.fi/",
       "https://www.jonnanhiuskulma.fi/palvelut",
@@ -608,8 +652,21 @@
     "bookingUrl": "https://www.parturikampaamovision.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "09 294 7191",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Miesten parturileikkaus",
+        "amount": 37.45,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus koneella",
+        "amount": 23,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.parturikampaamovision.fi/palvelut",
     "sourceUrls": [
       "https://www.parturikampaamovision.fi/palvelut",
       "https://www.instagram.com/visionkerava/"

@@ -2737,14 +2737,33 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "0866 141 497",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Basic Facial",
+        "amount": 390000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Moisture Rebalance Facial",
+        "amount": 550000,
+        "from": false
+      },
+      {
+        "service": "cham-soc-da-mat",
+        "label": "Skin Barrier Recovery Facial ​",
+        "amount": 750000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://havispadanang.vn/dich-vu",
     "sourceUrls": [
       "https://havispadanang.vn",
       "https://havispadanang.vn/lien-he",
       "https://www.instagram.com/havispadanang/"
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "lat": 16.051397,
     "lng": 108.243938,
     "embed": false,

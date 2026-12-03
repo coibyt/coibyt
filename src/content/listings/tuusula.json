@@ -351,8 +351,63 @@
     "bookingUrl": "https://www.studiovalo.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "045 869 3343",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus UUDET",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Relax-kasvohoito",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Moisture-kasvohoito",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "All-In-kasvohoito",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus miehet / Pitkät ja paksut hiukset",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus / Paksujen hiustenleikkaus",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Fade leikkaus",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiovalo.fi/palvelut",
     "sourceUrls": [
       "https://www.studiovalo.fi/",
       "https://www.studiovalo.fi/palvelut",
@@ -376,8 +431,33 @@
     "bookingUrl": "http://www.pktuulia.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "045 854 8254",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus, pystärimalli",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus, mallinmuutos",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.pktuulia.fi/palvelut",
     "sourceUrls": [
       "http://www.pktuulia.fi/",
       "http://www.pktuulia.fi/palvelut",
@@ -402,8 +482,27 @@
     "bookingUrl": "https://www.colorcut.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "044 971 0417",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (sis. pesun)",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Naisten mallinmuutosleikkaus",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.colorcut.fi/palvelut",
     "sourceUrls": [
       "https://www.colorcut.fi/",
       "https://www.colorcut.fi/palvelut",
@@ -610,8 +709,27 @@
     "bookingUrl": "https://www.hetkisinulle.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Virkistävä kasvohoito",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "UUTUUS Radiofrekvenssi kasvohoito timanttihionnalla",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hetkisinulle.fi/palvelut",
     "sourceUrls": [
       "https://www.hetkisinulle.fi/",
       "https://www.hetkisinulle.fi/palvelut",
@@ -635,8 +753,33 @@
     "bookingUrl": "http://www.studioevii.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi UV-LED",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys hybridi",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studioevii.fi/palvelut",
     "sourceUrls": [
       "http://www.studioevii.fi/",
       "http://www.studioevii.fi/palvelut",

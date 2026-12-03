@@ -266,8 +266,39 @@
     "bookingUrl": "https://www.milinnasavonlinna.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "0449886701",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Syväpuhdistava kasvohoito",
+        "amount": 109,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Esthemax Hydrojelly Basic kasvohoito",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Esthemax Hydrojelly Clean kasvohoito",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 154,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.milinnasavonlinna.fi/palvelut",
     "sourceUrls": [
       "https://www.milinnasavonlinna.fi/",
       "https://www.milinnasavonlinna.fi/palvelut",
@@ -296,8 +327,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358 44 340 4942",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Poistetaan geelilakkaukset, ei sisällä manikyyriä",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaukset ranskalaisilla koristeilla",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet rakennekynnet lyhyellä pituudella",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautymafiacosln.fi/",
     "sourceUrls": [
       "https://www.beautymafiacosln.fi/en",
       "https://www.instagram.com/beautymafiacosln/"
@@ -394,8 +444,81 @@
     "bookingUrl": "https://www.lagombeauty.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "0442400099",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 117,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 142,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymi/hybridi ripsipidennys (valmisviuhkoilla)",
+        "amount": 117,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus yksivärinen uudet",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus koristeltu uudet",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta (60 min)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta (60 min)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta (60 min)",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hedelmähappokasvohoito",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kosteuttava kasvohoito",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lagombeauty.fi/palvelut",
     "sourceUrls": [
       "https://www.lagombeauty.fi/palvelut",
       "https://www.instagram.com/lagombeautysln/"

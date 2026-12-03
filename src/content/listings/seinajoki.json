@@ -210,8 +210,81 @@
     "bookingUrl": "https://www.shair.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "050 5111378",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen (UV/LED)",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi (UV/LED)",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet (Kynnet)",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet (Kynnet)",
+        "amount": 87,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta (60 min)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta (60 min)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus + tehohoito",
+        "amount": 73,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 98,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.shair.fi/palvelut",
     "sourceUrls": [
       "https://www.shair.fi/palvelut",
       "https://www.shair.fi/yhteystiedot"
@@ -718,8 +791,27 @@
     "bookingUrl": "https://www.varaaheti.fi/hairlekiini/fi/seinajoki",
     "bookingPlatform": "varaaheti",
     "phone": "010 327 2036",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus, sis. hiusten pesun",
+        "amount": 37.9,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten muotoonleikkaus, sis. hiusten pesun",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus, sis. hiusten pesun",
+        "amount": 73,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairlekiini.fi/hinnasto/",
     "sourceUrls": [
       "https://www.hairlekiini.fi/parturi-kampaamot/seinajoki-epstori/",
       "https://www.instagram.com/hairlekiini/"
@@ -912,8 +1004,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus 60min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus 45 min",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://laras.fi/hair.html",
     "sourceUrls": [
       "https://laras.fi/",
       "https://laras.fi/yhteystiedot.html",
@@ -939,8 +1050,39 @@
     "bookingUrl": "https://booksalon.fi/koria-hair-and-make-up",
     "bookingPlatform": "booksalon",
     "phone": "+358505712172",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (45min)",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (60min)",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutos",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus (30min)",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki (n. 60min)",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.koriahairmakeup.fi/hinnastot/",
     "sourceUrls": [
       "http://www.koriahairmakeup.fi/",
       "http://www.koriahairmakeup.fi/hinnastot/",
@@ -968,8 +1110,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hemmotteluhieronta- pää, niska, hartia 50 min",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://luonnon-kaunis.fi/hieronta/",
     "sourceUrls": [
       "https://luonnon-kaunis.fi/",
       "https://luonnon-kaunis.fi/yhteystiedot/",
@@ -1019,8 +1168,57 @@
     "bookingUrl": "https://www.phorest.com/salon/royalbeautyspasjk/locations",
     "bookingPlatform": "other",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennys laitto",
+        "amount": 124,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennys Half Lash",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet",
+        "amount": 72,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet, laitto",
+        "amount": 94,
+        "from": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 59,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Yksilöllinen kasvohoito",
+        "amount": 89,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "BDR medikaalinen kasvohoito",
+        "amount": 89,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "KOREAN Glass Skin kasvohoito",
+        "amount": 129,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.royalbeautyspa.fi/palvelut-1",
     "sourceUrls": [
       "https://www.royalbeautyspa.fi/",
       "https://www.royalbeautyspa.fi/palvelut-1"
@@ -1120,8 +1318,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358415751478",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60min",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.lihaspaja.fi/erikois.html",
     "sourceUrls": [
       "http://www.lihaspaja.fi/",
       "https://www.instagram.com/lihaspaja.fi/"
@@ -1144,8 +1349,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358451562492",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "60 minuutin hieronta",
+        "amount": 57,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hierontanieminen.fi/classes-1",
     "sourceUrls": [
       "https://www.hierontanieminen.fi/",
       "https://www.hierontanieminen.fi/contact"

@@ -701,14 +701,21 @@
     "bookingUrl": "https://lisanail.vn/en/",
     "bookingPlatform": "own",
     "phone": "+84777776988",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Gel Polish + Clean Up Cuticle",
+        "amount": 340000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lisanail.vn/en/",
     "sourceUrls": [
       "https://lisanail.vn/en/price-list/",
       "https://www.instagram.com/lisanailvn/",
       "https://www.tiktok.com/@lisanail_distric1"
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "lat": 10.780309,
     "lng": 106.705489,
     "embed": true,
@@ -1587,12 +1594,19 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "0989 753 506",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage Trị Liệu Chỉ",
+        "amount": 298000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://luaspa.vn/",
     "sourceUrls": [
       "https://luaspa.vn/"
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "lat": 10.788799,
     "lng": 106.690804,
     "embed": false,
@@ -1661,12 +1675,19 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "0989 715 356",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage Trị Liệu Chỉ",
+        "amount": 298000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://luaspa.vn/",
     "sourceUrls": [
       "https://luaspa.vn/"
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "lat": 10.797335,
     "lng": 106.689438,
     "embed": false,
@@ -1952,14 +1973,27 @@
     "bookingUrl": "https://zalo.me/2304863595074211078",
     "bookingPlatform": "zalo",
     "phone": "0965 649 681",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "MASSAGE NAM",
+        "amount": 350000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "GỘI ĐẦU DƯỠNG SINH",
+        "amount": 200000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hispa.vn/",
     "sourceUrls": [
       "https://hispa.vn/",
       "https://hispa.vn/massage-binh-thanh/",
       "https://www.instagram.com/hispahcm/"
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "lat": 10.81196,
     "lng": 106.690528,
     "embed": false,
@@ -5298,14 +5332,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "0967 451 968",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "MASSAGE NAM",
+        "amount": 350000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "GỘI ĐẦU DƯỠNG SINH",
+        "amount": 200000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hispa.vn/",
     "sourceUrls": [
       "https://hispa.vn/",
       "https://hispa.vn/dich-vu/",
       "https://www.instagram.com/hispahcm/"
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "lat": 10.793318,
     "lng": 106.643413,
     "embed": false,
@@ -5324,12 +5371,19 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "0967 022 239",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage Trị Liệu Chỉ",
+        "amount": 298000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://luaspa.vn/",
     "sourceUrls": [
       "https://luaspa.vn/"
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "lat": 10.785919,
     "lng": 106.658124,
     "embed": false,
@@ -5544,14 +5598,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "0967 451 968",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "MASSAGE NAM",
+        "amount": 350000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "GỘI ĐẦU DƯỠNG SINH",
+        "amount": 200000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hispa.vn/",
     "sourceUrls": [
       "https://hispa.vn/",
       "https://hispa.vn/dich-vu/",
       "https://www.instagram.com/hispahcm/"
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "lat": 10.836157,
     "lng": 106.66035,
     "embed": false,

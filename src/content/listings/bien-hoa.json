@@ -2295,8 +2295,21 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "0833 229 939",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage Body 70 phút",
+        "amount": 200000,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Massage Body 90 phút",
+        "amount": 250000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://veraspa.vn/",
     "sourceUrls": [
       "https://www.facebook.com/100416852302002",
       "https://www.tiktok.com/@massageverabienhoa"

@@ -4689,15 +4689,34 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "091 318 10 16",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "MASSAGE BODY",
+        "amount": 420000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "GỘI ĐẦU DƯỠNG SINH THẢO DƯỢC",
+        "amount": 200000,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "GỘI ĐẦU DƯỠNG SINH THƯỢNG HẠNG",
+        "amount": 450000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://andeva.vn/dich-vu/",
     "sourceUrls": [
       "https://andeva.vn/",
       "https://andeva.vn/lieu-phap/",
       "https://www.instagram.com/andeva_vientrilieu/",
       "https://www.tiktok.com/@vientrilieuandeva"
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "lat": 20.980494,
     "lng": 105.864514,
     "embed": false,

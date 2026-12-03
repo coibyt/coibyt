@@ -161,8 +161,45 @@
     "bookingUrl": "https://studiocutpoint.com/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "045 861 2551",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelikynnet uudet, värittömät",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelikynnet uudet, valkoisella ranskalaisella",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelikynnet uudet, väri-/glittergeelillä",
+        "amount": 94,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 34,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiocutpoint.com/palvelut",
     "sourceUrls": [
       "https://studiocutpoint.com/",
       "https://studiocutpoint.com/palvelut",
@@ -188,8 +225,45 @@
     "bookingUrl": "https://www.bellanonna.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "+358 50 525 3872",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Erikoiskasvohoito Acid Infusion hedelmähappohoito",
+        "amount": 117,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Defence Solution- erikoiskasvohoito herkälle iholle",
+        "amount": 117,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Biostimulating System -erikoiskasvohoito",
+        "amount": 195,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bellanonna.fi/palvelut",
     "sourceUrls": [
       "https://www.bellanonna.fi/",
       "https://www.bellanonna.fi/palvelut",
@@ -319,8 +393,33 @@
     "bookingUrl": "https://www.kauneusmeri.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta (60 min)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Rentouttava kasvohoito",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "HUBISLAB kosteuttava kasvohoito",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneusmeri.fi/palvelut",
     "sourceUrls": [
       "https://www.kauneusmeri.fi/",
       "https://www.kauneusmeri.fi/palvelut"
@@ -575,8 +674,51 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ihotyypille kustomoitu kasvohoito",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito+jalkahoito",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito+manikyyri",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ritualn.fi/palvelut",
     "sourceUrls": [
       "https://www.ritualn.fi/palvelut"
     ],

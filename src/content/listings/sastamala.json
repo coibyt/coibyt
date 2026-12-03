@@ -195,8 +195,81 @@
     "bookingUrl": "https://www.hiuslinja.com/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "03 5112 910",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta (60 min)",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Lempi - Hemmotteleva kasvohoito",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hilla - Ihonpuhdistus kasvohoito",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Tyyni - Täydellinen kasvohoito",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus & föönaus",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus, pesu & föönaus",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus malliinmuutos",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hiuslinja.com/palvelut",
     "sourceUrls": [
       "https://www.hiuslinja.com/",
       "https://www.hiuslinja.com/palvelut",
@@ -503,8 +576,45 @@
     "bookingUrl": "https://www.kauneuskuvastin.net/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "050 3796720",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "SPA-Bambukeppihieronta 60min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "SPA Kuumakivihieronta 60 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Timanttihionta kasvohoito hieronnalla",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänipuhdistus kasvohoito hieronnalla",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneuskuvastin.net/palvelut",
     "sourceUrls": [
       "https://www.kauneuskuvastin.net/",
       "https://www.kauneuskuvastin.net/palvelut",

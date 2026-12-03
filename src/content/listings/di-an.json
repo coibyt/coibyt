@@ -2091,8 +2091,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "0338 973 686",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "lam-nail",
+        "label": "Sơn gel thạch",
+        "amount": 130000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://huynhduspa.com/",
     "sourceUrls": [
       "https://www.facebook.com/1085000494706756"
     ],

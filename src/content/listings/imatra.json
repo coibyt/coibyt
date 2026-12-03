@@ -532,8 +532,33 @@
     "bookingUrl": "https://www.parturikampaamo-doris.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "0401291144",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamo mallinmuutosleikkaus",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturi mallinmuutosleikkaus",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.parturikampaamo-doris.fi/palvelut",
     "sourceUrls": [
       "https://www.parturikampaamo-doris.fi/",
       "https://www.parturikampaamo-doris.fi/palvelut",
@@ -559,8 +584,39 @@
     "bookingUrl": "https://www.hairteam.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "050 505 0551",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 30min",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 45min",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 60min",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki/Pikameikki",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 61,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairteam.fi/palvelut",
     "sourceUrls": [
       "https://www.hairteam.fi/",
       "https://www.hairteam.fi/palvelut"
@@ -625,8 +681,21 @@
     "bookingUrl": "https://www.relahierojat.fi/ajanvaraus/",
     "bookingPlatform": "own",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 50 min",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta 50 min",
+        "amount": 79,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.relahierojat.fi/hinnasto/",
     "sourceUrls": [
       "https://www.relahierojat.fi/hieronta/imatra/hieronta-imatra/",
       "https://www.instagram.com/relahierojat/"

@@ -312,8 +312,45 @@
     "bookingUrl": "https://www.adamantas.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "0405680822",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 109,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennys Hypridi",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Erikoiskasvohoito Rosel Heim - Suklaahoito (60 min)",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kosteuttava kasvohoito + parafiinihaude käsille",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.adamantas.fi/palvelut",
     "sourceUrls": [
       "https://www.adamantas.fi/",
       "https://www.adamantas.fi/palvelut",
@@ -486,8 +523,27 @@
     "bookingUrl": "https://www.varaaheti.fi/hairlekiini/fi/raisio",
     "bookingPlatform": "varaaheti",
     "phone": "010 327 2090",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus, sis. hiusten pesun",
+        "amount": 37.9,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten muotoonleikkaus, sis. hiusten pesun",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus, sis. hiusten pesun",
+        "amount": 73,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairlekiini.fi/hinnasto/",
     "sourceUrls": [
       "https://www.hairlekiini.fi/parturi-kampaamot/raisio",
       "https://www.hairlekiini.fi/palvelut/",
@@ -539,8 +595,27 @@
     "bookingUrl": "https://föögiparturikampaamo.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "0400888911",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.xn--fgiparturikampaamo-d3ba.fi/palvelut",
     "sourceUrls": [
       "https://föögiparturikampaamo.fi/",
       "https://föögiparturikampaamo.fi/palvelut"

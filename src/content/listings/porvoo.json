@@ -285,8 +285,21 @@
     "bookingUrl": "https://fiinibeauty.fi/ajanvaraus/",
     "bookingPlatform": "own",
     "phone": "045 783 92449",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 30min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Selkä-niska-hieronta 45min",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fiinibeauty.fi/beauty/hieronta-porvoo/",
     "sourceUrls": [
       "https://fiinibeauty.fi/dayspa/hieronta-porvoo/",
       "https://fiinibeauty.fi/dayspa/kasvohoidot-porvoo/",
@@ -311,8 +324,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358 40 701 9666",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridi ripsienpidennys",
+        "amount": 83,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Wispy-ripsienpidennys",
+        "amount": 88,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kevyt pohja oman kynnet geelilla ja geelilakkaus päälle",
+        "amount": 43,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://happynailsporvoo.fi/",
     "sourceUrls": [
       "https://happynailsporvoo.fi/"
     ],
@@ -786,8 +818,15 @@
     "bookingUrl": "https://www.timma.fi/ekofia",
     "bookingPlatform": "timma",
     "phone": "+358407189428",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "KAMPAAMOLEIKKAUS 60MIN",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ekofia.fi/hinnasto/",
     "sourceUrls": [
       "https://www.ekofia.fi/",
       "https://www.ekofia.fi/yhteystiedot/",
@@ -812,8 +851,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358449841817",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Massada erikoiskasvohoito",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Yonka optimizer erikoiskasvohoito",
+        "amount": 135,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://porvoonsoma.fi/palvelut/",
     "sourceUrls": [
       "https://porvoonsoma.fi/",
       "https://porvoonsoma.fi/yhteystiedot-2/",
@@ -1054,8 +1112,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358442369125",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 63,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ecoele.fi/hinnasto/",
     "sourceUrls": [
       "https://www.ecoele.fi/",
       "https://www.ecoele.fi/yhteystiedot/",
@@ -1104,8 +1169,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358405692966",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Puolivartalohieronta 60 min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ausratuomala.fi/",
     "sourceUrls": [
       "https://ausratuomala.fi/"
     ],
@@ -1152,8 +1224,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358440551205",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "1h kasvohoito sinulle räätälöitynä",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Taketen kasvohoito",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Timanttihionta kasvohoito",
+        "amount": 92,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mirecomodo.fi/hinnasto/",
     "sourceUrls": [
       "https://mirecomodo.fi/",
       "https://mirecomodo.fi/yhteystiedot/",
@@ -1227,8 +1318,33 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358449900309",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelikynnet",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakka (uudet)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.artestetica.fi/hinnoittelu/",
     "sourceUrls": [
       "https://www.artestetica.fi/",
       "https://www.artestetica.fi/kasvohoidot-ja-puhdistukset2/"
@@ -1251,8 +1367,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358405008822",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hierontahoidot 60min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fix-u.fi/hinnasto",
     "sourceUrls": [
       "https://www.fix-u.fi/",
       "https://www.fix-u.fi/yhteystiedot",
@@ -1302,8 +1425,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358445655654",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Käsi-hieronta 60min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Reisien Hieronta ja pohkeet (60min)",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta (60 min)",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.aistijataito.fi/palvelut",
     "sourceUrls": [
       "https://www.aistijataito.fi/ajanvaraus",
       "https://www.aistijataito.fi/yhteystiedot",

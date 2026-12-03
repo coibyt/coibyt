@@ -184,8 +184,51 @@
     "bookingUrl": "https://www.stage51.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "050 308 6457",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus+hiushoito",
+        "amount": 73,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus/mallinmuutos",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 66,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.stage51.fi/palvelut",
     "sourceUrls": [
       "https://www.stage51.fi/",
       "https://www.stage51.fi/palvelut"
@@ -412,8 +455,51 @@
     "bookingUrl": "https://www.kampaamofanny.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "0449741037",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Mallinmuutosleikkaus parturityö tai parturileikkaus saksityönä",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "STUDIO Päivämeikki",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kampaamofanny.fi/palvelut",
     "sourceUrls": [
       "https://www.kampaamofanny.fi/",
       "https://www.kampaamofanny.fi/palvelut",
@@ -1008,8 +1094,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358503205050",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 39,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairlab-vaasa.fi/",
     "sourceUrls": [
       "https://www.hairlab-vaasa.fi/",
       "https://www.instagram.com/hairlabvaasa/"
@@ -1109,8 +1202,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358407700179",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theparturi.com/",
     "sourceUrls": [
       "https://www.theparturi.com/",
       "https://www.theparturi.com/yhteystiedot",
@@ -1138,8 +1238,21 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358504758933",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset uudet",
+        "amount": 121,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutos",
+        "amount": 43,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.parturi-kampaamosalong.net/p/hinnasto.html",
     "sourceUrls": [
       "https://www.parturi-kampaamosalong.net/",
       "https://www.parturi-kampaamosalong.net/p/yhteystiedot.html",
@@ -1189,8 +1302,39 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358456324706",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymiripset",
+        "amount": 132,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet klassiset ripset",
+        "amount": 102,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Esse experience kasvohoito",
+        "amount": 84,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Esse detox kasvohoito",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Esse pikakasvohoito",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneudenaarella.fi/palvelut/",
     "sourceUrls": [
       "https://kauneudenaarella.fi/",
       "https://kauneudenaarella.fi/palvelut/",

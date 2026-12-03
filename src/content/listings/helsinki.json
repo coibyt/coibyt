@@ -2356,13 +2356,26 @@
     "bookingUrl": "https://www.hiushaka.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "09 272 8225",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hiushaka.fi/palvelut",
     "sourceUrls": [
       "https://www.hiushaka.fi/",
       "https://www.hiushaka.fi/ajanvaraus"
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "lat": 60.180658,
     "lng": 24.951599,
     "embed": true
@@ -3435,14 +3448,33 @@
     "bookingUrl": "https://timma.fi/yritys/salon-beauty-by-eeva",
     "bookingPlatform": "timma",
     "phone": "+358 40 821 5630",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonbeautybyeeva.fi/palvelut",
     "sourceUrls": [
       "https://www.salonbeautybyeeva.fi/",
       "https://www.salonbeautybyeeva.fi/ajanvaraus",
       "https://www.instagram.com/salonbeautybyeeva/"
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "lat": 60.165685,
     "lng": 24.928196,
     "embed": true,
@@ -3503,14 +3535,33 @@
     "bookingUrl": "https://timma.fi/yritys/salon-beauty-by-eeva-bbe",
     "bookingPlatform": "timma",
     "phone": "+358 40 088 2116",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonbeautybyeeva.fi/palvelut",
     "sourceUrls": [
       "https://www.salonbeautybyeeva.fi/",
       "https://www.salonbeautybyeeva.fi/ajanvaraus",
       "https://www.instagram.com/salonbeautybyeeva/"
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "lat": 60.182524,
     "lng": 24.947191,
     "embed": true,
@@ -4115,8 +4166,15 @@
     "bookingUrl": "https://www.luxurynailsspa.fi/ajanvaraus.html",
     "bookingPlatform": "own",
     "phone": "+358 50 310 4745",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet omiin kynsiin",
+        "amount": 33,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://luxurynailsspa.fi/hinnasto.html",
     "sourceUrls": [
       "https://www.luxurynailsspa.fi/",
       "https://luxurynailsspa.fi/palvelut",
@@ -4125,7 +4183,7 @@
       "https://luxurynailsspa.fi/store/p1/Rakennekynnet.html",
       "https://www.instagram.com/luxurynailsspa1/"
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "lat": 60.198685,
     "lng": 24.933802,
     "embed": true,
@@ -5291,13 +5349,32 @@
     "bookingUrl": "https://booksalon.fi/oloa-beauty-and-spa/",
     "bookingPlatform": "booksalon",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Esse Experience -kasvohoito 90 min",
+        "amount": 154,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Esse Experience -kasvohoito 60 min",
+        "amount": 124,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Esse Barrier Repair -kasvohoito 60 min",
+        "amount": 149,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://oloabeauty.fi/esse-kasvohoidot/",
     "sourceUrls": [
       "https://oloabeauty.fi/",
       "https://oloabeauty.fi/yhteystiedot/"
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "lat": 60.174856,
     "lng": 24.929014,
     "embed": true,
@@ -6903,8 +6980,21 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358505689393",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito + jalkahoito",
+        "amount": 195,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito + manikyyri",
+        "amount": 167,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.delooks.fi/store/c2/Pakettihoidot.html",
     "sourceUrls": [
       "https://www.delooks.fi/",
       "https://www.delooks.fi/palvelut.html",
@@ -6928,8 +7018,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358442759303",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Chiva kuuma öljyhieronta 60min",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Chiva rentouttava öljyhieronta 60min",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Chiva rentouttava öljyhieronta 60 min",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.chivathaispa.fi/hieronta.html",
     "sourceUrls": [
       "https://www.chivathaispa.fi/",
       "https://www.chivathaispa.fi/yhteystiedot.html",
@@ -7028,8 +7137,27 @@
     "bookingUrl": "https://varaa.timma.fi/reservation/kampaamo3nd",
     "bookingPlatform": "timma",
     "phone": "+358405494888",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 71,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturi hiustenleikkaus",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kampaamo3nd.com/hinnasto",
     "sourceUrls": [
       "https://www.kampaamo3nd.com/",
       "https://www.kampaamo3nd.com/yhteystiedot",
@@ -7054,8 +7182,21 @@
     "bookingUrl": "https://varaa.timma.fi/vuorenpuna",
     "bookingPlatform": "timma",
     "phone": "+358503732129",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta ja urheiluhieronta 60min",
+        "amount": 71,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta ja klassinen hieronta -yhdistelmä 60 min",
+        "amount": 81,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://vuorenpuna.com/hinnasto/",
     "sourceUrls": [
       "https://vuorenpuna.com/",
       "https://vuorenpuna.com/hinnasto/",
@@ -7081,8 +7222,33 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutoleikkaus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamo leikkaus (ilman pesua)",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salon54.fi/palvelut",
     "sourceUrls": [
       "https://www.salon54.fi/",
       "https://www.salon54.fi/yhteystiedot",
@@ -7133,8 +7299,21 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358451057085",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kun kaipaat rentoutumista ilman varsinaista kasvohoitoa.",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Luksuskasvohoito 120 min ·",
+        "amount": 149,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.marijella.fi/hieronta/",
     "sourceUrls": [
       "https://www.marijella.fi/",
       "https://www.marijella.fi/tiimi-ja-yhteystiedot/",
@@ -7160,8 +7339,27 @@
     "bookingUrl": "https://varaa.timma.fi/arohahelsinki",
     "bookingPlatform": "timma",
     "phone": "+358400606770",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "KAMPAAMOLEIKKAUS",
+        "amount": 73,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "MALLINMUUTOSLEIKKAUS",
+        "amount": 88,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "PARTURILEIKKAUS",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.arohahelsinki.fi/hinnastohair",
     "sourceUrls": [
       "https://www.arohahelsinki.fi/",
       "https://www.arohahelsinki.fi/contact",
@@ -7242,8 +7440,33 @@
     "bookingUrl": "https://varaa.timma.fi/heads",
     "bookingPlatform": "timma",
     "phone": "+35896940640",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallimuutosleikkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Hiusten koneleikkaus",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://parturikampaamoheads.fi/hinnasto/",
     "sourceUrls": [
       "https://parturikampaamoheads.fi/",
       "https://parturikampaamoheads.fi/hinnasto/",
@@ -7270,8 +7493,51 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358504722858",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Shellac kestolakkaus yksivärinen",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Virkistävä pikakasvohoito",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.pienikauneuspuoti.fi/palvelut",
     "sourceUrls": [
       "https://www.pienikauneuspuoti.fi/",
       "https://www.pienikauneuspuoti.fi/yhteystiedot",
@@ -7297,8 +7563,21 @@
     "bookingUrl": "https://varaa.timma.fi/studio1a",
     "bookingPlatform": "timma",
     "phone": "+3589642460",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 83,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 55.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://studio1a.fi/hinnasto/",
     "sourceUrls": [
       "http://studio1a.fi/",
       "http://studio1a.fi/yhteystiedot/",
@@ -7373,8 +7652,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+3589626628",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus (sis.pesu & föön)",
+        "amount": 46,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.thelounge.fi/",
     "sourceUrls": [
       "https://www.thelounge.fi/"
     ],
@@ -7397,8 +7683,33 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358942892020",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus sis. pesun",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus sis. pesun",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Mallinmuutos parturileikkaus",
+        "amount": 41,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hiusfashion.fi/hinnasto/",
     "sourceUrls": [
       "https://hiusfashion.fi/liikkeet/hertsinkeidas/",
       "https://hiusfashion.fi/hinnasto/",
@@ -7500,8 +7811,33 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+3589671818",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelirakennekynnet, pituutta rakennetaan geelillä, keskipitkät",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelirakennekynnet, pituutta rakennetaan geelillä, pitkät",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Kevyt päivämeikki",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lauttasaarenkauneuskeskus.com/",
     "sourceUrls": [
       "https://www.lauttasaarenkauneuskeskus.com/",
       "https://www.instagram.com/lauttasaarenkauneuskeskus/"
@@ -7600,8 +7936,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus 30 min sis. pesu",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus 40 min sis. pesu",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus (Ei sisällä pesua eikä muotoon leikkausta)",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kampaamoblanco.com/parturi-kampaamo",
     "sourceUrls": [
       "https://www.kampaamoblanco.com/",
       "https://www.kampaamoblanco.com/yhteystiedot",
@@ -7653,8 +8008,27 @@
     "bookingUrl": "https://varaa.timma.fi/mandarinspa",
     "bookingPlatform": "timma",
     "phone": "+358407705644",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kiinteyttävä kasvohoito Nannic Radiofrekvenssi 1h30min",
+        "amount": 148,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kiinteyttävä kasvohoito Luxus Nannic Radiofrekvenssi 2h",
+        "amount": 178,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänipuhdistus + kasvohoito 1h30min",
+        "amount": 125,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mandarinspa.fi/hoidot-naisille",
     "sourceUrls": [
       "https://mandarinspa.fi/",
       "https://mandarinspa.fi/hoidot-naisille",
@@ -7678,8 +8052,27 @@
     "bookingUrl": "https://varaa.timma.fi/kampaamoolohuone",
     "bookingPlatform": "timma",
     "phone": "+3589661113",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus 60 min",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus 45 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 86,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.olohuone.biz/hinnasto",
     "sourceUrls": [
       "https://www.olohuone.biz/",
       "https://www.olohuone.biz/yhteystiedot",
@@ -7706,8 +8099,57 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358413111546",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet volyymiripset",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassinen ripsienpidennys",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet (lyhyet)",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet (keskipitkät)",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "PHformula 365 - kasvohoito",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "BiON Signature Expert - Täydellinen kasvohoito",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Dermaplaning kasvohoito",
+        "amount": 139,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.luxlounge.fi/hinnasto",
     "sourceUrls": [
       "https://www.luxlounge.fi/",
       "https://www.luxlounge.fi/yhteystiedot",
@@ -7786,8 +8228,39 @@
     "bookingUrl": "https://timma.fi/yritys/adalia-salon-solarium",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Urheilu- tai klassinen hieronta 60 min",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hydrafacial Signature Light -kasvohoito",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hydrafacial Signature Light kasvohoito + kaula & decollete",
+        "amount": 165,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hydrafacial Signature -kasvohoito",
+        "amount": 149,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.adalia-salon.fi/hinnasto",
     "sourceUrls": [
       "https://www.adalia-salon.fi/",
       "https://www.adalia-salon.fi/yhteystiedot",
@@ -7812,8 +8285,27 @@
     "bookingUrl": "https://timma.fi/yritys/brothers-parturi-iso-roba",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Drop Fade Tampere",
+        "amount": 25.9,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Mid Fade Tampere",
+        "amount": 25.9,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Low Fade Tampere",
+        "amount": 25.9,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.brothersparturi.fi/en",
     "sourceUrls": [
       "https://www.brothersparturi.fi/en",
       "https://www.brothersparturi.fi/en/services"
@@ -7837,8 +8329,27 @@
     "bookingUrl": "https://varaa.timma.fi/hiusmuotoiluinochi",
     "bookingPlatform": "timma",
     "phone": "+35892600026",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutos",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 54,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://inochi.fi/",
     "sourceUrls": [
       "https://inochi.fi/"
     ],
@@ -7860,8 +8371,27 @@
     "bookingUrl": "https://www.phorest.com/salon/seayou",
     "bookingPlatform": "other",
     "phone": "+358403592234",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Konsultaatio erikoiskasvohoitoon",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Medik8 Expert kasvohoito",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Medik8 Signature kasvohoito",
+        "amount": 142,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.seayou.fi/hinnasto",
     "sourceUrls": [
       "https://www.seayou.fi/",
       "https://www.seayou.fi/yhteystiedot",
@@ -7886,8 +8416,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus, kampaamopalvelu",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.cityhair.net/hinnasto",
     "sourceUrls": [
       "https://www.cityhair.net/",
       "https://www.cityhair.net/yhteystiedot",
@@ -7913,8 +8450,21 @@
     "bookingUrl": "https://varaa.timma.fi/reservation/hiusboxi",
     "bookingPlatform": "timma",
     "phone": "+35897276653",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (sisältää pesun ja föönauksen)",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus (sisältää pesun)",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hiusboxi.com/hinnasto/",
     "sourceUrls": [
       "https://hiusboxi.com/",
       "https://hiusboxi.com/hinnasto/",
@@ -7939,8 +8489,15 @@
     "bookingUrl": "https://varaa.timma.fi/umnioy",
     "bookingPlatform": "timma",
     "phone": "+3589661101",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 72,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.samandsallys.fi/hinnastoprice-list.html",
     "sourceUrls": [
       "https://www.samandsallys.fi/",
       "https://www.samandsallys.fi/yhteystiedotcontacts.html",
@@ -8140,8 +8697,33 @@
     "bookingUrl": "https://timma.fi/butikhelsinki",
     "bookingPlatform": "timma",
     "phone": "+35895862068",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelikynnet pidennyksellä",
+        "amount": 97,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelaus",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 72,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.butikhelsinki.fi/",
     "sourceUrls": [
       "https://www.butikhelsinki.fi/",
       "https://www.instagram.com/butik.helsinki/"
@@ -8189,8 +8771,33 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+35896943030",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus ja pesu",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus, kampaamo",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ladygentleman.fi/palvelut",
     "sourceUrls": [
       "https://www.ladygentleman.fi/",
       "https://www.ladygentleman.fi/yhteystiedot",
@@ -8243,8 +8850,33 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+3589669765",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 76,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 92,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus yli 8 vkoa",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturimallinmuutosleikkaus",
+        "amount": 76,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nookfive.fi/palvelut",
     "sourceUrls": [
       "https://www.nookfive.fi/",
       "https://www.nookfive.fi/yhteystiedot",
@@ -8270,8 +8902,33 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358505713673",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus (lyhyt hius)",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus (puolipitkä/pitkä hius)",
+        "amount": 52,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus / siilitukka",
+        "amount": 19,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hiuskulma.fi/",
     "sourceUrls": [
       "https://hiuskulma.fi/",
       "https://www.instagram.com/hiuskulma_kuninkaantammi/"
@@ -8294,8 +8951,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358456502393",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lebuaspa.com/hinnasto",
     "sourceUrls": [
       "https://www.lebuaspa.com/",
       "https://www.lebuaspa.com/contact",
@@ -8321,8 +8985,45 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358440404220",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 92,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 114,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Erikoispitkän tai erikoispaksun hiuksen leikkaus",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 96,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 84,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.dynastia.fi/palvelut",
     "sourceUrls": [
       "https://www.dynastia.fi/",
       "https://www.dynastia.fi/yhteystiedot",
@@ -8400,8 +9101,15 @@
     "bookingUrl": "https://timma.fi/beautybyvalo",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautybyvalo.fi/palvelut",
     "sourceUrls": [
       "https://www.beautybyvalo.fi/",
       "https://www.beautybyvalo.fi/palvelut",
@@ -8451,8 +9159,27 @@
     "bookingUrl": "https://phorest.com/book/salons/hiusateljee",
     "bookingPlatform": "other",
     "phone": "+35897206700",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus pesulla",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus ja muotoonkuivaus ilman pesua",
+        "amount": 61,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Pesu, leikkaus ja viimeistely",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hiusateljee.fi/hinnasto/",
     "sourceUrls": [
       "https://www.hiusateljee.fi/",
       "https://www.hiusateljee.fi/yhteystiedot/",
@@ -8606,8 +9333,21 @@
     "bookingUrl": "https://varaa.timma.fi/customergroup/studiosassy",
     "bookingPlatform": "timma",
     "phone": "+358504321806",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Baby Highlights ja leikkaus",
+        "amount": 151,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiosassy.fi/kampaamo-hinnasto/",
     "sourceUrls": [
       "https://studiosassy.fi/",
       "https://studiosassy.fi/kampaamo-hinnasto/",
@@ -8657,8 +9397,39 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358406325503",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Energialeikkaus lyhyet/puolipitkät hiukset",
+        "amount": 96,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus mallinmuutos",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.locks.fi/palvelut",
     "sourceUrls": [
       "https://www.locks.fi/",
       "https://www.locks.fi/yhteystiedot",
@@ -8712,8 +9483,51 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358942893838",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys hybridi",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus + pesu + föönaus",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.stand.fi/palvelut",
     "sourceUrls": [
       "https://www.stand.fi/",
       "https://www.stand.fi/yhteystiedot",
@@ -8787,8 +9601,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus 15-30 min.",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus 30-45 min.",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus 45-60 min.",
+        "amount": 54,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://hiusstudiosonja.fi/",
     "sourceUrls": [
       "http://hiusstudiosonja.fi/"
     ],
@@ -8812,8 +9645,39 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358451381718",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 76,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 91,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 76,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 112,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.stadinseita.fi/palvelut",
     "sourceUrls": [
       "https://www.stadinseita.fi/",
       "https://www.stadinseita.fi/yhteystiedot",
@@ -8914,8 +9778,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358405045185",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Synnytyksen jälkeinen hieronta 60 min",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta 60 min",
+        "amount": 67,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://wario.fi/hinnasto/",
     "sourceUrls": [
       "https://wario.fi/",
       "https://wario.fi/hinnasto/",
@@ -8994,8 +9877,57 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+35894543408",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet keskipitkät",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet pitkät",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet extrapitkät",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus pitkät-extrapitkät (60min)",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (45min)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus (75min)",
+        "amount": 93,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus (30min)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiobeu.fi/palvelut",
     "sourceUrls": [
       "https://www.studiobeu.fi/",
       "https://www.studiobeu.fi/yhteystiedot",
@@ -9070,8 +10002,33 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358503833249",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus lyhyet",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus p.pitkät/pitkät",
+        "amount": 71,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 73,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 46,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.pure.fi/palvelut",
     "sourceUrls": [
       "https://www.pure.fi/",
       "https://www.pure.fi/yhteystiedot",
@@ -9097,8 +10054,45 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+3589626670",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 49,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutos leikkaus",
+        "amount": 86,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Meikkaus",
+        "amount": 112,
+        "from": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 112,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Sulhasen ehostus 15min",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://qhair.fi/hinnasto/",
     "sourceUrls": [
       "https://qhair.fi/salongit/the-q-hair-lounge/",
       "https://qhair.fi/yhteystiedot/",
@@ -9126,8 +10120,45 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358452218482",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet ilman värigeelilakkausta",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet yksi väriset",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet french tipillä",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (Naiset)",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus (Miehet)",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kampaamolakrow.fi/palvelut",
     "sourceUrls": [
       "https://www.kampaamolakrow.fi/",
       "https://www.kampaamolakrow.fi/yhteystiedot",
@@ -9176,8 +10207,21 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358504673769",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Erikoishieronnat 60 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta 60min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.suomenurheiluhierontakeskus.fi/fi/verkkokauppa/",
     "sourceUrls": [
       "https://www.suomenurheiluhierontakeskus.fi/fi/",
       "https://www.suomenurheiluhierontakeskus.fi/fi/yhteystiedot/",
@@ -9278,8 +10322,15 @@
     "bookingUrl": "https://www.phorest.com/salon/simonas/book/service-selection?showSpecialOffers=false",
     "bookingPlatform": "other",
     "phone": "+358405007953",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Hydrafacial -kasvohoito",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://simonas.fi/pages/hoidot-hinnat",
     "sourceUrls": [
       "https://simonas.fi/pages/kaikki-tuotteet",
       "https://simonas.fi/pages/hoidot-hinnat",
@@ -9305,8 +10356,21 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358440534823",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "LIFTAAVA JA KIINTEYTTÄVÄ KASVOHOITO",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "NELIVAIHEINEN PUHDISTAVA KASVOHOITO",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kauneusplus.fi/",
     "sourceUrls": [
       "https://kauneusplus.fi/",
       "https://kauneusplus.fi/offerilla-hoidot/"
@@ -9331,8 +10395,45 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358935401182",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Pesu, leikkaus ja föönaus",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutos",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.legallhair.fi/hinnasto/",
     "sourceUrls": [
       "http://www.legallhair.fi/",
       "http://www.legallhair.fi/yhteystiedot/",
@@ -9357,8 +10458,27 @@
     "bookingUrl": "https://slotti.fi/booking/kgsalonki/",
     "bookingPlatform": "other",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen räätälöity kasvohoito75 min",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Anti-Age kasvohoito45 min",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Syväpuhdistava kasvohoito60 min",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kgsalonki.fi/hoidot/kasvohoidot",
     "sourceUrls": [
       "https://www.kgsalonki.fi/",
       "https://www.instagram.com/kgsalonki_annaderyng/"
@@ -9381,8 +10501,21 @@
     "bookingUrl": "https://vello.fi/flowbody/",
     "bookingPlatform": "other",
     "phone": "+358407082477",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hierontahinnasto 60 min",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60 min",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://flowbody.fi/hierontapalvelut/",
     "sourceUrls": [
       "https://flowbody.fi/",
       "https://flowbody.fi/yhteystiedot/",
@@ -9409,8 +10542,45 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 145,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.wssalon.fi/palvelut",
     "sourceUrls": [
       "https://www.wssalon.fi/",
       "https://www.wssalon.fi/yhteystiedot",
@@ -9437,8 +10607,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Energialeikkaus",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://ekosalonkimarja.fi/hinnasto/",
     "sourceUrls": [
       "https://ekosalonkimarja.fi/",
       "https://ekosalonkimarja.fi/hinnasto/",
@@ -9464,8 +10641,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358401527994",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus + föönaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampausleikkaus",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus, sis. pesun",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://stepinsalongit.fi/hinnasto/",
     "sourceUrls": [
       "https://stepinsalongit.fi/",
       "https://stepinsalongit.fi/hinnasto/"
@@ -9520,8 +10716,81 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+3589611221",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 113,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys hybridi",
+        "amount": 113,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Atselaiini kuorinta kasvohoito",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus keskipitkät hiukset",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 41,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.funnystyle.fi/palvelut",
     "sourceUrls": [
       "https://www.funnystyle.fi/",
       "https://www.funnystyle.fi/yhteystiedot",
@@ -9547,8 +10816,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.studiojoann.com/palvelumme",
     "sourceUrls": [
       "https://www.studiojoann.com/",
       "https://www.studiojoann.com/yhteystiedot",
@@ -9621,8 +10897,21 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358505930091",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Miesten kasvohoito",
+        "amount": 81,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultaraäänikasvohoito",
+        "amount": 84,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://prava.fi/palvelut-ja-hinnasto/",
     "sourceUrls": [
       "https://prava.fi/",
       "https://prava.fi/yhteystiedot/",
@@ -9648,8 +10937,45 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito herkälle iholle",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito miehille",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Parturointi mallinmuutos",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Parturointi mallinmuutos hiustenpesulla",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 51,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonkisinulle.fi/hinnasto/",
     "sourceUrls": [
       "https://salonkisinulle.fi/",
       "https://salonkisinulle.fi/yhteystiedot/",
@@ -9728,8 +11054,69 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358505444470",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus ranskalainen",
+        "amount": 73,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 163,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 71,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 73,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 145,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kampaamohykke.fi/palvelut",
     "sourceUrls": [
       "https://www.kampaamohykke.fi/",
       "https://www.kampaamohykke.fi/yhteystiedot",
@@ -9924,8 +11311,27 @@
     "bookingUrl": "https://booksalon.fi/parturi-kampaamo-aurinkolahden-lumous",
     "bookingPlatform": "booksalon",
     "phone": "+3589821001",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus / pesu",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus yli puoli tuntia",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.aurinkolahdenlumous.fi:443/hinnasto",
     "sourceUrls": [
       "https://www.aurinkolahdenlumous.fi:443/",
       "https://www.aurinkolahdenlumous.fi:443/hinnasto"
@@ -10047,8 +11453,21 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358407769315",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Pesu + muotoonleikkaus",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Pesu + leikkaus",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.popkampaamo.com/",
     "sourceUrls": [
       "https://www.popkampaamo.com/",
       "https://www.instagram.com/popkampaamo/"
@@ -10301,8 +11720,21 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358406841117",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 54,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kampaamopulju.fi/hinnasto/",
     "sourceUrls": [
       "https://www.kampaamopulju.fi/",
       "https://www.kampaamopulju.fi/hinnasto/",
@@ -10326,8 +11758,21 @@
     "bookingUrl": "https://varaa.timma.fi/studiovms",
     "bookingPlatform": "timma",
     "phone": "+358503255906",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Detox kasvohoito",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvojen syväpuhdistus",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiovms.com/hinnasto/",
     "sourceUrls": [
       "https://www.studiovms.com/",
       "https://www.studiovms.com/yhteystiedot/",
@@ -10430,8 +11875,33 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Vahvistava manikyyri geelilakkauksella",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.delaur.fi/palvelut",
     "sourceUrls": [
       "https://www.delaur.fi/",
       "https://www.delaur.fi/yhteystiedot",
@@ -10578,8 +12048,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Puolivartalohieronta 60 min",
+        "amount": 74,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.donmax.fi/hieronnat-ja-hierontahinnasto/",
     "sourceUrls": [
       "http://www.donmax.fi/",
       "http://www.donmax.fi/hieronta-ajanvaraus-ja-yhteystiedot/",
@@ -10604,8 +12081,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358449792333",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 96,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairdesignhelsinki.fi/hinnasto",
     "sourceUrls": [
       "https://www.hairdesignhelsinki.fi/",
       "https://www.hairdesignhelsinki.fi/yhteystiedot",
@@ -10703,8 +12187,21 @@
     "bookingUrl": "https://varaa.timma.fi/mybohemy",
     "bookingPlatform": "timma",
     "phone": "+358405157444",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (60min)",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus (90min)",
+        "amount": 82,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mybohemy.fi/palvelut",
     "sourceUrls": [
       "https://www.mybohemy.fi/",
       "https://www.mybohemy.fi/yhteystiedot",
@@ -10728,8 +12225,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358400718848",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "UV-geelikynnet",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Akryyli-geelikynnet (puuterigeeli)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Värin vaihto (geelilakalla)",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.studiodiamondnail.com/services.html",
     "sourceUrls": [
       "http://www.studiodiamondnail.com/",
       "http://www.studiodiamondnail.com/contact.html",
@@ -10754,8 +12270,21 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (sis. pesu & föönaus)",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus (sis. pesu & muotoilu)",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://luxsalon.fi/hiuspalvelut/",
     "sourceUrls": [
       "https://luxsalon.fi/",
       "https://luxsalon.fi/contact-us/",
@@ -10855,8 +12384,21 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 67,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 0-6v",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://ts-salonki.fi/hinnasto/",
     "sourceUrls": [
       "https://ts-salonki.fi/",
       "https://ts-salonki.fi/hinnasto/"
@@ -10928,8 +12470,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kirkastava kasvohoito BTB13 PHA & Lactic acid Peel",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen/laaja kasvohoito",
+        "amount": 86,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kosteuttava kasvohoito",
+        "amount": 68,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneuspistesinikka.fi/palvelut",
     "sourceUrls": [
       "https://www.kauneuspistesinikka.fi/",
       "https://www.kauneuspistesinikka.fi/yhteystiedot",
@@ -11056,8 +12617,75 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358505519275",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennykset",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Volyymiripset 1 / 1,5 h",
+        "amount": 92,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Korjaava ja syväkosteuttava kasvohoito 30 min",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Syväpuhdistava kasvohoito 45 min",
+        "amount": 175,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Aikuisen ihon korjaava kasvohoito 105 min",
+        "amount": 208,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus 60 min",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Ylläpitoleikkaus lyhyet hiukset (ei pesua) 30 min",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus ilman pesua esim. polkka 45 min",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Lyhyiden hiusten parturileikkaus pesulla 30 min",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus pesulla 3 viikon välein",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus pesulla 2 viikon välein",
+        "amount": 38,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.shortcut.fi/palvelut",
     "sourceUrls": [
       "https://www.shortcut.fi/etusivu/lauttasaari",
       "https://www.shortcut.fi/palveluiden-valintaopas",
@@ -11106,8 +12734,33 @@
     "bookingUrl": "https://timma.fi/saxsarit",
     "bookingPlatform": "timma",
     "phone": "+358505551181",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus/45min (sis. pesu+föönaus)",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus/75min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus/30min (sis. pesun)",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Kone­leik­kaus",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.saxsarit.fi/hinnasto/",
     "sourceUrls": [
       "https://www.saxsarit.fi/",
       "https://www.saxsarit.fi/hinnasto/"
@@ -11229,8 +12882,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+35895413535",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 45min",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 60min",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 76,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cuttingclub.fi/palvelut",
     "sourceUrls": [
       "https://www.cuttingclub.fi/",
       "https://www.cuttingclub.fi/yhteystiedot",
@@ -11256,8 +12928,39 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358449819899",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kouluikäiset leikkaus 30 min",
+        "amount": 31,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Pesu, leikkaus, föönaus",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 21,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.paastavarpaisiinvirpi.fi/palvelut",
     "sourceUrls": [
       "https://www.paastavarpaisiinvirpi.fi/",
       "https://www.paastavarpaisiinvirpi.fi/yhteystiedot",
@@ -11402,8 +13105,15 @@
     "bookingUrl": "https://varaa.timma.fi/hierontasos",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta-/hoitohinnat 60 min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hierontasos.fi/hinnasto/",
     "sourceUrls": [
       "https://hierontasos.fi/",
       "https://hierontasos.fi/hinnasto/",
@@ -11428,8 +13138,33 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358451552489",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus lyhyet hiukset",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus keskipitkät hiukset",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus pitkät hiukset",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kampaamosj.fi/palvelut",
     "sourceUrls": [
       "https://www.kampaamosj.fi/",
       "https://www.kampaamosj.fi/yhteystiedot",
@@ -11480,8 +13215,57 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358443845555",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus- pesulla",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus- pesulla",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.localcuts.fi/palvelut",
     "sourceUrls": [
       "https://www.localcuts.fi/",
       "https://www.localcuts.fi/yhteystiedot",
@@ -11609,8 +13393,63 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Shellac Geelilakkaus uudet",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Var paankynsien Geelilakkaus CND shellac yksiväri",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito (hemmotteluhoito)",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Erikoiskasvohoito",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus Alkaa",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturimallinmuutosleikkaus",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.zarasbclinic.fi/palvelut-hinnasto/",
     "sourceUrls": [
       "https://www.zarasbclinic.fi/",
       "https://www.zarasbclinic.fi/yhteystiedot/",
@@ -11788,8 +13627,21 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Pesu, leikkaus + fön",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Energialeikkaus, sis. päähieronnan öljyllä, pesu + fön",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://peppeco.fi/hinnasto",
     "sourceUrls": [
       "http://peppeco.fi/",
       "http://peppeco.fi/hinnasto"
@@ -11889,8 +13741,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358505420141",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 259,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.agendahair.fi/hinnasto.html",
     "sourceUrls": [
       "https://www.agendahair.fi/",
       "https://www.agendahair.fi/yhteystiedot.html",
@@ -11940,8 +13799,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358442450943",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kampaamokotosa.com/palveluhinnasto",
     "sourceUrls": [
       "https://www.kampaamokotosa.com/",
       "https://www.kampaamokotosa.com/yhteystiedot",
@@ -11970,8 +13848,51 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358503710962",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Hybridiripset uudet",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Luonnonkynsien geelilakkaus",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.justu.fi/palvelut",
     "sourceUrls": [
       "https://www.justu.fi/",
       "https://www.justu.fi/yhteystiedot",
@@ -11996,8 +13917,39 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358505976699",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus ilman pesua Nopea leikkaus ilman pesua",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Saksileikkaus (miehet) Koko leikkaus saksilla",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Saksileikkaus (miehet) Koko leikkaus saksilla",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://herttoniemenparturi.fi/",
     "sourceUrls": [
       "https://herttoniemenparturi.fi/"
     ],
@@ -12021,8 +13973,63 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358503296644",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (lyhyet)",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (Extra pitkä-paksut hiukset)",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Miesten hiustenleikkaus",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturi mallinmuutosleikkaus",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 139,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.houseflores.fi/palvelut",
     "sourceUrls": [
       "https://www.houseflores.fi/ajanvaraus",
       "https://www.houseflores.fi/yhteystiedot",
@@ -12071,8 +14078,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358449892334",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutos tai ylikasvanut malli",
+        "amount": 117,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://blackouthair.fi/palvelut/",
     "sourceUrls": [
       "https://blackouthair.fi/",
       "https://blackouthair.fi/palvelut/",
@@ -12097,8 +14111,39 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+3589440599",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennys klassinen",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennys volyymi",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennys hybridi",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito 60min",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito 60min+15min hieronta",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://freesifiilis.fi/",
     "sourceUrls": [
       "https://freesifiilis.fi/"
     ],
@@ -12196,8 +14241,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358408289876",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Tuntihieronta, puolivartalohieronta 60 min",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hierontabliss.fi/hintalista/",
     "sourceUrls": [
       "https://www.hierontabliss.fi/"
     ],
@@ -12247,8 +14299,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358503090792",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kiinteyttävä ja kohottava kasvohoito Mary Cohr Age Firming",
+        "amount": 101,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kuntoutus-karppinen.net/hinnasto/",
     "sourceUrls": [
       "https://kuntoutus-karppinen.net/",
       "https://kuntoutus-karppinen.net/hinnasto/",
@@ -12297,8 +14368,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358449727002",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Puhdistava kasvohoito 60 min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Miesten kasvohoito 60 min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito & käsien hemmotteluhoito 120 min",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sansaspa.fi/hoitokategoria/kasvohoidot/",
     "sourceUrls": [
       "https://sansaspa.fi/",
       "https://sansaspa.fi/yhteystiedot/",
@@ -12473,8 +14563,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358505511060",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohieronta + kasvohoito GIGI 75 min",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.yourtime.fi/kasvohoidot",
     "sourceUrls": [
       "https://www.yourtime.fi/",
       "https://www.yourtime.fi/kasvohoidot",
@@ -12498,8 +14595,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kosteuttava kasvohoito",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Zoner kiinteyttävä laitekasvohoito",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.wowbeauty.fi/palvelut",
     "sourceUrls": [
       "https://www.wowbeauty.fi/",
       "https://www.wowbeauty.fi/yhteystiedot",
@@ -12526,8 +14642,63 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358503868462",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Korjaava ja syväkosteuttava kasvohoito 30 min",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Syväpuhdistava kasvohoito 45 min",
+        "amount": 175,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Aikuisen ihon korjaava kasvohoito 105 min",
+        "amount": 208,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus 60 min",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Ylläpitoleikkaus lyhyet hiukset (ei pesua) 30 min",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus ilman pesua esim. polkka 45 min",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Lyhyiden hiusten parturileikkaus pesulla 30 min",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus pesulla 3 viikon välein",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus pesulla 2 viikon välein",
+        "amount": 38,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.shortcut.fi/palvelut",
     "sourceUrls": [
       "https://www.shortcut.fi/etusivu/telakkaranta",
       "https://www.shortcut.fi/palveluiden-valintaopas",
@@ -12552,8 +14723,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358505430382",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus (45 min)",
+        "amount": 56,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hiuspalvelut.fi/",
     "sourceUrls": [
       "https://hiuspalvelut.fi/",
       "https://hiuspalvelut.fi/hinnasto"
@@ -12771,8 +14949,21 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358413259598",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus - Cut Refresh",
+        "amount": 84,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Shift - Mallinmuutosleikkaus",
+        "amount": 104,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://emiciahelsinki.com/hinnasto/",
     "sourceUrls": [
       "https://emiciahelsinki.com/",
       "https://emiciahelsinki.com/yhteystiedot/",
@@ -12797,8 +14988,27 @@
     "bookingUrl": "https://timma.fi/yritys/brothers-parturi-iso-roba",
     "bookingPlatform": "timma",
     "phone": "+358413639661",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Drop Fade Tampere",
+        "amount": 25.9,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Mid Fade Tampere",
+        "amount": 25.9,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Low Fade Tampere",
+        "amount": 25.9,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.brothersparturi.fi/en",
     "sourceUrls": [
       "https://www.brothersparturi.fi/en",
       "https://www.brothersparturi.fi/en/services"
@@ -12821,8 +15031,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358413255334",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 minuuttia",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rauhahealing.fi/hinnasto/",
     "sourceUrls": [
       "https://www.rauhahealing.fi/",
       "https://www.rauhahealing.fi/yhteystiedot/",
@@ -12900,8 +15117,63 @@
     "bookingUrl": "https://varaa.timma.fi/expressioncoiffure",
     "bookingPlatform": "timma",
     "phone": "+3589611620",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Hemmottelu kasvohoito",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen kasvohoito",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Erikoiskasvohoito herkälle reagoivalle iholle",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikkii",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://expressioncoiffure.fi/",
     "sourceUrls": [
       "https://expressioncoiffure.fi/",
       "https://www.instagram.com/expression_coiffure1/"
@@ -13000,8 +15272,33 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+35896983810",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiusten leikkaus",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten pesu ja leikkaus",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 19,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://laajasalong.fi/hinnasto/",
     "sourceUrls": [
       "https://laajasalong.fi/",
       "https://laajasalong.fi/hinnasto/"
@@ -13073,8 +15370,39 @@
     "bookingUrl": "https://vello.fi/harmonyrituals/kauppa",
     "bookingPlatform": "other",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "RF-Cryo & timanttihionta yhdistelmäkasvohoito",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito 45 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Sothys Hydra erikoiskasvohoito 75 min",
+        "amount": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.harmonyrituals.fi/",
     "sourceUrls": [
       "https://www.harmonyrituals.fi/"
     ],
@@ -13169,8 +15497,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358408161245",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mkbarbershop.fi/palvelut",
     "sourceUrls": [
       "https://www.mkbarbershop.fi/",
       "https://www.mkbarbershop.fi/yhteystiedot",
@@ -13272,8 +15607,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358442728105",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Aromahieronta 60 min",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://meridiancare.fi/hieronta-ullanlinna/",
     "sourceUrls": [
       "https://meridiancare.fi/",
       "https://meridiancare.fi/yhteystiedot/",
@@ -13298,8 +15640,15 @@
     "bookingUrl": "https://varaa.timma.fi/moderniterveys",
     "bookingPlatform": "timma",
     "phone": "+358449877820",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta / Klassinen hieronta 60min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.moderniterveys.fi/hinnasto/",
     "sourceUrls": [
       "https://www.moderniterveys.fi/",
       "https://www.moderniterveys.fi/yhteystiedot-ja-ajanvaraus/",
@@ -13374,8 +15723,15 @@
     "bookingUrl": "https://nettivaraus6.ajas.fi/fi/05b4d3e80403",
     "bookingPlatform": "other",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "Hieronta 60 min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://skosteopatia.fi/hinnasto/",
     "sourceUrls": [
       "https://skosteopatia.fi/",
       "https://skosteopatia.fi/yhteystiedot/",
@@ -13423,8 +15779,15 @@
     "bookingUrl": "https://varaa.timma.fi/olethyva",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "hieronta",
+        "label": "60 min hieronta",
+        "amount": 67,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.olethyva.com/hinnasto/",
     "sourceUrls": [
       "https://www.olethyva.com/",
       "https://www.olethyva.com/hinnasto/",
@@ -13448,8 +15811,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358500617033",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkauspaketit",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://kukkea.fi/",
     "sourceUrls": [
       "http://Kukkea.fi/",
       "https://www.instagram.com/kampaamo_kukkea/"
@@ -13499,8 +15869,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358442449858",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 30 min",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 45 min",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus 60 min",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.atmoshelsinki.fi/hinnasto",
     "sourceUrls": [
       "https://www.atmoshelsinki.fi/",
       "https://www.atmoshelsinki.fi/yhteystiedot",

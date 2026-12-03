@@ -17,8 +17,117 @@
     "bookingUrl": "https://www.kauneusbreikki.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "0400 474 919",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Klassiset ripsenpidenykset uudet",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi uudet",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys hybridi uudet",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Shellac Kestolakkaus yksivärinen",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman kynnen geelaus / vahvistus",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta (60 min)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60 min",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Ki-energiahieronta 60 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "MAHANA KASVOHOITO",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Retinol-Like kasvohoito",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Energialeikkaus",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneusbreikki.fi/palvelut",
     "sourceUrls": [
       "https://www.kauneusbreikki.fi/",
       "https://www.kauneusbreikki.fi/palvelut"
@@ -44,8 +153,27 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "050 373 2784",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Yksivärinen kestolakkaus",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet yksiväriset rakennekynnet",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Yksiväriset rakennekynnet",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushuonelivia.fi/",
     "sourceUrls": [
       "https://www.kauneushuonelivia.fi/",
       "https://www.instagram.com/kauneushuone_livia/"
@@ -250,8 +378,39 @@
     "bookingUrl": "https://www.rajamaenhiuskeidas.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "09 290 3773",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Kevyt ehostus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Näyttävämpi ehostus",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rajamaenhiuskeidas.fi/palvelut",
     "sourceUrls": [
       "https://www.rajamaenhiuskeidas.fi/",
       "https://www.rajamaenhiuskeidas.fi/palvelut"

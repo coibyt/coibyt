@@ -11,8 +11,27 @@
     "bookingUrl": "https://www.beautyloungearina.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi UUSI",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen UUSI",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys hybridi UUSI",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyloungearina.fi/palvelut",
     "sourceUrls": [
       "https://www.beautyloungearina.fi/",
       "https://www.beautyloungearina.fi/palvelut",
@@ -41,8 +60,69 @@
     "bookingUrl": "https://www.hymyin.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "044 293 5100",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi UUSI",
+        "amount": 132,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen UUSI",
+        "amount": 92,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsipidennys hybridi UUSI",
+        "amount": 132,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus kädet yksivärinen (uudet)",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus kädet koristeltu/ranskalainen (uudet)",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Oman luonnonkynnen geelaus YKSIVÄRINEN LAKKAUS",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvohoito ihon tarpeen mukaan",
+        "amount": 79,
+        "from": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Peruskasvohoito/ihonpuhdistus",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Muotoonleikkaus (kampaamo)",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus (kampaamo)",
+        "amount": 57,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hymyin.fi/palvelut",
     "sourceUrls": [
       "https://www.hymyin.fi/",
       "https://www.hymyin.fi/palvelut",
@@ -295,8 +375,39 @@
     "bookingUrl": "https://www.amaliabeauty.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "0449754377",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen UUSI",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi UUSI",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys hybridi UUSI",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.amaliabeauty.fi/palvelut",
     "sourceUrls": [
       "https://www.amaliabeauty.fi/yhteystiedot",
       "https://www.amaliabeauty.fi/palvelut",
@@ -321,8 +432,33 @@
     "bookingUrl": "https://www.anzelikankauneushuone.com/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys hybridi",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus uudet",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.anzelikankauneushuone.com/palvelut",
     "sourceUrls": [
       "https://www.anzelikankauneushuone.com/yhteystiedot",
       "https://www.anzelikankauneushuone.com/palvelut"
@@ -345,8 +481,15 @@
     "bookingUrl": "https://www.beautyparlour.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi UUSI",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyparlour.fi/palvelut",
     "sourceUrls": [
       "https://www.beautyparlour.fi/yhteystiedot",
       "https://www.beautyparlour.fi/palvelut"
@@ -590,8 +733,27 @@
     "bookingUrl": "https://www.varaaheti.fi/hairlekiini/fi/iisalmi_cm",
     "bookingPlatform": "varaaheti",
     "phone": "010 229 0275",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus, sis. hiusten pesun",
+        "amount": 37.9,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten muotoonleikkaus, sis. hiusten pesun",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus, sis. hiusten pesun",
+        "amount": 73,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairlekiini.fi/hinnasto/",
     "sourceUrls": [
       "https://www.hairlekiini.fi/parturi-kampaamot/iisalmi/",
       "https://www.instagram.com/hairlekiini/"

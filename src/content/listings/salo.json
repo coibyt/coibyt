@@ -164,8 +164,21 @@
     "bookingUrl": "http://www.hiusstudiosarilla.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "040 3559703",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hiusstudiosarilla.fi/palvelut",
     "sourceUrls": [
       "http://www.hiusstudiosarilla.fi/",
       "http://www.hiusstudiosarilla.fi/palvelut"

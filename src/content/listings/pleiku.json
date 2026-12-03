@@ -1508,8 +1508,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "0901 602 902",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "cat-toc-nam",
+        "label": "Cắt Tóc",
+        "amount": 70000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://dongtaybarbershop.com/",
     "sourceUrls": [
       "https://www.facebook.com/117031084734744",
       "https://www.instagram.com/dongtaybarbershop/"

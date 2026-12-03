@@ -334,8 +334,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "0203 369 3999",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Gói Massage Chân",
+        "amount": 450000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://senvanghalong.com/",
     "sourceUrls": [
       "https://www.facebook.com/107753447748139"
     ],

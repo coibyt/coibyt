@@ -180,8 +180,21 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "050 559 1414",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet poistetaan hellävaraisesti",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kiinteyttävä ja juonteita madaltava kasvohoito",
+        "amount": 94,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneuskeskusmarisa.fi/",
     "sourceUrls": [
       "https://www.kauneuskeskusmarisa.fi/"
     ],
@@ -530,8 +543,39 @@
     "bookingUrl": "https://www.studiokuus.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "041 313 6653",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus junior",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus mallinmuutos",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiokuus.fi/palvelut",
     "sourceUrls": [
       "https://www.studiokuus.fi/",
       "https://www.studiokuus.fi/palvelut",

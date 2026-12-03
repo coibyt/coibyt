@@ -85,8 +85,27 @@
     "bookingUrl": "http://www.ylojarvenhiuskulma.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "0504338228",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ylojarvenhiuskulma.fi/palvelut",
     "sourceUrls": [
       "http://www.ylojarvenhiuskulma.fi/",
       "http://www.ylojarvenhiuskulma.fi/palvelut",
@@ -171,8 +190,39 @@
     "bookingUrl": "https://www.kauneusstudiojewels.fi/ajanvaraus",
     "bookingPlatform": "timma",
     "phone": "040 687 3272",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "meikkaus",
+        "label": "Juhlameikki",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneusstudiojewels.fi/palvelut",
     "sourceUrls": [
       "https://www.kauneusstudiojewels.fi/",
       "https://www.kauneusstudiojewels.fi/palvelut",

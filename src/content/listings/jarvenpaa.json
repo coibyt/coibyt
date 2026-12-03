@@ -150,8 +150,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358504131006",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "Kuten Deluxe - kasvohoito, mutta ilman Glysal happokuorintaa",
+        "amount": 189,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kauneushuonerilla.fi/",
     "sourceUrls": [
       "https://www.kauneushuonerilla.fi/"
     ],
@@ -174,8 +181,45 @@
     "bookingUrl": "https://www.yournbh.fi/ajanvaraus",
     "bookingPlatform": "own",
     "phone": "040 7020766",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet",
+        "amount": 96,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta (60 min)",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta (60 min)",
+        "amount": 64,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.yournbh.fi/palvelut",
     "sourceUrls": [
       "https://www.yournbh.fi/",
       "https://www.instagram.com/your_neighbourhood_nails/"
@@ -682,8 +726,63 @@
     "bookingUrl": "https://www.liljanlashsstudio.fi/ajanvaraus",
     "bookingPlatform": "own",
     "phone": "0451750630",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys volyymi",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys klassinen",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsienpidennys megavolyme",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus uudet",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus ranskalainen",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet uudet yhden väri (keski pitka)",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kuumakivihieronta 60min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Aromahieronta 60min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 60 min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.liljanlashsstudio.fi/palvelut",
     "sourceUrls": [
       "https://www.liljanlashsstudio.fi/",
       "https://www.instagram.com/liljan_lash/"
@@ -870,8 +969,27 @@
     "bookingUrl": "https://varaa.timma.fi/relaxbeautycenter",
     "bookingPlatform": "timma",
     "phone": null,
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kasvohoidot",
+        "label": "BION-kasvohoito happokuorinnalla",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "HydraFacial Signature Light - kasvohoito",
+        "amount": 121,
+        "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraääni-kasvohoito kasvoille ja kaulalle",
+        "amount": 94,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.relaxing.fi/palvelut-ja-hinnat/kasvohoidot",
     "sourceUrls": [
       "https://www.relaxing.fi/",
       "https://www.relaxing.fi/palvelut-ja-hinnat"
@@ -917,8 +1035,15 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358442712534",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fantasynailstudio.com/hinnasto",
     "sourceUrls": [
       "https://www.fantasynailstudio.com/",
       "https://www.fantasynailstudio.com/hinnasto",
@@ -1015,8 +1140,33 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+3589286288",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus 7-12-v",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneleikkaus",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiosun.fi/hinnasto",
     "sourceUrls": [
       "https://www.studiosun.fi/",
       "https://www.studiosun.fi/yhteystiedot",
