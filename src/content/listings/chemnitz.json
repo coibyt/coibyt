@@ -1,0 +1,801 @@
+[
+  {
+    "id": "shiva-day-spa-chemnitz",
+    "name": "Shiva Day Spa",
+    "area": "chemnitz",
+    "address": "Tschaikowskistraße 48, 09130 Chemnitz",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://www.shiva-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 371 27394195",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.shiva-kosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.836311,
+    "lng": 12.938642
+  },
+  {
+    "id": "majaveda-chemnitz",
+    "name": "Majaveda",
+    "area": "chemnitz",
+    "address": "Chemnitzer Str. 20, 09228 Chemnitz",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.majaveda.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 37200709083",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.majaveda.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.879036,
+    "lng": 12.870269,
+    "facebook": "https://www.facebook.com/Majaveda"
+  },
+  {
+    "id": "patty-thai-massage-chemnitz",
+    "name": "Patty Thai Massage",
+    "area": "chemnitz",
+    "address": "Webergasse 1, 09111 Chemnitz",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.patty-thai-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 371 64636544",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.patty-thai-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.833588,
+    "lng": 12.919085,
+    "facebook": "https://www.facebook.com/104596170957115"
+  },
+  {
+    "id": "wolke-7-beauty-wellness-chemnitz",
+    "name": "Wolke 7 - Beauty & Wellness",
+    "area": "chemnitz",
+    "address": "Rößlerstraße 7, 09120 Chemnitz",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://wolke7-chemnitz.de/preisliste/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 39859958",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://wolke7-chemnitz.de/preisliste/",
+      "https://www.instagram.com/wolke.7"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.816772,
+    "lng": 12.914696,
+    "facebook": "https://www.facebook.com/p/Wolke-7-Beauty-Wellness-100063724173331"
+  },
+  {
+    "id": "thaimassagen-chemnitz",
+    "name": "Thaimassagen-Chemnitz",
+    "area": "chemnitz",
+    "address": "Stollberger Str. 131, 09119 Chemnitz",
+    "services": [
+      "massage"
+    ],
+    "website": "https://thaimassagen-chemnitz.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thaimassagen-chemnitz.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.811146,
+    "lng": 12.896943
+  },
+  {
+    "id": "beauty-and-wellart-oase-chemnitz",
+    "name": "Beauty And Wellart Oase",
+    "area": "chemnitz",
+    "address": "Schönherrstraße 8, 09113 Chemnitz",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-wellart-oase.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 371 8080800",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beauty-wellart-oase.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.850773,
+    "lng": 12.921264
+  },
+  {
+    "id": "dubai-beauty-kosmetikstudio-chemnitz",
+    "name": "Dubai Beauty Kosmetikstudio",
+    "area": "chemnitz",
+    "address": "Hilbersdorfer Straße 40, 09131 Chemnitz",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.dubai-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 12962303",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dubai-beauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.852795,
+    "lng": 12.941855
+  },
+  {
+    "id": "kosmetik-rabenstein-chemnitz",
+    "name": "Kosmetik Rabenstein",
+    "area": "chemnitz",
+    "address": "Oberfrohnaer Straße 93, 09117 Chemnitz",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.kosmetik-rabenstein.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 371 27246383",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetik-rabenstein.de/",
+      "https://www.instagram.com/kosmetik_rabenstein"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.829002,
+    "lng": 12.825101,
+    "facebook": "https://www.facebook.com/KosmetikRabenstein/v"
+  },
+  {
+    "id": "sturmfrei-cut-and-style-chemnitz",
+    "name": "Sturmfrei Cut And Style",
+    "area": "chemnitz",
+    "address": "Jagdschänkenstraße 13, 09117 Chemnitz",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.sturmfrei-friseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 371 23458362",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sturmfrei-friseur.de/",
+      "https://www.instagram.com/sturmfrei.cut.style",
+      "https://www.tiktok.com/@sturmfrei.cut.style"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.813267,
+    "lng": 12.841454,
+    "facebook": "https://www.facebook.com/Sturmfrei.cut.style"
+  },
+  {
+    "id": "najade-beauty-chemnitz",
+    "name": "Najade Beauty",
+    "area": "chemnitz",
+    "address": "Weststraße 34, 09112 Chemnitz",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://najade-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 371 3677688",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Diamant-Microdermabrasion",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung Deluxe",
+        "amount": 53,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://najade-beauty.de/",
+    "sourceUrls": [
+      "https://najade-beauty.de/",
+      "https://www.instagram.com/najadebeauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.832531,
+    "lng": 12.903234,
+    "facebook": "https://www.facebook.com/najadebeauty"
+  },
+  {
+    "id": "institut-fuer-aesthetische-kosmetik-chemnitz",
+    "name": "Institut für Ästhetische Kosmetik",
+    "area": "chemnitz",
+    "address": "Theodor-Körner-Platz 12, 09130 Chemnitz",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikinstitut-chemnitz.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 371 4790848",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetikinstitut-chemnitz.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.835541,
+    "lng": 12.936078,
+    "facebook": "https://www.facebook.com/1475741369398740"
+  },
+  {
+    "id": "hautgefuehl-kosmetik-chemnitz-by-rost-vasko-chemnitz",
+    "name": "Hautgefühl Kosmetik Chemnitz By Rost- Vasko",
+    "area": "chemnitz",
+    "address": "Further Straße 30, 09113 Chemnitz",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.xn--kosmetik-hautgefhl-16b.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 46553004",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellac Naturnagelverstärkung",
+        "amount": 44,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.xn--kosmetik-hautgefhl-16b.de/leistungen/nagel-u-fusspflege",
+    "sourceUrls": [
+      "https://www.xn--kosmetik-hautgefhl-16b.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.849056,
+    "lng": 12.926491
+  },
+  {
+    "id": "kosmetikoase-kirchberger-kosmetiksalon-chemnitz",
+    "name": "Kosmetikoase Kirchberger Kosmetiksalon",
+    "area": "chemnitz",
+    "address": "Yorckstraße 14, 09130 Chemnitz",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://permanent-make-up-chemnitz.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 371 4028540",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://permanent-make-up-chemnitz.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.83231,
+    "lng": 12.954398
+  },
+  {
+    "id": "nici-beauty-chemnitz",
+    "name": "Nici Beauty",
+    "area": "chemnitz",
+    "address": "Hainstraße 62, 09130 Chemnitz",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.nici-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 179 4703819",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nici-beauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.837852,
+    "lng": 12.934529
+  },
+  {
+    "id": "siribeauty-chemnitz",
+    "name": "Siribeauty",
+    "area": "chemnitz",
+    "address": "Zschopauer Straße 134, 09126 Chemnitz",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.siribeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 171 1917685",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://siribeauty.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.8209,
+    "lng": 12.938788,
+    "facebook": "https://www.facebook.com/102316451490792"
+  },
+  {
+    "id": "haarroyal-friseure-chemnitz",
+    "name": "HaarRoyal Friseure",
+    "area": "chemnitz",
+    "address": "Zwickauer Str. 296, 09116 Chemnitz",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "https://haarroyal-friseure.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 371 2622099",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 52.5,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen Oberkopf",
+        "amount": 33,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen ganzer Kopf",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://haarroyal-friseure.de/preise/",
+    "sourceUrls": [
+      "https://haarroyal-friseure.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.819202,
+    "lng": 12.867668,
+    "facebook": "https://www.facebook.com/285258155488731"
+  },
+  {
+    "id": "friseursalon-keller-chemnitz",
+    "name": "Friseursalon Keller",
+    "area": "chemnitz",
+    "address": "Arno-Schreiter-Straße 5, 09123 Chemnitz",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://friseure-keller.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 371 3396321",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 34,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, selber Föhnen",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen/Legen",
+        "amount": 23,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://friseure-keller.de/",
+    "sourceUrls": [
+      "http://friseure-keller.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.7906,
+    "lng": 12.902745,
+    "facebook": "https://www.facebook.com/friseursalonkeller"
+  },
+  {
+    "id": "de-flodde-schere-chemnitz",
+    "name": "De Flodde Schere",
+    "area": "chemnitz",
+    "address": "Yorckstraße 9, 09130 Chemnitz",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.de-flodde-schere.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 371 4011507",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.de-flodde-schere.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.832188,
+    "lng": 12.95396
+  },
+  {
+    "id": "salon-landrock-chemnitz",
+    "name": "Salon Landrock",
+    "area": "chemnitz",
+    "address": "Jahnstraße 23, 09126 Chemnitz",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://friseur-chemnitz.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 371 35565001",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseur-chemnitz.com/",
+      "https://www.instagram.com/salonlandrock"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.827591,
+    "lng": 12.939089,
+    "facebook": "https://www.facebook.com/salon.landrock"
+  },
+  {
+    "id": "friseursalon-haar-scharf-chemnitz",
+    "name": "Friseursalon HAAR SCHARF",
+    "area": "chemnitz",
+    "address": "Straße der Nationen 124, 09113 Chemnitz",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.haarscharf-chemnitz.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 371 420854",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt & Styling",
+        "amount": 94.5,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Scherenhaarschnitt",
+        "amount": 52,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Scherenhaarschnitt & Massage",
+        "amount": 57,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://haarscharf-chemnitz.de/preise/",
+    "sourceUrls": [
+      "https://haarscharf-chemnitz.de/",
+      "https://www.instagram.com/haarscharfchemnitz"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.846268,
+    "lng": 12.931298,
+    "facebook": "https://www.facebook.com/haarscharfchemnitz"
+  },
+  {
+    "id": "salon-strubbelpeter-chemnitz",
+    "name": "Salon Strubbelpeter",
+    "area": "chemnitz",
+    "address": "Gornauer Str. 57, 09125 Chemnitz",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.strubbelpeter-chemnitz.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 371 512103",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Je nach Ansatzlänge und Materialeinsatz",
+        "amount": 42.4,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haubensträhnen, Foliensträhnen",
+        "amount": 46.2,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden",
+        "amount": 20.1,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.strubbelpeter-chemnitz.de/preise/",
+    "sourceUrls": [
+      "https://www.strubbelpeter-chemnitz.de/",
+      "https://www.instagram.com/salon_strubbelpeter"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.799355,
+    "lng": 12.949973,
+    "facebook": "https://www.facebook.com/Salon-Strubbelpeter-539089806219946"
+  },
+  {
+    "id": "haarwerk-chemnitz",
+    "name": "Haarwerk",
+    "area": "chemnitz",
+    "address": "Bahnhofstraße 53, 09111 Chemnitz",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarwerk-chemnitz.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 371 66655660",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haarwerk-chemnitz.de/",
+      "https://www.instagram.com/haarwerk_chemnitz"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.830242,
+    "lng": 12.920823,
+    "facebook": "https://www.facebook.com/profile.php?id=100090458857185"
+  },
+  {
+    "id": "biosthetik-team-claus-chemnitz",
+    "name": "Biosthetik Team Claus",
+    "area": "chemnitz",
+    "address": "Ludwigstraße 22, 09113 Chemnitz",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://biosthetikteam.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 371 584493",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt & Styling für Ihn n.A",
+        "amount": 46.2,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Klassische Haarfarben n.A",
+        "amount": 55.3,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnentechniken n.A",
+        "amount": 70.1,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://biosthetikteam.de/preise",
+    "sourceUrls": [
+      "https://biosthetikteam.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.843105,
+    "lng": 12.906643
+  },
+  {
+    "id": "sulashes-chemnitz",
+    "name": "SuLashes Chemnitz",
+    "area": "chemnitz",
+    "address": "Elisenstraße 11, 09111 Chemnitz",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://sulasheschemnitz.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sulasheschemnitz.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.843494,
+    "lng": 12.927675,
+    "facebook": "https://www.facebook.com/529454703592795"
+  },
+  {
+    "id": "kosmetikstudio-und-nagelstudio-excellence-chemnitz",
+    "name": "Kosmetikstudio und Nagelstudio Excellence",
+    "area": "chemnitz",
+    "address": "Walter-Oertel-Straße 24, 09112 Chemnitz",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.nagelstudio-excellence.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/293393/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Mikrodermabrasion",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nagelstudio-excellence.de/",
+    "sourceUrls": [
+      "https://nagelstudio-excellence.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.83432,
+    "lng": 12.9037,
+    "facebook": "https://www.facebook.com/496583000362527",
+    "embed": true
+  },
+  {
+    "id": "handsome-nagelstudio-chemnitz",
+    "name": "Handsome Nagelstudio",
+    "area": "chemnitz",
+    "address": "Chemnitzer Str. 45, 09224 Chemnitz",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://handsome-nagelstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 50148933",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit UV-Lack (Haltbarkeit 10-20 Tage)",
+        "amount": 34,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://handsome-nagelstudio.de/Leistungen-und-Preise/",
+    "sourceUrls": [
+      "https://handsome-nagelstudio.de/",
+      "https://www.instagram.com/handsomenagelstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.812378,
+    "lng": 12.797361,
+    "facebook": "https://www.facebook.com/Handsome.Nagelstudio"
+  },
+  {
+    "id": "nagelstudio-nails-by-franzi-nageldesign-chemnitz",
+    "name": "Nagelstudio Nails by Franzi - Nageldesign Chemnitz",
+    "area": "chemnitz",
+    "address": "Pleißaer Str. 13a, 09224 Chemnitz",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.Nails-by-Franzi.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 33987111",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Handbad, Peeling und Massage:",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.nageldesign-chemnitz.de/leistungen-nagelstudio-chemnitz/preise-nagelstudio-chemnitz-gruena/",
+    "sourceUrls": [
+      "http://www.nageldesign-chemnitz.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.813984,
+    "lng": 12.791386,
+    "facebook": "https://www.facebook.com/NailsByFranzi"
+  },
+  {
+    "id": "nagelstudio-seal-and-shine-chemnitz",
+    "name": "Nagelstudio Seal And Shine",
+    "area": "chemnitz",
+    "address": "Bernhardstraße 99, 09126 Chemnitz",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://nagelstudiosealandshine.bookinbeautiful.de/r/Y4DRRY",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 2250879",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nagelstudiosealandshine.bookinbeautiful.de/",
+      "https://www.instagram.com/nagelstudio_seal_and_shine"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.830048,
+    "lng": 12.948972
+  },
+  {
+    "id": "conceptmay-cosmetic-chemnitz",
+    "name": "Conceptmay Cosmetic",
+    "area": "chemnitz",
+    "address": "Weststraße 18, 09112 Chemnitz",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://conceptmay.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 4915221876616",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://conceptmay.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.832973,
+    "lng": 12.906255
+  }
+]

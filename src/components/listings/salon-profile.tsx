@@ -21,7 +21,10 @@ import { DirectoryMap } from "@/components/listings/directory-map";
 import { varaaaiMapBusinesses } from "@/lib/listings/varaaai-map";
 import {
   LISTING_STRINGS,
+  FROM_LABEL,
   MARKETS,
+  countryOf,
+  directorySeo,
   PLATFORM_NAME,
   PROFILE_STRINGS,
   REFERENCE_STRINGS,
@@ -34,12 +37,14 @@ import {
   fmtMoney,
   bannerFor,
   mapFocus,
+  isDirectoryLocale,
   langOf,
   nearbyListings,
   pagePath,
   placeName,
   profilePath,
   serviceName,
+  type Lang,
   type MarketId,
 } from "@/lib/listings";
 
@@ -53,12 +58,21 @@ const APPROX = {
   vi: { street: "Vị trí gần đúng trên đường này. Hãy xem số nhà ở địa chỉ.", area: "Chưa có vị trí của tiệm này trên bản đồ. Hãy xem địa chỉ." },
   en: { street: "Approximate: the pin shows the street. See the address for the number.", area: "This salon isn't on the map yet. See the address." },
   fi: { street: "Likimääräinen sijainti kadulla. Tarkista numero osoitteesta.", area: "Salonki ei ole vielä kartalla. Katso osoite." },
+  de: { street: "Ungefähre Lage: Die Nadel zeigt die Straße. Die Hausnummer steht in der Adresse.", area: "Dieser Salon ist noch nicht auf der Karte. Bitte beachten Sie die Adresse." },
 } as const;
 
 export type ProfileParams = Promise<{ locale: string; id: string }>;
 
+/** Owners in Germany can ask for changes or removal without an account. */
+const CHANGE: Record<Lang, string> = {
+  vi: "Yêu cầu sửa hoặc xóa thông tin của tiệm",
+  en: "Ask us to change or remove this information",
+  fi: "Pyydä muuttamaan tai poistamaan nämä tiedot",
+  de: "Angaben ändern oder löschen lassen",
+};
+
 function load(marketId: MarketId, p: { locale: string; id: string }) {
-  if (!(SEO_LOCALES as readonly string[]).includes(p.locale)) return null;
+  if (!isDirectoryLocale(p.locale)) return null;
   const m = MARKETS[marketId];
   const l = findListing(m, p.id);
   return l ? { m, l, lang: langOf(p.locale) } : null;
@@ -72,13 +86,13 @@ export async function profileMetadata(marketId: MarketId, params: ProfileParams)
   const title = PROFILE_STRINGS[lang].title(l.name);
   const services = l.services.map((s) => serviceName(m, s, lang)).join(", ");
   const amounts = l.prices.map((x) => x.amount);
-  const from = amounts.length ? ` ${lang === "fi" ? "Alk." : lang === "en" ? "From" : "Từ"} ${fmtMoney(Math.min(...amounts), m.currency, lang)}.` : "";
+  const from = amounts.length ? ` ${lang === "fi" ? "Alk." : lang === "en" ? "From" : lang === "de" ? "Ab" : "Từ"} ${fmtMoney(Math.min(...amounts), m.currency, lang)}.` : "";
   const description = metaDescription(`${l.name}, ${l.address}. ${services}.${from}`);
   const path = profilePath(m, l.id);
   return {
     title: { absolute: title },
     description,
-    alternates: alternatesFor(path, p.locale),
+    ...directorySeo(m, path, p.locale),
     openGraph: { title, description, url: localizedUrl(p.locale, path), siteName: "VaraaAi", type: "website", images: [ogImage(p.locale)] },
   };
 }
@@ -87,12 +101,14 @@ const OPEN_DATA = {
   vi: "Tiệm này chưa nhận lịch qua VaraaAi. Thông tin từ dữ liệu mở Overture Maps.",
   en: "This salon doesn't take bookings through VaraaAi yet. The details come from Overture Maps open data.",
   fi: "Tämä salonki ei vielä ota varauksia VaraaAin kautta. Tiedot ovat avoimesta Overture Maps -aineistosta.",
+  de: "Dieser Salon nimmt noch keine Buchungen über VaraaAi an. Die Angaben stammen aus den offenen Daten von Overture Maps.",
 } as const;
 
 const PHONE_OR_FACEBOOK = {
   vi: "Tiệm chưa có đặt lịch online. Hãy gọi điện hoặc nhắn tin cho tiệm trên Facebook.",
   en: "The salon has no online booking. Call it or message it on Facebook.",
   fi: "Salongilla ei ole verkkovarausta. Soita tai lähetä viesti Facebookissa.",
+  de: "Der Salon hat keine Online-Buchung. Rufen Sie an oder schreiben Sie ihm auf Facebook.",
 } as const;
 
 // For a salon whose only page is on Facebook.
@@ -100,12 +116,14 @@ const FACEBOOK_ONLY = {
   vi: "Tiệm chưa có đặt lịch online. Hãy nhắn tin cho tiệm trên Facebook.",
   en: "The salon has no online booking. Message it on Facebook.",
   fi: "Salongilla ei ole verkkovarausta. Lähetä salongille viesti Facebookissa.",
+  de: "Der Salon hat keine Online-Buchung. Schreiben Sie ihm auf Facebook.",
 } as const;
 
 const SEE_WEBSITE = {
   vi: "Xem cách đặt lịch trên website của tiệm, hoặc liên hệ trực tiếp với tiệm.",
   en: "See how to book on the salon's website, or contact the salon directly.",
   fi: "Katso varausohjeet salongin verkkosivuilta tai ota yhteyttä suoraan salonkiin.",
+  de: "Wie Sie buchen, steht auf der Website des Salons. Oder wenden Sie sich direkt an den Salon.",
 } as const;
 
 export async function SalonProfile({ marketId, params }: { marketId: MarketId; params: ProfileParams }) {
@@ -137,7 +155,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
     name: l.name,
     url: localizedUrl(p.locale, profilePath(m, l.id)),
     ...(l.website ? { sameAs: [l.website] } : {}),
-    address: { "@type": "PostalAddress", streetAddress: l.address, addressCountry: m.currency === "EUR" ? "FI" : "VN" },
+    address: { "@type": "PostalAddress", streetAddress: l.address, addressCountry: countryOf(m) },
     ...(typeof l.lat === "number" && typeof l.lng === "number" && !l.approx ? { geo: { "@type": "GeoCoordinates", latitude: l.lat, longitude: l.lng } } : {}),
     ...(l.phone ? { telephone: l.phone } : {}),
   };
@@ -265,7 +283,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
                           <li key={x.label} className="flex items-center justify-between gap-3 py-1.5">
                             <span className="text-ink-700">{x.label}</span>
                             <span className="shrink-0 font-semibold text-ink-900">
-                              {x.from ? (lang === "fi" ? "alk. " : lang === "en" ? "from " : "từ ") : ""}
+                              {x.from ? `${FROM_LABEL[lang]} ` : ""}
                               {fmtMoney(x.amount, m.currency, lang)}
                             </span>
                           </li>
@@ -339,6 +357,13 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
           >
             {s.claimCta} →
           </TrackLink>
+          {countryOf(m) === "DE" && (
+            <p className="mt-4 text-sm">
+              <Link href="/support" className="text-primary-100 underline underline-offset-4 hover:text-white">
+                {CHANGE[lang]}
+              </Link>
+            </p>
+          )}
         </section>
       </div>
     </div>

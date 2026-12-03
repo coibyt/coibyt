@@ -1,0 +1,1520 @@
+[
+  {
+    "id": "tawan-traditional-thai-massage-essen",
+    "name": "Tawan Traditional Thai Massage",
+    "area": "essen",
+    "address": "Rellinghauser Straße 123, 45128 Essen",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.tawan-thai-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 47614982",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tawan-thai-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.442657,
+    "lng": 7.017627
+  },
+  {
+    "id": "kinery-thai-massage-essen",
+    "name": "Kinery Thai Massage",
+    "area": "essen",
+    "address": "Gutenbergstraße 17, 45128 Essen",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.kinery.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 76504108",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kinery.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.4468,
+    "lng": 7.015274
+  },
+  {
+    "id": "baan-thai-wellness-essen",
+    "name": "Baan Thai Wellness",
+    "area": "essen",
+    "address": "Mülheimer Str. 51, 45145 Essen",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.baan-thai-wellness.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 79916008",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.baan-thai-wellness.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.446083,
+    "lng": 6.975803,
+    "facebook": "https://www.facebook.com/269202699792171"
+  },
+  {
+    "id": "baan-rai-thai-massage-essen",
+    "name": "Baan Rai Thai Massage",
+    "area": "essen",
+    "address": "Oberstraße 50, 45134 Essen",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.baanrai-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 45556869",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.baanrai-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.424179,
+    "lng": 7.038541
+  },
+  {
+    "id": "golden-malai-thaimassage-essen",
+    "name": "Golden Malai Thaimassage",
+    "area": "essen",
+    "address": "Gemarkenstraße 130, 45147 Essen",
+    "services": [
+      "massage"
+    ],
+    "website": "https://golden-malai-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 74934500",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Deeptissue-Ölmassage mit Fußbad 60 Minuten",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thailändische Fuß- und Beinmassage (mit Fußbad) 60 Minuten",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://golden-malai-thaimassage.de/",
+    "sourceUrls": [
+      "https://golden-malai-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.440399,
+    "lng": 6.987264,
+    "facebook": "https://www.facebook.com/golden.malai.thaimassage"
+  },
+  {
+    "id": "thai-you-veda-essen",
+    "name": "Thai You Veda",
+    "area": "essen",
+    "address": "Goldschmidtstraße 121, 45127 Essen",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thaiyouveda.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 45852895",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Wellness Öl-Massagen 60 Minuten",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Kräuterstempel-Massagen / Hot-Stone-Massagen 60 Minuten",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thaiyouveda.de/leistungen/preise/",
+    "sourceUrls": [
+      "https://www.thaiyouveda.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.462845,
+    "lng": 7.018658
+  },
+  {
+    "id": "hydra-spa-massagestudio-essen",
+    "name": "Hydra-spa Massagestudio",
+    "area": "essen",
+    "address": "Kunigundastraße 22, 45131 Essen",
+    "services": [
+      "massage"
+    ],
+    "website": "https://hydra-spa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 173 5405858",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Lomi-Lomi-Massage 60 Min. ·",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hydra-spa.de/massage-essen/",
+    "sourceUrls": [
+      "https://hydra-spa.de/",
+      "https://www.instagram.com/hydraspa_essen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.431335,
+    "lng": 7.008875
+  },
+  {
+    "id": "na-thai-studio-essen",
+    "name": "Na Thai Studio",
+    "area": "essen",
+    "address": "Rüttenscheider Straße 272, 45131 Essen",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.nathaistudio-massage.de/standorte-massagen-essen-ruettenscheid-massagen-kupferdreh.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 6158231",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nathaistudio-massage.de/standorte-massagen-essen-ruettenscheid-massagen-kupferdreh.html",
+      "https://www.instagram.com/nathai.essen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.423325,
+    "lng": 7.001329
+  },
+  {
+    "id": "nuad-thai-essen",
+    "name": "Nuad Thai",
+    "area": "essen",
+    "address": "Himmelpforten 6, 45359 Essen",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.meethaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 29394094",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Fuß/Bein-Massage 60 min",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Fuß/Rücken-Massage 60 min",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thaimassage 60 min",
+        "amount": 53,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.meethaimassage.de/preise/",
+    "sourceUrls": [
+      "https://www.meethaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.474361,
+    "lng": 6.913803
+  },
+  {
+    "id": "wandee-thai-traditional-massage-essen",
+    "name": "Wandee Thai Traditional Massage",
+    "area": "essen",
+    "address": "Hufelandstraße 58, 45147 Essen",
+    "services": [
+      "massage"
+    ],
+    "website": "https://wandeethaimassage-essen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 50722944",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://wandeethaimassage-essen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.43642,
+    "lng": 6.99118
+  },
+  {
+    "id": "linear-hair-essen",
+    "name": "Linear Hair",
+    "area": "essen",
+    "address": "Rüttenscheider Straße 92, 45130 Essen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.Linear-Hair.de/",
+    "bookingUrl": "https://phorest.com/book/salons/linearhairdrge",
+    "bookingPlatform": "other",
+    "phone": "+49 201 7220290",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Beratung & Föhnen S/M",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Beratung & Föhnen L",
+        "amount": 43,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Classic Highlights/ Strähnen",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://linear-hair.de/preise/",
+    "sourceUrls": [
+      "https://linear-hair.de/",
+      "https://www.instagram.com/linear_hair92"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.43549,
+    "lng": 7.004801,
+    "embed": true
+  },
+  {
+    "id": "morante-frisuren-mit-kopf-intercoiffure-essen",
+    "name": "Morante Frisuren Mit Kopf Intercoiffure",
+    "area": "essen",
+    "address": "Abteistraße 11, 45239 Essen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.morante.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 493909",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://morante.de/",
+      "https://www.instagram.com/morantehair"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.387619,
+    "lng": 7.001472,
+    "facebook": "https://www.facebook.com/Morantehair"
+  },
+  {
+    "id": "beautex-hairlounge-essen",
+    "name": "Beautex hairlounge",
+    "area": "essen",
+    "address": "Kasteienstraße 4, 45127 Essen",
+    "services": [
+      "wimpernverlaengerung",
+      "friseur"
+    ],
+    "website": "http://www.beautex-friseure.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 75847025",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "New Style - Waschen + Föhnen + Styling",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage / Ombre",
+        "amount": 180,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe Ansatz",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://beautex-friseure.de/preise/",
+    "sourceUrls": [
+      "https://beautex-friseure.de/",
+      "https://www.instagram.com/beautexfriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.458813,
+    "lng": 7.012558,
+    "facebook": "https://www.facebook.com/695395970837356"
+  },
+  {
+    "id": "wow-effect-by-n-c-essen",
+    "name": "WOW Effect by N.C",
+    "area": "essen",
+    "address": "Altenessener Str. 400, 45329 Essen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.woweffectbync.de/",
+    "bookingUrl": "https://phorest.com/book/salons/woweffectbyncughaftungsbeschra",
+    "bookingPlatform": "other",
+    "phone": "+49 201 80676537",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.woweffectbync.de/",
+      "https://www.instagram.com/woweffectbync",
+      "https://www.tiktok.com/@woweffectbync"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.497765,
+    "lng": 7.008198,
+    "facebook": "https://www.facebook.com/woweffectbync",
+    "embed": true
+  },
+  {
+    "id": "haircrew-essen",
+    "name": "Haircrew",
+    "area": "essen",
+    "address": "Holsterhauser Straße 54, 45147 Essen",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.haircrew-essen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 85091857",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haircrew-essen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.441952,
+    "lng": 6.997318
+  },
+  {
+    "id": "ilkas-hair-concept-essen",
+    "name": "Ilkas Hair-concept",
+    "area": "essen",
+    "address": "Klapperstraße 33, 45277 Essen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.ilkas-hair-concept.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 17163177",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen Oberkopf",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen komplett",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.ilkas-hair-concept.de/preisliste/",
+    "sourceUrls": [
+      "https://www.ilkas-hair-concept.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.419727,
+    "lng": 7.077849,
+    "facebook": "https://www.facebook.com/Mondscheinfrisuren"
+  },
+  {
+    "id": "hair-by-hair-zweithaarstudio-essen",
+    "name": "Hair By Hair Zweithaarstudio",
+    "area": "essen",
+    "address": "Girardetstraße 8, 45131 Essen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairbyhair-bakir.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 45856075",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairbyhair-bakir.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.430874,
+    "lng": 7.005718,
+    "facebook": "https://www.facebook.com/hairbyhairbakir"
+  },
+  {
+    "id": "schnittstelle-gute-koepfe-essen",
+    "name": "Schnittstelle - Gute Köpfe",
+    "area": "essen",
+    "address": "Gummertstraße 2, 45131 Essen",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://schnittstelle-essen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 792282",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://schnittstelle-essen.de/",
+      "https://www.instagram.com/schnittstelle_essen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.427353,
+    "lng": 7.002991,
+    "facebook": "https://www.facebook.com/Schnittstelle-Gute-K%C3%B6pfe-109953725754164"
+  },
+  {
+    "id": "haarstudio-birkenbach-essen",
+    "name": "Haarstudio Birkenbach",
+    "area": "essen",
+    "address": "Fischlaker Str. 2, 45239 Essen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarstudio-britta-borch.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 404258",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haarstudio-britta-borch.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.38599,
+    "lng": 7.026326,
+    "facebook": "https://www.facebook.com/HaarstudioBrittaBorch"
+  },
+  {
+    "id": "unser-frisurenstudio-essen",
+    "name": "Unser Frisurenstudio",
+    "area": "essen",
+    "address": "Huestraße 109, 45309 Essen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.unser-frisurenstudio.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 290736",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden und fönen",
+        "amount": 43,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Kurzhaar mit waschen, schneiden und wenig fönen komplett",
+        "amount": 35.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarfarbe Ansatz",
+        "amount": 28.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://unser-frisurenstudio.de/",
+    "sourceUrls": [
+      "https://unser-frisurenstudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.48497,
+    "lng": 7.063338
+  },
+  {
+    "id": "matahaari-essen",
+    "name": "Matahaari",
+    "area": "essen",
+    "address": "Heisinger Str. 468, 45259 Essen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.matahaari.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 4503550",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://matahaari.de/",
+      "https://www.instagram.com/matahaari_frisuren"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.404659,
+    "lng": 7.064308,
+    "facebook": "https://www.facebook.com/134391296608506"
+  },
+  {
+    "id": "studio-20-essen",
+    "name": "Studio 20",
+    "area": "essen",
+    "address": "Zweigertstraße 20, 45130 Essen",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://studio20-essen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 7203326",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Fönen",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 49,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://studio20-essen.de/",
+    "sourceUrls": [
+      "https://studio20-essen.de/",
+      "https://www.instagram.com/studio20_essen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.437458,
+    "lng": 7.003428,
+    "facebook": "https://www.facebook.com/search/top"
+  },
+  {
+    "id": "olivia-risthaus-haare-make-up-essen",
+    "name": "Olivia Risthaus Haare make Up",
+    "area": "essen",
+    "address": "Landsberger Straße 2B, 45219 Essen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.oliviaristhaus.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 29.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.oliviaristhaus.de/",
+    "sourceUrls": [
+      "https://www.oliviaristhaus.de/",
+      "https://www.instagram.com/oliviaristhaushaare"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.360512,
+    "lng": 6.934577,
+    "facebook": "https://www.facebook.com/Olivia-Risthaus-Haare-Make-Up-431315303893829"
+  },
+  {
+    "id": "stamou-maria-friseur-biosthetik-haarpflege-cut-col-essen",
+    "name": "Stamou Maria Friseur Biosthetik Haarpflege Cut & Color",
+    "area": "essen",
+    "address": "Rabenhorst 47, 45355 Essen",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.friseur-cut-color.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 3194230",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-cut-color.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.467098,
+    "lng": 6.931823
+  },
+  {
+    "id": "haarschneidehaeuschen-essen",
+    "name": "Haarschneidehäuschen",
+    "area": "essen",
+    "address": "Schwarze Straße 48, 45326 Essen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://haarschneidehaeuschen.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Trocken schneiden",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "7-12 Jahre, waschen, schneiden, trocknen",
+        "amount": 23.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "13-17 Jahre, waschen, schneiden, trocknen",
+        "amount": 31.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.haarschneidehaeuschen.de/",
+    "sourceUrls": [
+      "https://www.haarschneidehaeuschen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.493538,
+    "lng": 7.017616
+  },
+  {
+    "id": "laser-forum-essen",
+    "name": "Laser Forum Essen",
+    "area": "essen",
+    "address": "Theaterplatz 1, 45127 Essen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.lf-essen.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 1892998",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lf-essen.de",
+      "https://www.instagram.com/laser.forum.essen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.454441,
+    "lng": 7.01246
+  },
+  {
+    "id": "ministry-of-beauty-essen",
+    "name": "Ministry Of Beauty",
+    "area": "essen",
+    "address": "Frankenstraße 145, 45134 Essen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.ministry-of-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 2140536",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ministry-of-beauty.de/",
+      "https://www.instagram.com/ministry.of.beauty.essen",
+      "https://www.tiktok.com/@ministry.of.beauty.essen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.424744,
+    "lng": 7.039819,
+    "facebook": "https://www.facebook.com/people/Ministryofbeautyessen/61558056797941"
+  },
+  {
+    "id": "salon-headquarter-essen",
+    "name": "Salon Headquarter",
+    "area": "essen",
+    "address": "Rüttenscheider Straße 182, 45131 Essen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon-headquarter.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 64938585",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damenschnitt",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-headquarter.de/",
+    "sourceUrls": [
+      "https://www.salon-headquarter.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.428211,
+    "lng": 7.002734,
+    "facebook": "https://www.facebook.com/people/Salon-Headquarter/100063698312088"
+  },
+  {
+    "id": "sena-kosmetik-essen",
+    "name": "Sena Kosmetik",
+    "area": "essen",
+    "address": "Lindenallee 79, 45127 Essen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://sena-kosmetik.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/sena-kosmetik/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 177 8762879",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "MICRODERMABRASION BASIC (ca.60min)",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "MICRONEEDLING BASIC (ca.50min)",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial (ca.45Min)",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sena-kosmetik.de/preise/",
+    "sourceUrls": [
+      "https://sena-kosmetik.de/",
+      "https://www.instagram.com/sena_kosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.456623,
+    "lng": 7.007432,
+    "embed": false
+  },
+  {
+    "id": "amelung-aesthetics-essen",
+    "name": "Amelung Aesthetics",
+    "area": "essen",
+    "address": "Richterstraße 14, 45143 Essen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://amelung-aesthetics.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 92390320",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://amelung-aesthetics.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.45789,
+    "lng": 6.981576,
+    "facebook": "https://www.facebook.com/AmelungAesthetics"
+  },
+  {
+    "id": "anni-kohlhase-make-up-und-skincare-essen",
+    "name": "Anni Kohlhase Make Up Und Skincare",
+    "area": "essen",
+    "address": "Gemarkenstraße 87, 45147 Essen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://annikohlhase.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.annikohlhase.com/",
+      "https://www.instagram.com/annikohlhase_mua"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.440964,
+    "lng": 6.991087,
+    "facebook": "https://www.facebook.com/AnniMUA"
+  },
+  {
+    "id": "beauty-box-essen",
+    "name": "Beauty Box Essen",
+    "area": "essen",
+    "address": "Am Lünink 52, 45239 Essen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.beauty-box-essen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 99969681",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beauty-box-essen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.387489,
+    "lng": 7.031073
+  },
+  {
+    "id": "casa-cosmetica-kosmetiksalon-essen",
+    "name": "Casa Cosmetica Kosmetiksalon",
+    "area": "essen",
+    "address": "Himmelpforten 12, 45359 Essen",
+    "services": [
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "https://www.casa-cosmetica-essen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 8157575",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Wellnessgesichtsbehandlung (90 min)",
+        "amount": 94,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Basisbehandlung für Stammkunden (60 min)",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion (60 min)",
+        "amount": 109,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Tages-Make-up",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Braut-Make-up",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.casa-cosmetica-essen.de/kosmetik/",
+    "sourceUrls": [
+      "https://www.casa-cosmetica-essen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.474133,
+    "lng": 6.913504
+  },
+  {
+    "id": "delfin-beauty-essen",
+    "name": "Delfin Beauty Essen",
+    "area": "essen",
+    "address": "Zweigertstraße 29, 45130 Essen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.delfinbeauty-essen.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/delfin-beauty-salon-45130-essen-ruttenscheid",
+    "bookingPlatform": "planity",
+    "phone": "+49 151 66357777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.delfinbeauty-essen.de/",
+      "https://www.instagram.com/delfinkosmetikstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.436825,
+    "lng": 7.00234,
+    "facebook": "https://www.facebook.com/248262188861882",
+    "embed": true
+  },
+  {
+    "id": "cutiebeauty-essen",
+    "name": "Cutiebeauty",
+    "area": "essen",
+    "address": "Frankenstraße 235, 45134 Essen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.cutiebeauty.de/",
+    "bookingUrl": "https://cutiebeauty.belbo.com/termin",
+    "bookingPlatform": "other",
+    "phone": "+49 172 6657000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cutiebeauty.de/",
+      "https://www.instagram.com/cutiebeauty.atelier"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.422493,
+    "lng": 7.028839,
+    "facebook": "https://www.facebook.com/cutiebeauty.atelier",
+    "embed": true
+  },
+  {
+    "id": "la-rose-beauty-lounge-essen",
+    "name": "La Rose Beauty Lounge",
+    "area": "essen",
+    "address": "Holsterhauser Straße 73, 45147 Essen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://larose-kosmetik-essen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 89665322",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "La Rose Basisbehandlung",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aqua Facial Basic",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://larose-kosmetik-essen.de/preise-kosmetikstudio-essen/",
+    "sourceUrls": [
+      "https://larose-kosmetik-essen.de/",
+      "https://www.instagram.com/la.rose.beauty.lounge_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.440399,
+    "lng": 6.995671,
+    "facebook": "https://www.facebook.com/LaRoseBeautyLoungeEssen"
+  },
+  {
+    "id": "beauty-dreams-kosmetik-essen",
+    "name": "Beauty Dreams Kosmetik",
+    "area": "essen",
+    "address": "Dahlhauser Straße 163, 45279 Essen",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.bd-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 8068877",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Gelnägel",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Mikrodermabrasion 60 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Grundbehandlung 90 min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautydreams-kosmetik.de/preisliste/",
+    "sourceUrls": [
+      "https://beautydreams-kosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.437065,
+    "lng": 7.104007
+  },
+  {
+    "id": "die-hautaestheten-essen",
+    "name": "Die Hautästheten",
+    "area": "essen",
+    "address": "Überruhrstraße 148, 45277 Essen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.die-hautaestheten.de/",
+    "bookingUrl": "https://www.studiobookr.com/die-hautaestheten-gmbh-63591",
+    "bookingPlatform": "other",
+    "phone": "+49 201 85769091",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.die-hautaestheten.de/",
+      "https://www.instagram.com/die_hautaestheten"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.429478,
+    "lng": 7.077987,
+    "facebook": "https://www.facebook.com/Hautaestheten",
+    "embed": true
+  },
+  {
+    "id": "ds-beauty-atelier-essen",
+    "name": "DS Beauty Atelier",
+    "area": "essen",
+    "address": "Brassertstraße 38, 45130 Essen",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.ds-beautyatelier.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/ds-beauty-atelier/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 177 3507839",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung - 1:1 Neuanlage",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung - Volumen Mix Neuanlage",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung - Volumen 3D/4D Neuanlage",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung - Anti-Aging BB GLOW",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung - Peeling",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung - Basic und Akne",
+        "amount": 63,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ds-beautyatelier.de/beautybehandlung-essen-leistungen-preise/",
+    "sourceUrls": [
+      "https://ds-beautyatelier.de/",
+      "https://www.instagram.com/ds_beauty_atelier"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.434002,
+    "lng": 7.005762,
+    "facebook": "https://www.facebook.com/1000332626695420",
+    "embed": true
+  },
+  {
+    "id": "lash-boutique-wimpernverlaengerung-essen",
+    "name": "Lash Boutique - Wimpernverlängerung Essen",
+    "area": "essen",
+    "address": "Johannes-Brokamp Straße 4, 45357 Essen",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://lashboutique.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 31083063",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lashboutique.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.476887,
+    "lng": 6.959047,
+    "facebook": "https://www.facebook.com/pg/lashboutique.de/reviews"
+  },
+  {
+    "id": "wimpernstudio-prolash-essen",
+    "name": "Wimpernstudio Prolash",
+    "area": "essen",
+    "address": "Friedrich-Ebert-Straße 28, 45127 Essen",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.wimpernstudio-essen.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/429446/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wimpernstudio-essen.de/",
+      "https://www.instagram.com/prolashessen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.45919,
+    "lng": 7.007386,
+    "facebook": "https://www.facebook.com/profile.php?id=61554557443180",
+    "embed": true
+  },
+  {
+    "id": "style-your-nails-by-jutta-essen",
+    "name": "Style Your Nails By Jutta",
+    "area": "essen",
+    "address": "Gemarkenstraße 113, 45147 Essen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.styleyournails-essen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://alt.styleyournails-essen.de/",
+      "https://www.instagram.com/style_your_nails_by_jutta"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.440487,
+    "lng": 6.98895,
+    "facebook": "https://www.facebook.com/styleyournailsessen"
+  },
+  {
+    "id": "prestige-naildesign-cosmetic-feet-care-essen",
+    "name": "Prestige Naildesign Cosmetic Feet Care",
+    "area": "essen",
+    "address": "Karlstraße 11A, 45329 Essen",
+    "services": [
+      "nagelstudio",
+      "massage"
+    ],
+    "website": "http://prestigeschmitt-kosmetik.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/prestige-naildesign-cosmetic-feet-care-essen-inh-antje-schmitt-45329",
+    "bookingPlatform": "planity",
+    "phone": "+49 151 11501515",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://prestigeschmitt-kosmetik.de/",
+      "https://www.instagram.com/prestigeschmitt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.500031,
+    "lng": 7.009217,
+    "facebook": "https://www.facebook.com/profile.php?id=100057184310910",
+    "embed": true
+  },
+  {
+    "id": "usa-nail-essen",
+    "name": "Usa Nail Essen",
+    "area": "essen",
+    "address": "Hindenburgstraße 48, 45127 Essen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.Usanails-supply.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 174 6938888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://usanails-supply.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.453663,
+    "lng": 7.00732
+  },
+  {
+    "id": "nagelstudio-saosa-essen",
+    "name": "Nagelstudio SAOSA",
+    "area": "essen",
+    "address": "Dickmannstraße 24, 45143 Essen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nagelstudio-saosa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 45858044",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nagelstudio-saosa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.459991,
+    "lng": 6.982952,
+    "facebook": "https://www.facebook.com/about/privacy/your-info-on-other"
+  },
+  {
+    "id": "beauty-nails-lcn-premium-center-essen",
+    "name": "Beauty & Nails LCN Premium Center",
+    "area": "essen",
+    "address": "Frintroper Str. 199, 45359 Essen",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-nails-essen.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/beauty-nails-45359-essen",
+    "bookingPlatform": "planity",
+    "phone": "+49 201 61423170",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beauty-nails-essen.de/",
+      "https://www.instagram.com/beauty_nails_essen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.465279,
+    "lng": 6.928599,
+    "facebook": "https://www.facebook.com/LCNBianca",
+    "embed": true
+  },
+  {
+    "id": "sakura-nails-and-lashes-essen",
+    "name": "Sakura Nails and Lashes",
+    "area": "essen",
+    "address": "Kapuzinergasse 2, 45127 Essen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.sakura-essen.com/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/sakura-nails-lashes/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 201 37640709",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sakura-essen.com/",
+      "https://www.instagram.com/sakura.essen2019"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.453644,
+    "lng": 7.013137,
+    "facebook": "https://www.facebook.com/SakuraNailsLashes",
+    "embed": false
+  },
+  {
+    "id": "manipedique-essen",
+    "name": "Manipedique",
+    "area": "essen",
+    "address": "Langenberger Straße 477, 45277 Essen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.manipedique.de/impressum_datenschutz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.manipedique.de/impressum_datenschutz/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.41925,
+    "lng": 7.074304
+  },
+  {
+    "id": "jessi-s-gents-and-giants-essen",
+    "name": "Jessi's Gents and Giants",
+    "area": "essen",
+    "address": "Heidhauser Str. 2, 45239 Essen",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.jessis-gents-and-giants.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/jessis-gents-and-giants-45239-essen",
+    "bookingPlatform": "planity",
+    "phone": "+49 201 87538751",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jessis-gents-and-giants.de/",
+      "https://www.instagram.com/barberrossawitten"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.387939,
+    "lng": 7.021702,
+    "facebook": "https://www.facebook.com/Barberrossa2017",
+    "embed": true
+  },
+  {
+    "id": "m-star-barbers-beauty-essen",
+    "name": "M Star Barbers & Beauty",
+    "area": "essen",
+    "address": "Gemarkenstraße 62, 45147 Essen",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.mstarbarbers.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 45884430",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mstarbarbers.de/",
+      "https://www.instagram.com/mstarbarbers"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.441689,
+    "lng": 6.99464,
+    "facebook": "https://www.facebook.com/people/M-Star-Barbers-Beauty/100057385632125"
+  },
+  {
+    "id": "pt-nails-kosmetik-borbeck-essen",
+    "name": "PT Nails & Kosmetik Borbeck",
+    "area": "essen",
+    "address": "Marktstraße 17, 45355 Essen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 56400541",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100810046367441"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.473343,
+    "lng": 6.950171,
+    "facebook": "https://www.facebook.com/100810046367441",
+    "openData": true
+  },
+  {
+    "id": "alessandro-nagelstudio-essen",
+    "name": "alessandro-Nagelstudio",
+    "area": "essen",
+    "address": "Alte Hauptstraße 26, 45289 Essen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 2060463",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/718414748369776"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.416458,
+    "lng": 7.118313,
+    "facebook": "https://www.facebook.com/718414748369776",
+    "openData": true
+  },
+  {
+    "id": "angel-nails-steele-essen",
+    "name": "Angel Nails Steele",
+    "area": "essen",
+    "address": "Hansastraße 19, 45276 Essen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 201 75948963",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/935516926310620"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.446884,
+    "lng": 7.075564,
+    "facebook": "https://www.facebook.com/935516926310620",
+    "openData": true
+  }
+]

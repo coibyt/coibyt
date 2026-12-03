@@ -1,0 +1,3313 @@
+[
+  {
+    "id": "medical-beauty-rief-stuttgart",
+    "name": "Medical Beauty Rief",
+    "area": "stuttgart",
+    "address": "Bussenstraße 37, 70184 Stuttgart",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://medical-beauty-stuttgart.com/",
+    "bookingUrl": "https://www.studiobookr.com/medical-beauty-stuttgart-rief-gmbh-62574",
+    "bookingPlatform": "other",
+    "phone": "+49 711 485251",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "AquaFacial",
+        "amount": 46,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlung",
+        "amount": 110,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://medical-beauty-stuttgart.com/behandlungen/",
+    "sourceUrls": [
+      "https://medical-beauty-stuttgart.com/",
+      "https://www.instagram.com/medicalbeautystuttgart"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.778507,
+    "lng": 9.202037,
+    "facebook": "https://www.facebook.com/MedicalBeautyStuttgart",
+    "embed": true
+  },
+  {
+    "id": "beauty-spa-no36-stuttgart",
+    "name": "Beauty & Spa No36",
+    "area": "stuttgart",
+    "address": "Christophstraße 36, 70180 Stuttgart",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.beautyspa36.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 34882742",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyspa36.de/",
+      "https://www.instagram.com/no36.beautyspa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.769798,
+    "lng": 9.178514,
+    "facebook": "https://www.facebook.com/BeautySpa36"
+  },
+  {
+    "id": "immer-schoene-haut-tania-gutjahr-stuttgart",
+    "name": "Immer Schöne Haut Tania Gutjahr",
+    "area": "stuttgart",
+    "address": "Duisburger Straße 35, 70376 Stuttgart",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.immer-schoene-haut.de/",
+    "bookingUrl": "https://immer-schoene-haut.belbo.com/termin",
+    "bookingPlatform": "other",
+    "phone": "+49 711 91207008",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://immer-schoene-haut.de/",
+      "https://www.instagram.com/immer_schoene_haut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.808212,
+    "lng": 9.211996,
+    "embed": true
+  },
+  {
+    "id": "aura-pura-aesthetic-health-center-stuttgart",
+    "name": "Aura Pura Aesthetic Health Center",
+    "area": "stuttgart",
+    "address": "Kronprinzstraße 16, 70173 Stuttgart",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.aura-pura.de/",
+    "bookingUrl": "https://www.phorest.com/salon/aurapura",
+    "bookingPlatform": "other",
+    "phone": "+49 711 93376495",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://aura-pura.de/",
+      "https://www.instagram.com/aura_pura_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.776295,
+    "lng": 9.174784,
+    "embed": true
+  },
+  {
+    "id": "cosmeticum-stuttgart",
+    "name": "Cosmeticum Stuttgart",
+    "area": "stuttgart",
+    "address": "Kirchstraße 8, 70173 Stuttgart",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.cosmeticum-stuttgart.de/",
+    "bookingUrl": "https://cosmeticum-stuttgart.belbo.com/termin",
+    "bookingPlatform": "other",
+    "phone": "+49 711 1255754",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsreinigung",
+        "amount": 69,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial",
+        "amount": 119,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 139,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.cosmeticum-stuttgart.de/gesichtsbehandlung-stuttgart",
+    "sourceUrls": [
+      "https://www.cosmeticum-stuttgart.de/",
+      "https://www.instagram.com/cosmeticumstuttgart"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.776188,
+    "lng": 9.17827,
+    "facebook": "https://www.facebook.com/cosmeticum.stuttgart",
+    "embed": true
+  },
+  {
+    "id": "alina-beauty-stuttgart",
+    "name": "Alina Beauty",
+    "area": "stuttgart",
+    "address": "Sigmundtstraße 4, 70563 Stuttgart",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.alina-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung klassisch (Reinigung & Anti-Aging)",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.alina-beauty.de/preisliste",
+    "sourceUrls": [
+      "https://www.alina-beauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.729546,
+    "lng": 9.111052
+  },
+  {
+    "id": "k-sae-korean-beauty-care-stuttgart",
+    "name": "K-sae Korean Beauty Care",
+    "area": "stuttgart",
+    "address": "Rotebühlplatz 5, 70178 Stuttgart",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.ksae-beauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ksae-beauty.com/",
+      "https://www.instagram.com/ksae_beauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.774082,
+    "lng": 9.173106,
+    "facebook": "https://www.facebook.com/KSaeKoreanBeautyCare"
+  },
+  {
+    "id": "kosmetikstudio-azalee-stuttgart",
+    "name": "Kosmetikstudio Azalee",
+    "area": "stuttgart",
+    "address": "Hohenheimer Straße 9, 70184 Stuttgart",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.azaleecosmetics.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 46914505",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://azaleecosmetics.de/",
+      "https://www.instagram.com/azaleecosmetics"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.772778,
+    "lng": 9.187427,
+    "facebook": "https://www.facebook.com/azaleekosmetikstudio"
+  },
+  {
+    "id": "kosmetikinstitut-im-einklang-stuttgart",
+    "name": "Kosmetikinstitut Im Einklang",
+    "area": "stuttgart",
+    "address": "Bergstraße 118, 70186 Stuttgart",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://kosmetikinstitut-im-einklang.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 50658424",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kosmetikinstitut-im-einklang.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.779285,
+    "lng": 9.210276
+  },
+  {
+    "id": "nancy-s-afro-stuttgart",
+    "name": "Nancy's Afro",
+    "area": "stuttgart",
+    "address": "Hauptstätter Straße 68, 70178 Stuttgart",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.nancys-afroshop.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 9641202",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nancys-afroshop.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.77018,
+    "lng": 9.174807
+  },
+  {
+    "id": "majesthetik-stuttgart",
+    "name": "Majesthetik",
+    "area": "stuttgart",
+    "address": "Fritz-Elsas-Straße 50, 70174 Stuttgart",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.majesthetik-stuttgart.de",
+    "bookingUrl": "https://buchung.treatwell.de/ort/majesthetik/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 711 2265696",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellack",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Deluxe mit Shellack",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlung mit kurzer Ausreinigung. 50 Min",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Fruchtsäure & Microneedling",
+        "amount": 240,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Innofacial & Microneedling",
+        "amount": 250,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.majesthetik-stuttgart.de/behandlungen/",
+    "sourceUrls": [
+      "https://www.majesthetik-stuttgart.de/",
+      "https://www.instagram.com/majesthetik_stuttgart"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.777214,
+    "lng": 9.168807,
+    "facebook": "https://www.facebook.com/majesthetik",
+    "embed": true
+  },
+  {
+    "id": "beauty-balance-kosmetikstudio-stuttgart",
+    "name": "Beauty Balance Kosmetikstudio",
+    "area": "stuttgart",
+    "address": "Landhausstraße 163, 70188 Stuttgart",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-kiesel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 1209810",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetik-kiesel.de/",
+      "https://www.instagram.com/beauty_balance_stuttgart"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.786579,
+    "lng": 9.205839,
+    "facebook": "https://www.facebook.com/kosmetikkiesel"
+  },
+  {
+    "id": "kosmetik-am-berg-stuttgart",
+    "name": "Kosmetik Am Berg",
+    "area": "stuttgart",
+    "address": "Neuer Berg 14, 70327 Stuttgart",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.kosmetik-am-berg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 46916925",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Diamant-Microdermabrasion",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetik-am-berg.de/",
+    "sourceUrls": [
+      "https://www.kosmetik-am-berg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.783726,
+    "lng": 9.275726,
+    "facebook": "https://www.facebook.com/Kosmetik-Am-Berg-396750340724880"
+  },
+  {
+    "id": "style-up-lounge-stuttgart",
+    "name": "Style Up Lounge",
+    "area": "stuttgart",
+    "address": "Augsburger Str. 652, 70329 Stuttgart",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.styleuplounge.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 162 2562616",
+    "prices": [],
+    "priceSourceUrl": "https://www.styleuplounge.de/behandlungen",
+    "sourceUrls": [
+      "https://www.styleuplounge.de/",
+      "https://www.instagram.com/nicolegeng_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.764267,
+    "lng": 9.267778,
+    "facebook": "https://www.facebook.com/StyleUpLounge"
+  },
+  {
+    "id": "beautyista-stuttgart",
+    "name": "Beautyista",
+    "area": "stuttgart",
+    "address": "Pfarrstraße 3, 70182 Stuttgart",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://beautyista.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 34316513",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautyista.de/",
+      "https://www.instagram.com/beautyista",
+      "https://www.tiktok.com/@beautyista"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.773495,
+    "lng": 9.181637,
+    "facebook": "https://www.facebook.com/Beautyista.de"
+  },
+  {
+    "id": "studiowest-beauty-salon-stuttgart",
+    "name": "STUDIOWest Beauty Salon",
+    "area": "stuttgart",
+    "address": "Schwabstraße 44, 70197 Stuttgart",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.studiowest-beautysalon.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/378040/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 711 45147160",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiowest-beautysalon.de/",
+      "https://www.instagram.com/https"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.772766,
+    "lng": 9.156556,
+    "facebook": "https://www.facebook.com/https",
+    "embed": true
+  },
+  {
+    "id": "house-of-glam-stuttgart",
+    "name": "House Of Glam",
+    "area": "stuttgart",
+    "address": "Eberhardstraße 73, 70173 Stuttgart",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "massage",
+      "make-up"
+    ],
+    "website": "https://houseofglam.beauty/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 50447999",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling mit biologischer Kaltlichttherapie",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://houseofglam.beauty/preisliste/",
+    "sourceUrls": [
+      "https://houseofglam.beauty/",
+      "https://www.instagram.com/houseofglam.beauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.773106,
+    "lng": 9.175192,
+    "facebook": "https://www.facebook.com/houseofglam.stuttgart.mitte"
+  },
+  {
+    "id": "reylounge-beautytainment-stuttgart",
+    "name": "Reylounge Beautytainment",
+    "area": "stuttgart",
+    "address": "Charlottenstraße 4, 70182 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.reylounge.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 160 90286369",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.reylounge.de/prices",
+    "sourceUrls": [
+      "https://www.reylounge.de/salon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.774921,
+    "lng": 9.183864,
+    "facebook": "https://www.facebook.com/reylounge"
+  },
+  {
+    "id": "salon-se-zar-stuttgart",
+    "name": "Salon Se'zar Stuttgart",
+    "area": "stuttgart",
+    "address": "Alexanderstraße 23, 70184 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.sezar.de/",
+    "bookingUrl": "https://phorest.com/book/salons/salonsezar",
+    "bookingPlatform": "other",
+    "phone": "+49 711 6581136",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Coloration Ansatz XL",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sezar.de/preise/",
+    "sourceUrls": [
+      "http://www.sezar.de/",
+      "https://www.instagram.com/salonsezar"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.77499,
+    "lng": 9.189258,
+    "facebook": "https://www.facebook.com/salonsezarintercoiffure",
+    "embed": true
+  },
+  {
+    "id": "schneewittchen-stuttgart",
+    "name": "Schneewittchen Stuttgart",
+    "area": "stuttgart",
+    "address": "Gerberstraße 5, 70178 Stuttgart",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.schneewittchenstuttgart.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 54527266",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Light Volume Neuset",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Volume Neuset",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Mega Volume Neuset",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling PhiBright (Personalisiert)",
+        "amount": 130,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://schneewittchenstuttgart.de/behandlungen-betty",
+    "sourceUrls": [
+      "https://schneewittchenstuttgart.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.771473,
+    "lng": 9.17646
+  },
+  {
+    "id": "medical-beauty-am-feuersee-stuttgart",
+    "name": "Medical Beauty Am Feuersee",
+    "area": "stuttgart",
+    "address": "Rotebühlstraße 84, 70178 Stuttgart",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://medicalbeauty-feuersee.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 8421460",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Classic",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit UV",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Mikrodermabrasion Classic",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Mikrodermabrasion + Ultraschal",
+        "amount": 109,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Mikrodermabrasion + Ultraschal + Hydrolage",
+        "amount": 169,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://medicalbeauty-feuersee.de/",
+    "sourceUrls": [
+      "http://medicalbeauty-feuersee.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.771389,
+    "lng": 9.160548,
+    "facebook": "https://www.facebook.com/profile.php?id=100006270106303"
+  },
+  {
+    "id": "wolanin-md-aesthetics-stuttgart",
+    "name": "Wolanin Md - Aesthetics",
+    "area": "stuttgart",
+    "address": "Gerberstraße 5, 70178 Stuttgart",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://wolanin-aesthetics.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 160 8334277",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://wolanin-aesthetics.de/",
+      "https://www.instagram.com/wolanin.md"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.771473,
+    "lng": 9.17646,
+    "facebook": "https://www.facebook.com/WolaninMD"
+  },
+  {
+    "id": "beatryce-beauty-stuttgart",
+    "name": "Beatryce Beauty",
+    "area": "stuttgart",
+    "address": "Eberhardstraße 4B, 70173 Stuttgart",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beatryce-salon.de/",
+    "bookingUrl": "https://salonkee.de/salon/beatryce-beauty-salon",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 159 06133096",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre + Shellac * **",
+        "amount": 119.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beatryce-salon.de/leistungen/",
+    "sourceUrls": [
+      "https://www.beatryce-salon.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.774311,
+    "lng": 9.179393,
+    "facebook": "https://www.facebook.com/935840126433271",
+    "embed": false
+  },
+  {
+    "id": "nicole-kosmetik-stuttgart",
+    "name": "Nicole Kosmetik",
+    "area": "stuttgart",
+    "address": "Olgastraße 33, 70182 Stuttgart",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.nicolekosmetik.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nicolekosmetik.com/",
+      "https://www.instagram.com/nicoleriverakosmetik",
+      "https://www.tiktok.com/@nikolerivera10"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.774895,
+    "lng": 9.186064,
+    "facebook": "https://www.facebook.com/nicoleriverart"
+  },
+  {
+    "id": "cell-concept-lounge-stuttgart",
+    "name": "Cell Concept Lounge",
+    "area": "stuttgart",
+    "address": "Im Schüle 32, 70192 Stuttgart",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.cellconceptlounge.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/cell-concept-lounge/services",
+    "bookingPlatform": "other",
+    "phone": "+49 177 9547150",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial™ Signature",
+        "amount": 179,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial™ Deluxe",
+        "amount": 219,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial™ Radiance",
+        "amount": 219,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cellconceptlounge.de/preise",
+    "sourceUrls": [
+      "https://cellconceptlounge.de/",
+      "https://www.instagram.com/cellconceptlounge_stuttgart"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.792599,
+    "lng": 9.170938,
+    "facebook": "https://www.facebook.com/Cell-Concept-Lounge-110803718176277",
+    "embed": false
+  },
+  {
+    "id": "the-unique-beauty-salon-stuttgart",
+    "name": "The Unique Beauty Salon",
+    "area": "stuttgart",
+    "address": "Hohenstaufenstraße 23, 70178 Stuttgart",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://uniquebeautysalon.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 93366698",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.uniquebeautysalon.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.765568,
+    "lng": 9.168609,
+    "facebook": "https://www.facebook.com/1397866543785021"
+  },
+  {
+    "id": "cs-beautylounge-killesberghoehe-stuttgart",
+    "name": "CS-Beautylounge Killesberghöhe",
+    "area": "stuttgart",
+    "address": "Am Höhenpark 4, 70192 Stuttgart",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.cs-beautylounge.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 3924117",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cs-beautylounge.de/",
+      "https://www.instagram.com/claudia_strzelczyk_kosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.799892,
+    "lng": 9.171857,
+    "facebook": "https://www.facebook.com/112512716867866"
+  },
+  {
+    "id": "yener-beauty-stuttgart",
+    "name": "Yener Beauty",
+    "area": "stuttgart",
+    "address": "Felix-Dahn-Straße 10, 70597 Stuttgart",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.yener-beauty.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/yener-beauty-70597-stuttgart",
+    "bookingPlatform": "planity",
+    "phone": "+49 711 74087181",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpern Kranzverdichtung",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial Behandlung - Deluxe",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial Behandlung - Master",
+        "amount": 159,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial Behandlung mit BB Glow",
+        "amount": 149,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.yener-beauty.de/preise",
+    "sourceUrls": [
+      "https://www.yener-beauty.de/",
+      "https://www.instagram.com/yenerbeauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.747772,
+    "lng": 9.167362,
+    "facebook": "https://www.facebook.com/yenerbeauty",
+    "embed": true
+  },
+  {
+    "id": "anna-kosmetics-stuttgart",
+    "name": "Anna Kosmetics",
+    "area": "stuttgart",
+    "address": "Bismarckstraße 63, 70197 Stuttgart",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://anna-kosmetics.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung mit Massage",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsreinigung",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Algengesichtsbehandlung",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://anna-kosmetics.de/Behandlungen.html",
+    "sourceUrls": [
+      "http://anna-kosmetics.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.772121,
+    "lng": 9.153295
+  },
+  {
+    "id": "schoensinn-microblading-pmu-stuttgart",
+    "name": "Schönsinn Microblading Pmu",
+    "area": "stuttgart",
+    "address": "Otto-Hirsch-Brücken 17, 70329 Stuttgart",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.schoensinn-stuttgart.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 174 6000433",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "1:1 Natural & Mascara",
+        "amount": 59,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://schoensinn-stuttgart.de/studio/wimpernverlaengerung.html",
+    "sourceUrls": [
+      "https://schoensinn-stuttgart.de/",
+      "https://www.instagram.com/schoensinnstuttgart"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.760815,
+    "lng": 9.256057,
+    "facebook": "https://www.facebook.com/Microbladingacademystuttgart"
+  },
+  {
+    "id": "beautyartists-stuttgart",
+    "name": "Beautyartists",
+    "area": "stuttgart",
+    "address": "Geißstraße 10, 70173 Stuttgart",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautyartists.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 75882434",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.beautyartists.de/",
+      "https://www.instagram.com/beautyartists.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.773655,
+    "lng": 9.177176,
+    "facebook": "https://www.facebook.com/Beautyartists-189174531116732"
+  },
+  {
+    "id": "hairstyling-beauty-stuttgart",
+    "name": "Hairstyling & Beauty",
+    "area": "stuttgart",
+    "address": "Amstetter Straße 31, 70329 Stuttgart",
+    "services": [
+      "friseur",
+      "barbershop",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.hairstylingandbeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 427128",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairstylingandbeauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.757504,
+    "lng": 9.256413,
+    "facebook": "https://www.facebook.com/235459797034136"
+  },
+  {
+    "id": "timi-der-barbier-stuttgart",
+    "name": "TIMI der Barbier",
+    "area": "stuttgart",
+    "address": "Ludwig-Pfau-Straße 8, 70176 Stuttgart",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.timi-der-barbier.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 50476252",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.timi-der-barbier.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.781723,
+    "lng": 9.159654,
+    "facebook": "https://www.facebook.com/timiderbarbier"
+  },
+  {
+    "id": "caza-cut-stuttgart",
+    "name": "Caza Cut",
+    "area": "stuttgart",
+    "address": "Silberburgstraße 144, 70176 Stuttgart",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.caza-cut.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden, föhnen, stylen",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden, waschen, föhnen, stylen",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Herren Haarschnitt",
+        "amount": 23,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://caza-cut.de/leistungen-preise/",
+    "sourceUrls": [
+      "https://caza-cut.de/",
+      "https://www.tiktok.com/@issko_74"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.774158,
+    "lng": 9.166298
+  },
+  {
+    "id": "barberesso-stuttgart",
+    "name": "Barberesso",
+    "area": "stuttgart",
+    "address": "Silberburgstraße 129, 70176 Stuttgart",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.barberesso.de/",
+    "bookingUrl": "https://calendly.com/barberesso",
+    "bookingPlatform": "other",
+    "phone": "+49 491704375650",
+    "prices": [
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.barberesso.de/",
+    "sourceUrls": [
+      "https://www.barberesso.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.775711,
+    "lng": 9.165567,
+    "facebook": "https://www.facebook.com/100324586262821",
+    "embed": false
+  },
+  {
+    "id": "j-7-hair-lounge-stuttgart",
+    "name": "J.7 Hair Lounge",
+    "area": "stuttgart",
+    "address": "Esslinger Straße 42, 70182 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.j-7.de",
+    "bookingUrl": "https://j7.belbo.com/meinWunschtermin",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://j-7.de/",
+      "https://www.instagram.com/j.7germany"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.775082,
+    "lng": 9.182856,
+    "facebook": "https://www.facebook.com/J.7DeutschlandFriseur",
+    "embed": true
+  },
+  {
+    "id": "stick-frisoer-stuttgart",
+    "name": "Stick Frisör",
+    "area": "stuttgart",
+    "address": "Kirchheimer Straße 43, 70619 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.stick-frisoer.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 473217",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen und föhnen",
+        "amount": 25.5,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 28.5,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen (Haube)",
+        "amount": 37,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://stick-frisoer.de/preise/",
+    "sourceUrls": [
+      "https://stick-frisoer.de/",
+      "https://www.instagram.com/stick_frisoer"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.745987,
+    "lng": 9.211119,
+    "facebook": "https://www.facebook.com/profile.php?id=100042617019652"
+  },
+  {
+    "id": "catherine-stuttgart",
+    "name": "Catherine",
+    "area": "stuttgart",
+    "address": "Olgastraße 86, 70180 Stuttgart",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.salon-catherine.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 21748519",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtspflege",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-catherine.de/a-la-carte/kosmetik",
+    "sourceUrls": [
+      "https://www.salon-catherine.de/",
+      "https://www.instagram.com/saloncatherine.stuttgart"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.769657,
+    "lng": 9.180263,
+    "facebook": "https://www.facebook.com/catherine-salon-coiffure-et-cosmetique-441890765842826"
+  },
+  {
+    "id": "haarzeit-zeit-fuer-schoenes-haar-stuttgart",
+    "name": "Haarzeit - Zeit Für Schönes Haar",
+    "area": "stuttgart",
+    "address": "Rosenbergstraße 52, 70176 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://haarzeit-stuttgart.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 6205453",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haarzeit-stuttgart.com/",
+      "https://www.instagram.com/haarzeit_stuttgart"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.780201,
+    "lng": 9.160941,
+    "facebook": "https://www.facebook.com/haarzeit"
+  },
+  {
+    "id": "friseur-im-step-stuttgart",
+    "name": "Friseur Im Step",
+    "area": "stuttgart",
+    "address": "Wankelstraße 10, 70563 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-im-step.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 68688989",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Beratung, Schneiden, Föhnen und eine kleine Kopfmassage",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen (nach Aufwand)",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-im-step.de/",
+    "sourceUrls": [
+      "https://www.friseur-im-step.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.737877,
+    "lng": 9.110534
+  },
+  {
+    "id": "verwandelbar-stuttgart",
+    "name": "Verwandelbar",
+    "area": "stuttgart",
+    "address": "Hasenbergstraße 85, 70176 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.verwandelbar.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 65668898",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://verwandelbar.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.776352,
+    "lng": 9.157576,
+    "facebook": "https://www.facebook.com/VBClaudiaTenisci"
+  },
+  {
+    "id": "salon-prive-stuttgart",
+    "name": "Salon Prive",
+    "area": "stuttgart",
+    "address": "Römerstraße 44, 70180 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.salonprive.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 89490263",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonprive.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.763821,
+    "lng": 9.174066
+  },
+  {
+    "id": "hieronymus-b-fur-haare-stuttgart",
+    "name": "Hieronymus B fur Haare",
+    "area": "stuttgart",
+    "address": "Weberstraße 80, 70182 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://hieronymus-b.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen + Föhnen",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 90,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hieronymus-b.de/",
+    "sourceUrls": [
+      "https://hieronymus-b.de/",
+      "https://www.instagram.com/legal"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.773537,
+    "lng": 9.183472,
+    "facebook": "https://www.facebook.com/1493212940976313"
+  },
+  {
+    "id": "overmann-frisuren-stuttgart",
+    "name": "Overmann Frisuren",
+    "area": "stuttgart",
+    "address": "Jahnstraße 4, 70597 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.overmann-frisuren.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Styling nach Haarschnitt",
+        "amount": 22,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz mit Längenausgleich",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.overmann-frisuren.com/preise-oeffnungszeiten/",
+    "sourceUrls": [
+      "https://www.overmann-frisuren.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.749485,
+    "lng": 9.170247,
+    "facebook": "https://www.facebook.com/1576188019111790"
+  },
+  {
+    "id": "die-scala-ost-stuttgart",
+    "name": "Die Scala. Ost",
+    "area": "stuttgart",
+    "address": "Landhausstraße 104, 70190 Stuttgart",
+    "services": [
+      "friseur",
+      "barbershop",
+      "make-up"
+    ],
+    "website": "http://www.diescala.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 47748809",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Women’s Cut (Damenhaarschnitt)",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "First Visit (Damenhaarschnitt für deinen ersten Besuch)",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Blow Out (waschen, föhnen, styling)",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Men’s Cut (Herrenhaarschnitt)",
+        "amount": 66,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.diescala.com/leistungen/",
+    "sourceUrls": [
+      "https://www.diescala.com/",
+      "https://www.instagram.com/die.scala",
+      "https://www.tiktok.com/@die.scala"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.787777,
+    "lng": 9.200895,
+    "facebook": "https://www.facebook.com/DieScala"
+  },
+  {
+    "id": "porpi-hair-design-stuttgart",
+    "name": "Porpi Hair Design",
+    "area": "stuttgart",
+    "address": "Rotebühlstraße 102, 70178 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.porpi.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 613995",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Fönen (kurz)",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen oder Einlegen (kurz)",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.porpi.de/",
+    "sourceUrls": [
+      "https://www.porpi.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.770927,
+    "lng": 9.158527
+  },
+  {
+    "id": "haarstudio-doering-stuttgart",
+    "name": "Haarstudio Döring",
+    "area": "stuttgart",
+    "address": "Hauptstraße 5, 70563 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-vaihingen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 734740",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen oder legen",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden ohne föhnen",
+        "amount": 41,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen oder legen",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-vaihingen.de/preise",
+    "sourceUrls": [
+      "https://www.friseur-vaihingen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.729649,
+    "lng": 9.111835
+  },
+  {
+    "id": "haar-haus-ramp-stuttgart",
+    "name": "Haar-Haus Ramp",
+    "area": "stuttgart",
+    "address": "Arnulf-Klett-Platz 3, 70173 Stuttgart",
+    "services": [
+      "friseur",
+      "barbershop",
+      "massage"
+    ],
+    "website": "https://www.haarramp.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 294391",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden & Föhnen",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden & Stylen",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Botanea Pflanzenfarbe",
+        "amount": 59,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.haarramp.de/preise-stuttgart-friseur/",
+    "sourceUrls": [
+      "https://www.haarramp.de/",
+      "https://www.instagram.com/haarramp"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.783161,
+    "lng": 9.180589,
+    "facebook": "https://www.facebook.com/haarramp"
+  },
+  {
+    "id": "modefriseur-muehlbauer-stuttgart",
+    "name": "Modefriseur Mühlbauer",
+    "area": "stuttgart",
+    "address": "Hauptstraße 100, 70563 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.modefriseur-muehlbauer.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 734580",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.modefriseur-muehlbauer.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.73037,
+    "lng": 9.101339
+  },
+  {
+    "id": "salon-meltem-stuttgart",
+    "name": "Salon Meltem",
+    "area": "stuttgart",
+    "address": "Ulmer Straße 325, 70327 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon-meltem.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 295682",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.salon-meltem.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.773483,
+    "lng": 9.241718,
+    "facebook": "https://www.facebook.com/309387739125006"
+  },
+  {
+    "id": "studio-77-stuttgart",
+    "name": "Studio 77",
+    "area": "stuttgart",
+    "address": "Tübinger Straße 77, 70178 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.studioseventy-seven.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 4709339",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studioseventy-seven.de/",
+      "https://www.instagram.com/studio77_dany",
+      "https://www.tiktok.com/@studio77_stuttgart"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.767254,
+    "lng": 9.17043,
+    "facebook": "https://www.facebook.com/pages/Studio-77/126368914041541"
+  },
+  {
+    "id": "friseur-angel-stuttgart",
+    "name": "Friseur Angel",
+    "area": "stuttgart",
+    "address": "Stuttgarter Straße 53, 70469 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseurangel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 50431029",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseurangel.de/",
+      "https://www.instagram.com/friseur.angel.offiziell"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.809544,
+    "lng": 9.160831,
+    "facebook": "https://www.facebook.com/profile.php?id=100044507655981"
+  },
+  {
+    "id": "bauer-s-cut-and-color-stuttgart",
+    "name": "Bauer's Cut And Color",
+    "area": "stuttgart",
+    "address": "Rotebühlstraße 63, 70178 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-stuttgart.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 6143732",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen - schneiden - selber fönen",
+        "amount": 64,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe lang",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://friseur-stuttgart.de/",
+    "sourceUrls": [
+      "https://friseur-stuttgart.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.772968,
+    "lng": 9.167669
+  },
+  {
+    "id": "feinschnitt-stuttgart",
+    "name": "Feinschnitt Stuttgart",
+    "area": "stuttgart",
+    "address": "Hirschstraße 2, 70173 Stuttgart",
+    "services": [
+      "wimpernverlaengerung",
+      "friseur",
+      "make-up"
+    ],
+    "website": "http://www.feinschnitt-stuttgart.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://feinschnitt-stuttgart.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.775345,
+    "lng": 9.177559,
+    "facebook": "https://www.facebook.com/feinschnittstuttgart"
+  },
+  {
+    "id": "friseur-j-7-hairstyling-stuttgart",
+    "name": "Friseur J.7 hairstyling",
+    "area": "stuttgart",
+    "address": "Felgergasse 7, 70372 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://friseur-stuttgart-bad-cannstatt.j-7.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 5059923",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseur-stuttgart-bad-cannstatt.j-7.de/",
+      "https://www.instagram.com/j.7germany"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.803738,
+    "lng": 9.21489,
+    "facebook": "https://www.facebook.com/J7hairstylingbadcannstatt"
+  },
+  {
+    "id": "coiffeur-cosmetic-collette-stuttgart",
+    "name": "Coiffeur Cosmetic Collette",
+    "area": "stuttgart",
+    "address": "Traubenstraße 48, 70176 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.c-c-collette.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 292212",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damen Haarschnitt",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haare färben",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.c-c-collette.de/",
+    "sourceUrls": [
+      "https://www.c-c-collette.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.78178,
+    "lng": 9.159305,
+    "facebook": "https://www.facebook.com/ColletteCoiffeurCosmetic"
+  },
+  {
+    "id": "kutzner-frisuren-stuttgart",
+    "name": "Kutzner Frisuren",
+    "area": "stuttgart",
+    "address": "Ludwigstraße 13, 70176 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.kutzner-frisuren.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 6152105",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kutzner-frisuren.de/",
+      "https://www.instagram.com/kutzner_frisuren"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.774975,
+    "lng": 9.164824,
+    "facebook": "https://www.facebook.com/Kutzner-Frisuren-109220658606144"
+  },
+  {
+    "id": "mauros-friseur-stuttgart",
+    "name": "Mauros Friseur",
+    "area": "stuttgart",
+    "address": "Forststraße 193, 70193 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.maurosfriseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 6599820",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Multicolor-Strähnen",
+        "amount": 135,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Surfsträhnen",
+        "amount": 135,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.maurosfriseur.de/",
+    "sourceUrls": [
+      "http://www.maurosfriseur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.775383,
+    "lng": 9.146706,
+    "facebook": "https://www.facebook.com/Mauros.Friseur"
+  },
+  {
+    "id": "schnittraum-stuttgart",
+    "name": "Schnittraum",
+    "area": "stuttgart",
+    "address": "Römerstraße 67, 70180 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.schnitt-raum.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 8883982",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://schnitt-raum.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.763062,
+    "lng": 9.174875,
+    "facebook": "https://www.facebook.com/SCHNITTRAUM"
+  },
+  {
+    "id": "el-hair-by-emanuel-lang-stuttgart",
+    "name": "El Hair By Emanuel Lang",
+    "area": "stuttgart",
+    "address": "Rotebühlstraße 64, 70178 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.elhair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://elhair.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.77216,
+    "lng": 9.163699
+  },
+  {
+    "id": "haarstudio-exis-stuttgart",
+    "name": "Haarstudio Exis",
+    "area": "stuttgart",
+    "address": "Seelbergstraße 14, 70372 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarstudio-exis.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 5401772",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen & Schneiden",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 47,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Tönung oder Farbe",
+        "amount": 42,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.haarstudio-exis.de/",
+    "sourceUrls": [
+      "https://www.haarstudio-exis.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.802578,
+    "lng": 9.218476,
+    "facebook": "https://www.facebook.com/859598280820641"
+  },
+  {
+    "id": "haarparadies-stuttgart",
+    "name": "Haarparadies",
+    "area": "stuttgart",
+    "address": "Pforzheimer Straße 351, 70499 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarparadies-weilimdorf.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 8893003",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haarparadies-weilimdorf.de/",
+      "https://www.instagram.com/haarparadies.dritsas"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.813869,
+    "lng": 9.115699,
+    "facebook": "https://www.facebook.com/HaarparadiesWeilimdorf"
+  },
+  {
+    "id": "gianni-ihr-friseur-stuttgart",
+    "name": "Gianni Ihr Friseur",
+    "area": "stuttgart",
+    "address": "Filderbahnstraße 5, 70567 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.gianni-ihr-friseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 713241",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.gianni-ihr-friseur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.726421,
+    "lng": 9.146047
+  },
+  {
+    "id": "stylecode-stuttgart",
+    "name": "Stylecode Stuttgart",
+    "area": "stuttgart",
+    "address": "Bolzstraße 6, 70173 Stuttgart",
+    "services": [
+      "friseur",
+      "barbershop",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.keller-company.de/stylecode-stuttgart",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 46926610",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Pflegehaarschnitt",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Styling pur: Beratung, Waschen, Föhnen",
+        "amount": 39,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen Creative bei Techniker/in",
+        "amount": 56,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Pflegehaarschnitt",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Pony / Ready for Weekend-Cut",
+        "amount": 12,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Beratung, Cut & Styling",
+        "amount": 61,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.keller-company.de/stylecode-stuttgart/",
+    "sourceUrls": [
+      "https://www.keller-company.de/stylecode-stuttgart/",
+      "https://www.instagram.com/stylecodestuttgart"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.779835,
+    "lng": 9.178609,
+    "facebook": "https://www.facebook.com/107514396008513"
+  },
+  {
+    "id": "haarliebe-stuttgart",
+    "name": "Haarliebe",
+    "area": "stuttgart",
+    "address": "Elsässer Straße 27, 70435 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarliebe.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 81040655",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen & Föhnen",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden und Föhnen",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, NEU Schnitt und Föhnen",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.haarliebe.com/preise",
+    "sourceUrls": [
+      "https://www.haarliebe.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.830456,
+    "lng": 9.169512,
+    "facebook": "https://www.facebook.com/702642316440576"
+  },
+  {
+    "id": "hair-n-more-stuttgart",
+    "name": "Hair'N'More",
+    "area": "stuttgart",
+    "address": "Vaihinger Markt 14, 70563 Stuttgart",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.keller-company.de/stuttgart-vaihingen",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 93397447",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Pflegehaarschnitt",
+        "amount": 64,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Beratung, Waschen, Föhnen",
+        "amount": 39,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen Creative",
+        "amount": 56,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.keller-company.de/stuttgart-vaihingen/",
+    "sourceUrls": [
+      "https://www.keller-company.de/stuttgart-vaihingen/",
+      "https://www.instagram.com/hairnmore_vaihingen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.730804,
+    "lng": 9.110194,
+    "facebook": "https://www.facebook.com/760246790704957"
+  },
+  {
+    "id": "ft-haare-stuttgart",
+    "name": "Ft. Haare",
+    "area": "stuttgart",
+    "address": "Otto-Hirsch-Brücken 4, 70329 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://ft-haare.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 90114028",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ft-haare.de/",
+      "https://www.instagram.com/ft.haare"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.759674,
+    "lng": 9.255265
+  },
+  {
+    "id": "schopfer-hair-emotions-stuttgart",
+    "name": "Schopfer Hair-Emotions",
+    "area": "stuttgart",
+    "address": "Rohrackerstraße 216, 70329 Stuttgart",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://hair-emotions.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 426458",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damen Kurze Haare Schneiden",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Damen Lang Kompakte Haare Schneiden",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Damen mittellange Haar Schneiden",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hair-emotions.de/dienstleistungen",
+    "sourceUrls": [
+      "https://hair-emotions.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.75769,
+    "lng": 9.233675,
+    "facebook": "https://www.facebook.com/HairEmotionsStuttgart"
+  },
+  {
+    "id": "float-stuttgart-spa-stuttgart",
+    "name": "Float Stuttgart Spa",
+    "area": "stuttgart",
+    "address": "Stresemannstraße 5, 70192 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.float-stuttgart.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 28444370",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.float-stuttgart.de/",
+      "https://www.instagram.com/floatstuttgart0711"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.800636,
+    "lng": 9.172895,
+    "facebook": "https://www.facebook.com/floatStuttgart"
+  },
+  {
+    "id": "organic-thaimassage-stuttgart",
+    "name": "Organic Thaimassage",
+    "area": "stuttgart",
+    "address": "Schwabstraße 34, 70197 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.organic-thaimassage.de/",
+    "bookingUrl": "https://www.etermin.net/organic-thaimassage",
+    "bookingPlatform": "other",
+    "phone": "+49 711 62065333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.organic-thaimassage.de/",
+      "https://www.instagram.com/organicthaimassage"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.771835,
+    "lng": 9.15731,
+    "facebook": "https://www.facebook.com/OrganicThaimassage",
+    "embed": true
+  },
+  {
+    "id": "kubamass-stuttgart",
+    "name": "Kubamass",
+    "area": "stuttgart",
+    "address": "Hoffeldstraße 223, 70597 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.kubamass.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 162 1696695",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Hot-Stone-Massage 60 Minuten",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Ganzkörpermassage 60 Minuten",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kubamass.de/angebote",
+    "sourceUrls": [
+      "https://www.kubamass.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.733398,
+    "lng": 9.183641
+  },
+  {
+    "id": "pasit-thaimassage-stuttgart",
+    "name": "Pasit Thaimassage",
+    "area": "stuttgart",
+    "address": "Julius-Hölder-Straße 48, 70597 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.pasit-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 30036610",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pasit-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.737125,
+    "lng": 9.166348,
+    "facebook": "https://www.facebook.com/profile.php?id=100093272067819"
+  },
+  {
+    "id": "hatta-thai-massage-stuttgart",
+    "name": "Hatta Thai Massage",
+    "area": "stuttgart",
+    "address": "Lange Straße 6, 70173 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.hatta-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 50471656",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hatta-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.775864,
+    "lng": 9.173833,
+    "facebook": "https://www.facebook.com/thaimassage.hatta"
+  },
+  {
+    "id": "nong-thai-massage-stuttgart",
+    "name": "Nong Thai Massage",
+    "area": "stuttgart",
+    "address": "u. Querstraße 11, 70469 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.nong-thai-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 94568075",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nong-thai-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.808723,
+    "lng": 9.159848,
+    "facebook": "https://www.facebook.com/1817602258509361"
+  },
+  {
+    "id": "massagepoint-stuttgart",
+    "name": "Massagepoint Stuttgart",
+    "area": "stuttgart",
+    "address": "Ostendstraße 109, 70188 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.massagepoint-stuttgart.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 75691000",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Paarmassage 60 Min",
+        "amount": 138,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Madero Massage 60 Min",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://massagepoint-stuttgart.de/",
+    "sourceUrls": [
+      "https://massagepoint-stuttgart.de/",
+      "https://www.instagram.com/massagepoint.stuttgart",
+      "https://www.tiktok.com/@massagepointstuttgart"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.782436,
+    "lng": 9.208182
+  },
+  {
+    "id": "auszeit-stuttgart",
+    "name": "Auszeit",
+    "area": "stuttgart",
+    "address": "Filderhauptstraße 10, 70599 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.auszeitnehmen.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 172 5895840",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.auszeitnehmen.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.700844,
+    "lng": 9.213578
+  },
+  {
+    "id": "bio-thai-spa-massage-stuttgart",
+    "name": "Bio Thai Spa & Massage",
+    "area": "stuttgart",
+    "address": "Melanchthonstr. 30, 70374 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "https://bio-thai-spa-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 172 8442782",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bio-thai-spa-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.807915,
+    "lng": 9.231317,
+    "facebook": "https://www.facebook.com/Biothaispa9"
+  },
+  {
+    "id": "jasmine-thai-massage-spa-stuttgart",
+    "name": "Jasmine Thai Massage & Spa",
+    "area": "stuttgart",
+    "address": "Gutenbergstraße 54A, 70176 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.jasmin-thaimassage-stuttgart.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 62015090",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jasmin-thaimassage-stuttgart.de/",
+      "https://www.instagram.com/jasmin.thaimassagestuttgart"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.772423,
+    "lng": 9.160059,
+    "facebook": "https://www.facebook.com/jasminthaimassagestuttgart"
+  },
+  {
+    "id": "jutas-thai-massagen-stuttgart",
+    "name": "Jutas Thai Massagen",
+    "area": "stuttgart",
+    "address": "Schloßstraße 84, 70176 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.jutas-thaimassagen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jutas-thaimassagen.de/",
+      "https://www.instagram.com/juta_thai_massage"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.7766,
+    "lng": 9.162552
+  },
+  {
+    "id": "siam-massage-stuttgart",
+    "name": "Siam Massage Stuttgart",
+    "area": "stuttgart",
+    "address": "Königstr. 54B, 70173 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.siam-massage-stuttgart.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 93340580",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Hot- Stone- Ganzkörpermassage 120 min",
+        "amount": 125,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.siam-massage-stuttgart.de/page-4",
+    "sourceUrls": [
+      "https://www.siam-massage-stuttgart.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.775219,
+    "lng": 9.17491
+  },
+  {
+    "id": "dhara-thai-massage-stuttgart",
+    "name": "Dhara Thai Massage",
+    "area": "stuttgart",
+    "address": "Vaihinger Markt 28, 70563 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.dhara-thai-massage.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 48995838",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dhara-thai-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.730171,
+    "lng": 9.111027
+  },
+  {
+    "id": "siam-tulip-thaimassage-stuttgart",
+    "name": "Siam Tulip Thaimassage",
+    "area": "stuttgart",
+    "address": "Rotenwaldstraße 3, 70197 Stuttgart",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.siam-tulip-thaimassage.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische traditionelle Thai-Gesichtsbehandlung",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://siam-tulip-thaimassage.de/preise/",
+    "sourceUrls": [
+      "https://siam-tulip-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.769566,
+    "lng": 9.152848,
+    "facebook": "https://www.facebook.com/Top99789"
+  },
+  {
+    "id": "judys-massagestudio-stuttgart",
+    "name": "Judys Massagestudio",
+    "area": "stuttgart",
+    "address": "Rotenwaldstraße 100, 70197 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.judys-massagestudio.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 50536397",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://judys-massagestudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.771091,
+    "lng": 9.144068
+  },
+  {
+    "id": "haiku-stuttgart",
+    "name": "Haiku",
+    "area": "stuttgart",
+    "address": "Fahrionstraße 26, 70469 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.haiku-stuttgart.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haiku-stuttgart.de",
+      "https://www.instagram.com/haiku.stuttgart"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.80793,
+    "lng": 9.162123
+  },
+  {
+    "id": "chang-yai-thaimassage-stuttgart",
+    "name": "Chang Yai Thaimassage",
+    "area": "stuttgart",
+    "address": "Wilhelm-Blos-Straße 74, 70191 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "http://chang-yai-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 27202588",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.chang-yai-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.803421,
+    "lng": 9.180299
+  },
+  {
+    "id": "arissara-thaimassage-stuttgart",
+    "name": "Arissara Thaimassage",
+    "area": "stuttgart",
+    "address": "Markgröninger Straße 74, 70435 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.arissara-thaimassage.de/",
+    "bookingUrl": "https://calendly.com/termin-arissara-thaimassage/30min",
+    "bookingPlatform": "other",
+    "phone": "+49 711 55370519",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://arissara-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.834129,
+    "lng": 9.167442,
+    "embed": false
+  },
+  {
+    "id": "orchid-thai-massage-stuttgart",
+    "name": "Orchid Thai-Massage",
+    "area": "stuttgart",
+    "address": "Namurstr. 1, 70374 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.spa-orchid.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 21352957",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://spa-orchid.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.808167,
+    "lng": 9.243008,
+    "facebook": "https://www.facebook.com/Orchid-Thai-Massage-100800685202397"
+  },
+  {
+    "id": "ayurwell-stuttgart",
+    "name": "Ayurwell Stuttgart",
+    "area": "stuttgart",
+    "address": "Brentenwaldstraße 22, 70599 Stuttgart",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.ayurwell-stuttgart.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ayurwell-stuttgart.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.712933,
+    "lng": 9.20076,
+    "facebook": "https://www.facebook.com/728270230655925"
+  },
+  {
+    "id": "haare-haut-naegel-stuttgart",
+    "name": "Haare Haut Nägel",
+    "area": "stuttgart",
+    "address": "Straifstraße 2, 70597 Stuttgart",
+    "services": [
+      "nagelstudio",
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.haarehautundnaegel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 50438679",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen / Legen",
+        "amount": 28.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 51,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.haarehautundnaegel.de/friseur",
+    "sourceUrls": [
+      "https://www.haarehautundnaegel.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.745258,
+    "lng": 9.163621,
+    "facebook": "https://www.facebook.com/haarehautundnaegel.de"
+  },
+  {
+    "id": "fresh-nails-stuttgart",
+    "name": "Fresh Nails, Stuttgart",
+    "area": "stuttgart",
+    "address": "Königstraße 26, 70173 Stuttgart",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.freshnails-stuttgart.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 2221842",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://freshnails-stuttgart.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.779224,
+    "lng": 9.178102
+  },
+  {
+    "id": "hn-nagelstudio-stuttgart",
+    "name": "Hn Nagelstudio",
+    "area": "stuttgart",
+    "address": "Kirchheimer Str. 59, 70619 Stuttgart",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://hn-nagelstudio-stuttgart.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 93344645",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hn-nagelstudio-stuttgart.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.744724,
+    "lng": 9.212803,
+    "facebook": "https://www.facebook.com/hnnagelstudiosillenbuch"
+  },
+  {
+    "id": "nagelstudio-mrnails-by-steffi-stuttgart",
+    "name": "Nagelstudio Mrnails By Steffi - Stuttgart",
+    "area": "stuttgart",
+    "address": "Eschenauer Straße 27, 70437 Stuttgart",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.mrnailsbysteffi.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Gellack (lichthärtender Nagellack)",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mrnailsbysteffi.de/Meine-Leistungen/",
+    "sourceUrls": [
+      "https://www.mrnailsbysteffi.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.832489,
+    "lng": 9.183049
+  },
+  {
+    "id": "happynails-stuttgart",
+    "name": "HappyNails Stuttgart",
+    "area": "stuttgart",
+    "address": "Ludwigsburger Straße 126, 70435 Stuttgart",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://happybeauty-stuttgart.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 86052410",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://happybeauty-stuttgart.de/",
+      "https://www.instagram.com/kimbeauty_stg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.831627,
+    "lng": 9.17497,
+    "facebook": "https://www.facebook.com/kimhappynails"
+  },
+  {
+    "id": "city-nails-stuttgart",
+    "name": "City Nails",
+    "area": "stuttgart",
+    "address": "Filderbahnstraße 1, 70567 Stuttgart",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://city-nails-stuttgart.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 50486688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://city-nails-stuttgart.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.726524,
+    "lng": 9.145403
+  },
+  {
+    "id": "kims-nails-stuttgart",
+    "name": "Kims Nails",
+    "area": "stuttgart",
+    "address": "Ludwigsburger Str. 75, 70435 Stuttgart",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.kimsnails.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 93367167",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre inkl. lackieren",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kimsnails.de/preise.htm",
+    "sourceUrls": [
+      "https://www.kimsnails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.82869,
+    "lng": 9.174351,
+    "facebook": "https://www.facebook.com/152294418160360"
+  },
+  {
+    "id": "modern-nails-nagelstudio-stuttgart-bad-cannstatt-stuttgart",
+    "name": "Modern Nails - Nagelstudio Stuttgart Bad Cannstatt",
+    "area": "stuttgart",
+    "address": "Marktstraße 6, 70372 Stuttgart",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.stuttgarter-nagelstudio.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 7948249",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.stuttgarter-nagelstudio.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.803791,
+    "lng": 9.216314,
+    "facebook": "https://www.facebook.com/178144395539412"
+  },
+  {
+    "id": "nailosophie-stuttgart",
+    "name": "Nailosophie Stuttgart",
+    "area": "stuttgart",
+    "address": "Arndtstraße 36, 70197 Stuttgart",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://nailosophie.com/",
+    "bookingUrl": "https://www.fresha.com/a/nailosophie-stuttgart-stuttgart-arndtstrasse-36-k9kinv0g",
+    "bookingPlatform": "fresha",
+    "phone": "+49 711 41097213",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Combi-Maniküre",
+        "amount": 54,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Combi Spa Maniküre",
+        "amount": 61,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Combi-Maniküre + Shellac",
+        "amount": 77,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://nailosophie.com/nagelstudio-dienstleistungen/",
+    "sourceUrls": [
+      "https://nailosophie.com/",
+      "https://www.instagram.com/nailosophiestuttgart",
+      "https://www.tiktok.com/@nailosophiestuttgart"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.774612,
+    "lng": 9.151605,
+    "facebook": "https://www.facebook.com/nailosophiestuttgart",
+    "embed": false
+  },
+  {
+    "id": "studio-5-sterne-stuttgart",
+    "name": "Studio 5 Sterne",
+    "area": "stuttgart",
+    "address": "Seestraße 82, 70174 Stuttgart",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.studio5sterne.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 178 6926310",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Neuset",
+        "amount": 199,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studio5sterne.de/pages/wimpern.php",
+    "sourceUrls": [
+      "http://www.studio5sterne.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.786659,
+    "lng": 9.168358,
+    "facebook": "https://www.facebook.com/175107352603180"
+  },
+  {
+    "id": "wohlfuehlzeit-stuttgart",
+    "name": "Wohlfühlzeit",
+    "area": "stuttgart",
+    "address": "Wagnerstraße 37, 70182 Stuttgart",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.wohlfuehlzeit-stuttgart.de/",
+    "bookingUrl": "https://salonkee.de/salon/wohlfuehlzeit-hand-und-fusspflege",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 711 23190993",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 58,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack",
+        "amount": 64,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.wohlfuehlzeit-stuttgart.de/leistungen/",
+    "sourceUrls": [
+      "https://www.wohlfuehlzeit-stuttgart.de/",
+      "https://www.instagram.com/wohlfuehlzeit_stuttgart"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.773857,
+    "lng": 9.182155,
+    "facebook": "https://www.facebook.com/profile.php?id=100092356340173",
+    "embed": false
+  },
+  {
+    "id": "first-class-nagelstudio-stuttgart",
+    "name": "First Class Nagelstudio",
+    "area": "stuttgart",
+    "address": "Engelbergstraße 106, 70499 Stuttgart",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.stuttgart-nagelstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 173 3030100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://stuttgart-nagelstudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.802944,
+    "lng": 9.090853
+  },
+  {
+    "id": "lk-nails-stuttgart",
+    "name": "Lk Nails",
+    "area": "stuttgart",
+    "address": "Schwabstraße 22, 70197 Stuttgart",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.lknails.de/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=6020157729670427946",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Russische Maniküre mit Shellac",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Russische Maniküre mit Lack",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Russische Maniküre mit japanischer Pflege",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://lknails.de/leistungen/",
+    "sourceUrls": [
+      "https://lknails.de/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=6020157729670427946",
+      "https://www.instagram.com/lknails.stuttgart"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.770229,
+    "lng": 9.158433
+  },
+  {
+    "id": "city-nails-brows-ebru-eraslan-stuttgart",
+    "name": "City Nails & Brows Ebru Eraslan",
+    "area": "stuttgart",
+    "address": "Königstr. 54B, 70173 Stuttgart",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.citynails-stuttgart.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 46979339",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://citynails-stuttgart.de/",
+      "https://www.instagram.com/ebru_karaalioglu_eraslan"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.775173,
+    "lng": 9.174956
+  },
+  {
+    "id": "snad-kosmetik-medizinische-fusspflege-nagelstudio-stuttgart",
+    "name": "Snad Kosmetik Medizinische Fußpflege Nagelstudio",
+    "area": "stuttgart",
+    "address": "Schwabstraße 130, 70193 Stuttgart",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.snad-kosmetik-nails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 2268390",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.snad-kosmetik-nails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.781982,
+    "lng": 9.157776,
+    "facebook": "https://www.facebook.com/people/SNAD-Kosmetik-medizinische-Fu%C3%9Fpflege-Nagelstudio/100057337454050"
+  },
+  {
+    "id": "freshnails-stuttgart",
+    "name": "freshnails Stuttgart",
+    "area": "stuttgart",
+    "address": "Rotebühlplatz 19, 70178 Stuttgart",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.freshnails-stuttgart.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 2221842",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://freshnails-stuttgart.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.774078,
+    "lng": 9.172139
+  },
+  {
+    "id": "beautybar-lashes-brows-stuttgart",
+    "name": "Beautybar Lashes & Brows",
+    "area": "stuttgart",
+    "address": "Schwarzwaldstraße 2, 70569 Stuttgart",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://beautybar-stuttgart.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 22811466",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "1:1 Neuset",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Volumentechnik Neuset",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Megavolumen Neuset",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling Gesichtsbehandlung",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling Kur mit 3 Behandlungen",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bebylash.com/pages/preisliste",
+    "sourceUrls": [
+      "https://www.bebylash.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.740208,
+    "lng": 9.130047,
+    "facebook": "https://www.facebook.com/profile.php?id=100075975632532"
+  },
+  {
+    "id": "noyemi-lash-bar-stuttgart",
+    "name": "Noyemi Lash Bar",
+    "area": "stuttgart",
+    "address": "Silberburgstraße 129A, 70176 Stuttgart",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "https://noyemi.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 22969688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://noyemi.de/",
+      "https://www.instagram.com/noyemilashbar"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.775497,
+    "lng": 9.165658,
+    "facebook": "https://www.facebook.com/noyemistudio"
+  },
+  {
+    "id": "wimpernlounge-stuttgart",
+    "name": "Wimpernlounge",
+    "area": "stuttgart",
+    "address": "Föhrichhof 21, 70469 Stuttgart",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "https://wimpernlounge.net",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 6566686",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Man Maniküre",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Wellnessmaniküre",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Classic",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "3D-6D Volumen-Technik",
+        "amount": 169,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://wimpernlounge.net/preise/",
+    "sourceUrls": [
+      "https://wimpernlounge.net",
+      "https://www.instagram.com/wimpern_lounge"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.809593,
+    "lng": 9.14394,
+    "facebook": "https://www.facebook.com/wimpernloungestuttgart"
+  },
+  {
+    "id": "happy-nails-bad-cannstatt-stuttgart",
+    "name": "Happy Nails Bad Cannstatt",
+    "area": "stuttgart",
+    "address": "Seelbergstraße 14, 70372 Stuttgart",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 50581401",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/566091710125964"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.802677,
+    "lng": 9.218413,
+    "facebook": "https://www.facebook.com/566091710125964",
+    "openData": true
+  },
+  {
+    "id": "dimi-s-nagelstudio-stuttgart",
+    "name": "Dimi's Nagelstudio",
+    "area": "stuttgart",
+    "address": "Großglocknerstraße 4, 70327 Stuttgart",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 91251578",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/227208317323035"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.779232,
+    "lng": 9.25302,
+    "facebook": "https://www.facebook.com/227208317323035",
+    "openData": true
+  },
+  {
+    "id": "beverly-hills-nagelstudio-stuttgart",
+    "name": "Beverly Hills Nagelstudio",
+    "area": "stuttgart",
+    "address": "Tübinger Straße 8, 70178 Stuttgart",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 711 2841138",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/239323266993"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.772705,
+    "lng": 9.174743,
+    "facebook": "https://www.facebook.com/239323266993",
+    "openData": true
+  }
+]

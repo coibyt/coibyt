@@ -1,0 +1,1371 @@
+[
+  {
+    "id": "rococo-hairdesign-bochum",
+    "name": "Rococo Hairdesign",
+    "area": "bochum",
+    "address": "Hellweg 28, 44787 Bochum",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.rococo-hairdesign.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rococo-hairdesign.de/",
+      "https://www.instagram.com/rococo_hairdesign",
+      "https://www.tiktok.com/@roccocohairdesign"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.479019,
+    "lng": 7.219372,
+    "facebook": "https://www.facebook.com/Rococo-Hairdesign-123202774502646"
+  },
+  {
+    "id": "friseur-hairstyle-by-julia-bochum",
+    "name": "Friseur Hairstyle By Julia",
+    "area": "bochum",
+    "address": "Große Beckstraße 27, 44787 Bochum",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.hairstylebyjulia.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage / Ombre",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haubensträhnen",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairstylebyjulia.de/angebote",
+    "sourceUrls": [
+      "https://www.hairstylebyjulia.de/",
+      "https://www.instagram.com/hairstylebyjulia"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.483227,
+    "lng": 7.220734,
+    "facebook": "https://www.facebook.com/profile.php?id=100063856038380"
+  },
+  {
+    "id": "lopez-el-salon-bochum",
+    "name": "López El Salón",
+    "area": "bochum",
+    "address": "Kortumstraße 115, 44787 Bochum",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.lopez-elsalon.de/",
+    "bookingUrl": "http://www.salonkee.de/salon/lopez-el-salon",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 234 96299777",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe, Gloss, Schneiden & Styling",
+        "amount": 175,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Gloss, Schneiden & Styling",
+        "amount": 115,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Lashlifting, Pflege & Färben",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Modischer Herrenhaarschnitt",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Langer Herrenhaarschnitt",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lopez-elsalon.de/preise/",
+    "sourceUrls": [
+      "https://lopez-elsalon.de/",
+      "https://www.instagram.com/lopezelsalon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.483994,
+    "lng": 7.217812,
+    "facebook": "https://www.facebook.com/lopezelsalon",
+    "embed": false
+  },
+  {
+    "id": "herzblut-friseure-bochum",
+    "name": "Herzblut-Friseure",
+    "area": "bochum",
+    "address": "Königsallee 14, 44789 Bochum",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.herzblut-bochum.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 97649135",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Föhnen / Styling",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Färben oder Tönen (Ansatz bis 2cm)",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Färben oder Tönen (Ansatz über 2cm)",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.herzblut-bochum.de/die-preisliste/",
+    "sourceUrls": [
+      "https://www.herzblut-bochum.de/",
+      "https://www.instagram.com/herzblut.friseure.bochum"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.473392,
+    "lng": 7.215932,
+    "facebook": "https://www.facebook.com/Herzblut.Friseure.Bochum"
+  },
+  {
+    "id": "salon-rouge-bochum",
+    "name": "Salon Rouge",
+    "area": "bochum",
+    "address": "Hellweg 11, 44787 Bochum",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salonrouge-bo.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/salon-rouge-44787-bochum",
+    "bookingPlatform": "planity",
+    "phone": "+49 234 681111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.salonrouge-bo.de/",
+      "https://www.instagram.com/salon_rouge_bochum"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.479286,
+    "lng": 7.220428,
+    "facebook": "https://www.facebook.com/salonrougebochum",
+    "embed": true
+  },
+  {
+    "id": "kostbar-salon-bochum",
+    "name": "Kostbar Salon",
+    "area": "bochum",
+    "address": "Kemnader Straße 302, 44797 Bochum",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://kostbar-salon.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneideN / KURZ",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneideN / LANG",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kostbar-salon.de/preise/",
+    "sourceUrls": [
+      "https://kostbar-salon.de/",
+      "https://www.instagram.com/kostbar_salon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.428249,
+    "lng": 7.241105,
+    "facebook": "https://www.facebook.com/Kostbar.Salon"
+  },
+  {
+    "id": "conhair-bochum",
+    "name": "Conhair",
+    "area": "bochum",
+    "address": "Kohlenstraße 22, 44795 Bochum",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.conhair-bochum.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 96648922",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen, legen",
+        "amount": 23.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen",
+        "amount": 45.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden",
+        "amount": 34.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.conhair-bochum.de/mein-salon/preise-leistungen/",
+    "sourceUrls": [
+      "https://www.conhair-bochum.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.462978,
+    "lng": 7.199684
+  },
+  {
+    "id": "style-suite-bochum",
+    "name": "Style Suite",
+    "area": "bochum",
+    "address": "Kemnader Straße 50, 44795 Bochum",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.stylesuite-bochum.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 91793847",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Frisur",
+        "amount": 44,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Kurzfinish",
+        "amount": 39,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe-INOA",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://stylesuite-bochum.de/",
+    "sourceUrls": [
+      "https://stylesuite-bochum.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.438084,
+    "lng": 7.218477,
+    "facebook": "https://www.facebook.com/stylesuitebochum"
+  },
+  {
+    "id": "hairstyle-bodrum-bochum",
+    "name": "Hairstyle Bodrum",
+    "area": "bochum",
+    "address": "Freiheitstraße 2, 44866 Bochum",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://Bodrumabone.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2327837902",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damen: waschen, schneiden, föhnen k",
+        "amount": 21,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Damen: tönen und föhnen k",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Damen: Folien-Strähnchen inkl. föhnen k",
+        "amount": 38,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://Bodrumabone.de/",
+    "sourceUrls": [
+      "http://Bodrumabone.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.481228,
+    "lng": 7.134958,
+    "facebook": "https://www.facebook.com/Bodrum.abone.33"
+  },
+  {
+    "id": "locke-friseur-bochum",
+    "name": "Locke Friseur",
+    "area": "bochum",
+    "address": "Weststraße 7, 44866 Bochum",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.dielocke.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 232782097",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.dielocke.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.480824,
+    "lng": 7.131603
+  },
+  {
+    "id": "talking-head-hair-style-bochum",
+    "name": "Talking Head Hair Style",
+    "area": "bochum",
+    "address": "Wittener Str. 105, 44803 Bochum",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.talking-head.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 8902832",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt Facon",
+        "amount": 24,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Incl. waschen und föhnen",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Hauben-Strähnen",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.talking-head.com/leistungen-preisliste.html",
+    "sourceUrls": [
+      "https://www.talking-head.com/",
+      "https://www.instagram.com/talkingheadhairstyle"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.475838,
+    "lng": 7.234719,
+    "facebook": "https://www.facebook.com/KallyderFriseur"
+  },
+  {
+    "id": "hairdresser-le-figaro-bochum",
+    "name": "Hairdresser Le Figaro Bochum",
+    "area": "bochum",
+    "address": "Hellweg 9, 44787 Bochum",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.coiffeurlefigaro.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 5162162",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden und Föhnen",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Föhnen",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz Färbung",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Cut & Go",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Maschinenhaarschnitt",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Boy Cut",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://coiffeurlefigaro.de/unsere-leistungen/",
+    "sourceUrls": [
+      "https://coiffeurlefigaro.de/",
+      "https://www.instagram.com/coiffeur_le_figaro"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.479393,
+    "lng": 7.2205,
+    "facebook": "https://www.facebook.com/Coiffeur-Le-Figaro-Bochum-285532478178604"
+  },
+  {
+    "id": "aesthetic-forever-bochum",
+    "name": "Aesthetic Forever",
+    "area": "bochum",
+    "address": "Herner Straße 349, 44807 Bochum",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.haarentfernung-bochum.de/index.php",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 3383937",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://haarentfernung-bochum.de/",
+      "https://www.instagram.com/aesthetic.forever.bochum",
+      "https://www.tiktok.com/@aesthetic.forever.bochum"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.508907,
+    "lng": 7.211116,
+    "facebook": "https://www.facebook.com/aesthetic.forever"
+  },
+  {
+    "id": "oase-beauty-lounge-bochum",
+    "name": "Oase Beauty Lounge",
+    "area": "bochum",
+    "address": "Viktoriastraße 41, 44787 Bochum",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://oase-beauty-lounge.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Aqua Facial Basis (ca. 40 Minuten)",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aqua Facial Luxus (ca. 60 Minuten)",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://oase-beauty-lounge.de/leistungen/aqua-facial-in-bochum",
+    "sourceUrls": [
+      "https://oase-beauty-lounge.de/",
+      "https://www.instagram.com/oase.beauty.lounge"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.478275,
+    "lng": 7.215861,
+    "facebook": "https://www.facebook.com/Oase-Beauty-Lounge-156072951596114"
+  },
+  {
+    "id": "beyoutiful-cosmetics-bochum",
+    "name": "Beyoutiful Cosmetics",
+    "area": "bochum",
+    "address": "Hattinger Straße 807, 44879 Bochum",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.BeYOUtiful-Cosmetics.de/",
+    "bookingUrl": "https://www.studiobookr.com/permanent-makeup-und-kosmetik-74303",
+    "bookingPlatform": "other",
+    "phone": "+49 234 37981886",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beyoutiful-cosmetics.de/",
+      "https://www.instagram.com/be_you_tiful_cosmetics"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.427757,
+    "lng": 7.163552,
+    "facebook": "https://www.facebook.com/BeYOUtifulCosmetics",
+    "embed": true
+  },
+  {
+    "id": "sohn-sohn-cosmetics-bochum",
+    "name": "Sohn & Sohn Cosmetics",
+    "area": "bochum",
+    "address": "Alte Bahnhofstraße 5, 44892 Bochum",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-sohn-bochum.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 292000",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlungen",
+        "amount": 130,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kosmetik-sohn-bochum.de/klassische-gesichtsbehandlung-bochum/",
+    "sourceUrls": [
+      "https://kosmetik-sohn-bochum.de/",
+      "https://www.instagram.com/sohnundsohn_cosmetics"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.472763,
+    "lng": 7.323775,
+    "facebook": "https://www.facebook.com/sohnundsohn"
+  },
+  {
+    "id": "wellenreiter-by-nadine-bochum",
+    "name": "Wellenreiter By Nadine",
+    "area": "bochum",
+    "address": "Harpener Hellweg 154, 44805 Bochum",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://Wellenreiter-nadine.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 89376637",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen / Schneiden / Föhnen Kurz",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen / Schneiden / Föhnen Mittel",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen / Schneiden / Föhnen Lang",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://Wellenreiter-nadine.de/",
+    "sourceUrls": [
+      "https://Wellenreiter-nadine.de/",
+      "https://www.instagram.com/wellenreiter_by_nadine"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.500343,
+    "lng": 7.283826,
+    "facebook": "https://www.facebook.com/wellenreiter.nadine"
+  },
+  {
+    "id": "anjas-kamm-und-schere-bochum",
+    "name": "Anjas Kamm Und Schere",
+    "area": "bochum",
+    "address": "Günnigfelder Straße 67, 44866 Bochum",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.anjas-kammundschere.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2327200288",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Fönen/Legen",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Selber Fönen",
+        "amount": 41,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Färben",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.anjas-kammundschere.de/",
+    "sourceUrls": [
+      "https://www.anjas-kammundschere.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.49456,
+    "lng": 7.145661,
+    "facebook": "https://www.facebook.com/profile.php?id=100070560482661"
+  },
+  {
+    "id": "cosmetic-schoenheitsfleck-bochum",
+    "name": "Cosmetic Schönheitsfleck",
+    "area": "bochum",
+    "address": "Oskar-Hoffmann-Straße 125, 44789 Bochum",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.schoenheitsfleck-cosmetic.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 330309",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.schoenheitsfleck-cosmetic.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.474174,
+    "lng": 7.229099
+  },
+  {
+    "id": "ollida-cosmetic-bochum",
+    "name": "Ollida Cosmetic",
+    "area": "bochum",
+    "address": "Westenfelder Straße 8, 44866 Bochum",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.ollida.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 23278328292",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ollida.de/weitere-leistungen",
+    "sourceUrls": [
+      "https://www.ollida.de/",
+      "https://www.instagram.com/ollida_cosmetic"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.480019,
+    "lng": 7.137311,
+    "facebook": "https://www.facebook.com/profile.php?id=100063474615543"
+  },
+  {
+    "id": "beautystyle-kosmetik-und-friseur-bochum",
+    "name": "BeautyStyle Kosmetik und Friseur",
+    "area": "bochum",
+    "address": "Kemnader Str. 29, 44797 Bochum",
+    "services": [
+      "nagelstudio",
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautystyle-bochum.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 92786639",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Beraten, Schneiden, Föhnen",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfärben",
+        "amount": 90,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://beautystyle-bochum.de/friseur",
+    "sourceUrls": [
+      "https://beautystyle-bochum.de/",
+      "https://www.instagram.com/bs_bochum"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.439514,
+    "lng": 7.216023,
+    "facebook": "https://www.facebook.com/people/BeautyStyle-Friseur-Kosmetik/100054379727210"
+  },
+  {
+    "id": "beauty-by-sanaz-bochum",
+    "name": "Beauty By Sanaz",
+    "area": "bochum",
+    "address": "Markstraße 413, 44795 Bochum",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.beauty-by-sanaz.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 45263911",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "UV Lack (Schnelllack)",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Basis Maniküre mit Lack",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Intensiv Maniküre (Bad, Peeling, Maske und Massage)",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://beauty-by-sanaz.de/nageldesign/",
+    "sourceUrls": [
+      "https://beauty-by-sanaz.de/",
+      "https://www.instagram.com/sanazessfahanie"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.441135,
+    "lng": 7.213812
+  },
+  {
+    "id": "beauty-line-kosmetik-und-nagelstudio-bochum",
+    "name": "Beauty Line Kosmetik Und Nagelstudio",
+    "area": "bochum",
+    "address": "Wittener Straße 137, 44803 Bochum",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.Beautyline-Bochum.de/",
+    "bookingUrl": "https://www.phorest.com/salon/beautyline/book/service-selection?showSpecialOffers=false",
+    "bookingPlatform": "other",
+    "phone": "+49 234 67220",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautyline-bochum.de/",
+      "https://www.instagram.com/beautyline_bochum"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.474369,
+    "lng": 7.238788,
+    "facebook": "https://www.facebook.com/beauty.line.bochum",
+    "embed": true
+  },
+  {
+    "id": "petras-fingernagelstuebchen-bochum",
+    "name": "Petras Fingernagelstübchen - Bochum",
+    "area": "bochum",
+    "address": "Hüller Straße 15, 44866 Bochum",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.fingernagelstuebchen-bochum.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2327544643",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fingernagelstuebchen-bochum.de/",
+    "sourceUrls": [
+      "https://www.fingernagelstuebchen-bochum.de/",
+      "https://www.instagram.com/fingernagelstubchen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.484074,
+    "lng": 7.134341,
+    "facebook": "https://www.facebook.com/Fingernagelst%C3%BCbchen-297474593769619"
+  },
+  {
+    "id": "90nails-de-nail-salon-lashes-bochum",
+    "name": "90nails.de Nail Salon & Lashes",
+    "area": "bochum",
+    "address": "Kortumstraße 127, 44787 Bochum",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.90nails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 54457459",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://90nails.de/",
+      "https://www.instagram.com/90nails.bochum",
+      "https://www.tiktok.com/@90nails.bochum"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.484406,
+    "lng": 7.218431,
+    "facebook": "https://www.facebook.com/profile.php?id=61568259056067"
+  },
+  {
+    "id": "sonails-designs-bochum",
+    "name": "Sonails Designs",
+    "area": "bochum",
+    "address": "Alte Bahnhofstraße 1, 44892 Bochum",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.sonailsdesigns.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 58731169",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sonailsdesigns.de/",
+      "https://www.instagram.com/sonailsdesigns"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.472855,
+    "lng": 7.324156,
+    "facebook": "https://www.facebook.com/profile.php?id=100079020231397"
+  },
+  {
+    "id": "sala-thai-wellness-bochum",
+    "name": "Sala Thai Wellness",
+    "area": "bochum",
+    "address": "Am Neggenborn 98, 44892 Bochum",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.salathai-wellness.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 79469082",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salathai-wellness.de/",
+      "https://www.instagram.com/salathai_wellness"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.468494,
+    "lng": 7.303849,
+    "facebook": "https://www.facebook.com/salathaibochum"
+  },
+  {
+    "id": "nataya-thaimassage-bochum",
+    "name": "Nataya Thaimassage",
+    "area": "bochum",
+    "address": "Hattinger Straße 16, 44789 Bochum",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.nataya-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 5888159",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nataya-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.472458,
+    "lng": 7.21475
+  },
+  {
+    "id": "hautnah-wellness-complete-bochum",
+    "name": "Hautnah-Wellness-Complete Bochum",
+    "area": "bochum",
+    "address": "Lewackerstraße 15, 44879 Bochum",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.hautnah-wellness-complete.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 5307077",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hautnah-wellness-complete.de/",
+      "https://www.instagram.com/hautnahwellnesscomplete"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.420666,
+    "lng": 7.164074,
+    "facebook": "https://www.facebook.com/Hautnah-wellness-complete-1382489818678309"
+  },
+  {
+    "id": "sara-thaimassage-bochum",
+    "name": "Sara Thaimassage",
+    "area": "bochum",
+    "address": "Hattinger Str. 746, 44879 Bochum",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.sara-thaimassage.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Massage (mit Öl und Balsam) 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Ölmassage 60 min",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromaölmassage 60 min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sara-thaimassage.de",
+    "sourceUrls": [
+      "https://www.sara-thaimassage.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.430935,
+    "lng": 7.168426,
+    "facebook": "https://www.facebook.com/1083486671749185"
+  },
+  {
+    "id": "medi-therme-bochum",
+    "name": "Medi Therme Bochum",
+    "area": "bochum",
+    "address": "Kohlleppelsweg 45, 44791 Bochum",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.meditherme.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 516570",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.meditherme.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.492298,
+    "lng": 7.27906,
+    "facebook": "https://www.facebook.com/163817683666041"
+  },
+  {
+    "id": "singthong-traditionelle-thai-massage-bochum",
+    "name": "Singthong Traditionelle Thai Massage",
+    "area": "bochum",
+    "address": "Hattinger Str. 252A, 44795 Bochum",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.singthong-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 45264520",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Relax-Massage + Hot Stone und Öl 60 Minuten",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aroma-Öl-Massage 60 Minuten",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Hot-Stone-Massage 60 Minuten",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.singthong-thaimassage.de/preise/",
+    "sourceUrls": [
+      "https://www.singthong-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.459038,
+    "lng": 7.19821,
+    "facebook": "https://www.facebook.com/noisthaimassage"
+  },
+  {
+    "id": "nakin-thai-massage-bochum",
+    "name": "Nakin Thai Massage Bochum",
+    "area": "bochum",
+    "address": "Hattinger Str. 853, 44879 Bochum",
+    "services": [
+      "massage"
+    ],
+    "website": "http://nakin-thai-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 58869789",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nakin-thai-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.424973,
+    "lng": 7.160969
+  },
+  {
+    "id": "bochumer-vitalzentrum-bochum",
+    "name": "Bochumer Vitalzentrum",
+    "area": "bochum",
+    "address": "Herner Str. 92, 44791 Bochum",
+    "services": [
+      "massage"
+    ],
+    "website": "https://bochumervz.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Therapeutische Massage 30 min. 60 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Präventive Migräne-Massage 30 min. 60 min",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bochumervz.de/preise",
+    "sourceUrls": [
+      "https://bochumervz.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.491253,
+    "lng": 7.213542,
+    "facebook": "https://www.facebook.com/1074082432460012"
+  },
+  {
+    "id": "nuad-thai-thaispa-massage-bochum",
+    "name": "Nuad Thai Thaispa Massage",
+    "area": "bochum",
+    "address": "Harpener Hellweg 162, 44805 Bochum",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.nuadthai-thaispa-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 28785933",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nuadthai-thaispa-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.50037,
+    "lng": 7.284507,
+    "facebook": "https://www.facebook.com/Nuadthai.Thaispa"
+  },
+  {
+    "id": "nele-thoben-jungbrunnen-bochum",
+    "name": "Nele Thoben Jungbrunnen",
+    "area": "bochum",
+    "address": "Rathenaustraße 42, 44869 Bochum",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.nele-thoben.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 172 2964070",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nele-thoben.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.452564,
+    "lng": 7.181865
+  },
+  {
+    "id": "kannikas-thaimassage-und-spa-bochum",
+    "name": "Kannikas Thaimassage Und Spa",
+    "area": "bochum",
+    "address": "Wattenscheider Hellweg 66, 44869 Bochum",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.kannika-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 23276092746",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kannika-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.465939,
+    "lng": 7.155438,
+    "facebook": "https://www.facebook.com/people/Kannikas-Thaimassagespa/100063477704130"
+  },
+  {
+    "id": "lada-energy-center-bochum",
+    "name": "Lada Energy Center",
+    "area": "bochum",
+    "address": "Kemnader Straße 250, 44797 Bochum",
+    "services": [
+      "massage"
+    ],
+    "website": "https://thaimassage-traditionell.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 97355597",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thaimassage-traditionell.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.430714,
+    "lng": 7.236563,
+    "facebook": "https://www.facebook.com/profile.php?id=100009445652108"
+  },
+  {
+    "id": "zottelbude-bochum",
+    "name": "Zottelbude",
+    "area": "bochum",
+    "address": "Brückstraße 5, 44787 Bochum",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.zottelbude.com/",
+    "bookingUrl": "https://salonkee.de/salon/zottelbude-friseur?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 234 6406899",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Pflege Haarschnitt",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Brillante Farbe",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Schimmernde Strähnen",
+        "amount": 145,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Pflege Haarschnitt",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://zottelbude.com/",
+    "sourceUrls": [
+      "https://zottelbude.com/",
+      "https://www.instagram.com/zottelbude"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.483101,
+    "lng": 7.218585,
+    "facebook": "https://www.facebook.com/p/Zottelbude-100028473147107",
+    "embed": false
+  },
+  {
+    "id": "herrenzimmer-barbier-bochum",
+    "name": "Herrenzimmer Barbier",
+    "area": "bochum",
+    "address": "Hauptstraße 31, 44894 Bochum",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.herrenzimmer.biz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 41405253",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.herrenzimmer.biz/",
+      "https://www.instagram.com/herrenzimmerbarbiersvenreisner"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.486633,
+    "lng": 7.325256,
+    "facebook": "https://www.facebook.com/herrenzimmer"
+  },
+  {
+    "id": "kosmetikstudio-bochum",
+    "name": "Kosmetikstudio Bochum",
+    "area": "bochum",
+    "address": "Kortumstr. 60, 44787 Bochum",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.lysdor-cosmetique.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 29879950",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lysdor-cosmetique.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.479729,
+    "lng": 7.217286
+  },
+  {
+    "id": "lena-lashes-wimpernverlaengerung-bochum",
+    "name": "Lena Lashes - Wimpernverlängerung",
+    "area": "bochum",
+    "address": "Am Hausacker 7, 44807 Bochum",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "https://www.lena-lashes.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lena-lashes.de/",
+      "https://www.instagram.com/lena_lashes_de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.512482,
+    "lng": 7.213124,
+    "facebook": "https://www.facebook.com/lena.lashes.de"
+  },
+  {
+    "id": "newyork-nail-ruhpark-bochum",
+    "name": "Newyork Nail Ruhpark",
+    "area": "bochum",
+    "address": "Am Einkaufszentrum 2, 44791 Bochum",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 234 68736548",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/786695678350055"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.49453,
+    "lng": 7.285979,
+    "facebook": "https://www.facebook.com/786695678350055",
+    "openData": true
+  }
+]

@@ -1,0 +1,1079 @@
+[
+  {
+    "id": "crespo-style-cosmetics-saarbruecken",
+    "name": "Crespo Style Cosmetics",
+    "area": "saarbruecken",
+    "address": "Bahnhofstraße 38, 66111 Saarbrücken",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.crespo-style.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 3799464",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung Classic",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.crespo-style.de/",
+    "sourceUrls": [
+      "http://www.crespo-style.de/",
+      "https://www.instagram.com/crespo.Style"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.235111,
+    "lng": 6.994337,
+    "facebook": "https://www.facebook.com/CrespoStyleCosmetics"
+  },
+  {
+    "id": "kosmetik-christine-saarbruecken",
+    "name": "Kosmetik Christine",
+    "area": "saarbruecken",
+    "address": "Trierer Straße 11, 66125 Saarbrücken",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikchristine.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6897762101",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://kosmetikchristine.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.276691,
+    "lng": 7.034271
+  },
+  {
+    "id": "glowreich-saarbruecken",
+    "name": "Glowreich",
+    "area": "saarbruecken",
+    "address": "Mainzer Straße 8, 66111 Saarbrücken",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.glowreich.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://glowreich.de/",
+      "https://www.instagram.com/glowreich"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.231785,
+    "lng": 6.999578,
+    "facebook": "https://www.facebook.com/Glowreich"
+  },
+  {
+    "id": "oliandre-saarbruecken",
+    "name": "Oliandre",
+    "area": "saarbruecken",
+    "address": "Saargemünder Straße 127, 66119 Saarbrücken",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.oliandre.de/",
+    "bookingUrl": "https://www.studiobookr.com/oliandre-organic-beauty-studio-73360",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "ORGANIC GLOW & REVITALIZE FACIAL 90 min",
+        "amount": 198,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://oliandre.de/apparative-kosmetik/",
+    "sourceUrls": [
+      "https://oliandre.de/",
+      "https://www.instagram.com/oliandre_organic_beauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.218605,
+    "lng": 7.013736,
+    "facebook": "https://www.facebook.com/oliandre.de",
+    "embed": true
+  },
+  {
+    "id": "traumkurve-saarbruecken",
+    "name": "Traumkurve",
+    "area": "saarbruecken",
+    "address": "Bahnhofstraße 43, 66111 Saarbrücken",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.traumkurve.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 93870800",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.traumkurve.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.235207,
+    "lng": 6.993743
+  },
+  {
+    "id": "babor-beauty-lounge-saarbruecken",
+    "name": "Babor Beauty Lounge",
+    "area": "saarbruecken",
+    "address": "Eisenbahnstraße 4, 66117 Saarbrücken",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "https://www.beautylounge-spa.de",
+    "bookingUrl": "https://www.treatwell.de/ort/beauty-lounge-babor/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 681 94007325",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "1:1 Technik",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Braut-Make-Up",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Make-Up",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautylounge-spa.de/extras/",
+    "sourceUrls": [
+      "https://beautylounge-spa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.23193,
+    "lng": 6.988134,
+    "facebook": "https://www.facebook.com/1101515433282878",
+    "embed": false
+  },
+  {
+    "id": "beauty-lounge-ensheim-saarbruecken",
+    "name": "Beauty Lounge Ensheim",
+    "area": "saarbruecken",
+    "address": "Ormesheimer Straße 44, 66131 Saarbrücken",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautylounge-ensheim.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 75075002",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautylounge-ensheim.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.200474,
+    "lng": 7.112488
+  },
+  {
+    "id": "care-cosmetic-kosmetikinstitut-saarbruecken",
+    "name": "Care Cosmetic - Kosmetikinstitut Saarbrücken",
+    "area": "saarbruecken",
+    "address": "Scheidter Str. 110, 66123 Saarbrücken",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-saar.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hautaerzte-saar.de/",
+      "https://www.instagram.com/hautarzt_saarland"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.241112,
+    "lng": 7.017609
+  },
+  {
+    "id": "beauty-biene-saarbruecken",
+    "name": "Beauty Biene",
+    "area": "saarbruecken",
+    "address": "Burbacher Straße 29, 66115 Saarbrücken",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-biene.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 80483489",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beauty-biene.de/",
+      "https://www.instagram.com/beauty.bienee"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.239178,
+    "lng": 6.944879,
+    "facebook": "https://www.facebook.com/Beauty-Biene-248881509166687"
+  },
+  {
+    "id": "capellies-saarbruecken",
+    "name": "Capellies",
+    "area": "saarbruecken",
+    "address": "Nauwieserplatz 7, 66111 Saarbrücken",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.capellies.de/",
+    "bookingUrl": "https://www.studiobookr.com/abschnittsgefaehrten-friseur-ug-63841?dcc=1",
+    "bookingPlatform": "other",
+    "phone": "+49 172 1745862",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.capellies.de/",
+      "https://www.instagram.com/capellies_cutoffcouture"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.235271,
+    "lng": 6.999608,
+    "facebook": "https://www.facebook.com/1837551806529289",
+    "embed": false
+  },
+  {
+    "id": "kosmetik-florence-vogelgesang-saarbruecken",
+    "name": "Kosmetik Florence Vogelgesang",
+    "area": "saarbruecken",
+    "address": "Heidenkopferdell 4, 66123 Saarbrücken",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.kosmetikflorencevogelgesang.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 64784",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetikflorencevogelgesang.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.233044,
+    "lng": 7.027053,
+    "facebook": "https://www.facebook.com/Kosmetik-Florence-Vogelgesang-1196244843743438"
+  },
+  {
+    "id": "parvin-zeyer-kosmetiksalon-saarbruecken",
+    "name": "Parvin Zeyer Kosmetiksalon",
+    "area": "saarbruecken",
+    "address": "Mainzer Straße 92, 66121 Saarbrücken",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://kosmetik-und-mode-sadeghi.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 4968167392",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Basisbehandlung (90 Minuten)",
+        "amount": 63,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetik-und-mode-sadeghi.com/behandlungen-und-preise/",
+    "sourceUrls": [
+      "https://www.kosmetik-und-mode-sadeghi.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.229874,
+    "lng": 7.007726
+  },
+  {
+    "id": "coiffeur-2000-saarbruecken",
+    "name": "Coiffeur 2000",
+    "area": "saarbruecken",
+    "address": "Vorstadtstraße 32, 66117 Saarbrücken",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://coiffeur2000.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 55196",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://coiffeur2000.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.231865,
+    "lng": 6.985698
+  },
+  {
+    "id": "hauptmeister-saarbruecken",
+    "name": "Hauptmeister",
+    "area": "saarbruecken",
+    "address": "Johannisstraße 14, 66111 Saarbrücken",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://hauptmeister.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 6867458",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 62,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Komplettfarbe einheitlich",
+        "amount": 73,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage inkl Toner und Föhnen",
+        "amount": 150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hauptmeister.com/Leistungen",
+    "sourceUrls": [
+      "https://www.hauptmeister.com/",
+      "https://www.instagram.com/hauptmeister_sb"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.237465,
+    "lng": 6.99806,
+    "facebook": "https://www.facebook.com/HAUPTMEISTER-140590892672874"
+  },
+  {
+    "id": "styling-lounge-saarbruecken",
+    "name": "Styling Lounge",
+    "area": "saarbruecken",
+    "address": "Kaiserstraße 79, 66133 Saarbrücken",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://stylinglounge-nina.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 371262",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.stylinglounge-nina.de/",
+      "https://www.instagram.com/stylingloungeninaleutheusser"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.245281,
+    "lng": 7.059142,
+    "facebook": "https://www.facebook.com/StylingLoungeNinaLeutheusser"
+  },
+  {
+    "id": "haarhauslange-saarbruecken",
+    "name": "HaarhausLange",
+    "area": "saarbruecken",
+    "address": "Saarstraße 7, 66111 Saarbrücken",
+    "services": [
+      "friseur",
+      "make-up"
+    ],
+    "website": "https://www.haarhaus-lange.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 31724",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haarhaus-lange.de/",
+      "https://www.instagram.com/haarhauslange"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.232292,
+    "lng": 6.99556,
+    "facebook": "https://www.facebook.com/Haarhausdirklange"
+  },
+  {
+    "id": "il-salotto-friseursalon-saarbruecken",
+    "name": "Il Salotto Friseursalon",
+    "area": "saarbruecken",
+    "address": "Kappenstraße 3, 66111 Saarbrücken",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.il-salotto.com/",
+    "bookingUrl": "https://www.phorest.com/salon/ilsalotto",
+    "bookingPlatform": "other",
+    "phone": "+49 681 34243",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://il-salotto.com/",
+      "https://www.instagram.com/il.salotto"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.233028,
+    "lng": 6.996632,
+    "embed": true
+  },
+  {
+    "id": "kopfwerk-saarbruecken",
+    "name": "Kopfwerk",
+    "area": "saarbruecken",
+    "address": "Scheidter Str. 12, 66125 Saarbrücken",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.kopfwerk.saarland/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 689773305",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Föhnen",
+        "amount": 47,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen und Föhnen",
+        "amount": 26,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Styling",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kopfwerk.saarland/index.php/preise",
+    "sourceUrls": [
+      "https://kopfwerk.saarland/",
+      "https://www.instagram.com/kopfwerkmatthiasvoigt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.276253,
+    "lng": 7.036577,
+    "facebook": "https://www.facebook.com/profile.php?id=100063510104749"
+  },
+  {
+    "id": "the-studio-15-friseure-saarbruecken",
+    "name": "The Studio 15 Friseure",
+    "area": "saarbruecken",
+    "address": "Saaruferstraße 14, 66117 Saarbrücken",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.thestudio15-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 50980652",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thestudio15-friseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.235638,
+    "lng": 6.990177
+  },
+  {
+    "id": "friseur-schoenes-saarbruecken",
+    "name": "Friseur Schoenes",
+    "area": "saarbruecken",
+    "address": "Wolfsau 4, 66130 Saarbrücken",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-schoenes.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 8739142",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-schoenes.de/",
+      "https://www.instagram.com/friseurschoenessb"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.209736,
+    "lng": 7.026536,
+    "facebook": "https://www.facebook.com/Friseur.Schoenes"
+  },
+  {
+    "id": "zum-friseur-saarbruecken",
+    "name": "Zum Friseur",
+    "area": "saarbruecken",
+    "address": "Hauptstraße 38, 66131 Saarbrücken",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.zum-friseur-ensheim.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 68938489924",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden und Föhnen",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden pur",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen und Föhnen",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.zum-friseur-ensheim.de/preisliste/",
+    "sourceUrls": [
+      "https://www.zum-friseur-ensheim.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.203743,
+    "lng": 7.10903,
+    "facebook": "https://www.facebook.com/1632935117005738"
+  },
+  {
+    "id": "belwellness-saarbruecken",
+    "name": "Belwellness",
+    "area": "saarbruecken",
+    "address": "Deutschherrnstraße 5, 66117 Saarbrücken",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://www.belwellness.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 95459292",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Rückenmassage mit Duft- oder Kräuteröl · 30 Minuten",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Rückenmassage mit Hotstone (Warmsteinmassage) · 30 Minuten",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.belwellness.de/thai-massagen/",
+    "sourceUrls": [
+      "https://www.belwellness.de/",
+      "https://www.instagram.com/belwellness"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.231548,
+    "lng": 6.979538,
+    "facebook": "https://www.facebook.com/belwellness"
+  },
+  {
+    "id": "salzgrotte-saargrotte-resort-saarbruecken",
+    "name": "Salzgrotte Saargrotte Resort",
+    "area": "saarbruecken",
+    "address": "Heidenkopferdell 2, 66123 Saarbrücken",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.saargrotte.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 96864757",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.saargrotte.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.233189,
+    "lng": 7.027117,
+    "facebook": "https://www.facebook.com/saargrotte"
+  },
+  {
+    "id": "jampathong-thaimassage-saarbruecken",
+    "name": "Jampathong Thaimassage",
+    "area": "saarbruecken",
+    "address": "Eisenbahnstraße 21, 66117 Saarbrücken",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.thaimassage-saarbruecken.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 94745199",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "4.Ganzkörper-Thaimassage 60 Min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "5.Ganzkörper-Thaimassage mit warmen Öl 60 Min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "6.Ganzkörper-Thaimassage mit Aromaöl 60 Min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thaimassage-saarbruecken.com/servicepreise/",
+    "sourceUrls": [
+      "https://thaimassage-saarbruecken.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.234058,
+    "lng": 6.988413
+  },
+  {
+    "id": "hautlicht-saarbruecken",
+    "name": "Hautlicht",
+    "area": "saarbruecken",
+    "address": "Schmollerstraße 28, 66111 Saarbrücken",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://hautlicht.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/hautlicht-laserzentrum/services?locale=de",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hautlicht.de/",
+      "https://www.instagram.com/hautlicht_laserzentrum",
+      "https://www.tiktok.com/@hautlichtgmbhsb"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.233925,
+    "lng": 7.004845,
+    "facebook": "https://www.facebook.com/hautlicht",
+    "embed": true
+  },
+  {
+    "id": "zeitlos-schoen-saarbruecken",
+    "name": "Zeitlos Schön",
+    "area": "saarbruecken",
+    "address": "Lortzingstraße 12, 66111 Saarbrücken",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.zeitlos-und-schoen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 40149814",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Ganzkörpermassage 60 min",
+        "amount": 74,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.zeitlos-und-schoen.de/wellness-massagen-2024.html",
+    "sourceUrls": [
+      "https://www.zeitlos-und-schoen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.237068,
+    "lng": 6.995975,
+    "facebook": "https://www.facebook.com/swetaswellness"
+  },
+  {
+    "id": "massage-saarbruecken",
+    "name": "Massage Saarbrücken",
+    "area": "saarbruecken",
+    "address": "Bahnhofstraße 38, 66111 Saarbrücken",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.xn--massage-saarbrcken-z6b.saarland/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 3799464",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.xn--massage-saarbrcken-z6b.saarland/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.235111,
+    "lng": 6.994337
+  },
+  {
+    "id": "kanthong-thai-massage-saarbruecken",
+    "name": "Kanthong Thai Massage",
+    "area": "saarbruecken",
+    "address": "Saarbrücker Str. 285, 66125 Saarbrücken",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.kanthong-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 68977963043",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Ganzkörpermassage 60 Min",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Paarmassage 60 Min",
+        "amount": 87,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromaöl Massage 60 Min",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kanthong-thaimassage.de/preise",
+    "sourceUrls": [
+      "https://www.kanthong-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.27832,
+    "lng": 7.037035,
+    "facebook": "https://www.facebook.com/kanthongthaimassage"
+  },
+  {
+    "id": "buathong-thaimassage-saarbruecken",
+    "name": "Buathong Thaimassage",
+    "area": "saarbruecken",
+    "address": "Saargemünder Str. 86, 66119 Saarbrücken",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.buathong-thaimassage.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 92731562",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.buathong-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.21896,
+    "lng": 7.011565,
+    "facebook": "https://www.facebook.com/282956485715265"
+  },
+  {
+    "id": "payomsthaimassage-saarbruecken",
+    "name": "Payomsthaimassage",
+    "area": "saarbruecken",
+    "address": "Kanalstraße 15, 66130 Saarbrücken",
+    "services": [
+      "massage"
+    ],
+    "website": "https://payoms-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 59099068",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Ganzkörpermassage mit Öl 60 Min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Rückenmassage 60 Min",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://payoms-thaimassage.de/",
+    "sourceUrls": [
+      "https://payoms-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.197994,
+    "lng": 7.029719,
+    "facebook": "https://www.facebook.com/Payom-Raab-Payoms-Traditionelle-Thaimassage-580880338749997"
+  },
+  {
+    "id": "faszienmassage-in-saarbruecken",
+    "name": "Faszienmassage in Saarbrücken",
+    "area": "saarbruecken",
+    "address": "Metzer Str. 84, 66117 Saarbrücken",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.faszienmassage-saar.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 83021166",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Klassische Massage 60 Minuten",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://faszienmassage-saar.de/",
+    "sourceUrls": [
+      "https://faszienmassage-saar.de/",
+      "https://www.instagram.com/faszienmassagesaar"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.227829,
+    "lng": 6.980633,
+    "facebook": "https://www.facebook.com/Fasziensaar"
+  },
+  {
+    "id": "nanthida-traditionelle-thaimassage-saarbruecken",
+    "name": "Nanthida Traditionelle Thaimassage",
+    "area": "saarbruecken",
+    "address": "Gersweilerstraße 46, 66117 Saarbrücken",
+    "services": [
+      "massage"
+    ],
+    "website": "http://nanthida-thaimassage-saarbruecken.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 68989122867",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nanthida-thaimassage-saarbruecken.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.232723,
+    "lng": 6.970981
+  },
+  {
+    "id": "thong-thai-massage-saarbruecken",
+    "name": "Thong Thai Massage",
+    "area": "saarbruecken",
+    "address": "Burbacher Str. 6, 66115 Saarbrücken",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.thong-thai-sb.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 68885171",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thong-thai-sb.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.240509,
+    "lng": 6.945548,
+    "facebook": "https://www.facebook.com/160207727840442"
+  },
+  {
+    "id": "phanee-thaimassage-saarbruecken",
+    "name": "Phanee Thaimassage",
+    "area": "saarbruecken",
+    "address": "Vorstadtstraße 32, 66117 Saarbrücken",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.phanee-thaimassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 170 9024156",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "(MASSAGE AUX HUILES AROMATIQUES) 60 Min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "HOT STONE-MASSAGE 60 Min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.phanee-thaimassage.com/massagenpreise/",
+    "sourceUrls": [
+      "https://www.phanee-thaimassage.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.231915,
+    "lng": 6.985714,
+    "facebook": "https://www.facebook.com/100180968180869"
+  },
+  {
+    "id": "k-k-nails-saarbruecken",
+    "name": "K&K Nails",
+    "area": "saarbruecken",
+    "address": "Berliner Promenade 19, 66111 Saarbrücken",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://kknails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 25912127",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kknails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.234615,
+    "lng": 6.993318,
+    "facebook": "https://www.facebook.com/178420699305986"
+  },
+  {
+    "id": "haare-mit-stil-barber-saarbruecken",
+    "name": "Haare mit Stil & Barber",
+    "area": "saarbruecken",
+    "address": "Saarbrücker Str. 206, 66125 Saarbrücken",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://hary-stil.de/",
+    "bookingUrl": "https://phorest.com/book/salons/haaremitstlbarber",
+    "bookingPlatform": "other",
+    "phone": "+49 68979832100",
+    "prices": [
+      {
+        "service": "barbershop",
+        "label": "Calligraphy Cut",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.hary-stil.de/",
+    "sourceUrls": [
+      "http://www.hary-stil.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.275063,
+    "lng": 7.032962,
+    "facebook": "https://www.facebook.com/639087522798243",
+    "embed": true
+  },
+  {
+    "id": "goat-barber-greatest-of-all-time-saarbruecken",
+    "name": "GOAT Barber / greatest of all time",
+    "area": "saarbruecken",
+    "address": "Mainzer Straße 36, 66111 Saarbrücken",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://goat-barber.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/goat-barber/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 681 93550878",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.goat-barber.de/",
+      "https://www.instagram.com/goat_barber_sb"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.231056,
+    "lng": 7.002391,
+    "facebook": "https://www.facebook.com/profile.php?id=100091440647092",
+    "embed": false
+  },
+  {
+    "id": "city-nails-saarbruecken",
+    "name": "City Nails",
+    "area": "saarbruecken",
+    "address": "Dudweilerstraße 20, 66111 Saarbrücken",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 93862111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/921153194647290"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.236012,
+    "lng": 6.99586,
+    "facebook": "https://www.facebook.com/921153194647290",
+    "openData": true
+  },
+  {
+    "id": "queen-nails-saarbruecken",
+    "name": "Queen Nails",
+    "area": "saarbruecken",
+    "address": "Viktoriastraße 8, 66111 Saarbrücken",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 681 9066646",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2236272723113862"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.237495,
+    "lng": 6.990651,
+    "facebook": "https://www.facebook.com/2236272723113862",
+    "openData": true
+  }
+]

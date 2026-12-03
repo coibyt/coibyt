@@ -1,0 +1,984 @@
+[
+  {
+    "id": "beautylogie-potsdam",
+    "name": "Beautylogie",
+    "area": "potsdam",
+    "address": "Marlene-Dietrich-Allee 17, 14482 Potsdam",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.beautylogie.de/",
+    "bookingUrl": "https://www.studiobookr.com/beautylogie-58528",
+    "bookingPlatform": "other",
+    "phone": "+49 331 90142456",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautylogie.de/",
+      "https://www.instagram.com/_beautylogie_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.390579,
+    "lng": 13.118066,
+    "embed": true
+  },
+  {
+    "id": "my-perfect-face-potsdam",
+    "name": "My Perfect Face Potsdam",
+    "area": "potsdam",
+    "address": "Dortustraße 21, 14467 Potsdam",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.my-perfect-face.com/standorte/potsdam-dortustrasse-21.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 64721685",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.my-perfect-face.com/standorte/potsdam-dortustrasse-21.html",
+      "https://www.instagram.com/my_perfect_face_official"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.399746,
+    "lng": 13.053295,
+    "facebook": "https://www.facebook.com/myperfectface.berlin"
+  },
+  {
+    "id": "skinlounge-potsdam",
+    "name": "Skinlounge Potsdam",
+    "area": "potsdam",
+    "address": "Gutenbergstraße 107, 14467 Potsdam",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.skin-lounge.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.skin-lounge.de/",
+      "https://www.instagram.com/skinlounge_potsdam"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.40099,
+    "lng": 13.050689,
+    "facebook": "https://www.facebook.com/SkinloungePotsdam"
+  },
+  {
+    "id": "pamperin-kosmetik-potsdam",
+    "name": "Pamperin Kosmetik",
+    "area": "potsdam",
+    "address": "Ketziner Str. 79, 14476 Potsdam",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.pamperinkosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 173 6188171",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.pamperinkosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.470104,
+    "lng": 13.011263
+  },
+  {
+    "id": "schoene-kosmetik-potsdam",
+    "name": "Schöne Kosmetik",
+    "area": "potsdam",
+    "address": "Meisenweg 2, 14478 Potsdam",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.xn--schne-kosmetik-xpb.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 85107330",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre 25 min",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac 60 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Behandlung 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling 90 min",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion 60 min",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.xn--schne-kosmetik-xpb.de/preise-und-behandlungen/",
+    "sourceUrls": [
+      "https://www.xn--schne-kosmetik-xpb.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.369713,
+    "lng": 13.103731
+  },
+  {
+    "id": "kosmetisches-fachstudio-shine-skin-care-potsdam",
+    "name": "Kosmetisches Fachstudio Shine Skin Care",
+    "area": "potsdam",
+    "address": "Garnstr. 12, 14482 Potsdam",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.potsdambeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 23161890",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://potsdambeauty.de/",
+      "https://www.instagram.com/shineskin.care"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.394348,
+    "lng": 13.089994
+  },
+  {
+    "id": "kosmetik-in-der-kleinen-gasse-potsdam",
+    "name": "Kosmetik in der kleinen Gasse",
+    "area": "potsdam",
+    "address": "Kleine Gasse 2, 14467 Potsdam",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-kleineGasse.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 70431686",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetik-kleinegasse.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.398731,
+    "lng": 13.051921,
+    "facebook": "https://www.facebook.com/Kosmetik.KleineGasse"
+  },
+  {
+    "id": "kosmetikstudio-taufrisch-potsdam",
+    "name": "Kosmetikstudio Taufrisch",
+    "area": "potsdam",
+    "address": "Stephensonstraße 24, 14482 Potsdam",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.taufrisch-potsdam.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.taufrisch-potsdam.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.390938,
+    "lng": 13.10088
+  },
+  {
+    "id": "kosmetikstudio-beauty-cosmetics-spielhagen-babett-potsdam",
+    "name": "Kosmetikstudio Beauty Cosmetics Spielhagen Babett",
+    "area": "potsdam",
+    "address": "Jägerstraße 31, 14467 Potsdam",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.beauty-cosmetics-potsdam.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 49331293537",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Kosmetikbehandlung integrierbar",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Basisbehandlung Dauer: 80 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Kurzbehandlung Basisbehandlung ohne Massage Dauer: 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Ganzkörpermassage Dauer 60 min",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beauty-cosmetics-potsdam.de/behandlungen/",
+    "sourceUrls": [
+      "https://www.beauty-cosmetics-potsdam.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.401279,
+    "lng": 13.055923
+  },
+  {
+    "id": "friseur-cut-art-potsdam",
+    "name": "Friseur Cut-art",
+    "area": "potsdam",
+    "address": "Karl-Liebknecht-Straße 134A, 14482 Potsdam",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.cut-art.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 2909598",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.cut-art.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.392647,
+    "lng": 13.091549,
+    "facebook": "https://www.facebook.com/cutart.babelsberg"
+  },
+  {
+    "id": "k-f-hairdressers-potsdam",
+    "name": "K & F Hairdressers",
+    "area": "potsdam",
+    "address": "Gutenbergstraße 14, 14467 Potsdam",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.kundffriseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 97934499",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Paintings / Balayage",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Olaplex in der Farbe",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.kundffriseure.de/Leistungen/",
+    "sourceUrls": [
+      "http://www.kundffriseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.40086,
+    "lng": 13.0516
+  },
+  {
+    "id": "friseur-berenike-potsdam",
+    "name": "Friseur Berenike",
+    "area": "potsdam",
+    "address": "Benkertstraße 3, 14467 Potsdam",
+    "services": [
+      "friseur",
+      "make-up"
+    ],
+    "website": "https://www.friseur-berenike.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/422668/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 331 2370770",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden & Föhnen Kurz (30 Min.)",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden & Föhnen Mittel (45 Min.)",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden & Föhnen Lang (60 Min.)",
+        "amount": 98,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Tages-Make-up",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Abend- / Braut-Make-up",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-berenike.de/preise.html",
+    "sourceUrls": [
+      "https://www.friseur-berenike.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.403416,
+    "lng": 13.060311,
+    "facebook": "https://www.facebook.com/517137421708227",
+    "embed": true
+  },
+  {
+    "id": "coiffeur-schnittpunkt-potsdam",
+    "name": "Coiffeur Schnittpunkt",
+    "area": "potsdam",
+    "address": "Kurfürstenstraße 2, 14467 Potsdam",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.potsdamfriseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 2009955",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Individueller Schnitt mit Waschen und Föhnen",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.potsdamfriseur.de/services.html",
+    "sourceUrls": [
+      "http://www.potsdamfriseur.de/",
+      "https://www.instagram.com/coiffeur_schnittpunkt_potsdam"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.403507,
+    "lng": 13.058862,
+    "facebook": "https://www.facebook.com/Coiffeur.Schnittpunkt"
+  },
+  {
+    "id": "konturzimmer-denis-puck-potsdam",
+    "name": "Konturzimmer Denis Puck",
+    "area": "potsdam",
+    "address": "Dortustraße 53, 14467 Potsdam",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.konturzimmer-denispuck.de/",
+    "bookingUrl": "https://salonkee.de/salon/konturzimmer-denis-puck?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 176 61358666",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage & Strähnen",
+        "amount": 210,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Blond : Ansatzblondierung",
+        "amount": 199,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.konturzimmer-denispuck.de/",
+    "sourceUrls": [
+      "https://www.konturzimmer-denispuck.de/",
+      "https://www.instagram.com/konturzimmerdenispuck"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.399662,
+    "lng": 13.05354,
+    "facebook": "https://www.facebook.com/Konturzimmer-Denis-Puck-1211250492338678",
+    "embed": false
+  },
+  {
+    "id": "friseursalon-geyer-potsdam",
+    "name": "Friseursalon Geyer",
+    "area": "potsdam",
+    "address": "Alt Nowawes 62, 14482 Potsdam",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseursalon-geyer.de/",
+    "bookingUrl": "https://salonkee.de/salon/geyer-franziska-friseursalon?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 331 707301",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://friseursalon-geyer.de/",
+    "sourceUrls": [
+      "https://friseursalon-geyer.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.395691,
+    "lng": 13.088271,
+    "embed": false
+  },
+  {
+    "id": "coiffeur-ritt-potsdam",
+    "name": "Coiffeur Ritt",
+    "area": "potsdam",
+    "address": "Schopenhauerstraße 10, 14467 Potsdam",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.coiffeur-ritt.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 294221",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damen-Neuschnitt (inkl. intensiver Beratung)",
+        "amount": 71,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Damenschnitt kurz",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Damenschnitt mittel",
+        "amount": 54,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.coiffeur-ritt.de/leistungen-und-preise",
+    "sourceUrls": [
+      "https://www.coiffeur-ritt.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.398956,
+    "lng": 13.048498,
+    "facebook": "https://www.facebook.com/coiffeurritt"
+  },
+  {
+    "id": "friseur-henryk-braun-potsdam",
+    "name": "Friseur Henryk Braun",
+    "area": "potsdam",
+    "address": "Hebbelstraße 44, 14467 Potsdam",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.friseur-henryk-braun.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 2701272",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-henryk-braun.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.403912,
+    "lng": 13.062304
+  },
+  {
+    "id": "haarwei-land-potsdam",
+    "name": "Haarwei-Land",
+    "area": "potsdam",
+    "address": "Heinrich-Mann-Allee 23, 14473 Potsdam",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarwei-land.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 296648",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://haarwei-land.de/",
+      "https://www.instagram.com/haarweiland",
+      "https://www.tiktok.com/@koko_coco.007"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.387047,
+    "lng": 13.06978,
+    "facebook": "https://www.facebook.com/HaarweiLand"
+  },
+  {
+    "id": "friseur-im-mozarthaus-friseur-potsdam",
+    "name": "Friseur im Mozarthaus Friseur",
+    "area": "potsdam",
+    "address": "Am Bassin 10, 14467 Potsdam",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-im-mozarthaus.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 5811229",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-im-mozarthaus.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.400406,
+    "lng": 13.059039,
+    "facebook": "https://www.facebook.com/132284564135025"
+  },
+  {
+    "id": "ewert-friseur-potsdam",
+    "name": "Ewert Friseur",
+    "area": "potsdam",
+    "address": "Käthe-Kollwitz-Str. 44, 14478 Potsdam",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://ewertfriseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 24342195",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ewertfriseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.373867,
+    "lng": 13.090293
+  },
+  {
+    "id": "friseur-haarphilosophie-potsdam",
+    "name": "Friseur Haarphilosophie Potsdam",
+    "area": "potsdam",
+    "address": "Gutenbergstraße 31, 14467 Potsdam",
+    "services": [
+      "nagelstudio",
+      "friseur",
+      "make-up"
+    ],
+    "website": "http://haarphilosophie-potsdam.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 2709433",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz & Längen",
+        "amount": 109,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Tages / Trend Make-up",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Event Make-up",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Perfekte Frisur & Perfektes Make-up",
+        "amount": 400,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://haarphilosophie-potsdam.de/preise/",
+    "sourceUrls": [
+      "https://haarphilosophie-potsdam.de/",
+      "https://www.instagram.com/haarphilosophie_katjatrowe"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.401592,
+    "lng": 13.057104,
+    "facebook": "https://www.facebook.com/113900146653019"
+  },
+  {
+    "id": "manora-massage-potsdam",
+    "name": "Manora Massage",
+    "area": "potsdam",
+    "address": "Heinrich-Mann-Allee 13, 14473 Potsdam",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.manora-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 28797143",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.manora-massage.de/de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.38813,
+    "lng": 13.068011,
+    "facebook": "https://www.facebook.com/manora.massage"
+  },
+  {
+    "id": "suphin-thaimassage-potsdam",
+    "name": "Suphin Thaimassage",
+    "area": "potsdam",
+    "address": "Gutenbergstraße 106, 14467 Potsdam",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.suphin-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.suphin-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.40094,
+    "lng": 13.050972
+  },
+  {
+    "id": "mai-thai-massage-potsdam",
+    "name": "Mai Thai Massage",
+    "area": "potsdam",
+    "address": "Alt Nowawes 57, 14482 Potsdam",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.mai-thaimassage-potsdam.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 74005358",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Teilkörper- Ölrückenmassage 30min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Rückenmassage 30min",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mai-thaimassage-potsdam.de/preise/",
+    "sourceUrls": [
+      "https://www.mai-thaimassage-potsdam.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.39587,
+    "lng": 13.089393
+  },
+  {
+    "id": "sanssouci-thaimassage-potsdam",
+    "name": "Sanssouci Thaimassage",
+    "area": "potsdam",
+    "address": "Zeppelinstraße 43, 14471 Potsdam",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.sanssouci-thaimassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 64721780",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Ganzkörpermassage 60 Min",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sanssouci-thaimassage.com/",
+    "sourceUrls": [
+      "https://www.sanssouci-thaimassage.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.392014,
+    "lng": 13.034053,
+    "facebook": "https://www.facebook.com/Sanssouci-Thaimassage-700417856806483"
+  },
+  {
+    "id": "thai-massage-kohsamui-in-potsdam",
+    "name": "Thai Massage -Kohsamui in Potsdam",
+    "area": "potsdam",
+    "address": "Bahnhof Medienstadt Babelsberg, 14482 Potsdam",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.thaimassage-potsdam.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 172 4035125",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thaimassage-potsdam.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.382679,
+    "lng": 13.121773,
+    "facebook": "https://www.facebook.com/1879874738703407"
+  },
+  {
+    "id": "massage-kosmetik-potsdam",
+    "name": "Massage & Kosmetik Potsdam",
+    "area": "potsdam",
+    "address": "Karl-Liebknecht-Straße 114, 14482 Potsdam",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://sharonkimari.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 31429866",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Fruchtsäure Peeling Plus Microneedling 60 Min",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sharonkimari.com/kosmetik/",
+    "sourceUrls": [
+      "https://www.sharonkimari.com/",
+      "https://www.instagram.com/heartofafricawellnessstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.395271,
+    "lng": 13.093104,
+    "facebook": "https://www.facebook.com/sharonkimaripotsdam"
+  },
+  {
+    "id": "kosmetikstudio-nagelfee-potsdam",
+    "name": "Kosmetikstudio Nagelfee",
+    "area": "potsdam",
+    "address": "Behlertstraße 33, 14467 Potsdam",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.nagelfee.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 8170112",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre mit Lackierung",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Gel-Lack / UV-Lackierung",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Kosmetische Gesichtsbehandlung",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Ca. 45 Min. · Reinigung, Ausreinigung und Maske",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nagelfee.com/preise/",
+    "sourceUrls": [
+      "https://www.nagelfee.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.405521,
+    "lng": 13.067384,
+    "facebook": "https://www.facebook.com/129909413688150"
+  },
+  {
+    "id": "liebner-cosmetics-produkte-behandlungen-potsdam",
+    "name": "Liebner Cosmetics Produkte & Behandlungen",
+    "area": "potsdam",
+    "address": "Erich-Weinert-Straße 71, 14478 Potsdam",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.liebner-cosmetics.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 6264996",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Wellness-Maniküre",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial 45 Minuten",
+        "amount": 109,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial 60 Minuten",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial 75 Minuten",
+        "amount": 159,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://liebner-cosmetics.de/behandlungen/",
+    "sourceUrls": [
+      "https://liebner-cosmetics.de/",
+      "https://www.instagram.com/studios_liebnercosmetics"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.364429,
+    "lng": 13.097638,
+    "facebook": "https://www.facebook.com/liebnercosmetics"
+  },
+  {
+    "id": "new-york-nails-potsdam",
+    "name": "New York Nails",
+    "area": "potsdam",
+    "address": "Kurfürstenstraße 18, 14467 Potsdam",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 27375211",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112339337264015"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.404125,
+    "lng": 13.061979,
+    "facebook": "https://www.facebook.com/112339337264015",
+    "openData": true
+  },
+  {
+    "id": "beauty-nails-potsdam",
+    "name": "Beauty Nails",
+    "area": "potsdam",
+    "address": "Konrad-Wolf-Allee 1-3, 14480 Potsdam",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 331 60060622",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/429562950535342"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.369686,
+    "lng": 13.141465,
+    "facebook": "https://www.facebook.com/429562950535342",
+    "openData": true
+  }
+]

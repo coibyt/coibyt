@@ -1,0 +1,4674 @@
+[
+  {
+    "id": "hairconnect-muenchen",
+    "name": "Hairconnect",
+    "area": "muenchen",
+    "address": "Brienner Straße 59, 80333 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairconnect.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 54830033",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt (Waschen, Schneiden & Föhnen)",
+        "amount": 63,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Föhnen",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt (Waschen, Schneiden & Styling)",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairconnect.de/preise/",
+    "sourceUrls": [
+      "https://www.hairconnect.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.146984,
+    "lng": 11.559262,
+    "facebook": "https://www.facebook.com/HAIRCONNECT"
+  },
+  {
+    "id": "leomi-friseure-muenchen",
+    "name": "Leomi Friseure München",
+    "area": "muenchen",
+    "address": "Ismaninger Straße 98, 81675 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.leomi-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 980511",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Föhnen",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Föhnen/Styling",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe/-tönung",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://leomi-friseure.de/",
+    "sourceUrls": [
+      "https://leomi-friseure.de/",
+      "https://www.instagram.com/leomifriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.145882,
+    "lng": 11.603233,
+    "facebook": "https://www.facebook.com/LEOMIfriseure"
+  },
+  {
+    "id": "face-and-hair-muenchen",
+    "name": "Face And Hair",
+    "area": "muenchen",
+    "address": "Keferloherstraße 101, 80807 München",
+    "services": [
+      "friseur",
+      "barbershop",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.face-and-hair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 352254",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.face-and-hair.de/",
+      "https://www.instagram.com/faceandhair_labiosthetique"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.181923,
+    "lng": 11.572322,
+    "facebook": "https://www.facebook.com/Face.and.Hair"
+  },
+  {
+    "id": "salem-salon-muenchen",
+    "name": "Salem Salon",
+    "area": "muenchen",
+    "address": "Sternstraße 7, 80538 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://salem-salon.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 58977449",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salem-salon.de/",
+      "https://www.instagram.com/salemsalon_",
+      "https://www.tiktok.com/@salemsalon_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.139267,
+    "lng": 11.590455
+  },
+  {
+    "id": "puro-hairdressers-munich-muenchen",
+    "name": "Puro Hairdressers Munich",
+    "area": "muenchen",
+    "address": "Isartorplatz 5, 80331 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.puro-munich.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 24203314",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.puro-munich.com/",
+      "https://www.instagram.com/puromunich",
+      "https://www.tiktok.com/@puromunich"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.134346,
+    "lng": 11.583423,
+    "facebook": "https://www.facebook.com/PuroMunich"
+  },
+  {
+    "id": "haarwerk-thalkirchen-muenchen",
+    "name": "Haarwerk Thalkirchen",
+    "area": "muenchen",
+    "address": "Pognerstraße 4, 81379 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarwerk-thalkirchen.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 7231303",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://haarwerk-thalkirchen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.105061,
+    "lng": 11.545003
+  },
+  {
+    "id": "royal-secret-salon-muenchen",
+    "name": "Royal Secret Salon",
+    "area": "muenchen",
+    "address": "Hochbrückenstraße 10, 80331 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.royalsecretsalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 224913",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt & Haarfarbe & Babylights & Glossing",
+        "amount": 155,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.royalsecretsalon.com/preise",
+    "sourceUrls": [
+      "https://www.royalsecretsalon.com/",
+      "https://www.instagram.com/royalsecretsalon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.13662,
+    "lng": 11.58042,
+    "facebook": "https://www.facebook.com/royalsecretsalon"
+  },
+  {
+    "id": "lippert-s-hairdressers-muenchen",
+    "name": "Lippert's Hairdressers",
+    "area": "muenchen",
+    "address": "Lenbachplatz 3, 80333 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.lipperts-friseure.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 595076",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Cut & Styling (waschen, schneiden, föhnen)",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lipperts-friseure.com/Preise",
+    "sourceUrls": [
+      "https://www.lipperts-friseure.com/",
+      "https://www.instagram.com/lippertsfriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.141155,
+    "lng": 11.568263,
+    "facebook": "https://www.facebook.com/lippertsfriseure"
+  },
+  {
+    "id": "friseur-rino-muenchen",
+    "name": "Friseur Rino",
+    "area": "muenchen",
+    "address": "Menradstraße 12, 80634 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://friseur-rino.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 134871",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt & Styling",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://friseur-rino.de/preise/",
+    "sourceUrls": [
+      "https://friseur-rino.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.148945,
+    "lng": 11.526777,
+    "facebook": "https://www.facebook.com/629854660470522"
+  },
+  {
+    "id": "heavenly-hairdesign-muenchen",
+    "name": "Heavenly Hairdesign München",
+    "area": "muenchen",
+    "address": "Vesaliusstraße 16, 80999 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.heavenly-hairdesign.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 81886911",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://heavenly-hairdesign.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.189465,
+    "lng": 11.4639
+  },
+  {
+    "id": "die-haarwerkstatt-muenchen",
+    "name": "Die Haarwerkstatt",
+    "area": "muenchen",
+    "address": "Franziskanerstraße 14, 81669 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://katrinschwab.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 62809333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://katrinschwab.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.126759,
+    "lng": 11.591838
+  },
+  {
+    "id": "e3-friseure-spa-muenchen",
+    "name": "E3 Friseure & Spa München",
+    "area": "muenchen",
+    "address": "Kreillerstraße 13, 81673 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.e3-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 4314533",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen - Schneiden - Föhnen",
+        "amount": 84,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen*",
+        "amount": 77,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.e3-friseure.de/preise/",
+    "sourceUrls": [
+      "https://www.e3-friseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.12812,
+    "lng": 11.632272
+  },
+  {
+    "id": "danis-haarclub-muenchen",
+    "name": "Danis Haarclub",
+    "area": "muenchen",
+    "address": "Fürstenrieder Straße 259, 81377 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://danishaarclub.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://danishaarclub.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.111439,
+    "lng": 11.502728
+  },
+  {
+    "id": "se-hairstyle-freiham-muenchen",
+    "name": "Se Hairstyle Freiham",
+    "area": "muenchen",
+    "address": "Hans-Stützle-Straße 20, 81249 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.se-hairstyle.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 20569704",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen und Föhnen (oder Legen)",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden und Föhnen",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden und selber Föhnen",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://se-hairstyle.de/preise/",
+    "sourceUrls": [
+      "https://se-hairstyle.de/",
+      "https://www.instagram.com/se_hairstyle"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.139576,
+    "lng": 11.410125,
+    "facebook": "https://www.facebook.com/sehairstylemuenchen"
+  },
+  {
+    "id": "relax-heal-muenchen",
+    "name": "Relax & Heal",
+    "area": "muenchen",
+    "address": "Gmunder Straße 11, 81379 München",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://relax-heal.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 173 7049723",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://relax-heal.de/",
+      "https://www.instagram.com/relax.heal.samira"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.097107,
+    "lng": 11.531259,
+    "facebook": "https://www.facebook.com/relax.heal.samira"
+  },
+  {
+    "id": "mad-max-hairstyling-muenchen",
+    "name": "Mad Max Hairstyling",
+    "area": "muenchen",
+    "address": "Ysenburgstraße 13, 80634 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.mad-max.de/",
+    "bookingUrl": "https://www.timify.com/de-de/profile/mad-max-hairstyling/",
+    "bookingPlatform": "other",
+    "phone": "+49 89 169731",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://madmax-muc.wixsite.com/madmaxhairstyling"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.154667,
+    "lng": 11.535466,
+    "embed": false
+  },
+  {
+    "id": "adrenalin-the-art-of-hair-design-muenchen",
+    "name": "Adrenalin the Art of Hair Design",
+    "area": "muenchen",
+    "address": "Ickstattstraße 11A, 80469 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.adrenalinhair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 2606659",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.adrenalinhair.de/",
+      "https://www.instagram.com/adrenalinhair"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.128281,
+    "lng": 11.572848,
+    "facebook": "https://www.facebook.com/Adrenalin-the-Art-of-Hairdesign-127423577321546"
+  },
+  {
+    "id": "pracht-haargestaltung-muenchen",
+    "name": "Pracht Haargestaltung",
+    "area": "muenchen",
+    "address": "Augustenstraße 37, 80333 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.prachtist.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 57879707",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.prachtist.de/",
+      "https://www.instagram.com/prachtist"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.147999,
+    "lng": 11.561968,
+    "facebook": "https://www.facebook.com/Prachtist"
+  },
+  {
+    "id": "clarissa-held-friseure-muenchen",
+    "name": "Clarissa Held Friseure",
+    "area": "muenchen",
+    "address": "Elisabethstraße 21, 80796 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.clarissaheld.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 27273210",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage/Technik",
+        "amount": 145,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.clarissaheld.de/leistungen-preise/",
+    "sourceUrls": [
+      "https://www.clarissaheld.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.158474,
+    "lng": 11.569745
+  },
+  {
+    "id": "ohair-coiffeur-lounge-muenchen",
+    "name": "Ohair Coiffeur Lounge",
+    "area": "muenchen",
+    "address": "Truderinger Straße 272, 81825 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.ohair-lounge.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 37508588",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzcoloration",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen Oberkopf",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen Ganzer kopf",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.ohair-lounge.com/preisliste",
+    "sourceUrls": [
+      "https://www.ohair-lounge.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.124573,
+    "lng": 11.664835
+  },
+  {
+    "id": "r26-friseure-muenchen",
+    "name": "R26 Friseure",
+    "area": "muenchen",
+    "address": "Reichenbachstraße 26, 80469 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://r26friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 20009144",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen/ Schneiden/ Föhnen",
+        "amount": 71,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://r26friseure.de/",
+    "sourceUrls": [
+      "https://r26friseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.12994,
+    "lng": 11.575596,
+    "facebook": "https://www.facebook.com/pages/R26-Friseure/1470237029864691"
+  },
+  {
+    "id": "salon-pauli-muenchen",
+    "name": "Salon Pauli",
+    "area": "muenchen",
+    "address": "Brienner Straße 11, 80333 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salonpauli.de/",
+    "bookingUrl": "https://phorest.com/book/salons/salonpauli",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonpauli.de/",
+      "https://www.instagram.com/salonpauli"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.14286,
+    "lng": 11.575113,
+    "facebook": "https://www.facebook.com/salonpauli",
+    "embed": true
+  },
+  {
+    "id": "molotow-haardesign-muenchen",
+    "name": "Molotow Haardesign",
+    "area": "muenchen",
+    "address": "Martiusstraße 5, 80802 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.molotow-haardesign.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/molotow-haardesign/",
+    "bookingPlatform": "treatwell",
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen (bis Kinn)",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen (bis Schulter)",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen ( Schulter)",
+        "amount": 90,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://molotow-haardesign.de/preise/",
+    "sourceUrls": [
+      "https://molotow-haardesign.de/",
+      "https://www.instagram.com/molotow_haardesign"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.157124,
+    "lng": 11.585919,
+    "facebook": "https://www.facebook.com/Molotow-Haardesign-München-105783756121245",
+    "embed": false
+  },
+  {
+    "id": "das-haarteam-by-sandra-muenchen",
+    "name": "Das Haarteam By Sandra",
+    "area": "muenchen",
+    "address": "Kreillerstraße 35, 81673 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.dashaarteambysandra.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 433973",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe komplett",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe am Ansatz",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen komplett",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.dashaarteambysandra.de/preise",
+    "sourceUrls": [
+      "https://www.dashaarteambysandra.de/",
+      "https://www.instagram.com/dashaarteambysandra"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.127312,
+    "lng": 11.636126
+  },
+  {
+    "id": "graham-graham-hairdressers-muenchen",
+    "name": "Graham Graham Hairdressers",
+    "area": "muenchen",
+    "address": "Amalienstraße 22, 80333 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.grahamandgraham.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 28755782",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Typgerechter Haarschnitt – Individuelles Frisurenstyling",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Typgerechter Haarschnitt – Finish",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.grahamandgraham.com/",
+    "sourceUrls": [
+      "https://www.grahamandgraham.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.147053,
+    "lng": 11.576452,
+    "facebook": "https://www.facebook.com/grahamandgrahamhairdressers"
+  },
+  {
+    "id": "benederm-muenchen",
+    "name": "Benederm",
+    "area": "muenchen",
+    "address": "Plinganserstraße 33, 81369 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.benederm.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 76704276",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.benederm.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.118576,
+    "lng": 11.54069
+  },
+  {
+    "id": "haarstudio-exclusiv-muenchen",
+    "name": "Haarstudio Exclusiv",
+    "area": "muenchen",
+    "address": "Heinrich-Böll-Straße 74, 81829 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarstudio-exclusiv.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 45455558",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen,schneiden,föhnen",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden,föhnen",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://haarstudio-exclusiv.de/preise/",
+    "sourceUrls": [
+      "https://haarstudio-exclusiv.de/",
+      "https://www.instagram.com/haarstudio_exclusiv"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.129639,
+    "lng": 11.699769,
+    "facebook": "https://www.facebook.com/pages/category/Hair-Salon/Haarstudio-Exclusiv-131754353528976"
+  },
+  {
+    "id": "cheers-studio-muenchen",
+    "name": "Cheers Studio",
+    "area": "muenchen",
+    "address": "Klenzestraße 36, 80469 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.cheers-studio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 23076681",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cheers-studio.de/",
+      "https://www.instagram.com/cheersstudiomunich"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.130825,
+    "lng": 11.574328
+  },
+  {
+    "id": "jasmin-frisch-hair-extension-munich-muenchen",
+    "name": "Jasmin Frisch Hair Extension Munich",
+    "area": "muenchen",
+    "address": "Maistraße 59, 80337 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.jasminfrisch.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 59918568",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen, stylen",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz Hellerfärbung",
+        "amount": 103,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.jasminfrisch.de/leistungen.html",
+    "sourceUrls": [
+      "http://www.jasminfrisch.de/",
+      "https://www.instagram.com/friseurbetrieb_jasmin_frisch"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.126511,
+    "lng": 11.561497,
+    "facebook": "https://www.facebook.com/friseurbetrieb.jasmin.frisch"
+  },
+  {
+    "id": "chrisgeo-friseure-muenchen",
+    "name": "Chrisgeo Friseure",
+    "area": "muenchen",
+    "address": "Kanalstraße 9, 80538 München",
+    "services": [
+      "friseur",
+      "make-up"
+    ],
+    "website": "http://www.chrisgeofriseure.com/",
+    "bookingUrl": "https://www.phorest.com/salon/chrisgeofriseure",
+    "bookingPlatform": "other",
+    "phone": "+49 89 80001707",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Föhnen",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe bis 6 Wochen",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe 6–8 Wochen",
+        "amount": 135,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Tages-Make-up",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Abend-Make-up",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Braut-Make-up zusätzlich",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.chrisgeofriseure.com/preisliste",
+    "sourceUrls": [
+      "https://www.chrisgeofriseure.com/",
+      "https://www.instagram.com/chrisgeofriseure",
+      "https://www.tiktok.com/@chrisgeofriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.135277,
+    "lng": 11.584198,
+    "facebook": "https://www.facebook.com/ChrisGeoFriseure",
+    "embed": true
+  },
+  {
+    "id": "hashtagmyhair-friseur-muenchen",
+    "name": "Hashtagmyhair Friseur",
+    "area": "muenchen",
+    "address": "Hohenzollernstraße 26, 80801 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.hashtagmyhair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 74049326",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hashtagmyhair.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.160091,
+    "lng": 11.582035
+  },
+  {
+    "id": "jaem-haarmoden-muenchen",
+    "name": "Jäm Haarmoden",
+    "area": "muenchen",
+    "address": "Kurfürstenstraße 12, 80799 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://jaem-haarmoden.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 332010",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt Trocken (ohne Waschen) kurz / lang",
+        "amount": 19,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt (mit Waschen) kurz / lang",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haare Färben (mit Schneiden) kurz / lang",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://jaem-haarmoden.de/",
+    "sourceUrls": [
+      "https://jaem-haarmoden.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.154579,
+    "lng": 11.576431,
+    "facebook": "https://www.facebook.com/kamil.savasli.9"
+  },
+  {
+    "id": "salon-haarbinchen-muenchen",
+    "name": "Salon Haarbinchen",
+    "area": "muenchen",
+    "address": "Konrad-Celtis-Straße 22, 81369 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://haarbinchen.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/salon-haarbinchen/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 89 22848029",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Föhnen",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Föhnen",
+        "amount": 23,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Glossing, Schnitt & Föhnen",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.haarbinchen.de/damenfrisuren/",
+    "sourceUrls": [
+      "https://www.haarbinchen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.111214,
+    "lng": 11.531442,
+    "facebook": "https://www.facebook.com/233635956980471",
+    "embed": false
+  },
+  {
+    "id": "es-hairlounge-muenchen",
+    "name": "Es Hairlounge",
+    "area": "muenchen",
+    "address": "Lortzingstraße 9, 81241 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.es-hairlounge.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/es-hairlounge-81241-munchen-pgz",
+    "bookingPlatform": "planity",
+    "phone": "+49 89 46136586",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen/ Föhnen oder Legen",
+        "amount": 41,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe (Ansatz bis 2cm)",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://neu.es-hairlounge.de/treatments/damen-hairstyles/",
+    "sourceUrls": [
+      "http://neu.es-hairlounge.de/",
+      "https://www.instagram.com/dream_theme_photo"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.148075,
+    "lng": 11.453579,
+    "facebook": "https://www.facebook.com/WordPress.Premium.Theme",
+    "embed": true
+  },
+  {
+    "id": "semys-hair-salon-muenchen",
+    "name": "Semys Hair Salon",
+    "area": "muenchen",
+    "address": "Pelkovenstraße 35A, 80992 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.semy-hairstyling.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 85671815",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden (nur mit Schere)",
+        "amount": 18,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.semy-hairstyling.de/",
+    "sourceUrls": [
+      "https://www.semy-hairstyling.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.181568,
+    "lng": 11.51273,
+    "facebook": "https://www.facebook.com/SemysHairSalon"
+  },
+  {
+    "id": "hairstore-muenchen",
+    "name": "Hairstore",
+    "area": "muenchen",
+    "address": "Spiegelstraße 2A, 81241 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://hairstore.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 887725",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 59.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hairstore.de/",
+    "sourceUrls": [
+      "https://hairstore.de/",
+      "https://www.instagram.com/hairstore.friseur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.147724,
+    "lng": 11.459104,
+    "facebook": "https://www.facebook.com/Hairstore-101167438435759"
+  },
+  {
+    "id": "soulhair-muenchen",
+    "name": "Soulhair",
+    "area": "muenchen",
+    "address": "Pilgersheimer Str. 1, 81543 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.soulhair.de",
+    "bookingUrl": "https://www.planity.com/de-DE/soulhair-81543-munchen",
+    "bookingPlatform": "planity",
+    "phone": "+49 89 655832",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt (kurz)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt (mittel)",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt (lang)",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.soulhair.de/",
+    "sourceUrls": [
+      "https://www.soulhair.de/",
+      "https://www.instagram.com/__soulhair__"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.12011,
+    "lng": 11.575878,
+    "facebook": "https://www.facebook.com/Soulhair.de",
+    "embed": true
+  },
+  {
+    "id": "transformer-haircutter-friseur-in-schwabing-muenchen",
+    "name": "Transformer Haircutter Friseur in Schwabing",
+    "area": "muenchen",
+    "address": "Haimhauserstraße 7, 80802 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.transformer-haircutter.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/transformer-haircutter-80802-munchen",
+    "bookingPlatform": "planity",
+    "phone": "+49 89 346433",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.transformer-haircutter.de/",
+      "https://www.instagram.com/transformerhaircutter"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.162399,
+    "lng": 11.588657,
+    "facebook": "https://www.facebook.com/transformerhaircuttersalon",
+    "embed": true
+  },
+  {
+    "id": "friseur-selman-muenchen",
+    "name": "Friseur Selman",
+    "area": "muenchen",
+    "address": "Schneckenburgerstraße 30, 81675 München",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.friseur-selman.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 45578883",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Föhnen",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://friseur-selman.de/preise/",
+    "sourceUrls": [
+      "https://friseur-selman.de/",
+      "https://www.instagram.com/friseurselman"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.137791,
+    "lng": 11.607783,
+    "facebook": "https://www.facebook.com/people/Friseur-Selman/100063702995754"
+  },
+  {
+    "id": "roma-hairteam-muenchen",
+    "name": "RoMa Hairteam",
+    "area": "muenchen",
+    "address": "Truderinger Str. 289, 81825 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.roma-hairteam.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 43577050",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden (cut & go)",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen/Glätten",
+        "amount": 31,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://romahairteam.de/",
+    "sourceUrls": [
+      "https://romahairteam.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.122536,
+    "lng": 11.669077,
+    "facebook": "https://www.facebook.com/127251764484004"
+  },
+  {
+    "id": "ingrids-frisurenecke-muenchen",
+    "name": "Ingrids Frisurenecke",
+    "area": "muenchen",
+    "address": "Reutterstraße 27, 80687 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.ingrids-frisurenecke.de/?y_source=1_MjgyMTU3OTktNDQwLWxvY2F0aW9uLndlYnNpdGU=#home",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ingrids-frisurenecke.de/?y_source=1_MjgyMTU3OTktNDQwLWxvY2F0aW9uLndlYnNpdGU%3D"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.141743,
+    "lng": 11.490009
+  },
+  {
+    "id": "salon-hairschaftlich-muenchen",
+    "name": "Salon Hairschaftlich",
+    "area": "muenchen",
+    "address": "Gleichmannstraße 10, 81241 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://salonhairschaftlich.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 82087711",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonhairschaftlich.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.147495,
+    "lng": 11.460464
+  },
+  {
+    "id": "langhaarmaedchen-salon-muenchen",
+    "name": "Langhaarmädchen Salon",
+    "area": "muenchen",
+    "address": "Kaiserstraße 45, 80801 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.langhaarmaedchen.de/pages/salon",
+    "bookingUrl": "https://salonkee.de/salon/langhaarmadchen-salon?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 89 21528933",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.langhaarmaedchen.de/pages/salon",
+      "https://www.instagram.com/langhaarmaedchen_salon",
+      "https://www.tiktok.com/@langhaarmaedchen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.160992,
+    "lng": 11.578964,
+    "embed": false
+  },
+  {
+    "id": "arisma-hair-studio-muenchen",
+    "name": "Arisma Hair Studio",
+    "area": "muenchen",
+    "address": "Moosacher Straße 13, 80809 München",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://arisma-hairstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 35656730",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Normaler Haarschnitt",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haare färben",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Normaler Haarschnitt",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.arisma-hairstudio.de/preise/",
+    "sourceUrls": [
+      "https://www.arisma-hairstudio.de/",
+      "https://www.instagram.com/arismahairstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.186745,
+    "lng": 11.563098
+  },
+  {
+    "id": "zimmerer-friseure-muenchen",
+    "name": "Zimmerer & Friseure",
+    "area": "muenchen",
+    "address": "Belgradstraße 42, 80796 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.zimmererfriseure.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 594590",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zimmererfriseure.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.165443,
+    "lng": 11.574475
+  },
+  {
+    "id": "laubinger-hairstyles-muenchen",
+    "name": "Laubinger Hairstyles",
+    "area": "muenchen",
+    "address": "Grünwalder Straße 61, 81547 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.laubinger-hairstyles.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 69392444",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen und Föhnen",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.laubinger-hairstyles.de",
+    "sourceUrls": [
+      "https://www.laubinger-hairstyles.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.104683,
+    "lng": 11.570375
+  },
+  {
+    "id": "havana-hair-muenchen",
+    "name": "Havana Hair",
+    "area": "muenchen",
+    "address": "Wendl-Dietrich-Straße 16, 80634 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.havanahair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 24215563",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen lang",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen kurz",
+        "amount": 59,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.havanahair.de/preise-damen",
+    "sourceUrls": [
+      "https://www.havanahair.de/",
+      "https://www.instagram.com/havanahairmunchen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.152336,
+    "lng": 11.529572,
+    "facebook": "https://www.facebook.com/people/Havana-Hair/100063490935676"
+  },
+  {
+    "id": "hair-style-studio-nursel-muenchen",
+    "name": "Hair Style Studio Nursel",
+    "area": "muenchen",
+    "address": "Nymphenburger Straße 1, 80335 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://hair-style-studio-nursel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 335633",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://hair-style-studio-nursel.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.147125,
+    "lng": 11.558295,
+    "facebook": "https://www.facebook.com/1500458866892080"
+  },
+  {
+    "id": "thead-friseur-muenchen",
+    "name": "Thead Friseur",
+    "area": "muenchen",
+    "address": "Corneliusstraße 32, 80469 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.thehead-salon.de/",
+    "bookingUrl": "https://www.salonkee.de/salon/thead-friseur-munchen-balayage/",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 89 69797636",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://thehead-salon.de/",
+    "sourceUrls": [
+      "https://thehead-salon.de/",
+      "https://www.instagram.com/thead_aveda_salon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.130451,
+    "lng": 11.577506,
+    "facebook": "https://www.facebook.com/profile.php?id=61550234696158",
+    "embed": false
+  },
+  {
+    "id": "hairgott-friseure-muenchen",
+    "name": "HairGott Friseure",
+    "area": "muenchen",
+    "address": "Schellingstraße 57, 80799 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://hairgott.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 2722462",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Pflanzenfarbe",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 200,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hairgott.de/preisliste/",
+    "sourceUrls": [
+      "https://hairgott.de/",
+      "https://www.instagram.com/hairgottsalon",
+      "https://www.tiktok.com/@hairgottsalon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.151112,
+    "lng": 11.57277,
+    "facebook": "https://www.facebook.com/HairgottSalon"
+  },
+  {
+    "id": "corte-hair-muenchen",
+    "name": "Corte-hair",
+    "area": "muenchen",
+    "address": "Fallmerayerstraße 8, 80796 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.corte-hair.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/corte-hair-gmbh-80796-munchen",
+    "bookingPlatform": "planity",
+    "phone": "+49 89 12597873",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.corte-hair.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.161236,
+    "lng": 11.572901,
+    "embed": true
+  },
+  {
+    "id": "pailin-thai-massage-und-spa-muenchen",
+    "name": "Pailin Thai Massage Und Spa",
+    "area": "muenchen",
+    "address": "Tegernseer Landstraße 91, 81539 München",
+    "services": [
+      "massage"
+    ],
+    "website": "http://pailin-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 69388668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.pailin-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.113979,
+    "lng": 11.578723
+  },
+  {
+    "id": "sai-spa-muenchen",
+    "name": "Sai Spa München",
+    "area": "muenchen",
+    "address": "Orleansstraße 45, 81667 München",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.saispa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 44429166",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://saispa.de/",
+      "https://www.instagram.com/sai_spa_massage_muenchen",
+      "https://www.tiktok.com/@saispa.mnchen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.127464,
+    "lng": 11.602506,
+    "facebook": "https://www.facebook.com/SaiSpaMunich"
+  },
+  {
+    "id": "naturkosmetikstudio-seelenwellness-muenchen",
+    "name": "Naturkosmetikstudio Seelenwellness",
+    "area": "muenchen",
+    "address": "Barer Straße 53, 80799 München",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://seelenwellness-muenchen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 07959866",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://seelenwellness-muenchen.de/",
+      "https://www.instagram.com/seelenwellness_muenchen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.152187,
+    "lng": 11.573777,
+    "facebook": "https://www.facebook.com/profile.php?id=100063655819882"
+  },
+  {
+    "id": "moravan-muenchen",
+    "name": "Moravan",
+    "area": "muenchen",
+    "address": "Ria-Burkei-Straße 20, 81249 München",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://www.moravan.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 8649870",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://moravan.de/",
+      "https://www.instagram.com/moravan.de",
+      "https://www.tiktok.com/@moravan.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.135826,
+    "lng": 11.418565,
+    "facebook": "https://www.facebook.com/people/Moravan/100079642742242"
+  },
+  {
+    "id": "thida-royal-thai-massage-muenchen",
+    "name": "Thida Royal Thai Massage",
+    "area": "muenchen",
+    "address": "Agnes-Bernauer-Straße 85, 80687 München",
+    "services": [
+      "massage"
+    ],
+    "website": "https://thida-royal.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 20074027",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thida-royal-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.139572,
+    "lng": 11.500905,
+    "facebook": "https://www.facebook.com/314021162116077"
+  },
+  {
+    "id": "shida-thai-massage-spa-muenchen",
+    "name": "Shida Thai Massage & Spa",
+    "area": "muenchen",
+    "address": "Pelkovenstraße 46, 80992 München",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.shida-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 14340266",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://shida-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.181149,
+    "lng": 11.513609
+  },
+  {
+    "id": "body-shape-muenchen",
+    "name": "Body-shape",
+    "area": "muenchen",
+    "address": "Nymphenburger Straße 149, 80634 München",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.body-shape.de/",
+    "bookingUrl": "https://www.phorest.com/salon/bodyshape",
+    "bookingPlatform": "other",
+    "phone": "+49 89 38900046",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.body-shape.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.151737,
+    "lng": 11.536045,
+    "embed": true
+  },
+  {
+    "id": "mathilden-hamam-premium-spa-und-massage-muenchen",
+    "name": "MATHILDEN HAMAM Premium Spa und Massage",
+    "area": "muenchen",
+    "address": "Mathildenstraße 5, 80336 München",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.hamam.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 554573",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hamam.de/",
+      "https://www.instagram.com/hamam.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.134583,
+    "lng": 11.56356,
+    "facebook": "https://www.facebook.com/MathildenHAMAM"
+  },
+  {
+    "id": "cell-premium-lounge-munich-muenchen",
+    "name": "Cell Premium Lounge Munich",
+    "area": "muenchen",
+    "address": "Liebigstraße 15, 80538 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.cellpremium-beautylounge.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/cell-premium-lounge-muenchen-gmbh/services?locale=de&origin=standalone",
+    "bookingPlatform": "other",
+    "phone": "+49 89 24290866",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cellpremium-beautylounge.de/",
+      "https://www.instagram.com/cell_premium_lounge_munich"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.141415,
+    "lng": 11.58766,
+    "facebook": "https://www.facebook.com/CellPremiumLoungeMunich",
+    "embed": true
+  },
+  {
+    "id": "rahni-thai-massagen-und-wellness-muenchen",
+    "name": "Rahni Thai Massagen Und Wellness",
+    "area": "muenchen",
+    "address": "Eversbuschstraße 14, 80999 München",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.rahni-massagen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 81898691",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rahni-massagen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.178375,
+    "lng": 11.462017
+  },
+  {
+    "id": "wellness-insel-muenchen",
+    "name": "Wellness-insel München",
+    "area": "muenchen",
+    "address": "Schachenmeierstraße 48, 80636 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.wellness-insel-muenchen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.wellness-insel-muenchen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.153862,
+    "lng": 11.5453
+  },
+  {
+    "id": "alziraspa-beauty-wellness-waxing-und-kosmetikstudi-muenchen",
+    "name": "alziraspa Beauty & Wellness - Waxing und Kosmetikstudio",
+    "area": "muenchen",
+    "address": "Kreillerstraße 7, 81673 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.alziraspa.de",
+    "bookingUrl": "https://www.studiobookr.com/alziraspa-beauty-und-wellness-60621",
+    "bookingPlatform": "other",
+    "phone": "+49 89 43737349",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.alziraspa.de/",
+      "https://www.instagram.com/alziraspa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.128166,
+    "lng": 11.631884,
+    "facebook": "https://www.facebook.com/alziraspapage",
+    "embed": false
+  },
+  {
+    "id": "namdee-muenchen",
+    "name": "Namdee",
+    "area": "muenchen",
+    "address": "Klenzestraße 38, 80469 München",
+    "services": [
+      "massage"
+    ],
+    "website": "http://namdee.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 24223269",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://namdee.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.130711,
+    "lng": 11.574125
+  },
+  {
+    "id": "schoenheitskonzept-muenchen",
+    "name": "Schönheitskonzept",
+    "area": "muenchen",
+    "address": "Agricolastraße 12, 80687 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.schoenheitskonzept.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 45219720",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Grundbehandlung",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 129,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.schoenheitskonzept.net/preise/",
+    "sourceUrls": [
+      "https://www.schoenheitskonzept.net/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.142204,
+    "lng": 11.492471
+  },
+  {
+    "id": "c1-cosmetics-muenchen",
+    "name": "C1 Cosmetics",
+    "area": "muenchen",
+    "address": "Nordendstraße 12, 80799 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.c1-kosmetik.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 23758933",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.c1-kosmetik.de/",
+      "https://www.instagram.com/c1_kosmetik",
+      "https://www.tiktok.com/@c1_kosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.153835,
+    "lng": 11.575719,
+    "facebook": "https://www.facebook.com/383218545430815"
+  },
+  {
+    "id": "chang-thong-thai-massage-muenchen",
+    "name": "Chang Thong Thai massage",
+    "area": "muenchen",
+    "address": "Forstenrieder Allee 78, 81476 München",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.chang-thong-thai-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 79086559",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle Thai-Massage 60 Minuten",
+        "amount": 61,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sportmassage 60 Minuten",
+        "amount": 68,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.chang-thong-thai-massage.de/index.php/massagen-preise",
+    "sourceUrls": [
+      "http://www.chang-thong-thai-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.095379,
+    "lng": 11.497958,
+    "facebook": "https://www.facebook.com/146075962140824"
+  },
+  {
+    "id": "sapino-muenchen",
+    "name": "Sapino",
+    "area": "muenchen",
+    "address": "Balanstraße 10, 81669 München",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.sapino.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 174 7858154",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Lomi Lomi Massage (Hawaiianische Ölmassage) 60 Minuten",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.sapino.eu/sport--therapie/massage/index.html",
+    "sourceUrls": [
+      "http://www.sapino.eu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.127457,
+    "lng": 11.594357
+  },
+  {
+    "id": "orchidee-wellness-studio-muenchen",
+    "name": "Orchidee Wellness-studio",
+    "area": "muenchen",
+    "address": "Richard-Strauss-Straße 56, 81677 München",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.orchideewellness.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 21891656",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.orchideewellness.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.142666,
+    "lng": 11.615905
+  },
+  {
+    "id": "siam-orchid-original-thai-massage-muenchen",
+    "name": "Siam Orchid Original Thai Massage",
+    "area": "muenchen",
+    "address": "Schraudolphstraße 24, 80799 München",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.siamorchid.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 33099460",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle Thaimassage \"Nuad Boran\" 60 Minuten",
+        "amount": 54.9,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.siamorchid.de/Preisliste-alle-auf-einen-Blick/",
+    "sourceUrls": [
+      "http://www.siamorchid.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.153172,
+    "lng": 11.573113,
+    "facebook": "https://www.facebook.com/164017736969124"
+  },
+  {
+    "id": "song-thai-massage-muenchen",
+    "name": "Song Thai Massage",
+    "area": "muenchen",
+    "address": "Augsburgerstraße 1, 80337 München",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.song-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 27272283",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.song-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.131248,
+    "lng": 11.566208
+  },
+  {
+    "id": "khon-thai-massage-muenchen",
+    "name": "Khon Thai Massage",
+    "area": "muenchen",
+    "address": "Falkenstraße 2A, 81541 München",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.khon-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 62232657",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle Thai- Massage (TTM) in München 60 Min",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Öl Massage 60 Min",
+        "amount": 71,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Massage 60min",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://khon-thaimassage.de/preise/",
+    "sourceUrls": [
+      "https://khon-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.124123,
+    "lng": 11.580436,
+    "facebook": "https://www.facebook.com/494176727673561"
+  },
+  {
+    "id": "massage-munich-muenchen",
+    "name": "Massage Munich",
+    "area": "muenchen",
+    "address": "Belfortstraße 2, 81667 München",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.massage-muenchen.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 160 99342879",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.massage-muenchen.de/",
+      "https://www.instagram.com/praxis_fuer_massage_muenchen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.129211,
+    "lng": 11.60379
+  },
+  {
+    "id": "lotusbluete-muenchen",
+    "name": "Lotusblüte",
+    "area": "muenchen",
+    "address": "Landshuter Allee 41, 80637 München",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.lotus-bluete.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 99931216",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "120 Minuten Ganzkörpermassage",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "90 Minuten Ganzkörper- Relaxmassage",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.lotus-bluete.com",
+    "sourceUrls": [
+      "http://www.lotus-bluete.com"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.151348,
+    "lng": 11.536564
+  },
+  {
+    "id": "eighth-sense-muenchen",
+    "name": "Eighth Sense",
+    "area": "muenchen",
+    "address": "Ostpreußenstraße 45, 81927 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://eighthsense-munich.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 23828883",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://eighthsense-munich.de/",
+      "https://www.instagram.com/eighth.sense.munich"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.151505,
+    "lng": 11.64063,
+    "facebook": "https://www.facebook.com/people/Eighth-Sense-Kosmetikinstitut/100088595467417"
+  },
+  {
+    "id": "tcm-meridian-massage-muenchen",
+    "name": "TCM Meridian Massage",
+    "area": "muenchen",
+    "address": "Thalkirchner Str. 129, 81371 München",
+    "services": [
+      "massage"
+    ],
+    "website": "http://tcm-munich.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 179 1796868",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tcm-massage.com/",
+      "https://www.instagram.com/eddietcm"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.113235,
+    "lng": 11.549736,
+    "facebook": "https://www.facebook.com/massagemunich"
+  },
+  {
+    "id": "hejhej-beautyraum-muenchen",
+    "name": "Hejhej Beautyraum",
+    "area": "muenchen",
+    "address": "Kapuzinerstraße 39, 80469 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.hejhejbeautyraum.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 74053757",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial to Clear",
+        "amount": 155,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Dermalogica Microneedling",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hejhejbeautyraum.com/aquafacial",
+    "sourceUrls": [
+      "https://www.hejhejbeautyraum.com/",
+      "https://www.instagram.com/hejhej_beautyraum"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.124107,
+    "lng": 11.565266,
+    "facebook": "https://www.facebook.com/hejhejbeautyraum"
+  },
+  {
+    "id": "don-t-call-it-a-gambeck-muenchen",
+    "name": "Don't Call It A Gambeck",
+    "area": "muenchen",
+    "address": "Humboldtstraße 13, 81543 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.dontcallitagambeck.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 23028691",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe und Oberkopf Strähnen",
+        "amount": 153,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dontcallitagambeck.com/preise/",
+    "sourceUrls": [
+      "https://dontcallitagambeck.com/",
+      "https://www.instagram.com/dontcallitagambeck"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.120571,
+    "lng": 11.573103,
+    "facebook": "https://www.facebook.com/Dontcallitagambeck"
+  },
+  {
+    "id": "sopholine-kosmetikstudio-muenchen",
+    "name": "Sopholine Kosmetikstudio",
+    "area": "muenchen",
+    "address": "Baaderstraße 65, 80469 München",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.sopholine.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 94381884",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sopholine.de/",
+      "https://www.instagram.com/sopholine_kosmetikstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.128036,
+    "lng": 11.57528
+  },
+  {
+    "id": "beautylounge-suedseite-muenchen",
+    "name": "Beautylounge Südseite",
+    "area": "muenchen",
+    "address": "Baierbrunner Straße 75, 81379 München",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautylounge-suedseite.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 89052616",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden (bei vorgewaschenem Haar)",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen, stylen",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.beautylounge-suedseite.de/friseur",
+    "sourceUrls": [
+      "http://www.beautylounge-suedseite.de/",
+      "https://www.instagram.com/beautyloungesuedseite2309"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.092567,
+    "lng": 11.530945,
+    "facebook": "https://www.facebook.com/BeautyloungeSuedseite"
+  },
+  {
+    "id": "mocci-muenchen",
+    "name": "Mocci",
+    "area": "muenchen",
+    "address": "Westenriederstraße 15, 80331 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.salon-mocci.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 21028371",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon-mocci.com/",
+      "https://www.instagram.com/salon_mocci"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.135094,
+    "lng": 11.577863,
+    "facebook": "https://www.facebook.com/salonmocci"
+  },
+  {
+    "id": "mr-mrs-hajr-muenchen",
+    "name": "Mr & Mrs Hajr",
+    "area": "muenchen",
+    "address": "Reitmorstraße 22, 80538 München",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://mrmrshajr.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 32807883",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mrmrshajr.de/",
+      "https://www.tiktok.com/@ajextensions"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.141109,
+    "lng": 11.593175,
+    "facebook": "https://www.facebook.com/mrmrshajr"
+  },
+  {
+    "id": "esteline-beauty-center-muenchen",
+    "name": "Esteline Beauty Center",
+    "area": "muenchen",
+    "address": "Hirschgartenallee 26A, 80639 München",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.este-line.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://este-line.de/",
+      "https://www.instagram.com/esteline_beauty_center"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.153091,
+    "lng": 11.508261,
+    "facebook": "https://www.facebook.com/EsteLine.Beauty.Center"
+  },
+  {
+    "id": "joanita-missoh-la-biosthetique-coiffeur-muenchen",
+    "name": "Joanita Missoh La Biosthetique Coiffeur",
+    "area": "muenchen",
+    "address": "Ungererstraße 80, 80805 München",
+    "services": [
+      "nagelstudio",
+      "friseur",
+      "barbershop",
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.joanita-missoh.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 74039696",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.joanita-missoh.de/",
+      "https://www.instagram.com/joanita.missoh.munich"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.168652,
+    "lng": 11.592896,
+    "facebook": "https://www.facebook.com/joanitamissoh80805"
+  },
+  {
+    "id": "beautystudio-stollberg-muenchen",
+    "name": "Beautystudio Stollberg",
+    "area": "muenchen",
+    "address": "Stollbergstraße 12a, 80539 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://beautystudio-stollberg.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/303375/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 89 23249749",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautystudio-stollberg.de/",
+      "https://www.instagram.com/hilde_ederer"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.136917,
+    "lng": 11.583364,
+    "facebook": "https://www.facebook.com/beautystudio.stollberg",
+    "embed": true
+  },
+  {
+    "id": "paradiso-friseur-kosmetik-muenchen",
+    "name": "Paradiso Friseur & Kosmetik",
+    "area": "muenchen",
+    "address": "Franziskanerstraße 2A, 81669 München",
+    "services": [
+      "nagelstudio",
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.friseurparadiso.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/paradiso-friseur-kosmetik/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 89 486060",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac ohne Maniküre",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Pflegende Gesichtsbehandlung",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Reinigende Gesichtsbehandlung",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.friseurparadiso.de/kosmetik/",
+    "sourceUrls": [
+      "https://www.friseurparadiso.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.128178,
+    "lng": 11.593187,
+    "embed": false
+  },
+  {
+    "id": "she-beauty-lounge-muenchen",
+    "name": "She Beauty Lounge",
+    "area": "muenchen",
+    "address": "Breisacher Straße 1, 81667 München",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.shebeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 37912020",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.shebeauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.129948,
+    "lng": 11.602183,
+    "facebook": "https://www.facebook.com/sebnemoenler"
+  },
+  {
+    "id": "glend-beautyline-muenchen",
+    "name": "Glend Beautyline",
+    "area": "muenchen",
+    "address": "Hanauer Straße 5, 80992 München",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.glend-beautyline.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 84374648",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "UV Shellack",
+        "amount": 17,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung 1:1",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling mit Hyaluron",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.glend-beautyline.de/preise",
+    "sourceUrls": [
+      "https://www.glend-beautyline.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.173923,
+    "lng": 11.528197
+  },
+  {
+    "id": "eastside-cosmetics-muenchen",
+    "name": "Eastside Cosmetics",
+    "area": "muenchen",
+    "address": "Wörthstraße 37, 81667 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.eastside-cosmetics.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/eastside-cosmetics-81667-munchen",
+    "bookingPlatform": "planity",
+    "phone": "+49 89 90155909",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://eastside-cosmetics.de/",
+      "https://www.instagram.com/eastside_cosmetics"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.129944,
+    "lng": 11.601708,
+    "facebook": "https://www.facebook.com/Eastside-Cosmetics-105782685077798",
+    "embed": true
+  },
+  {
+    "id": "kubi-kosmetik-muenchen",
+    "name": "Kubi Kosmetik",
+    "area": "muenchen",
+    "address": "Weißenburger Straße 36, 81667 München",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kubikosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kubi-coiffeur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.128201,
+    "lng": 11.600621,
+    "facebook": "https://www.facebook.com/kubicoiffeurkosmetik"
+  },
+  {
+    "id": "institut-dallinger-muenchen",
+    "name": "Institut Dallinger",
+    "area": "muenchen",
+    "address": "Tengstraße 15B, 80798 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.institut-dallinger.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 18916666",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://institut-dallinger.de/preisliste/haare/",
+    "sourceUrls": [
+      "https://institut-dallinger.de/",
+      "https://www.instagram.com/institut.dallinger"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.156494,
+    "lng": 11.568338,
+    "facebook": "https://www.facebook.com/InstitutDallinger1"
+  },
+  {
+    "id": "die-mit-den-scherenhaenden-muenchen",
+    "name": "Die mit den Scherenhänden",
+    "area": "muenchen",
+    "address": "Reichenbachstraße 29, 80469 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.diemitdenscherenhaenden.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 20232761",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen/Föhnen/Styling",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatztönung",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://diemitdenscherenhaenden.de/",
+    "sourceUrls": [
+      "https://diemitdenscherenhaenden.de/",
+      "https://www.instagram.com/diemitdenscherenhaenden"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.13047,
+    "lng": 11.575955,
+    "facebook": "https://www.facebook.com/191926281765"
+  },
+  {
+    "id": "qualityline-muenchen",
+    "name": "Qualityline",
+    "area": "muenchen",
+    "address": "Verdistraße 45, 81247 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.qualityline.shop/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 71066626",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.qualityline.shop/",
+      "https://www.instagram.com/qualityline_permanentmakeup",
+      "https://www.tiktok.com/@qualitylinepmu"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.164162,
+    "lng": 11.47683,
+    "facebook": "https://www.facebook.com/QualitylinePermanentMakeUp"
+  },
+  {
+    "id": "go-cosmetics-muenchen",
+    "name": "Go Cosmetics",
+    "area": "muenchen",
+    "address": "Volkartstraße 51, 80636 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.go-smetics.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/go-smetics-cosmetics-to-go-23a328bf-0778-416d-a095-0db29745c2c0/services?locale=de",
+    "bookingPlatform": "other",
+    "phone": "+49 89 69306717",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling komplett Gesicht ·",
+        "amount": 149,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://go-smetics.de/angebot-microneedling/",
+    "sourceUrls": [
+      "https://go-smetics.de/",
+      "https://www.instagram.com/gosmetics"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.156601,
+    "lng": 11.539107,
+    "embed": true
+  },
+  {
+    "id": "styling-lounge-61-muenchen",
+    "name": "Styling Lounge 61",
+    "area": "muenchen",
+    "address": "Arnulfstraße 61, 80636 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.stylinglounge61.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 13926220",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt & Föhnen / Styling",
+        "amount": 81,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Repair Haarschnitt & Föhnen / Styling",
+        "amount": 101,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Neuschnitt & Föhnen / Styling",
+        "amount": 91,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.stylinglounge61.de/dienstleistungen-preise",
+    "sourceUrls": [
+      "https://www.stylinglounge61.de/",
+      "https://www.instagram.com/stylinglounge61"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.145237,
+    "lng": 11.536474,
+    "facebook": "https://www.facebook.com/stylinglounge61"
+  },
+  {
+    "id": "tagesfarm-kosmetik-spa-muenchen",
+    "name": "Tagesfarm Kosmetik Spa",
+    "area": "muenchen",
+    "address": "Wolfratshauser Str. 246, 81479 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.tagesfarm-muenchen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 7916183",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tagesfarm-muenchen.de/",
+      "https://www.instagram.com/legal"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.074352,
+    "lng": 11.521579,
+    "facebook": "https://www.facebook.com/136587523038272"
+  },
+  {
+    "id": "beautylounge-muenchen",
+    "name": "Beautylounge",
+    "area": "muenchen",
+    "address": "Planegger Straße 90, 81241 München",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautylounge-muenchen.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/beauty-lounge-815366cf-70f9-49ee-b375-2b1b8a218f17/services",
+    "bookingPlatform": "other",
+    "phone": "+49 89 82940336",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautylounge-muenchen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.136143,
+    "lng": 11.453247,
+    "facebook": "https://www.facebook.com/muenchenbeautylounge",
+    "embed": true
+  },
+  {
+    "id": "kosmetik-und-friseur-lounge-muenchen",
+    "name": "Kosmetik Und Friseur Lounge",
+    "area": "muenchen",
+    "address": "Torriweg 23, 81247 München",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-friseur-lounge.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 885546",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen + Schneiden + Föhnen",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetik-friseur-lounge.de/leistungen-preise/",
+    "sourceUrls": [
+      "https://www.kosmetik-friseur-lounge.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.159008,
+    "lng": 11.469707,
+    "facebook": "https://www.facebook.com/kosmetikfriseurlounge"
+  },
+  {
+    "id": "la-nush-laser-beauty-center-muenchen",
+    "name": "La Nush Laser & Beauty Center",
+    "area": "muenchen",
+    "address": "Westendstraße 151, 80339 München",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.lanushmuenchen.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/la-nush-laser-beauty-center/",
+    "bookingPlatform": "treatwell",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellac mit Maniküre",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre für Männer",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lanushmuenchen.de/nageldesign/",
+    "sourceUrls": [
+      "https://lanushmuenchen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.137505,
+    "lng": 11.529612,
+    "facebook": "https://www.facebook.com/lanushmuc",
+    "embed": false
+  },
+  {
+    "id": "kosmetikstudio-ludmila-muenchen",
+    "name": "Kosmetikstudio Ludmila",
+    "area": "muenchen",
+    "address": "Therese-Danner-Platz 12, 80636 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://kosmetikstudio-ludmila.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 2566608",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Massage",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://kosmetikstudio-ludmila.de/",
+    "sourceUrls": [
+      "http://kosmetikstudio-ludmila.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.147186,
+    "lng": 11.539021,
+    "facebook": "https://www.facebook.com/ludmila2010"
+  },
+  {
+    "id": "cosmetics-muenchen",
+    "name": "Cosmetics München",
+    "area": "muenchen",
+    "address": "Viktoriastraße 6, 80803 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.cosmetics-muenchen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 179 2017210",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cosmetics-muenchen.de/",
+      "https://www.instagram.com/cosmetics_muenchen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.16309,
+    "lng": 11.580065,
+    "facebook": "https://www.facebook.com/cosmeticsmuenchen.de"
+  },
+  {
+    "id": "angel-art-kosmetik-und-tagesschoenheitsfarm-muenchen",
+    "name": "Angel Art Kosmetik Und Tagesschönheitsfarm",
+    "area": "muenchen",
+    "address": "Würmtalstraße 18A, 81375 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://angelart-kosmetik.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 7194834",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://angelart-kosmetik.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.112434,
+    "lng": 11.495757
+  },
+  {
+    "id": "sandra-von-gneisenau-salon-muenchen",
+    "name": "Sandra von Gneisenau Salon",
+    "area": "muenchen",
+    "address": "Ottostraße 2, 80333 München",
+    "services": [
+      "nagelstudio",
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.sandravongneisenau.de/",
+    "bookingUrl": "https://www.studiobookr.com/sandra-von-gneisenau-salon-gmbh-59180?src=homepage",
+    "bookingPlatform": "other",
+    "phone": "+49 89 998295060",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Spa Maniküre",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Spa Maniküre mit Shellac",
+        "amount": 84,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Japanische Maniküre",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 198,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden / Föhnen / Styling",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Anti-Aging-Facial",
+        "amount": 134,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Facial treatment sensitive",
+        "amount": 129,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Mikrodermabrasion",
+        "amount": 195,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sandravongneisenau.de/preisliste",
+    "sourceUrls": [
+      "https://www.sandravongneisenau.de/",
+      "https://www.instagram.com/sandravongneisenau"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.141094,
+    "lng": 11.567481,
+    "facebook": "https://www.facebook.com/Sandravongneisenausalon",
+    "embed": true
+  },
+  {
+    "id": "mehranstyle-muenchen",
+    "name": "Mehranstyle",
+    "area": "muenchen",
+    "address": "Rumfordstraße 41, 80469 München",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.mehranstyle.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 23076111",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage,inklusive Abmattierung und Plege mit Styling",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.mehranstyle.de/preise/",
+    "sourceUrls": [
+      "https://www.mehranstyle.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.134018,
+    "lng": 11.580717,
+    "facebook": "https://www.facebook.com/pages/Mehranstyle/352787708184236"
+  },
+  {
+    "id": "wassana-beauty-muenchen",
+    "name": "Wassana Beauty",
+    "area": "muenchen",
+    "address": "Hochbrückenstraße 10, 80331 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-wassana.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 23888866",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wassana-beauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.13662,
+    "lng": 11.58042
+  },
+  {
+    "id": "kosmetikinsitut-colibri-muenchen",
+    "name": "Kosmetikinsitut Colibri",
+    "area": "muenchen",
+    "address": "Nördliche Auffahrtsallee 63, 80638 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.kosmetikstudio-colibri.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 17119006",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetikstudio-colibri.de/",
+      "https://www.instagram.com/kosmetkstudio_colibri"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.15897,
+    "lng": 11.513288,
+    "facebook": "https://www.facebook.com/Kosmetikstudio.Colibri"
+  },
+  {
+    "id": "cover-and-care-muenchen",
+    "name": "Cover And Care",
+    "area": "muenchen",
+    "address": "Müllerstraße 44, 80469 München",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://coverandcare.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/430658/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 89 2603038",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://coverandcare.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.131321,
+    "lng": 11.569057,
+    "embed": true
+  },
+  {
+    "id": "kosmetik-muenchen",
+    "name": "Kosmetik",
+    "area": "muenchen",
+    "address": "Stuntzstraße 32, 81677 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.junna-kosmetik.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 477412",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://junna-kosmetik.de/",
+      "https://www.instagram.com/jmkos.metik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.141064,
+    "lng": 11.621574,
+    "facebook": "https://www.facebook.com/160841147391769"
+  },
+  {
+    "id": "skin-perfection-munich-muenchen",
+    "name": "Skin Perfection Munich",
+    "area": "muenchen",
+    "address": "Oberländerstraße 46, 81371 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.skin-perfection-munich.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 65177795",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.skin-perfection-munich.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.119789,
+    "lng": 11.541493,
+    "facebook": "https://www.facebook.com/KosmetikstudioSkinPerfection"
+  },
+  {
+    "id": "kosmed-muenchen",
+    "name": "Kosmed",
+    "area": "muenchen",
+    "address": "Promenadeplatz 10, 80333 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmed.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 29163060",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmed.de/",
+      "https://www.instagram.com/Kosmedmunich"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.140652,
+    "lng": 11.572239
+  },
+  {
+    "id": "beautyasemin-muenchen",
+    "name": "Beautyasemin",
+    "area": "muenchen",
+    "address": "Wasserburger Landstraße 244, 81827 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautyasemin.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 20355995",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyasemin.de/",
+      "https://www.instagram.com/beautyasemin_fachkosmetikerin"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.111904,
+    "lng": 11.705872,
+    "facebook": "https://www.facebook.com/BeautYasemin-1034038603326624"
+  },
+  {
+    "id": "kubi-beauty-point-muenchen",
+    "name": "Kubi Beauty Point",
+    "area": "muenchen",
+    "address": "Goethestraße 2, 80336 München",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kubi-coiffeur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kubi-coiffeur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.138824,
+    "lng": 11.558385,
+    "facebook": "https://www.facebook.com/kubicoiffeurkosmetik"
+  },
+  {
+    "id": "friseure-und-beauty-im-schoenheitsrausch-muenchen",
+    "name": "Friseure und Beauty im Schönheitsrausch",
+    "area": "muenchen",
+    "address": "Müllerstraße 23, 80469 München",
+    "services": [
+      "wimpernverlaengerung",
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.schoenheitsrausch.de",
+    "bookingUrl": "https://www.treatwell.de/ort/schoenheitsrausch/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 89 26949868",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung",
+        "amount": 119,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.schoenheitsrausch.de/wimpern/",
+    "sourceUrls": [
+      "https://www.schoenheitsrausch.de/",
+      "https://www.instagram.com/schoenheitsrausch"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.131077,
+    "lng": 11.571193,
+    "facebook": "https://www.facebook.com/schoenheitsrausch",
+    "embed": false
+  },
+  {
+    "id": "kosmetikstudio-lehmann-muenchen",
+    "name": "Kosmetikstudio Lehmann",
+    "area": "muenchen",
+    "address": "Seydlitzstraße 7, 80992 München",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikstudio-lehmann.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 14883440",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetikstudio-lehmann.com/",
+    "sourceUrls": [
+      "https://kosmetikstudio-lehmann.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.180214,
+    "lng": 11.52375
+  },
+  {
+    "id": "relax-nagelstudio-beauty-oase-laim-muenchen",
+    "name": "Relax Nagelstudio & Beauty Oase Laim",
+    "area": "muenchen",
+    "address": "Stockmannstraße 47, 81477 München",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://relaxnagelstudio.bayern/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 71011506",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Komplettes Hydrafacial-treatment mit allen Anwendungen",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling oder BB-Glow Behandlung, 45 Minuten für",
+        "amount": 129,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://relaxnagelstudio.bayern/Kosmetik/",
+    "sourceUrls": [
+      "http://relaxnagelstudio.bayern/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.082977,
+    "lng": 11.504006,
+    "facebook": "https://www.facebook.com/relax120675"
+  },
+  {
+    "id": "glam-beauty-nails-muenchen",
+    "name": "Glam - Beauty & Nails",
+    "area": "muenchen",
+    "address": "Rumfordstraße 57, 80469 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.glambeautynails.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/glam-nails-nordendstrasse/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 89 55066818",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.glambeautynails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.1339,
+    "lng": 11.58235,
+    "embed": true
+  },
+  {
+    "id": "sandy-nails-beauty-salon-muenchen",
+    "name": "Sandy Nails & Beauty Salon",
+    "area": "muenchen",
+    "address": "Peschelanger 13, 81735 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.sandynails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 31983821",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sandynails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.106998,
+    "lng": 11.655878,
+    "facebook": "https://www.facebook.com/SandyNailsMuenchen"
+  },
+  {
+    "id": "la-mia-nagelstudio-muenchen",
+    "name": "La Mia Nagelstudio",
+    "area": "muenchen",
+    "address": "Johannisplatz 21, 81667 München",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.lamia-beaute.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/la-mia-maison-de-beaute/",
+    "bookingPlatform": "treatwell",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Ohne Maniküre",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Classic (Handpflege)",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 169,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lamia-beaute.de/services/",
+    "sourceUrls": [
+      "https://www.lamia-beaute.de/",
+      "https://www.instagram.com/la_miabeauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.134369,
+    "lng": 11.597715,
+    "facebook": "https://www.facebook.com/lamiabeauty021",
+    "embed": true
+  },
+  {
+    "id": "kivi-nails-and-spa-muenchen",
+    "name": "Kivi Nails And Spa",
+    "area": "muenchen",
+    "address": "Fürstenrieder Straße 24, 80687 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.kivinails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 56826666",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kivinails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.14006,
+    "lng": 11.50279
+  },
+  {
+    "id": "society-beauty-and-nails-muenchen",
+    "name": "Society Beauty And Nails",
+    "area": "muenchen",
+    "address": "Würmtalstraße 104, 81375 München",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://society-nail-muenchen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 7140642",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nagelstudio-in-muenchen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.115074,
+    "lng": 11.482174
+  },
+  {
+    "id": "passioniamo-muenchen",
+    "name": "Passioniamo",
+    "area": "muenchen",
+    "address": "Alramstraße 27, 81371 München",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.passioniamo.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/passioniamo/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 172 4801795",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Pflege Maniküre",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung - Basic ProSkin 60",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung - Empfindliche Haut",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung -Vitamin-C",
+        "amount": 139,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.passioniamo.de/preisliste",
+    "sourceUrls": [
+      "https://www.passioniamo.de/",
+      "https://www.instagram.com/_passioniamo_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.121029,
+    "lng": 11.543716,
+    "facebook": "https://www.facebook.com/632686023607747",
+    "embed": false
+  },
+  {
+    "id": "nagelstudio-style-and-care-muenchen",
+    "name": "Nagelstudio ³³ Style And Care",
+    "area": "muenchen",
+    "address": "Nymphenburger Straße 33, 80335 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.style-care.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 30412509",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.style-care.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.148315,
+    "lng": 11.5525
+  },
+  {
+    "id": "getyournails-nagelstudio-muenchen",
+    "name": "Getyournails Nagelstudio",
+    "area": "muenchen",
+    "address": "Donnersbergerstraße 38, 80634 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.getyournails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 174 1784976",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Classic",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac/UV-Lack",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://getyournails.de/service/preisliste/",
+    "sourceUrls": [
+      "https://getyournails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.148247,
+    "lng": 11.534592
+  },
+  {
+    "id": "nyn-nails-munich-muenchen",
+    "name": "Nyn Nails Munich",
+    "area": "muenchen",
+    "address": "Dachauer Straße 11, 80335 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.nyn-hair-and-nails.de",
+    "bookingUrl": "https://buchung.treatwell.de/place/368856/menu/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 89 54479559",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nyn-hair-and-nails.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.14312,
+    "lng": 11.559867,
+    "facebook": "https://www.facebook.com/nynhairnails",
+    "embed": false
+  },
+  {
+    "id": "hand-fuss-schwabing-muenchen",
+    "name": "Hand & Fuss Schwabing",
+    "area": "muenchen",
+    "address": "Trautenwolfstraße 5, 80802 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.hand-fuss-baumer.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 74861686",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hand-fuss-baumer.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.157974,
+    "lng": 11.586163
+  },
+  {
+    "id": "la-mano-nagelstudio-muenchen",
+    "name": "la mano Nagelstudio",
+    "area": "muenchen",
+    "address": "Müllerstraße 37, 80469 München",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.lamano-info.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 23077722",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit CND-Shellac",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial MD \"Classic\"",
+        "amount": 149,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial MD \"Classic\" + Lichttherapie",
+        "amount": 159,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial MD \"Classic\" + Lichttherapie + Lymphdrainage",
+        "amount": 179,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.lamano-info.de/preisliste.html",
+    "sourceUrls": [
+      "http://www.lamano-info.de",
+      "https://www.instagram.com/la_mano_muenchen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.131004,
+    "lng": 11.569401,
+    "facebook": "https://www.facebook.com/245556012164485"
+  },
+  {
+    "id": "belova-nagelstudio-muenchen",
+    "name": "Belova Nagelstudio",
+    "area": "muenchen",
+    "address": "Blutenburgstraße 122, 80634 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.belova-nagelstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 162 3749339",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre ohne Lack",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre für Männer",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.belova-nagelstudio.de/leistungen/",
+    "sourceUrls": [
+      "https://www.belova-nagelstudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.151592,
+    "lng": 11.5358,
+    "facebook": "https://www.facebook.com/102676572664104"
+  },
+  {
+    "id": "innail-muenchen",
+    "name": "InNail",
+    "area": "muenchen",
+    "address": "Königinstr. 83 Eingang: Ecke, 80539 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://innail.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 334157",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://innail.de/",
+      "https://www.instagram.com/in.nail.schwabing"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.153191,
+    "lng": 11.587357,
+    "facebook": "https://www.facebook.com/InNailinNail"
+  },
+  {
+    "id": "new-york-nails-muenchen",
+    "name": "New York Nails",
+    "area": "muenchen",
+    "address": "Schleißheimer Str. 506, 80933 München",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.mira-nails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 31605657",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.mira-nails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.213039,
+    "lng": 11.563736,
+    "facebook": "https://www.facebook.com/US-Nails-Nagelstudio-M%C3%BCnchen-891313957631979"
+  },
+  {
+    "id": "nagelrot-muenchen",
+    "name": "Nagelrot",
+    "area": "muenchen",
+    "address": "Ossingerstraße 4, 81375 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://nagelrot.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nagelrot.com/preise/",
+    "sourceUrls": [
+      "https://www.nagelrot.com/",
+      "https://www.instagram.com/nagelrot_nagelstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.120296,
+    "lng": 11.501561,
+    "facebook": "https://www.facebook.com/Nagelrot-241983386270527"
+  },
+  {
+    "id": "creativ-nail-beauty-muenchen",
+    "name": "Creativ Nail & Beauty",
+    "area": "muenchen",
+    "address": "Turfstraße 16, 81929 München",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.nail-and-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 397872",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nail-and-beauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.140991,
+    "lng": 11.660028
+  },
+  {
+    "id": "topnails-beautystudio-muenchen",
+    "name": "Topnails & Beautystudio",
+    "area": "muenchen",
+    "address": "Linnenbrüggerstr. 3, 81829 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.topnails-beautystudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 706670",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre ohne Lack",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack",
+        "amount": 23,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.topnails-beautystudio.de/preisliste/",
+    "sourceUrls": [
+      "http://www.topnails-beautystudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.132973,
+    "lng": 11.674514
+  },
+  {
+    "id": "caros-nagelstudio-muenchen",
+    "name": "Caros Nagelstudio",
+    "area": "muenchen",
+    "address": "Fürkhofstraße 3, 81927 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.caros-nagelstudio.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 74313526",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Lackierung mit UV-Lack",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.caros-nagelstudio.de/home/leistungen/",
+    "sourceUrls": [
+      "https://www.caros-nagelstudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.168282,
+    "lng": 11.634553
+  },
+  {
+    "id": "glam-schwabing-beauty-nails-nagelstudio-muenchen",
+    "name": "Glam Schwabing Beauty & Nails Nagelstudio",
+    "area": "muenchen",
+    "address": "Nordendstraße 64, 80801 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.glambeautynails.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/glam-nails-nordendstrasse/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 89 32601468",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.glambeautynails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.159218,
+    "lng": 11.575074,
+    "facebook": "https://www.facebook.com/105887425458034",
+    "embed": true
+  },
+  {
+    "id": "hp-nails-spa-muenchen",
+    "name": "HP Nails & Spa",
+    "area": "muenchen",
+    "address": "Ridlerstraße 42, 80339 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.hpnails74.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 23541036",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hpnails74.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.132854,
+    "lng": 11.534593,
+    "facebook": "https://www.facebook.com/1984455198485763"
+  },
+  {
+    "id": "excellent-nail-and-cosmetic-muenchen",
+    "name": "Excellent Nail and Cosmetic",
+    "area": "muenchen",
+    "address": "Barer Straße 65, 80799 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://excellent-nail-cosmetic.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 28806261",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.excellent-nail-cosmetic.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.152954,
+    "lng": 11.57444,
+    "facebook": "https://www.facebook.com/354236507969075"
+  },
+  {
+    "id": "angel-nails-beauty-and-spa-muenchen",
+    "name": "Angel Nails Beauty And Spa",
+    "area": "muenchen",
+    "address": "Riem Arcaden, 81829 München",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://nbsriem.de/",
+    "bookingUrl": "https://nbsriem.simplybook.it/v2/",
+    "bookingPlatform": "other",
+    "phone": "+49 89 92791999",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpern Neuanlage Natur",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://nbsriem.de/",
+    "sourceUrls": [
+      "http://nbsriem.de/",
+      "https://www.instagram.com/angelnailsriem"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.132179,
+    "lng": 11.691159,
+    "facebook": "https://www.facebook.com/AngelNailsRiem",
+    "embed": true
+  },
+  {
+    "id": "sommernail-uv-gel-dass-haelt-muenchen",
+    "name": "Sommernail Uv Gel Dass Hält",
+    "area": "muenchen",
+    "address": "Schwojerstraße 18B, 81249 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.sommernail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 12266699",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sommernail.com/shop",
+      "https://www.instagram.com/sommernail.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.173946,
+    "lng": 11.385145,
+    "facebook": "https://www.facebook.com/sommernail"
+  },
+  {
+    "id": "nagelstudios-in-muenchen",
+    "name": "Nagelstudios In München",
+    "area": "muenchen",
+    "address": "Dauthendeystraße 28, 81377 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://nailprofit.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 56333095",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailprofit.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.106083,
+    "lng": 11.503284
+  },
+  {
+    "id": "moon-nails-beauty-muenchen",
+    "name": "Moon - Nails & Beauty",
+    "area": "muenchen",
+    "address": "Fritz-Meyer-Weg 55, 81925 München",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.moonnailsbeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 94482183",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Pulver-Acryl-system",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Basic ManikürE",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "WImpernverlängerung",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.moonnailsbeauty.de/",
+    "sourceUrls": [
+      "https://www.moonnailsbeauty.de/",
+      "https://www.instagram.com/moonnailsbeauty_munich"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.173046,
+    "lng": 11.635914,
+    "facebook": "https://www.facebook.com/moonnailsbeauty.de"
+  },
+  {
+    "id": "bash-barbery-muenchen",
+    "name": "Bash Barbery",
+    "area": "muenchen",
+    "address": "Türkenstraße 84, 80799 München",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.bash-barbery.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 267155",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bash-barbery.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.151775,
+    "lng": 11.57719
+  },
+  {
+    "id": "barberella-maxvorstadt-friseure-muenchen",
+    "name": "Barberella Maxvorstadt Friseure",
+    "area": "muenchen",
+    "address": "Augustenstraße 33, 80333 München",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.barberella-friseure.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 97349598",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.barberella-friseure.de/",
+      "https://www.instagram.com/barberella_friseure",
+      "https://www.tiktok.com/@barberella_friseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.14782,
+    "lng": 11.561821,
+    "facebook": "https://www.facebook.com/barberella.friseure"
+  },
+  {
+    "id": "soul-barbers-muenchen",
+    "name": "Soul Barbers",
+    "area": "muenchen",
+    "address": "Kreuzstraße 3B, 80331 München",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.soul-barbers.de/",
+    "bookingUrl": "https://salonkee.de/salon/soul-barbers",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 170 2164047",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://soul-barbers.de/",
+      "https://www.instagram.com/soulbarber.s",
+      "https://www.tiktok.com/@soulbarber.s"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.135609,
+    "lng": 11.568618,
+    "facebook": "https://www.facebook.com/p/Soul-Barbers-61550354279295",
+    "embed": false
+  },
+  {
+    "id": "vits-barbery-muenchen",
+    "name": "Vits. Barbery",
+    "area": "muenchen",
+    "address": "Rosenheimer Straße 191, 81671 München",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.vits-Hairstyling.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 401270",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vits-Hairstyling.de/",
+      "https://www.instagram.com/vitsbarbery_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.117405,
+    "lng": 11.611544,
+    "facebook": "https://www.facebook.com/VITs-Barbery-560012741066019"
+  },
+  {
+    "id": "bs-hair-design-barber-muenchen",
+    "name": "BS Hair Design & Barber",
+    "area": "muenchen",
+    "address": "Weltenburger Straße 27, 81677 München",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://bs-hairdesign.info/",
+    "bookingUrl": "https://www.planity.com/de-DE/bs-hairdesign-barber-81677-munchen",
+    "bookingPlatform": "planity",
+    "phone": "+49 89 96994573",
+    "prices": [
+      {
+        "service": "barbershop",
+        "label": "Haarschnitte & Stylings",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.bs-hairdesign.info/",
+    "sourceUrls": [
+      "https://www.bs-hairdesign.info/",
+      "https://www.instagram.com/bs_hairdesign"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.141109,
+    "lng": 11.626877,
+    "facebook": "https://www.facebook.com/bshairdesignandbarber",
+    "embed": true
+  },
+  {
+    "id": "barber-house-muenchen",
+    "name": "Barber House",
+    "area": "muenchen",
+    "address": "Pacellistr. 5, 80333 München",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://barberhouse.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.barberhouse.online/",
+      "https://www.instagram.com/barberhouse.herrensalon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.140755,
+    "lng": 11.569857,
+    "facebook": "https://www.facebook.com/barberhouse.herrensalon"
+  },
+  {
+    "id": "bride-side-hairstyle-make-up-muenchen",
+    "name": "Bride Side Hairstyle Make-up",
+    "area": "muenchen",
+    "address": "Fürstenrieder Str. 143, 80686 München",
+    "services": [
+      "friseur",
+      "make-up"
+    ],
+    "website": "http://www.bride-side.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 81057740522",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe komplett",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe mehrfarbig",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 170,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Make-up (max. 40 Minuten)",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bride-side.de/",
+    "sourceUrls": [
+      "https://www.bride-side.de/",
+      "https://www.instagram.com/brideside_anjaostermayr__"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.127232,
+    "lng": 11.503126,
+    "facebook": "https://www.facebook.com/288813275092626"
+  },
+  {
+    "id": "lashes-by-andriana-muenchen",
+    "name": "Lashes by Andriana München",
+    "area": "muenchen",
+    "address": "Clemensstraße 15, 80803 München",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.lilia-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Spa Maniküre",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichts-Behandlung + Mikrodermabrasion",
+        "amount": 128,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Tiefreinigung + Mikrodermabrasion",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Tiefreinigung + Mikrodermabrasion und Ultraschall",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lilia-kosmetik.de/",
+    "sourceUrls": [
+      "https://lilia-kosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.163403,
+    "lng": 11.58348,
+    "facebook": "https://www.facebook.com/Lashes-by-Andriana-M%C3%BCnchen-184160055481994"
+  },
+  {
+    "id": "nails-deluxe-muenchen",
+    "name": "Nails Deluxe",
+    "area": "muenchen",
+    "address": "Ollenhauerstraße 6, 81737 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 64912000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1436094409986204"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.100945,
+    "lng": 11.64545,
+    "facebook": "https://www.facebook.com/1436094409986204",
+    "openData": true
+  },
+  {
+    "id": "saphir-nails-muenchen",
+    "name": "Saphir-Nails",
+    "area": "muenchen",
+    "address": "Kantstr. 32, 80809 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 45203838",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2111659285538688"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.177906,
+    "lng": 11.565241,
+    "facebook": "https://www.facebook.com/2111659285538688",
+    "openData": true
+  },
+  {
+    "id": "berry-nails-muenchen",
+    "name": "Berry Nails - München",
+    "area": "muenchen",
+    "address": "Bunzlauer Str. 9, 80992 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 68094300",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/437688253081501"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.180565,
+    "lng": 11.507272,
+    "facebook": "https://www.facebook.com/437688253081501",
+    "openData": true
+  },
+  {
+    "id": "dalinh-beauty-nails-muenchen",
+    "name": "Dalinh Beauty & Nails",
+    "area": "muenchen",
+    "address": "Pestalozzistraße 19, 80469 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 28940682",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103204094552089"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.130581,
+    "lng": 11.567439,
+    "facebook": "https://www.facebook.com/103204094552089",
+    "openData": true
+  },
+  {
+    "id": "nala-nails-lashes-muenchen",
+    "name": "Nala Nails & Lashes",
+    "area": "muenchen",
+    "address": "Eisenmannstraße 4/1.Obergeschoss, 80331 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 24291568",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/388690938537360"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.13773,
+    "lng": 11.569077,
+    "facebook": "https://www.facebook.com/388690938537360",
+    "openData": true
+  },
+  {
+    "id": "diva-nails-spa-muenchen",
+    "name": "Diva Nails Spa",
+    "area": "muenchen",
+    "address": "Schwanseestraße 4A, 81539 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 64957048",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/609235098931596"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.10973,
+    "lng": 11.594851,
+    "facebook": "https://www.facebook.com/609235098931596",
+    "openData": true
+  },
+  {
+    "id": "mili-nails-beauty-studio-muenchen",
+    "name": "MiLi Nails Beauty studio",
+    "area": "muenchen",
+    "address": "Fürstenrieder Str. 37A, 80686 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 24639272",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/670747042787681"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.138584,
+    "lng": 11.503443,
+    "facebook": "https://www.facebook.com/670747042787681",
+    "openData": true
+  },
+  {
+    "id": "coco-nails-munich-muenchen",
+    "name": "Coco Nails Munich",
+    "area": "muenchen",
+    "address": "Theresienhöhe 5/UG-01.06, 80339 München",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 89 93922738",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/361920700569784"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.136833,
+    "lng": 11.546969,
+    "facebook": "https://www.facebook.com/361920700569784",
+    "openData": true
+  }
+]

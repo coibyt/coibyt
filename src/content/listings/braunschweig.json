@@ -1,0 +1,934 @@
+[
+  {
+    "id": "spa-wellness-paradise-braunschweig",
+    "name": "Spa & Wellness Paradise",
+    "area": "braunschweig",
+    "address": "Steinweg 4, 38100 Braunschweig",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.paradies-braunschweig.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 96670944",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://aurabraunschweig.de/",
+      "https://www.instagram.com/aurabraunschweig.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.265495,
+    "lng": 10.526724,
+    "facebook": "https://www.facebook.com/aurabraunschweig.de"
+  },
+  {
+    "id": "wellness-oase-braunschweig",
+    "name": "Wellness Oase",
+    "area": "braunschweig",
+    "address": "Ölschlägern 6, 38100 Braunschweig",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.oase-wellness.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 1219880",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.oase-wellness.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.261749,
+    "lng": 10.527671
+  },
+  {
+    "id": "yai-ya-thai-spa-massage-braunschweig",
+    "name": "Yai Ya Thai Spa Massage",
+    "area": "braunschweig",
+    "address": "Bültenweg 89, 38106 Braunschweig",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.yaiya.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 39047883",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle Thaimassage 60 Minuten",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "RÜckenmassage mit WarmÖl 60 Minuten",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "AromaÖlmassage 60 Minuten",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.yaiya.de/prices.htm",
+    "sourceUrls": [
+      "http://www.yaiya.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.272831,
+    "lng": 10.53364,
+    "facebook": "https://www.facebook.com/165662910828003"
+  },
+  {
+    "id": "suphan-thaimassage-braunschweig",
+    "name": "Suphan Thaimassage",
+    "area": "braunschweig",
+    "address": "Hagenbrücke 16-18, 38100 Braunschweig",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.suphan-thaimassage.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 8515624",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Sportmassage (kräftiger) 60 Min",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://suphan-thaimassage.de/preise/",
+    "sourceUrls": [
+      "http://suphan-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.266735,
+    "lng": 10.522926,
+    "facebook": "https://www.facebook.com/2095956063748599"
+  },
+  {
+    "id": "phuket-thai-massage-thai-art-braunschweig",
+    "name": "Phuket Thai Massage & Thai Art",
+    "area": "braunschweig",
+    "address": "Wendenstraße 57, 38100 Braunschweig",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.phuket-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 60945095",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thaikräuterstempel Massage 60 Min",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.phuket-thaimassage.de/unsere-angebote/",
+    "sourceUrls": [
+      "https://www.phuket-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.269077,
+    "lng": 10.524133,
+    "facebook": "https://www.facebook.com/Phuket-Thaimassage-und-Thaikunst-635431006499451"
+  },
+  {
+    "id": "koe-frisuren-braunschweig",
+    "name": "Kö-frisuren",
+    "area": "braunschweig",
+    "address": "Heinrich-Büssing-Ring 41, 38102 Braunschweig",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.xn--k-frisuren-ecb.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 75673",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Alu-Strähnen, kurz",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Kammsträhnen",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Färben, kurz",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.xn--k-frisuren-ecb.de/leistungen",
+    "sourceUrls": [
+      "https://www.xn--k-frisuren-ecb.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.250149,
+    "lng": 10.530224
+  },
+  {
+    "id": "friseur-moritz-braunschweig",
+    "name": "Friseur Moritz",
+    "area": "braunschweig",
+    "address": "Mittelweg 50, 38106 Braunschweig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-moritz.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 2321030",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-moritz.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.286102,
+    "lng": 10.527649
+  },
+  {
+    "id": "milis-haarstudio-braunschweig",
+    "name": "Milis Haarstudio",
+    "area": "braunschweig",
+    "address": "Gördelingerstraße 47, 38100 Braunschweig",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.milishaarstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 41313",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Strähnen ·",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt & Styling ·",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.milishaarstudio.de/preise",
+    "sourceUrls": [
+      "https://www.milishaarstudio.de/",
+      "https://www.instagram.com/milishaarstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.263756,
+    "lng": 10.518513,
+    "facebook": "https://www.facebook.com/Milis-Haarstudio-102436154968031"
+  },
+  {
+    "id": "1a-friseur-braunschweig",
+    "name": "1a Friseur",
+    "area": "braunschweig",
+    "address": "Sonnenstraße 16, 38100 Braunschweig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.1afrisur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe oder Strähnen",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://1afrisur.de/preisliste/",
+    "sourceUrls": [
+      "https://1afrisur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.262688,
+    "lng": 10.514668
+  },
+  {
+    "id": "haarstudio51-braunschweig",
+    "name": "HaarStudio51",
+    "area": "braunschweig",
+    "address": "Güldenstraße 51, 38100 Braunschweig",
+    "services": [
+      "wimpernverlaengerung",
+      "friseur"
+    ],
+    "website": "http://haar-studio51.de/",
+    "bookingUrl": "https://www.studiobookr.com/haarstudio51-62737",
+    "bookingPlatform": "other",
+    "phone": "+49 531 1233174",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzcoloration + Cut",
+        "amount": 112.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://haar-studio51.de/",
+    "sourceUrls": [
+      "https://haar-studio51.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.263805,
+    "lng": 10.514672,
+    "facebook": "https://www.facebook.com/105150865277325",
+    "embed": true
+  },
+  {
+    "id": "salon-soiree-braunschweig",
+    "name": "Salon Soirée",
+    "area": "braunschweig",
+    "address": "Karrenführerstraße 1, 38100 Braunschweig",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://www.salon-soiree.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 86610653",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon-soiree.de/",
+      "https://www.instagram.com/salonsoiree"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.261242,
+    "lng": 10.526141,
+    "facebook": "https://www.facebook.com/SalonSoireeBraunschweig"
+  },
+  {
+    "id": "mel-haarmonie-braunschweig",
+    "name": "Mel-haarmonie",
+    "area": "braunschweig",
+    "address": "Frankenstraße 5, 38116 Braunschweig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.melhaarmonie.de/de/leistungen-preise.php",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 23799988",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, fönen:",
+        "amount": 37.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haubensträhnen:",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "American Colors / Foliensträhnen:",
+        "amount": 45.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.melhaarmonie.de/de/leistungen-preise.php",
+    "sourceUrls": [
+      "http://www.melhaarmonie.de/de/leistungen-preise.php"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.271111,
+    "lng": 10.441154,
+    "facebook": "https://www.facebook.com/pages/Mel-Haarmonie/154189711303717"
+  },
+  {
+    "id": "studio-ben-braunschweig",
+    "name": "Studio Ben",
+    "area": "braunschweig",
+    "address": "Hintern Brüdern 4, 38100 Braunschweig",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.studio-ben.de/",
+    "bookingUrl": "https://studio-ben.belbo.com/termin/8945",
+    "bookingPlatform": "other",
+    "phone": "+49 531 61837756",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studio-ben.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.265862,
+    "lng": 10.517415,
+    "facebook": "https://www.facebook.com/228271407368789",
+    "embed": true
+  },
+  {
+    "id": "trillion-hair-braunschweig",
+    "name": "Trillion Hair",
+    "area": "braunschweig",
+    "address": "Frankfurter Straße 3B, 38122 Braunschweig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.trillion-hair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 80110997",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damen Waschen/Schneiden/Föhnen",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.trillion-hair.de/preise/",
+    "sourceUrls": [
+      "https://www.trillion-hair.de/",
+      "https://www.instagram.com/trillion.hair"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.256378,
+    "lng": 10.514047,
+    "facebook": "https://www.facebook.com/pages/Trillion-Hair/187551067950757"
+  },
+  {
+    "id": "mrs-goodcut-braunschweig",
+    "name": "Mrs. Goodcut",
+    "area": "braunschweig",
+    "address": "Wendenstraße 45, 38100 Braunschweig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://mrsgoodcut.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 61794461",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mrsgoodcut.com/",
+      "https://www.instagram.com/mrs.goodcut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.270176,
+    "lng": 10.523408,
+    "facebook": "https://www.facebook.com/Mrs.GoodCut"
+  },
+  {
+    "id": "friseur-cut-trend-braunschweig",
+    "name": "Friseur Cut & Trend",
+    "area": "braunschweig",
+    "address": "Brabandtstraße 4, 38100 Braunschweig",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://www.cut-trend.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 48117890",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt Trocken",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haubensträhnen",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Kammsträhnen",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt Trocken",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt Mit Maschine",
+        "amount": 13,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cut-trend.de/",
+    "sourceUrls": [
+      "https://www.cut-trend.de/",
+      "https://www.instagram.com/cutandtrend"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.26186,
+    "lng": 10.518398
+  },
+  {
+    "id": "manon-okon-friseurmeisterin-braunschweig",
+    "name": "Manon Okon Friseurmeisterin",
+    "area": "braunschweig",
+    "address": "Celler Straße 122, 38114 Braunschweig",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.mo-friseurmeisterin.de/",
+    "bookingUrl": "https://www.studiobookr.com/manon-okon-friseurmeisterin-70828",
+    "bookingPlatform": "other",
+    "phone": "+49 531 25082253",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Neuhaarschnitt",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Styling Waschen/Föhnen",
+        "amount": 50.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mo-friseurmeisterin.de/",
+    "sourceUrls": [
+      "https://www.mo-friseurmeisterin.de/",
+      "https://www.instagram.com/manon_okon_friseurmeisterin"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.268887,
+    "lng": 10.510924,
+    "facebook": "https://www.facebook.com/Manon-Okon-Friseurmeisterin-103670712282476",
+    "embed": true
+  },
+  {
+    "id": "haarwerk-braunschweig",
+    "name": "Haarwerk",
+    "area": "braunschweig",
+    "address": "Nußbergstraße 17, 38102 Braunschweig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haar-werk.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 7999907",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haar-werk.net/",
+      "https://www.instagram.com/haarwerkbraunschweig"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.266495,
+    "lng": 10.546065,
+    "facebook": "https://www.facebook.com/haarwerkbraunschweig"
+  },
+  {
+    "id": "kramer-hair-braunschweig",
+    "name": "Kramer Hair",
+    "area": "braunschweig",
+    "address": "Hannoversche Straße 1, 38116 Braunschweig",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.kramer-hair.de/",
+    "bookingUrl": "https://www.studiobookr.com/kramer-hair-68714",
+    "bookingPlatform": "other",
+    "phone": "+49 531 52942",
+    "prices": [],
+    "priceSourceUrl": "https://kramer-hair.de/leistungen",
+    "sourceUrls": [
+      "https://kramer-hair.de/",
+      "https://www.instagram.com/kramerhairbraunschweig"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.271954,
+    "lng": 10.494734,
+    "facebook": "https://www.facebook.com/CindyKramerHairstylists",
+    "embed": true
+  },
+  {
+    "id": "friseur-kaiserschnitt-braunschweig",
+    "name": "Friseur Kaiserschnitt",
+    "area": "braunschweig",
+    "address": "Helmstedter Str. 146, 38102 Braunschweig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.kaiserschnitt-bs.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 1231790",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kaiserschnitt-bs.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.26062,
+    "lng": 10.540988,
+    "facebook": "https://www.facebook.com/169761829712181"
+  },
+  {
+    "id": "cosmetic-dila-medical-beauty-braunschweig",
+    "name": "Cosmetic Dila Medical Beauty",
+    "area": "braunschweig",
+    "address": "Steinweg 31, 38100 Braunschweig",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.cosmetic-dila.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 126368",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 195,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://cosmetic-dila.de/preise/",
+    "sourceUrls": [
+      "https://cosmetic-dila.de/",
+      "https://www.instagram.com/cosmetic.dila"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.265434,
+    "lng": 10.529116,
+    "facebook": "https://www.facebook.com/Cosmetic.Dila.Braunschweig"
+  },
+  {
+    "id": "beauty-dream-braunschweig",
+    "name": "Beauty Dream",
+    "area": "braunschweig",
+    "address": "Celler Straße 118, 38114 Braunschweig",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://beautydream-bs.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 2502148",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautydream-bs.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.269371,
+    "lng": 10.510022,
+    "facebook": "https://www.facebook.com/Beauty-Dream-1418302168427934"
+  },
+  {
+    "id": "be-different-braunschweig",
+    "name": "Be-different",
+    "area": "braunschweig",
+    "address": "Wilhelm-Bode-Straße 24, 38106 Braunschweig",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.be-different.rocks/",
+    "bookingUrl": "https://www.studiobookr.com/be-different-friseur-kosmetik-74591",
+    "bookingPlatform": "other",
+    "phone": "+49 531 86689934",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.be-different.rocks/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.272945,
+    "lng": 10.543685,
+    "embed": true
+  },
+  {
+    "id": "too-beauty-aesthetics-braunschweig",
+    "name": "Too Beauty Aesthetics - Braunschweig",
+    "area": "braunschweig",
+    "address": "Gliesmaroder Straße 11, 38106 Braunschweig",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.Toobeautyaesthetic.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 69723890",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.toobeautyaesthetic.com/",
+      "https://www.instagram.com/toobeauty.braunschweig"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.272541,
+    "lng": 10.536064,
+    "facebook": "https://www.facebook.com/213855339391221"
+  },
+  {
+    "id": "schoenheitssalon-schneewitchen-braunschweig",
+    "name": "Schönheitssalon Schneewitchen",
+    "area": "braunschweig",
+    "address": "Kreuzkampstraße 3, 38114 Braunschweig",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.schoenheitssalonschneewitchen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 53572314",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre mit Lack",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling (Kennenlernbehandlung)",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling Kur (3 Behandlungen)",
+        "amount": 149,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.schoenheitssalonschneewitchen.de/",
+    "sourceUrls": [
+      "https://www.schoenheitssalonschneewitchen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.274803,
+    "lng": 10.507292
+  },
+  {
+    "id": "kosmetikstudio-seble-braunschweig",
+    "name": "Kosmetikstudio Seble",
+    "area": "braunschweig",
+    "address": "Hamburger Straße 74, 38112 Braunschweig",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikstudio-seble.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 31044277",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetikstudio-seble.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.287491,
+    "lng": 10.518725,
+    "facebook": "https://www.facebook.com/KosmetikSeble"
+  },
+  {
+    "id": "terra-naturkosmetik-braunschweig",
+    "name": "Terra Naturkosmetik",
+    "area": "braunschweig",
+    "address": "Donnerburgweg 3A, 38106 Braunschweig",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://naturkosmetik-bs.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://naturkosmetik-bs.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.28471,
+    "lng": 10.521297,
+    "facebook": "https://www.facebook.com/Terra-Naturkosmetik-211162405587917"
+  },
+  {
+    "id": "kosmeer-institut-braunschweig",
+    "name": "KosMeer Institut",
+    "area": "braunschweig",
+    "address": "Hamburger Str. 49, 38114 Braunschweig",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmeer.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 5218527",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Akne Detox Facial 80 Minuten",
+        "amount": 195,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Akne Detox Facial",
+        "amount": 195,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmeer.de/akne-detox-facial-gesichtsbehandlung/",
+    "sourceUrls": [
+      "https://kosmeer.de/",
+      "https://www.instagram.com/kosmeerinstitut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.282009,
+    "lng": 10.517682,
+    "facebook": "https://www.facebook.com/440089036029438"
+  },
+  {
+    "id": "carpe-diem-kosmetiksalon-braunschweig",
+    "name": "Carpe Diem Kosmetiksalon",
+    "area": "braunschweig",
+    "address": "Tuckermannstraße 19, 38118 Braunschweig",
+    "services": [
+      "make-up"
+    ],
+    "website": "http://www.carpediem-kosmetiksalon.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://carpediem-kosmetiksalon.de/",
+      "https://www.instagram.com/carpediem_kosmetiksalon_dalgic"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.263962,
+    "lng": 10.501751
+  },
+  {
+    "id": "king-nails-beauty-bar-am-braunschweiger-dom-braunschweig",
+    "name": "King Nails - Beauty Bar am Braunschweiger Dom",
+    "area": "braunschweig",
+    "address": "Papenstieg 8, 38100 Braunschweig",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://booking.apc.club/kingnailsbs-b2",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://booking.apc.club/kingnailsbs-b2"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.265347,
+    "lng": 10.522784,
+    "facebook": "https://www.facebook.com/113576938435505"
+  },
+  {
+    "id": "king-nails-braunschweig",
+    "name": "King Nails",
+    "area": "braunschweig",
+    "address": "Ritterbrunnen 1, 38100 Braunschweig",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 88532798",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112285833529146"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.263168,
+    "lng": 10.52896,
+    "facebook": "https://www.facebook.com/112285833529146",
+    "openData": true
+  },
+  {
+    "id": "dream-nails-sonnenstrasse-braunschweig",
+    "name": "Dream Nails Sonnenstraße",
+    "area": "braunschweig",
+    "address": "Sonnenstraße 6, 38100 Braunschweig",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 531 61833141",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1059532440753470"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.262493,
+    "lng": 10.514493,
+    "facebook": "https://www.facebook.com/1059532440753470",
+    "openData": true
+  }
+]

@@ -1,0 +1,1666 @@
+[
+  {
+    "id": "bach-s-friseursalon-leipzig",
+    "name": "Bach's Friseursalon",
+    "area": "leipzig",
+    "address": "August-Bebel-Straße 24, 04275 Leipzig",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.bachs-friseursalon.de/",
+    "bookingUrl": "https://phorest.com/book/salons/bachsfriseursalon",
+    "bookingPlatform": "other",
+    "phone": "+49 341 3061275",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen oder einlegen",
+        "amount": 29.5,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 42.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.bachs-friseursalon.de/preise",
+    "sourceUrls": [
+      "https://www.bachs-friseursalon.de/",
+      "https://www.instagram.com/bachsfriseursalon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.322754,
+    "lng": 12.368916,
+    "facebook": "https://www.facebook.com/bachs.friseursalon",
+    "embed": true
+  },
+  {
+    "id": "stil-kamm-ihr-stadtfriseur-leipzig",
+    "name": "Stil.kamm Ihr Stadtfriseur",
+    "area": "leipzig",
+    "address": "Lützowstraße 11A, 04155 Leipzig",
+    "services": [
+      "friseur",
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "https://www.stilkamm-leipzig.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://stilkamm-leipzig.de/",
+      "https://www.instagram.com/stil.kamm"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.362129,
+    "lng": 12.370358,
+    "facebook": "https://www.facebook.com/stilkamm.leipzig"
+  },
+  {
+    "id": "hair-by-fauth-leipzig",
+    "name": "Hair By Fauth",
+    "area": "leipzig",
+    "address": "Merseburger Straße 66, 04177 Leipzig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairbyfauth.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 4803012",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairbyfauth.de/",
+      "https://www.instagram.com/hair_by_fauth"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.334835,
+    "lng": 12.331003,
+    "facebook": "https://www.facebook.com/people/HAIR-BY-FAUTH/100063470681549"
+  },
+  {
+    "id": "haarstudio-corinna-leipzig",
+    "name": "Haarstudio Corinna",
+    "area": "leipzig",
+    "address": "Arthur-Hoffmann-Straße 85, 04275 Leipzig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarstudio-corinna.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/haarstudio-corinna-04275-leipzig",
+    "bookingPlatform": "planity",
+    "phone": "+49 341 2130049",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 89,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.haarstudio-corinna.de/preise",
+    "sourceUrls": [
+      "https://www.haarstudio-corinna.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.321655,
+    "lng": 12.378654,
+    "embed": true
+  },
+  {
+    "id": "reine-kopfsache-leipzig",
+    "name": "Reine Kopfsache",
+    "area": "leipzig",
+    "address": "Sasstraße 42, 04157 Leipzig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.reine-kopfsache.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 2316199",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt & Styling mit einfachem Aufwand",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt & Styling mit erhöhtem Aufwand",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.reine-kopfsache.de/preisliste/",
+    "sourceUrls": [
+      "https://www.reine-kopfsache.de/",
+      "https://www.instagram.com/friseur_reine_kopfsache"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.366203,
+    "lng": 12.370197,
+    "facebook": "https://www.facebook.com/FriseurreineKopfsache"
+  },
+  {
+    "id": "dlux-frisuren-leipzig",
+    "name": "Dlux Frisuren",
+    "area": "leipzig",
+    "address": "Karl-Liebknecht-Straße 64, 04275 Leipzig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.dlux-frisuren.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 4511899",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt Damen",
+        "amount": 89,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "(organischer Haarschnitt)",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 110,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.dlux-frisuren.de/dienstleistungen/",
+    "sourceUrls": [
+      "https://www.dlux-frisuren.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.322823,
+    "lng": 12.373308
+  },
+  {
+    "id": "sor-friseur-leipzig",
+    "name": "Sor Friseur",
+    "area": "leipzig",
+    "address": "Querstraße 19, 04103 Leipzig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.sor-friseur.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 24854229",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sor-friseur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.340576,
+    "lng": 12.385238
+  },
+  {
+    "id": "friseur-inch-leipzig",
+    "name": "Friseur Inch",
+    "area": "leipzig",
+    "address": "Arndtstraße 32, 04275 Leipzig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.inch-web.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 26490204",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 51,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 51,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.inch-web.com/",
+    "sourceUrls": [
+      "https://www.inch-web.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.323097,
+    "lng": 12.372729,
+    "facebook": "https://www.facebook.com/pages/Inch/722109547827943"
+  },
+  {
+    "id": "wendler-der-friseur-leipzig",
+    "name": "Wendler Der Friseur",
+    "area": "leipzig",
+    "address": "Ferdinand-Rhode-Straße 5, 04107 Leipzig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-wendler.de/",
+    "bookingUrl": "https://www.studiobookr.com/wendler-der-friseur-73789",
+    "bookingPlatform": "other",
+    "phone": "+49 341 4625767",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Fassonhaarschnitt",
+        "amount": 39.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 41.9,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz Blondierung",
+        "amount": 45.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-wendler.de/preise/haare/",
+    "sourceUrls": [
+      "https://www.friseur-wendler.de/",
+      "https://www.instagram.com/friseurwendlermusikviertel"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.331589,
+    "lng": 12.366041,
+    "facebook": "https://www.facebook.com/wendlerderfriseur",
+    "embed": true
+  },
+  {
+    "id": "meckel-und-friseure-leipzig",
+    "name": "Meckel Und Friseure",
+    "area": "leipzig",
+    "address": "Krönerstraße 2, 04315 Leipzig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://meckel-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 24752585",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Coloration/Foliensträhnen",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt Jungs",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://meckel-friseure.de/",
+    "sourceUrls": [
+      "https://meckel-friseure.de/",
+      "https://www.instagram.com/meckel_friseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.342312,
+    "lng": 12.412542,
+    "facebook": "https://www.facebook.com/Meckel-Friseure-565551100444535"
+  },
+  {
+    "id": "haarstudio-maja-leipzig",
+    "name": "Haarstudio Maja",
+    "area": "leipzig",
+    "address": "Permoserstraße 2, 04347 Leipzig",
+    "services": [
+      "nagelstudio",
+      "friseur"
+    ],
+    "website": "http://www.haarstudio-maja.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 2348404",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haarstudio-maja.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.352573,
+    "lng": 12.423506,
+    "facebook": "https://www.facebook.com/M.Bresicke"
+  },
+  {
+    "id": "inken-b-friseure-leipzig",
+    "name": "Inken B Friseure",
+    "area": "leipzig",
+    "address": "Löhrstraße 14, 04105 Leipzig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.inken-b.de/",
+    "bookingUrl": "https://www.studiobookr.com/inken-b-friseure-70068?brand=0&head=0",
+    "bookingPlatform": "other",
+    "phone": "+49 341 68671990",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://inken-b.de/",
+      "https://www.instagram.com/inken_b_friseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.345741,
+    "lng": 12.373551,
+    "facebook": "https://www.facebook.com/pages/category/Hair-Salon/INKEN-B-2267916183295641",
+    "embed": true
+  },
+  {
+    "id": "friseur-salon-zweitausend-leipzig",
+    "name": "Friseur Salon Zweitausend",
+    "area": "leipzig",
+    "address": "Lutherstraße 7, 04315 Leipzig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon2000-leipzig.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden & Föhnen",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen & Styling",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salon2000-leipzig.de/",
+    "sourceUrls": [
+      "https://www.salon2000-leipzig.de/",
+      "https://www.instagram.com/salon_zweitausend"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.344887,
+    "lng": 12.396325,
+    "facebook": "https://www.facebook.com/friseursalon2000"
+  },
+  {
+    "id": "hair-line-leipzig",
+    "name": "Hair Line",
+    "area": "leipzig",
+    "address": "Goldsternstraße 51, 04329 Leipzig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-hair-line.de/",
+    "bookingUrl": "https://www.phorest.com/salon/hairline1",
+    "bookingPlatform": "other",
+    "phone": "+49 341 2511332",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-hair-line.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.357391,
+    "lng": 12.459054,
+    "embed": true
+  },
+  {
+    "id": "friseur-brehme-leipzig",
+    "name": "Friseur Brehme",
+    "area": "leipzig",
+    "address": "Georg-Schwarz-Straße 83, 04179 Leipzig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-brehme.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 4418026",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt komplett",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Färbetechnik nach Aufwand",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://friseur-brehme.de/",
+    "sourceUrls": [
+      "https://friseur-brehme.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.345516,
+    "lng": 12.318343,
+    "facebook": "https://www.facebook.com/friseurbrehme"
+  },
+  {
+    "id": "friseur-und-kosmetiksalon-matzanke-leipzig",
+    "name": "Friseur Und Kosmetiksalon Matzanke",
+    "area": "leipzig",
+    "address": "Schenderleinstraße 2A, 04205 Leipzig",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.friseur-matzanke.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 9420069",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-matzanke.de/",
+      "https://www.instagram.com/friseursalon_matzanke"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.322182,
+    "lng": 12.255939,
+    "facebook": "https://www.facebook.com/pages/Friseursalon-Matzanke/1423391224640204"
+  },
+  {
+    "id": "beauty-one-leipzig",
+    "name": "Beauty One",
+    "area": "leipzig",
+    "address": "Grünewaldstraße 3, 04103 Leipzig",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.beautyone.studio/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 160 99884756",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion",
+        "amount": 39,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyone.studio/preise",
+    "sourceUrls": [
+      "https://www.beautyone.studio/",
+      "https://www.instagram.com/beautyonestudios"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.335091,
+    "lng": 12.378823
+  },
+  {
+    "id": "sacoja-leipzig",
+    "name": "Sacoja",
+    "area": "leipzig",
+    "address": "Tschaikowskistraße 6, 04105 Leipzig",
+    "services": [
+      "nagelstudio",
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.sacoja.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 2255116",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Wellness Maniküre",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Nagellack",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichts - HydraFacial Signature",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung-HydraFacial Deluxe",
+        "amount": 199,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sacoja.de/kosmetik/",
+    "sourceUrls": [
+      "https://www.sacoja.de/",
+      "https://www.instagram.com/sacoja_leipzig"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.343151,
+    "lng": 12.361877,
+    "facebook": "https://www.facebook.com/constanzehaare"
+  },
+  {
+    "id": "vip-aesthetics-leipzig",
+    "name": "Vip Aesthetics",
+    "area": "leipzig",
+    "address": "Brühl 6, 04109 Leipzig",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://vipaesthetics.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 10180011",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://vipaesthetics.de/",
+      "https://www.instagram.com/vipaesthetics_leipzig"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.343052,
+    "lng": 12.373581
+  },
+  {
+    "id": "friseur-und-kosmetik-salon-fahrenkrug-leipzig",
+    "name": "Friseur Und Kosmetik Salon Fahrenkrug Leipzig",
+    "area": "leipzig",
+    "address": "Karl-Heine-Straße 1C, 04229 Leipzig",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.salonfahrenkrug.de/",
+    "bookingUrl": "https://www.studiobookr.com/salon-fahrenkrug-58724?brand=0&head=0&rev=0&smc=0",
+    "bookingPlatform": "other",
+    "phone": "+49 341 65835744",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Liften+färben",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonfahrenkrug.de/preise",
+    "sourceUrls": [
+      "https://www.salonfahrenkrug.de/",
+      "https://www.instagram.com/salon_fahrenkrug"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.332001,
+    "lng": 12.347891,
+    "facebook": "https://www.facebook.com/salonfahrenkrug",
+    "embed": true
+  },
+  {
+    "id": "beauty-inn-leipzig",
+    "name": "Beauty INN",
+    "area": "leipzig",
+    "address": "Markt 11, 04109 Leipzig",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "friseur",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.beautyinn-leipzig.de",
+    "bookingUrl": "https://www.studiobookr.com/beautyinn-clarins-institut-und-lcn-beautyschool-73824",
+    "bookingPlatform": "other",
+    "phone": "+49 341 9939308",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautyinn-leipzig.de/",
+      "https://www.instagram.com/beautyinnleipzig"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.340191,
+    "lng": 12.373853,
+    "facebook": "https://www.facebook.com/BeautyINN",
+    "embed": true
+  },
+  {
+    "id": "kokon-kosmetikstudio-leipzig",
+    "name": "Kokon Kosmetikstudio Leipzig",
+    "area": "leipzig",
+    "address": "Münzgasse 11, 04107 Leipzig",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kokon-kosmetik-leipzig.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 4803545",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kokon-kosmetik-leipzig.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.331661,
+    "lng": 12.372418,
+    "facebook": "https://www.facebook.com/KokonCosmeticStudio"
+  },
+  {
+    "id": "cosmo-head-leipzig",
+    "name": "Cosmo Head",
+    "area": "leipzig",
+    "address": "August-Bebel-Straße 79, 04275 Leipzig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.cosmohead.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 3034281",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "(waschen-schneiden-föhnen) kurz",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "(waschen-schneiden-föhnen) mittel",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "(waschen-schneiden-föhnen) lang",
+        "amount": 72,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.cosmohead.de/",
+    "sourceUrls": [
+      "https://www.cosmohead.de/",
+      "https://www.instagram.com/cosmo_head"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.316463,
+    "lng": 12.36886,
+    "facebook": "https://www.facebook.com/Friseurdienstleistung"
+  },
+  {
+    "id": "schoenmacherei-leipzig",
+    "name": "Schönmacherei",
+    "area": "leipzig",
+    "address": "Käthe-Kollwitz-Straße 25, 04109 Leipzig",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.schoenmacherei-leipzig.de/",
+    "bookingUrl": "https://buchung.treatwell.de/availability?venueId=307018&proposedServices=%5B%7B%22menuItemId%22%3A%22TR6119250%22%2C%22optionIds%22%3A%5B%2211676033%22%5D%7D%5D&date=2025-07-23",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 341 24872831",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac Maniküre",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "NEUAUFLAGE Einzeltechnik – 120 min",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Reviderm Ausreinigung Kompakt",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://schoenmacherei-leipzig.de/preise/",
+    "sourceUrls": [
+      "https://schoenmacherei-leipzig.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.33931,
+    "lng": 12.365487,
+    "facebook": "https://www.facebook.com/schoenmacherei.leipzig",
+    "embed": true
+  },
+  {
+    "id": "salon-strese-leipzig",
+    "name": "Salon Strese",
+    "area": "leipzig",
+    "address": "Nikolaistraße 55, 04109 Leipzig",
+    "services": [
+      "nagelstudio",
+      "friseur",
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.salon-strese.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 9600094",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-strese.de/",
+      "https://www.instagram.com/salonstrese"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.34296,
+    "lng": 12.378249,
+    "facebook": "https://www.facebook.com/pages/Salon-Strese/363276167042587"
+  },
+  {
+    "id": "in-style-leipzig",
+    "name": "In Style",
+    "area": "leipzig",
+    "address": "Alfred-Kästner-Straße 18, 04275 Leipzig",
+    "services": [
+      "nagelstudio",
+      "friseur",
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.in-style-leipzig.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 30697600",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre (ohne Lack) ca. 30 Minuten ·",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack · ca. 40 Minuten ·",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Pure Balance Facial · ca. 75 Minuten ·",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Radiant Skin Facial · ca. 80 Minuten ·",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Age Repair Facial · ca. 90 Minuten ·",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Day Glow Make-up · ca. 45 Minuten ·",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Photo Finish Make-up · ca. 60 Minuten ·",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Evening Elegance Make-up · ca. 60–75 Minuten ·",
+        "amount": 95,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.in-style-leipzig.de/preise-kosmetik",
+    "sourceUrls": [
+      "https://www.in-style-leipzig.de/",
+      "https://www.instagram.com/in_style_friseurundkosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.322178,
+    "lng": 12.367913,
+    "facebook": "https://www.facebook.com/instyle.friseurundkosmetik.leipzig"
+  },
+  {
+    "id": "cosmetic-studio-luise-grande-leipzig",
+    "name": "Cosmetic Studio Luise Grande - Leipzig",
+    "area": "leipzig",
+    "address": "Breitenfelder Str. 68, 04157 Leipzig",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.kosmetikstudio-luise-grande.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 2255528",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Mit Lack",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Exklusiv",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpern-Extensions",
+        "amount": 145,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetikstudio-luise-grande.de/",
+    "sourceUrls": [
+      "https://kosmetikstudio-luise-grande.de/",
+      "https://www.instagram.com/luise_grande"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.369564,
+    "lng": 12.363411,
+    "facebook": "https://www.facebook.com/Kosmetikstudio-Luise-Grande-221583037867194"
+  },
+  {
+    "id": "zaira-beauty-studio-leipzig",
+    "name": "Zaira Beauty Studio",
+    "area": "leipzig",
+    "address": "Windmühlenstraße 14, 04107 Leipzig",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.zairabeautystudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 53771535",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zairabeautystudio.de/",
+      "https://www.instagram.com/zaira_beauty_studio_leipzig"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.332985,
+    "lng": 12.376945,
+    "facebook": "https://www.facebook.com/ZAIRA-Beauty-Studio-1877648522514761"
+  },
+  {
+    "id": "beauty-and-roses-leipzig",
+    "name": "Beauty And Roses",
+    "area": "leipzig",
+    "address": "Schwarzackerstraße 2, 04299 Leipzig",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-and-roses.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 65837544",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beauty-and-roses.de/",
+      "https://www.instagram.com/BeautyinLeipzig"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.324036,
+    "lng": 12.415853,
+    "facebook": "https://www.facebook.com/BeautyinLeipzig"
+  },
+  {
+    "id": "beauty-studio-a-krause-leipzig",
+    "name": "Beauty Studio A. Krause",
+    "area": "leipzig",
+    "address": "Wittenberger Str. 83, 04129 Leipzig",
+    "services": [
+      "nagelstudio",
+      "make-up"
+    ],
+    "website": "https://www.beauty-studio-leipzig.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 9016628",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Tages-Make-up",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beauty-studio-leipzig.de/Leistungen/Preise/",
+    "sourceUrls": [
+      "https://www.beauty-studio-leipzig.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.364632,
+    "lng": 12.385547
+  },
+  {
+    "id": "kp-laser-beauty-leipzig",
+    "name": "Kp Laser & Beauty",
+    "area": "leipzig",
+    "address": "Tschaikowskistraße 1, 04105 Leipzig",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.laserandbeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 78954738",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://laserandbeauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.342674,
+    "lng": 12.361753
+  },
+  {
+    "id": "sk-aesthetics-leipzig",
+    "name": "Sk Aesthetics",
+    "area": "leipzig",
+    "address": "Lumumbastraße 11, 04105 Leipzig",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://skaesthetics.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 159 01295668",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling Gesicht",
+        "amount": 179,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://skaesthetics.de/",
+    "sourceUrls": [
+      "https://skaesthetics.de/",
+      "https://www.instagram.com/skaesthetics.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.353088,
+    "lng": 12.370896
+  },
+  {
+    "id": "afro-belle-tresse-leipzig",
+    "name": "Afro Belle Tresse",
+    "area": "leipzig",
+    "address": "Herrnhuter Straße 1, 04318 Leipzig",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.afro-belletresse.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.afro-belletresse.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.333046,
+    "lng": 12.420087
+  },
+  {
+    "id": "thai-moon-spa-massage-leipzig",
+    "name": "Thai Moon Spa Massage",
+    "area": "leipzig",
+    "address": "Wilhelminenstraße 27, 04129 Leipzig",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thaimoonspa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 174 9991801",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Moon Spa Massage (entspannend) 60 Min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Medizin Massage (intensiv) 60 Min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Kräuterstempel Massage 60 Min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thaimoonspa.de/",
+    "sourceUrls": [
+      "https://www.thaimoonspa.de/",
+      "https://www.instagram.com/thaimoonspamassage"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.361423,
+    "lng": 12.383883,
+    "facebook": "https://www.facebook.com/Thaimoonspa-Massage-Leipzig-865573403803274"
+  },
+  {
+    "id": "rueckenoase-leipzig",
+    "name": "Rückenoase",
+    "area": "leipzig",
+    "address": "Ferdinand-Rhode-Straße 29, 04107 Leipzig",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.rueckenoase-leipzig.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 35122403",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.rueckenoase-leipzig.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.329029,
+    "lng": 12.367109
+  },
+  {
+    "id": "palm-spa-village-leipzig",
+    "name": "Palm Spa Village",
+    "area": "leipzig",
+    "address": "Jahnallee 14, 04109 Leipzig",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.palm-spavillage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 26350075",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://palm-spavillage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.342319,
+    "lng": 12.360545
+  },
+  {
+    "id": "relax-plus-leipzig",
+    "name": "RELAX plus",
+    "area": "leipzig",
+    "address": "Goyastraße 2 a, 04105 Leipzig",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://www.relax.plus/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 171 1500109",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Lomi Lomi Massage 60 Min ·",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Massage 60 Min ·",
+        "amount": 84,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Paarmassage 60 Min ·",
+        "amount": 175,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.relax.plus/preise/",
+    "sourceUrls": [
+      "https://www.relax.plus/",
+      "https://www.instagram.com/relaxplusleipzig"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.349743,
+    "lng": 12.353601,
+    "facebook": "https://www.facebook.com/relaxplusleipzig"
+  },
+  {
+    "id": "silena-wellness-und-beauty-leipzig",
+    "name": "Silena Wellness und Beauty",
+    "area": "leipzig",
+    "address": "Lützner Str. 194, 04179 Leipzig",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.silena-wellness.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 3086780",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Große Rückenmassage 50 Min",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.silena-wellness.de/behandlungen-massagen.php",
+    "sourceUrls": [
+      "https://www.silena-wellness.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.330235,
+    "lng": 12.314124,
+    "facebook": "https://www.facebook.com/398112080219493"
+  },
+  {
+    "id": "wellness-institut-atlantis-leipzig",
+    "name": "Wellness Institut Atlantis",
+    "area": "leipzig",
+    "address": "Prager Straße 330, 04289 Leipzig",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.wellness-atlantis.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 2308940",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wellness-atlantis.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.299599,
+    "lng": 12.432001
+  },
+  {
+    "id": "visavis-schoenfuehlsalon-leipzig",
+    "name": "Visavis Schönfühlsalon",
+    "area": "leipzig",
+    "address": "Rückertstraße 21, 04157 Leipzig",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.spa-visavis.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 3041122",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.spa-visavis.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.364319,
+    "lng": 12.375735
+  },
+  {
+    "id": "beti-lue-salbenmanufaktur-leipzig",
+    "name": "Beti Lue. Salbenmanufaktur Leipzig",
+    "area": "leipzig",
+    "address": "Könneritzstraße 61, 04229 Leipzig",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.salbenmanufaktur.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 92712597",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salbenmanufaktur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.322426,
+    "lng": 12.343141,
+    "facebook": "https://www.facebook.com/117494571674357"
+  },
+  {
+    "id": "schoenheitsinsel-kempf-leipzig",
+    "name": "Schönheitsinsel Kempf",
+    "area": "leipzig",
+    "address": "Pestalozzistraße 70, 04178 Leipzig",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.schoenheitsinsel-wuesteneck.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 5501935",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.schoenheitsinsel-wuesteneck.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.359421,
+    "lng": 12.285749,
+    "facebook": "https://www.facebook.com/304166272789747"
+  },
+  {
+    "id": "sichtbar-strahlend-leipzig",
+    "name": "Sichtbar Strahlend",
+    "area": "leipzig",
+    "address": "Geschwister-Scholl-Straße 16, 04205 Leipzig",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.sichtbar-strahlend.de/",
+    "bookingUrl": "https://www.studiobookr.com/sichtbar-strahlend-73371",
+    "bookingPlatform": "other",
+    "phone": "+49 152 54001629",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Philings-Microneedling",
+        "amount": 154,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.sichtbar-strahlend.de/preise-und-angebote/",
+    "sourceUrls": [
+      "https://www.sichtbar-strahlend.de/",
+      "https://www.instagram.com/sichtbar_strahlend"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.323154,
+    "lng": 12.25528,
+    "facebook": "https://www.facebook.com/334294510094733",
+    "embed": true
+  },
+  {
+    "id": "meine-massage-leipzig",
+    "name": "Meine Massage",
+    "area": "leipzig",
+    "address": "Jacobstraße 5, 04105 Leipzig",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.meine-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 24813061",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.meine-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.344761,
+    "lng": 12.368578,
+    "facebook": "https://www.facebook.com/1588332051468787"
+  },
+  {
+    "id": "khantaya-kosmetik-und-thaimassage-leipzig",
+    "name": "Khantaya Kosmetik Und Thaimassage",
+    "area": "leipzig",
+    "address": "Spittastraße 12, 04177 Leipzig",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://www.khantaya-kosmetik-und-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://khantaya.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.340755,
+    "lng": 12.326076
+  },
+  {
+    "id": "classic-nails-leipzig",
+    "name": "Classic Nails",
+    "area": "leipzig",
+    "address": "Könneritzstraße 105, 04229 Leipzig",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.classic-nails-leipzig.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 4783729",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.classic-nails-leipzig.de/",
+      "https://www.instagram.com/classicnailsleipzig.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.318882,
+    "lng": 12.341188,
+    "facebook": "https://www.facebook.com/Nagelstudio.Classic.Nails"
+  },
+  {
+    "id": "das-laedchen-leipzig",
+    "name": "Das Lädchen - Leipzig",
+    "area": "leipzig",
+    "address": "Leostraße 1, 04347 Leipzig",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.xn--dasldchen-y2a.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 8543620",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.xn--dasldchen-y2a.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.359703,
+    "lng": 12.413301
+  },
+  {
+    "id": "chicland-nagelstudio-wimpernverlaengerung-leipzig",
+    "name": "CHICLAND Nagelstudio & Wimpernverlängerung Leipzig Zentrum",
+    "area": "leipzig",
+    "address": "Burgplatz 2, 04109 Leipzig",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "https://www.chicland-nagelstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 41257207",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://chicland-nagelstudio.de/",
+      "https://www.instagram.com/chicland.nagelstudio",
+      "https://www.tiktok.com/@chicland.nagelstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.337299,
+    "lng": 12.372978
+  },
+  {
+    "id": "nailsdeluxe-nagelstudio-in-leipzig",
+    "name": "NAILSdeluxe - Nagelstudio in Leipzig",
+    "area": "leipzig",
+    "address": "Breitenfelder Straße 20, 04155 Leipzig",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://nails-deluxe-leipzig.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 72156577",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nails-deluxe-leipzig.de/",
+      "https://www.instagram.com/katrinlademann"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.363754,
+    "lng": 12.361957,
+    "facebook": "https://www.facebook.com/413111858760707"
+  },
+  {
+    "id": "officenails-de-leipzig",
+    "name": "OfficeNails.de",
+    "area": "leipzig",
+    "address": "Lützner Str. 69A, 04177 Leipzig",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.officenails.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 20621722",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.officenails.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.334805,
+    "lng": 12.327501,
+    "facebook": "https://www.facebook.com/OfficeNails.de"
+  },
+  {
+    "id": "mila-nails-salon-leipzig",
+    "name": "Mila Nails Salon",
+    "area": "leipzig",
+    "address": "Kuhturmstraße 4, 04177 Leipzig",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.mila-nails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Trockene Maniküre",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mila-nails.de/price-menu/",
+    "sourceUrls": [
+      "https://mila-nails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.33667,
+    "lng": 12.336685
+  },
+  {
+    "id": "the-sixteen-nagelstudio-leipzig",
+    "name": "The Sixteen Nagelstudio",
+    "area": "leipzig",
+    "address": "Preußergäßchen 11, 04109 Leipzig",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.thesixteen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 155 60238824",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thesixteen.de/services",
+    "sourceUrls": [
+      "https://www.thesixteen.de/",
+      "https://www.instagram.com/thesixteen.leipzig"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.33836,
+    "lng": 12.375705,
+    "facebook": "https://www.facebook.com/profile.php?id=61566199479143"
+  },
+  {
+    "id": "deja-vu-nagel-und-fusspflegestudio-leipzig",
+    "name": "Déjà-vu Nagel- Und Fusspflegestudio",
+    "area": "leipzig",
+    "address": "Weinbergstraße 2, 04179 Leipzig",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nageldesign-leipzig.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nageldesign-leipzig.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.347561,
+    "lng": 12.316653
+  },
+  {
+    "id": "h-nails-hoefe-am-bruehl-leipzig",
+    "name": "H-Nails. Höfe Am Brühl",
+    "area": "leipzig",
+    "address": "Brühl 1, 04109 Leipzig",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 58155015",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/469434746916535"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.343475,
+    "lng": 12.373484,
+    "facebook": "https://www.facebook.com/469434746916535",
+    "openData": true
+  },
+  {
+    "id": "m-l-nagelstudio-leipzig",
+    "name": "M&L Nagelstudio",
+    "area": "leipzig",
+    "address": "Hofer Str. 9, 04317 Leipzig",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 341 2486667",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1794618534179358"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.326153,
+    "lng": 12.410874,
+    "facebook": "https://www.facebook.com/1794618534179358",
+    "openData": true
+  }
+]

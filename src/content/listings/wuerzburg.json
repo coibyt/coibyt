@@ -1,0 +1,1000 @@
+[
+  {
+    "id": "benedikt-haar-manufaktur-wuerzburg",
+    "name": "Benedikt Haar-manufaktur",
+    "area": "wuerzburg",
+    "address": "Karmelitenstraße 37, 97070 Würzburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.benedikt-haar-manufaktur.de/",
+    "bookingUrl": "https://haar-manufaktur.belbo.com/termin/",
+    "bookingPlatform": "other",
+    "phone": "+49 931 20791701",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.benedikt-haar-manufaktur.de/",
+      "https://www.instagram.com/benedikthaarmanufaktur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.795155,
+    "lng": 9.927195,
+    "embed": true
+  },
+  {
+    "id": "haarliebe-by-simone-wuerzburg",
+    "name": "Haarliebe By Simone",
+    "area": "wuerzburg",
+    "address": "Textorstraße 10, 97070 Würzburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarliebe-wuerzburg.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/haarliebe-by-simone-97070-wurzburg",
+    "bookingPlatform": "planity",
+    "phone": "+49 931 97096708",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://haarliebe-wuerzburg.de/",
+      "https://www.instagram.com/haarliebewuerzburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.796776,
+    "lng": 9.934896,
+    "facebook": "https://www.facebook.com/p/Haarliebe-by-Simone-100052125735697",
+    "embed": true
+  },
+  {
+    "id": "hairforce-1-wuerzburg",
+    "name": "Hairforce 1",
+    "area": "wuerzburg",
+    "address": "Dürrbachtal 135, 97080 Würzburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairforce1.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 931 30198315",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen (Blowout)",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hairforce1.de/",
+    "sourceUrls": [
+      "https://hairforce1.de/",
+      "https://www.instagram.com/corinna_seitz"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.811836,
+    "lng": 9.92019,
+    "facebook": "https://www.facebook.com/HairForceCorinnaSeitz"
+  },
+  {
+    "id": "act-hair-by-suat-wuerzburg",
+    "name": "Act Hair By Suat",
+    "area": "wuerzburg",
+    "address": "Theaterstraße 6, 97070 Würzburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.acthair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 931 56607",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe | Schnitt",
+        "amount": 125,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe | Styling",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Oberkopfsträhnen",
+        "amount": 160,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://acthair.de/",
+    "sourceUrls": [
+      "https://acthair.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.796535,
+    "lng": 9.933744,
+    "facebook": "https://www.facebook.com/acthairbysuat"
+  },
+  {
+    "id": "chens-hairsalon-wuerzburg",
+    "name": "CHENS Hairsalon",
+    "area": "wuerzburg",
+    "address": "Randersackerer Str. 9, 97072 Würzburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.chenshairsalon.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 931 30198867",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 44,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage + Gloss Kur + Schnitt",
+        "amount": 192,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.chenshairsalon.net/preise",
+    "sourceUrls": [
+      "https://www.chenshairsalon.net/",
+      "https://www.instagram.com/chenshairsalon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.781055,
+    "lng": 9.936322,
+    "facebook": "https://www.facebook.com/chenshairsalon"
+  },
+  {
+    "id": "friseursalon-birgit-wuerzburg",
+    "name": "Friseursalon Birgit",
+    "area": "wuerzburg",
+    "address": "Wolfskeelstraße 23, 97084 Würzburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://friseur-wuerzburg.style/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 931 6606888",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage 1/2 Kopf",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage 3/4 Kopf",
+        "amount": 150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://friseur-wuerzburg.style/",
+    "sourceUrls": [
+      "https://friseur-wuerzburg.style/",
+      "https://www.instagram.com/salon_birgit_hartbauer"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.718975,
+    "lng": 9.968034
+  },
+  {
+    "id": "hanan-hair-faces-wuerzburg",
+    "name": "Hanan Hair & Faces",
+    "area": "wuerzburg",
+    "address": "Juliuspromenade 40, 97070 Würzburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hair-faces.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 931 46770855",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe/Intensivtönung",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 88,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hair-faces.de/preise",
+    "sourceUrls": [
+      "https://www.hair-faces.de/",
+      "https://www.instagram.com/hananhairandfaces"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.796692,
+    "lng": 9.929393,
+    "facebook": "https://www.facebook.com/hananhairandfaces"
+  },
+  {
+    "id": "scherenkunst-wuerzburg",
+    "name": "Scherenkunst",
+    "area": "wuerzburg",
+    "address": "Am Sonnenhof 8, 97076 Würzburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.scherenkunst.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 931 35819650",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen / Föhnen / Stylen",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen / Schneiden / Föhnen",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzcoloration",
+        "amount": 54,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://scherenkunst.de/preise/",
+    "sourceUrls": [
+      "https://scherenkunst.de/",
+      "https://www.instagram.com/scherenkunst_friseur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.814072,
+    "lng": 9.981936,
+    "facebook": "https://www.facebook.com/scherenkunst.de"
+  },
+  {
+    "id": "vor-und-nachhair-friseur-wuerzburg",
+    "name": "Vor Und Nachhair Friseur",
+    "area": "wuerzburg",
+    "address": "Semmelstraße 66, 97070 Würzburg",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.vorundnachhair.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/vor-and-nachhair/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 931 26077111",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "KURZ: Waschen, Schneiden, Föhnen",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "MITTEL: Waschen, Pflege, Schneiden, Föhnen",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "LANG: Waschen, Pflege, Schneiden, Föhnen",
+        "amount": 105,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.vorundnachhair.de/preise-2/",
+    "sourceUrls": [
+      "https://www.vorundnachhair.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.797852,
+    "lng": 9.93911,
+    "embed": false
+  },
+  {
+    "id": "friseursalon-hofmann-nicole-wuerzburg",
+    "name": "Friseursalon Hofmann Nicole",
+    "area": "wuerzburg",
+    "address": "Versbacher Str. 19, 97078 Würzburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.friseursalon-nicole-hofmann.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 931 66057574",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseursalon-nicole-hofmann.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.804729,
+    "lng": 9.961346,
+    "facebook": "https://www.facebook.com/1406619336064662"
+  },
+  {
+    "id": "artistic-team-friseur-wuerzburg",
+    "name": "Artistic Team Friseur",
+    "area": "wuerzburg",
+    "address": "Sanderstraße 9, 97070 Würzburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.artistic-team.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 931 54335",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.artistic-team.de/",
+      "https://www.instagram.com/artisticteam_friseur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.789139,
+    "lng": 9.930642,
+    "facebook": "https://www.facebook.com/artisticteam.friseur"
+  },
+  {
+    "id": "statement-hair-loft-wuerzburg",
+    "name": "Statement Hair Loft",
+    "area": "wuerzburg",
+    "address": "Ludwigstraße 1A, 97070 Würzburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.statementhairloft.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/statement-hair-loft-97070-wurzburg",
+    "bookingPlatform": "planity",
+    "phone": "+49 931 4605400",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://statementhairloft.de/",
+      "https://www.instagram.com/frisier.bar_wuerzburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.795559,
+    "lng": 9.935234,
+    "facebook": "https://www.facebook.com/1778000709146046",
+    "embed": true
+  },
+  {
+    "id": "frisoerteam-maester-blankenhagen-wuerzburg",
+    "name": "Frisörteam Mäster Blankenhagen",
+    "area": "wuerzburg",
+    "address": "Randersackerer Str. 17, 97072 Würzburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.blankenhagen.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 931 72125",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.blankenhagen.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.78009,
+    "lng": 9.937198,
+    "facebook": "https://www.facebook.com/118613364878872"
+  },
+  {
+    "id": "haarwerk-wuerzburg",
+    "name": "Haarwerk",
+    "area": "wuerzburg",
+    "address": "Textorstraße 13, 97070 Würzburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarwerk-wuerzburg.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/haarwerk-97070-wurzburg",
+    "bookingPlatform": "planity",
+    "phone": "+49 931 3538000",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage komplett (mit Gloss, Kur & Styling)",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.haarwerk-wuerzburg.de/cms/website.php?id=/index/preise.htm",
+    "sourceUrls": [
+      "https://www.haarwerk-wuerzburg.de/cms/website.php",
+      "https://www.instagram.com/haarwerk.wuerzburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.797199,
+    "lng": 9.934822,
+    "facebook": "https://www.facebook.com/pages/Haarwerk-Sabine-Aksoy/387126214719580",
+    "embed": true
+  },
+  {
+    "id": "friseurstudio-kirschmann-wuerzburg",
+    "name": "Friseurstudio Kirschmann",
+    "area": "wuerzburg",
+    "address": "Versbacher Str. 180, 97078 Würzburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://friseur-kirschmann.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 931 35822036",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-kirschmann.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.82048,
+    "lng": 9.96207,
+    "facebook": "https://www.facebook.com/243574922517933"
+  },
+  {
+    "id": "ax-friseure-wuerzburg",
+    "name": "Ax Friseure",
+    "area": "wuerzburg",
+    "address": "Herrnstraße 3, 97070 Würzburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.ax-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 931 55570",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden ohne Föhnen",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzcoloration",
+        "amount": 58,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Reflexions Strähnen",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.ax-friseure.de/preise.html",
+    "sourceUrls": [
+      "https://www.ax-friseure.de/philosophie.html"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.794479,
+    "lng": 9.932272,
+    "facebook": "https://www.facebook.com/AxFriseure"
+  },
+  {
+    "id": "kosmetikinstitut-derma-lux-wuerzburg",
+    "name": "Kosmetikinstitut Derma Lux",
+    "area": "wuerzburg",
+    "address": "Frankenstraße 209, 97078 Würzburg",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://derma-lux.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/kosmetikinstitut-derma-lux-asthetik-gesundheit-97078-wurzburg",
+    "bookingPlatform": "planity",
+    "phone": "+49 931 35802811",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://derma-lux.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.814415,
+    "lng": 9.962872,
+    "embed": true
+  },
+  {
+    "id": "the-beauty-case-wuerzburg",
+    "name": "The Beauty Case",
+    "area": "wuerzburg",
+    "address": "Kaiserstraße 13, 97070 Würzburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.thebeautycase.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 931 2609579",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung mit Gel",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "In Verbindung mit Maniküre",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial Classic",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thebeautycase.de/preise/",
+    "sourceUrls": [
+      "https://www.thebeautycase.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.798866,
+    "lng": 9.933656
+  },
+  {
+    "id": "mainstyle-beautyinstitut-wuerzburg",
+    "name": "Mainstyle Beautyinstitut",
+    "area": "wuerzburg",
+    "address": "Zeppelinstraße 43A, 97074 Würzburg",
+    "services": [
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "https://www.mainstyle-beauty.de/",
+    "bookingUrl": "https://www.studiobookr.com/mainstyle-beauty-institut-61092",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mainstyle-beauty.de/",
+      "https://www.instagram.com/mainstylebeauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.78389,
+    "lng": 9.955006,
+    "facebook": "https://www.facebook.com/mainstyleBeauty",
+    "embed": true
+  },
+  {
+    "id": "hair-beauty-wuerzburg",
+    "name": "Hair & Beauty",
+    "area": "wuerzburg",
+    "address": "Sanderstraße 2, 97070 Würzburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseursalon-hair-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 931 3044607",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseursalon-hair-beauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.789742,
+    "lng": 9.929895,
+    "facebook": "https://www.facebook.com/564616587232221"
+  },
+  {
+    "id": "perfect-hair-and-skin-wuerzburg",
+    "name": "Perfect Hair And Skin",
+    "area": "wuerzburg",
+    "address": "Marienplatz 1, 97070 Würzburg",
+    "services": [
+      "friseur",
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.perfect-hair-and-skin.de/",
+    "bookingUrl": "http://www.studiobookr.com/perfect-hair-skin-57261",
+    "bookingPlatform": "other",
+    "phone": "+49 931 76026554",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damen Föhnen & Styling",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Damen ohne Föhnen",
+        "amount": 49,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen mit Styling",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Tages-Make-Up",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Braut / Event-Make-Up",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://perfect-hair-and-skin.de/",
+    "sourceUrls": [
+      "http://perfect-hair-and-skin.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.795025,
+    "lng": 9.928967,
+    "embed": false
+  },
+  {
+    "id": "mediskin-institut-wuerzburg",
+    "name": "Mediskin Institut",
+    "area": "wuerzburg",
+    "address": "Theaterstraße 11, 97070 Würzburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://mediskin-institut.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 931 26078885",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mediskin-institut.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.79649,
+    "lng": 9.934395,
+    "facebook": "https://www.facebook.com/302856529921336"
+  },
+  {
+    "id": "residenz-kosmetik-wuerzburg",
+    "name": "Residenz Kosmetik",
+    "area": "wuerzburg",
+    "address": "Plattnerstraße 2, 97070 Würzburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.residenz-kosmetik.de/",
+    "bookingUrl": "https://www.studiobookr.com/residenz-kosmetik-72022",
+    "bookingPlatform": "other",
+    "phone": "+49 931 53564",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://residenz-kosmetik.de/",
+      "https://www.instagram.com/residenzkosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.793125,
+    "lng": 9.930889,
+    "facebook": "https://www.facebook.com/1504316019817457",
+    "embed": true
+  },
+  {
+    "id": "orient-barber-wuerzburg",
+    "name": "Orient Barber",
+    "area": "wuerzburg",
+    "address": "Brücknerstraße 4, 97080 Würzburg",
+    "services": [
+      "barbershop"
+    ],
+    "website": "https://orientbarber.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://orientbarber.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.801807,
+    "lng": 9.944324,
+    "facebook": "https://www.facebook.com/OrientBarberWuerzburg"
+  },
+  {
+    "id": "kneipp-wuerzburg",
+    "name": "Kneipp",
+    "area": "wuerzburg",
+    "address": "Winterhäuser Str. 85, 97084 Würzburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kneipp.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 931 80020",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kneipp.com/de_de/home/",
+      "https://www.instagram.com/kneipp_deutschland",
+      "https://www.tiktok.com/@kneipp"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.757137,
+    "lng": 9.972697,
+    "facebook": "https://www.facebook.com/KneippDeutschland"
+  },
+  {
+    "id": "inova-spa-wellness-kosmetik-wuerzburg",
+    "name": "Inova Spa Wellness Kosmetik",
+    "area": "wuerzburg",
+    "address": "Huberstraße 19, 97084 Würzburg",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://inovaspawellness.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 24709451",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Hydra Facial Deluxe",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Hydra Facial",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://inovaspawellness.de/",
+    "sourceUrls": [
+      "https://inovaspawellness.de/",
+      "https://www.instagram.com/inova_spa_wellness"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.73011,
+    "lng": 9.965222
+  },
+  {
+    "id": "top-wellnessoasen-wuerzburg",
+    "name": "Top Wellnessoasen",
+    "area": "wuerzburg",
+    "address": "Sedanstr. 23, 97082 Würzburg",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.topwellnessoasen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.topwellnessoasen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.800175,
+    "lng": 9.910094,
+    "facebook": "https://www.facebook.com/topwellnessoasen"
+  },
+  {
+    "id": "siam-massage-studio-wuerzburg",
+    "name": "Siam Massage Studio",
+    "area": "wuerzburg",
+    "address": "Oberthürstraße 7, 97070 Würzburg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.siam-massage-studio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "AROMAÖL-MASSAGE 60 Minuten",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "KRÄUTERSTEMPEL MASSAGE 60 Minuten",
+        "amount": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.siam-massage-studio.de/angebot-preise/",
+    "sourceUrls": [
+      "https://www.siam-massage-studio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.796513,
+    "lng": 9.933505
+  },
+  {
+    "id": "lyly-nail-fashion-wuerzburg",
+    "name": "Lyly Nail Fashion",
+    "area": "wuerzburg",
+    "address": "Semmelstraße 12, 97070 Würzburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.lylynailfashion.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 931 46638281",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lylynailfashion.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.796577,
+    "lng": 9.935823,
+    "facebook": "https://www.facebook.com/lyly.nail.fashion.wuerzburg"
+  },
+  {
+    "id": "mely-nails-beauty-wuerzburg",
+    "name": "Mely Nails Beauty",
+    "area": "wuerzburg",
+    "address": "Nürnberger Straße 12, 97076 Würzburg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "https://mlnails-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 59142825",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mlnails-beauty.de/",
+      "https://www.instagram.com/mlnailswzb"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.799366,
+    "lng": 9.952066,
+    "facebook": "https://www.facebook.com/profile.php?id=61556445590903"
+  },
+  {
+    "id": "fairy-make-up-wuerzburg",
+    "name": "Fairy Make Up",
+    "area": "wuerzburg",
+    "address": "Elefantengasse 6, 97070 Würzburg",
+    "services": [
+      "make-up"
+    ],
+    "website": "http://www.fairy-makeup.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 64655987",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fairy-makeup.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.788853,
+    "lng": 9.931418,
+    "facebook": "https://www.facebook.com/MakeUpArtistKatharinaJerg"
+  },
+  {
+    "id": "mia-lashes-brows-more-wuerzburg",
+    "name": "Mia Lashes Brows & More",
+    "area": "wuerzburg",
+    "address": "Sanderring 12, 97070 Würzburg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "make-up"
+    ],
+    "website": "https://www.mialashesandbrows.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "make-up",
+        "label": "Abend-Make-Up",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Tages-Make-Up",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mialashesandbrows.de/leistungen/visagistik",
+    "sourceUrls": [
+      "https://www.mialashesandbrows.de/",
+      "https://www.instagram.com/mia.lashesbrowsmore"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.786751,
+    "lng": 9.931467,
+    "facebook": "https://www.facebook.com/profile.php?id=61557078069567"
+  },
+  {
+    "id": "happy-nails-wuerzburg",
+    "name": "Happy nails wuerzburg",
+    "area": "wuerzburg",
+    "address": "Wagnerplatz 5, 97080 Würzburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 931 30196458",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1921609361407606"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.802143,
+    "lng": 9.944505,
+    "facebook": "https://www.facebook.com/1921609361407606",
+    "openData": true
+  }
+]

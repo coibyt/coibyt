@@ -1,0 +1,984 @@
+[
+  {
+    "id": "haarkunst-beauty-coiffeure-erfurt",
+    "name": "Haarkunst Beauty Coiffeure",
+    "area": "erfurt",
+    "address": "Meienbergstraße 26, 99084 Erfurt",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.haarkunst-salon.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 5667648",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://haarkunst-salon.de/",
+      "https://www.instagram.com/haarkunst_salon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.978298,
+    "lng": 11.034326
+  },
+  {
+    "id": "nami-beauty-erfurt",
+    "name": "Nami Beauty",
+    "area": "erfurt",
+    "address": "Marktstraße 36, 99084 Erfurt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.namibeauty.de/",
+    "bookingUrl": "https://salonkee.de/salon/nami-beauty",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 361 21275335",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://namibeauty.de/",
+      "https://www.instagram.com/nami.beauty.erfurt",
+      "https://www.tiktok.com/@namiaestheticbeauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.97776,
+    "lng": 11.02582,
+    "facebook": "https://www.facebook.com/NAMIErfurt",
+    "embed": false
+  },
+  {
+    "id": "l-amina-beauty-erfurt",
+    "name": "L'amina Beauty",
+    "area": "erfurt",
+    "address": "Friedrich-List-Straße 17, 99096 Erfurt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.laminabeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 21894511",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Basic · Hautausreinigung, ca. 60 Min.",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.laminabeauty.de/",
+    "sourceUrls": [
+      "https://www.laminabeauty.de/",
+      "https://www.instagram.com/lamina_beauty_erfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.967133,
+    "lng": 11.039261
+  },
+  {
+    "id": "beauty-time-erfurt",
+    "name": "Beauty Time",
+    "area": "erfurt",
+    "address": "Neuwerkstraße 50, 99084 Erfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautytime-erfurt.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/beautytime-laser-haar-und-tattooentfernung-erfurt/services?locale=de",
+    "bookingPlatform": "other",
+    "phone": "+49 361 6447328",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautytime-erfurt.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.973839,
+    "lng": 11.03023,
+    "embed": true
+  },
+  {
+    "id": "reviderm-skinmedics-erfurt",
+    "name": "Reviderm Skinmedics Erfurt",
+    "area": "erfurt",
+    "address": "Weitergasse 2, 99084 Erfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.reviderm-skinmedics-erfurt.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 60239666",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung",
+        "amount": 199,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.reviderm-skinmedics-erfurt.de/behandlungsangebot.html",
+    "sourceUrls": [
+      "https://www.reviderm-skinmedics-erfurt.de/",
+      "https://www.instagram.com/reviderm_skinmedics_erfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.974957,
+    "lng": 11.031721,
+    "facebook": "https://www.facebook.com/RevidermSkinmedicsErfurt"
+  },
+  {
+    "id": "beauty-lounge-erfurt",
+    "name": "Beauty Lounge Erfurt",
+    "area": "erfurt",
+    "address": "Farbengasse 6, 99084 Erfurt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.beauty-lounge-erfurt.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 170 9664911",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Basic Maniküre 40 Min",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "DELUXE MANIKÜRE 60 Min",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beauty-lounge-erfurt.de/kopie-von-behandlungen-2",
+    "sourceUrls": [
+      "https://www.beauty-lounge-erfurt.de/",
+      "https://www.instagram.com/beautyloungeerfurt_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.973492,
+    "lng": 11.023693
+  },
+  {
+    "id": "cut-beauty-company-erfurt",
+    "name": "Cut Beauty Company",
+    "area": "erfurt",
+    "address": "Wilhelm-Külz-Straße 32, 99084 Erfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.cut-beauty-company.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 6639663",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cut-beauty-company.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.971786,
+    "lng": 11.020782
+  },
+  {
+    "id": "papillon-kosmetik-erfurt",
+    "name": "Papillon Kosmetik",
+    "area": "erfurt",
+    "address": "Fischersand 52, 99084 Erfurt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.papillonkosmetik-erfurt.de/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=524065208240493642",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 175 2328392",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.papillonkosmetik-erfurt.de/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=524065208240493642"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.97485,
+    "lng": 11.025773
+  },
+  {
+    "id": "dermakultura-erfurt",
+    "name": "Dermakultura",
+    "area": "erfurt",
+    "address": "Schlösserstraße 11, 99084 Erfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.dermakultura.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 7893480",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dermakultura.de/",
+      "https://www.instagram.com/dermakultura"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.976601,
+    "lng": 11.032147,
+    "facebook": "https://www.facebook.com/dermakultura"
+  },
+  {
+    "id": "kosmetikstudio-galeria-haut-co-erfurt",
+    "name": "Kosmetikstudio Galeria Haut & Co",
+    "area": "erfurt",
+    "address": "Dalbergsweg 36, 99084 Erfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.galeriahautco.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 2195898",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.galeriahautco.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.968235,
+    "lng": 11.020496
+  },
+  {
+    "id": "babor-by-grosch-kosmetik-erfurt",
+    "name": "BABOR by Grosch Kosmetik",
+    "area": "erfurt",
+    "address": "Eichenstraße 7, 99084 Erfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.grosch-kosmetik.de",
+    "bookingUrl": "https://www.studiobookr.com/grosch-kosmetik-58685",
+    "bookingPlatform": "other",
+    "phone": "+49 361 5506066",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.grosch-kosmetik.de/",
+      "https://www.instagram.com/babor_institut_grosch_kosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.973354,
+    "lng": 11.028007,
+    "facebook": "https://www.facebook.com/groschkatja",
+    "embed": true
+  },
+  {
+    "id": "babor-kosmetik-erfurt",
+    "name": "Babor Kosmetik",
+    "area": "erfurt",
+    "address": "Große Engengasse 3, 99084 Erfurt",
+    "services": [
+      "make-up"
+    ],
+    "website": "https://babor-kosmetik-kunis.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 64438595",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.babor-kosmetik-kunis.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.973217,
+    "lng": 11.035101
+  },
+  {
+    "id": "nexxt-hair-project-erfurt",
+    "name": "Nexxt Hair Project",
+    "area": "erfurt",
+    "address": "Andreasstraße 25A, 99084 Erfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.nexxt-hairproject.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 21925190",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "ANSATZFARBE (2h)",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nexxt-hairproject.de/preise/",
+    "sourceUrls": [
+      "https://nexxt-hairproject.de/",
+      "https://www.instagram.com/nexxthairproject",
+      "https://www.tiktok.com/@nexxthairproject"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.979382,
+    "lng": 11.023387,
+    "facebook": "https://www.facebook.com/NexxtHairProject"
+  },
+  {
+    "id": "sonntag-lifestyle-spa-erfurt",
+    "name": "Sonntag Lifestyle & Spa",
+    "area": "erfurt",
+    "address": "Neuwerkstraße 29, 99084 Erfurt",
+    "services": [
+      "nagelstudio",
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.sonntag-lifestyle-spa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 78925725",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Glossing während der Haarfarbe",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sls-rhu.de/preise-sls/",
+    "sourceUrls": [
+      "https://sls-rhu.de/",
+      "https://www.instagram.com/sonntag_lifestyle_spa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.972172,
+    "lng": 11.025851,
+    "facebook": "https://www.facebook.com/sonntaglifestylespa"
+  },
+  {
+    "id": "friseursalon-hairfurt-erfurt",
+    "name": "Friseursalon Hairfurt",
+    "area": "erfurt",
+    "address": "Neuwerkstraße 1, 99084 Erfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://hairfurt.de/",
+    "bookingUrl": "https://www.phorest.com/salon/hairfurt",
+    "bookingPlatform": "other",
+    "phone": "+49 361 66382085",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hairfurt.de/",
+      "https://www.instagram.com/hairfurt_erfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.974075,
+    "lng": 11.031017,
+    "facebook": "https://www.facebook.com/HAIRfurt",
+    "embed": true
+  },
+  {
+    "id": "rund-hair-um-erfurt",
+    "name": "Rund Hair Um",
+    "area": "erfurt",
+    "address": "Barfüßerstraße 3, 99084 Erfurt",
+    "services": [
+      "nagelstudio",
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.rund-hair-um.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 6011230",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Glossing während der Haarfarbe",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sls-rhu.de/preise-sls/",
+    "sourceUrls": [
+      "https://sls-rhu.de/",
+      "https://www.instagram.com/sonntag_lifestyle_spa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.97599,
+    "lng": 11.030908,
+    "facebook": "https://www.facebook.com/sonntaglifestylespa"
+  },
+  {
+    "id": "wunderbhaar-friseure-by-julia-erfurt",
+    "name": "Wunderbhaar Friseure By Julia",
+    "area": "erfurt",
+    "address": "Adalbertstraße 9, 99089 Erfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://wunderbhaar.jimdofree.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 23000961",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen, Styling",
+        "amount": 37.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haar und Kopfhaut Analyse Plus Haarschnitt (70min)",
+        "amount": 86.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "(Strähnen,Glossing,Waschen,Pflege,Schnitt, Styling)",
+        "amount": 161,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://wunderbhaar.jimdofree.com/leistungen-und-preise/",
+    "sourceUrls": [
+      "https://wunderbhaar.jimdofree.com/",
+      "https://www.instagram.com/wunderbhaar"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.987171,
+    "lng": 11.020499
+  },
+  {
+    "id": "valession-hair-studio-erfurt",
+    "name": "Valession Hair Studio",
+    "area": "erfurt",
+    "address": "Mainzerhofplatz 8, 99084 Erfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.valession-ef.de/",
+    "bookingUrl": "https://valession-ef.belbo.com/termin",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.valession-ef.de/",
+      "https://www.instagram.com/valession.erfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.974464,
+    "lng": 11.019262,
+    "facebook": "https://www.facebook.com/valession.erfurt",
+    "embed": true
+  },
+  {
+    "id": "friseursalon-hairzstueck-erfurt",
+    "name": "Friseursalon HairZstück",
+    "area": "erfurt",
+    "address": "Flughafenstraße 114, 99092 Erfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.friseur-hairzstueck-erfurt.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 2261400",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-hairzstueck-erfurt.de",
+      "https://www.instagram.com/friseur_hairzstueck"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.97176,
+    "lng": 10.944601,
+    "facebook": "https://www.facebook.com/HairzstueckBindersleben"
+  },
+  {
+    "id": "friseursalon-hair-design-erfurt",
+    "name": "Friseursalon Hair Design",
+    "area": "erfurt",
+    "address": "Kranichfelder Straße 70, 99097 Erfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hair-design-erfurt.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 413939",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haubensträhnen",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.hair-design-erfurt.de/preise-haarstudio.html",
+    "sourceUrls": [
+      "http://www.hair-design-erfurt.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.955997,
+    "lng": 11.063002,
+    "facebook": "https://www.facebook.com/133645280506728"
+  },
+  {
+    "id": "auszeit-haarstudio-erfurt",
+    "name": "Auszeit - Haarstudio",
+    "area": "erfurt",
+    "address": "Amtmann-Kästner-Platz 15, 99091 Erfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.auszeit-haarstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 30151042",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.auszeit-haarstudio.de/",
+      "https://www.instagram.com/auszeit_haarstudio_erfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.017422,
+    "lng": 10.99141,
+    "facebook": "https://www.facebook.com/pg/auszeithaarstudio/about"
+  },
+  {
+    "id": "mr-roberthair-erfurt",
+    "name": "Mr. Roberthair",
+    "area": "erfurt",
+    "address": "Walkmühlstraße 1, 99084 Erfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.mr.roberthair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 64458757",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen + Schneiden + Föhnen",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mr.roberthair.de/preise/",
+    "sourceUrls": [
+      "https://mr.roberthair.de/",
+      "https://www.instagram.com/mr.roberthair"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.970909,
+    "lng": 11.022336,
+    "facebook": "https://www.facebook.com/264715463653054"
+  },
+  {
+    "id": "forever-nails-erfurt",
+    "name": "Forever Nails",
+    "area": "erfurt",
+    "address": "Amtmann-Kästner-Platz 15, 99091 Erfurt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.mynails24.info/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 20984171",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Nagellack oder Nagelhärter",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://forever-nails.de/leistungen/",
+    "sourceUrls": [
+      "https://forever-nails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.017311,
+    "lng": 10.991436,
+    "facebook": "https://www.facebook.com/ForeverNailsNagelstudio"
+  },
+  {
+    "id": "nagelstudio-fingerspitzengefuhl-erfurt",
+    "name": "Nagelstudio Fingerspitzengefuhl",
+    "area": "erfurt",
+    "address": "Bergstraße 2, 99092 Erfurt",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nageldesign-erfurt.info/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 51876345",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nageldesign-erfurt.info/",
+      "https://www.instagram.com/fingerspitzenshop"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.98325,
+    "lng": 11.017956,
+    "facebook": "https://www.facebook.com/nageldesign.erfurt"
+  },
+  {
+    "id": "nagelstudio-art-of-nails-erfurt",
+    "name": "Nagelstudio Art Of Nails",
+    "area": "erfurt",
+    "address": "Chamissostraße 30, 99096 Erfurt",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.erfurt-nagelstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 172 3644822",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung:",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.erfurt-nagelstudio.de/",
+    "sourceUrls": [
+      "https://www.erfurt-nagelstudio.de/",
+      "https://www.instagram.com/art.of.nails_erfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.959515,
+    "lng": 11.022547,
+    "facebook": "https://www.facebook.com/art.of.nails.erfurt"
+  },
+  {
+    "id": "beauty-nails-erfurt",
+    "name": "Beauty Nails",
+    "area": "erfurt",
+    "address": "Futterstraße 3, 99084 Erfurt",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nagelstudio-erfurt.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 2622927",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nagelstudio-erfurt.com/",
+      "https://www.instagram.com/beautynailserfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.979187,
+    "lng": 11.034162,
+    "facebook": "https://www.facebook.com/Beauty-Nails-196429170376939"
+  },
+  {
+    "id": "alessandro-nagel-kosmetikstudio-erfurt",
+    "name": "Alessandro Nagel-& Kosmetikstudio",
+    "area": "erfurt",
+    "address": "Neuwerkstr. 50, 99084 Erfurt",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.nagelundkosmetik-erfurt.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 6447328",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nagelundkosmetik-erfurt.de/Nagelmodellage.php",
+    "sourceUrls": [
+      "https://www.nagelundkosmetik-erfurt.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.973801,
+    "lng": 11.030262
+  },
+  {
+    "id": "exquisite-nails-ortel-erfurt",
+    "name": "Exquisite Nails Ortel",
+    "area": "erfurt",
+    "address": "Theo-Kellner-Str. 3, 99085 Erfurt",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.enao.eu",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 64473437",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.enao.eu"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.990383,
+    "lng": 11.065021
+  },
+  {
+    "id": "siam-thai-massage-erfurt",
+    "name": "Siam Thai Massage",
+    "area": "erfurt",
+    "address": "Michaelisstraße 17, 99084 Erfurt",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.siam-thai-massage-erfurt.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 21830516",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle Thai Massage 60 Minuten",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromaölmassage 60 Minuten",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Schwedische Massage 60 Minuten",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.siam-thai-massage-erfurt.de/preise/",
+    "sourceUrls": [
+      "https://www.siam-thai-massage-erfurt.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.980042,
+    "lng": 11.026784,
+    "facebook": "https://www.facebook.com/1986741461619925"
+  },
+  {
+    "id": "keltische-massagen-erfurt",
+    "name": "Keltische Massagen",
+    "area": "erfurt",
+    "address": "Eichenstraße 7, 99084 Erfurt",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.keltischemassagen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 41272645",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.keltischemassagen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.973362,
+    "lng": 11.02801,
+    "facebook": "https://www.facebook.com/Keltischemassagen"
+  },
+  {
+    "id": "entfaltung-pro-age-erfurt",
+    "name": "Entfaltung Pro Age",
+    "area": "erfurt",
+    "address": "Am Seegraben 4, 99099 Erfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.entfaltung-proage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 179 2344985",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "GlowSolution Gesichtsbehandlung",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Kombibehandlung GlowSolution mit Microneedling",
+        "amount": 179,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.entfaltung-proage.de/leistungen",
+    "sourceUrls": [
+      "https://www.entfaltung-proage.de/",
+      "https://www.instagram.com/entfaltung.proage"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.964264,
+    "lng": 11.084024,
+    "facebook": "https://www.facebook.com/entfaltung.proage"
+  },
+  {
+    "id": "thai-massage-spa-erfurt",
+    "name": "Thai Massage & Spa",
+    "area": "erfurt",
+    "address": "Angergasse 5, 99098 Erfurt",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.massage-kerspleben.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 36203723038",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.massage-kerspleben.de/",
+      "https://www.instagram.com/heli.spa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.007687,
+    "lng": 11.099142,
+    "facebook": "https://www.facebook.com/heli.spa"
+  },
+  {
+    "id": "dayan-barberstyle-erfurt",
+    "name": "Dayan Barberstyle",
+    "area": "erfurt",
+    "address": "Ilversgehofener Platz 10, 99086 Erfurt",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.dayan-barberstyle.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 74733990",
+    "prices": [
+      {
+        "service": "barbershop",
+        "label": "Dauer: 15 Minuten - Beratung, Haarschnitt, Styling",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Dauer: 10 Minuten - Beratung, Haarschnitt, Styling",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.dayan-barberstyle.de/preisliste.html",
+    "sourceUrls": [
+      "https://www.dayan-barberstyle.de/",
+      "https://www.instagram.com/dayan.barberstyle",
+      "https://www.tiktok.com/@dayan.barberstyle"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.999535,
+    "lng": 11.025693,
+    "facebook": "https://www.facebook.com/barber.dayanstyle"
+  },
+  {
+    "id": "skin-lashes-and-beauty-erfurt",
+    "name": "Skin Lashes And Beauty",
+    "area": "erfurt",
+    "address": "Magdeburger Allee 78, 99086 Erfurt",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.skin-feelyourbody.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 73508165",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.skin-feelyourbody.de/",
+      "https://www.instagram.com/skin.feelyourbody",
+      "https://www.tiktok.com/@nah_ly0602"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.993553,
+    "lng": 11.0258,
+    "facebook": "https://www.facebook.com/profile.php?id=61556919058492"
+  },
+  {
+    "id": "bio-nails-erfurt",
+    "name": "Bio Nails Erfurt",
+    "area": "erfurt",
+    "address": "Trommsdorffstraße 1, 99084 Erfurt",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 361 64479333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1715410762035134"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.977005,
+    "lng": 11.036859,
+    "facebook": "https://www.facebook.com/1715410762035134",
+    "openData": true
+  }
+]

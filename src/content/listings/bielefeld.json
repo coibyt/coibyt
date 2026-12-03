@@ -1,0 +1,1146 @@
+[
+  {
+    "id": "cut-and-style-hairdesign-bielefeld",
+    "name": "Cut And Style Hairdesign",
+    "area": "bielefeld",
+    "address": "Altmühlstraße 30B, 33689 Bielefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.cutandstyle.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 520570645",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden & föhnen",
+        "amount": 52,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 53,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 49,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.cutandstyle.net/preise",
+    "sourceUrls": [
+      "https://www.cutandstyle.net/",
+      "https://www.instagram.com/cutandstyle_hairdesign"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.944279,
+    "lng": 8.579367,
+    "facebook": "https://www.facebook.com/p/Cut-and-Style-Hairdesign-100053946656897"
+  },
+  {
+    "id": "cicco-friseur-bielefeld",
+    "name": "Cicco Friseur",
+    "area": "bielefeld",
+    "address": "Oberntorwall 20, 33602 Bielefeld",
+    "services": [
+      "friseur",
+      "barbershop",
+      "kosmetikstudio"
+    ],
+    "website": "http://cicco-friseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 521 67414",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden und Styling",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz Farbe",
+        "amount": 44,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Folie Strähnen",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Curly Cut",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://cicco-friseur.de/",
+    "sourceUrls": [
+      "http://cicco-friseur.de/",
+      "https://www.instagram.com/cicco.friseur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.023029,
+    "lng": 8.530423
+  },
+  {
+    "id": "creazione-di-leo-bielefeld",
+    "name": "Creazione Di Leo",
+    "area": "bielefeld",
+    "address": "Obernstraße 30, 33602 Bielefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.dileo.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 521 65060",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Coloration Ansatz",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.dileo.de/preisliste.php",
+    "sourceUrls": [
+      "https://www.dileo.de/",
+      "https://www.instagram.com/salon_creazione_di_leo"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.020103,
+    "lng": 8.529439,
+    "facebook": "https://www.facebook.com/SalonCreazioneDiLeo"
+  },
+  {
+    "id": "haarquelle-bielefeld",
+    "name": "HaarQuelle",
+    "area": "bielefeld",
+    "address": "Carl-Severing-Straße 112, 33649 Bielefeld",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.haarquelle.de/",
+    "bookingUrl": "https://www.phorest.com/salon/haarquelle",
+    "bookingPlatform": "other",
+    "phone": "+49 521 452424",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haarquelle.de/",
+      "https://www.instagram.com/haarquelle"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.996845,
+    "lng": 8.478508,
+    "facebook": "https://www.facebook.com/haarquelle.de",
+    "embed": true
+  },
+  {
+    "id": "friseurteam-feldstrasse-bielefeld",
+    "name": "Friseurteam Feldstrasse",
+    "area": "bielefeld",
+    "address": "Feldstraße 19, 33609 Bielefeld",
+    "services": [
+      "friseur",
+      "make-up"
+    ],
+    "website": "http://www.friseurteam-feldstr.de/",
+    "bookingUrl": "https://www.studiobookr.com/friseurteam-feldstrasse-41173?src=homepage",
+    "bookingPlatform": "other",
+    "phone": "+49 521 39969715",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen / Schneiden / Föhnfrisur 60 Min",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen / Schneiden / Föhnen 45 Min",
+        "amount": 66.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "BrowLifting ink. färben",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Make Up",
+        "amount": 66.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.friseurteam-feldstr.de/preisliste/",
+    "sourceUrls": [
+      "https://www.friseurteam-feldstr.de/",
+      "https://www.instagram.com/friseurteam_feldstr"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.030712,
+    "lng": 8.563601,
+    "facebook": "https://www.facebook.com/FriseurFeldstr",
+    "embed": true
+  },
+  {
+    "id": "uni-cut-bielefeld",
+    "name": "Uni Cut",
+    "area": "bielefeld",
+    "address": "Wellensiek 96, 33619 Bielefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.unicut-bielefeld.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 521 25299525",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.unicut-bielefeld.de/",
+      "https://www.instagram.com/unicut_bielefeld"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.036983,
+    "lng": 8.485199,
+    "facebook": "https://www.facebook.com/Unicut.Bielefeld.de"
+  },
+  {
+    "id": "salon-schutz-bielefeld",
+    "name": "Salon Schutz",
+    "area": "bielefeld",
+    "address": "Amtsstraße 10, 33739 Bielefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salonschuetz.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 52062285",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt – Neuschnitt / Typveränderung",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt mit Waschen & Föhnfrisur",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonschuetz.de/leistungen",
+    "sourceUrls": [
+      "https://www.salonschuetz.de/",
+      "https://www.instagram.com/salon.schuetz"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.094818,
+    "lng": 8.51551,
+    "facebook": "https://www.facebook.com/salonschuetz"
+  },
+  {
+    "id": "friseur-sivo-bielefeld",
+    "name": "Friseur Sivo",
+    "area": "bielefeld",
+    "address": "Beckendorfstraße 3, 33739 Bielefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://friseur-sivo.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 52069972950",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseur-sivo.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.097435,
+    "lng": 8.512556
+  },
+  {
+    "id": "kronstyle-bielefeld",
+    "name": "KronStyle",
+    "area": "bielefeld",
+    "address": "Schröttinghauser Str. 222 c, 33739 Bielefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.kronstyle.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 52039195205",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen / Föhnen",
+        "amount": 26,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen / Schneiden / Föhnen",
+        "amount": 43.5,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen / Schneiden",
+        "amount": 32,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kronstyle.de/leistungen-und-preise/",
+    "sourceUrls": [
+      "https://www.kronstyle.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.078648,
+    "lng": 8.474298,
+    "facebook": "https://www.facebook.com/951182518227407"
+  },
+  {
+    "id": "byloth-friseure-bielefeld",
+    "name": "ByLoth Friseure",
+    "area": "bielefeld",
+    "address": "Steinstraße 7, 33602 Bielefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.byloth.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 521 66060",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.byloth.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.019829,
+    "lng": 8.53293,
+    "facebook": "https://www.facebook.com/111491615593588"
+  },
+  {
+    "id": "friseur-s-fischer-bielefeld",
+    "name": "Friseur S. Fischer",
+    "area": "bielefeld",
+    "address": "Bernhard-Kramer-Straße 18, 33609 Bielefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-s-fischer.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 521 5577066",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-s-fischer.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.031452,
+    "lng": 8.568874
+  },
+  {
+    "id": "wieghorst-hair-beauty-bielefeld",
+    "name": "Wieghorst Hair & Beauty",
+    "area": "bielefeld",
+    "address": "Ritterstraße 24, 33602 Bielefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.friseur-wieghorst.de/",
+    "bookingUrl": "https://phorest.com/book/salons/wieghorsthairbeauty",
+    "bookingPlatform": "other",
+    "phone": "+49 521 97796820",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarwäsche | Haarschnitt | Finish",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarwäsche | Haarschnitt | Vitalisierende Kopfmassage | Finish",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Coloration des Ansatzes",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-wieghorst.de/leistungen-und-preise",
+    "sourceUrls": [
+      "https://www.friseur-wieghorst.de/",
+      "https://www.instagram.com/Wieghorsthairandbeauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.022594,
+    "lng": 8.531919,
+    "embed": true
+  },
+  {
+    "id": "your-beauty-care-kosmetik-studio-bielefeld",
+    "name": "Your Beauty Care Kosmetik Studio",
+    "area": "bielefeld",
+    "address": "Giraffenweg 7, 33659 Bielefeld",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.your-beauty-care.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling Gesicht",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://your-beauty-care.de/april-angebot-2026/",
+    "sourceUrls": [
+      "https://your-beauty-care.de/",
+      "https://www.instagram.com/your_beauty_care_kosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.962994,
+    "lng": 8.501712,
+    "facebook": "https://www.facebook.com/Your-Beauty-Care-Kosmetik-Studio-1125413640810666"
+  },
+  {
+    "id": "seldas-oase-bielefeld",
+    "name": "Seldas Oase",
+    "area": "bielefeld",
+    "address": "Detmolder Straße 165, 33604 Bielefeld",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.seldas-oase.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 521 32723667",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Individuelle Grundbehandlung",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.seldas-oase.com/preise",
+    "sourceUrls": [
+      "https://www.seldas-oase.com/",
+      "https://www.instagram.com/SeldasOase"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.00589,
+    "lng": 8.551336,
+    "facebook": "https://www.facebook.com/SeldasOase"
+  },
+  {
+    "id": "babor-bielefeld-bellestetic-bielefeld",
+    "name": "Babor Bielefeld Bellestetic",
+    "area": "bielefeld",
+    "address": "Welle 1, 33602 Bielefeld",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://bellestetic.de/",
+    "bookingUrl": "https://www.studiobookr.com/babor-bielefeld-bellestetic-67751?dcc=1",
+    "bookingPlatform": "other",
+    "phone": "+49 521 96309248",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bellestetic.de/",
+      "https://www.instagram.com/babor_bielefeld_bellestetic"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.019547,
+    "lng": 8.532384,
+    "facebook": "https://www.facebook.com/Babor-Bielefeld-BellEstetic-500590586790037",
+    "embed": true
+  },
+  {
+    "id": "beauty-sisters-bielefeld",
+    "name": "Beauty Sisters",
+    "area": "bielefeld",
+    "address": "Bahnhofstraße 24, 33602 Bielefeld",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautysisters-bielefeld.de/",
+    "bookingUrl": "https://salonkee.de/salon/beauty-sisters-bielefeld?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 521 77090355",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Färben + Keratinbooster",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen & Glätten",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe/French",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Ultraschall + Microdermabrasion",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Mikrodermabrasion",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling + Ultraschall",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautysisters-bielefeld.de/",
+    "sourceUrls": [
+      "https://www.beautysisters-bielefeld.de/",
+      "https://www.instagram.com/beautysistersbielefeld"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.025581,
+    "lng": 8.531443,
+    "facebook": "https://www.facebook.com/beautysistersbielefeld",
+    "embed": false
+  },
+  {
+    "id": "beauty4you-bielefeld",
+    "name": "Beauty4You",
+    "area": "bielefeld",
+    "address": "Beckhausstraße 124, 33611 Bielefeld",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.khpstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 34263881",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.khpstudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.046055,
+    "lng": 8.544131,
+    "facebook": "https://www.facebook.com/.Beauty4you-KHP-Hanh-Ta-564415456964504"
+  },
+  {
+    "id": "ihr-beauty-team-bielefeld",
+    "name": "Ihr Beauty Team",
+    "area": "bielefeld",
+    "address": "Ritterstraße 33, 33602 Bielefeld",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.ihr-beauty-team.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 521 39957575",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Ausreinigung",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ihr-beauty-team.com/gesichtsbehandlung",
+    "sourceUrls": [
+      "https://www.ihr-beauty-team.com/",
+      "https://www.instagram.com/ihrbeautyteam"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.022625,
+    "lng": 8.532302,
+    "facebook": "https://www.facebook.com/MarieLouiseHovell"
+  },
+  {
+    "id": "beauty-bei-laura-bielefeld",
+    "name": "Beauty Bei Laura",
+    "area": "bielefeld",
+    "address": "Lippstädter Straße 63, 33659 Bielefeld",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://beauty-bei-laura.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beauty-bei-laura.de/",
+      "https://www.instagram.com/beauty_bei_laura",
+      "https://www.tiktok.com/@beilaura77"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.94199,
+    "lng": 8.495655,
+    "facebook": "https://www.facebook.com/beautybeilaura"
+  },
+  {
+    "id": "beauty-studio-bielefeld",
+    "name": "Beauty Studio Bielefeld",
+    "area": "bielefeld",
+    "address": "Turnerstraße 13, 33602 Bielefeld",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-studio-bielefeld.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 521 1360426",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre ohne Lack",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac",
+        "amount": 47,
+        "from": true
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung 1:1",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpern-Volumentechnik",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beauty-studio-bielefeld.de/",
+    "sourceUrls": [
+      "https://www.beauty-studio-bielefeld.de/",
+      "https://www.instagram.com/beautystudiobielefeld"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.02174,
+    "lng": 8.536929,
+    "facebook": "https://www.facebook.com/1991468967787252"
+  },
+  {
+    "id": "salon-le-bielefeld",
+    "name": "Salon Le",
+    "area": "bielefeld",
+    "address": "Reichowplatz 19, 33689 Bielefeld",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.salonle.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 52059009966",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonle.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.946373,
+    "lng": 8.584569,
+    "facebook": "https://www.facebook.com/salonle"
+  },
+  {
+    "id": "cmk-kosmetik-bielefeld",
+    "name": "Cmk Kosmetik",
+    "area": "bielefeld",
+    "address": "Am Bredenbusch 5, 33699 Bielefeld",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://cmk-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 5202977195",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung mit Ampullenkur 75 Min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cmk-kosmetik.de/preisliste",
+    "sourceUrls": [
+      "https://www.cmk-kosmetik.de/",
+      "https://www.instagram.com/cmk_kosmetik.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.999329,
+    "lng": 8.640966
+  },
+  {
+    "id": "rita-s-beauty-bielefeld",
+    "name": "Rita's Beauty",
+    "area": "bielefeld",
+    "address": "Belzweg 31D, 33739 Bielefeld",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://ritasbeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ritasbeauty.de/",
+      "https://www.instagram.com/ritasbeautylounge"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.092754,
+    "lng": 8.539573,
+    "facebook": "https://www.facebook.com/ritasbeautylounge"
+  },
+  {
+    "id": "salon-glamstyle-bielefeld",
+    "name": "Salon Glamstyle",
+    "area": "bielefeld",
+    "address": "Dornberger Straße 276, 33619 Bielefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon-glamstyle.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 521 5225800",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 46,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salon-glamstyle.de/",
+    "sourceUrls": [
+      "https://salon-glamstyle.de/",
+      "https://www.instagram.com/glamstyle_bielefeld"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.022163,
+    "lng": 8.480229,
+    "facebook": "https://www.facebook.com/Salonglamstyle"
+  },
+  {
+    "id": "lashes-one-bielefeld",
+    "name": "Lashes One",
+    "area": "bielefeld",
+    "address": "Westerfeldstraße 22, 33611 Bielefeld",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "https://www.lashesone.com/",
+    "bookingUrl": "https://www.planity.com/de-DE/lashes-one-33611-bi",
+    "bookingPlatform": "planity",
+    "phone": "+49 162 9234920",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lashesone.com/",
+      "https://www.instagram.com/lashes_one"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.057644,
+    "lng": 8.548973,
+    "embed": true
+  },
+  {
+    "id": "sawatdi-thai-massage-bielefeld",
+    "name": "Sawatdi Thai Massage",
+    "area": "bielefeld",
+    "address": "Hauptstraße 150, 33647 Bielefeld",
+    "services": [
+      "massage"
+    ],
+    "website": "http://sawatdi-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 521 4174241",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "60 Minuten Thaimassage (ohne Öl)",
+        "amount": 41,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://sawatdi-massage.de/",
+    "sourceUrls": [
+      "http://sawatdi-massage.de/",
+      "https://www.instagram.com/sawatdi_thaimassage"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.994602,
+    "lng": 8.506268,
+    "facebook": "https://www.facebook.com/people/Sawatdi-Thai-Massage-Bielefeld/100064026403915"
+  },
+  {
+    "id": "siamrat-thai-massage-bielefeld",
+    "name": "Siamrat Thai massage",
+    "area": "bielefeld",
+    "address": "Feilenstraße 2, 33602 Bielefeld",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.siamrat-thai-massage-bielefeld.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 521 96795922",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.siamrat-thai-massage-bielefeld.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.027203,
+    "lng": 8.534466,
+    "facebook": "https://www.facebook.com/1242466439181650"
+  },
+  {
+    "id": "die-siam-thai-massage-bielefeld",
+    "name": "Die Siam Thai Massage Bielefeld",
+    "area": "bielefeld",
+    "address": "Siekerwall 13, 33602 Bielefeld",
+    "services": [
+      "massage"
+    ],
+    "website": "https://siam-thaimassage-bielefeld.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 521 96873990",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aroma-Ganzkörpermassage - 60 Min.",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://siam-thaimassage-bielefeld.de/",
+    "sourceUrls": [
+      "https://siam-thaimassage-bielefeld.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.01725,
+    "lng": 8.532336
+  },
+  {
+    "id": "vithalia-beauty-wellness-bielefeld",
+    "name": "Vithalia Beauty & Wellness",
+    "area": "bielefeld",
+    "address": "Im Twelen 25, 33739 Bielefeld",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://vithalia.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 521 8015777",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Sofri „Collagen-Vlies-Facial“",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Mikrodermabrasion & Frequenzlicht",
+        "amount": 109,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klangmatte während der Kosmetikbehandlung",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://vithalia.de/preisliste/",
+    "sourceUrls": [
+      "https://vithalia.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.066933,
+    "lng": 8.552819
+  },
+  {
+    "id": "kuhuna-medical-wellness-oase-bielefeld",
+    "name": "Kuhuna Medical-Wellness-Oase",
+    "area": "bielefeld",
+    "address": "Fröbelstraße 42, 33604 Bielefeld",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.zwei-heilpraktikerinnen-bielefeld.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 5339226",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zwei-heilpraktikerinnen-bielefeld.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.011608,
+    "lng": 8.54774,
+    "facebook": "https://www.facebook.com/1620522691567055"
+  },
+  {
+    "id": "diviana-nails-bielefeld",
+    "name": "Diviana Nails",
+    "area": "bielefeld",
+    "address": "Senner Str. 73, 33647 Bielefeld",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.diviana-nails.de/",
+    "bookingUrl": "https://diviana-nails-und-beauty.belbo.com/termin",
+    "bookingPlatform": "other",
+    "phone": "+49 177 2780761",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://diviana-nails.de/leistungen/nails/",
+    "sourceUrls": [
+      "https://diviana-nails.de/",
+      "https://www.tiktok.com/@diviana.bielefeld"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.979286,
+    "lng": 8.509471,
+    "facebook": "https://www.facebook.com/440537349374801",
+    "embed": true
+  },
+  {
+    "id": "a-female-touch-bielefeld",
+    "name": "a female touch",
+    "area": "bielefeld",
+    "address": "Salzufler Str. 29, 33719 Bielefeld",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.a-female-touch.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 521 96308999",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac Lackierung",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac Lackierung m. weißer Spitze",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.a-female-touch.de/preise-nageldesign-fuesse-massagen-produkte.html",
+    "sourceUrls": [
+      "http://www.a-female-touch.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.031006,
+    "lng": 8.606559,
+    "facebook": "https://www.facebook.com/276666612428844"
+  },
+  {
+    "id": "eick-angelika-nagelstudio-bielefeld",
+    "name": "Eick Angelika Nagelstudio",
+    "area": "bielefeld",
+    "address": "Teutoburger Straße 77, 33607 Bielefeld",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://nagelstudio-eick.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 49521172207",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nagelstudio-eick.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.017746,
+    "lng": 8.542705
+  },
+  {
+    "id": "ruby-nails-and-beauty-bitte-reservieren-auf-websit-bielefeld",
+    "name": "Ruby Nails and Beauty (Bitte reservieren auf Website)",
+    "area": "bielefeld",
+    "address": "Bahnhofstraße 37, 33602 Bielefeld",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://rubynails-bielefeld.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rubynails-bielefeld.de/",
+      "https://www.instagram.com/rubynails.bielefeld"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.026241,
+    "lng": 8.531057,
+    "facebook": "https://www.facebook.com/666834146517637"
+  },
+  {
+    "id": "friseur-bielefeld-herrenfriseur-berber-halil-bielefeld",
+    "name": "Friseur Bielefeld - Herrenfriseur Berber Halil",
+    "area": "bielefeld",
+    "address": "Friedrich-Verleger-Straße 30, 33602 Bielefeld",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://friseur-halil.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 521 5221838",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen & Schneiden",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt für Männer nach Wunsch.",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://friseur-halil.de/preisliste/",
+    "sourceUrls": [
+      "https://friseur-halil.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.02317,
+    "lng": 8.539376,
+    "facebook": "https://www.facebook.com/friseurhalil"
+  },
+  {
+    "id": "h-dresser-bielefeld",
+    "name": "H-Dresser",
+    "area": "bielefeld",
+    "address": "Dein Friseur in, 33602 Bielefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.h-dresser.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 521 98818985",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.h-dresser.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.040825,
+    "lng": 8.522931,
+    "facebook": "https://www.facebook.com/152884544726517"
+  }
+]

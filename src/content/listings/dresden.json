@@ -1,0 +1,1527 @@
+[
+  {
+    "id": "jasmin-s-nails-beauty-dresden",
+    "name": "Jasmin's Nails & Beauty",
+    "area": "dresden",
+    "address": "Dohnaer Straße 61, 01219 Dresden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.jasmins-nails-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jasmins-nails-beauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.019737,
+    "lng": 13.768591
+  },
+  {
+    "id": "hotnail-hotcare-dresden",
+    "name": "Hotnail & Hotcare",
+    "area": "dresden",
+    "address": "Reisewitzer Straße 46, 01159 Dresden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.hotnail-dresden.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 4244409",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hotnail-dresden.de/",
+      "https://www.instagram.com/hotnail44"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.040062,
+    "lng": 13.701239
+  },
+  {
+    "id": "naillash-nagel-und-wimpernstudio-dresden",
+    "name": "Naillash Nagel- Und Wimpernstudio",
+    "area": "dresden",
+    "address": "Kesselsdorfer Straße 74, 01159 Dresden",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://wimpern-naegel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre + Nagellack",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://wimpern-naegel.de/",
+    "sourceUrls": [
+      "http://wimpern-naegel.de/",
+      "https://www.instagram.com/naillash_dresden"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.042656,
+    "lng": 13.689222,
+    "facebook": "https://www.facebook.com/naillash.dresden"
+  },
+  {
+    "id": "nail-production-ausbildungs-und-nagelstudio-dresden",
+    "name": "NAIL Production Ausbildungs- und Nagelstudio",
+    "area": "dresden",
+    "address": "Dohnaer Straße 203, 01257 Dresden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nageldesign-ausbildung-dresden.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 3279816",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nageldesign-ausbildung-dresden.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.99081,
+    "lng": 13.809564,
+    "facebook": "https://www.facebook.com/119062528107257"
+  },
+  {
+    "id": "happynails-beauty-dresden",
+    "name": "Happynails & Beauty Dresden",
+    "area": "dresden",
+    "address": "Königsbrücker Landstraße 57, 01109 Dresden",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.happynails-dresden.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 56788589",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.happynails-dresden.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.113235,
+    "lng": 13.781374
+  },
+  {
+    "id": "kosmetik-und-nagelstudio-herfurt-dresden",
+    "name": "Kosmetik- Und Nagelstudio Herfurt",
+    "area": "dresden",
+    "address": "Kretschmerstraße 13, 01309 Dresden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nagelstudio-herfurt.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.nagelstudio-herfurt.de/nagel.html",
+    "sourceUrls": [
+      "http://www.nagelstudio-herfurt.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.050053,
+    "lng": 13.806906
+  },
+  {
+    "id": "delicious-nails-beauty-dresden",
+    "name": "Delicious Nails & Beauty",
+    "area": "dresden",
+    "address": "Karlsruher Straße 73, 01189 Dresden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.delicious-naildesign.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 174 3229519",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.delicious-naildesign.de/",
+      "https://www.instagram.com/delicious.dresden"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.012337,
+    "lng": 13.693892,
+    "facebook": "https://www.facebook.com/delicious.nails.beauty"
+  },
+  {
+    "id": "lilien-nails-nageldesign-dresden",
+    "name": "Lilien Nails Nageldesign",
+    "area": "dresden",
+    "address": "Chemnitzer Straße 105, 01187 Dresden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://lilien-nails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 36818215",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lilien-nails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.030155,
+    "lng": 13.708317
+  },
+  {
+    "id": "magic-nails-dresden",
+    "name": "Magic Nails Dresden",
+    "area": "dresden",
+    "address": "Leipziger Straße 107, 01127 Dresden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.magicnails-dresden.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 25198108",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Gellack/Shellack",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Mit Lack",
+        "amount": 17,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 15,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://magicnails-dresden.de/services",
+    "sourceUrls": [
+      "http://magicnails-dresden.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.077366,
+    "lng": 13.716774
+  },
+  {
+    "id": "schulze-nageldesign-dresden",
+    "name": "Schulze Nageldesign",
+    "area": "dresden",
+    "address": "Reichenbachstraße 77, 01217 Dresden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.schulze-nageldesign.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 172 1791957",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.schulze-nageldesign.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.031376,
+    "lng": 13.746875
+  },
+  {
+    "id": "friseur-koroleski-plauen-dresden",
+    "name": "Friseur Koroleski - Plauen",
+    "area": "dresden",
+    "address": "Zwickauer Straße 138, 01187 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.koroleski.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 4710280",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Beratung, Waschen, Schneiden, Stylen",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Naturton-oder Blondveredelung ohne Haarschnitt",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseursalon-koroleski.de/unser-salon/leistungen/",
+    "sourceUrls": [
+      "http://www.friseursalon-koroleski.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.031662,
+    "lng": 13.705921
+  },
+  {
+    "id": "friseur-blond-dresden",
+    "name": "Friseur Blond",
+    "area": "dresden",
+    "address": "Kamenzer Straße 47, 01099 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-blond.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 8894253",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt 15min bis 30 min",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen 15 min bis 30 min",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen 30 min bis 45 min",
+        "amount": 53,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-blond.de/Preise/",
+    "sourceUrls": [
+      "https://www.friseur-blond.de/",
+      "https://www.instagram.com/friseurblond"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.068562,
+    "lng": 13.75877,
+    "facebook": "https://www.facebook.com/pages/category/Hair-Salon/Friseur-blond-228414100527036"
+  },
+  {
+    "id": "hairfekt-dresden",
+    "name": "Hairfekt",
+    "area": "dresden",
+    "address": "Kesselsdorfer Straße 23, 01159 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.hairfekt-dresden.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 43875300",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatz 1,5 cm",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haubensträhnen",
+        "amount": 37.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairfekt-dresden.de/preisliste",
+    "sourceUrls": [
+      "https://www.hairfekt-dresden.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.043304,
+    "lng": 13.697938
+  },
+  {
+    "id": "friseursalon-heimann-dresden",
+    "name": "Friseursalon Heimann",
+    "area": "dresden",
+    "address": "Hüblerstraße 45, 01309 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://friseur-heimann.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 3105659",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseur-heimann.de/",
+      "https://www.instagram.com/friseursalon_heimann"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.049698,
+    "lng": 13.796573,
+    "facebook": "https://www.facebook.com/FriseursalonSusannHeimann"
+  },
+  {
+    "id": "salon-hairoyal-dresden",
+    "name": "Salon Hairoyal",
+    "area": "dresden",
+    "address": "Louisenstraße 48, 01099 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.salon-hairoyal.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 8104031",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen + Styling je 30 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Kurz / Ansatz",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen komplett",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-hairoyal.de/",
+    "sourceUrls": [
+      "https://www.salon-hairoyal.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.066048,
+    "lng": 13.754724
+  },
+  {
+    "id": "biewald-friseure-dresden",
+    "name": "Biewald.friseure",
+    "area": "dresden",
+    "address": "Altpieschen 3, 01127 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.biewald-friseure.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 6537185",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.biewald-friseure.com/",
+      "https://www.instagram.com/biewald.friseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.078388,
+    "lng": 13.717341,
+    "facebook": "https://www.facebook.com/pages/category/Hair-Salon/Biewaldfriseure-111651123562545"
+  },
+  {
+    "id": "barbier-beirut-dresden",
+    "name": "Barbier Beirut",
+    "area": "dresden",
+    "address": "Louisenstraße 73, 01099 Dresden",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.barbier-beirut.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 02038088",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.barbier-beirut.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.065826,
+    "lng": 13.75621
+  },
+  {
+    "id": "friseursalon-glamour-look-dresden",
+    "name": "Friseursalon Glamour Look",
+    "area": "dresden",
+    "address": "Wormser Str. 66, 01309 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://glamour-dresden.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 31398770",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt-Föhnwelle kurz",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt-Föhnwelle mittel",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt-Föhnwelle lang",
+        "amount": 68,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://glamour-dresden.de/",
+    "sourceUrls": [
+      "https://glamour-dresden.de/",
+      "https://www.instagram.com/glamourlookdresden"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.045692,
+    "lng": 13.787985,
+    "facebook": "https://www.facebook.com/GlamourLookStriesen"
+  },
+  {
+    "id": "capello-lounge-dresden",
+    "name": "Capello Lounge",
+    "area": "dresden",
+    "address": "Glasewaldtstraße 40, 01277 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.capello-lounge.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 3120053",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Coloration Ansätze Topstylisten",
+        "amount": 54,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.capello-lounge.de/preise",
+    "sourceUrls": [
+      "http://www.capello-lounge.de/",
+      "https://www.instagram.com/capelloloungedresden"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.043098,
+    "lng": 13.800802,
+    "facebook": "https://www.facebook.com/www.facbook.comCapelloLounge"
+  },
+  {
+    "id": "chaarakter-dresden",
+    "name": "Chaarakter",
+    "area": "dresden",
+    "address": "Boltenhagener Straße 70, 01109 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.chaarakter.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 79664108",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 210,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.chaarakter.de/",
+    "sourceUrls": [
+      "https://www.chaarakter.de/",
+      "https://www.instagram.com/chaarakter"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.11911,
+    "lng": 13.768991,
+    "facebook": "https://www.facebook.com/cHAARakter"
+  },
+  {
+    "id": "gutsmann-friseure-dresden",
+    "name": "Gutsmann Friseure",
+    "area": "dresden",
+    "address": "Ammonstraße 72, 01067 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-wtc.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 4901951",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfärbung",
+        "amount": 44.3,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnentechnik",
+        "amount": 55.6,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-wtc.de/angebot.php",
+    "sourceUrls": [
+      "https://www.friseur-wtc.de/",
+      "https://www.instagram.com/gutsmannfriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.048492,
+    "lng": 13.721264,
+    "facebook": "https://www.facebook.com/profile.php?id=100063588432342"
+  },
+  {
+    "id": "friseursalon-hagen-dresden",
+    "name": "Friseursalon Hagen",
+    "area": "dresden",
+    "address": "Hoyerswerdaer Str. 31, 01099 Dresden",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.friseurhagen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 8034515",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseurhagen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.062054,
+    "lng": 13.751994,
+    "facebook": "https://www.facebook.com/p/Friseursalon-Hagen-100043303552372"
+  },
+  {
+    "id": "su-your-hairdresser-dresden",
+    "name": "Su Your Hairdresser",
+    "area": "dresden",
+    "address": "An Der Pikardie 10, 01277 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.su-friseur.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 15283293",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Färben: W",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.su-friseur.com/preise",
+    "sourceUrls": [
+      "https://www.su-friseur.com/",
+      "https://www.instagram.com/susanne_reiners"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.033577,
+    "lng": 13.775395,
+    "facebook": "https://www.facebook.com/suihrfriseur"
+  },
+  {
+    "id": "friseur-hair-dresden",
+    "name": "Friseur Hair Dresden",
+    "area": "dresden",
+    "address": "Rudolf-Renner-Straße 5, 01157 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://friseurhair-news.de/",
+    "bookingUrl": "https://www.studiobookr.com/friseur-hair-69648",
+    "bookingPlatform": "other",
+    "phone": "+49 351 4212704",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://friseurhair-news.de/",
+      "https://www.instagram.com/friseurhairdd"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.051235,
+    "lng": 13.691689,
+    "facebook": "https://www.facebook.com/FriseurHair",
+    "embed": true
+  },
+  {
+    "id": "ressel-friseure-dresden",
+    "name": "Ressel Friseure",
+    "area": "dresden",
+    "address": "Am Rathaus 5, 01326 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.ressel-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 2618211",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen – Schnitt – Styling Top Stylist",
+        "amount": 53,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen – Schnitt – Styling Master",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Tönen / Ansatzfarbe",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://ressel-friseure.de/leistungen/preise-leistungsuebersicht/",
+    "sourceUrls": [
+      "https://ressel-friseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.012821,
+    "lng": 13.872473,
+    "facebook": "https://www.facebook.com/pages/Ressel-Friseure/202869299751066"
+  },
+  {
+    "id": "haarstudio-michel-dresden",
+    "name": "Haarstudio Michel",
+    "area": "dresden",
+    "address": "Oehmestraße 16, 01277 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarstudiomichel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 3139313",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haarstudiomichel.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.046402,
+    "lng": 13.808665
+  },
+  {
+    "id": "friseur-398-grad-dresden",
+    "name": "Friseur 398 Grad",
+    "area": "dresden",
+    "address": "Hertha-Lindner-Straße 10, 01067 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.398grad.de/",
+    "bookingUrl": "https://www.studiobookr.com/398-friseur-60865",
+    "bookingPlatform": "other",
+    "phone": "+49 351 4955686",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://398grad.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.051964,
+    "lng": 13.728679,
+    "embed": false
+  },
+  {
+    "id": "vorhair-nachhair-dresden",
+    "name": "Vorhair Nachhair",
+    "area": "dresden",
+    "address": "Österreicher Straße 51, 01279 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://vorhair-nachhair-dresden.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/vorhair-nachhair-01279-dresden",
+    "bookingPlatform": "planity",
+    "phone": "+49 351 21926716",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vorhair-nachhair-dresden.de/",
+      "https://www.instagram.com/vorhair_nachhair"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.024445,
+    "lng": 13.837948,
+    "facebook": "https://www.facebook.com/VorHairNachHairMarlenRoth",
+    "embed": true
+  },
+  {
+    "id": "friseur-haargold-dresden",
+    "name": "Friseur Haargold",
+    "area": "dresden",
+    "address": "Dornblüthstraße 2, 01277 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon-haargold.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 3126226",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schnitt und Styling",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzblondierung+ Pastellierung",
+        "amount": 110,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-haargold.de/preise/",
+    "sourceUrls": [
+      "https://www.salon-haargold.de/",
+      "https://www.instagram.com/salon_haargolddresden"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.047352,
+    "lng": 13.802749
+  },
+  {
+    "id": "coiffeur-lauda-dresden",
+    "name": "Coiffeur Lauda",
+    "area": "dresden",
+    "address": "Georg-Treu-Platz 3, 01067 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.coiffeur-lauda.de/",
+    "bookingUrl": "https://www.studiobookr.com/coiffeur-lauda-gmbh-200?brand=0&head=0&empl=0&cont=0&rev=0&smc=0",
+    "bookingPlatform": "other",
+    "phone": "+49 351 4940522",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://coiffeur-lauda.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.052177,
+    "lng": 13.743098,
+    "embed": true
+  },
+  {
+    "id": "kosmetik-studio-pure-perfektion-dresden",
+    "name": "Kosmetik Studio Pure Perfektion",
+    "area": "dresden",
+    "address": "Alexander-Herzen-Straße 9, 01109 Dresden",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.pure-perfektion.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 32308791",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.pure-perfektion.com/",
+      "https://www.instagram.com/pureperfektion_dresden"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.117317,
+    "lng": 13.784263,
+    "facebook": "https://www.facebook.com/Pure-Perfektion-1597297187152617"
+  },
+  {
+    "id": "medical-beauty-striesen-dresden",
+    "name": "Medical Beauty Striesen",
+    "area": "dresden",
+    "address": "Holbeinstraße 88, 01309 Dresden",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.medical-beauty-dresden.de/",
+    "bookingUrl": "https://www.studiobookr.com/megbeauty-dresden-72279?brand=0&head=0&empl=0&rev=0&smc=0",
+    "bookingPlatform": "other",
+    "phone": "+49 351 84161144",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Classic",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Classic Plus",
+        "amount": 39.9,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Classic Mit Farblack",
+        "amount": 45.9,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.medical-beauty-dresden.de/nagelstudio-dresden/",
+    "sourceUrls": [
+      "https://www.medical-beauty-dresden.de/",
+      "https://www.instagram.com/fischers_helene"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.04768,
+    "lng": 13.777466,
+    "embed": true
+  },
+  {
+    "id": "the-secret-place-dresden",
+    "name": "The Secret Place",
+    "area": "dresden",
+    "address": "Mohnstraße 2, 01127 Dresden",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.the-secret-place.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 30981393",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.the-secret-place.de/",
+      "https://www.instagram.com/thesecretplace_dresden"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.079716,
+    "lng": 13.724413
+  },
+  {
+    "id": "wohlfuehlraum-kosmetik-dresden",
+    "name": "Wohlfühlraum-kosmetik",
+    "area": "dresden",
+    "address": "Königsbrücker Straße 87, 01099 Dresden",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.wohlfuehlraum-kosmetik.de/",
+    "bookingUrl": "https://www.studiobookr.com/wohlfuehlraum-kosmetik-57060",
+    "bookingPlatform": "other",
+    "phone": "+49 351 3269407",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wohlfuehlraum-kosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.07476,
+    "lng": 13.753414,
+    "embed": true
+  },
+  {
+    "id": "friseur-kosmetik-seumel-dresden",
+    "name": "Friseur&Kosmetik Seumel",
+    "area": "dresden",
+    "address": "Wiener Straße 80, 01219 Dresden",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.friseur-seumel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 3401222",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzwelle/ klassische Dauerwelle",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Nasshaarschnitt",
+        "amount": 24,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://friseur-seumel.de/friseur/",
+    "sourceUrls": [
+      "https://friseur-seumel.de/",
+      "https://www.instagram.com/friseurkosmetikseumel"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.032692,
+    "lng": 13.758172,
+    "facebook": "https://www.facebook.com/friseurundkosmetikseumel"
+  },
+  {
+    "id": "fyonka-beauty-salon-dresden",
+    "name": "Fyonka Beauty Salon",
+    "area": "dresden",
+    "address": "Wallstr. 15, 01067 Dresden",
+    "services": [
+      "friseur",
+      "barbershop",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.fyonka.de/",
+    "bookingUrl": "https://salonkee.de/salon/fyonka-barbershop-hamam-und-beauty-center",
+    "bookingPlatform": "salonkee",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fyonka.de/",
+      "https://www.instagram.com/fyonka_spa_beauty",
+      "https://www.tiktok.com/@fyonka.barbershop"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.048405,
+    "lng": 13.73459,
+    "facebook": "https://www.facebook.com/fyonkasalon",
+    "embed": false
+  },
+  {
+    "id": "kosmetikinstitut-dresden",
+    "name": "Kosmetikinstitut Dresden",
+    "area": "dresden",
+    "address": "Tolkewitzer Str. 53, 01277 Dresden",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.ks-kosmetik-dresden.de/",
+    "bookingUrl": "https://ks-kosmetik-dresden.belbo.com/meinWunschtermin",
+    "bookingPlatform": "other",
+    "phone": "+49 173 9160919",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ks-kosmetik-dresden.de/",
+      "https://www.instagram.com/kosmetikinstitut.katrin.streit"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.044445,
+    "lng": 13.814868,
+    "facebook": "https://www.facebook.com/KosmetikStreit",
+    "embed": true
+  },
+  {
+    "id": "lu-brazilian-beauty-dresden",
+    "name": "Lu Brazilian Beauty",
+    "area": "dresden",
+    "address": "Böhmische Str. 16, 01099 Dresden",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.lu-brazilian-beauty.de",
+    "bookingUrl": "https://www.planity.com/de-DE/lu-brazilian-beauty-01099-dresden",
+    "bookingPlatform": "planity",
+    "phone": "+49 351 20661974",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lubrazilianbeauty.de/",
+      "https://www.instagram.com/lu_waxing"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.065022,
+    "lng": 13.752563,
+    "facebook": "https://www.facebook.com/LuBrazilianBeauty",
+    "embed": true
+  },
+  {
+    "id": "salon-pepela-dresden",
+    "name": "Salon Pepela",
+    "area": "dresden",
+    "address": "Hüblerstraße 47, 01309 Dresden",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://salon-pepela.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-pepela.de/",
+      "https://www.instagram.com/salon.pepela"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.049633,
+    "lng": 13.796329,
+    "facebook": "https://www.facebook.com/SalonPepela"
+  },
+  {
+    "id": "elb-cosmetic-dresden",
+    "name": "Elb-Cosmetic",
+    "area": "dresden",
+    "address": "An d. Frauenkirche 20, 01067 Dresden",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.elb-cosmetic.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/425406/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 351 40467000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.elb-cosmetic.de/",
+      "https://www.instagram.com/elb_cosmetic"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.051338,
+    "lng": 13.741397,
+    "facebook": "https://www.facebook.com/elb.cosmetic",
+    "embed": true
+  },
+  {
+    "id": "royal-thaimassage-dresden",
+    "name": "Royal Thaimassage Dresden",
+    "area": "dresden",
+    "address": "Münzgasse 2, 01067 Dresden",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.royal-thaimassage-dresden.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 32257491",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.royal-thaimassage-dresden.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.052414,
+    "lng": 13.741362,
+    "facebook": "https://www.facebook.com/Thai.Massagen.Dresden"
+  },
+  {
+    "id": "traditionelle-thaimassage-am-schillerplatz-dresden",
+    "name": "Traditionelle Thaimassage am Schillerplatz",
+    "area": "dresden",
+    "address": "Loschwitzer Str. 47, 01309 Dresden",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.thaimassagen-dresden.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 2145484",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai-Ganzkörpermassage 60 Minuten",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Ölmassage 60 Minuten",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thaimassagen-dresden.de/nv2/Preisuebersicht/448/",
+    "sourceUrls": [
+      "https://www.thaimassagen-dresden.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.052265,
+    "lng": 13.804406,
+    "facebook": "https://www.facebook.com/pages/Traditionelle-Thaimassage-am-Schillerplatz/189178171150868"
+  },
+  {
+    "id": "solsister-dresden",
+    "name": "Solsister",
+    "area": "dresden",
+    "address": "Lübecker Straße 77, 01157 Dresden",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.solsister.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 70659112",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Hautstimulierung mittels Microneedling",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://solsister.de/kosmetik/",
+    "sourceUrls": [
+      "https://solsister.de/",
+      "https://www.instagram.com/solsister_studio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.052067,
+    "lng": 13.691558,
+    "facebook": "https://www.facebook.com/solsister.de"
+  },
+  {
+    "id": "ganzheitliche-kosmetik-und-wellness-dresden",
+    "name": "Ganzheitliche Kosmetik Und Wellness",
+    "area": "dresden",
+    "address": "Hofmannstraße 6, 01277 Dresden",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.naturkosmetikdresden.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://naturkosmetikdresden.net/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.039509,
+    "lng": 13.808434
+  },
+  {
+    "id": "siri-traditionelle-thai-massage-dresden-altstadt-s-dresden",
+    "name": "Siri Traditionelle Thai Massage Dresden Altstadt Südvorstadt",
+    "area": "dresden",
+    "address": "Münchner Straße 21, 01187 Dresden",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.siri-traditionelle-thaimassage-dresden.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 79216957",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle Thai Massage 60 Minuten",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Öl Massage 60 Minuten",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Anti Stress Massage 60 Minuten",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.siri-traditionelle-thaimassage-dresden.de/massage-preise",
+    "sourceUrls": [
+      "https://www.siri-traditionelle-thaimassage-dresden.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.030422,
+    "lng": 13.723596
+  },
+  {
+    "id": "hoang-massagen-dresden",
+    "name": "Hoang Massagen",
+    "area": "dresden",
+    "address": "Tittmannstr. 37, 01309 Dresden",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.hoang-massagen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 162 5621005",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hoang-massagen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.047092,
+    "lng": 13.781916
+  },
+  {
+    "id": "rivara-spa-dresden",
+    "name": "Rivara Spa",
+    "area": "dresden",
+    "address": "Bautzner Straße 92, 01099 Dresden",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.rivaraspa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 162 6458801",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rivaraspa.de/",
+      "https://www.instagram.com/rivaraspa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.06546,
+    "lng": 13.768291,
+    "facebook": "https://www.facebook.com/RivaraSpa-101740005910132"
+  },
+  {
+    "id": "massagestudio-roether-dresden",
+    "name": "Massagestudio Röther",
+    "area": "dresden",
+    "address": "Jacobistraße 17, 01309 Dresden",
+    "services": [
+      "massage"
+    ],
+    "website": "http://massagestudio-roether.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 162 4391366",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://massagestudio-roether.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.047375,
+    "lng": 13.794741
+  },
+  {
+    "id": "suwan-traditionelle-thai-massage-dresden",
+    "name": "Suwan Traditionelle Thai-massage",
+    "area": "dresden",
+    "address": "Dresdner Straße 26, 01156 Dresden",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.suwan-traditionelle-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 52455924",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Naud Thai / Traditionelle Thai Massage 60 Min",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Paarmassage 60 Min",
+        "amount": 124,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai - Ölmassage 60 Min",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.suwan-traditionelle-thaimassage.de/preise/",
+    "sourceUrls": [
+      "https://www.suwan-traditionelle-thaimassage.de/",
+      "https://www.instagram.com/suwantraditionellethaimassage"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.087315,
+    "lng": 13.633883,
+    "facebook": "https://www.facebook.com/profile.php?id=61558310386887"
+  },
+  {
+    "id": "melou-friseur-make-up-artist-dresden",
+    "name": "Melou Friseur & Make-up Artist",
+    "area": "dresden",
+    "address": "Burgsdorffstraße 2, 01129 Dresden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.melou-friseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 173 7586564",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Folien-Strähnen",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.melou-friseur.de/preisliste",
+    "sourceUrls": [
+      "https://www.melou-friseur.de/",
+      "https://www.instagram.com/melou_balayage_blond_dresden"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.092751,
+    "lng": 13.720381
+  },
+  {
+    "id": "hairoyal-hairextensions-eyelashes-dresden",
+    "name": "Hairoyal - Hairextensions & Eyelashes",
+    "area": "dresden",
+    "address": "Schlesischer Platz 2, 01097 Dresden",
+    "services": [
+      "wimpernverlaengerung",
+      "friseur"
+    ],
+    "website": "https://www.hairoyal.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 8106212",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairoyal.de/de/",
+      "https://www.instagram.com/hairextensions_by_hairoyal.de",
+      "https://www.tiktok.com/@hairoyal.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.064873,
+    "lng": 13.74233,
+    "facebook": "https://www.facebook.com/hairoyal.de"
+  },
+  {
+    "id": "lotus-beauty-lashes-more-dresden",
+    "name": "Lotus Beauty-Lashes & More",
+    "area": "dresden",
+    "address": "Freiberger Str. 111, 01159 Dresden",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.lotusbeautylashes.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 38201567",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "1:1 Classic",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lotusbeautylashes.de/leere-seite",
+    "sourceUrls": [
+      "https://www.lotusbeautylashes.de/",
+      "https://www.instagram.com/lotusbeauty_lashes"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.044044,
+    "lng": 13.707163,
+    "facebook": "https://www.facebook.com/profile.php?id=100026641383074"
+  },
+  {
+    "id": "heyday-nails-dresden",
+    "name": "Heyday Nails Dresden",
+    "area": "dresden",
+    "address": "Webergasse 1, 01067 Dresden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 32380628",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1715357228577176"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.049099,
+    "lng": 13.736119,
+    "facebook": "https://www.facebook.com/1715357228577176",
+    "openData": true
+  },
+  {
+    "id": "an-nails-dresden",
+    "name": "An Nails",
+    "area": "dresden",
+    "address": "Prager Straße 2a Dresden Haupbahnhof Nord, 01069 Dresden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 351 40765991",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1664511110439196"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.041203,
+    "lng": 13.734882,
+    "facebook": "https://www.facebook.com/1664511110439196",
+    "openData": true
+  }
+]

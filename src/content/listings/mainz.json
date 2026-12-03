@@ -1,0 +1,821 @@
+[
+  {
+    "id": "cut-and-color-friseure-mainz",
+    "name": "Cut And Color Friseure",
+    "area": "mainz",
+    "address": "Steingasse 11, 55116 Mainz",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://cutcolorfriseure.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/cut-color-55116-mainz",
+    "bookingPlatform": "planity",
+    "phone": "+49 6131 1442893",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt - bis Schulter",
+        "amount": 59,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt – über Schulterlänge",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt – Langhaar",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://cutcolorfriseure.de/preise/",
+    "sourceUrls": [
+      "https://cutcolorfriseure.de/",
+      "https://www.instagram.com/cutcolorfriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.00095,
+    "lng": 8.266481,
+    "embed": true
+  },
+  {
+    "id": "salon-arens-intercoiffure-mainz",
+    "name": "Salon arens intercoiffure",
+    "area": "mainz",
+    "address": "Große Bleiche 32, 55116 Mainz",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.arens-intercoiffure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 232288",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt XS ca. 40 Min",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt S ca. 45 Min",
+        "amount": 81,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt M ca. 50 Min",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.arens-intercoiffure.de/services-preise",
+    "sourceUrls": [
+      "https://www.arens-intercoiffure.de/",
+      "https://www.instagram.com/arensintercoiffure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.002106,
+    "lng": 8.266453,
+    "facebook": "https://www.facebook.com/arensfriseur"
+  },
+  {
+    "id": "hairlounge-friseure-mainz",
+    "name": "Hairlounge Friseure",
+    "area": "mainz",
+    "address": "Parcusstraße 10, 55116 Mainz",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hl-friseure.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 4872409",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 44,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 54,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen ganzer Kopf mit Veredlung",
+        "amount": 154,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hl-friseure.com/preise",
+    "sourceUrls": [
+      "https://www.hl-friseure.com/",
+      "https://www.instagram.com/hairloungefriseuremainz"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.001579,
+    "lng": 8.261675,
+    "facebook": "https://www.facebook.com/hairlounge.mainz"
+  },
+  {
+    "id": "friseur-salon-2000-mainz",
+    "name": "Friseur Salon 2000",
+    "area": "mainz",
+    "address": "Hauptstraße 92, 55120 Mainz",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.friseur-salon-2000.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 681283",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "0–6 Jahre: Waschen, Schneiden, Föhnen XS",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "0–6 Jahre: Waschen, Schneiden, Föhnen S",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "0–6 Jahre: Waschen, Schneiden, Föhnen M",
+        "amount": 43,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://friseur-salon-2000.de/preise",
+    "sourceUrls": [
+      "https://friseur-salon-2000.de/",
+      "https://www.instagram.com/friseursalon2000mainz"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.021721,
+    "lng": 8.228657,
+    "facebook": "https://www.facebook.com/friseursalon2000mainz"
+  },
+  {
+    "id": "freystil-friseure-mainz",
+    "name": "Freystil Friseure",
+    "area": "mainz",
+    "address": "Spritzengasse 1, 55116 Mainz",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.freystil-friseure.de/",
+    "bookingUrl": "https://phorest.com/book/salons/freystil-friseure",
+    "bookingPlatform": "other",
+    "phone": "+49 6131 2111463",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbeffekte",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe | S",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe | M",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.freystil-friseure.de/PREISE/",
+    "sourceUrls": [
+      "https://www.freystil-friseure.de/",
+      "https://www.instagram.com/freystil_friseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.999241,
+    "lng": 8.266892,
+    "facebook": "https://www.facebook.com/freystilfriseure",
+    "embed": true
+  },
+  {
+    "id": "hair-scissors-mainz",
+    "name": "Hair & Scissors",
+    "area": "mainz",
+    "address": "Wilhelm-Maybach-Straße 18, 55129 Mainz",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.hairandscissors.de/",
+    "bookingUrl": "https://www.phorest.com/salon/hairscissors",
+    "bookingPlatform": "other",
+    "phone": "+49 6131 501429",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Freehand Strähnentechnik",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairandscissors.de/",
+    "sourceUrls": [
+      "https://www.hairandscissors.de/",
+      "https://www.instagram.com/hairandscissors"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.958977,
+    "lng": 8.257407,
+    "facebook": "https://www.facebook.com/hairandscissorsmainz",
+    "embed": true
+  },
+  {
+    "id": "haargalerie-by-george-mainz",
+    "name": "Haargalerie By George",
+    "area": "mainz",
+    "address": "Am Sportfeld 3, 55124 Mainz",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://haargalerie-george.jimdofree.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 2122350",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden föhnen",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Trocken schneiden",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen/legen",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Trockenhaarschnitt",
+        "amount": 21,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Maschinenschnitt",
+        "amount": 11,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://haargalerie-george.jimdofree.com/preise/",
+    "sourceUrls": [
+      "https://haargalerie-george.jimdofree.com/",
+      "https://www.instagram.com/haargalerie_by_george"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.007477,
+    "lng": 8.208446,
+    "facebook": "https://www.facebook.com/profile.php?id=100065508879352"
+  },
+  {
+    "id": "stilissimo-mainz",
+    "name": "Stilissimo",
+    "area": "mainz",
+    "address": "Kirschgarten 11, 55116 Mainz",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.stilissimo-mainz.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 233689",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://stilissimo-mainz.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.997074,
+    "lng": 8.273288,
+    "facebook": "https://www.facebook.com/Stilissimo-252048228480613"
+  },
+  {
+    "id": "haartraum-mainz",
+    "name": "Haartraum",
+    "area": "mainz",
+    "address": "Gärtnergasse 6, 55116 Mainz",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-haartraum.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 368381",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.friseur-haartraum.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.001385,
+    "lng": 8.263344,
+    "facebook": "https://www.facebook.com/152274941498533"
+  },
+  {
+    "id": "alaska-friseure-mainz",
+    "name": "Alaska Friseure",
+    "area": "mainz",
+    "address": "Gaustraße 41, 55116 Mainz",
+    "services": [
+      "friseur",
+      "make-up"
+    ],
+    "website": "http://www.alaska-friseure.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/timo-friseure-mainz-55116",
+    "bookingPlatform": "planity",
+    "phone": "+49 6131 3292273",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 125,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Tages Make-Up",
+        "amount": 59,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Abend Make-Up",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Braut Make-Up",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.alaska-friseure.de/premium_neutral_leistungen/",
+    "sourceUrls": [
+      "https://www.alaska-friseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.995964,
+    "lng": 8.26749,
+    "facebook": "https://www.facebook.com/887714644581339",
+    "embed": true
+  },
+  {
+    "id": "sirinthip-thai-massage-mainz",
+    "name": "Sirinthip Thai Massage",
+    "area": "mainz",
+    "address": "Lilienweg 11, 55126 Mainz",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.sirinthip-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 143630",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.sirinthip-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.989185,
+    "lng": 8.185582
+  },
+  {
+    "id": "tabandu-thaimassage-mainz",
+    "name": "Tabandu Thaimassage",
+    "area": "mainz",
+    "address": "Bilhildisstraße 2, 55116 Mainz",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.tabandu.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 9720597",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Hüft-/Beinmassage (Hip-/Legmassage with Oil) mit Öl ca. 60 Min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Hüft-/Beinmassage (Hip-/Legmassage) ca. 60 Min",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aroma Ölmassage (Oilmassage) ca. 60 Min",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tabandu-mainz.de/leistungen-und-preise-1/",
+    "sourceUrls": [
+      "https://www.tabandu-mainz.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.999401,
+    "lng": 8.262828,
+    "facebook": "https://www.facebook.com/tabandu"
+  },
+  {
+    "id": "thai-massage-hattawej-mainz",
+    "name": "Thai Massage Hattawej",
+    "area": "mainz",
+    "address": "Steingasse 19, 55116 Mainz",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.hattawej.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 1442730",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.hattawej.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.000927,
+    "lng": 8.266741,
+    "facebook": "https://www.facebook.com/kalaya.hattawej.7"
+  },
+  {
+    "id": "siam-spa-wellness-mainz",
+    "name": "Siam Spa Wellness",
+    "area": "mainz",
+    "address": "Ludwigsstraße 9, 55116 Mainz",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.siam-spa-wellness.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 37730018",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.siam-spa-wellness.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.998623,
+    "lng": 8.269895,
+    "facebook": "https://www.facebook.com/Siam.Thaimassage.Mainz"
+  },
+  {
+    "id": "schwan-thai-massage-fusspflege-mainz",
+    "name": "Schwan Thai Massage Fußpflege",
+    "area": "mainz",
+    "address": "Neue Mainzer Straße 76, 55129 Mainz",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.schwanthai.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 3332333",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai-Massage 60 Minuten",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromaöl-Massage 60 Minuten",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Hotstone-Massage 60 Minuten",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://schwanthai.de/",
+    "sourceUrls": [
+      "http://schwanthai.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.968277,
+    "lng": 8.273349
+  },
+  {
+    "id": "moda-di-capelli-salon-foggia-mainz",
+    "name": "Moda Di Capelli Salon Foggia",
+    "area": "mainz",
+    "address": "Pariser Straße 20, 55131 Mainz",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://salon-foggia.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 229082",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-foggia.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.989632,
+    "lng": 8.266557
+  },
+  {
+    "id": "shamiran-beauty-institute-mainz",
+    "name": "Shamiran Beauty Institute Mainz",
+    "area": "mainz",
+    "address": "Hindemithstraße 29, 55127 Mainz",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.shamy-beauty-mainz.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/shamy-beauty-mainz-55127-19j",
+    "bookingPlatform": "planity",
+    "phone": "+49 160 8752155",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.shamy-beauty-mainz.de/",
+      "https://www.instagram.com/shamyy.beautyy"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.959648,
+    "lng": 8.200392,
+    "facebook": "https://www.facebook.com/WixDeutsch",
+    "embed": true
+  },
+  {
+    "id": "lumi-cosmetics-mainz",
+    "name": "Lumi Cosmetics Mainz",
+    "area": "mainz",
+    "address": "Gymnasiumstraße 4, 55116 Mainz",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.lumi-kosmetik-mainz.de/",
+    "bookingUrl": "https://www.studiobookr.com/lumi-kosmetik-mainz-73931",
+    "bookingPlatform": "other",
+    "phone": "+49 6131 3364422",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lumi-kosmetik-mainz.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.99929,
+    "lng": 8.269197,
+    "facebook": "https://www.facebook.com/LumiKosmetikMainz",
+    "embed": true
+  },
+  {
+    "id": "malakoff-aesthetics-mainz",
+    "name": "Malakoff Aesthetics",
+    "area": "mainz",
+    "address": "Augustinerstraße 9, 55116 Mainz",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.malakoff-aesthetics.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 146762",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.malakoff-aesthetics.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.996075,
+    "lng": 8.276004,
+    "facebook": "https://www.facebook.com/malakoffaesthetics.de"
+  },
+  {
+    "id": "salon-m-a-neher-mainz",
+    "name": "Salon M-A Neher",
+    "area": "mainz",
+    "address": "Wilhelmsstraße 14, 55128 Mainz",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon-m-a.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 2497839",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-m-a.de/",
+      "https://www.instagram.com/salon_marcandree_neher"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.981304,
+    "lng": 8.244172,
+    "facebook": "https://www.facebook.com/495070300695655"
+  },
+  {
+    "id": "beautique-lily-mainz",
+    "name": "Beautique Lily",
+    "area": "mainz",
+    "address": "Nerotalstraße 43, 55124 Mainz",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.beautique-lily.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 15861545",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "1:1 neues Set",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Hybrid 2D neues Set",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlungen",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautique-lily.de/preise",
+    "sourceUrls": [
+      "https://www.beautique-lily.de/",
+      "https://www.instagram.com/beautique.lily"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.006245,
+    "lng": 8.207128,
+    "facebook": "https://www.facebook.com/people/Beautique-Lily/61552476364969"
+  },
+  {
+    "id": "das-kosmetik-atelier-mainz",
+    "name": "Das Kosmetik Atelier Mainz",
+    "area": "mainz",
+    "address": "Chana-Kahn-Straße 8, 55130 Mainz",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.daskosmetikatelier-mainz.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 6230543",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://daskosmetikatelier-mainz.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.972076,
+    "lng": 8.288211,
+    "facebook": "https://www.facebook.com/Das.Kosmetik.Atelier.Mainz"
+  },
+  {
+    "id": "auszeit-bei-steffi-kosmetik-u-fusspflege-mainz",
+    "name": "Auszeit bei Steffi Kosmetik u. Fusspflege",
+    "area": "mainz",
+    "address": "Mitternachtsgasse 3a, 55116 Mainz",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.auszeitbeisteffi.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 4935887",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://auszeitbeisteffi.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.003223,
+    "lng": 8.271566,
+    "facebook": "https://www.facebook.com/208018626010412"
+  },
+  {
+    "id": "das-nagelstudio-mainz",
+    "name": "Das Nagelstudio",
+    "area": "mainz",
+    "address": "Kurfürstenstraße 14, 55118 Mainz",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.das-nagelstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 674449",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mainznagelstudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.006496,
+    "lng": 8.259948,
+    "facebook": "https://www.facebook.com/119618834766863"
+  },
+  {
+    "id": "barber-j-jerome-kantner-mainz",
+    "name": "Barber J. - Jerome Kantner",
+    "area": "mainz",
+    "address": "Heuerstraße 32, 55129 Mainz",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.jerome-kantner.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 4982979",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jerome-kantner.de/",
+      "https://www.instagram.com/barberjmz"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.959599,
+    "lng": 8.2773,
+    "facebook": "https://www.facebook.com/Barber-J-F%C3%B6n-ix-1485422488386916"
+  },
+  {
+    "id": "hb-nails-mainz",
+    "name": "HB Nails Mainz",
+    "area": "mainz",
+    "address": "Bahnhofstraße 13, 55116 Mainz",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6131 5530138",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1603163686638763"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.001087,
+    "lng": 8.261449,
+    "facebook": "https://www.facebook.com/1603163686638763",
+    "openData": true
+  }
+]

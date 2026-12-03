@@ -1,0 +1,1349 @@
+[
+  {
+    "id": "salon-1-deine-friseure-bremen",
+    "name": "Salon 1 - Deine Friseure",
+    "area": "bremen",
+    "address": "Osterholzer Landstraße 95A, 28325 Bremen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.deinefriseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 420877",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen & Schnitt & Frisur",
+        "amount": 49.3,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Schnitt",
+        "amount": 34.6,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Föhnen",
+        "amount": 32.9,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.deinefriseure.de/damen/",
+    "sourceUrls": [
+      "https://www.deinefriseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.0723,
+    "lng": 8.935952,
+    "facebook": "https://www.facebook.com/saloneinsdeinefriseure"
+  },
+  {
+    "id": "hair-repair-district-bremen",
+    "name": "Hair Repair District",
+    "area": "bremen",
+    "address": "Ostertorsteinweg 39, 28203 Bremen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://hairrepairdistrict.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/hair-repair-district-28203-bremen",
+    "bookingPlatform": "planity",
+    "phone": "+49 421 47929068",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hairrepairdistrict.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.072495,
+    "lng": 8.818336,
+    "embed": true
+  },
+  {
+    "id": "friseur-grande-bremen",
+    "name": "Friseur Grande",
+    "area": "bremen",
+    "address": "Weserstrandstraße 1, 28779 Bremen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-grande.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 600103",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseur-grande.de/",
+      "https://www.instagram.com/einzelhandelportal"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.181248,
+    "lng": 8.572392,
+    "facebook": "https://www.facebook.com/656708647672984"
+  },
+  {
+    "id": "fawzi-friseur-bremen",
+    "name": "Fawzi Friseur",
+    "area": "bremen",
+    "address": "Vor Dem Steintor 182, 28203 Bremen",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://fawzi.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 171 2029448",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fawzi.de/",
+      "https://www.instagram.com/fawzi_friseur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.071186,
+    "lng": 8.831799,
+    "facebook": "https://www.facebook.com/fawzifriseur"
+  },
+  {
+    "id": "salon-pique-schweers-bremen",
+    "name": "Salon Pique.Schweers",
+    "area": "bremen",
+    "address": "Langenstraße 70, 28195 Bremen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://piqueschweers.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 30169111",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Neuhaarschnitt",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen S",
+        "amount": 56,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://piqueschweers.de/?page_id=71",
+    "sourceUrls": [
+      "http://piqueschweers.de/",
+      "https://www.instagram.com/pique.schweers"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.078571,
+    "lng": 8.799183,
+    "facebook": "https://www.facebook.com/pique.schweers"
+  },
+  {
+    "id": "saygili-hair-salon-bremen",
+    "name": "Saygili Hair Salon",
+    "area": "bremen",
+    "address": "Osterholzer Landstraße 19, 28325 Bremen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.saygili-hairsalon.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 17216439",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.saygili-hairsalon.de/",
+      "https://www.instagram.com/saygili_coiffeur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.060234,
+    "lng": 8.93108,
+    "facebook": "https://www.facebook.com/name"
+  },
+  {
+    "id": "lotfis-werder-friseur-bremen",
+    "name": "Lotfis Werder Friseur",
+    "area": "bremen",
+    "address": "Admiralstraße 10, 28215 Bremen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://Www.lotfis-Friseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen und schneiden",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Dauerwelle inkl. schneiden",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://werderfriseur.de/preise/",
+    "sourceUrls": [
+      "https://werderfriseur.de/",
+      "https://www.instagram.com/werderfriseur",
+      "https://www.tiktok.com/@werderstarfriseur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.088676,
+    "lng": 8.807656,
+    "facebook": "https://www.facebook.com/lotfis.friseur"
+  },
+  {
+    "id": "friseur-dimitri-bremen",
+    "name": "Friseur Dimitri",
+    "area": "bremen",
+    "address": "Albrechtstraße 19, 28203 Bremen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://friseur-dimitri.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 7942266",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://friseur-dimitri.de/",
+      "https://www.instagram.com/friseur_dimitri"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.07497,
+    "lng": 8.821503,
+    "facebook": "https://www.facebook.com/FriseurDimitri"
+  },
+  {
+    "id": "style-cut-bremen",
+    "name": "Style Cut",
+    "area": "bremen",
+    "address": "Langemarckstraße 76, 28199 Bremen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.style-cut.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 5966118",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz färben",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Oberkopf Strähnen",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://style-cut.de/leistungen/",
+    "sourceUrls": [
+      "https://style-cut.de/",
+      "https://www.instagram.com/stylecutbremen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.07378,
+    "lng": 8.793481,
+    "facebook": "https://www.facebook.com/Style-Cut-100847388794105"
+  },
+  {
+    "id": "corinna-hair-friseur-bremen",
+    "name": "Corinna Hair Friseur",
+    "area": "bremen",
+    "address": "Metzer Straße 1A, 28211 Bremen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.Corinna-Hair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 68533895",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Letzte Farbe vor 6 Wochen",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Letzte Farbe vor 7-8 Wochen",
+        "amount": 79,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.corinna-hair.de/",
+    "sourceUrls": [
+      "https://www.corinna-hair.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.082794,
+    "lng": 8.841594
+  },
+  {
+    "id": "salon-hairqueen-bremen",
+    "name": "Salon Hairqueen",
+    "area": "bremen",
+    "address": "Wachmannstraße 38, 28209 Bremen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon-hairqueen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 8413077",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt trocken",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen bis kinnlang/langes Haar",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-hairqueen.de/leistungen/",
+    "sourceUrls": [
+      "http://www.salon-hairqueen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.085644,
+    "lng": 8.829743
+  },
+  {
+    "id": "friseurteam-andre-jacob-bremen",
+    "name": "Friseurteam André Jacob",
+    "area": "bremen",
+    "address": "Kopernikusstraße 91, 28357 Bremen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseurteam-jacob.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Föhnen",
+        "amount": 36.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen (Kamm)",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen (Haube)",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.friseurteam-jacob.de/preise/",
+    "sourceUrls": [
+      "https://www.friseurteam-jacob.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.114101,
+    "lng": 8.89628
+  },
+  {
+    "id": "haar-manufaktur-papathanasiou-schubert-bremen",
+    "name": "Haar Manufaktur Papathanasiou & Schubert",
+    "area": "bremen",
+    "address": "Schwachhauser Heerstraße 219, 28211 Bremen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.h-manufaktur.de/",
+    "bookingUrl": "https://phorest.com/book/salons/haarmanufakturcan",
+    "bookingPlatform": "other",
+    "phone": "+49 421 89776822",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damen Schnitt & Styling",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Intensivtönung Ansatz",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Coloration Ansatz",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://h-manufaktur.de/leistungen",
+    "sourceUrls": [
+      "https://h-manufaktur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.086411,
+    "lng": 8.853221,
+    "facebook": "https://www.facebook.com/h.manufaktur",
+    "embed": true
+  },
+  {
+    "id": "kosmetikstudio-gema-frias-bremen",
+    "name": "Kosmetikstudio Gema Frias",
+    "area": "bremen",
+    "address": "Findorffstraße 103, 28215 Bremen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikstudio-gemafrias.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 64692080",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlungen",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetikstudio-gemafrias.de/",
+    "sourceUrls": [
+      "https://www.kosmetikstudio-gemafrias.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.089771,
+    "lng": 8.812557
+  },
+  {
+    "id": "la-donna-patrycia-bremen",
+    "name": "La Donna Patrycia",
+    "area": "bremen",
+    "address": "Hindenburgstraße 43, 28717 Bremen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.ladonnapatrycia.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 69085180",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ladonnapatrycia.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.168465,
+    "lng": 8.692866
+  },
+  {
+    "id": "pinuu-naturkosmetik-bremen",
+    "name": "Pinuu Naturkosmetik",
+    "area": "bremen",
+    "address": "Ostertorsteinweg 78, 28203 Bremen",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.pinuu-naturkosmetik.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/pinuu-naturkosmetik-28203-bremen",
+    "bookingPlatform": "planity",
+    "phone": "+49 421 701737",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Glass Skin Facial",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Grundbehandlung für die junge unreine Haut",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "BaddiFacial",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.pinuu-naturkosmetik.de/behandlungen/",
+    "sourceUrls": [
+      "https://www.pinuu-naturkosmetik.de/",
+      "https://www.instagram.com/pinuu_naturkosmetik_bremen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.072514,
+    "lng": 8.819756,
+    "facebook": "https://www.facebook.com/PINUU.NATURKOSMETIK.BREMEN",
+    "embed": true
+  },
+  {
+    "id": "kosmetikstudio-meine-zeit-bremen",
+    "name": "Kosmetikstudio Meine Zeit",
+    "area": "bremen",
+    "address": "Unter den Linden 32, 28759 Bremen",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.susanneblair.de",
+    "bookingUrl": "https://www.studiobookr.com/kosmetikstudio-meine-zeit-von-susanne-blair-74017",
+    "bookingPlatform": "other",
+    "phone": "+49 421 69205433",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.susanneblair.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.174873,
+    "lng": 8.660212,
+    "facebook": "https://www.facebook.com/379911895543253",
+    "embed": true
+  },
+  {
+    "id": "kosmetikinstitut-yigiter-bremen",
+    "name": "Kosmetikinstitut Yigiter",
+    "area": "bremen",
+    "address": "Wigmodistraße 2, 28779 Bremen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.kosmetikinstitut-yigiter.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 6090488",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial",
+        "amount": 169,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetikinstitut-yigiter.de/",
+    "sourceUrls": [
+      "https://www.kosmetikinstitut-yigiter.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.185162,
+    "lng": 8.578208
+  },
+  {
+    "id": "cv-the-secrets-of-beauty-bremen",
+    "name": "Cv - The Secrets Of Beauty",
+    "area": "bremen",
+    "address": "Arster Heerstraße 7, 28279 Bremen",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.cv-thesecretsofbeauty.de/",
+    "bookingUrl": "https://www.etermin.net/cv-thesecretsofbeauty",
+    "bookingPlatform": "other",
+    "phone": "+49 421 84738271",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cv-thesecretsofbeauty.de/",
+      "https://www.instagram.com/cvthesecretsofbeauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.032578,
+    "lng": 8.844545,
+    "facebook": "https://www.facebook.com/cvtsob",
+    "embed": true
+  },
+  {
+    "id": "hair-and-beauty-center-bremen",
+    "name": "Hair And Beauty Center",
+    "area": "bremen",
+    "address": "Friedrich-Ebert-Straße 25, 28199 Bremen",
+    "services": [
+      "nagelstudio",
+      "friseur",
+      "make-up"
+    ],
+    "website": "https://hair-beautycenter.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 592597",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Föhnen",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Föhnen",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hair-beautycenter.de/",
+    "sourceUrls": [
+      "https://hair-beautycenter.de/",
+      "https://www.instagram.com/hair_and_beautycenter_edna"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.071217,
+    "lng": 8.800634
+  },
+  {
+    "id": "neda-s-beauty-insel-bremen",
+    "name": "Neda's Beauty Insel",
+    "area": "bremen",
+    "address": "Borgfelder Heerstraße 35, 28357 Bremen",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://nedasbeautyinsel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 2768563",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nedasbeautyinsel.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.124111,
+    "lng": 8.90116
+  },
+  {
+    "id": "hair-beauty-by-mesa-bremen",
+    "name": "Hair & Beauty by MeSa",
+    "area": "bremen",
+    "address": "Hermannsburg 171D, 28259 Bremen",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.by-mesa.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/melli-s-hair-beauty-salon/services?locale=de",
+    "bookingPlatform": "other",
+    "phone": "+49 421 588868",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.by-mesa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.037399,
+    "lng": 8.731601,
+    "facebook": "https://www.facebook.com/104521274315281",
+    "embed": true
+  },
+  {
+    "id": "beautylounge-bremen-by-bacos-bremen",
+    "name": "Beautylounge-bremen by BACOS",
+    "area": "bremen",
+    "address": "Obernstraße 14, 28195 Bremen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautylounge-bremen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 22298368",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautylounge-bremen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.076691,
+    "lng": 8.805502,
+    "facebook": "https://www.facebook.com/1916298238616071"
+  },
+  {
+    "id": "yeye-naturkosmetik-bremen",
+    "name": "Yéyé Naturkosmetik",
+    "area": "bremen",
+    "address": "Buntentorsteinweg 50, 28201 Bremen",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kikis-belle-pedikuere.de/",
+    "bookingUrl": "https://salonkee.de/salon/kosmetikstudio-foer-naturkosmetik",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 160 90311901",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre DELUXE (30 min.)",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre DELUXE mit Paraffinbad (45 min.)",
+        "amount": 46,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://yeyenaturkosmetik.de/leistungen-2/manikure.html",
+    "sourceUrls": [
+      "https://yeyenaturkosmetik.de/",
+      "https://www.instagram.com/yeye_naturkosmetik_by_kiki"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.067188,
+    "lng": 8.803081,
+    "facebook": "https://www.facebook.com/Naturproduktservice",
+    "embed": false
+  },
+  {
+    "id": "calamistra-friseur-und-kosmetik-bremen",
+    "name": "Calamistra Friseur und Kosmetik",
+    "area": "bremen",
+    "address": "Huchtinger Heerstraße 11, 28259 Bremen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.calamistra.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 581433",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden ,föhnen",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen",
+        "amount": 26.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbveränderung (Foliensträhnen)",
+        "amount": 68,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.calamistra.de/preisliste/",
+    "sourceUrls": [
+      "https://www.calamistra.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.054874,
+    "lng": 8.740045,
+    "facebook": "https://www.facebook.com/515742535122588"
+  },
+  {
+    "id": "mahshid-kaliji-medizinische-kosmetik-bremen",
+    "name": "Mahshid Kaliji Medizinische Kosmetik",
+    "area": "bremen",
+    "address": "Schwachhauser Heerstraße 188, 28213 Bremen",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.mk-haut.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 173 6401139",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre + Nagellack",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Hautdiagnose, Ausreinigung, passende Maske",
+        "amount": 59,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mk-haut.de/preise/",
+    "sourceUrls": [
+      "https://www.mk-haut.de/",
+      "https://www.instagram.com/mk_medizinische_kosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.089081,
+    "lng": 8.857052
+  },
+  {
+    "id": "miss-si-beauty-studio-bremen",
+    "name": "Miss Si Beauty Studio",
+    "area": "bremen",
+    "address": "Hermann-Osterloh-Straße 48, 28307 Bremen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.miss-si.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 80088304",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.miss-si.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.044106,
+    "lng": 8.920858
+  },
+  {
+    "id": "haare-kosmetik-segelken-bremen",
+    "name": "Haare & Kosmetik Segelken",
+    "area": "bremen",
+    "address": "Kremser Str. 4 b, 28359 Bremen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.segelken.net",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 2237530",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt & Styling",
+        "amount": 73,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden und trocknen bis 10 / 13 Jahre",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://segelken.net/preisliste/damen/",
+    "sourceUrls": [
+      "https://segelken.net/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.102928,
+    "lng": 8.862402,
+    "facebook": "https://www.facebook.com/pages/Haare-Kosmetik-Segelken/312782508750015"
+  },
+  {
+    "id": "ps-massage-and-wellness-bremen",
+    "name": "Ps Massage And Wellness",
+    "area": "bremen",
+    "address": "Osterdeich 140, 28205 Bremen",
+    "services": [
+      "massage"
+    ],
+    "website": "https://psmassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 5167258",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Klassische Massage / Rücken intensiv 60 Minuten",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Kosmetische Bindegewebsmassage 60 Minuten",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Klangmassage / Tiefenentspannung 50 Minuten",
+        "amount": 71,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://psmassage.de/",
+    "sourceUrls": [
+      "https://psmassage.de/",
+      "https://www.instagram.com/psmassageundwellness"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.066284,
+    "lng": 8.848186,
+    "facebook": "https://www.facebook.com/Parastu-Shavandi-Massage-Wellness-213660675375515"
+  },
+  {
+    "id": "thai-lounge-spa-massage-bremen",
+    "name": "Thai Lounge Spa Massage",
+    "area": "bremen",
+    "address": "Kurze Wallfahrt 3, 28195 Bremen",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.thailoungespa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 33652062",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle Thai-Massage 60 Minuten",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sport Massage 60 Minuten",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapie Massage 60 Minuten",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thailoungespa.de/our-classes",
+    "sourceUrls": [
+      "https://www.thailoungespa.de/",
+      "https://www.instagram.com/thai.lounge.spa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.078201,
+    "lng": 8.802511,
+    "facebook": "https://www.facebook.com/wix"
+  },
+  {
+    "id": "wellness-studio-marlen-bremen",
+    "name": "Wellness-Studio Marlen",
+    "area": "bremen",
+    "address": "Leher Heerstraße 55 A, 28359 Bremen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.wellness-studio-marlen.de/",
+    "bookingUrl": "https://www.studiobookr.com/wellness-studio-marlen-71817?src=website_wsm",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wellness-studio-marlen.de/",
+      "https://www.instagram.com/marlene.oetjens"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.101089,
+    "lng": 8.873947,
+    "facebook": "https://www.facebook.com/WellnessMarlen",
+    "embed": true
+  },
+  {
+    "id": "jasmins-wellnesslounge-bremen",
+    "name": "Jasmins Wellnesslounge",
+    "area": "bremen",
+    "address": "Schwaneweder Straße 184, 28779 Bremen",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.jasmins-wellness-lounge.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 171 3292668",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Ganzkörpermassage 60Min",
+        "amount": 68,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jasmins-wellness-lounge.de/preise",
+    "sourceUrls": [
+      "https://www.jasmins-wellness-lounge.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.211967,
+    "lng": 8.581134
+  },
+  {
+    "id": "wannapha-organic-thai-spa-bremen",
+    "name": "Wannapha Organic Thai Spa",
+    "area": "bremen",
+    "address": "Am Winterhafen 1B, 28217 Bremen",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.wannapha.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 67307200",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "WANNAPHA Bodywrap Cream Massage 60 Minuten",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://wannapha.de/services/",
+    "sourceUrls": [
+      "https://wannapha.de/",
+      "https://www.instagram.com/wannapha_organic_thaispa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.098194,
+    "lng": 8.760836,
+    "facebook": "https://www.facebook.com/Wannapha-Organic-thai-spa-110067307381281"
+  },
+  {
+    "id": "jasmine-thaimassage-spa-bremen",
+    "name": "Jasmine Thaimassage & Spa",
+    "area": "bremen",
+    "address": "Oslebshauser Landstr. 18, 28239 Bremen",
+    "services": [
+      "massage"
+    ],
+    "website": "https://jasmine-spa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 49957835",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jasmine-spa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.132568,
+    "lng": 8.735581
+  },
+  {
+    "id": "mobilemassage-bremen",
+    "name": "mobilemassage-bremen",
+    "area": "bremen",
+    "address": "Antwerpener Str. 17, 28259 Bremen",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.mobilemassage-bremen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 162 4731412",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mobilemassage-bremen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.050949,
+    "lng": 8.713717
+  },
+  {
+    "id": "ms-lashes-and-brows-bremen",
+    "name": "Ms Lashes And Brows",
+    "area": "bremen",
+    "address": "Bürgermeister-Spitta-Allee 7C, 28329 Bremen",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "https://ms-lashesandbrows.de/index.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 02167975",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ms-lashesandbrows.de/index.html",
+      "https://www.instagram.com/ms_lashes_and_brows"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.089882,
+    "lng": 8.870255,
+    "facebook": "https://www.facebook.com/MS.lash.and.brow.artist"
+  },
+  {
+    "id": "amy-nails-bremen",
+    "name": "Amy Nails",
+    "area": "bremen",
+    "address": "Außer Der Schleifmühle 72, 28203 Bremen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nagelstudio-hb.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nagelstudio-hb.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.079327,
+    "lng": 8.824507
+  },
+  {
+    "id": "schanail-bremen",
+    "name": "SchaNail",
+    "area": "bremen",
+    "address": "Klattenweg 22, 28213 Bremen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.schanail.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 16103939",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.schanail.de/",
+      "https://www.instagram.com/schanail_a"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.091862,
+    "lng": 8.849422,
+    "facebook": "https://www.facebook.com/113725785430825"
+  },
+  {
+    "id": "angel-eyes-and-nails-bremen-wimpernverlaengerung-bremen",
+    "name": "Angel Eyes and Nails Bremen Wimpernverlängerung",
+    "area": "bremen",
+    "address": "Buntentorsteinweg 148, 28201 Bremen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.charmedebeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 18682876",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://charmedebeauty.de/",
+      "https://www.instagram.com/wimpern_queen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.064774,
+    "lng": 8.807216,
+    "facebook": "https://www.facebook.com/Wimpernsfee"
+  },
+  {
+    "id": "tima-makeup-studio-bremen",
+    "name": "Tima Makeup Studio",
+    "area": "bremen",
+    "address": "Kommodore-Johnsen-Boulevard 19, 28217 Bremen",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://timamakeupstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "1:1 Classic Neuset",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Light Volume / Hybrid Neuset",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Full Volume / Wispy Neuset",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://timamakeupstudio.de/preise/",
+    "sourceUrls": [
+      "https://timamakeupstudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.101765,
+    "lng": 8.755492,
+    "facebook": "https://www.facebook.com/makeupbytima"
+  },
+  {
+    "id": "the-nail-bar-bremen",
+    "name": "The Nail Bar",
+    "area": "bremen",
+    "address": "Schwachhauser Heerstraße 275, 28211 Bremen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 33619991",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/157675214926250"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.088631,
+    "lng": 8.856236,
+    "facebook": "https://www.facebook.com/157675214926250",
+    "openData": true
+  },
+  {
+    "id": "kimson-nails-bremen",
+    "name": "KimSon Nails",
+    "area": "bremen",
+    "address": "Am Oslebshauser Bahnhof 2, 28239 Bremen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 89785792",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/129749234366971"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.13485,
+    "lng": 8.739816,
+    "facebook": "https://www.facebook.com/129749234366971",
+    "openData": true
+  },
+  {
+    "id": "d-n-nails-hansa-carree-bremen",
+    "name": "D.N. Nails Hansa Carree",
+    "area": "bremen",
+    "address": "Pfalzburger Straße 41, 28207 Bremen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 4374656",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/265042483968810"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.06311,
+    "lng": 8.868931,
+    "facebook": "https://www.facebook.com/265042483968810",
+    "openData": true
+  },
+  {
+    "id": "nagelstudio-rolandcenter-bremen-wechloy-oldenburg-bremen",
+    "name": "Nagelstudio Rolandcenter Bremen-Wechloy Oldenburg",
+    "area": "bremen",
+    "address": "Alter Dorfweg 30, 28259 Bremen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 421 80609674",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/779977552017251"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.047905,
+    "lng": 8.742567,
+    "facebook": "https://www.facebook.com/779977552017251",
+    "openData": true
+  }
+]

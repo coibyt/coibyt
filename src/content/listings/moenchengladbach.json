@@ -1,0 +1,924 @@
+[
+  {
+    "id": "yves-hairdesign-friseur-moenchengladbach",
+    "name": "Yves Hairdesign Friseur Mönchengladbach",
+    "area": "moenchengladbach",
+    "address": "Kaiserstraße 89, 41061 Mönchengladbach",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.yveshairdesign.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 13808",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.yveshairdesign.de/",
+      "https://www.instagram.com/yveshairdesign"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.198402,
+    "lng": 6.440233,
+    "facebook": "https://www.facebook.com/yveshairdesign"
+  },
+  {
+    "id": "friseur-artisan-moenchengladbach",
+    "name": "Friseur Artisan",
+    "area": "moenchengladbach",
+    "address": "Alsstraße 4, 41063 Mönchengladbach",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.friseur-artisan.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 2932947",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-artisan.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.200871,
+    "lng": 6.449252,
+    "facebook": "https://www.facebook.com/friseur.moenchengladbach"
+  },
+  {
+    "id": "wef-hairdressers-moenchengladbach",
+    "name": "Wef Hairdressers",
+    "area": "moenchengladbach",
+    "address": "Neusser Straße 326, 41065 Mönchengladbach",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.wef-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 3081533",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wef-friseure.de/",
+      "https://www.instagram.com/wef_friseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.204113,
+    "lng": 6.477908,
+    "facebook": "https://www.facebook.com/weffriseure"
+  },
+  {
+    "id": "art-of-hair-moenchengladbach",
+    "name": "Art Of Hair",
+    "area": "moenchengladbach",
+    "address": "Wallstraße 9, 41061 Mönchengladbach",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.artofhairmg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 4663828",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe / Naturfarbe",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Reflexe / Strähnen",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.artofhairmg.de/preise.htm",
+    "sourceUrls": [
+      "https://www.artofhairmg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.194572,
+    "lng": 6.434152,
+    "facebook": "https://www.facebook.com/Art-of-Hair-Mönchengladbach-294913537255561"
+  },
+  {
+    "id": "haargenau-moenchengladbach",
+    "name": "Haargenau Mönchengladbach",
+    "area": "moenchengladbach",
+    "address": "Aachener Straße 135, 41061 Mönchengladbach",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.haargenau-mg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 180900",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfärbung/-Tönung",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Styling",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Maschinenschnitt",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.haargenau-mg.de/leistungen/",
+    "sourceUrls": [
+      "https://www.haargenau-mg.de/",
+      "https://www.instagram.com/legal"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.191719,
+    "lng": 6.423835
+  },
+  {
+    "id": "my-hairteam-moenchengladbach",
+    "name": "My Hairteam",
+    "area": "moenchengladbach",
+    "address": "Plektrudisstraße 16, 41179 Mönchengladbach",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.myhairteam.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 580679",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Föhnen",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe oder Tönung",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://myhairteam.de/leistungen/",
+    "sourceUrls": [
+      "https://myhairteam.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.148258,
+    "lng": 6.363256
+  },
+  {
+    "id": "friseur-atmosphair-moenchengladbach",
+    "name": "Friseur-ATMOSPHAIR",
+    "area": "moenchengladbach",
+    "address": "Heiligenpesch 89, 41069 Mönchengladbach",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://friseur-atmosphair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 3073946",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseur-atmosphair.de/",
+      "https://www.instagram.com/friseuratmosphair",
+      "https://www.tiktok.com/@friseuratmosphair"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.179684,
+    "lng": 6.37148,
+    "facebook": "https://www.facebook.com/people/Friseur-ATMOSPHAIR/100064022826128"
+  },
+  {
+    "id": "hairlover-moenchengladbach",
+    "name": "Hairlover",
+    "area": "moenchengladbach",
+    "address": "Viersener Straße 80, 41061 Mönchengladbach",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairlover-mg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 6535692",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairlover-mg.de/",
+      "https://www.instagram.com/hairlover_byzohra",
+      "https://www.tiktok.com/@hairlover.mg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.199783,
+    "lng": 6.427975
+  },
+  {
+    "id": "vitash-glamorous-hair-extensions-haarverlaengerung-moenchengladbach",
+    "name": "Vitash Glamorous Hair-Extensions Haarverlängerung Haarverdichtung",
+    "area": "moenchengladbach",
+    "address": "Sandradstr. 21, 41061 Mönchengladbach",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://haarverlaengerung-salon-vitash.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 2931771",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Cut & Go (schneiden & fertig)",
+        "amount": 22,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen und Föhnen",
+        "amount": 21,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://haarverlaengerung-salon-vitash.de/preise/",
+    "sourceUrls": [
+      "https://haarverlaengerung-salon-vitash.de/",
+      "https://www.instagram.com/vitash_de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.196548,
+    "lng": 6.430793,
+    "facebook": "https://www.facebook.com/vitash.de"
+  },
+  {
+    "id": "friseur-guelden-moenchengladbach",
+    "name": "Friseur Gülden",
+    "area": "moenchengladbach",
+    "address": "Dammer Straße 101, 41066 Mönchengladbach",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-guelden.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 663384",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.friseur-guelden.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.223026,
+    "lng": 6.475215,
+    "facebook": "https://www.facebook.com/106021361091239"
+  },
+  {
+    "id": "kupferglanz-moenchengladbach",
+    "name": "Kupferglanz",
+    "area": "moenchengladbach",
+    "address": "Roermonder Str. 288, 41068 Mönchengladbach",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://kupfer-glanz.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 519519",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden Föhnen: 1,5 Stunden",
+        "amount": 117,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kupfer-glanz.de/friseur-phobie-keirophobie-tonsurphobie",
+    "sourceUrls": [
+      "https://kupfer-glanz.de/",
+      "https://www.instagram.com/kupferglanz_official"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.198044,
+    "lng": 6.397757,
+    "facebook": "https://www.facebook.com/Kupferglanz.Barbara.Gerhard"
+  },
+  {
+    "id": "friseursalon-schmitz-moenchengladbach",
+    "name": "Friseursalon Schmitz",
+    "area": "moenchengladbach",
+    "address": "Von-der-Helm-Straße 166, 41199 Mönchengladbach",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-schmitz.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Langhaar / Balayage Technik",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnentechnik Folie",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Teilsträhnen Oberkopf",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-schmitz.de/preise/",
+    "sourceUrls": [
+      "https://www.friseur-schmitz.de/",
+      "https://www.instagram.com/friseursalon_schmitz"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.129372,
+    "lng": 6.441329,
+    "facebook": "https://www.facebook.com/friseurschmitz.de"
+  },
+  {
+    "id": "fresh-hair-moenchengladbach",
+    "name": "fresh hair",
+    "area": "moenchengladbach",
+    "address": "Postgasse 24, 41061 Mönchengladbach",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.freshhair24.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 21919",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.freshhair24.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.194798,
+    "lng": 6.441341,
+    "facebook": "https://www.facebook.com/freshhair24"
+  },
+  {
+    "id": "heidi-s-hairline-moenchengladbach",
+    "name": "Heidi's Hairline",
+    "area": "moenchengladbach",
+    "address": "Brucknerallee 205, 41236 Mönchengladbach",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.heidis-hairline.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 216623421",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.heidis-hairline.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.177258,
+    "lng": 6.442111,
+    "facebook": "https://www.facebook.com/154425851753047"
+  },
+  {
+    "id": "baan-boa-massage-moenchengladbach",
+    "name": "Baan Boa Massage",
+    "area": "moenchengladbach",
+    "address": "Zeppelinstraße 48, 41065 Mönchengladbach",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.baanboa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 6607878",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.baanboa.com/",
+      "https://www.instagram.com/baanboamassage"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.20792,
+    "lng": 6.463781,
+    "facebook": "https://www.facebook.com/BaanBoaMassage"
+  },
+  {
+    "id": "rpm-medical-kosmetik-moenchengladbach",
+    "name": "Rpm Medical & Kosmetik",
+    "area": "moenchengladbach",
+    "address": "Konrad-Zuse-Ring 1, 41179 Mönchengladbach",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.rpm-pigmentierung.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 6202755",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rpm-pigmentierung.de/start.html",
+      "https://www.instagram.com/mischewskirafael"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.171223,
+    "lng": 6.387783,
+    "facebook": "https://www.facebook.com/RPM.Medical.Kosmetik"
+  },
+  {
+    "id": "sinnesraum-kosmetik-moenchengladbach",
+    "name": "Sinnesraum Kosmetik",
+    "area": "moenchengladbach",
+    "address": "Friedrich-Ebert-Straße 185, 41236 Mönchengladbach",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.sinnesraumkosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 21665557970",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.sinnesraumkosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.172092,
+    "lng": 6.43941
+  },
+  {
+    "id": "wohlgefuehl-moenchengladbach",
+    "name": "wohlGefühl",
+    "area": "moenchengladbach",
+    "address": "Eickener Straße 55, 41061 Mönchengladbach",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://wohlgefuehl-mg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 6980580",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "1:1 Neuanlage 120 Min.",
+        "amount": 149,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Kleine Ausreinigung 45 Min.",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Intensive Ausreinigung / Black Cleansing Intense 60 Min.",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Basis-Kosmetikbehandlung 60 Min.",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://wohlgefuehl-mg.de/preise/",
+    "sourceUrls": [
+      "https://wohlgefuehl-mg.de/",
+      "https://www.instagram.com/wohlgefuehl_bei_sabrina_sieben"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.200489,
+    "lng": 6.445618,
+    "facebook": "https://www.facebook.com/WohlgefuehlMG"
+  },
+  {
+    "id": "health-and-beauty-lounge-moenchengladbach",
+    "name": "Health And Beauty Lounge",
+    "area": "moenchengladbach",
+    "address": "Schmölderstraße 210, 41239 Mönchengladbach",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.healthandbeautylounge.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 171 2811178",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Hydrafacial",
+        "amount": 174,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Kosmetik",
+        "amount": 89,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://healthandbeautylounge.com/preise/",
+    "sourceUrls": [
+      "https://healthandbeautylounge.com/",
+      "https://www.instagram.com/savinasasserath"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.160858,
+    "lng": 6.421534,
+    "facebook": "https://www.facebook.com/healthandBeautyLounge.savina.sasserath"
+  },
+  {
+    "id": "kosmetikinstitut-bengardt-moenchengladbach",
+    "name": "Kosmetikinstitut Bengardt",
+    "area": "moenchengladbach",
+    "address": "Hansastraße 111, 41066 Mönchengladbach",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.kosmetikinstitut-bengardt.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/kosmetikinstitut-bengardt-b95b083a-b611-4a78-9ea2-e4f11dacc450/services?locale=de",
+    "bookingPlatform": "other",
+    "phone": "+49 157 54096803",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetikinstitut-bengardt.de/",
+      "https://www.instagram.com/kosmetikinstitut_bengardt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.223949,
+    "lng": 6.44846,
+    "facebook": "https://www.facebook.com/Kosmetikinstitut-Bengardt-104229260937503",
+    "embed": true
+  },
+  {
+    "id": "salon-duett-moenchengladbach",
+    "name": "Salon Duett",
+    "area": "moenchengladbach",
+    "address": "Reyerhütter Straße 67, 41065 Mönchengladbach",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon-duett.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 4984574",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 29.5,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen oder Legen",
+        "amount": 18,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfärbung bis 1 cm",
+        "amount": 26,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-duett.de/leistungen/",
+    "sourceUrls": [
+      "https://www.salon-duett.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.19474,
+    "lng": 6.458867
+  },
+  {
+    "id": "epicos-beauty-kosmetikstudio-moenchengladbach",
+    "name": "EpiCos Beauty - Kosmetikstudio",
+    "area": "moenchengladbach",
+    "address": "Odenkirchener Straße 13, 41236 Mönchengladbach",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.epicos-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 57939148",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.epicos-beauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.164669,
+    "lng": 6.442343,
+    "facebook": "https://www.facebook.com/EpiCos-Beauty-Kosmetikstudio-559496034230587"
+  },
+  {
+    "id": "cosmetic-atelier-moenchengladbach",
+    "name": "Cosmetic Atelier",
+    "area": "moenchengladbach",
+    "address": "Moosheide 113, 41068 Mönchengladbach",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.cosmetic-atelier.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cosmetic-atelier.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.201775,
+    "lng": 6.387801,
+    "facebook": "https://www.facebook.com/cosmetic.atelier.113"
+  },
+  {
+    "id": "beautydom-moenchengladbach",
+    "name": "Beautydom Mönchengladbach",
+    "area": "moenchengladbach",
+    "address": "Suitbertgasse 22, 41179 Mönchengladbach",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-dom.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 23996896",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://beauty-dom.de/",
+      "https://www.instagram.com/beautydommgladbach"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.147175,
+    "lng": 6.363711
+  },
+  {
+    "id": "k-i-m-kosmetikinstitut-mona-moenchengladbach",
+    "name": "K.i.m. Kosmetikinstitut Mona",
+    "area": "moenchengladbach",
+    "address": "Dünner Straße 207, 41066 Mönchengladbach",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikinstitutmona.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 665366",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Grundbehandlung",
+        "amount": 49,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kosmetikinstitutmona.de/",
+    "sourceUrls": [
+      "https://kosmetikinstitutmona.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.224648,
+    "lng": 6.468614
+  },
+  {
+    "id": "beauty-studio-onkelbach-moenchengladbach",
+    "name": "Beauty Studio Onkelbach",
+    "area": "moenchengladbach",
+    "address": "Lindberghstr. 139, 41069 Mönchengladbach",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://beautystudio-onkelbach.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 540488",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische GESICHTSbehandlung",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Drei Microneedling-Behandlungen",
+        "amount": 210,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautystudio-onkelbach.de/beauty-leistungen/",
+    "sourceUrls": [
+      "https://beautystudio-onkelbach.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.181469,
+    "lng": 6.40651
+  },
+  {
+    "id": "beautypark-friseur-moenchengladbach",
+    "name": "Beautypark Friseur Mönchengladbach",
+    "area": "moenchengladbach",
+    "address": "Lindenstraße 256, 41063 Mönchengladbach",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautypark-mg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 14198",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 49.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt & Frisurenstyling",
+        "amount": 59,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautypark-mg.de/preise/",
+    "sourceUrls": [
+      "https://beautypark-mg.de/",
+      "https://www.instagram.com/beautypark.mg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.203735,
+    "lng": 6.41312,
+    "facebook": "https://www.facebook.com/Beautypark-470408933077317"
+  },
+  {
+    "id": "hairstudio-melvin-barber-moenchengladbach",
+    "name": "Hairstudio Melvin Barber",
+    "area": "moenchengladbach",
+    "address": "Konstantinstraße 154, 41238 Mönchengladbach",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.hairstudio-melvin.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 216688050",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairstudio-melvin.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.155777,
+    "lng": 6.486969
+  },
+  {
+    "id": "nbn-nailinstitut-moenchengladbach",
+    "name": "Nbn-nailinstitut",
+    "area": "moenchengladbach",
+    "address": "Beckrather Dorfstraße 27, 41189 Mönchengladbach",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.nbn-nailinstitut.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2166679502",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nbn-nailinstitut.de/",
+      "https://www.instagram.com/nbnnailinstitut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.109932,
+    "lng": 6.386348,
+    "facebook": "https://www.facebook.com/nbn.nailinstitut"
+  },
+  {
+    "id": "ambiente-nagel-beautystudio-moenchengladbach",
+    "name": "Ambiente Nagel- & Beautystudio",
+    "area": "moenchengladbach",
+    "address": "Friedrich-Ebert-Straße 172, 41236 Mönchengladbach",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.ambiente-nagelstudio.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.ambiente-nagelstudio.de/preisliste.html",
+    "sourceUrls": [
+      "http://www.ambiente-nagelstudio.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.171997,
+    "lng": 6.439678
+  },
+  {
+    "id": "kannie-s-nagelstudio-moenchengladbach",
+    "name": "Kannie's Nagelstudio",
+    "area": "moenchengladbach",
+    "address": "Hauptstraße 131, 41236 Mönchengladbach",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 21661456100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/213786449407038"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.168705,
+    "lng": 6.448436,
+    "facebook": "https://www.facebook.com/213786449407038",
+    "openData": true
+  },
+  {
+    "id": "levi-nails-moenchengladbach",
+    "name": "Levi Nails",
+    "area": "moenchengladbach",
+    "address": "Am Minto 3, 41061 Mönchengladbach",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2161 4983066",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1511558612398138"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.195187,
+    "lng": 6.438715,
+    "facebook": "https://www.facebook.com/1511558612398138",
+    "openData": true
+  }
+]

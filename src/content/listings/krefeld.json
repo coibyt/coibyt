@@ -1,0 +1,1362 @@
+[
+  {
+    "id": "the-soho-hairdressing-krefeld",
+    "name": "THE SOHO hairdressing",
+    "area": "krefeld",
+    "address": "Marktstraße 27, 47798 Krefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://thesoho.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 6575700",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thesoho.de/",
+      "https://www.instagram.com/thesohohairdressing"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.330585,
+    "lng": 6.562992,
+    "facebook": "https://www.facebook.com/thesohohairdressing"
+  },
+  {
+    "id": "ef-instyle-krefeld",
+    "name": "Ef Instyle",
+    "area": "krefeld",
+    "address": "Marktstraße 6, 47798 Krefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.ef-instyle.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 7815377",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen",
+        "amount": 52.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen (ohne Pflege)",
+        "amount": 72.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen",
+        "amount": 32.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ef-instyle.de/damen-friseur-krefeld/",
+    "sourceUrls": [
+      "https://www.ef-instyle.de/",
+      "https://www.instagram.com/ef_instyle_emanuele_fiani"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.33107,
+    "lng": 6.566086,
+    "facebook": "https://www.facebook.com/EFInStyle"
+  },
+  {
+    "id": "salon-la-beaute-krefeld",
+    "name": "Salon La Beauté",
+    "area": "krefeld",
+    "address": "Rheinstraße 100, 47798 Krefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon-labeaute-krefeld.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 4129465",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon-labeaute-krefeld.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.333271,
+    "lng": 6.564062,
+    "facebook": "https://www.facebook.com/La.Beaute.Salon.1"
+  },
+  {
+    "id": "koenigsfriseur-krefeld",
+    "name": "Königsfriseur",
+    "area": "krefeld",
+    "address": "Neusser Straße 31, 47798 Krefeld",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.koenigsfriseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 4466640",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Legen",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Trocknen",
+        "amount": 27,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt trocken",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://koenigsfriseur.de/entdecke-unsere-angebote-und-preise/",
+    "sourceUrls": [
+      "https://koenigsfriseur.de/",
+      "https://www.instagram.com/koenigsfriseur",
+      "https://www.tiktok.com/@koenigsfriseur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.326344,
+    "lng": 6.566536
+  },
+  {
+    "id": "schlippes-der-maennerfriseur-krefeld",
+    "name": "Schlippes ... Der Männerfriseur",
+    "area": "krefeld",
+    "address": "Luisenstraße 126, 47799 Krefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.mschlippes.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 608550",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Trockenhaarschnitt",
+        "amount": 24.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mschlippes.de/",
+    "sourceUrls": [
+      "https://mschlippes.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.333641,
+    "lng": 6.567558,
+    "facebook": "https://www.facebook.com/dermaennerfriseur"
+  },
+  {
+    "id": "vivacapelli-krefeld",
+    "name": "Vivacapelli",
+    "area": "krefeld",
+    "address": "Stephanstraße 50, 47798 Krefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://vivacapelli.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 60910",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt geringer Aufwand",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt mittlerer Aufwand",
+        "amount": 76,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt großer Aufwand",
+        "amount": 87,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://vivacapelli.de/where-to-buy/",
+    "sourceUrls": [
+      "https://vivacapelli.de/",
+      "https://www.instagram.com/vivacapelli.krefeld",
+      "https://www.tiktok.com/@vivacapelli.krefeld"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.328896,
+    "lng": 6.563998,
+    "facebook": "https://www.facebook.com/VivaCapelli"
+  },
+  {
+    "id": "by-butzen-friseure-krefeld",
+    "name": "By Butzen Friseure",
+    "area": "krefeld",
+    "address": "Uerdinger Straße 579, 47800 Krefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://bybutzen.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/by-butzen-friseure/services?locale=de&origin=standalone",
+    "bookingPlatform": "other",
+    "phone": "+49 2151 9317144",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bybutzen.de/",
+      "https://www.instagram.com/bybutzenfriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.345345,
+    "lng": 6.617455,
+    "facebook": "https://www.facebook.com/byButzen",
+    "embed": true
+  },
+  {
+    "id": "hirsch-friseure-krefeld",
+    "name": "Hirsch Friseure",
+    "area": "krefeld",
+    "address": "Wilhelm-Stefen-Straße 21, 47807 Krefeld",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.hirschfriseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 302455",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 145,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Cut & Go",
+        "amount": 41,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hirschfriseure.de/",
+    "sourceUrls": [
+      "https://www.hirschfriseure.de/",
+      "https://www.instagram.com/hirsch2022friseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.303787,
+    "lng": 6.590642,
+    "facebook": "https://www.facebook.com/hirschfriseurekrefeld"
+  },
+  {
+    "id": "studio-94-krefeld",
+    "name": "Studio 94",
+    "area": "krefeld",
+    "address": "Buschstraße 94, 47800 Krefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.studio-94.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 592198",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Legen, Föhnen",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studio-94.de/unser-angebot.html",
+    "sourceUrls": [
+      "https://www.studio-94.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.35125,
+    "lng": 6.600199
+  },
+  {
+    "id": "fachwerkfriseure-krefeld",
+    "name": "Fachwerkfriseure",
+    "area": "krefeld",
+    "address": "Hüttenallee 235, 47800 Krefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.fachwerkfriseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 5128928",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Pflanzenfarbe",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fachwerkfriseure.de/",
+    "sourceUrls": [
+      "https://www.fachwerkfriseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.355671,
+    "lng": 6.597384,
+    "facebook": "https://www.facebook.com/fachwerkfriseureKrefeld"
+  },
+  {
+    "id": "salon-valentin-krefeld",
+    "name": "Salon Valentin",
+    "area": "krefeld",
+    "address": "Marktstraße 300, 47804 Krefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon-valentin.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 714793",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.salon-valentin.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.326176,
+    "lng": 6.545294,
+    "facebook": "https://www.facebook.com/1486172411596692"
+  },
+  {
+    "id": "hairdesign-seda-krefeld",
+    "name": "Hairdesign Seda",
+    "area": "krefeld",
+    "address": "Insterburger Platz 3, 47829 Krefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.hairdesignseda.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 1533340",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Föhnen",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ans. farbe",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Global färbe",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairdesignseda.de/preisliste.html",
+    "sourceUrls": [
+      "https://www.hairdesignseda.de",
+      "https://www.instagram.com/hairdesignseda"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.363529,
+    "lng": 6.614728,
+    "facebook": "https://www.facebook.com/seda.mutlu.52"
+  },
+  {
+    "id": "les-coiffeurs-krefeld",
+    "name": "Les Coiffeurs",
+    "area": "krefeld",
+    "address": "Uerdinger Straße 64, 47799 Krefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.les-coiffeurs-krefeld.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 6507950",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.les-coiffeurs-krefeld.de/",
+      "https://www.instagram.com/les_coiffeurs_krefeld"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.335869,
+    "lng": 6.575093,
+    "facebook": "https://www.facebook.com/coiffeurskrefeld"
+  },
+  {
+    "id": "kp-salon-bern-krefeld",
+    "name": "Kp Salon Bern",
+    "area": "krefeld",
+    "address": "Heyenbaumstraße 50, 47802 Krefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salonbern.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 561312",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonbern.de/",
+      "https://www.instagram.com/kp_salonbern"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.361858,
+    "lng": 6.574603,
+    "facebook": "https://www.facebook.com/108048385931419"
+  },
+  {
+    "id": "cynthia-s-hair-krefeld",
+    "name": "Cynthia's Hair Krefeld",
+    "area": "krefeld",
+    "address": "Stephanplatz 10, 47799 Krefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://cynthia-obeng.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cynthia-obeng.com/",
+      "https://www.instagram.com/cynthias_hair_studio",
+      "https://www.tiktok.com/@cynthiashairstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.329929,
+    "lng": 6.569729,
+    "facebook": "https://www.facebook.com/485786961481890"
+  },
+  {
+    "id": "linner-haarteam-krefeld",
+    "name": "Linner Haarteam",
+    "area": "krefeld",
+    "address": "Allensteiner Straße 6, 47809 Krefeld",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.linner-haarteam.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 570643",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen Schneiden",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen Schneiden Legen",
+        "amount": 32,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen Schneiden Fönen",
+        "amount": 32,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.linner-haarteam.de/preisliste-haarstudio/",
+    "sourceUrls": [
+      "http://www.linner-haarteam.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.340393,
+    "lng": 6.640866,
+    "facebook": "https://www.facebook.com/LinnerHaarteam"
+  },
+  {
+    "id": "beauty-studio-prestige-krefeld",
+    "name": "Beauty Studio Prestige",
+    "area": "krefeld",
+    "address": "Kölner Straße 575, 47807 Krefeld",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.studioprestige-krefeld.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 23546468",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studioprestige-krefeld.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.303185,
+    "lng": 6.58947
+  },
+  {
+    "id": "blickfang-beauty-und-kosmetik-krefeld",
+    "name": "Blickfang Beauty Und Kosmetik",
+    "area": "krefeld",
+    "address": "Königstraße 210, 47798 Krefeld",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://Blickfangkrefeld.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.blickfangkrefeld.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.335655,
+    "lng": 6.562266,
+    "facebook": "https://www.facebook.com/Blickfang-Krefeld-1159425680749227"
+  },
+  {
+    "id": "ls-kosmetikinstitut-krefeld",
+    "name": "Ls Kosmetikinstitut",
+    "area": "krefeld",
+    "address": "Krefelder Straße 70, 47839 Krefeld",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.ls-kosmetikinstitut.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 736403",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ls-kosmetikinstitut.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.370258,
+    "lng": 6.512021,
+    "facebook": "https://www.facebook.com/pg/LS-Kosmetikinstitut-592143291199681/posts"
+  },
+  {
+    "id": "kosmetikstudio-mariposa-krefeld",
+    "name": "Kosmetikstudio Mariposa",
+    "area": "krefeld",
+    "address": "Rheinstraße 45, 47799 Krefeld",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikstudio-mariposa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetikstudio-mariposa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.334324,
+    "lng": 6.56822
+  },
+  {
+    "id": "kosmetikstudio-beata-melentin-krefeld",
+    "name": "Kosmetikstudio Beata Melentin",
+    "area": "krefeld",
+    "address": "Friedrichstraße 47, 47798 Krefeld",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikstudio-melentin.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 3693930",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "NEU - Aqua Facial",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische, große Gesichtsbehandlung",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetikstudio-melentin.de/unsere-behandlungen/",
+    "sourceUrls": [
+      "https://www.kosmetikstudio-melentin.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.335609,
+    "lng": 6.561053
+  },
+  {
+    "id": "joase-beautystudio-krefeld",
+    "name": "Joase Beautystudio",
+    "area": "krefeld",
+    "address": "Hans-Böckler-Straße 19, 47809 Krefeld",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.joase-beautystudio.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 3263017",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.joase-beautystudio.de/",
+      "https://www.instagram.com/joase_beautystudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.330433,
+    "lng": 6.608957,
+    "facebook": "https://www.facebook.com/JoaseBeautystudio"
+  },
+  {
+    "id": "all-for-beauty-studios-krefeld",
+    "name": "All for Beauty Studios",
+    "area": "krefeld",
+    "address": "Carl-Wilhelm-Straße 27, 47798 Krefeld",
+    "services": [
+      "nagelstudio",
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.allforbeautystudios.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 178 6112835",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Gelnägel*****",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre*****",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://allforbeautystudios.de/nageldesign/",
+    "sourceUrls": [
+      "https://allforbeautystudios.de/",
+      "https://www.instagram.com/all4bs"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.334618,
+    "lng": 6.561329,
+    "facebook": "https://www.facebook.com/All4BeautyStudios"
+  },
+  {
+    "id": "fleur-de-lys-salon-d-esthetique-krefeld",
+    "name": "Fleur-de-lys Salon D'esthétique",
+    "area": "krefeld",
+    "address": "Drieschweg 9, 47804 Krefeld",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.salonfleurdelys.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 61344783",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Basisbehandlung",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Mikrodermabrasion",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonfleurdelys.de/preisliste",
+    "sourceUrls": [
+      "https://www.salonfleurdelys.de/",
+      "https://www.instagram.com/fleur_de_lys_salon_desthetique"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.323982,
+    "lng": 6.532813
+  },
+  {
+    "id": "palace-of-beauty-krefeld",
+    "name": "Palace Of Beauty",
+    "area": "krefeld",
+    "address": "Königstraße 81, 47798 Krefeld",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.palace-of-beauty.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/belle-vie-studios-47798-kreis",
+    "bookingPlatform": "planity",
+    "phone": "+49 2151 9165294",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen Oberkopf",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial & Microneedlig",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://palace-of-beauty.de/",
+    "sourceUrls": [
+      "https://palace-of-beauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.331161,
+    "lng": 6.564634,
+    "facebook": "https://www.facebook.com/profile.php?id=100090763097594",
+    "embed": true
+  },
+  {
+    "id": "meduza-beauty-salon-krefeld",
+    "name": "Meduza Beauty Salon",
+    "area": "krefeld",
+    "address": "Sankt-Anton-Straße 52, 47798 Krefeld",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://meduza-krefeld.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 85068182",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlung Express 45Min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Intensive Fruchtsäure Gesichtsbehandlung 60Min",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Intensive Fruchtsäure Gesichtsbehandlung Plus 90Min",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://meduza-krefeld.de/preislist.html",
+    "sourceUrls": [
+      "https://meduza-krefeld.de/",
+      "https://www.instagram.com/salonmeduza"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.334064,
+    "lng": 6.563583,
+    "facebook": "https://www.facebook.com/Meduzasalon"
+  },
+  {
+    "id": "beauty-lounge-fischeln-krefeld",
+    "name": "Beauty Lounge Fischeln",
+    "area": "krefeld",
+    "address": "Kölner Straße 548, 47807 Krefeld",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-lounge-fischeln.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Premium Maniküre ohne Nagellack",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Premium Maniküre mit Nagellack",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Premium Maniküre mit Gellack",
+        "amount": 47,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.beauty-lounge-fischeln.de/leistungen/",
+    "sourceUrls": [
+      "https://www.beauty-lounge-fischeln.de/",
+      "https://www.instagram.com/beautyloungefischeln"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.304447,
+    "lng": 6.588419
+  },
+  {
+    "id": "syd-brows-ink-krefeld",
+    "name": "Syd Brows & Ink",
+    "area": "krefeld",
+    "address": "Moerser Landstraße 407, 47802 Krefeld",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://sydbrows.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 9178420",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sydbrows.de/",
+      "https://www.instagram.com/augenbrauen_krefeld_traar",
+      "https://www.tiktok.com/@_beautyandlashes1"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.380753,
+    "lng": 6.598203
+  },
+  {
+    "id": "kosmetik-wolff-krefeld",
+    "name": "Kosmetik Wolff",
+    "area": "krefeld",
+    "address": "Moerser Landstraße 355, 47802 Krefeld",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://kosmetik-wolff.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 178 1396266",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion + Ultraschall 70 Min",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion 60 Min",
+        "amount": 83,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung „Alles klar“ 45 Min",
+        "amount": 43,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetik-wolff.de/",
+    "sourceUrls": [
+      "https://kosmetik-wolff.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.378628,
+    "lng": 6.593496
+  },
+  {
+    "id": "cavidan-atin-i-kosmetikinstitut-krefeld",
+    "name": "Cavidan Atin I Kosmetikinstitut",
+    "area": "krefeld",
+    "address": "Uerdinger Straße 558, 47800 Krefeld",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.atin-kosmetikinstitut.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://atin-kosmetikinstitut.de/",
+      "https://www.instagram.com/akosmetikinstitut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.345165,
+    "lng": 6.616098,
+    "facebook": "https://www.facebook.com/akosmetikinstitut"
+  },
+  {
+    "id": "studio-dahlie-krefeld",
+    "name": "Studio Dahlie",
+    "area": "krefeld",
+    "address": "Hülser Straße 435, 47803 Krefeld",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.studio-dahlie.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 24412341",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Hydrafacial 60min",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Hydrafacial 90min",
+        "amount": 81,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studio-dahlie.de/unsere-preise-/",
+    "sourceUrls": [
+      "https://www.studio-dahlie.de/",
+      "https://www.instagram.com/dahlie_studio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.351391,
+    "lng": 6.538305,
+    "facebook": "https://www.facebook.com/p/Studio-Dahlie-100063658358689"
+  },
+  {
+    "id": "uthong-wellness-und-thai-massage-krefeld",
+    "name": "Uthong Wellness Und Thai Massage",
+    "area": "krefeld",
+    "address": "Windmühlenstraße 83, 47800 Krefeld",
+    "services": [
+      "massage"
+    ],
+    "website": "http://uthong.de/impressum/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://uthong.de/impressum/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.34407,
+    "lng": 6.618969
+  },
+  {
+    "id": "consaderm-krefeld",
+    "name": "Consaderm",
+    "area": "krefeld",
+    "address": "Hochfelder Straße 119, 47809 Krefeld",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.consaderm.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/consaderm-skinexpert-47809-krefeld",
+    "bookingPlatform": "planity",
+    "phone": "+49 162 3290716",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.consaderm.de/",
+      "https://www.instagram.com/consaderm"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.329163,
+    "lng": 6.611059,
+    "embed": true
+  },
+  {
+    "id": "koerperkunst-massage-wellness-krefeld",
+    "name": "Körperkunst Massage & Wellness",
+    "area": "krefeld",
+    "address": "Kölner Straße 605, 47807 Krefeld",
+    "services": [
+      "massage"
+    ],
+    "website": "https://koerperkunst-krefeld.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 160 1885353",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Hot Stone Massage 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sultanmassage 60 min",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://koerperkunst-krefeld.de/",
+    "sourceUrls": [
+      "https://koerperkunst-krefeld.de/",
+      "https://www.instagram.com/koerperkunst_krefeld.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.302067,
+    "lng": 6.59058,
+    "facebook": "https://www.facebook.com/koerperkunstkrefeld"
+  },
+  {
+    "id": "chichi-chinesische-massage-krefeld",
+    "name": "Chichi Chinesische Massage Krefeld",
+    "area": "krefeld",
+    "address": "An d. Tränke 62, 47829 Krefeld",
+    "services": [
+      "massage"
+    ],
+    "website": "https://chichi-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 10716429",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://chichi-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.362373,
+    "lng": 6.645214
+  },
+  {
+    "id": "hautmitliebe-krefeld",
+    "name": "Hautmitliebe",
+    "area": "krefeld",
+    "address": "Hüttenallee 235, 47800 Krefeld",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.hautmitliebe-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 34838641",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hautmitliebe-kosmetik.de/",
+      "https://www.instagram.com/hautmitliebe"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.355671,
+    "lng": 6.597384,
+    "facebook": "https://www.facebook.com/ruetzsabine"
+  },
+  {
+    "id": "noir-barber-coiffeur-krefeld",
+    "name": "Noir Barber&Coiffeur",
+    "area": "krefeld",
+    "address": "Hans-Böckler-Straße 15, 47809 Krefeld",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.noirbarber.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 34514283",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Cut & Go (schneiden & fertig)",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen und Föhnen",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Cut & Go (schneiden & fertig)",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://fatihbarber.de/index.php/damen/",
+    "sourceUrls": [
+      "https://fatihbarber.de/",
+      "https://www.instagram.com/noirbarbercoiffeur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.3307,
+    "lng": 6.608954,
+    "facebook": "https://www.facebook.com/Noir-BarberCoiffeur-102268058786547"
+  },
+  {
+    "id": "nail-by-nail-krefeld",
+    "name": "Nail-by-Nail",
+    "area": "krefeld",
+    "address": "Boleystraße 7, 47829 Krefeld",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nail-by-nail.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 66885261",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre (trocken)",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nail-by-nail.de/preise/",
+    "sourceUrls": [
+      "http://www.nail-by-nail.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.354321,
+    "lng": 6.629667,
+    "facebook": "https://www.facebook.com/nailbynail.de"
+  },
+  {
+    "id": "luxury-nails-lashes-krefeld",
+    "name": "Luxury Nails & Lashes krefeld",
+    "area": "krefeld",
+    "address": "Neusser Straße 57, 47798 Krefeld",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://luxurynails-krefeld.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 9490034",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Pflegelack",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://luxurynails-krefeld.de/nagel/",
+    "sourceUrls": [
+      "https://luxurynails-krefeld.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.327263,
+    "lng": 6.56586,
+    "facebook": "https://www.facebook.com/169346966270373"
+  },
+  {
+    "id": "wimpernverlaengerung-krefeld-in-der-villa-am-see-krefeld",
+    "name": "Wimpernverlängerung Krefeld in der Villa am See",
+    "area": "krefeld",
+    "address": "Meyserweg 4, 47804 Krefeld",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.beatrixklose.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 175 1112118",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beatrixklose.de/",
+      "https://www.instagram.com/wimpern_in_der_villa_am_see"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.345802,
+    "lng": 6.515661
+  },
+  {
+    "id": "jd-nails-krefeld",
+    "name": "JD Nails",
+    "area": "krefeld",
+    "address": "Mennoniten-Kirch-Straße 24, 47798 Krefeld",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 9718246",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/322138767988257"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.331497,
+    "lng": 6.563808,
+    "facebook": "https://www.facebook.com/322138767988257",
+    "openData": true
+  },
+  {
+    "id": "fun-nails-in-krefeld",
+    "name": "Fun Nails in Krefeld",
+    "area": "krefeld",
+    "address": "Marktstraße 19, 47798 Krefeld",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 21524862548",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2217247221657830"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.330849,
+    "lng": 6.564019,
+    "facebook": "https://www.facebook.com/2217247221657830",
+    "openData": true
+  },
+  {
+    "id": "aries-nails-lashes-nagelstudio-krefeld",
+    "name": "Aries Nails & Lashes Nagelstudio Krefeld",
+    "area": "krefeld",
+    "address": "Hochstraße 15, 47798 Krefeld",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151 7459090",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113963466996068"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.32856,
+    "lng": 6.56489,
+    "facebook": "https://www.facebook.com/113963466996068",
+    "openData": true
+  }
+]

@@ -1,0 +1,1196 @@
+[
+  {
+    "id": "beauty-institut-coolini-hannover",
+    "name": "Beauty Institut Coolini",
+    "area": "hannover",
+    "address": "Berliner Allee 12, 30175 Hannover",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.coolini.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 173 9243662",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://coolini.de/",
+      "https://www.instagram.com/coolini.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.377232,
+    "lng": 9.748896,
+    "facebook": "https://www.facebook.com/coolini.de"
+  },
+  {
+    "id": "dermaconcept-hannover-by-julie-hannover",
+    "name": "Dermaconcept Hannover By Julie",
+    "area": "hannover",
+    "address": "Bertha-Von-Suttner-Platz 22, 30173 Hannover",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.dermaconcept-hannover.de/",
+    "bookingUrl": "https://dermaconcept-hannover.belbo.com/termin",
+    "bookingPlatform": "other",
+    "phone": "+49 511 7610115",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.dermaconcept-hannover.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.360039,
+    "lng": 9.760115,
+    "embed": true
+  },
+  {
+    "id": "la-beaute-by-anna-hannover",
+    "name": "La Beaute By Anna",
+    "area": "hannover",
+    "address": "Marienstraße 10, 30171 Hannover",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.labeautebyanna-kosmetik.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 85030739",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.labeautebyanna-kosmetik.de/",
+      "https://www.instagram.com/labeautebyanna"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.368931,
+    "lng": 9.74524,
+    "facebook": "https://www.facebook.com/help/186325668085084"
+  },
+  {
+    "id": "stilision-hannover",
+    "name": "Stilision",
+    "area": "hannover",
+    "address": "Leonhardtstraße 9, 30175 Hannover",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.stilision.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 313223",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.stilision.de/",
+      "https://www.instagram.com/stilision"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.377106,
+    "lng": 9.7475
+  },
+  {
+    "id": "nilos-hannover",
+    "name": "Nilos",
+    "area": "hannover",
+    "address": "Calenberger Esplanade 4A, 30169 Hannover",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.nilos.salon/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/449088/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 511 94002621",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Gellack/Shellack",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nilos.salon/produkt/double-aktion-wimpern-lifting/",
+    "sourceUrls": [
+      "https://nilos.salon/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.369373,
+    "lng": 9.723568,
+    "facebook": "https://www.facebook.com/101297574693767",
+    "embed": true
+  },
+  {
+    "id": "one-hannover",
+    "name": "One",
+    "area": "hannover",
+    "address": "Falkenstraße 13, 30449 Hannover",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://originalhaircuts.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 55474745",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt (Wsf)",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 47,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen / Föhnen",
+        "amount": 27,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://originalhaircuts.de/",
+    "sourceUrls": [
+      "http://originalhaircuts.de/",
+      "https://www.instagram.com/1originalhaircuts"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.367035,
+    "lng": 9.717788,
+    "facebook": "https://www.facebook.com/pages/category/Hair-Salon/One-Original-Haircuts-1523390017972895"
+  },
+  {
+    "id": "verlockung-hannover",
+    "name": "Verlockung",
+    "area": "hannover",
+    "address": "Hildesheimer Straße 124, 30173 Hannover",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.verlockung-hannover.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 172 2611293",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, selber Föhnen",
+        "amount": 39,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 59,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen und Föhnen",
+        "amount": 29,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.verlockung-hannover.de/preisliste/",
+    "sourceUrls": [
+      "https://www.verlockung-hannover.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.355965,
+    "lng": 9.753441
+  },
+  {
+    "id": "kosmetikconcept-hannover",
+    "name": "Kosmetikconcept",
+    "area": "hannover",
+    "address": "Peter-Köster-Straße 41, 30655 Hannover",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikconcept.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/kosmetikconcept-hannover/services?locale=de",
+    "bookingPlatform": "other",
+    "phone": "+49 511 45796949",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial Signature",
+        "amount": 179,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial Clarifying",
+        "amount": 199,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial Clarifying mit manueller Ausreinigung",
+        "amount": 219,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetikconcept.de/preise/",
+    "sourceUrls": [
+      "https://kosmetikconcept.de/",
+      "https://www.instagram.com/kosmetikconcept.hannover"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.400017,
+    "lng": 9.805338,
+    "facebook": "https://www.facebook.com/kosmetikconcept",
+    "embed": true
+  },
+  {
+    "id": "venus-aesthetische-medizin-hannover",
+    "name": "Venus-Aesthetische Medizin",
+    "area": "hannover",
+    "address": "Schulenburger Landstraße 260, 30419 Hannover",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.venus-aesthetische-medizin.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 97842424",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.venus-aesthetische-medizin.de/",
+      "https://www.instagram.com/venus_aesthetische_medizin"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.41927,
+    "lng": 9.695376,
+    "facebook": "https://www.facebook.com/VenusAesthetischeMedizin"
+  },
+  {
+    "id": "wax-beauty-no-1-hannover",
+    "name": "Wax & Beauty No. 1",
+    "area": "hannover",
+    "address": "Stephansplatz 1, 30171 Hannover",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://www.wax-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Vitalmassage (60 Min.)",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sportmassage (60 Min.)",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Lomi Lomi Massage (60 Min.)",
+        "amount": 108,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://wax-beauty.de/behandlungen/massage/",
+    "sourceUrls": [
+      "https://wax-beauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.361397,
+    "lng": 9.75398
+  },
+  {
+    "id": "gbl-kosmetikinstitut-hannover",
+    "name": "GBL Kosmetikinstitut",
+    "area": "hannover",
+    "address": "Gravensteiner Allee 2, 30559 Hannover",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.gbl-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 89988158",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.gbl-kosmetik.de/",
+      "https://www.instagram.com/gbl_kosmetik_hannover"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.348404,
+    "lng": 9.81212,
+    "facebook": "https://www.facebook.com/GBLKOSMETIK"
+  },
+  {
+    "id": "khalil-coiffeur-international-hannover",
+    "name": "Khalil Coiffeur International",
+    "area": "hannover",
+    "address": "Kröpckepassage 13, 30159 Hannover",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.khalil-international.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 1234260",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt Topstylist",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt Khalil",
+        "amount": 125,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe Ansatz",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.khalil-international.de/preise/messe",
+    "sourceUrls": [
+      "https://www.khalil-international.de",
+      "https://www.instagram.com/khalilcoiffeurinternational"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.374714,
+    "lng": 9.739949,
+    "facebook": "https://www.facebook.com/khalilcoiffeurinternational"
+  },
+  {
+    "id": "estetica-hannover",
+    "name": "Estetica",
+    "area": "hannover",
+    "address": "Königstraße 23, 30175 Hannover",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://estetica-hannover.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 345016",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://estetica-hannover.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.376808,
+    "lng": 9.751595,
+    "facebook": "https://www.facebook.com/people/Estetica-Friseur-Kosmetik/61558537151865"
+  },
+  {
+    "id": "friseur-haarmonie-schnittstelle-hannover",
+    "name": "Friseur Haarmonie Schnittstelle",
+    "area": "hannover",
+    "address": "Podbielskistraße 266, 30655 Hannover",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-haarmonie.net",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 693023",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.friseur-haarmonie.net"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.40176,
+    "lng": 9.788052
+  },
+  {
+    "id": "coiffeur-pasha-hannover",
+    "name": "Coiffeur Pasha",
+    "area": "hannover",
+    "address": "Engelbosteler Damm 27, 30167 Hannover",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://coiffeur-pasha.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 7635500",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://coiffeur-pasha.de/",
+      "https://www.instagram.com/coiffeur_pasha"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.384731,
+    "lng": 9.724675,
+    "facebook": "https://www.facebook.com/CoiffeurPasha"
+  },
+  {
+    "id": "backstage-hair-concept-hannover",
+    "name": "Backstage Hair Concept",
+    "area": "hannover",
+    "address": "Sedanstraße 37, 30161 Hannover",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hannover-hairconcept.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 89765556",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen",
+        "amount": 39,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 119,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hannover-hairconcept.de/preise/",
+    "sourceUrls": [
+      "https://www.hannover-hairconcept.de/",
+      "https://www.instagram.com/backstagehairconcept"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.383751,
+    "lng": 9.746528,
+    "facebook": "https://www.facebook.com/backstagehairconcept"
+  },
+  {
+    "id": "seray-coiffeur-hannover",
+    "name": "Seray Coiffeur",
+    "area": "hannover",
+    "address": "Limburgstraße 8, 30159 Hannover",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.seray24.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 321030",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.seray24.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.374672,
+    "lng": 9.734359,
+    "facebook": "https://www.facebook.com/1664197287168006"
+  },
+  {
+    "id": "noon-individual-hair-hannover",
+    "name": "Noon Individual Hair",
+    "area": "hannover",
+    "address": "Theaterstraße 8, 30159 Hannover",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.noon-hair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 4503000",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Fönen – Stylist",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://noon-hair.de/preise/",
+    "sourceUrls": [
+      "https://noon-hair.de/",
+      "https://www.instagram.com/noonindividualhair"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.374157,
+    "lng": 9.743641,
+    "facebook": "https://www.facebook.com/noon.individual.hair"
+  },
+  {
+    "id": "akyel-akyel-hair-hannover",
+    "name": "Akyel & Akyel Hair",
+    "area": "hannover",
+    "address": "Seilwinderstraße 1A, 30159 Hannover",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.akyelundakyel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 76380810",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Wattesträhnen / Kammsträhnen",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 130,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://akyelundakyel.de/",
+    "sourceUrls": [
+      "https://akyelundakyel.de/",
+      "https://www.instagram.com/akyelundakyelhair"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.372372,
+    "lng": 9.735955,
+    "facebook": "https://www.facebook.com/akyelundakyel"
+  },
+  {
+    "id": "abel-the-hairdressers-hannover",
+    "name": "Abel The Hairdressers",
+    "area": "hannover",
+    "address": "Silberstraße 10A, 30655 Hannover",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.abel-diefriseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 80605861",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen,Schneiden,Föhnen",
+        "amount": 86,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen,Föhnen / Styling",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen/Babylights",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.abel-diefriseure.de/leistungen/",
+    "sourceUrls": [
+      "https://www.abel-diefriseure.de/",
+      "https://www.instagram.com/abel_die_friseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.399761,
+    "lng": 9.807996
+  },
+  {
+    "id": "andy-s-haarkunst-hannover",
+    "name": "Andy's Haarkunst",
+    "area": "hannover",
+    "address": "Hildesheimer Straße 50, 30169 Hannover",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://andys-haarkunst.de/",
+    "bookingUrl": "https://www.studiobookr.com/andy-s-haarkunst-68470",
+    "bookingPlatform": "other",
+    "phone": "+49 511 53074377",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://andys-haarkunst.de/",
+      "https://www.instagram.com/andyshaarkunst"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.36319,
+    "lng": 9.747922,
+    "facebook": "https://www.facebook.com/Andys-Haarkunst-927053997456659",
+    "embed": true
+  },
+  {
+    "id": "hair-cut-hannover",
+    "name": "Hair Cut",
+    "area": "hannover",
+    "address": "Bemeroder Rathausplatz 4, 30539 Hannover",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://hair-cut-bemerode.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 522067",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hair-cut-bemerode.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.346725,
+    "lng": 9.82842
+  },
+  {
+    "id": "kaya-hair-design-hannover",
+    "name": "Kaya Hair Design",
+    "area": "hannover",
+    "address": "Bödekerstraße 83, 30161 Hannover",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.kayahairdesign.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 2354123",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt Styling *",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt selber stylen *",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt *",
+        "amount": 44,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kayahairdesign.de/",
+    "sourceUrls": [
+      "https://kayahairdesign.de/",
+      "https://www.instagram.com/kaya_hair_design"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.388252,
+    "lng": 9.750476
+  },
+  {
+    "id": "diamonds-nails-more-hannover",
+    "name": "Diamonds Nails & More",
+    "area": "hannover",
+    "address": "Podbielskistraße 27, 30163 Hannover",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.diamonds-hannover.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/diamonds-nails-more-30163-hannover",
+    "bookingPlatform": "planity",
+    "phone": "+49 511 37062257",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre „Classic”",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Spa-Maniküre",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Japanische Maniküre",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Hydrafacial™ Skin Deluxe",
+        "amount": 215.9,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Hydrafacial™ Lymphtherapie Upgrade",
+        "amount": 69.9,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Hydrafacial™ Led-Lichttherapie",
+        "amount": 99.9,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://diamonds-hannover.de/preise/",
+    "sourceUrls": [
+      "https://diamonds-hannover.de/",
+      "https://www.instagram.com/diamonds_nails_and_more"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.39069,
+    "lng": 9.753872,
+    "embed": true
+  },
+  {
+    "id": "glamour-nails-cosmetics-hannover",
+    "name": "Glamour Nails & Cosmetics",
+    "area": "hannover",
+    "address": "Zietenstraße 1, 30163 Hannover",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nails-glamour.de/",
+    "bookingUrl": "https://glamour-nails-und-cosmetic.salonized.com/services?layout=embed",
+    "bookingPlatform": "other",
+    "phone": "+49 511 56964267",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nails-glamour.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.391991,
+    "lng": 9.73681,
+    "facebook": "https://www.facebook.com/profile.php?id=100054488288062",
+    "embed": true
+  },
+  {
+    "id": "fingernagelstudio-hannover",
+    "name": "Fingernagelstudio Hannover",
+    "area": "hannover",
+    "address": "Tiergartenstr. 95, 30559 Hannover",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.fingernagelstudio-hannover.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 512409",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fingernagelstudio-hannover.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.360935,
+    "lng": 9.829334
+  },
+  {
+    "id": "gold-rush-cosmetics-permanent-makeup-hannover",
+    "name": "Gold Rush Cosmetics & Permanent Makeup",
+    "area": "hannover",
+    "address": "Knochenhauerstraße 27, 30159 Hannover",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.goldrausch-kosmetik-hannover.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 2607466",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.goldrausch-beauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.372486,
+    "lng": 9.733857,
+    "facebook": "https://www.facebook.com/goldrausch.kosmetik"
+  },
+  {
+    "id": "permanent-make-up-nalan-hannover",
+    "name": "Permanent Make-up Nalan",
+    "area": "hannover",
+    "address": "Königstraße 37, 30175 Hannover",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.nalan-hannover.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 38876400",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Hydrafacial™ Basic",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Hydrafacial™ Plus",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Hydrafacial™ Anti Aging",
+        "amount": 200,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nalan-hannover.de/preise",
+    "sourceUrls": [
+      "https://www.nalan-hannover.de/",
+      "https://www.instagram.com/permanent_make_up_nalan"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.376942,
+    "lng": 9.750995,
+    "facebook": "https://www.facebook.com/permanentmakeupnalan"
+  },
+  {
+    "id": "siam-spa-hannover",
+    "name": "Siam Spa",
+    "area": "hannover",
+    "address": "Celler Straße 83, 30161 Hannover",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.spa-siam.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 96768580",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.spa-siam.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.385494,
+    "lng": 9.746125
+  },
+  {
+    "id": "me-massage-hannover",
+    "name": "Me Massage",
+    "area": "hannover",
+    "address": "Große Pfahlstraße 12, 30161 Hannover",
+    "services": [
+      "massage"
+    ],
+    "website": "https://me-massage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 28003965",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://me-massage.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.382774,
+    "lng": 9.74916
+  },
+  {
+    "id": "chaba-thai-massages-hannover",
+    "name": "Chaba Thai Massages",
+    "area": "hannover",
+    "address": "Nelkenstraße 32, 30167 Hannover",
+    "services": [
+      "massage"
+    ],
+    "website": "http://chaba-thaimassage.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wila-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.383823,
+    "lng": 9.724992,
+    "facebook": "https://www.facebook.com/WilaThaimassage"
+  },
+  {
+    "id": "take-a-break-events-hannover",
+    "name": "Take A Break Events",
+    "area": "hannover",
+    "address": "Sutelstr. 26, 30659 Hannover",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.balance-institute.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 481536",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion Basic",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion Clasic",
+        "amount": 81,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion Relax",
+        "amount": 96,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.balance-institute.de/kosmetik",
+    "sourceUrls": [
+      "https://www.balance-institute.de/",
+      "https://www.instagram.com/balanceinstitute"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.415459,
+    "lng": 9.796996,
+    "facebook": "https://www.facebook.com/balanceinstitute"
+  },
+  {
+    "id": "palida-thaimassage-hannover",
+    "name": "Palida Thaimassage",
+    "area": "hannover",
+    "address": "Goethestraße 15, 30169 Hannover",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.palidahannover.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 160 8009385",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.palidahannover.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.374699,
+    "lng": 9.730402
+  },
+  {
+    "id": "sabai-dee-traditionelle-thaimassage-hannover",
+    "name": "Sabai Dee Traditionelle Thaimassage",
+    "area": "hannover",
+    "address": "Isernhagener Straße 30, 30161 Hannover",
+    "services": [
+      "massage"
+    ],
+    "website": "https://sabai-dee.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sabai-dee.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.389305,
+    "lng": 9.738285,
+    "facebook": "https://www.facebook.com/sabai.dee.hannover"
+  },
+  {
+    "id": "corpora-hannover",
+    "name": "Corpora",
+    "area": "hannover",
+    "address": "Stephanusstraße 11, 30449 Hannover",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.corpora-naturkosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 443319",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Spezielle Gesichtsbehandlung",
+        "amount": 79,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.corpora-naturkosmetik.de/behandlungen/",
+    "sourceUrls": [
+      "https://www.corpora-naturkosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.368549,
+    "lng": 9.714314
+  },
+  {
+    "id": "alga-art-of-cosmetic-hannover",
+    "name": "Alga - Art of Cosmetic",
+    "area": "hannover",
+    "address": "Hannoversche Str. 94, 30627 Hannover",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://algastudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 73680389",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Ganzkörpermassage 60 Min",
+        "amount": 92,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://algastudio.de/preisliste/",
+    "sourceUrls": [
+      "https://algastudio.de/",
+      "https://www.instagram.com/algastudio.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.386345,
+    "lng": 9.83289,
+    "facebook": "https://www.facebook.com/246695849079962"
+  },
+  {
+    "id": "herrensalon-prinz-hannover",
+    "name": "Herrensalon Prinz",
+    "area": "hannover",
+    "address": "Noltestraße 2, 30451 Hannover",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.herrensalonprinz.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://herrensalonprinz.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.372044,
+    "lng": 9.70552
+  },
+  {
+    "id": "the-herrensalon-hannover",
+    "name": "The Herrensalon",
+    "area": "hannover",
+    "address": "Deisterstraße 38, 30449 Hannover",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.the-herrensalon.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 22027859",
+    "prices": [
+      {
+        "service": "barbershop",
+        "label": "Herrenhaarschnitt: EUR",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Herrenhaarschnitt inklusive Waschen: EUR",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Maschinenschnitt: EUR",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://the-herrensalon.de/",
+    "sourceUrls": [
+      "https://the-herrensalon.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.365204,
+    "lng": 9.71831,
+    "facebook": "https://www.facebook.com/457365261734853"
+  },
+  {
+    "id": "beauty-nails-hannover",
+    "name": "Beauty Nails - Hannover",
+    "area": "hannover",
+    "address": "Knochenhauerstr. 21, 30159 Hannover",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 37474240",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/226311780561802"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.37286,
+    "lng": 9.73363,
+    "facebook": "https://www.facebook.com/226311780561802",
+    "openData": true
+  },
+  {
+    "id": "cl-nails-hannover",
+    "name": "CL Nails",
+    "area": "hannover",
+    "address": "Limburgstraße 8, 30159 Hannover",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 511 6050201",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/171003766254469"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.374737,
+    "lng": 9.734347,
+    "facebook": "https://www.facebook.com/171003766254469",
+    "openData": true
+  }
+]

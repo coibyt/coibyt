@@ -5,7 +5,7 @@ import { ImagePlus, Loader2, Star, X } from "lucide-react";
 import { shrinkPhoto } from "@/lib/shrink-photo";
 import { MAX_REVIEW_PHOTOS, MAX_REVIEW_VIDEO, REVIEW_STICKERS, type ReviewSticker } from "@/lib/listings/review-stickers";
 
-type Lang = "vi" | "en" | "fi";
+type Lang = "vi" | "en" | "fi" | "de";
 
 const TEXT = {
   vi: {
@@ -98,6 +98,36 @@ const TEXT = {
       FAILED: "Lähetys ei onnistunut. Yritä uudelleen.",
     },
   },
+  de: {
+    rating: "Wie viele Sterne geben Sie?",
+    stars: (n: number) => (n === 1 ? "1 Stern" : `${n} Sterne`),
+    nickname: "Spitzname",
+    email: "E-Mail",
+    emailHide: "E-Mail verbergen",
+    emailShow: "E-Mail anzeigen",
+    review: "Ihre Bewertung (optional)",
+    comment: "Ihr Kommentar",
+    icons: "Emoji hinzufügen",
+    sticker: "Sticker auswählen (optional)",
+    media: "Fotos oder ein Video hinzufügen",
+    mediaHint: "Bis zu 3 Fotos und ein Video mit 50 MB",
+    photos: "Fotos hinzufügen (bis zu 3)",
+    remove: "Entfernen",
+    sendReview: "Bewertung veröffentlichen",
+    sendComment: "Kommentar veröffentlichen",
+    sending: "Wird gesendet…",
+    errors: {
+      RATING: "Bitte wählen Sie die Sterne aus.",
+      EMPTY: "Bitte schreiben Sie einen Kommentar, wählen Sie einen Sticker oder fügen Sie ein Foto hinzu.",
+      MONTH: "Mit dieser E-Mail wurde der Salon diesen Monat schon bewertet. Nächsten Monat können Sie ihn wieder bewerten.",
+      LINK: "Spitzname und Text dürfen keine Links enthalten.",
+      PHOTO: "Dieses Foto lässt sich nicht verwenden. Bitte versuchen Sie ein anderes.",
+      VIDEO: "Dieses Video lässt sich nicht verwenden. Es muss MP4, MOV oder WebM sein, höchstens 50 MB.",
+      VIDEO_FULL: "Wir können gerade keine weiteren Videos annehmen. Bitte senden Sie Ihre Bewertung ohne Video.",
+      LATER: "Das waren viele Beiträge. Bitte versuchen Sie es in einer Stunde noch einmal.",
+      FAILED: "Das Senden hat nicht geklappt. Bitte versuchen Sie es noch einmal.",
+    },
+  },
 } as const;
 type ErrorCode = keyof (typeof TEXT)["vi"]["errors"];
 
@@ -120,6 +150,12 @@ const PHRASES = {
     bad: ["Lopputulos ei miellyttänyt", "Pitkä odotus", "Palvelu ei ollut ystävällistä", "Siisteydessä parannettavaa", "Hieman kallis", "Ei kestänyt", "Vähän neuvontaa", "Kovakourainen käsittely"],
     goodTitle: "Mistä pidit?",
     badTitle: "Mitä voisi parantaa?",
+  },
+  de: {
+    good: ["Tolles Ergebnis", "Freundliches Team", "Sauber", "Pünktlich", "Faire Preise", "Schönes Ambiente", "Gute Beratung", "Sanfte Behandlung"],
+    bad: ["Ergebnis nicht überzeugend", "Lange Wartezeit", "Nicht freundlich", "Nicht sauber genug", "Etwas teuer", "Hielt nicht lange", "Wenig Beratung", "Zu grob"],
+    goodTitle: "Was hat Ihnen gefallen?",
+    badTitle: "Was könnte besser sein?",
   },
 } as const;
 

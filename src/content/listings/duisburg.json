@@ -1,0 +1,1205 @@
+[
+  {
+    "id": "haarstudio-leonhard-duisburg",
+    "name": "Haarstudio Leonhard",
+    "area": "duisburg",
+    "address": "Jägerstraße 49, 47166 Duisburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarstudio-leonhard.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 559059",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damen - Haarschnitt",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://haarstudio-leonhard.de/preise",
+    "sourceUrls": [
+      "https://haarstudio-leonhard.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.490044,
+    "lng": 6.768749
+  },
+  {
+    "id": "la-differenza-hairstyling-duisburg",
+    "name": "La Differenza Hairstyling",
+    "area": "duisburg",
+    "address": "Halener Straße 81, 47198 Duisburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.ladifferenza-hairstyling.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 20663999533",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ladifferenza-hairstyling.de/",
+      "https://www.instagram.com/about"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.461407,
+    "lng": 6.692213
+  },
+  {
+    "id": "la-biosthetique-angelo-hairstyle-duisburg",
+    "name": "La Biosthétique Angelo Hairstyle",
+    "area": "duisburg",
+    "address": "Rheinpreußenstraße 64, 47198 Duisburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairstyle-angelo.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 206630723",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hairstyle-angelo.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.447514,
+    "lng": 6.690191
+  },
+  {
+    "id": "friseur-kleinen-duisburg",
+    "name": "Friseur Kleinen",
+    "area": "duisburg",
+    "address": "Semmeringstraße 2, 47249 Duisburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-kleinen.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 729233",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damenschnitt und Style",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarfarbe + Pflege",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen + Pflege",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-kleinen.com/",
+    "sourceUrls": [
+      "https://www.friseur-kleinen.com/",
+      "https://www.instagram.com/friseur_kleinen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.384682,
+    "lng": 6.77736
+  },
+  {
+    "id": "kunstraum-friseure-duisburg",
+    "name": "Kunstraum Friseure",
+    "area": "duisburg",
+    "address": "Lenzmannstraße 12, 47051 Duisburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.kunstraum-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 2892677",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden / Fönen M",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden / Fönen L",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 42,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kunstraum-friseure.de/",
+    "sourceUrls": [
+      "https://www.kunstraum-friseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.431313,
+    "lng": 6.768127,
+    "facebook": "https://www.facebook.com/pages/Kunstraum-Friseure/172570759602643"
+  },
+  {
+    "id": "friseur-lotze-duisburg",
+    "name": "Friseur Lotze",
+    "area": "duisburg",
+    "address": "Angermunder Straße 6, 47269 Duisburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-lotze.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseur-lotze.de/",
+      "https://www.instagram.com/friseur_lotze"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.364491,
+    "lng": 6.778389,
+    "facebook": "https://www.facebook.com/people/Fris%C3%B6r-Lotze/100052160749896"
+  },
+  {
+    "id": "haargenau-bei-suzan-duisburg",
+    "name": "Haargenau Bei Suzan",
+    "area": "duisburg",
+    "address": "Hildegard-Bienen-Straße 1, 47179 Duisburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://haargenau-suzan.edan.io/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 481011",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://haargenau-suzan.edan.io/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.526119,
+    "lng": 6.741831
+  },
+  {
+    "id": "friseur-turnsek-duisburg",
+    "name": "Friseur Turnsek",
+    "area": "duisburg",
+    "address": "Ruhrorter Straße 10, 47198 Duisburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-turnsek.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 20668966",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 26.5,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Neuhaarschnitt",
+        "amount": 35.5,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Finish",
+        "amount": 36.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://friseur-turnsek.de/",
+    "sourceUrls": [
+      "https://friseur-turnsek.de/",
+      "https://www.instagram.com/friseur_turnsek"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.45369,
+    "lng": 6.712619,
+    "facebook": "https://www.facebook.com/pages/category/Hair-Salon/Friseur-Turnsek-2163178510433650"
+  },
+  {
+    "id": "friseur-kersken-duisburg",
+    "name": "Friseur Kersken",
+    "area": "duisburg",
+    "address": "Kaiserstraße 69, 47229 Duisburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://friseur-kersken.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2065411790",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfärbung",
+        "amount": 38,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://friseur-kersken.de/",
+    "sourceUrls": [
+      "https://friseur-kersken.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.392735,
+    "lng": 6.707693,
+    "facebook": "https://www.facebook.com/FriseurKerskenDuisburg"
+  },
+  {
+    "id": "ph-friseure-duisburg",
+    "name": "Ph-friseure",
+    "area": "duisburg",
+    "address": "Philosophenweg 17C, 47051 Duisburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.ph-friseure.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 2983535",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ph-friseure.de/",
+      "https://www.instagram.com/phfriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.439808,
+    "lng": 6.767892
+  },
+  {
+    "id": "frischeur-salon-barbier-gunes-duisburg",
+    "name": "Frischeur Salon & Barbier Gunes",
+    "area": "duisburg",
+    "address": "Brückelstraße 6, 47137 Duisburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon-guenes.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 4105724",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-guenes.de/",
+      "https://www.instagram.com/salon_guenes_meiderich"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.469414,
+    "lng": 6.780544,
+    "facebook": "https://www.facebook.com/salonguenes"
+  },
+  {
+    "id": "haarschneideteam-neuhaus-duisburg",
+    "name": "Haarschneideteam Neuhaus",
+    "area": "duisburg",
+    "address": "Großenbaumer Allee 27, 47269 Duisburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.friseur-in-duisburg.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 711111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseur-in-duisburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.366989,
+    "lng": 6.77856,
+    "facebook": "https://www.facebook.com/1342995035747335"
+  },
+  {
+    "id": "haarscharf-friseursalon-duisburg",
+    "name": "Haarscharf Friseursalon Duisburg",
+    "area": "duisburg",
+    "address": "Münchener Str. 55, 47249 Duisburg",
+    "services": [
+      "friseur",
+      "make-up"
+    ],
+    "website": "http://www.haarscharf-duisburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 6049408",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 180,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Damenschnitt",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Make-up",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Tages-Make-up",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Abend-Make-up",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.haarscharf-duisburg.de/",
+    "sourceUrls": [
+      "https://www.haarscharf-duisburg.de/",
+      "https://www.instagram.com/haarscharf.duisburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.384373,
+    "lng": 6.764876,
+    "facebook": "https://www.facebook.com/haarscharf.duisburg"
+  },
+  {
+    "id": "maxheim-team-der-friseur-duisburg",
+    "name": "Maxheim Team der Friseur",
+    "area": "duisburg",
+    "address": "Schulstraße 4, 47199 Duisburg",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://friseurmaxheim.de/",
+    "bookingUrl": "https://friseurmaxheim.belbo.com/termin",
+    "bookingPlatform": "other",
+    "phone": "+49 284180383",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseurmaxheim.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.494259,
+    "lng": 6.679273,
+    "facebook": "https://www.facebook.com/1526242784363969",
+    "embed": true
+  },
+  {
+    "id": "kala-nui-wellness-und-kosmetik-duisburg",
+    "name": "Kala-nui Wellness Und Kosmetik",
+    "area": "duisburg",
+    "address": "Ruhrorter Straße 15, 47059 Duisburg",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://www.kala-nui.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 48801862",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kala-nui.de",
+      "https://www.instagram.com/kalanuiwellness"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.438301,
+    "lng": 6.755071,
+    "facebook": "https://www.facebook.com/Kala-Nui-Wellness-Kosmetik-by-Tatiana-Gatez-100872142506486"
+  },
+  {
+    "id": "helena-cosmetic-duisburg",
+    "name": "Helena Cosmetic",
+    "area": "duisburg",
+    "address": "Friedrich-Ebert-Straße 133, 47179 Duisburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.helena-cosmetic.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/helena-cosmetic-47179-duisburg",
+    "bookingPlatform": "planity",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://helena-cosmetic.de/preise/",
+    "sourceUrls": [
+      "https://helena-cosmetic.de/",
+      "https://www.instagram.com/helenacosmetic"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.523338,
+    "lng": 6.742474,
+    "facebook": "https://www.facebook.com/Helena.Cosmetic.Duisburg",
+    "embed": true
+  },
+  {
+    "id": "baan-thai-wellness-duisburg",
+    "name": "Baan Thai Wellness",
+    "area": "duisburg",
+    "address": "Altenbrucher Damm 15, 47249 Duisburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.baanthai-wellness.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 48800360",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://baanthai-wellness.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.375015,
+    "lng": 6.760474
+  },
+  {
+    "id": "samui-thaimassage-duisburg",
+    "name": "Samui Thaimassage",
+    "area": "duisburg",
+    "address": "Sternbuschweg 2, 47057 Duisburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.samui-thaimassage-du.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 34669674",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle Thaimassage 60 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thaiölmassage 60 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromaölmassage 60 min",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.samui-thaimassage-du.de/Leistungen/",
+    "sourceUrls": [
+      "http://www.samui-thaimassage-du.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.432953,
+    "lng": 6.796206
+  },
+  {
+    "id": "avathai-massage-wellness-duisburg",
+    "name": "Avathai Massage & Wellness",
+    "area": "duisburg",
+    "address": "Friedrich-Ebert-Str. 33, 47226 Duisburg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.avathai.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 20656879304",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.avathai.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.411858,
+    "lng": 6.712084
+  },
+  {
+    "id": "andaman-duisburg",
+    "name": "Andaman",
+    "area": "duisburg",
+    "address": "Mülheimer Straße 109, 47058 Duisburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.andaman.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 5707099",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.andaman.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.432999,
+    "lng": 6.788999,
+    "facebook": "https://www.facebook.com/andamandortmund"
+  },
+  {
+    "id": "wellness-china-massage-duisburg-bissingheim-duisburg",
+    "name": "Wellness China Massage Duisburg-bissingheim",
+    "area": "duisburg",
+    "address": "Am Brunnen 2, 47279 Duisburg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://wellness-china-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 171 8131081",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://wellness-china-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.392311,
+    "lng": 6.811433
+  },
+  {
+    "id": "tukta-thai-massage-duisburg",
+    "name": "Tukta Thai Massage",
+    "area": "duisburg",
+    "address": "Bahnhofstraße 224, 47178 Duisburg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://duisburger-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 4846829",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://duisburger-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.534683,
+    "lng": 6.724083
+  },
+  {
+    "id": "orchidee-wellness-duisburg",
+    "name": "Orchidee Wellness",
+    "area": "duisburg",
+    "address": "Schwanenstraße 27, 47051 Duisburg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://pettythailady.wixsite.com/orchidee-duisburg/kontakt",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pettythailady.wixsite.com/orchidee-duisburg/kontakt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.435295,
+    "lng": 6.75944,
+    "facebook": "https://www.facebook.com/wix"
+  },
+  {
+    "id": "madelaine-cosmetics-duisburg",
+    "name": "Madelaine Cosmetics",
+    "area": "duisburg",
+    "address": "Van-Gogh-Straße 44, 47228 Duisburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.madelaine-cosmetics.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2065425505",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.madelaine-cosmetics.de/",
+      "https://www.instagram.com/madelaine_cosmetics"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.415573,
+    "lng": 6.665035,
+    "facebook": "https://www.facebook.com/Madelaine-Cosmetics-Naildesign-1420471611582693"
+  },
+  {
+    "id": "nagelstudio-engelstaub-duisburg",
+    "name": "Nagelstudio Engelstaub",
+    "area": "duisburg",
+    "address": "Lüderitzallee 52, 47249 Duisburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nagelstudio-engelstaub.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 39593236",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nagelstudio-engelstaub-duisburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.373955,
+    "lng": 6.764528,
+    "facebook": "https://www.facebook.com/profile.php?id=100056806726670"
+  },
+  {
+    "id": "kerstin-s-nail-and-wellness-oase-duisburg",
+    "name": "Kerstin's Nail and Wellness Oase",
+    "area": "duisburg",
+    "address": "Styrumer Str. 44, 47138 Duisburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.kerstinjaved.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 4104745",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre ohne Handbad",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kerstinjaved.de/?page_id=212",
+    "sourceUrls": [
+      "https://kerstinjaved.de/",
+      "https://www.instagram.com/kerstinjaved.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.465111,
+    "lng": 6.80687,
+    "facebook": "https://www.facebook.com/KerstinsNailAndWellnessOase"
+  },
+  {
+    "id": "le-beauty-palace-duisburg",
+    "name": "Le Beauty Palace",
+    "area": "duisburg",
+    "address": "Königstraße 39, 47051 Duisburg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://lebeautypalace.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 93556655",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lebeautypalace.de/",
+      "https://www.instagram.com/lebeautypalace"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.432724,
+    "lng": 6.770646,
+    "facebook": "https://www.facebook.com/Lebeautypalace"
+  },
+  {
+    "id": "kosmetikstudio-marciniak-duisburg",
+    "name": "Kosmetikstudio Marciniak - Duisburg",
+    "area": "duisburg",
+    "address": "Grabenstraße 106, 47057 Duisburg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikstudio-marciniak.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 171 9688787",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Gelnägel Verstärkung",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Kosmetikbehandlung 1h",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Ausreinigung",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 215,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kosmetikstudio-marciniak.de/preise/",
+    "sourceUrls": [
+      "https://kosmetikstudio-marciniak.de/",
+      "https://www.instagram.com/jessicamarciniak.skinandmore"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.426556,
+    "lng": 6.787883
+  },
+  {
+    "id": "naturkosmetik-rumeln-duisburg",
+    "name": "Naturkosmetik Rumeln",
+    "area": "duisburg",
+    "address": "Bergwerksstraße 35, 47239 Duisburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.naturkosmetik-rumeln.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2151524701",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling Gesicht",
+        "amount": 104,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Mikrodermabrasion Gesicht",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Shorty Gesichtsbehandlung",
+        "amount": 64,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.naturkosmetik-rumeln.de/gesichtsbehandlung/",
+    "sourceUrls": [
+      "https://www.naturkosmetik-rumeln.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.394958,
+    "lng": 6.667175
+  },
+  {
+    "id": "beauty-loft-duisburg",
+    "name": "Beauty Loft Duisburg",
+    "area": "duisburg",
+    "address": "Albert-Hahn-Straße 25, 47269 Duisburg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://Beautyloft-Duisburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 56646339",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Trockenhaarschnitt",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen / legen / föhnen",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen / schneiden / föhnen",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyloft-duisburg.de/friseur",
+    "sourceUrls": [
+      "https://www.beautyloft-duisburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.365654,
+    "lng": 6.776585,
+    "facebook": "https://www.facebook.com/FritscheCosmetics"
+  },
+  {
+    "id": "sanye-haar-kosmetik-duisburg",
+    "name": "Sanye Haar & Kosmetik",
+    "area": "duisburg",
+    "address": "Duissernplatz 1, 47051 Duisburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://sanye-haar.de",
+    "bookingUrl": "https://www.treatwell.de/ort/sanye-haar-und-kosmetik/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 203 331937",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen",
+        "amount": 39,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://sanye-haar.de",
+    "sourceUrls": [
+      "http://sanye-haar.de",
+      "https://www.instagram.com/sanyehaarkosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.43787,
+    "lng": 6.78016,
+    "facebook": "https://www.facebook.com/sanyehaar",
+    "embed": false
+  },
+  {
+    "id": "aw-kosmetik-duisburg",
+    "name": "AW Kosmetik",
+    "area": "duisburg",
+    "address": "Am Neuen Angerbach 28, 47259 Duisburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.awkosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 7585220",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.awkosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.366409,
+    "lng": 6.739762,
+    "facebook": "https://www.facebook.com/458311940906862"
+  },
+  {
+    "id": "cosmedcenter-duisburg",
+    "name": "Cosmedcenter",
+    "area": "duisburg",
+    "address": "Bürgerstraße 15, 47057 Duisburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.cosmedcenter.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 3176951",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.cosmedcenter.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.427338,
+    "lng": 6.793008
+  },
+  {
+    "id": "kosmetik-fusspflege-gina-kallies-duisburg",
+    "name": "Kosmetik & Fußpflege Gina Kallies",
+    "area": "duisburg",
+    "address": "Barbarastraße 94, 47167 Duisburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.gina-kallies.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 47987902",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gina-kallies.de/kosmetik/aquafacial/",
+    "sourceUrls": [
+      "https://www.gina-kallies.de/",
+      "https://www.instagram.com/kosmetik_fusspflege_kallies"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.495514,
+    "lng": 6.794572,
+    "facebook": "https://www.facebook.com/kosmetik.fusspflege.kallies"
+  },
+  {
+    "id": "beautymed-duisburg",
+    "name": "Beautymed Duisburg",
+    "area": "duisburg",
+    "address": "Koloniestraße 88, 47057 Duisburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.beautymedduisburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 34685777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautymedduisburg.de/",
+      "https://www.instagram.com/beautymedduisburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.422138,
+    "lng": 6.781959,
+    "facebook": "https://www.facebook.com/beautymedduisburg"
+  },
+  {
+    "id": "facework-make-up-entertainment-duisburg",
+    "name": "Facework Make-up & Entertainment",
+    "area": "duisburg",
+    "address": "Arlberger Straße 15, 47249 Duisburg",
+    "services": [
+      "make-up"
+    ],
+    "website": "http://www.facework-makeup.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 71862133",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facework-makeup.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.382668,
+    "lng": 6.769562
+  },
+  {
+    "id": "bosporus-herrensalon-duisburg",
+    "name": "Bosporus Herrensalon",
+    "area": "duisburg",
+    "address": "Friedrich-Alfred-Straße 100, 47226 Duisburg",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.friseurbosporus.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 206558156",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt, Waschen & Föhnen",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Maschinenhaarschnitt",
+        "amount": 16,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt, Waschen & Föhnen",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.friseurbosporus.de",
+    "sourceUrls": [
+      "http://www.friseurbosporus.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.408592,
+    "lng": 6.717955,
+    "facebook": "https://www.facebook.com/1436032209992830"
+  },
+  {
+    "id": "mareike-lashes-duisburg",
+    "name": "Mareike Lashes",
+    "area": "duisburg",
+    "address": "Düsseldorfer Landstraße 157, 47249 Duisburg",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "https://mareikelashes.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "1:1 / Classic",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mareikelashes.de/",
+    "sourceUrls": [
+      "https://www.mareikelashes.de/",
+      "https://www.instagram.com/mareike_lashes"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.378124,
+    "lng": 6.759611,
+    "facebook": "https://www.facebook.com/1971640073058072"
+  },
+  {
+    "id": "cali-nails-duisburg-citypalais-duisburg",
+    "name": "Cali Nails Duisburg CityPalais",
+    "area": "duisburg",
+    "address": "Königstraße 39, 47051 Duisburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 7137669",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/340397435974866"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.43264,
+    "lng": 6.770717,
+    "facebook": "https://www.facebook.com/340397435974866",
+    "openData": true
+  },
+  {
+    "id": "lady-code-nails-duisburg",
+    "name": "Lady Code Nails",
+    "area": "duisburg",
+    "address": "Königstraße 63-65, 47051 Duisburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 98426789",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1538175559821736"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.432472,
+    "lng": 6.773057,
+    "facebook": "https://www.facebook.com/1538175559821736",
+    "openData": true
+  },
+  {
+    "id": "magic-nails-duisburg",
+    "name": "Magic Nails",
+    "area": "duisburg",
+    "address": "Sonnenwall 25, 47051 Duisburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 203 36357977",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/405446842837169"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.432541,
+    "lng": 6.763153,
+    "facebook": "https://www.facebook.com/405446842837169",
+    "openData": true
+  }
+]

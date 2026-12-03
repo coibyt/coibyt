@@ -61,6 +61,17 @@ const T = {
     other: "Muut maat",
     salons: (n: number) => `${n} salonkia`,
   },
+  de: {
+    eyebrow: "VaraaAi-Karte",
+    title: "Salons in Ihrer Nähe",
+    sub: "Alle Salons auf der Karte, mit Preisen. Tippen Sie auf einen Salon, um ihn anzusehen und zu buchen.",
+    near: "In meiner Nähe",
+    locating: "Standort wird gesucht…",
+    denied: "Standort nicht verfügbar. Bitte erlauben Sie den Standortzugriff im Browser.",
+    list: "Liste ansehen",
+    other: "Andere Länder",
+    salons: (n: number) => `${n} Salons`,
+  },
 } as const;
 
 function km(a: [number, number], b: [number, number]) {
@@ -81,7 +92,7 @@ export function HomeMap({
   /** The visitor's country: only its cities show until "Other countries" is tapped. */
   country: string | null;
 }) {
-  const lang = locale === "fi" || locale === "en" ? locale : "vi";
+  const lang = locale === "fi" || locale === "en" || locale === "de" ? locale : "vi";
   const t = T[lang];
   const [city, setCity] = useState(cities.find((c) => c.market === initial)?.market ?? cities[0]?.market);
   const [visible, setVisible] = useState(false);

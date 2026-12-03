@@ -1,0 +1,3689 @@
+[
+  {
+    "id": "andre-haarstudio-koeln",
+    "name": "André Haarstudio",
+    "area": "koeln",
+    "address": "Severinstraße 82, 50678 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.andre-haarstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 316200",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen/ Schneiden/ Stylen",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Maschienhaarschnitt",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 90,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://andre-haarstudio.de/leistungen-und-preise/",
+    "sourceUrls": [
+      "https://andre-haarstudio.de/",
+      "https://www.instagram.com/andrehaarstudiokoeln"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.925667,
+    "lng": 6.958383,
+    "facebook": "https://www.facebook.com/ANDRE.Haarstudio"
+  },
+  {
+    "id": "never-monday-hairdresser-koeln",
+    "name": "Never Monday. Hairdresser",
+    "area": "koeln",
+    "address": "Wittgensteinstraße 35, 50931 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.nevermonday-hairdresser.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 44,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Globalfarbe",
+        "amount": 79,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nevermonday-hairdresser.de/speisekarte",
+    "sourceUrls": [
+      "https://www.nevermonday-hairdresser.de/",
+      "https://www.instagram.com/nevermonday.hairdresser"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.928654,
+    "lng": 6.91212,
+    "facebook": "https://www.facebook.com/nevermondayhairdresser"
+  },
+  {
+    "id": "we-love-hair-koeln",
+    "name": "We Love Hair",
+    "area": "koeln",
+    "address": "Domstraße 91, 50668 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://we-love-hair.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 1393929",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://we-love-hair.net/",
+      "https://www.instagram.com/welovehair_koeln",
+      "https://www.tiktok.com/@welovehair_koeln"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.949623,
+    "lng": 6.959099,
+    "facebook": "https://www.facebook.com/WeLoveHairByBiancaMandy"
+  },
+  {
+    "id": "hairstudio-haar-ibo-koeln",
+    "name": "Hairstudio Haar-ibo",
+    "area": "koeln",
+    "address": "Peterstraße 13, 50676 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.haar-ibo.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 71560040",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Strähnen Folie/ Freehand Oberkopf",
+        "amount": 74,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen Halber Kopf",
+        "amount": 84,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen Ganzer Kopf",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.haar-ibo.de/preise",
+    "sourceUrls": [
+      "https://www.haar-ibo.de/",
+      "https://www.instagram.com/haar_ibo"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.933361,
+    "lng": 6.949529,
+    "facebook": "https://www.facebook.com/Hairstudio.Haar.Ibo"
+  },
+  {
+    "id": "enter-hairdressers-koeln",
+    "name": "ENTER Hairdressers",
+    "area": "koeln",
+    "address": "Friesenwall 118, 50672 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.enter-hairdressers.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 175 4413970",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen / Schneiden /Föhnen kurze Haare",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen / Schneiden /Föhnen",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Folien Strähnen",
+        "amount": 90,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.enter-hairdressers.de/",
+    "sourceUrls": [
+      "https://www.enter-hairdressers.de/",
+      "https://www.instagram.com/enter_hairdressers"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.940998,
+    "lng": 6.941425,
+    "facebook": "https://www.facebook.com/191215091071441"
+  },
+  {
+    "id": "kosmos-hair-koeln",
+    "name": "Kosmos Hair",
+    "area": "koeln",
+    "address": "Schillingstraße 16, 50670 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.kosmoshair.de",
+    "bookingUrl": "https://www.phorest.com/salon/kosmoshairkaratzia",
+    "bookingPlatform": "other",
+    "phone": "+49 221 736523",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Coloration Ansatz",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmoshair.de/",
+    "sourceUrls": [
+      "https://kosmoshair.de/",
+      "https://www.instagram.com/kosmoshair_cologne"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.951694,
+    "lng": 6.956457,
+    "facebook": "https://www.facebook.com/profile.php?id=100063838290687",
+    "embed": true
+  },
+  {
+    "id": "die-friseure-koeln",
+    "name": "Die Friseure Köln",
+    "area": "koeln",
+    "address": "Dürener Straße 234, 50931 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.die-friseure-koeln.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 402414",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt S",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen oder Legen S",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt L",
+        "amount": 54,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://die-friseure-koeln.de/preise/",
+    "sourceUrls": [
+      "https://die-friseure-koeln.de/",
+      "https://www.instagram.com/die_friseure_koeln",
+      "https://www.tiktok.com/@diefriseurekoeln"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.928444,
+    "lng": 6.910889,
+    "facebook": "https://www.facebook.com/diefriseurekoeln"
+  },
+  {
+    "id": "je-suis-hair-and-make-up-art-koeln",
+    "name": "Je Suis Hair And Make Up Art",
+    "area": "koeln",
+    "address": "Cranachstraße 2, 50733 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.jesuis-hairstyle.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 16875035",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Komplettfarbe",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ombre / Balayage",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://jesuis-hairstyle.de/preisliste/",
+    "sourceUrls": [
+      "https://jesuis-hairstyle.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.961243,
+    "lng": 6.95395
+  },
+  {
+    "id": "bergrath-friseureinkauf-koeln",
+    "name": "Bergrath Friseureinkauf",
+    "area": "koeln",
+    "address": "Max-Planck-Straße 19, 50858 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.bergrath-shop.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 2234603950",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bergrath.shop/",
+      "https://www.instagram.com/bergrath_friseureinkauf"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.92049,
+    "lng": 6.848294,
+    "facebook": "https://www.facebook.com/bergrath.friseureinkauf"
+  },
+  {
+    "id": "liebe-zum-detail-koeln",
+    "name": "Liebe Zum Detail",
+    "area": "koeln",
+    "address": "Bismarckstraße 70, 50672 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.liebezumdetail.koeln/",
+    "bookingUrl": "https://www.studiobookr.com/liebe-zum-detail-41695",
+    "bookingPlatform": "other",
+    "phone": "+49 221 50803610",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage+gloss+schutz",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Färben",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://liebezumdetail.koeln/",
+    "sourceUrls": [
+      "https://liebezumdetail.koeln/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.940502,
+    "lng": 6.933036,
+    "embed": true
+  },
+  {
+    "id": "hair-by-serpil-koeln",
+    "name": "Hair By Serpil",
+    "area": "koeln",
+    "address": "Niehler Straße 166, 50733 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairbyserpil.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 16838009",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden & fönen",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarfärben",
+        "amount": 27,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haarfärben Ansatz",
+        "amount": 23,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://hairbyserpil.de/",
+    "sourceUrls": [
+      "http://hairbyserpil.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.967918,
+    "lng": 6.959172,
+    "facebook": "https://www.facebook.com/hairbyserpil"
+  },
+  {
+    "id": "die-schnitttalente-koeln",
+    "name": "Die Schnitttalente",
+    "area": "koeln",
+    "address": "René-Magritte-Promenade 5, 50858 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-schnitt-talente.de/",
+    "bookingUrl": "https://schnitttalente.belbo.com/termin",
+    "bookingPlatform": "other",
+    "phone": "+49 221 9424434",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden und fönen",
+        "amount": 72,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Intensivtönung / Farbe",
+        "amount": 52,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen ganzer Kopf",
+        "amount": 129,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-schnitt-talente.de/",
+    "sourceUrls": [
+      "https://www.friseur-schnitt-talente.de/",
+      "https://www.instagram.com/dieschnitttalente"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.925095,
+    "lng": 6.872697,
+    "embed": true
+  },
+  {
+    "id": "friseur-rheinlocken-koeln",
+    "name": "Friseur Rheinlocken",
+    "area": "koeln",
+    "address": "Anna-Schneider-Steig 1, 50678 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://rheinlocken.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 16956711",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://rheinlocken.de/",
+      "https://www.instagram.com/rheinlockenbysandra"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.92532,
+    "lng": 6.966821,
+    "facebook": "https://www.facebook.com/rheinlocken"
+  },
+  {
+    "id": "hair-flair-koeln",
+    "name": "Hair Flair",
+    "area": "koeln",
+    "address": "Bahnhofstraße 21, 51143 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairflair-porz.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 22031027724",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 37.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-porz-hairflair.de/",
+    "sourceUrls": [
+      "https://www.friseur-porz-hairflair.de/",
+      "https://www.instagram.com/wiki.skoutas"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.883743,
+    "lng": 7.058068,
+    "facebook": "https://www.facebook.com/hairflair.porz"
+  },
+  {
+    "id": "t-t-hair-lounge-koeln",
+    "name": "T&T Hair Lounge",
+    "area": "koeln",
+    "address": "Ehrenfeldgürtel 146, 50823 Köln",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://tthair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 555511",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Beratung, Waschen, Schneiden, selbst föhnen",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen föhnen",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe (2cm)",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://tthair.de/service-und-kosten/",
+    "sourceUrls": [
+      "https://tthair.de/",
+      "https://www.instagram.com/tthairlounge"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.954762,
+    "lng": 6.921718,
+    "facebook": "https://www.facebook.com/170013879762085"
+  },
+  {
+    "id": "cd-hair-concept-koeln",
+    "name": "CD HAIR Concept",
+    "area": "koeln",
+    "address": "Niehler Str. 312, 50735 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.cdhairconcept.de",
+    "bookingUrl": "https://www.fresha.com/de/a/cd-hair-concept-koln-niehler-strasse-312-iqj9w4a0",
+    "bookingPlatform": "fresha",
+    "phone": "+49 221 239663",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cdhairconcept.de",
+      "https://www.instagram.com/cdhairconcept"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.975647,
+    "lng": 6.960072,
+    "facebook": "https://www.facebook.com/CDHAIRCONCEPT",
+    "embed": false
+  },
+  {
+    "id": "haarstudio-aussergewoehnlich-koeln",
+    "name": "Haarstudio Aussergewöhnlich",
+    "area": "koeln",
+    "address": "Longericher Hauptstraße 68, 50739 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarstudio-aussergewoehnlich.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 16917854",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Styling",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfärbung",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen Oberkopf",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://haarstudio-aussergewoehnlich.de/",
+    "sourceUrls": [
+      "https://haarstudio-aussergewoehnlich.de/",
+      "https://www.instagram.com/haarstudioaussergewoehnlich"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.997005,
+    "lng": 6.905908,
+    "facebook": "https://www.facebook.com/473240779445572"
+  },
+  {
+    "id": "frisoer-fey-koeln",
+    "name": "Frisör Fey",
+    "area": "koeln",
+    "address": "Severinstraße 100, 50678 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.frisoer-fey.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 318924",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://frisoer-fey.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.92614,
+    "lng": 6.958253,
+    "facebook": "https://www.facebook.com/frisoer.fey"
+  },
+  {
+    "id": "livingroom-hairlounge-koeln",
+    "name": "Livingroom Hairlounge",
+    "area": "koeln",
+    "address": "Maybachstraße 168, 50670 Köln",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.livingroomfriseur.de/",
+    "bookingUrl": "https://salonkee.de/salon/livingroom-hairlounge?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 221 2612855",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen – Schneiden – Föhnen (ohne Kopfmassage)",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Klassische Haarfarbe",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen kurze Haare",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://livingroomfriseur.de/preise/",
+    "sourceUrls": [
+      "https://livingroomfriseur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.950703,
+    "lng": 6.95399,
+    "facebook": "https://www.facebook.com/236292149848982",
+    "embed": false
+  },
+  {
+    "id": "friseur-taeschner-koeln",
+    "name": "Friseur Taeschner",
+    "area": "koeln",
+    "address": "Berrenrather Str. 246, 50939 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-taeschner.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 444658",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 37.5,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnittab",
+        "amount": 29.9,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-taeschner.de/service-and-preise/",
+    "sourceUrls": [
+      "https://www.friseur-taeschner.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.918274,
+    "lng": 6.92507,
+    "facebook": "https://www.facebook.com/848931181801392"
+  },
+  {
+    "id": "domino-friseur-koeln",
+    "name": "Domino Friseur",
+    "area": "koeln",
+    "address": "An den Dominikanern 2, 50668 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.domino-friseur.de",
+    "bookingUrl": "https://salonkee.de/salon/domino?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 221 134707",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden & Stylen",
+        "amount": 54,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt Basic",
+        "amount": 44,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://haare-online.com/",
+    "sourceUrls": [
+      "https://haare-online.com/",
+      "https://www.instagram.com/dominofriseur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.942631,
+    "lng": 6.955609,
+    "facebook": "https://www.facebook.com/101170939172579",
+    "embed": false
+  },
+  {
+    "id": "azra-hairdressing-koeln",
+    "name": "Azra Hairdressing",
+    "area": "koeln",
+    "address": "Engelbertstraße 51, 50674 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.azra-hairdressing.de",
+    "bookingUrl": "https://connect.shore.com/bookings/azra-hairdressing/services?locale=de&origin=standalone",
+    "bookingPlatform": "other",
+    "phone": "+49 221 16878973",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://azra-hairdressing.de/",
+      "https://www.instagram.com/azrahairdressing"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.934128,
+    "lng": 6.938069,
+    "facebook": "https://www.facebook.com/azra.hairdressing",
+    "embed": true
+  },
+  {
+    "id": "bo-n-say-hairlounge-koeln",
+    "name": "Bo n Say Hairlounge",
+    "area": "koeln",
+    "address": "Ehrenstraße 79, 50672 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.bonsayhairlounge.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 27098748",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bonsayhairlounge.com/",
+      "https://www.instagram.com/bonsayhairlounge"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.938019,
+    "lng": 6.940297,
+    "facebook": "https://www.facebook.com/bonsay.hairlounge"
+  },
+  {
+    "id": "velvet-hair-koeln",
+    "name": "Velvet Hair",
+    "area": "koeln",
+    "address": "Brühler Straße 14, 50968 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.velvet-hair.de",
+    "bookingUrl": "https://www.planity.com/de-DE/velvet-hair-50968-koln",
+    "bookingPlatform": "planity",
+    "phone": "+49 221 42360656",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.velvet-hair.de/",
+      "https://www.instagram.com/velvethair_salon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.910042,
+    "lng": 6.961952,
+    "embed": true
+  },
+  {
+    "id": "ls-hairsalon-friseursalon-koeln",
+    "name": "Ls Hairsalon - Friseursalon Köln",
+    "area": "koeln",
+    "address": "Luxemburger Straße 282, 50937 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.ls-hairsalon.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 444733",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ls-hairsalon.de/",
+      "https://www.instagram.com/ls.hairsalon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.913582,
+    "lng": 6.924898
+  },
+  {
+    "id": "arkaden-hairlounge-koeln",
+    "name": "Arkaden Hairlounge",
+    "area": "koeln",
+    "address": "Hauptstraße 20a, 50859 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.arkaden-hairlounge.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 26028781",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfärbung",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt, waschen & Styling",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.arkaden-hairlounge.de/preise/",
+    "sourceUrls": [
+      "https://www.arkaden-hairlounge.de/",
+      "https://www.instagram.com/arkadenhair_lounge"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.964134,
+    "lng": 6.830079,
+    "facebook": "https://www.facebook.com/Arkaden-Hairlounge-136345489797245"
+  },
+  {
+    "id": "friseur-wahle-koeln",
+    "name": "Friseur Wahle",
+    "area": "koeln",
+    "address": "Volkhovener Weg 176, 50767 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-wahle.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 798288",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseur-wahle.de/",
+      "https://www.instagram.com/friseurwahlekoeln"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.010803,
+    "lng": 6.896029,
+    "facebook": "https://www.facebook.com/friseur.wahle"
+  },
+  {
+    "id": "mod-s-hair-koeln-city-koeln",
+    "name": "mod's hair Köln City",
+    "area": "koeln",
+    "address": "Breite Straße 169, 50667 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.modshair-koeln-city.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 251021",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.modshair-koeln-city.de/",
+      "https://www.instagram.com/modshair_koeln"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.93837,
+    "lng": 6.945496,
+    "facebook": "https://www.facebook.com/modshairkoelnbreitestrasse"
+  },
+  {
+    "id": "ornatrix-koeln",
+    "name": "Ornatrix",
+    "area": "koeln",
+    "address": "Luxemburger Straße 307, 50939 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.ornatrix-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 96023005",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.ornatrix-friseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.912849,
+    "lng": 6.924813
+  },
+  {
+    "id": "littau-s-hair-and-care-koeln",
+    "name": "Littau's Hair And Care",
+    "area": "koeln",
+    "address": "Blankenheimer Straße 46, 50937 Köln",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.littaus.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 413703",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.littaus.de/",
+      "https://www.instagram.com/littaus_hair_and_care",
+      "https://www.tiktok.com/@littaus.hair.and.care"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.917774,
+    "lng": 6.919399,
+    "facebook": "https://www.facebook.com/profile.php?id=100090475042479"
+  },
+  {
+    "id": "sturmfrisur-koeln",
+    "name": "Sturmfrisur",
+    "area": "koeln",
+    "address": "Annostraße 49B, 50678 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.sturmfrisur.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 25978764",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Föhnen (nach Zeitaufwand) 5,00",
+        "amount": 25.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sturmfrisur.com/preisliste",
+    "sourceUrls": [
+      "https://sturmfrisur.com/",
+      "https://www.instagram.com/sturmfrisur_cologne"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.926266,
+    "lng": 6.961238,
+    "facebook": "https://www.facebook.com/Sturmfrisur"
+  },
+  {
+    "id": "clement-hair-studio-koeln",
+    "name": "Clement hair studio",
+    "area": "koeln",
+    "address": "Weyerstraße 106, 50676 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://clementhairstudio-friseur-koeln.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/clement-hair-studio-50676-koln",
+    "bookingPlatform": "planity",
+    "phone": "+49 221 42045999",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt Extralang",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt – Kurz (0–2 cm)",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://clementhairstudio-friseur-koeln.de/preise/",
+    "sourceUrls": [
+      "https://clementhairstudio-friseur-koeln.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.930012,
+    "lng": 6.942359,
+    "facebook": "https://www.facebook.com/ClementHairStudio",
+    "embed": true
+  },
+  {
+    "id": "b-michaelis-hairdressers-koeln",
+    "name": "B. Michaelis Hairdressers",
+    "area": "koeln",
+    "address": "Heumarkt 43, 50667 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.michaelis-friseur.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Scherenschnitt | Föhnen & Frisurenstyling",
+        "amount": 73,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt pur S (kurz, ohrfrei)",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Calligraphy Cut | Föhnen & Frisurenstyling",
+        "amount": 91,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://michaelis-friseur.de/leistungen-preise/",
+    "sourceUrls": [
+      "https://michaelis-friseur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.935852,
+    "lng": 6.959861,
+    "facebook": "https://www.facebook.com/247818618610854"
+  },
+  {
+    "id": "house-of-ohaira-koeln",
+    "name": "House of OHaira",
+    "area": "koeln",
+    "address": "Friesenwall 94, 50672 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.houseofohaira.com/",
+    "bookingUrl": "https://www.phorest.com/salon/noshade",
+    "bookingPlatform": "other",
+    "phone": "+49 221 16877499",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen, Styling kurz",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen, Styling mittel",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen, Styling lang",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://houseofohaira.com/",
+    "sourceUrls": [
+      "https://houseofohaira.com/",
+      "https://www.instagram.com/houseofohaira"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.939762,
+    "lng": 6.941169,
+    "facebook": "https://www.facebook.com/SalonScarlettOHaira",
+    "embed": true
+  },
+  {
+    "id": "rebecchaar-koeln",
+    "name": "RebeccHaar",
+    "area": "koeln",
+    "address": "Hohenstaufenring 2, 50674 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.rebecchaar.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/rebecchaar/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 221 97614259",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Schneiden & Styling",
+        "amount": 58,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe, Waschen, Schneiden & Styling",
+        "amount": 118,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Komplettfarbe, Waschen, Schneiden & Styling",
+        "amount": 153,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.rebecchaar.de/preise/",
+    "sourceUrls": [
+      "https://www.rebecchaar.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.929527,
+    "lng": 6.941911,
+    "facebook": "https://www.facebook.com/1782444652024890",
+    "embed": false
+  },
+  {
+    "id": "velly-coiffure-koeln",
+    "name": "Velly Coiffure",
+    "area": "koeln",
+    "address": "Venloer Str. 237, 50823 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.coiffure-velly-koeln-ehrenfeld.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 3559839",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen und schneiden",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Föhnen",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, trocknen, stylen",
+        "amount": 39.9,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.coiffure-velly-koeln-ehrenfeld.de/preise-2/",
+    "sourceUrls": [
+      "https://www.coiffure-velly-koeln-ehrenfeld.de/",
+      "https://www.instagram.com/coiffurevellykoelnehrenfeld"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.946739,
+    "lng": 6.923932,
+    "facebook": "https://www.facebook.com/648881118530176"
+  },
+  {
+    "id": "der-scheitel-koeln",
+    "name": "der scheitel",
+    "area": "koeln",
+    "address": "Moltkestraße 99, 50674 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.derscheitel.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/der-scheitel-50674-koln",
+    "bookingPlatform": "planity",
+    "phone": "+49 221 80004930",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.derscheitel.de/",
+      "https://www.instagram.com/der_scheitel"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.938087,
+    "lng": 6.932436,
+    "facebook": "https://www.facebook.com/derscheitel",
+    "embed": true
+  },
+  {
+    "id": "ceforafrica-koeln",
+    "name": "Ceforafrica",
+    "area": "koeln",
+    "address": "Luxemburger Straße 22, 50674 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.ceforafrica.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 4249516",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ceforafrica.com/",
+      "https://www.instagram.com/ceforafrica"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.928101,
+    "lng": 6.940293
+  },
+  {
+    "id": "junkersdorfer-kosmetikstudio-koeln",
+    "name": "Junkersdorfer Kosmetikstudio-köln",
+    "area": "koeln",
+    "address": "Kirchweg 79, 50858 Köln",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.junkersdorferkosmetikstudio.de/",
+    "bookingUrl": "https://www.studiobookr.com/junkersdorfer-kosmetikstudio-72820",
+    "bookingPlatform": "other",
+    "phone": "+49 221 4844061",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://junkersdorferkosmetikstudio.de/",
+      "https://www.instagram.com/junkersdorfer.kosmetikstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.934345,
+    "lng": 6.861575,
+    "facebook": "https://www.facebook.com/tanja.greven",
+    "embed": true
+  },
+  {
+    "id": "estetica-kosmetikstudio-koeln",
+    "name": "Estetica Kosmetikstudio",
+    "area": "koeln",
+    "address": "Mathildenstraße 26, 50679 Köln",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.estetica-koeln.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 57708584",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Hydrabrasion-Hydrafacial",
+        "amount": 149,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 139,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.estetica-koeln.de/leistungen",
+    "sourceUrls": [
+      "https://www.estetica-koeln.de/",
+      "https://www.instagram.com/estetica_kosmetikstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.935699,
+    "lng": 6.974345,
+    "facebook": "https://www.facebook.com/esteticakosmetikstudio"
+  },
+  {
+    "id": "pure-beauty-koeln",
+    "name": "Pure Beauty Köln",
+    "area": "koeln",
+    "address": "Friesenwall 118, 50672 Köln",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.purebeauty-koeln.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 13017777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.purebeauty-koeln.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.940918,
+    "lng": 6.94141
+  },
+  {
+    "id": "beauty-first-koeln",
+    "name": "Beauty First",
+    "area": "koeln",
+    "address": "Hohenzollernring 42, 50672 Köln",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://beautyfirstkoeln.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Diamant Microdermabrasion mit Tiefenreinigung",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlung",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling / Hautverjüngung",
+        "amount": 149,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyfirstkoeln.de/leistungen-damen/",
+    "sourceUrls": [
+      "https://beautyfirstkoeln.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.939163,
+    "lng": 6.939926
+  },
+  {
+    "id": "young-beauty-kosmetik-koeln",
+    "name": "Young Beauty & Kosmetik",
+    "area": "koeln",
+    "address": "Eigelstein 106, 50668 Köln",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://ybeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 88867645",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac (40 Min)",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Fingernägel lackieren mit Shellac (20 Min)",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung - Neuanlage Seidenwimpern (1 Std)",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung - Neuanlage Nerzwimpern (1 Std)",
+        "amount": 99,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung - Basic (1 Std)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung - Lifting & Straffen von Falten (1 Std)",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung - Carbonlaser (1 Std)",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ybeauty.de/preisliste/",
+    "sourceUrls": [
+      "https://ybeauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.948822,
+    "lng": 6.956953,
+    "facebook": "https://www.facebook.com/YoungBeuaty"
+  },
+  {
+    "id": "lille-kosmetik-koeln",
+    "name": "Lillé Kosmetik",
+    "area": "koeln",
+    "address": "Neusser Straße 71, 50670 Köln",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.lille-kosmetik-koeln.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 174 9151756",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lille-kosmetik-koeln.de/",
+      "https://www.instagram.com/lillekosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.954479,
+    "lng": 6.956846,
+    "facebook": "https://www.facebook.com/LilleCosmetique"
+  },
+  {
+    "id": "ricci-hair-beauty-koeln",
+    "name": "Ricci Hair & Beauty",
+    "area": "koeln",
+    "address": "Rösrather Straße 566, 51107 Köln",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://www.ricci-vito.de",
+    "bookingUrl": "https://www.planity.com/de-DE/ricci-hair-beauty-koln-51107",
+    "bookingPlatform": "planity",
+    "phone": "+49 221 9863124",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 59.5,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Styling",
+        "amount": 38.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.vitoricci.de/",
+    "sourceUrls": [
+      "https://www.vitoricci.de/",
+      "https://www.instagram.com/ricci_hairandbeauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.922188,
+    "lng": 7.080356,
+    "facebook": "https://www.facebook.com/177107022377187",
+    "embed": true
+  },
+  {
+    "id": "beauty-courage-kosmetikstudio-koeln",
+    "name": "Beauty Courage Kosmetikstudio",
+    "area": "koeln",
+    "address": "Subbelrather Straße 253, 50825 Köln",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-courage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 39678771",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlungen",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://beauty-courage.de/",
+    "sourceUrls": [
+      "https://beauty-courage.de/",
+      "https://www.instagram.com/beautycouragekosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.954163,
+    "lng": 6.918894,
+    "facebook": "https://www.facebook.com/profile.php?id=100008083725482"
+  },
+  {
+    "id": "beautykonzept-koeln",
+    "name": "Beautykonzept Köln",
+    "area": "koeln",
+    "address": "Christophstraße 40, 50670 Köln",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautykonzept-koeln.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/beauty-konzept-koeln",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 221 91407855",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac (Shellack) Köln 50 Min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial Signature – Neukunden 30 Min",
+        "amount": 89,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial Signature 30–40 Min",
+        "amount": 135,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial Deluxe 50 Min.–1 Std. 20 Min",
+        "amount": 199,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.beautykonzept-koeln.de/preise/",
+    "sourceUrls": [
+      "https://www.beautykonzept-koeln.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.944084,
+    "lng": 6.944127,
+    "facebook": "https://www.facebook.com/1853006898341333",
+    "embed": true
+  },
+  {
+    "id": "fullycreation-koeln",
+    "name": "FullyCreation",
+    "area": "koeln",
+    "address": "Hansaring 75, 50670 Köln",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.fullycreation.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 16995245",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fullycreation.com/",
+      "https://www.instagram.com/fullycreation",
+      "https://www.tiktok.com/@fully_tattoo"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.948009,
+    "lng": 6.949167,
+    "facebook": "https://www.facebook.com/fullycreation"
+  },
+  {
+    "id": "canisius-cosmetic-koeln",
+    "name": "Canisius Cosmetic",
+    "area": "koeln",
+    "address": "Im Mediapark 1, 50670 Köln",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.canisius-koeln.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 78947657",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Signatur Hydrafacial | 30 Min",
+        "amount": 189,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Deluxe Hydrafacial | 60 Min",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.canisius-koeln.de/preise/",
+    "sourceUrls": [
+      "https://www.canisius-koeln.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.947567,
+    "lng": 6.944936
+  },
+  {
+    "id": "emins-koeln",
+    "name": "Emins",
+    "area": "koeln",
+    "address": "Wittgensteinstraße 38, 50931 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.emins.koeln/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 252255",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.emins.koeln/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.928631,
+    "lng": 6.912379
+  },
+  {
+    "id": "foot-care-and-natural-cosmetics-koeln",
+    "name": "Foot Care And Natural Cosmetics",
+    "area": "koeln",
+    "address": "Venloer Straße 688, 50827 Köln",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.fusspflege-in-koeln.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 29894444",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac Maniküre",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Naturkosmetik, Gesichtsbehandlung",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Basisbehandlung",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fusspflege-in-koeln.com/preise/",
+    "sourceUrls": [
+      "https://www.fusspflege-in-koeln.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.959175,
+    "lng": 6.89739,
+    "facebook": "https://www.facebook.com/Fu%C3%9Fpflege-und-Naturkosmetik-122700741197836"
+  },
+  {
+    "id": "beauty-center-schlich-koeln",
+    "name": "Beauty-Center Schlich",
+    "area": "koeln",
+    "address": "Zülpicher Str. 283, 50937 Köln",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.beauty-center-schlich.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/301372/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 221 410041",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Classic Damen / Herren",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.beauty-center-schlich.de/nagelstudio.html",
+    "sourceUrls": [
+      "http://www.beauty-center-schlich.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.922031,
+    "lng": 6.921802,
+    "facebook": "https://www.facebook.com/BeautyCenterSchlich",
+    "embed": true
+  },
+  {
+    "id": "gvantsa-rott-beauty-kosmetikstudio-koeln",
+    "name": "Gvantsa Rott Beauty Kosmetikstudio",
+    "area": "koeln",
+    "address": "Zülpicher Straße 306, 50937 Köln",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://gvantsa-rott-beauty.de",
+    "bookingUrl": "https://buchung.treatwell.de/ort/gvantsa-rott-beauty/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 221 12062232",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung 1:1 Natur-Look 30 bis 120 Min. 30 bis",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Reviderm-Gesichtsbehandlung mit Ultraschall. 60 Min",
+        "amount": 109,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "REVIDERM Purity Treatment mit Microdermabrasion",
+        "amount": 119,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Ultraschall-Gesichtsbehandlung Basic",
+        "amount": 109,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gvantsa-rott-beauty.de",
+    "sourceUrls": [
+      "https://gvantsa-rott-beauty.de",
+      "https://www.instagram.com/gvantsa.rott.beauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.921715,
+    "lng": 6.920143,
+    "facebook": "https://www.facebook.com/gvantsarott",
+    "embed": true
+  },
+  {
+    "id": "jb-cosmetics-koeln",
+    "name": "Jb Cosmetics",
+    "area": "koeln",
+    "address": "Höninger Weg 179, 50969 Köln",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.jbcosmetics.de/",
+    "bookingUrl": "https://salonkee.de/salon/jb-cosmetics",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 151 10420231",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jbcosmetics.de/",
+      "https://www.instagram.com/jbcosmetics_cologne"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.911575,
+    "lng": 6.941409,
+    "facebook": "https://www.facebook.com/Nagelhaft",
+    "embed": false
+  },
+  {
+    "id": "les-allures-make-up-styling-studio-koeln",
+    "name": "Les Allures Make Up & Styling Studio",
+    "area": "koeln",
+    "address": "Goltsteinstraße 72, 50968 Köln",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.les-allures.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/les-allures/services?locale=de",
+    "bookingPlatform": "other",
+    "phone": "+49 179 6028719",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Pristine ™ Diamant Microdermabrasion",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Ausreinigung",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://les-allures.de/",
+    "sourceUrls": [
+      "https://les-allures.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.909973,
+    "lng": 6.969159,
+    "embed": true
+  },
+  {
+    "id": "minas-kosmetik-koeln",
+    "name": "Minas Kosmetik",
+    "area": "koeln",
+    "address": "Homburger Straße 13, 50969 Köln",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.minas-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 78963275",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Tages-Make-up",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Abend-Make-up",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://minas-kosmetik.de/leistungen/",
+    "sourceUrls": [
+      "https://minas-kosmetik.de/",
+      "https://www.instagram.com/minas_kosmetikkoeln"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.91293,
+    "lng": 6.947136,
+    "facebook": "https://www.facebook.com/Minas-Kosmetik-Studio-326022571350226"
+  },
+  {
+    "id": "longtime-beauty-by-hilal-koeln",
+    "name": "Longtime Beauty By Hilal",
+    "area": "koeln",
+    "address": "Eigelstein 135, 50668 Köln",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.longtimebeauty.koeln/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/longtime-beauty-by-hilal/",
+    "bookingPlatform": "treatwell",
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.longtimebeauty.koeln/",
+    "sourceUrls": [
+      "https://www.longtimebeauty.koeln/",
+      "https://www.instagram.com/longtimebeauty_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.94915,
+    "lng": 6.956659,
+    "facebook": "https://www.facebook.com/Hilalhairandbeauty",
+    "embed": true
+  },
+  {
+    "id": "schoenheitssalon-rosemarie-koeln",
+    "name": "Schönheitssalon Rosemarie",
+    "area": "koeln",
+    "address": "Eythstraße 71, 51103 Köln",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.schoenheitssalon-rosemarie.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 16921537",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung 1:1",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung 2D",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung 3D",
+        "amount": 76,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://schoenheitssalon-rosemarie.de/wimpernverlaengerung/",
+    "sourceUrls": [
+      "https://schoenheitssalon-rosemarie.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.942326,
+    "lng": 7.010156,
+    "facebook": "https://www.facebook.com/281587132236355"
+  },
+  {
+    "id": "tantje-koeln",
+    "name": "Tantje",
+    "area": "koeln",
+    "address": "Sankt-Apern-Straße 42, 50667 Köln",
+    "services": [
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.tantje.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 23089142",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Facials",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Make-up & Coaching",
+        "amount": 79,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Brautstyling",
+        "amount": 249,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://tantje.de/",
+    "sourceUrls": [
+      "https://tantje.de/",
+      "https://www.instagram.com/tantje.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.940178,
+    "lng": 6.946194,
+    "facebook": "https://www.facebook.com/tantje.de"
+  },
+  {
+    "id": "simons-koeln",
+    "name": "Simons",
+    "area": "koeln",
+    "address": "Hohenstaufenring 43-45, 50674 Köln",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.simons-koeln.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 80176200",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Nagellack",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit UV-Lack - bei Naturnägeln",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.simons-koeln.de/leistungen.html",
+    "sourceUrls": [
+      "https://www.simons-koeln.de/",
+      "https://www.instagram.com/simonskoeln"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.932209,
+    "lng": 6.940031,
+    "facebook": "https://www.facebook.com/simonskoeln"
+  },
+  {
+    "id": "kosmetikstudio-tres-jolie-merheim-koeln",
+    "name": "Kosmetikstudio Très jolie Merheim",
+    "area": "koeln",
+    "address": "Olpener Str. 439b, 51109 Köln",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.tres-jolie-koeln.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 173 9117302",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Gel oder Shellac an den Füßen",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.tres-jolie-koeln.de/behandlungen/",
+    "sourceUrls": [
+      "http://www.tres-jolie-koeln.de/",
+      "https://www.instagram.com/tres_jolie_koeln"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.943184,
+    "lng": 7.049627,
+    "facebook": "https://www.facebook.com/tresjolie.koeln"
+  },
+  {
+    "id": "thai-siam-spa-koeln",
+    "name": "Thai Siam Spa",
+    "area": "koeln",
+    "address": "Höninger Weg 101, 50969 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thai-siam-spa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 16841969",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai-Massage (mit Öl) 60 Minuten",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromaöl-Massage 60 Minuten",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sport-Massage 60 Minuten",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thai-siam-spa.de/preise/",
+    "sourceUrls": [
+      "https://thai-siam-spa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.916061,
+    "lng": 6.941449,
+    "facebook": "https://www.facebook.com/thai.siam.spa.koeln"
+  },
+  {
+    "id": "my-thai-massage-koeln",
+    "name": "My Thai Massage",
+    "area": "koeln",
+    "address": "Frankfurter Straße 652, 51145 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.my-thaimassage.koeln/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 22038095000",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Tok Sen Hammer Massage 60 Min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.my-thaimassage.koeln/tok-sen-hammer-massage/",
+    "sourceUrls": [
+      "https://www.my-thaimassage.koeln/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.894444,
+    "lng": 7.078469
+  },
+  {
+    "id": "siri-thai-massage-koeln",
+    "name": "Siri Thai Massage",
+    "area": "koeln",
+    "address": "Heidelberger Straße 33, 51065 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.sirithai-koeln.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 16827155",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sirithai-koeln.de/",
+      "https://www.instagram.com/thaimassagesiri"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.951351,
+    "lng": 7.005711,
+    "facebook": "https://www.facebook.com/Siri-Thai-Massage-370601870216267"
+  },
+  {
+    "id": "e-goo-wellness-sport-koeln",
+    "name": "E.goo Wellness & Sport",
+    "area": "koeln",
+    "address": "Dürener Straße 199, 50931 Köln",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://egoo-koeln.de/datenschutz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 8235784",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://egoo-koeln.de/datenschutz/",
+      "https://www.instagram.com/e.gookoeln"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.929962,
+    "lng": 6.913931
+  },
+  {
+    "id": "ego-koeln",
+    "name": "Ego",
+    "area": "koeln",
+    "address": "Höninger Weg 294, 50969 Köln",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://physiotherapie-ego.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 29815004",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Vital Massage 60 min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://physiotherapie-ego.de/vital-massage/",
+    "sourceUrls": [
+      "https://physiotherapie-ego.de/",
+      "https://www.instagram.com/kosmetik_ego"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.906269,
+    "lng": 6.941683,
+    "facebook": "https://www.facebook.com/ego.physiotherapie.wellness.kosmetik"
+  },
+  {
+    "id": "thaimassage-oh-koeln",
+    "name": "Thaimassage Oh",
+    "area": "koeln",
+    "address": "Dellbrücker Hauptstraße 58, 51069 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.thaimassage-oh.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 29801347",
+    "prices": [],
+    "priceSourceUrl": "https://www.thaimassage-oh.de/angebot",
+    "sourceUrls": [
+      "https://www.thaimassage-oh.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.975002,
+    "lng": 7.075666,
+    "facebook": "https://www.facebook.com/Thaimassage.Oh.Koeln"
+  },
+  {
+    "id": "kanomassage-koeln",
+    "name": "Kanomassage",
+    "area": "koeln",
+    "address": "Breite Straße 28, 50667 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.kanomassage.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/kanomassage/services?locale=de&_ga=2.161976828.1952407013.1654774079-990608290.1647534462",
+    "bookingPlatform": "other",
+    "phone": "+49 221 341343",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kanomassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.939133,
+    "lng": 6.952275,
+    "embed": true
+  },
+  {
+    "id": "glo-studio-koeln",
+    "name": "Glo Studio",
+    "area": "koeln",
+    "address": "Sankt-Apern-Straße 17, 50667 Köln",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.glostudio.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/glo-studio-koeln/services",
+    "bookingPlatform": "other",
+    "phone": "+49 221 95019769",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Hydrafacial",
+        "amount": 185,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 249,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.glostudio.de/",
+    "sourceUrls": [
+      "https://www.glostudio.de/",
+      "https://www.instagram.com/glo_studio_cologne"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.939476,
+    "lng": 6.945578,
+    "facebook": "https://www.facebook.com/glostudiocologne",
+    "embed": true
+  },
+  {
+    "id": "thip-thai-massage-koeln",
+    "name": "Thip Thai Massage",
+    "area": "koeln",
+    "address": "Hauptstraße 349, 51143 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.thipthai.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 22035759787",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thipthai-massage-koeln.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.883488,
+    "lng": 7.055526
+  },
+  {
+    "id": "dee-na-thai-massage-and-wellness-koeln",
+    "name": "DEE NA Thai Massage and Wellness",
+    "area": "koeln",
+    "address": "Gottesweg 21, 50969 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.dee-na.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 78947877",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dee-na.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.910648,
+    "lng": 6.941857,
+    "facebook": "https://www.facebook.com/206791559506284"
+  },
+  {
+    "id": "kinnaree-thai-massagen-koeln",
+    "name": "Kinnaree Thai Massagen",
+    "area": "koeln",
+    "address": "Vogelsanger Str. 102A, 50823 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.thaimassage-kinnaree.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 17067102",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thaimassage-kinnaree.de/",
+      "https://www.instagram.com/kinnaree_koeln"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.945751,
+    "lng": 6.920372,
+    "facebook": "https://www.facebook.com/thaimassageehrenfeld"
+  },
+  {
+    "id": "thaewa-thaimassage-koeln",
+    "name": "Thaewa Thaimassage",
+    "area": "koeln",
+    "address": "Neusser Straße 337, 50733 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thaewa-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 20045101",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "THAEWA - AROMAÖLMASSAGE* 60 min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thaewa-thaimassage.de/massagen.html",
+    "sourceUrls": [
+      "https://www.thaewa-thaimassage.de/",
+      "https://www.instagram.com/thaewa_thaimassage"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.967396,
+    "lng": 6.952989,
+    "facebook": "https://www.facebook.com/people/Thaewa-thaimassage/100087530372452"
+  },
+  {
+    "id": "aesthetic-house-koeln",
+    "name": "Aesthetic House Koeln",
+    "area": "koeln",
+    "address": "Bucheckernweg 1A, 51109 Köln",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://aesthetichousekoeln.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 4433720",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://aesthetichousekoeln.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.952057,
+    "lng": 7.095708
+  },
+  {
+    "id": "badehaus-babylon-cologne-koeln",
+    "name": "Badehaus Babylon Cologne",
+    "area": "koeln",
+    "address": "Friesenstraße 23-25, 50670 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.babylon-cologne.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 42074577",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://babylon-cologne.de/",
+      "https://www.instagram.com/babylon_cologne"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.940891,
+    "lng": 6.944722,
+    "facebook": "https://www.facebook.com/babyloncologne"
+  },
+  {
+    "id": "massage-atelier-koeln",
+    "name": "Massage Atelier Köln",
+    "area": "koeln",
+    "address": "Mathildenstraße 21, 50679 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.massageatelier-koeln.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 25925323",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.massageatelier-koeln.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.935963,
+    "lng": 6.974498,
+    "facebook": "https://www.facebook.com/EhrenfeldCologne"
+  },
+  {
+    "id": "la-candi-day-spa-koeln",
+    "name": "La Candi Day Spa",
+    "area": "koeln",
+    "address": "Hauptstraße 39, 50996 Köln",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.lacandidayspa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 3561465",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.lacandidayspa.com/",
+      "https://www.instagram.com/lacandi.dayspa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.894363,
+    "lng": 6.993639,
+    "facebook": "https://www.facebook.com/lacandi"
+  },
+  {
+    "id": "andaman-thaimassage-koeln",
+    "name": "Andaman Thaimassage Köln",
+    "area": "koeln",
+    "address": "Salierring 30, 50677 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.andaman-massagen.koeln/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 42347788",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://andaman-massagen.koeln/massagen/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.927547,
+    "lng": 6.944535
+  },
+  {
+    "id": "gluymai-koeln",
+    "name": "Gluymai",
+    "area": "koeln",
+    "address": "Bonner Str. 239A, 50968 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.gluymai.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 16850383",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Preise nach Dauer der Massage 60 Minuten",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gluymai.de/",
+    "sourceUrls": [
+      "https://gluymai.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.90955,
+    "lng": 6.963004,
+    "facebook": "https://www.facebook.com/1850419401857722"
+  },
+  {
+    "id": "sukon-traditional-thai-massage-koeln",
+    "name": "Sukon Traditional Thai Massage",
+    "area": "koeln",
+    "address": "Unter Goldschmied 5, 50667 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.sukon.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 42073987",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Wellness-Massage 60min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai-Massage 60min",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromaöl-Massage 60min",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sukon.de/preise-leistungen/preise.htm",
+    "sourceUrls": [
+      "https://www.sukon.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.938137,
+    "lng": 6.958168,
+    "facebook": "https://www.facebook.com/348063621885991"
+  },
+  {
+    "id": "rehs-thaimassage-koeln",
+    "name": "Rehs Thaimassage",
+    "area": "koeln",
+    "address": "Bahnstraße 100, 50858 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.rehs-thaimassage.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 22342004237",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rehs-thaimassage.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.939034,
+    "lng": 6.842237
+  },
+  {
+    "id": "hatthip-thaimassage-koeln",
+    "name": "Hatthip Thaimassage",
+    "area": "koeln",
+    "address": "Schmittgasse 41, 51143 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.hatthip.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 22039618988",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aromatherapie - Massage 60 Min",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.hatthip.de/MassagenPreise/",
+    "sourceUrls": [
+      "http://www.hatthip.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.867695,
+    "lng": 7.046674,
+    "facebook": "https://www.facebook.com/1650301568536111"
+  },
+  {
+    "id": "bailaan-thaimassage-koeln",
+    "name": "Bailaan Thaimassage",
+    "area": "koeln",
+    "address": "Mülheimer Freiheit 129, 51063 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.bailaan-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 97771350",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bailaan-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.967506,
+    "lng": 7.002532,
+    "facebook": "https://www.facebook.com/Bailaan.Thaimassage.Koeln"
+  },
+  {
+    "id": "the-tree-massage-lounge-koeln",
+    "name": "the tree Massage Lounge",
+    "area": "koeln",
+    "address": "Schaafenstraße 65, 50676 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.TheTreeCologne.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 32019418",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.TheTreeCologne.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.934658,
+    "lng": 6.940038,
+    "facebook": "https://www.facebook.com/thetreecologne"
+  },
+  {
+    "id": "nu-thaimassage-koeln",
+    "name": "Nu Thaimassage",
+    "area": "koeln",
+    "address": "Friesenstraße 61, 50670 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thai-massagen.net/listings/nu-thaimassage",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thai-massagen.net/ads/nu-thaimassage/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.940651,
+    "lng": 6.942525,
+    "facebook": "https://www.facebook.com/904107739462144"
+  },
+  {
+    "id": "saitong-thai-massage-koeln",
+    "name": "Saitong Thai-Massage",
+    "area": "koeln",
+    "address": "Lindenthalgürtel 27, 50935 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.saitong.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 96437286",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://saitong.de/",
+      "https://www.instagram.com/saitong.thai.massage"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.923237,
+    "lng": 6.911969,
+    "facebook": "https://www.facebook.com/Saitong-Thai-Massage-339493479843899"
+  },
+  {
+    "id": "sabay-thai-massage-koeln",
+    "name": "Sabay Thai Massage",
+    "area": "koeln",
+    "address": "Gereonswall 17, 50668 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.sabay-thaimassage.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 12064180",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Klassik Massage 60 Min",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai-Sport-Massage 60 Min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Hotstone Massage 60 Min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sabay-thaimassage.de/massagen/",
+    "sourceUrls": [
+      "https://www.sabay-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.948826,
+    "lng": 6.954771,
+    "facebook": "https://www.facebook.com/139642699434466"
+  },
+  {
+    "id": "cataleya-massage-lounge-koeln",
+    "name": "Cataleya - Massage Lounge",
+    "area": "koeln",
+    "address": "Thieboldsgasse 142, 50676 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.cataleyamassage.de/",
+    "bookingUrl": "https://salonkee.de?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 221 32037928",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cataleyamassage.de/",
+      "https://www.instagram.com/cataleya_massage_lounge",
+      "https://www.tiktok.com/@cataleya.massage"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.934662,
+    "lng": 6.947723,
+    "facebook": "https://www.facebook.com/cataleyamassage",
+    "embed": false
+  },
+  {
+    "id": "julian-ebenfeld-massage-meditation-koeln",
+    "name": "Julian Ebenfeld Massage Meditation",
+    "area": "koeln",
+    "address": "Im Grünen Winkel 14, 51145 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.julian-ebenfeld.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 1727973",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.julian-ebenfeld.de/",
+      "https://www.instagram.com/julian.ebenfeld.massagen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.882214,
+    "lng": 7.079373,
+    "facebook": "https://www.facebook.com/MeditativeMassagen"
+  },
+  {
+    "id": "suithai-massagen-koeln",
+    "name": "Suithai Massagen",
+    "area": "koeln",
+    "address": "Hansaring 93, 50670 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "https://thaimassage-am-hansaring.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 1301411",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "1 Stunde Massage für 2 Personen für",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thaimassage-am-hansaring.de/",
+    "sourceUrls": [
+      "https://thaimassage-am-hansaring.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.948555,
+    "lng": 6.950425,
+    "facebook": "https://www.facebook.com/262224433896636"
+  },
+  {
+    "id": "sei-du-shiatsu-koeln",
+    "name": "Sei Du Shiatsu",
+    "area": "koeln",
+    "address": "Gottesweg 167, 50939 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.sei-du-shiatsu.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 8693431",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sei-du-shiatsu.de/",
+      "https://www.instagram.com/anne_shiatsu"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.915066,
+    "lng": 6.928806,
+    "facebook": "https://www.facebook.com/Sei-Du-Shiatsu-in-Köln-106853831103359"
+  },
+  {
+    "id": "anis-barber-cologne-koeln",
+    "name": "Anis Barber Cologne",
+    "area": "koeln",
+    "address": "Severinstraße 63, 50678 Köln",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.anisbarber.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 29495529",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://anisbarber.de/",
+      "https://www.instagram.com/anisbarbercologne",
+      "https://www.tiktok.com/@anisbarbercologne"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.924603,
+    "lng": 6.95844,
+    "facebook": "https://www.facebook.com/anisbarbercologne/photos/a.1816380755334783/1939027456403445"
+  },
+  {
+    "id": "barbier-emad-koeln",
+    "name": "Barbier Emad",
+    "area": "koeln",
+    "address": "Frankfurter Str. 498, 51145 Köln",
+    "services": [
+      "barbershop"
+    ],
+    "website": "https://www.barbieremad.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 22031864579",
+    "prices": [
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.barbieremad.de/preise",
+    "sourceUrls": [
+      "https://www.barbieremad.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.8787,
+    "lng": 7.082348,
+    "facebook": "https://www.facebook.com/388789118120974"
+  },
+  {
+    "id": "bandido-barber-beauty-koeln",
+    "name": "Bandido Barber & Beauty",
+    "area": "koeln",
+    "address": "Hauptstrasse 392, 51143 Köln",
+    "services": [
+      "barbershop"
+    ],
+    "website": "https://bandido21.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/bandido-barber-beauty/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 22038069087",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bandido21.de/",
+      "https://www.instagram.com/bahrambarber.cologne",
+      "https://www.tiktok.com/@bahrambarber.cologne"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.883247,
+    "lng": 7.05562,
+    "embed": true
+  },
+  {
+    "id": "gentlemen-barber-clubs-koeln",
+    "name": "Gentlemen Barber Clubs",
+    "area": "koeln",
+    "address": "Kyffhäuserstr. 49, 50674 Köln",
+    "services": [
+      "barbershop"
+    ],
+    "website": "https://gentlemen-barberclubs.de",
+    "bookingUrl": "https://calendly.com/gentlemen-barbershop/45min",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://gentlemen-barberclubs.de",
+      "https://www.instagram.com/gentlemen_barber_clubs"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.928543,
+    "lng": 6.937501,
+    "embed": false
+  },
+  {
+    "id": "dx-barber-for-gentlemen-koeln",
+    "name": "DX Barber for Gentlemen",
+    "area": "koeln",
+    "address": "Deutzer Freiheit 100, 50679 Köln",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://dx-barber.salonized.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 55422929",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dx-barber.salonized.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.936699,
+    "lng": 6.975973,
+    "facebook": "https://www.facebook.com/849628208233285"
+  },
+  {
+    "id": "society-beauty-nails-koeln",
+    "name": "Society Beauty & Nails",
+    "area": "koeln",
+    "address": "Im Mediapark 5, 50670 Köln",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.society-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 95265901",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://society-beauty.de/",
+      "https://www.instagram.com/gelish_deutschland"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.948635,
+    "lng": 6.944798,
+    "facebook": "https://www.facebook.com/123167967760382"
+  },
+  {
+    "id": "nagelmanufaktur-nails-lindenthal-koeln",
+    "name": "Nagelmanufaktur Nails Lindenthal",
+    "area": "koeln",
+    "address": "Dürener Straße 153, 50931 Köln",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.dienagelmanufaktur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 16834320",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dienagelmanufaktur.de/",
+      "https://www.instagram.com/embed.js"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.93119,
+    "lng": 6.91718
+  },
+  {
+    "id": "t-n-nails-lashes-koeln",
+    "name": "T&n Nails & Lashes",
+    "area": "koeln",
+    "address": "Salomonsgasse 8, 50667 Köln",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://tn-nails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 99392568",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tn-nails.de/",
+      "https://www.instagram.com/tnnails.koeln"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.938381,
+    "lng": 6.956681
+  },
+  {
+    "id": "beauty-skin-nails-koeln",
+    "name": "Beauty Skin & Nails",
+    "area": "koeln",
+    "address": "Tannenweg 17, 51147 Köln",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://beautyskincologne.de/",
+    "bookingUrl": "https://salonkee.de/salon/beauty-skin-cologne",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 22031832835",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 119,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyskincologne.de/leistungen",
+    "sourceUrls": [
+      "https://www.beautyskincologne.de/",
+      "https://www.instagram.com/beautyskincologne"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.876823,
+    "lng": 7.104868,
+    "facebook": "https://www.facebook.com/beautyskincologne",
+    "embed": false
+  },
+  {
+    "id": "nigel-nagel-neu-koeln",
+    "name": "Nigel Nagel Neu",
+    "area": "koeln",
+    "address": "Aachener Straße 1240, 50859 Köln",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.vailetkosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 223476605",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Express Maniküre",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac / Striplac",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nigelnagelneu.koeln/",
+    "sourceUrls": [
+      "https://nigelnagelneu.koeln/",
+      "https://www.instagram.com/nigelnagelneu.koeln"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.938587,
+    "lng": 6.830857,
+    "facebook": "https://www.facebook.com/nigelnagelneu-1394096360825965"
+  },
+  {
+    "id": "kosmetik-fingernagelstudio-doris-koeln",
+    "name": "Kosmetik- Fingernagelstudio Doris",
+    "area": "koeln",
+    "address": "Im Weidenbruch 175, 51061 Köln",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://dorisbeautyplace.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 645027",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial+ Massage",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dorisbeautyplace.com/preise/",
+    "sourceUrls": [
+      "https://dorisbeautyplace.com/",
+      "https://www.instagram.com/dorisbeautyplace"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.982414,
+    "lng": 7.036403,
+    "facebook": "https://www.facebook.com/Doris-Beauty-Place-102592795652656"
+  },
+  {
+    "id": "nagelstudio-godorf-nails-and-lashes-koeln",
+    "name": "Nagelstudio Godorf Nails And Lashes",
+    "area": "koeln",
+    "address": "Godorfer Hauptstraße 106, 50997 Köln",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.xn--nagelstudio-brhl-wzb.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 3300395",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nagelstudio-godorf.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.850128,
+    "lng": 6.975699
+  },
+  {
+    "id": "diamond-nails-nagelstudio-koeln",
+    "name": "Diamond Nails Nagelstudio Köln",
+    "area": "koeln",
+    "address": "Eigelstein 131, 50668 Köln",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.xn--diamond-nagelstudio-kln-slc.de/home",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 1569889",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.xn--diamond-nagelstudio-kln-slc.de/home"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.949028,
+    "lng": 6.956729
+  },
+  {
+    "id": "beauty-in-hand-s-naildesign-koeln",
+    "name": "Beauty in Hand's Naildesign",
+    "area": "koeln",
+    "address": "Prälat-Otto-Müller-Platz 7, 50670 Köln",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.nagelstudio-koeln-kanetidis.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 5049899",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Classic",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Luxus",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nagelstudio-koeln-kanetidis.de/Preise/",
+    "sourceUrls": [
+      "https://www.nagelstudio-koeln-kanetidis.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.954815,
+    "lng": 6.954584
+  },
+  {
+    "id": "handkuss-koeln",
+    "name": "Handkuss",
+    "area": "koeln",
+    "address": "Hauptstraße 39-41, 50996 Köln",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.handkuss-koeln.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 98119742",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre mit Shellac",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.handkuss-koeln.de/preise/",
+    "sourceUrls": [
+      "http://www.handkuss-koeln.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.894527,
+    "lng": 6.993625,
+    "facebook": "https://www.facebook.com/375269276195925"
+  },
+  {
+    "id": "nail-o-mania-koeln",
+    "name": "Nail-o-mania",
+    "area": "koeln",
+    "address": "Gremberger Straße 253, 51105 Köln",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.superweb.de/nailOmania",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.superweb.de/nailOmania"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.925995,
+    "lng": 7.009249
+  },
+  {
+    "id": "nails-cologne-nagelstudio-koeln",
+    "name": "Nails Cologne Nagelstudio",
+    "area": "koeln",
+    "address": "Longericher Straße 203, 50739 Köln",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nails-cologne.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 91746465",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 41,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nails-cologne.de/services",
+    "sourceUrls": [
+      "https://nails-cologne.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.981728,
+    "lng": 6.920386
+  },
+  {
+    "id": "maggie-s-nails-design-koeln",
+    "name": "Maggie's Nails & Design",
+    "area": "koeln",
+    "address": "Klingerstraße 10A, 51143 Köln",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.maggies-nails.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.maggies-nails.com/",
+      "https://www.instagram.com/maggies.nails.cologne"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.884983,
+    "lng": 7.062824,
+    "facebook": "https://www.facebook.com/MaggiesNailsDesign/timeline"
+  },
+  {
+    "id": "elkes-fusspflege-nagelstudio-koeln",
+    "name": "Elkes Fußpflege & Nagelstudio",
+    "area": "koeln",
+    "address": "Gerhard-vom-Rath-Straße 51, 50968 Köln",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://elkes-fusspflege.net",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 374758",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://elkefusspflege.wordpress.com/",
+      "https://www.instagram.com/elkerillig"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.905994,
+    "lng": 6.957922,
+    "facebook": "https://www.facebook.com/279620005881354"
+  },
+  {
+    "id": "beautiful-nails-spa-koeln",
+    "name": "Beautiful Nails & Spa",
+    "area": "koeln",
+    "address": "Hauptstraße 19A, 50859 Köln",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://beautiful-spa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 58479163",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Spa Maniküre",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellack Lackieren",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautiful-spa.de/",
+    "sourceUrls": [
+      "https://beautiful-spa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.964645,
+    "lng": 6.830572
+  },
+  {
+    "id": "andos-hair-make-up-artist-koeln",
+    "name": "Andos - hair & Make-up Artist",
+    "area": "koeln",
+    "address": "Merowingerstraße 42, 50677 Köln",
+    "services": [
+      "friseur",
+      "make-up"
+    ],
+    "website": "http://www.andos.koeln/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.andos.koeln/",
+      "https://www.instagram.com/andoshairandmakeup"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.920269,
+    "lng": 6.955387,
+    "facebook": "https://www.facebook.com/people/Andos-hair-Make-up-Artist/100063583483089"
+  },
+  {
+    "id": "mucks-retreat-headspa-makeup-koeln",
+    "name": "Mucks Retreat - Headspa & Makeup",
+    "area": "koeln",
+    "address": "Stammheimer Str. 108, 50735 Köln",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.mucks-retreat.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 20760415",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mucks-retreat.de/",
+      "https://www.instagram.com/mucks_retreat"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.964752,
+    "lng": 6.976942,
+    "facebook": "https://www.facebook.com/108899032205558"
+  },
+  {
+    "id": "beauty-by-guely-hydrafacial-koeln-dioden-laser-dau-koeln",
+    "name": "Beauty By Güly - Hydrafacial Köln/dioden Laser Dauerhafte Haarentfernung/g5&g8 Bodyformer/wimpernverlängerung Köln/waxing/pmu",
+    "area": "koeln",
+    "address": "Bergisch Gladbacher Straße 667, 51067 Köln",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://beauty-guely.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/beauty-by-guly-51067-koln",
+    "bookingPlatform": "planity",
+    "phone": "+49 151 47074988",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beauty-guely.de/",
+      "https://www.instagram.com/beauty.byguely_koeln"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.972214,
+    "lng": 7.05208,
+    "facebook": "https://www.facebook.com/Beautybyguely",
+    "embed": true
+  },
+  {
+    "id": "lashsplash-wimpernextensions-schulungen-fuer-wimpe-koeln",
+    "name": "Lashsplash - Wimpernextensions & Schulungen Für Wimpernstylisten",
+    "area": "koeln",
+    "address": "Bucheckernweg 1A, 51109 Köln",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "https://lashsplash.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 491796604723",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lashsplash.de",
+      "https://www.instagram.com/lashsplash_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.952057,
+    "lng": 7.095708,
+    "facebook": "https://www.facebook.com/lashsplashkoeln"
+  },
+  {
+    "id": "wimpernverlaengerung-by-martyna-koeln",
+    "name": "Wimpernverlängerung by Martyna",
+    "area": "koeln",
+    "address": "Florastraße 33, 50733 Köln",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.martyna-kosecka.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/martyna-kosecka-eyecare/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 157 30708561",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.martyna-kosecka.de/",
+      "https://www.instagram.com/mk.eyecare"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.964462,
+    "lng": 6.955503,
+    "facebook": "https://www.facebook.com/mk.eyecare",
+    "embed": true
+  },
+  {
+    "id": "levy-nails-koeln",
+    "name": "Levy Nails - Köln",
+    "area": "koeln",
+    "address": "Berrenrather Str. 292, 50937 Köln",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 94330080",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/950668121712953"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.916702,
+    "lng": 6.923193,
+    "facebook": "https://www.facebook.com/950668121712953",
+    "openData": true
+  },
+  {
+    "id": "u-s-nails-koeln",
+    "name": "U.s. Nails",
+    "area": "koeln",
+    "address": "Venloer Straße 228, 50823 Köln",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 92609861",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1087596167922599"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.947014,
+    "lng": 6.923566,
+    "facebook": "https://www.facebook.com/1087596167922599",
+    "openData": true
+  },
+  {
+    "id": "nagelstudio-weinand-koeln",
+    "name": "Nagelstudio Weinand",
+    "area": "koeln",
+    "address": "Niehler Kirchweg 222, 50735 Köln",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 7021286",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/310074942658519"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.976212,
+    "lng": 6.959669,
+    "facebook": "https://www.facebook.com/310074942658519",
+    "openData": true
+  },
+  {
+    "id": "nails-for-you-koeln",
+    "name": "Nails for you",
+    "area": "koeln",
+    "address": "Ehrenstraße 18, 50672 Köln",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 99761358",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100530006366141"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.938545,
+    "lng": 6.94393,
+    "facebook": "https://www.facebook.com/100530006366141",
+    "openData": true
+  },
+  {
+    "id": "hl-nails-koeln",
+    "name": "HL nails - Köln",
+    "area": "koeln",
+    "address": "Hauptstraße 71-73, 50996 Köln",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 221 29929553",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1138782872872396"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.893051,
+    "lng": 6.995339,
+    "facebook": "https://www.facebook.com/1138782872872396",
+    "openData": true
+  }
+]

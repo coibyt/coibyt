@@ -1,0 +1,852 @@
+[
+  {
+    "id": "beauty-medic-pinter-heidelberg",
+    "name": "Beauty Medic Pinter - Heidelberg",
+    "area": "heidelberg",
+    "address": "Mönchhofstraße 51, 69120 Heidelberg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautymedic-pinter.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 801913",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautymedic-pinter.de/",
+      "https://www.instagram.com/beautymedic_pinter"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.417007,
+    "lng": 8.679973,
+    "facebook": "https://www.facebook.com/Pinter2012"
+  },
+  {
+    "id": "naturschoen-hair-beauty-gallery-heidelberg",
+    "name": "Naturschön Hair & Beauty Gallery",
+    "area": "heidelberg",
+    "address": "Alte Eppelheimer Straße 4, 69115 Heidelberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.naturschoen-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 7251624",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen-Schneiden-Föhnen",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzcoloration",
+        "amount": 61,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen-Schneiden- Haarwasser-Frisur",
+        "amount": 41,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.naturschoen-friseure.de/naturschoen-preisliste",
+    "sourceUrls": [
+      "https://www.naturschoen-friseure.de/",
+      "https://www.instagram.com/naturschoenhairandbeauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.407314,
+    "lng": 8.683748
+  },
+  {
+    "id": "marlene-aichinger-kosmetik-heidelberg",
+    "name": "Marlene Aichinger Kosmetik",
+    "area": "heidelberg",
+    "address": "In Der Neckarhelle 105, 69118 Heidelberg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://aichinger-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 804837",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://aichinger-kosmetik.de/",
+      "https://www.instagram.com/marlene_aichinger_kosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.417332,
+    "lng": 8.745576,
+    "facebook": "https://www.facebook.com/marleneaichingerkosmetik"
+  },
+  {
+    "id": "g-style-heidelberg",
+    "name": "G-style",
+    "area": "heidelberg",
+    "address": "Schwetzinger Straße 93, 69124 Heidelberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://salon-g-style.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 7143434",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen · Föhnen · Stylen",
+        "amount": 30.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen · Schneiden · Damen",
+        "amount": 35.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt Teenager · 10–16 Jahre",
+        "amount": 24.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salon-g-style.de/preise/",
+    "sourceUrls": [
+      "https://salon-g-style.de/",
+      "https://www.instagram.com/gulnara_hvatov"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.380684,
+    "lng": 8.670835,
+    "facebook": "https://www.facebook.com/G-Style-Friseursalon-109781773114626"
+  },
+  {
+    "id": "galla-beauty-heidelberg",
+    "name": "Galla Beauty",
+    "area": "heidelberg",
+    "address": "Jahnstraße 19, 69120 Heidelberg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.galla-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 62591011",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Apparat-Maniküre Grundpflege der Hände und Nägel mit Apparat",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack Apparat-Maniküre inklusive Lackierung",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac Apparat-Maniküre inklusive Shellac",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://galla-beauty.de/preise/",
+    "sourceUrls": [
+      "https://galla-beauty.de/",
+      "https://www.instagram.com/galla_beauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.413074,
+    "lng": 8.680442
+  },
+  {
+    "id": "kosmetikstudio-constantin-heidelberg",
+    "name": "Kosmetikstudio Constantin",
+    "area": "heidelberg",
+    "address": "Bachstraße 2, 69121 Heidelberg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://kosmetikstudio-constantin.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 484701",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetikstudio-constantin.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.423023,
+    "lng": 8.688206,
+    "facebook": "https://www.facebook.com/Kosmetikstudio-Constantin-237902274807781"
+  },
+  {
+    "id": "emotion-skin-care-heidelberg",
+    "name": "Emotion Skin Care",
+    "area": "heidelberg",
+    "address": "Mannheimer Str. 285, 69123 Heidelberg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://emotionskincare.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 7176143",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit UV Lack",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling 60 Min",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion 45 Min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.emotionskincare.de/preise/",
+    "sourceUrls": [
+      "https://www.emotionskincare.de/",
+      "https://www.instagram.com/bezamackert"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.427361,
+    "lng": 8.646674,
+    "facebook": "https://www.facebook.com/109638051876258"
+  },
+  {
+    "id": "handmade-nagelstudio-heidelberg",
+    "name": "Handmade Nagelstudio",
+    "area": "heidelberg",
+    "address": "Heinrich-Fuchs-Straße 100, 69126 Heidelberg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://handmade-hd.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 156 78359948",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://handmade-hd.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.379536,
+    "lng": 8.677214
+  },
+  {
+    "id": "nails-for-you-hd-heidelberg",
+    "name": "Nails for you HD",
+    "area": "heidelberg",
+    "address": "Haspelgasse 10, 69117 Heidelberg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://nails4you-heidelberg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 1866258",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 16,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nails4you-heidelberg.de/",
+    "sourceUrls": [
+      "https://www.nails4you-heidelberg.de/",
+      "https://www.instagram.com/nails4u.hd"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.412838,
+    "lng": 8.708888,
+    "facebook": "https://www.facebook.com/277016265974705"
+  },
+  {
+    "id": "salon-keibs-friseursalon-heidelberg",
+    "name": "Salon Keibs Friseursalon",
+    "area": "heidelberg",
+    "address": "Albert-Saur-Straße 18, 69124 Heidelberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://salon-keibs.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 781880",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Beratung/ Haarwäsche/ Haarschnitt/ Föhnstyling",
+        "amount": 58,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Beratung/ Haarwäsche/ Haarschnitt ohne Föhnstyling",
+        "amount": 53,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haarfarbe/ Intensivtönung am Haaransatz",
+        "amount": 52,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://salon-keibs.de/",
+    "sourceUrls": [
+      "http://salon-keibs.de/",
+      "https://www.instagram.com/salon.keibs"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.378605,
+    "lng": 8.663614,
+    "facebook": "https://www.facebook.com/SalonKeibs"
+  },
+  {
+    "id": "friseursalon-carmen-heidelberg",
+    "name": "Friseursalon Carmen",
+    "area": "heidelberg",
+    "address": "Schützenstraße 36, 69123 Heidelberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.saloncarmenhd.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 707844",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 29,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Färben",
+        "amount": 29,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.saloncarmenhd.de/leistungen/",
+    "sourceUrls": [
+      "https://www.saloncarmenhd.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.399872,
+    "lng": 8.647118
+  },
+  {
+    "id": "colour-by-ehmann-heidelberg",
+    "name": "Colour By Ehmann",
+    "area": "heidelberg",
+    "address": "Friedrich-Ebert-Anlage 23, 69117 Heidelberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.colour-by-ehmann.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 28104",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.colour-by-ehmann.de/",
+      "https://www.instagram.com/colourbyehmann1"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.408257,
+    "lng": 8.697677,
+    "facebook": "https://www.facebook.com/pages/Hair%20Colour%20by%20Ehmann/161619663890187"
+  },
+  {
+    "id": "mod-s-hair-heidelberg",
+    "name": "Mod's Hair",
+    "area": "heidelberg",
+    "address": "Brückenstraße 41, 69120 Heidelberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.modshair-heidelberg.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 470448",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.modshair-heidelberg.de/",
+      "https://www.instagram.com/modshairheidelberg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.416145,
+    "lng": 8.691952,
+    "facebook": "https://www.facebook.com/187506871281507"
+  },
+  {
+    "id": "amato-hair-and-style-heidelberg",
+    "name": "Amato Hair And Style",
+    "area": "heidelberg",
+    "address": "Bahnhofstraße 5, 69115 Heidelberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.amato-hairstyle.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 6535335",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Sebastian Professional Farbe",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.amato-hairstyle.de/",
+    "sourceUrls": [
+      "http://www.amato-hairstyle.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.406136,
+    "lng": 8.691809,
+    "facebook": "https://www.facebook.com/Amato-Hair-Style-110077607355012"
+  },
+  {
+    "id": "friseur-apropos-haare-heidelberg",
+    "name": "Friseur Apropos Haare Heidelberg",
+    "area": "heidelberg",
+    "address": "Mönchhofstraße 3b, 69120 Heidelberg",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.aproposhaare.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 474411",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 194,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Färben",
+        "amount": 74,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Herren Haarschnitt Fade",
+        "amount": 41,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.aproposhaare.de/",
+    "sourceUrls": [
+      "https://www.aproposhaare.de/",
+      "https://www.instagram.com/aproposhaare"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.417316,
+    "lng": 8.690449,
+    "facebook": "https://www.facebook.com/777063952428401"
+  },
+  {
+    "id": "melicut-heidelberg",
+    "name": "Melicut",
+    "area": "heidelberg",
+    "address": "Rohrbacher Straße 75, 69115 Heidelberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.melicut.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 6546746",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.melicut.de/",
+      "https://www.instagram.com/melicut_beauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.40152,
+    "lng": 8.69139,
+    "facebook": "https://www.facebook.com/146665785528411"
+  },
+  {
+    "id": "conways-hair-heidelberg",
+    "name": "Conways - Hair",
+    "area": "heidelberg",
+    "address": "Steubenstraße 22, 69121 Heidelberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-conways.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 6574622",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden",
+        "amount": 47,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden und Styling/Legen",
+        "amount": 57,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-conways.de/preise/",
+    "sourceUrls": [
+      "https://www.friseur-conways.de/",
+      "https://www.instagram.com/conwayshair_hd"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.423321,
+    "lng": 8.68858,
+    "facebook": "https://www.facebook.com/steuben22"
+  },
+  {
+    "id": "freiraum-friseur-heidelberg",
+    "name": "FREIRAUM friseur",
+    "area": "heidelberg",
+    "address": "Römerstraße 44, 69115 Heidelberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.freiraum-friseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 7256789",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schnitt (waschen, schneiden, föhnen)",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen / Styling",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.freiraum-friseur.de/",
+    "sourceUrls": [
+      "https://www.freiraum-friseur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.402916,
+    "lng": 8.684681,
+    "facebook": "https://www.facebook.com/332817300162325"
+  },
+  {
+    "id": "haarstudio-ella-heidelberg",
+    "name": "Haarstudio Ella",
+    "area": "heidelberg",
+    "address": "Dossenheimer Landstraße 53, 69121 Heidelberg",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://haarstudio-ella.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/haarstudio-ella-69121-heidelberg",
+    "bookingPlatform": "planity",
+    "phone": "+49 6221 7247600",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 180,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen und Föhnen",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Trockenhaarschnitt",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://haarstudio-ella.de/leistungen/",
+    "sourceUrls": [
+      "https://haarstudio-ella.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.42915,
+    "lng": 8.682651,
+    "embed": true
+  },
+  {
+    "id": "hairstyles-wellness-heidelberg",
+    "name": "Hairstyles & Wellness",
+    "area": "heidelberg",
+    "address": "Schröderstraße 42, 69120 Heidelberg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.claudia-ruda.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 455628",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Kosmetikbehandlung mit Gesichtsmassage 60 MIN",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Kosmetikbehandlung mit Gesichtsmassage 90 MIN",
+        "amount": 119,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.claudia-ruda.de/",
+    "sourceUrls": [
+      "https://www.claudia-ruda.de/",
+      "https://www.instagram.com/claudiarudafrisurenundwellness"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.415844,
+    "lng": 8.688025
+  },
+  {
+    "id": "mango-thai-massage-heidelberg",
+    "name": "Mango Thai Massage",
+    "area": "heidelberg",
+    "address": "Karlsruher Straße 80, 69126 Heidelberg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.mango-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 08607115",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mango-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.381077,
+    "lng": 8.689045
+  },
+  {
+    "id": "noowing-s-traditionelle-thai-massage-heidelberg",
+    "name": "Noowing's Traditionelle Thai Massage",
+    "area": "heidelberg",
+    "address": "Hans-Thoma-Straße 3, 69121 Heidelberg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.vielmehr.heidelberg.de/dankstelle/noowings-trad-thaimassage",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 491777296571",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vielmehr.heidelberg.de/dankstelle/noowings-trad-thaimassage/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.428352,
+    "lng": 8.681757
+  },
+  {
+    "id": "thip-amorn-thai-massage-masseurin-heidelberg",
+    "name": "Thip-amorn Thai Massage Masseurin",
+    "area": "heidelberg",
+    "address": "Poststraße 32, 69115 Heidelberg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://thip-thaimassage.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 4962216531594",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai-Massage 60 Min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Ölmassage 60 Min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapie-Massage 60 Min",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://thip-thaimassage.com/beispiel-seite/",
+    "sourceUrls": [
+      "http://thip-thaimassage.com"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.40789,
+    "lng": 8.689628
+  },
+  {
+    "id": "calming-contact-bodywork-workshops-heidelberg",
+    "name": "Calming Contact Bodywork & Workshops",
+    "area": "heidelberg",
+    "address": "Bergheimer Straße 147, 69115 Heidelberg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.calmingcontact.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 31019689",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.calmingcontact.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.40773,
+    "lng": 8.675833,
+    "facebook": "https://www.facebook.com/dianebodywork"
+  },
+  {
+    "id": "ploy-s-traditional-thai-massage-heidelberg",
+    "name": "Ploy's Traditional Thai Massage",
+    "area": "heidelberg",
+    "address": "Schwetzinger Str. 50, 69124 Heidelberg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.ploys-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 84810823",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai-Massage 60 Min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai-Öl-Massage 60 Min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aroma-Öl-Massage 60 Min",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ploys-thaimassage.de/preise",
+    "sourceUrls": [
+      "https://www.ploys-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.37883,
+    "lng": 8.668865,
+    "facebook": "https://www.facebook.com/105748911152312"
+  },
+  {
+    "id": "beauty-lounge-nails-more-heidelberg",
+    "name": "Beauty Lounge Nails & More",
+    "area": "heidelberg",
+    "address": "Hauptstraße 156, 69117 Heidelberg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6221 5996238",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2161138577472350"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.411705,
+    "lng": 8.707714,
+    "facebook": "https://www.facebook.com/2161138577472350",
+    "openData": true
+  }
+]

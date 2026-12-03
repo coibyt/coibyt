@@ -1,0 +1,4241 @@
+[
+  {
+    "id": "dennis-friseur-hamburg",
+    "name": "Dennis Friseur",
+    "area": "hamburg",
+    "address": "Ferdinandstraße 6, 20095 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.dennisfriseur.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/dennis-friseur-20095-hamburg-dl0",
+    "bookingPlatform": "planity",
+    "phone": "+49 40 32904650",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Aufschläge für Farben möglich",
+        "amount": 48.95,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.dennisfriseur.de/damen.html",
+    "sourceUrls": [
+      "https://www.dennisfriseur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.554813,
+    "lng": 10.000891,
+    "embed": true
+  },
+  {
+    "id": "kunst-werk-haare-hamburg",
+    "name": "Kunst Werk Haare",
+    "area": "hamburg",
+    "address": "Sierichstraße 42, 22301 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://kunst-werk-haare.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 32963904",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 220,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 71,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Komplettfarbe",
+        "amount": 98,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kunst-werk-haare.de/",
+    "sourceUrls": [
+      "https://kunst-werk-haare.de/",
+      "https://www.instagram.com/kunstwerkhaare"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.580563,
+    "lng": 10.008005
+  },
+  {
+    "id": "daum-hamburg",
+    "name": "Daum",
+    "area": "hamburg",
+    "address": "Pelzerstraße 4, 20095 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseurehamburg.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 346897",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Färben oder Intensivtönen",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://friseurehamburg.com/service/",
+    "sourceUrls": [
+      "https://friseurehamburg.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.549713,
+    "lng": 9.994781,
+    "facebook": "https://www.facebook.com/pages/Daum-Friseure-Hamburg/115346131817644"
+  },
+  {
+    "id": "pauli-schnitt-hamburg",
+    "name": "Pauli Schnitt",
+    "area": "hamburg",
+    "address": "Paul-Roosen-Straße 15, 22767 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.paulischnitt.de/home",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 84892929",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden (kurz)",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden (mittel)",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden (lang)",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.paulischnitt.de/preise",
+    "sourceUrls": [
+      "http://www.paulischnitt.de/home",
+      "https://www.instagram.com/pauli_schnitt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.552921,
+    "lng": 9.958919,
+    "facebook": "https://www.facebook.com/pages/category/Hair-Salon/Pauli-Schnitt-460388434114170"
+  },
+  {
+    "id": "i-change-your-style-hamburg",
+    "name": "I Change Your Style",
+    "area": "hamburg",
+    "address": "Hoheluftchaussee 126, 20253 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseurhamburg.info/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 478226",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe ,Tönung , Strähnen",
+        "amount": 47,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseurhamburg.info/gentlemen/",
+    "sourceUrls": [
+      "https://www.friseurhamburg.info/",
+      "https://www.instagram.com/friseur_in_hamburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.585304,
+    "lng": 9.9692,
+    "facebook": "https://www.facebook.com/107253549377496"
+  },
+  {
+    "id": "curlys-cut-hamburg",
+    "name": "Curlys-Cut",
+    "area": "hamburg",
+    "address": "Wagnerstraße 132, 22089 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.curlys-cut.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 206072",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Strähnen halber Kopf Mittel",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen ganzer Kopf Lang",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage halber Kopf Mittel",
+        "amount": 135,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://curlys-cut.de/preise/",
+    "sourceUrls": [
+      "https://curlys-cut.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.568016,
+    "lng": 10.043914,
+    "facebook": "https://www.facebook.com/112511028126100"
+  },
+  {
+    "id": "ihr-frisuren-studio-hamburg",
+    "name": "Ihr Frisuren-studio",
+    "area": "hamburg",
+    "address": "Hammer Landstraße 4, 20537 Hamburg",
+    "services": [
+      "nagelstudio",
+      "friseur",
+      "barbershop",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.ihr-frisuren-studio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 2509029",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 26,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack",
+        "amount": 32,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Föhnen",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 95,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Cut & Go",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Maschinenschnitt",
+        "amount": 19.5,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitte",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung Basic",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung Deluxe",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ihr-frisuren-studio.de/",
+    "sourceUrls": [
+      "https://ihr-frisuren-studio.de/",
+      "https://www.instagram.com/ihrfrisurenstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.55529,
+    "lng": 10.041384
+  },
+  {
+    "id": "nova-hairstudio-hamburg",
+    "name": "Nova Hairstudio",
+    "area": "hamburg",
+    "address": "Neuer Wall 9, 20354 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.nova-hairstudio.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 35004989",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nova-hairstudio.de",
+      "https://www.instagram.com/novahairstudiohamburg",
+      "https://www.tiktok.com/@novahairstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.552502,
+    "lng": 9.992802,
+    "facebook": "https://www.facebook.com/1462963750464599"
+  },
+  {
+    "id": "art-concept-friseure-hamburg",
+    "name": "Art Concept Friseure",
+    "area": "hamburg",
+    "address": "Wandsbeker Allee 62, 22041 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haare-hamburg.de",
+    "bookingUrl": "https://www.studiobookr.com/art-concept-friseure-64495",
+    "bookingPlatform": "other",
+    "phone": "+49 40 6930693",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden & Föhnen",
+        "amount": 56,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden & Fönen",
+        "amount": 77,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Girls Schneiden & Fönen",
+        "amount": 58,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://art-concept-friseure.de/",
+    "sourceUrls": [
+      "https://art-concept-friseure.de/",
+      "https://www.tiktok.com/@artconceptfriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.574623,
+    "lng": 10.069472,
+    "facebook": "https://www.facebook.com/ART.CONCEPT.FRISEURE",
+    "embed": true
+  },
+  {
+    "id": "sculp-cut-hamburg",
+    "name": "Sculp Cut",
+    "area": "hamburg",
+    "address": "Winterhuder Weg 122, 22085 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.sculpcut.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 27165900",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen + Föhnen + Styling",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Intensiv Pflege + Waschen + Föhnen + Styling",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen + Haarschnitt + Föhnen + Styling",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sculpcut.de/preisliste/",
+    "sourceUrls": [
+      "https://sculpcut.de/",
+      "https://www.instagram.com/sculp_cut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.577545,
+    "lng": 10.018449,
+    "facebook": "https://www.facebook.com/SculpCut"
+  },
+  {
+    "id": "hammer-schnitte-hamburg",
+    "name": "Hammer Schnitte",
+    "area": "hamburg",
+    "address": "Hammer Steindamm 76, 20535 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hammer-schnitte.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 80151142",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hammer-schnitte.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.562763,
+    "lng": 10.056227,
+    "facebook": "https://www.facebook.com/1609570915810864"
+  },
+  {
+    "id": "heinrichs-salon-hamburg",
+    "name": "Heinrichs Salon",
+    "area": "hamburg",
+    "address": "Bornstraße 16, 20146 Hamburg",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.heinrichs.hamburg/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 25765771",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "AVEDA Ansatz (2cm) Farbe/Tönung + AVEDA Treatment",
+        "amount": 89,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "AVEDA Farbe komplett + AVEDA Treatment",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "AVEDA Foliensträhnen Oberkopf + Glossing + AVEDA Treatment",
+        "amount": 185,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://heinrichs.hamburg/preise/",
+    "sourceUrls": [
+      "https://heinrichs.hamburg/",
+      "https://www.instagram.com/heinrichs.salon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.568008,
+    "lng": 9.981629,
+    "facebook": "https://www.facebook.com/heinrichs.salon"
+  },
+  {
+    "id": "sevensenses-hamburg",
+    "name": "Sevensenses",
+    "area": "hamburg",
+    "address": "Große Bleichen 21, 20354 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.sevensenses.de.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 87876155",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-sevensenses.de/",
+      "https://www.instagram.com/sevensenses_labiosthetique"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.552788,
+    "lng": 9.989297,
+    "facebook": "https://www.facebook.com/Sevensenses.HH"
+  },
+  {
+    "id": "friseur-justin-potock-hamburg",
+    "name": "Friseur Justin Potock",
+    "area": "hamburg",
+    "address": "Grindelhof 77, 20146 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.justin-potock.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 41423930",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.justin-potock.de/",
+      "https://www.instagram.com/justinpotock"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.570797,
+    "lng": 9.984798
+  },
+  {
+    "id": "groneberg-schwestern-friseur-hamburg",
+    "name": "Groneberg Schwestern Friseur",
+    "area": "hamburg",
+    "address": "Osterstraße 166, 20255 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.groneberg-schwestern.de/",
+    "bookingUrl": "https://www.phorest.com/salon/gronebergschwestern",
+    "bookingPlatform": "other",
+    "phone": "+49 40 38633581",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt bis 30 min",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt bis 45 min",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Messerhaarschnitt (mit dem Featherrazor)",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://groneberg-schwestern.de/",
+    "sourceUrls": [
+      "https://groneberg-schwestern.de/",
+      "https://www.instagram.com/gronebergschwestern"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.578613,
+    "lng": 9.946964,
+    "facebook": "https://www.facebook.com/gronebergschwestern",
+    "embed": true
+  },
+  {
+    "id": "salon-schonmeier-hamburg",
+    "name": "Salon Schonmeier",
+    "area": "hamburg",
+    "address": "Pezolddamm 143, 22175 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salonsavvas.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-schoenmeier.de/startseite/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.624954,
+    "lng": 10.113853
+  },
+  {
+    "id": "haarverlaengerung-hamburg-salon-krogmann-by-mona-h-hamburg",
+    "name": "Haarverlängerung Hamburg Salon Krogmann By Mona Hanke",
+    "area": "hamburg",
+    "address": "Duvenstedter Damm 42, 22397 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://salon-krogmann.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 6070686",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-krogmann.de/",
+      "https://www.instagram.com/salon_krogmann"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.70742,
+    "lng": 10.111218,
+    "facebook": "https://www.facebook.com/SalonKrogmann"
+  },
+  {
+    "id": "friseur-in-sense-hamburg",
+    "name": "Friseur In Sense",
+    "area": "hamburg",
+    "address": "Avenariusstraße 3, 22587 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.in-sense.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 865163",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.in-sense.de/",
+      "https://www.instagram.com/in_sense_blankense"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.563545,
+    "lng": 9.817535,
+    "facebook": "https://www.facebook.com/friseurinsense"
+  },
+  {
+    "id": "amedeo-hairstyling-hamburg",
+    "name": "Amedeo Hairstyling",
+    "area": "hamburg",
+    "address": "Dorotheenstraße 119, 22301 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://amedeo.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 28803506",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt & Styling",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://amedeo.de/preisliste/haare/",
+    "sourceUrls": [
+      "https://amedeo.de/",
+      "https://www.instagram.com/amedeo_hairstyling"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.587704,
+    "lng": 10.004464,
+    "facebook": "https://www.facebook.com/AmedeoHairstyling"
+  },
+  {
+    "id": "basic-hair-clippers-hamburg",
+    "name": "Basic Hair Clippers",
+    "area": "hamburg",
+    "address": "Müggenkampstraße 11, 20257 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://basic-line.de/",
+    "bookingUrl": "https://www.studiobookr.com/basic-line-haarschneider-57927",
+    "bookingPlatform": "other",
+    "phone": "+49 40 346494",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe oder Tönung",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen nach Aufwand und Zeit",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://basic-line.de/preisliste/",
+    "sourceUrls": [
+      "https://basic-line.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.579533,
+    "lng": 9.944609,
+    "embed": true
+  },
+  {
+    "id": "unicohair-hafencity-hamburg",
+    "name": "Únicohair Hafencity",
+    "area": "hamburg",
+    "address": "Am Grasbrookpark 1, 20457 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.unicohair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 88369252",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.unicohair.de/",
+      "https://www.instagram.com/unicohairhamburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.540432,
+    "lng": 9.995414,
+    "facebook": "https://www.facebook.com/elvira.unicohair"
+  },
+  {
+    "id": "box-haare-hamburg",
+    "name": "BOX Haare",
+    "area": "hamburg",
+    "address": "Schanzenstraße 63, 20357 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.box-haare.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 4303507",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.box-haare.de/",
+    "sourceUrls": [
+      "http://www.box-haare.de/",
+      "https://www.instagram.com/box_haare"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.561478,
+    "lng": 9.965349,
+    "facebook": "https://www.facebook.com/boxhaare"
+  },
+  {
+    "id": "frisierbar-ottensen-hairdresser-cafe-hamburg",
+    "name": "Frisierbar Ottensen - Hairdresser & Cafe",
+    "area": "hamburg",
+    "address": "Friedensallee 32, 22765 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.frisierbar-ottensen.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 39902226",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen / Schneiden / Styling",
+        "amount": 49,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen / Schneiden / Styling / Föhne",
+        "amount": 77,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen halber Kopf",
+        "amount": 95,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.frisierbar-ottensen.de/preise.html",
+    "sourceUrls": [
+      "http://www.frisierbar-ottensen.de",
+      "https://www.instagram.com/frisierbarottensen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.555058,
+    "lng": 9.926817,
+    "facebook": "https://www.facebook.com/Frisierbar-Ottensen-Hairdresser-Cafe-255163194651126"
+  },
+  {
+    "id": "salon-h-hamburg",
+    "name": "Salon H",
+    "area": "hamburg",
+    "address": "Bartelsstraße 18, 20357 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon-h.de/",
+    "bookingUrl": "https://phorest.com/book/salons/h-aar",
+    "bookingPlatform": "other",
+    "phone": "+49 40 43910388",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Size S (Kurzhaarschnitt)",
+        "amount": 47,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-h.de/",
+    "sourceUrls": [
+      "https://www.salon-h.de/",
+      "https://www.instagram.com/salonhhamburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.562099,
+    "lng": 9.964765,
+    "embed": true
+  },
+  {
+    "id": "haarschnitt-hamburg",
+    "name": "Haarschnitt Hamburg",
+    "area": "hamburg",
+    "address": "Rugenbarg 9, 22549 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.haarschnitthamburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 28668366",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Nachwuchs-Farbe",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "NACHWUCHS-FARBE ammoniakfrei",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://haarschnitthamburg.de/preise/",
+    "sourceUrls": [
+      "https://haarschnitthamburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.574272,
+    "lng": 9.846483
+  },
+  {
+    "id": "friseur-martens-hamburg",
+    "name": "Friseur Martens",
+    "area": "hamburg",
+    "address": "Berner Heerweg 173, 22159 Hamburg",
+    "services": [
+      "nagelstudio",
+      "friseur"
+    ],
+    "website": "http://www.friseur-martens.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 6430621",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 15,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre + Shellac",
+        "amount": 27,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen + Föhnen",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen + Schneiden+ Föhnen",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Tönen (Ansatz)",
+        "amount": 44,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-martens.de/",
+    "sourceUrls": [
+      "https://www.friseur-martens.de/",
+      "https://www.instagram.com/friseurmartens"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.605194,
+    "lng": 10.118361,
+    "facebook": "https://www.facebook.com/FriseurMartens"
+  },
+  {
+    "id": "mitschnitt-hamburg",
+    "name": "Mitschnitt",
+    "area": "hamburg",
+    "address": "Schulterblatt 121, 20357 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://mitschnitt-online.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 437802",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Trocknen",
+        "amount": 21,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Styling",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz Halber Kopf",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mitschnitt-online.de/",
+    "sourceUrls": [
+      "https://www.mitschnitt-online.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.564777,
+    "lng": 9.959295,
+    "facebook": "https://www.facebook.com/157610414289197"
+  },
+  {
+    "id": "salon-schoene-brigitte-hamburg",
+    "name": "Salon Schöne Brigitte",
+    "area": "hamburg",
+    "address": "Brigittenstraße 1, 20359 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.schoenebrigitte.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage/Strähnen",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.schoenebrigitte.de/preise.html",
+    "sourceUrls": [
+      "https://www.schoenebrigitte.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.554218,
+    "lng": 9.961821
+  },
+  {
+    "id": "fahran-and-friends-hamburg",
+    "name": "Fahran and Friends",
+    "area": "hamburg",
+    "address": "Horner Weg 222, 22111 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.Fahran.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 65593655",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Färben, Foliensträhnen, Haubensträhnen",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt, Waschen, Föhnen, Styling",
+        "amount": 19,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.fahran.de/",
+    "sourceUrls": [
+      "https://www.fahran.de/",
+      "https://www.tiktok.com/@fahran_and_friends"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.554714,
+    "lng": 10.078378,
+    "facebook": "https://www.facebook.com/107941562629822"
+  },
+  {
+    "id": "hairfantastic-hamburg",
+    "name": "Hairfantastic",
+    "area": "hamburg",
+    "address": "Gertrudenkirchhof 1, 20095 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairfantastic.de/",
+    "bookingUrl": "https://www.studiobookr.com/xxxxx-59141",
+    "bookingPlatform": "other",
+    "phone": "+49 40 338866",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairfantastic.de/",
+      "https://www.instagram.com/hairfantastichamburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.551945,
+    "lng": 10.001,
+    "facebook": "https://www.facebook.com/hairfantastichamburg",
+    "embed": true
+  },
+  {
+    "id": "fietes-hamburg",
+    "name": "Fietes",
+    "area": "hamburg",
+    "address": "Elligersweg 3, 22307 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.fietes.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 18114789",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fietes.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.605652,
+    "lng": 10.039899,
+    "facebook": "https://www.facebook.com/106059388588735"
+  },
+  {
+    "id": "grindella-friseursalon-hamburg",
+    "name": "Grindella Friseursalon",
+    "area": "hamburg",
+    "address": "Heinrich-Barth-Straße 17, 20146 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.grindella.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 79306458",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.grindella.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.571251,
+    "lng": 9.980861,
+    "facebook": "https://www.facebook.com/215454301826246"
+  },
+  {
+    "id": "salon-colorbri-hamburg",
+    "name": "Salon Colorbri",
+    "area": "hamburg",
+    "address": "Flurkamp 11, 22549 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://colorbri.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 802541",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, selber föhnen",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen/legen",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://colorbri.de/dienstleistungen-preise-2/",
+    "sourceUrls": [
+      "https://colorbri.de/",
+      "https://www.instagram.com/saloncolorbri"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.572399,
+    "lng": 9.86354,
+    "facebook": "https://www.facebook.com/saloncolorbri"
+  },
+  {
+    "id": "inez-cut-and-color-hamburg",
+    "name": "INEZ Cut and Color",
+    "area": "hamburg",
+    "address": "Berner Heerweg 179, 22159 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.inez-friseur.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 64537421",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.inez-friseur.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.606102,
+    "lng": 10.118871,
+    "facebook": "https://www.facebook.com/350185971739840"
+  },
+  {
+    "id": "haare-kay-stroemer-hamburg",
+    "name": "Haare Kay Strömer",
+    "area": "hamburg",
+    "address": "Dorotheenstraße 107, 22301 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haare-kay-stroemer.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 67955685",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen / legen",
+        "amount": 37.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 52.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://haare-kay-stroemer.de/",
+    "sourceUrls": [
+      "https://haare-kay-stroemer.de/",
+      "https://www.instagram.com/haare_kaystroemer"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.587002,
+    "lng": 10.004978,
+    "facebook": "https://www.facebook.com/Friseurloungehamburg"
+  },
+  {
+    "id": "elbhaar-friseur-hamburg",
+    "name": "Elbhaar Friseur",
+    "area": "hamburg",
+    "address": "Fruchtallee 108, 20259 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.elb-haar.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 69663822",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.elb-haar.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.571976,
+    "lng": 9.952063
+  },
+  {
+    "id": "10er-friseur-hamburg",
+    "name": "10er Friseur",
+    "area": "hamburg",
+    "address": "Osterstraße 177, 20255 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.10er-friseur.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 44465914",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.10er-friseur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.578865,
+    "lng": 9.946491,
+    "facebook": "https://www.facebook.com/10erFriseur"
+  },
+  {
+    "id": "holz-s-koepfe-friseure-hamburg",
+    "name": "Holz's Köpfe - Friseure",
+    "area": "hamburg",
+    "address": "Walddörferstraße 163, 22047 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://holz-koepfe.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 6561741",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://holz-koepfe.de/",
+      "https://www.instagram.com/friseur.hamburg",
+      "https://www.tiktok.com/@friseur.hamburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.580513,
+    "lng": 10.085975,
+    "facebook": "https://www.facebook.com/540844589397069"
+  },
+  {
+    "id": "haar-manufaktur-hamburg",
+    "name": "Haar-manufaktur",
+    "area": "hamburg",
+    "address": "Heidlohstraße 2B, 22459 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.haar-manufaktur-hh.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 37081923",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe Ansatz",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen Ansatz",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen Ansatz + Längen",
+        "amount": 61,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.haar-manufaktur-hh.de/",
+    "sourceUrls": [
+      "https://www.haar-manufaktur-hh.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.629318,
+    "lng": 9.927442
+  },
+  {
+    "id": "locke-eppendorf-by-gyamjo-sherpa-hamburg",
+    "name": "Locke Eppendorf By Gyamjo Sherpa",
+    "area": "hamburg",
+    "address": "Martinistraße 11, 20251 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.lockeeppendorf.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 36855568",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lockeeppendorf.de/",
+      "https://www.instagram.com/lockeeppendorf"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.592449,
+    "lng": 9.986552,
+    "facebook": "https://www.facebook.com/LockeEppendorfGmbH"
+  },
+  {
+    "id": "women-lounge-kosmetikinstitut-hamburg",
+    "name": "Women Lounge Kosmetikinstitut",
+    "area": "hamburg",
+    "address": "Maria-Louisen-Straße 2, 22301 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.womenloungekosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 20201910",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.womenloungekosmetik.de/",
+      "https://www.instagram.com/womenlounge"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.583763,
+    "lng": 9.9962
+  },
+  {
+    "id": "dermastil-kosmetik-hamburg",
+    "name": "Dermastil Kosmetik",
+    "area": "hamburg",
+    "address": "Stangestraße 6, 22765 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.dermastil.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 89067950",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dermastil.de/",
+      "https://www.instagram.com/dermastil_kosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.551926,
+    "lng": 9.931431,
+    "facebook": "https://www.facebook.com/dermastil"
+  },
+  {
+    "id": "brazilianwaxstudio-hamburg",
+    "name": "Brazilianwaxstudio",
+    "area": "hamburg",
+    "address": "Pinneberger Chaussee 4, 22523 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.waxstudio.hamburg/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre ohne Lack",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Männer",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.waxstudio.hamburg/preise",
+    "sourceUrls": [
+      "http://www.waxstudio.hamburg/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.608921,
+    "lng": 9.903893
+  },
+  {
+    "id": "permanent-make-up-hamburg-studio-pimp-my-face-hamburg",
+    "name": "Permanent Make Up Hamburg Studio Pimp My Face",
+    "area": "hamburg",
+    "address": "Bramfelder Chaussee 343, 22175 Hamburg",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "https://pimpmyface-hh.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pimpmyface-hh.de/",
+      "https://www.instagram.com/pimpmyface_official"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.619377,
+    "lng": 10.080523,
+    "facebook": "https://www.facebook.com/PermanentMakeUp.Nanoblading.hamburg"
+  },
+  {
+    "id": "schnitt-mehr-hamburg",
+    "name": "Schnitt & Mehr",
+    "area": "hamburg",
+    "address": "Eppendorfer Weg 75, 20259 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.schnitt-und-mehr.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 49222494",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden selber Föhnen",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Trocknen",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 64,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.schnitt-und-mehr.de/preisliste.html",
+    "sourceUrls": [
+      "https://www.schnitt-und-mehr.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.572033,
+    "lng": 9.958729,
+    "facebook": "https://www.facebook.com/pages/schnitt-und-mehr/663864693738930"
+  },
+  {
+    "id": "la-belle-cosmetique-hamburg",
+    "name": "La Belle Cosmetique",
+    "area": "hamburg",
+    "address": "La Belle Cosmetique, 21109 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.labellecosmetique.de/",
+    "bookingUrl": "https://www.studiobookr.com/la-belle-cosmetique-61628",
+    "bookingPlatform": "other",
+    "phone": "+49 40 88140888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.labellecosmetique.de/",
+      "https://www.instagram.com/la__belle_cosmetique"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.498222,
+    "lng": 10.01164,
+    "facebook": "https://www.facebook.com/labellecosmetique75",
+    "embed": true
+  },
+  {
+    "id": "prime-cut-beauty-hamburg",
+    "name": "Prime Cut & Beauty",
+    "area": "hamburg",
+    "address": "Langenfelder Damm 52, 22525 Hamburg",
+    "services": [
+      "wimpernverlaengerung",
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.prime-hamburg.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/prime-cut-beauty/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 40 22605933",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "1:1 Technik",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.prime-hamburg.de/wimpern.html",
+    "sourceUrls": [
+      "https://www.prime-hamburg.de/",
+      "https://www.instagram.com/prime040"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.581444,
+    "lng": 9.937971,
+    "facebook": "https://www.facebook.com/107520688253654",
+    "embed": false
+  },
+  {
+    "id": "beauty-face-kosmetik-hamburg",
+    "name": "Beauty-face Kosmetik",
+    "area": "hamburg",
+    "address": "Bramfelder Chaussee 320, 22177 Hamburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautyface-hamburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 61186096",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyface-hamburg.de/",
+      "https://www.instagram.com/beauty_facekosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.618637,
+    "lng": 10.080523,
+    "facebook": "https://www.facebook.com/pages/Beauty-Face-Hamburg/143905612423129"
+  },
+  {
+    "id": "neveling-kosmetikstudio-hamburg",
+    "name": "Neveling Kosmetikstudio",
+    "area": "hamburg",
+    "address": "Wandsbeker Chaussee 29, 22089 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikstudio-nneveling.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 53260625",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetikstudio-nneveling.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.565662,
+    "lng": 10.037287
+  },
+  {
+    "id": "tanin-beauty-hamburg",
+    "name": "Tanin Beauty",
+    "area": "hamburg",
+    "address": "Kuhmühle 18, 22087 Hamburg",
+    "services": [
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "https://taninbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 58817000",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlung (ca.60 Min.)",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "PRP Anti-Aging Lifting Facial",
+        "amount": 159,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Deluxe Glow Facial mit LED-Beauty Licht& Anti-Aging Booster",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Tages-Make-up",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Abend-Make-up / Event Make-up",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Glamour Abend Make Up mit Hairstyling",
+        "amount": 185,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://taninbeauty.com/index.php/preise/",
+    "sourceUrls": [
+      "https://taninbeauty.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.565063,
+    "lng": 10.024634
+  },
+  {
+    "id": "beauty-oase-hamburg",
+    "name": "Beauty Oase",
+    "area": "hamburg",
+    "address": "Hallerplatz 14, 20146 Hamburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-oase-hamburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 44405846",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.beauty-oase-hamburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.57214,
+    "lng": 9.98612
+  },
+  {
+    "id": "jp-beauty-studio-hamburg",
+    "name": "Jp Beauty Studio",
+    "area": "hamburg",
+    "address": "Vierlandenstraße 13, 21029 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.jpbeauty.de/",
+    "bookingUrl": "https://salonkee.de?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jpbeauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.487614,
+    "lng": 10.210936,
+    "embed": false
+  },
+  {
+    "id": "frisur-und-kosmetik-hamburg",
+    "name": "Frisur Und Kosmetik",
+    "area": "hamburg",
+    "address": "Glißmannweg 7, 22457 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.frisur-und-kosmetik-zfm.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 69080876",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Z upfen, färben & pflegen",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.frisur-und-kosmetik-zfm.de/preisliste",
+    "sourceUrls": [
+      "https://www.frisur-und-kosmetik-zfm.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.635021,
+    "lng": 9.917679,
+    "facebook": "https://www.facebook.com/kosmetik.friseur.zfm"
+  },
+  {
+    "id": "skinthusiast-hautpflegeinstitut-hamburg",
+    "name": "Skinthusiast Hautpflegeinstitut",
+    "area": "hamburg",
+    "address": "Kurt-A.-Körber-Chaussee 64, 21033 Hamburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.skinthusiast.de/",
+    "bookingUrl": "https://skinthusiast.belbo.com/termin",
+    "bookingPlatform": "other",
+    "phone": "+49 40 73923274",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://skinthusiast.de/",
+      "https://www.instagram.com/about"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.489243,
+    "lng": 10.194566,
+    "embed": true
+  },
+  {
+    "id": "provisage-beautysalon-am-rothenbaum-hamburg",
+    "name": "Provisage Beautysalon am Rothenbaum",
+    "area": "hamburg",
+    "address": "Rothenbaumchaussee 19A, 20148 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://provisage.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 174 4243445",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.provisage.eu/",
+      "https://www.instagram.com/provisage_am_rothenbaum_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.565372,
+    "lng": 9.988546,
+    "facebook": "https://www.facebook.com/591827650886795"
+  },
+  {
+    "id": "beauty-for-you-hamburg",
+    "name": "Beauty For You",
+    "area": "hamburg",
+    "address": "Alte Holstenstraße 23, 21031 Hamburg",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty4you-bergedorf.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/beauty4you/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 152 02081451",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beauty4you-bergedorf.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.493031,
+    "lng": 10.207366,
+    "facebook": "https://www.facebook.com/beauty4you-bergedorf",
+    "embed": true
+  },
+  {
+    "id": "beauty-lounge-perle-hamburg",
+    "name": "Beauty Lounge Perle Hamburg",
+    "area": "hamburg",
+    "address": "Spitalerstraße 22, 20095 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://beautyloungeperlehamburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyloungeperlehamburg.de/services/",
+    "sourceUrls": [
+      "https://beautyloungeperlehamburg.de/",
+      "https://www.instagram.com/beautyloungeperlehamburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.551548,
+    "lng": 10.000792,
+    "facebook": "https://www.facebook.com/BeautyLoungePerleHamburg"
+  },
+  {
+    "id": "beauty-concept-hamburg",
+    "name": "Beauty Concept Hamburg",
+    "area": "hamburg",
+    "address": "Frahmredder 8, 22393 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-concept-hamburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 38664310",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beauty-concept-hamburg.de/",
+      "https://www.instagram.com/beautyconcepthamburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.651272,
+    "lng": 10.095805,
+    "facebook": "https://www.facebook.com/beautyconcepthamburg.de"
+  },
+  {
+    "id": "skinroom-kosmetikinstitut-hamburg",
+    "name": "SKINROOM Kosmetikinstitut",
+    "area": "hamburg",
+    "address": "Hartungstraße 16, 20146 Hamburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.skinroom.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 41125688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.skinroom.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.570446,
+    "lng": 9.986403,
+    "facebook": "https://www.facebook.com/676873149190531"
+  },
+  {
+    "id": "hilke-brandt-kosmetikspezialistin-hamburg",
+    "name": "Hilke Brandt Kosmetikspezialistin",
+    "area": "hamburg",
+    "address": "Frohmestraße 21, 22457 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.hilke-brandt.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/hilke-brandt-kosmetikspezialistin/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 40 55009700",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hilke-brandt.de/",
+      "https://www.instagram.com/paramjeet_kaur_khinda",
+      "https://www.tiktok.com/@hilkebrandtkosmetiksalon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.634476,
+    "lng": 9.919476,
+    "facebook": "https://www.facebook.com/profile.php?id=100063739105541",
+    "embed": true
+  },
+  {
+    "id": "fm-cosmetique-hamburg",
+    "name": "Fm Cosmetique",
+    "area": "hamburg",
+    "address": "Feldstraße 46, 20357 Hamburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.fm-cosmetique.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 172 4010041",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "BB Glow Basisbehandlung",
+        "amount": 145,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fm-cosmetique.de/angebote/fm-extra-behandlungen/",
+    "sourceUrls": [
+      "https://fm-cosmetique.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.557251,
+    "lng": 9.971991,
+    "facebook": "https://www.facebook.com/fmcosmetiquehh"
+  },
+  {
+    "id": "schaetzchen-hamburg",
+    "name": "Schätzchen",
+    "area": "hamburg",
+    "address": "Winterhuder Weg 15, 22085 Hamburg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://www.schaetzchen-beautysalon.de",
+    "bookingUrl": "https://buchung.treatwell.de/ort/413209/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 40 55635571",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.schaetzchen-beautysalon.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.573078,
+    "lng": 10.023396,
+    "embed": true
+  },
+  {
+    "id": "beauty-harbour-kosmetikinstitut-hamburg",
+    "name": "Beauty Harbour Kosmetikinstitut",
+    "area": "hamburg",
+    "address": "Schellerdamm 9, 21079 Hamburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-harbour.de/",
+    "bookingUrl": "https://www.studiobookr.com/beauty-harbour-63965",
+    "bookingPlatform": "other",
+    "phone": "+49 176 62050433",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beauty-harbour.de/",
+      "https://www.instagram.com/beauty_harbour_hh"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.464924,
+    "lng": 9.986739,
+    "facebook": "https://www.facebook.com/Beauty-Harbour-105722694545265",
+    "embed": true
+  },
+  {
+    "id": "just-beauty-hamburg",
+    "name": "Just Beauty",
+    "area": "hamburg",
+    "address": "Bramfelder Chaussee 292, 22177 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.just-beauty-hamburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 87602030",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://niceaesthetic.de/",
+      "https://www.instagram.com/niceaesthetic_hamburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.617001,
+    "lng": 10.078167,
+    "facebook": "https://www.facebook.com/justbeautyhamburg"
+  },
+  {
+    "id": "beauty-kontor-demuth-hamburg",
+    "name": "Beauty Kontor Demuth",
+    "area": "hamburg",
+    "address": "Neue ABC-Straße 10, 20354 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-Kontor-demuth.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beauty-kontor-demuth.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.555077,
+    "lng": 9.986364,
+    "facebook": "https://www.facebook.com/pg/beautykontordemuth"
+  },
+  {
+    "id": "forever-young-kosmetikstudio-hamburg",
+    "name": "Forever Young Kosmetikstudio",
+    "area": "hamburg",
+    "address": "Bremer Straße 62, 21073 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://kosmetikstudio-harburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Handmassage 10 min und Handpackung 15 min",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlung – 90 Minuten",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung Soin Masque Modelant – 90 Minuten",
+        "amount": 145,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetikstudio-harburg.de/preise/",
+    "sourceUrls": [
+      "https://kosmetikstudio-harburg.de/",
+      "https://www.instagram.com/foreveryoungkosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.45422,
+    "lng": 9.975163,
+    "facebook": "https://www.facebook.com/kosmetikstudio.foreveryoung"
+  },
+  {
+    "id": "perfect-skin-hamburg",
+    "name": "Perfect Skin Hamburg",
+    "area": "hamburg",
+    "address": "Mundsburger Damm 26A, 22087 Hamburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://perfectskin-hamburg.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 27874874",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://perfectskin-hamburg.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.566586,
+    "lng": 10.02179
+  },
+  {
+    "id": "lackschmiede-kosmetikstudio-hamburg",
+    "name": "Lackschmiede Kosmetikstudio",
+    "area": "hamburg",
+    "address": "Reeperbahn 61, 20359 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.lackschmie.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 3193802",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 27.5,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Green flash",
+        "amount": 54.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetikstudio-lackschmiede.de/leistungen/manikuere",
+    "sourceUrls": [
+      "https://www.kosmetikstudio-lackschmiede.de/",
+      "https://www.instagram.com/lackschmiede_st_pauli"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.549778,
+    "lng": 9.963458,
+    "facebook": "https://www.facebook.com/515985361854765"
+  },
+  {
+    "id": "cosmetics-atelier-bea-von-schilgen-hamburg",
+    "name": "COSMETICS ATELIER Bea von Schilgen",
+    "area": "hamburg",
+    "address": "Mühlenkamp 42, 22303 Hamburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.kosmetik-atelier-hamburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 2706666",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetik-atelier-hamburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.582703,
+    "lng": 10.010665,
+    "facebook": "https://www.facebook.com/Kosmetik.Atelier.Hamburg"
+  },
+  {
+    "id": "azizem-ipl-kosmetiksalon-hamburg",
+    "name": "Azizem IPL Kosmetiksalon",
+    "area": "hamburg",
+    "address": "Max-Brauer-Allee 137-139, 22765 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.azizem-ipl-kosmetik.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 7707282",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://azizem-ipl-kosmetik.com/",
+    "sourceUrls": [
+      "https://azizem-ipl-kosmetik.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.558014,
+    "lng": 9.947421,
+    "facebook": "https://www.facebook.com/238398979656543"
+  },
+  {
+    "id": "teresa-beauty-hamburg",
+    "name": "Teresa Beauty",
+    "area": "hamburg",
+    "address": "Hansastraße 17, 20149 Hamburg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.teresabeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre ca. 30 Min",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Nagellack ca. 50 Min",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac ca. 60 Min",
+        "amount": 59,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.teresabeauty.de/preise/",
+    "sourceUrls": [
+      "https://www.teresabeauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.574047,
+    "lng": 9.987994
+  },
+  {
+    "id": "bellapelle-hautinstitut-winterhude-hamburg",
+    "name": "Bellapelle Hautinstitut Winterhude",
+    "area": "hamburg",
+    "address": "Poelchaukamp 16, 22301 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.bellapelle.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 46989335",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bellapelle.de/",
+      "https://www.instagram.com/bellapellehautinstitut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.581295,
+    "lng": 10.008574,
+    "facebook": "https://www.facebook.com/Hautinstitutbellapelle"
+  },
+  {
+    "id": "maigold-hamburg",
+    "name": "Maigold",
+    "area": "hamburg",
+    "address": "Barnerstraße 1, 22765 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.maigold.hamburg",
+    "bookingUrl": "https://connect.shore.com/bookings/maigold/services?locale=de&origin=standalone",
+    "bookingPlatform": "other",
+    "phone": "+49 40 46636804",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damen Schnitt: kurz | mittel | lang",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe Ansatz: kurz | mittel | lang 80",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe komplett",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.maigold.hamburg/preise",
+    "sourceUrls": [
+      "https://www.maigold.hamburg/",
+      "https://www.instagram.com/maigold.hamburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.555099,
+    "lng": 9.934243,
+    "facebook": "https://www.facebook.com/maigold.hamburg",
+    "embed": true
+  },
+  {
+    "id": "schoen-gesund-hamburg",
+    "name": "Schön!gesund",
+    "area": "hamburg",
+    "address": "Langenstücken 30, 22393 Hamburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.schoen-gesund-hamburg.de/",
+    "bookingUrl": "https://www.treatwell.de/info/datenschutz/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 40 60849712",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://schoen-gesund-hamburg.de/",
+      "https://www.instagram.com/schoen.gesund.alstertal"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.654037,
+    "lng": 10.097356,
+    "facebook": "https://www.facebook.com/schoengesundalstertal",
+    "embed": false
+  },
+  {
+    "id": "yasmin-beauty-kosmetikstudio-hamburg",
+    "name": "Yasmin Beauty Kosmetikstudio",
+    "area": "hamburg",
+    "address": "Gurlittstraße 33, 20099 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.yasmin-beauty.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/307532/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 34,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://yasmin-beauty.de/",
+    "sourceUrls": [
+      "https://yasmin-beauty.de/",
+      "https://www.instagram.com/yasminbeauty.hamburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.55801,
+    "lng": 10.010031,
+    "facebook": "https://www.facebook.com/profile.php?id=100063776253764",
+    "embed": true
+  },
+  {
+    "id": "thai-wellness-hamburg",
+    "name": "Thai Wellness Hamburg",
+    "area": "hamburg",
+    "address": "Von-Sauer-Straße 42A, 22761 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.thai-wellness-hamburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 56000334",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Wellnessmassage (sanft) 60 Min.",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thai-wellness-hamburg.de/",
+    "sourceUrls": [
+      "https://www.thai-wellness-hamburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.565315,
+    "lng": 9.903416
+  },
+  {
+    "id": "hamam-hafen-hamburg",
+    "name": "Hamam Hafen Hamburg",
+    "area": "hamburg",
+    "address": "Gesundheitszentrum, 20459 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.hamam-hamburg.de",
+    "bookingUrl": "https://connect.shore.com/bookings/hamam-hafen-hamburg/services",
+    "bookingPlatform": "other",
+    "phone": "+49 40 311083990",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hamam-hamburg.de/",
+      "https://www.instagram.com/hamamhafenhamburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.547523,
+    "lng": 9.968942,
+    "facebook": "https://www.facebook.com/Hamam-Hamburg-154173187950999/f",
+    "embed": true
+  },
+  {
+    "id": "sala-isaan-massage-spa-hamburg",
+    "name": "Sala Isaan Massage & Spa",
+    "area": "hamburg",
+    "address": "Barmbeker Straße 175, 22299 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.sala-isaan-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 24433607",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sala-isaan-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.592674,
+    "lng": 10.001316,
+    "facebook": "https://www.facebook.com/1572956516366482"
+  },
+  {
+    "id": "chang-thai-wellness-hamburg",
+    "name": "Chang Thai Wellness",
+    "area": "hamburg",
+    "address": "Ferdinandstraße 29-33, 20095 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.changthaiwellness.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://changthaiwellness.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.553852,
+    "lng": 9.999772,
+    "facebook": "https://www.facebook.com/pages/Chang-Thai-Wellness/1391577244469955"
+  },
+  {
+    "id": "million-art-treatments-gesichtsbehandlungen-maniku-hamburg",
+    "name": "Million Art Treatments - Gesichtsbehandlungen, Maniküre, Pediküre",
+    "area": "hamburg",
+    "address": "Liebermannstraße 50, 22605 Hamburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.millionarttreatments.com/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/million-art-faces/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 160 91913047",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.millionarttreatments.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.550484,
+    "lng": 9.897915,
+    "embed": true
+  },
+  {
+    "id": "wasanas-smile-traditionelle-thaimassage-hamburg-ha-hamburg",
+    "name": "Wasanas Smile Traditionelle Thaimassage Hamburg Harvestehude",
+    "area": "hamburg",
+    "address": "Jungfrauenthal 7, 20149 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.w-smile.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 607769910",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.w-smile.de/",
+      "https://www.instagram.com/wasanas_smile"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.581127,
+    "lng": 9.987413,
+    "facebook": "https://www.facebook.com/profile.php?id=61552608820859"
+  },
+  {
+    "id": "chokdee-thaimassage-hamburg",
+    "name": "Chokdee Thaimassage",
+    "area": "hamburg",
+    "address": "Grindelberg 61, 20144 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.chokdee-thaimassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 87509951",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.chokdee-thaimassage.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.57613,
+    "lng": 9.977473
+  },
+  {
+    "id": "buabaansiam-thai-massage-hamburg",
+    "name": "Buabaansiam Thai Massage",
+    "area": "hamburg",
+    "address": "Wandsbeker Marktstraße 146, 22041 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.buabaansiam-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 68873966",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.buabaansiam-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.573341,
+    "lng": 10.071553,
+    "facebook": "https://www.facebook.com/Bua-Baan-Siam-Thai-massage-Wandsbekt-Markt-Hamburg-219975388451414"
+  },
+  {
+    "id": "suai-thai-massage-hamburg",
+    "name": "Suai Thai Massage",
+    "area": "hamburg",
+    "address": "Schulterblatt 125, 20357 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.suai-thai-massage.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/376577/menue/\"",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 40 37504530",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.suai-thai-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.564869,
+    "lng": 9.959105,
+    "embed": true
+  },
+  {
+    "id": "chada-thai-massage-hamburg",
+    "name": "Chada Thai Massage",
+    "area": "hamburg",
+    "address": "Hamburger Str. 180, 22083 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.chada-thaimassage.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 69278275",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://chada-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.578243,
+    "lng": 10.039448,
+    "facebook": "https://www.facebook.com/102501148147187"
+  },
+  {
+    "id": "thongtida-klassische-thaimassage-hamburg",
+    "name": "Thongtida Klassische Thaimassage",
+    "area": "hamburg",
+    "address": "Andreasstraße 35, 22301 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.thongtida.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 179 7537431",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.thongtida.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.583168,
+    "lng": 10.007547
+  },
+  {
+    "id": "men-s-heaven-sauna-hamburg",
+    "name": "Men's Heaven Sauna",
+    "area": "hamburg",
+    "address": "Steindamm 14, 20099 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.mensheaven.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 28056394",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Back-Massage 30 Min",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gaysauna.de/",
+    "sourceUrls": [
+      "https://www.gaysauna.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.553089,
+    "lng": 10.011566
+  },
+  {
+    "id": "b-b-thai-massage-hamburg",
+    "name": "B & B Thai Massage",
+    "area": "hamburg",
+    "address": "Fuhlsbüttler Str. 257, 22307 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.bb-thai-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 18122658",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bb-thai-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.596718,
+    "lng": 10.042874,
+    "facebook": "https://www.facebook.com/160032354406533"
+  },
+  {
+    "id": "prakun-thai-massage-hamburg",
+    "name": "Prakun Thai Massage",
+    "area": "hamburg",
+    "address": "Winterhuder Weg 24, 22085 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.prakunthaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 22697033",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aromaöl-Massage 30–120 Min",
+        "amount": 36,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Ganzkörpermassage 45–120 Min",
+        "amount": 49,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Hot Stone Massage 45–120 Min",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.prakunthaimassage.de/",
+    "sourceUrls": [
+      "https://www.prakunthaimassage.de/",
+      "https://www.instagram.com/prakunmassage"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.571815,
+    "lng": 10.025522
+  },
+  {
+    "id": "thai-hau-massage-and-spa-hamburg",
+    "name": "Thai Hau Massage and Spa",
+    "area": "hamburg",
+    "address": "Shanghaiallee 10, 20457 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.thaihau.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 76480082",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.thaihau.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.542927,
+    "lng": 10.002316,
+    "facebook": "https://www.facebook.com/103223407713950"
+  },
+  {
+    "id": "hautkultur-hamburg",
+    "name": "HautKultur",
+    "area": "hamburg",
+    "address": "Mittelweg 30, 20148 Hamburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.hautkultur.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 44506044",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hautkultur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.568455,
+    "lng": 9.995356,
+    "facebook": "https://www.facebook.com/171251839590025"
+  },
+  {
+    "id": "massagelounge-hamburg",
+    "name": "Massagelounge Hamburg",
+    "area": "hamburg",
+    "address": "Rothenbaumchaussee 193, 20149 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.massagelounge.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 4104466",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Ölmassage nach ayurvedischer Art 60 min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aroma-Wellness-Massage 60 min",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://massagelounge.de/massagen/",
+    "sourceUrls": [
+      "https://massagelounge.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.578152,
+    "lng": 9.988543
+  },
+  {
+    "id": "delightful-and-pure-hamburg",
+    "name": "Delightful and pure",
+    "area": "hamburg",
+    "address": "Caffamacherreihe 8, 20355 Hamburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.delightfulandpure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 34961688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.delightfulandpure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.554935,
+    "lng": 9.98465,
+    "facebook": "https://www.facebook.com/533653426703988"
+  },
+  {
+    "id": "siri-thai-wellness-hamburg",
+    "name": "Siri Thai Wellness",
+    "area": "hamburg",
+    "address": "Osterstraße 173, 20255 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.sirithaiwellnesshamburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 36944635",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sirithaiwellnesshamburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.578354,
+    "lng": 9.94672
+  },
+  {
+    "id": "china-younranju-wellness-hamburg",
+    "name": "China Younranju Wellness",
+    "area": "hamburg",
+    "address": "Vogelweide 38, 22081 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.youranju.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 61198328",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Steigerung der Durchblutung Massage ( 60min)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Anti-Stress - Aromamassage mit ätherischen Ölen (50 min)",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Zen-Tuina-Massage (60 Min)",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.youranju.de/behandlungen",
+    "sourceUrls": [
+      "https://www.youranju.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.578148,
+    "lng": 10.04194
+  },
+  {
+    "id": "kokoro-hamburg",
+    "name": "Kokoro",
+    "area": "hamburg",
+    "address": "Preystraße 4, 22303 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.koerperheilraum.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/christina-holsten/services?locale=de",
+    "bookingPlatform": "other",
+    "phone": "+49 179 3913090",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.koerperheilraum.de/",
+      "https://www.instagram.com/christinaholsten_kokoro"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.582108,
+    "lng": 10.012255,
+    "facebook": "https://www.facebook.com/kokorohamburg",
+    "embed": true
+  },
+  {
+    "id": "wohl-fuehlen-ottensen-hamburg",
+    "name": "Wohl & Fühlen Ottensen",
+    "area": "hamburg",
+    "address": "Max-Brauer-Allee 26, 22765 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.wohlundfuehlen-ottensen.com/",
+    "bookingUrl": "https://www.treatwell.de/ort/wohl-fuehlen-im-ort-der-kraft-ottensen/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 152 21014060",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wohlundfuehlen-ottensen.com/",
+      "https://www.instagram.com/zeit_fuer_dich_massage"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.548653,
+    "lng": 9.93632,
+    "facebook": "https://www.facebook.com/pg/Wohl-F%C3%BChlen-Ottensen-ganzheitliche-med-Massage-295236544168088/reviews",
+    "embed": false
+  },
+  {
+    "id": "northwind-massage-hamburg",
+    "name": "Northwind Massage",
+    "area": "hamburg",
+    "address": "Stübeheide 168, 22337 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.northwind-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 36856165",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.northwind-massage.de/",
+      "https://www.instagram.com/northwind_massage"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.633297,
+    "lng": 10.055285
+  },
+  {
+    "id": "welbemi-wellness-beauty-mind-hamburg",
+    "name": "Welbemi - Wellness Beauty Mind",
+    "area": "hamburg",
+    "address": "Heubergredder 34, 22297 Hamburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://welbemi.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 18167000",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling (Kollagen-Induktions-Therapie)",
+        "amount": 169,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://welbemi.de/anwendungen/",
+    "sourceUrls": [
+      "https://welbemi.de/",
+      "https://www.instagram.com/welbemi"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.60767,
+    "lng": 10.0097,
+    "facebook": "https://www.facebook.com/profile.php?id=61554847010685"
+  },
+  {
+    "id": "elyseum-spa-hamburg",
+    "name": "Elyseum Spa",
+    "area": "hamburg",
+    "address": "Rothenbaumchaussee 10, 20148 Hamburg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.grand-elysee.com/spa_hotel_hamburg",
+    "bookingUrl": "https://buchung.treatwell.de/ort/elyseum-wellness-spa-im-grand-elysee-hamburg-tel-04041412735/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 40 41412735",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Tiefengewebsmassage 50 Minuten",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Schwedische Ganzkörper Massage 50 Minuten",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.grand-elysee.com/wellness-spa/massagen/",
+    "sourceUrls": [
+      "https://www.grand-elysee.com/wellness-spa/",
+      "https://www.instagram.com/grand_elysee"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.563446,
+    "lng": 9.989711,
+    "facebook": "https://www.facebook.com/Grand-Elys%C3%A9e-Hamburg-188365453166",
+    "embed": true
+  },
+  {
+    "id": "hamburg-lashes-hamburg",
+    "name": "Hamburg Lashes",
+    "area": "hamburg",
+    "address": "Winterhuder Weg 24, 22085 Hamburg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "Https://hamburglashes.com/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/hamburg-lashes/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 40 36840984",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "Https://hamburglashes.com/",
+      "https://www.instagram.com/hamburg.lashes"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.571815,
+    "lng": 10.025522,
+    "facebook": "https://www.facebook.com/hamburglashes",
+    "embed": true
+  },
+  {
+    "id": "yourlashes-wimpernverlaengerung-hamburg",
+    "name": "Yourlashes Wimpernverlängerung Hamburg",
+    "area": "hamburg",
+    "address": "Altstädter Straße 8, 20095 Hamburg",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "https://www.yourlashes-hamburg.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/373522/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 151 15233520",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.yourlashes-hamburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.549171,
+    "lng": 10.002661,
+    "embed": true
+  },
+  {
+    "id": "phi-beauty-studio-fuer-ganzheitliche-massagen-perm-hamburg",
+    "name": "Phi Beauty-Studio für ganzheitliche Massagen, Permanent Make-up und Wimpernverlängerung Hamburg Barmbek",
+    "area": "hamburg",
+    "address": "Fuhlsbüttler Str. 139, 22305 Hamburg",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.phibeauty.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/phi-beauty/",
+    "bookingPlatform": "treatwell",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://phibeauty.de/",
+      "https://www.instagram.com/phibeauty.hamburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.590881,
+    "lng": 10.044538,
+    "facebook": "https://www.facebook.com/418651781539639",
+    "embed": false
+  },
+  {
+    "id": "lashanh-by-rose-hamburg",
+    "name": "Lashanh by Rose",
+    "area": "hamburg",
+    "address": "Tonndorfer Hauptstraße 49, 22045 Hamburg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.lashanhbyrose.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 04129692",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lashanhbyrose.de/",
+      "https://www.instagram.com/lashanh_by_rose_hamburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.585449,
+    "lng": 10.122567,
+    "facebook": "https://www.facebook.com/lashanhbyrose"
+  },
+  {
+    "id": "eric-barbier-hamburg",
+    "name": "Eric Barbier",
+    "area": "hamburg",
+    "address": "Ballindamm 36, 20095 Hamburg",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://ericbarbier.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 32901700",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Föhnen",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Wellness Haarschnitt mit Kopfmassage",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Anthony Master Barbier – Waschen, Schneiden & Föhnen",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Wellness Haarschnitt mit Kopfmassage",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Maschinenschnitt Glatze, Waschen & Föhnen",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ericbarbier.de/herrenfriseur-hamburg/st-pauli",
+    "sourceUrls": [
+      "https://www.ericbarbier.de/",
+      "https://www.instagram.com/eric_barbier"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.55238,
+    "lng": 9.996027,
+    "facebook": "https://www.facebook.com/ericbarbierhamburg"
+  },
+  {
+    "id": "hansebarbier-hamburg",
+    "name": "Hansebarbier",
+    "area": "hamburg",
+    "address": "Elligersweg 3, 22307 Hamburg",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.hansebarbier.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 18113547",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Nasshaarschnitt",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Nasshaarschnitt",
+        "amount": 38,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hansebarbier.de/dienstleistungen/",
+    "sourceUrls": [
+      "https://www.hansebarbier.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.605675,
+    "lng": 10.039962,
+    "facebook": "https://www.facebook.com/354881171672796"
+  },
+  {
+    "id": "sons-and-fathers-hamburg",
+    "name": "Sons And Fathers",
+    "area": "hamburg",
+    "address": "Lesserstraße 151, 22049 Hamburg",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.soehneundvaeter.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 6937765",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.soehneundvaeter.de/",
+      "https://www.instagram.com/soehneundvaeteroriginal"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.590061,
+    "lng": 10.077518,
+    "facebook": "https://www.facebook.com/soehneundvaeter"
+  },
+  {
+    "id": "eric-barbier-hamburg-2",
+    "name": "Eric:barbier",
+    "area": "hamburg",
+    "address": "Überseeboulevard 2, 20457 Hamburg",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://eric-barbier.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 46866233",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Föhnen",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Wellness Haarschnitt mit Kopfmassage",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Anthony Master Barbier – Waschen, Schneiden & Föhnen",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Wellness Haarschnitt mit Kopfmassage",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Maschinenschnitt Glatze, Waschen & Föhnen",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ericbarbier.de/herrenfriseur-hamburg/st-pauli",
+    "sourceUrls": [
+      "https://www.ericbarbier.de/",
+      "https://www.instagram.com/eric_barbier"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.542931,
+    "lng": 9.99746,
+    "facebook": "https://www.facebook.com/ericbarbierhamburg"
+  },
+  {
+    "id": "dopeboyz-hamburg",
+    "name": "Dopeboyz",
+    "area": "hamburg",
+    "address": "Lilienstraße 11, 20095 Hamburg",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://dopeboyz.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/dopeboyz-barbershop-hamburg-20095",
+    "bookingPlatform": "planity",
+    "phone": "+49 40 20228866",
+    "prices": [
+      {
+        "service": "barbershop",
+        "label": "Cut Quick",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Cut Basic",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Cut Fade",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://dopeboyz.de/",
+    "sourceUrls": [
+      "http://dopeboyz.de/",
+      "https://www.instagram.com/dopeboyzhh"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.552471,
+    "lng": 10.001899,
+    "embed": true
+  },
+  {
+    "id": "the-men-s-corner-hamburg",
+    "name": "The Men's Corner",
+    "area": "hamburg",
+    "address": "Gropiusring 58, 22309 Hamburg",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.the-mens-corner.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 20006182",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Nasshaarschnitt",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Nasshaarschnitt",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Herren-Dauerwelle & Schnitt",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.the-mens-corner.de/",
+    "sourceUrls": [
+      "https://www.the-mens-corner.de/",
+      "https://www.instagram.com/themenscorner",
+      "https://www.tiktok.com/@themenscorner25"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.612175,
+    "lng": 10.060615
+  },
+  {
+    "id": "nagelstudio-eternity-hamburg",
+    "name": "Nagelstudio Eternity",
+    "area": "hamburg",
+    "address": "Hainholzweg 145A, 21077 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nagelstudio-hellwage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 7606149",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nagelstudio-hellwage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.449867,
+    "lng": 9.924294,
+    "facebook": "https://www.facebook.com/nagelstudiohellwage"
+  },
+  {
+    "id": "ihr-studio-hamburg",
+    "name": "Ihr Studio",
+    "area": "hamburg",
+    "address": "Saseler Chaussee 5, 22391 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://ihr-studio-hamburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 52732145",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ihr-studio-hamburg.de/behandlungen/",
+    "sourceUrls": [
+      "https://ihr-studio-hamburg.de/",
+      "https://www.instagram.com/ihrstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.633869,
+    "lng": 10.090371,
+    "facebook": "https://www.facebook.com/ihrstudio"
+  },
+  {
+    "id": "angelas-nagelstudio-hair-more-hamburg",
+    "name": "Angelas Nagelstudio Hair &more",
+    "area": "hamburg",
+    "address": "Schiffbeker Weg 106, 22119 Hamburg",
+    "services": [
+      "nagelstudio",
+      "friseur"
+    ],
+    "website": "http://www.angelasnagelstudio-hh.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 21987181",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "UV Lack Maniküre",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Damen & Herren",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.angelasnagelstudio-hh.de/Leistungen-Preise/",
+    "sourceUrls": [
+      "https://www.angelasnagelstudio-hh.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.549992,
+    "lng": 10.109654,
+    "facebook": "https://www.facebook.com/angelas.nagelstudio.5"
+  },
+  {
+    "id": "venus-beauty-nails-hamburg",
+    "name": "Venus Beauty Nails",
+    "area": "hamburg",
+    "address": "Wagnerstraße 14, 22081 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://venusbeautynails.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/venus-beauty-nails/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 40 30763990",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://venusbeautynails.de/",
+      "https://www.instagram.com/venusbeautynails"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.574394,
+    "lng": 10.036294,
+    "facebook": "https://www.facebook.com/VenusBeautyNails.de",
+    "embed": false
+  },
+  {
+    "id": "nail-m-design-hamburg",
+    "name": "Nail-m-design",
+    "area": "hamburg",
+    "address": "Wandsbeker Chaussee 150, 22089 Hamburg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://nail-m-design.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 24436607",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Relax Maniküre",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Neu-Set natur",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nail-m-design.de/preise/",
+    "sourceUrls": [
+      "https://www.nail-m-design.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.567699,
+    "lng": 10.047854,
+    "facebook": "https://www.facebook.com/NailMdesign"
+  },
+  {
+    "id": "feinschliff-nails-cosmetics-hamburg",
+    "name": "Feinschliff Nails & Cosmetics",
+    "area": "hamburg",
+    "address": "Alsterdorfer Str. 119, 22299 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://feinschliff.hamburg",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 5119398",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellac abnehmen",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Pflegelack",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://feinschliff.hamburg/service/preise/",
+    "sourceUrls": [
+      "https://feinschliff.hamburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.601131,
+    "lng": 9.996482,
+    "facebook": "https://www.facebook.com/1514123375281580"
+  },
+  {
+    "id": "jeannie-hamburg",
+    "name": "Jeannie",
+    "area": "hamburg",
+    "address": "Borgweg 3, 22303 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.jeannie-nagelstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 60950950",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://jeannie-nagelstudio.de/de/",
+      "https://www.instagram.com/jeanniehamburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.589462,
+    "lng": 10.015655,
+    "facebook": "https://www.facebook.com/jeannienagelstudio"
+  },
+  {
+    "id": "harmony-nails-hamburg",
+    "name": "Harmony-nails",
+    "area": "hamburg",
+    "address": "Hanne-Mertens-Weg 11, 22455 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.harmony-nails.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 172 4029797",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Polyacrylgel",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Standard",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Seal und Protect",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.harmony-nails.com/preise.php",
+    "sourceUrls": [
+      "https://www.harmony-nails.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.645103,
+    "lng": 9.950453,
+    "facebook": "https://www.facebook.com/harmonynailshamburg"
+  },
+  {
+    "id": "lucky-nails-barmbek-hamburg",
+    "name": "Lucky Nails Barmbek",
+    "area": "hamburg",
+    "address": "Drosselstraße 34, 22305 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://luckynailsbarmbek.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 98265716",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://luckynailsbarmbek.de/",
+      "https://www.instagram.com/luckynailsbarmbek"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.588936,
+    "lng": 10.043949,
+    "facebook": "https://www.facebook.com/luckynailsbarmbek"
+  },
+  {
+    "id": "renatas-nagel-kosmetikstudio-hamburg",
+    "name": "Renatas Nagel & Kosmetikstudio",
+    "area": "hamburg",
+    "address": "Harburger Ring 31, 21073 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.renatas-nagelstudio.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/294857/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 40 87870424",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://renatas-nagelstudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.460651,
+    "lng": 9.980137,
+    "facebook": "https://www.facebook.com/642236542510598",
+    "embed": true
+  },
+  {
+    "id": "valentine-hairstyling-nails-hamburg",
+    "name": "Valentine Hairstyling & Nails",
+    "area": "hamburg",
+    "address": "Valentinskamp 47, 20355 Hamburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.valentine-hairstyling.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 41538593",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Trockenhaarschnitt",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.valentine-hairstyling.com/Preise",
+    "sourceUrls": [
+      "https://www.valentine-hairstyling.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.555462,
+    "lng": 9.982161,
+    "facebook": "https://www.facebook.com/valentinehairstyling"
+  },
+  {
+    "id": "diva-nails-beauty-salon-hamburg",
+    "name": "Diva Nails & Beauty Salon",
+    "area": "hamburg",
+    "address": "Seeveplatz 1, 21073 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://divasalon.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 30088883",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 29,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://divasalon.de/",
+    "sourceUrls": [
+      "http://divasalon.de/",
+      "https://www.instagram.com/divasalon.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.457565,
+    "lng": 9.987491,
+    "facebook": "https://www.facebook.com/divasalon.de"
+  },
+  {
+    "id": "beauty-nails-by-faty-hamburg",
+    "name": "Beauty Nails By Faty",
+    "area": "hamburg",
+    "address": "Erdkampsweg 57, 22335 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.bella-glow.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 334646460",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 28,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.bella-glow.de/",
+    "sourceUrls": [
+      "https://www.bella-glow.de/",
+      "https://www.instagram.com/bella_glow.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.629948,
+    "lng": 10.021943,
+    "facebook": "https://www.facebook.com/bellaglow.de"
+  },
+  {
+    "id": "queen-nails-official-hamburg",
+    "name": "Queen Nails official",
+    "area": "hamburg",
+    "address": "Bremer Str. 2, 21073 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.queennails-spa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 60562470",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.queennails-spa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.458748,
+    "lng": 9.982259,
+    "facebook": "https://www.facebook.com/716932651815942"
+  },
+  {
+    "id": "art-nail-studio-hamburg-rahlstedt-hamburg",
+    "name": "Art Nail Studio Hamburg, Rahlstedt",
+    "area": "hamburg",
+    "address": "Am Ohlendorffturm 35a, 22149 Hamburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.artnailstudio.de/",
+    "bookingUrl": "https://phorest.com/book/salons/artnailstudiohamburg",
+    "bookingPlatform": "other",
+    "phone": "+49 151 23998578",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit gellack",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling gesicht",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial mit Microneedling",
+        "amount": 125,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.artnailstudio.de/",
+    "sourceUrls": [
+      "https://www.artnailstudio.de/",
+      "https://www.instagram.com/artnailstudiohamburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.59499,
+    "lng": 10.169329,
+    "facebook": "https://www.facebook.com/115776178118173",
+    "embed": true
+  },
+  {
+    "id": "vidovic-ankica-nagelmodellage-hamburg",
+    "name": "Vidovic Ankica Nagelmodellage",
+    "area": "hamburg",
+    "address": "Gertigstraße 58, 22303 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.envie-beaute.de",
+    "bookingUrl": "https://www.treatwell.de/ort/envie-nagelmodellage-beaute/",
+    "bookingPlatform": "treatwell",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 59,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.envie-beaute.de",
+    "sourceUrls": [
+      "http://www.envie-beaute.de",
+      "https://www.instagram.com/envienagelmodellagebeaute"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.582638,
+    "lng": 10.017671,
+    "facebook": "https://www.facebook.com/profile.php?id=100076374394337",
+    "embed": false
+  },
+  {
+    "id": "hier-nails-altona-hamburg",
+    "name": "Hier Nails Altona",
+    "area": "hamburg",
+    "address": "Max-Brauer-Allee 48, 22765 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.hiernailshamburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiernailshamburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.550926,
+    "lng": 9.936495,
+    "facebook": "https://www.facebook.com/profile.php?id=61555001822930"
+  },
+  {
+    "id": "beauty-hamburg",
+    "name": "Beauty Hamburg",
+    "area": "hamburg",
+    "address": "Engl. Planke 8, 20459 Hamburg",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.beauty-hh.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 172 5836400",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beauty-hh.de/",
+      "https://www.instagram.com/beautyhamburgjennifer"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.548294,
+    "lng": 9.977916,
+    "facebook": "https://www.facebook.com/thejpermanentmakeup"
+  },
+  {
+    "id": "gene-leonie-make-up-artist-hamburg",
+    "name": "Genè, Leonie, Make-up Artist",
+    "area": "hamburg",
+    "address": "Langenstücken 1A, 22393 Hamburg",
+    "services": [
+      "make-up"
+    ],
+    "website": "http://www.leoniegene.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 60821731",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.leoniegene.de/",
+      "https://www.instagram.com/leonie_gene"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.651806,
+    "lng": 10.0954,
+    "facebook": "https://www.facebook.com/LeonieGene.de"
+  },
+  {
+    "id": "stand-by-me-hair-and-make-up-hamburg",
+    "name": "Stand By Me Hair and Make-up",
+    "area": "hamburg",
+    "address": "Fischmarkt 18, 22767 Hamburg",
+    "services": [
+      "friseur",
+      "barbershop",
+      "make-up"
+    ],
+    "website": "http://www.standbyme.hamburg/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/stand-by-me/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 40 69914728",
+    "prices": [
+      {
+        "service": "make-up",
+        "label": "Tages-Make-Up",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://standbyme.hamburg/price-list/",
+    "sourceUrls": [
+      "https://standbyme.hamburg/",
+      "https://www.instagram.com/stand_by_me_hamburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.546257,
+    "lng": 9.951806,
+    "facebook": "https://www.facebook.com/Standbymehairandmakeup",
+    "embed": false
+  },
+  {
+    "id": "t-t-nail-design-hamburg",
+    "name": "T&T Nail Design",
+    "area": "hamburg",
+    "address": "Bergedorfer Straße 150, 21029 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 22616535",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/554296468254806"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.486012,
+    "lng": 10.214468,
+    "facebook": "https://www.facebook.com/554296468254806",
+    "openData": true
+  },
+  {
+    "id": "lady-nails-hamburg",
+    "name": "Lady Nails",
+    "area": "hamburg",
+    "address": "August-Krogmann-Straße 2, 22159 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 64505857",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/149630055732772"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.6068,
+    "lng": 10.118896,
+    "facebook": "https://www.facebook.com/149630055732772",
+    "openData": true
+  },
+  {
+    "id": "lotus-beauty-nails-hamburg",
+    "name": "Lotus Beauty & Nails",
+    "area": "hamburg",
+    "address": "Grindelberg 86, 20144 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 34860960",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/418255392289766"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.577759,
+    "lng": 9.977544,
+    "facebook": "https://www.facebook.com/418255392289766",
+    "openData": true
+  },
+  {
+    "id": "nailsstyle-hamburg",
+    "name": "Nailsstyle.Hamburg",
+    "area": "hamburg",
+    "address": "Berner Heerweg 173, 22159 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 30738800",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1804748519807825"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.605194,
+    "lng": 10.11836,
+    "facebook": "https://www.facebook.com/1804748519807825",
+    "openData": true
+  },
+  {
+    "id": "celin-nails-gaensemarkt-hamburg",
+    "name": "Celin nails Gänsemarkt",
+    "area": "hamburg",
+    "address": "Gänsemarkt 50, 20354 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 35715868",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/336538109770118"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.55542,
+    "lng": 9.989725,
+    "facebook": "https://www.facebook.com/336538109770118",
+    "openData": true
+  },
+  {
+    "id": "harburg-nails-spa-hamburg",
+    "name": "Harburg Nails Spa",
+    "area": "hamburg",
+    "address": "Hölertwiete 12, 21073 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 30374990",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/994816353985997"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.460873,
+    "lng": 9.980658,
+    "facebook": "https://www.facebook.com/994816353985997",
+    "openData": true
+  },
+  {
+    "id": "helen-nails-eppendorf-hamburg",
+    "name": "Helen Nails Eppendorf",
+    "area": "hamburg",
+    "address": "Eppendorfer Landstraße 59, 20249 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 46069363",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/933775620089434"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.589359,
+    "lng": 9.986604,
+    "facebook": "https://www.facebook.com/933775620089434",
+    "openData": true
+  },
+  {
+    "id": "perle-nagelstudio-hamburg",
+    "name": "Perle Nagelstudio",
+    "area": "hamburg",
+    "address": "Bramfelder Chaussee 346, 22175 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 63741467",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/200645980381450"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.620403,
+    "lng": 10.081954,
+    "facebook": "https://www.facebook.com/200645980381450",
+    "openData": true
+  },
+  {
+    "id": "nail-more-hamburg",
+    "name": "Nail&More",
+    "area": "hamburg",
+    "address": "Alte Elbgaustraße 1, 22523 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 74120365",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/693746464143015"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.607525,
+    "lng": 9.904809,
+    "facebook": "https://www.facebook.com/693746464143015",
+    "openData": true
+  },
+  {
+    "id": "woanhder-nails-nagelstudio-hamburg",
+    "name": "Woanhder Nails Nagelstudio Hamburg",
+    "area": "hamburg",
+    "address": "Ballindamm 40, 20095 Hamburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 40 63605086",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103824212460689"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.551373,
+    "lng": 9.996527,
+    "facebook": "https://www.facebook.com/103824212460689",
+    "openData": true
+  }
+]

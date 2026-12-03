@@ -1,0 +1,1268 @@
+[
+  {
+    "id": "aus-der-wieschen-muenster",
+    "name": "Aus Der Wieschen",
+    "area": "muenster",
+    "address": "Hörsterstraße 41, 48143 Münster",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://friseur-ausderwieschen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 48166836",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseur-ausderwieschen.de/",
+      "https://www.instagram.com/friseurausderwieschen",
+      "https://www.tiktok.com/@friseurausderwieschen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.964825,
+    "lng": 7.632035,
+    "facebook": "https://www.facebook.com/friseurausderwieschen"
+  },
+  {
+    "id": "die-frisurmeisterei-pueth-muenster",
+    "name": "Die Frisurmeisterei Püth",
+    "area": "muenster",
+    "address": "Friesenring 60, 48147 Münster",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-pueth.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/die-frisurmeisterei-puth-48147-munster",
+    "bookingPlatform": "planity",
+    "phone": "+49 251 272939",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.friseur-pueth.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.97438,
+    "lng": 7.62051,
+    "embed": true
+  },
+  {
+    "id": "rickfelder-frisuren-muenster",
+    "name": "Rickfelder Frisuren",
+    "area": "muenster",
+    "address": "Kappenberger Damm 132, 48151 Münster",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.rickfelder-frisuren.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 785555",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Selber Föhnen",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rickfelder-frisuren.de/preise",
+    "sourceUrls": [
+      "https://www.rickfelder-frisuren.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.932217,
+    "lng": 7.606971
+  },
+  {
+    "id": "royal-cuts-muenster",
+    "name": "Royal Cuts",
+    "area": "muenster",
+    "address": "Scharnhorststraße 28, 48151 Münster",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://royal-cuts.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 178 8698531",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden",
+        "amount": 27,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Styling Föhnen, Glätten",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://royal-cuts.de/",
+    "sourceUrls": [
+      "https://royal-cuts.de/",
+      "https://www.instagram.com/royal.cuts.ms"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.953979,
+    "lng": 7.615578,
+    "facebook": "https://www.facebook.com/ROYAL-CUTS-110502517978852"
+  },
+  {
+    "id": "friseur-suhl-muenster",
+    "name": "Friseur Suhl",
+    "area": "muenster",
+    "address": "Annette-Von-Droste-Hülshoff-Straße 12, 48161 Münster",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseursuhl.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 25347216",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Beratung, waschen, schneiden, föhnen",
+        "amount": 38.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfärbung",
+        "amount": 34,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen (ganzer Kopf)",
+        "amount": 46.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://friseursuhl.de/preise-damen",
+    "sourceUrls": [
+      "https://friseursuhl.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.954735,
+    "lng": 7.532599
+  },
+  {
+    "id": "friseur-elian-team-muenster",
+    "name": "Friseur Elian & Team",
+    "area": "muenster",
+    "address": "Salzstraße 52, 48143 Münster",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://elianundteam.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 9829601",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Legen/Föhnen",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz Färben/Haubensträhnchen │",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://elianundteam.de/preise",
+    "sourceUrls": [
+      "https://elianundteam.de/",
+      "https://www.instagram.com/elianundteam"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.96207,
+    "lng": 7.630098
+  },
+  {
+    "id": "haareszeiten-haarlounge-muenster",
+    "name": "HaaresZeiten Haarlounge",
+    "area": "muenster",
+    "address": "Scharnhorststraße 5, 48151 Münster",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haareszeiten-haarlounge.de",
+    "bookingUrl": "https://haareszeiten-haarlounge.belbo.com/login",
+    "bookingPlatform": "other",
+    "phone": "+49 251 526140",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden & Föhnen oder Stylen",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen oder Stylen",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://haareszeiten-haarlounge.de/salon-preise/",
+    "sourceUrls": [
+      "https://haareszeiten-haarlounge.de/",
+      "https://www.instagram.com/haareszeitenmuenster"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.954979,
+    "lng": 7.619056,
+    "facebook": "https://www.facebook.com/250012728392369",
+    "embed": true
+  },
+  {
+    "id": "cut-studio-friseursalon-in-muenster-gievenbeck-muenster",
+    "name": "Cut Studio Friseursalon In Münster Gievenbeck",
+    "area": "muenster",
+    "address": "Rüschhausweg 17, 48161 Münster",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.cut-studio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 87149200",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haarfarbe",
+        "amount": 47.5,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Teilfarbe (Scheitel, Konturen)",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.cut-studio.de/",
+    "sourceUrls": [
+      "http://www.cut-studio.de/",
+      "https://www.instagram.com/cutstudio_muenster"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.967709,
+    "lng": 7.577482,
+    "facebook": "https://www.facebook.com/CutStudioGievenbeck"
+  },
+  {
+    "id": "foen-x-muenster",
+    "name": "FÖN-X",
+    "area": "muenster",
+    "address": "Hammer Straße 98, 48153 Münster",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://foenx-friseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 97301066",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Trocken schneiden kurz",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden kurz",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen kurz",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Maschinenschnitt",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://foenx-friseur.de/",
+    "sourceUrls": [
+      "https://foenx-friseur.de/",
+      "https://www.instagram.com/foenx_1"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.947815,
+    "lng": 7.623879,
+    "facebook": "https://www.facebook.com/foenxsalon"
+  },
+  {
+    "id": "friseur-extraschnitt-muenster",
+    "name": "Friseur Extraschnitt Münster",
+    "area": "muenster",
+    "address": "Ludgeristraße 54, 48143 Münster",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseuremuenster.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/extraschnitt-muenster/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 251 5105566",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Föhnen",
+        "amount": 44,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Föhnen",
+        "amount": 26,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe, Schnitt & Föhnen",
+        "amount": 105,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseuremuenster.de/preise",
+    "sourceUrls": [
+      "https://www.friseuremuenster.de/",
+      "https://www.instagram.com/extraschnittmuenster"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.957561,
+    "lng": 7.627646,
+    "facebook": "https://www.facebook.com/people/extraschnittmuenster/100066581625115",
+    "embed": true
+  },
+  {
+    "id": "cabelo-muenster",
+    "name": "Cabelo",
+    "area": "muenster",
+    "address": "Hafenweg 46-48, 48155 Münster",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://www.cabelo.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 6744333",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt (Schere)",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 125,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Pflanzenfarbe / Organic",
+        "amount": 97,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Calligraphy Cut",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt (Schere)",
+        "amount": 54,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cabelo.de/de/preisuebersicht/",
+    "sourceUrls": [
+      "https://www.cabelo.de/",
+      "https://www.instagram.com/cabelo_muenster"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.951466,
+    "lng": 7.649568,
+    "facebook": "https://www.facebook.com/FriseurCabelo"
+  },
+  {
+    "id": "mooda-coiffeur-und-cosmetique-muenster",
+    "name": "MOODA coiffeur und cosmétique",
+    "area": "muenster",
+    "address": "Warendorfer Str. 21, 48145 Münster",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.mooda.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 132965",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz & Längen",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Classic Strähnen",
+        "amount": 90,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.mooda.de/leistungen/",
+    "sourceUrls": [
+      "https://www.mooda.de/",
+      "https://www.instagram.com/mooda_coiffeur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.961769,
+    "lng": 7.639177,
+    "facebook": "https://www.facebook.com/127971593925407"
+  },
+  {
+    "id": "kopfwerk-me-muenster",
+    "name": "Kopfwerk.me",
+    "area": "muenster",
+    "address": "Wolbecker Straße 16A, 48155 Münster",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.kopfwerk.me/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 175 3449621",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kopfwerk.me/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.958576,
+    "lng": 7.63758
+  },
+  {
+    "id": "kosmetikinstitut-am-aasee-muenster",
+    "name": "Kosmetikinstitut Am Aasee Münster",
+    "area": "muenster",
+    "address": "Weseler Straße 3, 48151 Münster",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-am-aasee.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 20079797",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Diamanten-Mikrodermabrasion Behandlung 75 Min",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gold Facial Behandlung 90 Min",
+        "amount": 129,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetik-am-aasee.de/preise/",
+    "sourceUrls": [
+      "https://www.kosmetik-am-aasee.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.956093,
+    "lng": 7.619656,
+    "facebook": "https://www.facebook.com/kosmetik.am.aasee.muenster"
+  },
+  {
+    "id": "viktorias-kosmetikstudio-muenster",
+    "name": "Viktorias Kosmetikstudio",
+    "area": "muenster",
+    "address": "Mauritzstraße 4, 48143 Münster",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.viktoriaskosmetikstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 54902",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "SQT Bio Microneedling",
+        "amount": 159,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://viktoriaskosmetikstudio.de/",
+    "sourceUrls": [
+      "https://viktoriaskosmetikstudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.962898,
+    "lng": 7.632143
+  },
+  {
+    "id": "la-peau-douce-muenster",
+    "name": "La Peau Douce",
+    "area": "muenster",
+    "address": "Alter Fischmarkt 16, 48143 Münster",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.lapeaudouce.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 74865902",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lapeaudouce.com/",
+      "https://www.instagram.com/haarentfernung_lpd"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.963921,
+    "lng": 7.629904,
+    "facebook": "https://www.facebook.com/lapeaudouce"
+  },
+  {
+    "id": "coiffeur-team-hansaviertel-muenster",
+    "name": "Coiffeur Team Hansaviertel",
+    "area": "muenster",
+    "address": "Wolbecker Straße 53, 48155 Münster",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.coiffeur-hansaviertel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 63029",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden + Föhnwelle",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden + wasserwelle",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden",
+        "amount": 31.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.coiffeur-hansaviertel.de/leistungen",
+    "sourceUrls": [
+      "https://www.coiffeur-hansaviertel.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.95739,
+    "lng": 7.640849,
+    "facebook": "https://www.facebook.com/p/Coiffeur-Team-100069741197845"
+  },
+  {
+    "id": "dauerhafte-laser-haarentfernung-muenster-look-beau-muenster",
+    "name": "Dauerhafte Laser Haarentfernung Münster - Look Beauty Studio",
+    "area": "muenster",
+    "address": "Wilhelmstr. 16A, 48149 Münster",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://look-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 51806876",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://look-kosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.967464,
+    "lng": 7.611903,
+    "facebook": "https://www.facebook.com/look.beauty.studio.muenster"
+  },
+  {
+    "id": "cosmetic-institute-raphaela-schmidt-muenster",
+    "name": "Cosmetic Institute Raphaela Schmidt",
+    "area": "muenster",
+    "address": "Michaelweg 64, 48149 Münster",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikinstitut-raphaela-schmidt.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 867650",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetik-imort.de/",
+      "https://www.instagram.com/baborinstitut_muenster"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.966991,
+    "lng": 7.581827,
+    "facebook": "https://www.facebook.com/raphaelaschmidtkosmetikms"
+  },
+  {
+    "id": "elle-kosmetik-muenster",
+    "name": "elle Kosmetik",
+    "area": "muenster",
+    "address": "Alter Fischmarkt 11a, 48143 Münster",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.elle-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 85707979",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://elle-kosmetik.de/",
+      "https://www.instagram.com/ellekosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.964062,
+    "lng": 7.629262,
+    "facebook": "https://www.facebook.com/ellekosmetikSTU0IO12789"
+  },
+  {
+    "id": "cosmetic-studio-lerova-muenster",
+    "name": "Cosmetic Studio Lerova",
+    "area": "muenster",
+    "address": "Fraunhoferstraße 12A, 48161 Münster",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.lerova.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 32949670",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lerova.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.946442,
+    "lng": 7.530065
+  },
+  {
+    "id": "ja-medical-beauty-muenster",
+    "name": "Ja Medical Beauty",
+    "area": "muenster",
+    "address": "Piusallee 183, 48147 Münster",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.ja-medical-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 531122",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "IS CLINICAL Champagner-Facial",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "IS CLINICAL Honey Enzyme Facial",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ja-medical-beauty.de/iSclinical",
+    "sourceUrls": [
+      "https://www.ja-medical-beauty.de/",
+      "https://www.instagram.com/ja_medical_beauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.974697,
+    "lng": 7.639959,
+    "facebook": "https://www.facebook.com/ja.medical.beauty.ms"
+  },
+  {
+    "id": "beauty-and-bride-muenster",
+    "name": "Beauty And Bride Münster",
+    "area": "muenster",
+    "address": "Hammer Straße 72, 48153 Münster",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://Msbeautyco.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://msbeautyco.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.949406,
+    "lng": 7.624171
+  },
+  {
+    "id": "o-aesthetic-muenster",
+    "name": "O-aesthetic",
+    "area": "muenster",
+    "address": "Kappenberger Damm 15, 48151 Münster",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.o-aesthetic.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 31147007",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.o-aesthetic.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.939453,
+    "lng": 7.610253
+  },
+  {
+    "id": "sun-for-soul-muenster",
+    "name": "Sun for Soul",
+    "area": "muenster",
+    "address": "Dingbängerweg 46, 48163 Münster",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.sunforsoul.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 7477287",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 16,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sunforsoul.de/nageldesign/",
+    "sourceUrls": [
+      "https://www.sunforsoul.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.929897,
+    "lng": 7.581398,
+    "facebook": "https://www.facebook.com/205408562826069"
+  },
+  {
+    "id": "hashtag-beauty-bar-muenster",
+    "name": "Hashtag Beauty Bar Münster",
+    "area": "muenster",
+    "address": "Handorfer Str. 19, 48157 Münster",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.hashtagbeautybar.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 92874760",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Basic",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Relax",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial Signature",
+        "amount": 169,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 174,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling Narben 5-10 cm",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hashtagbeautybar.de/preise/",
+    "sourceUrls": [
+      "https://www.hashtagbeautybar.de/",
+      "https://www.instagram.com/hashtag_beautybar"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.987473,
+    "lng": 7.698836,
+    "facebook": "https://www.facebook.com/100376062352365"
+  },
+  {
+    "id": "smile-thai-muenster",
+    "name": "Smile Thai",
+    "area": "muenster",
+    "address": "Albersloher Weg 473, 48167 Münster",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.smilethai-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 52091889",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle Thai-Massage 60 Min",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Ganzkörper-Aromaölmassage 60 Min",
+        "amount": 56,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.smilethai-thaimassage.de/preise/",
+    "sourceUrls": [
+      "https://www.smilethai-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.926212,
+    "lng": 7.670483
+  },
+  {
+    "id": "orchid-thai-massage-und-wellness-muenster",
+    "name": "Orchid Thai Massage Und Wellness",
+    "area": "muenster",
+    "address": "Geiststraße 49, 48151 Münster",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.orchidee-muenster.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 53558151",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "30 Min. + 30 Min. (Schultermassage)",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.orchidee-muenster.de/preistafel/",
+    "sourceUrls": [
+      "https://www.orchidee-muenster.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.948124,
+    "lng": 7.622203
+  },
+  {
+    "id": "wohlfuehlort-muenster",
+    "name": "Wohlfühlort",
+    "area": "muenster",
+    "address": "Warendorfer Straße 38, 48145 Münster",
+    "services": [
+      "massage"
+    ],
+    "website": "http://wohlfuehl-ort.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 38333656",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://wohlfuehl-ort.de/",
+      "https://www.instagram.com/wohlfuehlortmuenster"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.962357,
+    "lng": 7.644619,
+    "facebook": "https://www.facebook.com/profile.php?id=61579357221044"
+  },
+  {
+    "id": "massage-land-muenster",
+    "name": "Massage Land",
+    "area": "muenster",
+    "address": "Beelertstiege 5, 48143 Münster",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.massage-Land.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 1449419",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.massage-land.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.958023,
+    "lng": 7.628028,
+    "facebook": "https://www.facebook.com/306653180285191"
+  },
+  {
+    "id": "tgm-tibet-ganzkoerper-massage-muenster",
+    "name": "TGM Tibet Ganzkörper Massage",
+    "area": "muenster",
+    "address": "Kappenberger Damm 108, 48151 Münster",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.tibet-massage-muenster.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 97566497",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tibet-massage-muenster.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.934155,
+    "lng": 7.608072
+  },
+  {
+    "id": "nichaya-thai-aroma-massage-muenster",
+    "name": "Nichaya Thai-Aroma-Massage",
+    "area": "muenster",
+    "address": "Marktallee 78, 48165 Münster",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.nichaya-thai-massage.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 175 6696959",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nichaya-thai-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.904423,
+    "lng": 7.649599,
+    "facebook": "https://www.facebook.com/975736282464737"
+  },
+  {
+    "id": "fuesse-in-balance-theresia-kreienborg-muenster",
+    "name": "Füße In Balance - Theresia Kreienborg",
+    "area": "muenster",
+    "address": "Warendorfer Straße 61, 48145 Münster",
+    "services": [
+      "massage"
+    ],
+    "website": "http://fuesse-in-balance.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 49251662075",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://fuesse-in-balance.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.962372,
+    "lng": 7.644056
+  },
+  {
+    "id": "aesthetico-muenster",
+    "name": "Aesthetico",
+    "area": "muenster",
+    "address": "Hafengrenzweg 3, 48155 Münster",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.aesthetico.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aesthetico.de/",
+      "https://www.instagram.com/aesthetico.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.948299,
+    "lng": 7.642269,
+    "facebook": "https://www.facebook.com/aesthetico.de"
+  },
+  {
+    "id": "meister-thomsens-kapperei-muenster",
+    "name": "Meister Thomsens Kapperei",
+    "area": "muenster",
+    "address": "Hafenstraße 17, 48153 Münster",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.kapperei.de",
+    "bookingUrl": "https://www.planity.com/de-DE/meister-thomsens-kapperei-48153-munster?rwg_token=AFd1xnHQ0TrBlu_uMHtL3MlN9Vur0RYh4N2voQ_dD299LoBG7xD_qF004OY2ORcau2zIzcpjVfoNccN7ylZYRzuLT4X76mbl8A%3D%3D",
+    "bookingPlatform": "planity",
+    "phone": "+49 251 39636008",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kapperei.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.954853,
+    "lng": 7.628852,
+    "facebook": "https://www.facebook.com/399530923529009",
+    "embed": true
+  },
+  {
+    "id": "nailstuebchen-munster-muenster",
+    "name": "Nailstuebchen Munster",
+    "area": "muenster",
+    "address": "Georgskommende 11, 48143 Münster",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nailstuebchen-muenster.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 98112908",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Abtragen des Materials/Classic Maniküre/Klarlack",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "UV Gellack auftragen (Haltbarkeit ca. 4-6 Wochen)",
+        "amount": 63,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nailstuebchen-muenster.de/preisliste/",
+    "sourceUrls": [
+      "https://nailstuebchen-muenster.de/",
+      "https://www.instagram.com/nailstuebchen.muenster"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.960007,
+    "lng": 7.619147,
+    "facebook": "https://www.facebook.com/profile.php?id=61550737911960"
+  },
+  {
+    "id": "caprice-beauty-nails-muenster",
+    "name": "Caprice Beauty Nails",
+    "area": "muenster",
+    "address": "Friedrichstraße 8, 48145 Münster",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.caprice-beauty-nails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 70743963",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung Natur",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://caprice-beauty-nails.de/",
+    "sourceUrls": [
+      "https://caprice-beauty-nails.de/",
+      "https://www.instagram.com/caprice_beauty_nails"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.959961,
+    "lng": 7.63601
+  },
+  {
+    "id": "goldfinger-nagelstudio-muenster",
+    "name": "Goldfinger Nagelstudio Münster",
+    "area": "muenster",
+    "address": "Wolbecker Straße 22, 48155 Münster",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.goldfinger-nagelstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 251 39487721",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.goldfinger-nagelstudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.958153,
+    "lng": 7.638944,
+    "facebook": "https://www.facebook.com/902751836460820"
+  },
+  {
+    "id": "das-fingernagelstudio-muenster",
+    "name": "Das Fingernagelstudio",
+    "area": "muenster",
+    "address": "Marktallee 55, 48165 Münster",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.dasfingernagelstudio.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 49250124069",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung",
+        "amount": 59,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 22,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.dasfingernagelstudio.de",
+    "sourceUrls": [
+      "https://www.dasfingernagelstudio.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.904503,
+    "lng": 7.646001
+  },
+  {
+    "id": "nailstudio-abendroth-muenster",
+    "name": "Nailstudio Abendroth",
+    "area": "muenster",
+    "address": "Sudmühlenstraße 49, 48157 Münster",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://nailstudio-abendroth.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 22022225",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nailstudio-abendroth.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.998055,
+    "lng": 7.677964,
+    "facebook": "https://www.facebook.com/pages/Nailstudio-Abendroth/119291684790552"
+  }
+]

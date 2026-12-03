@@ -1,0 +1,1407 @@
+[
+  {
+    "id": "inara-kosmetikstudio-nuernberg",
+    "name": "Inara Kosmetikstudio",
+    "area": "nuernberg",
+    "address": "Ajtoschstraße 12, 90459 Nürnberg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://inara-kosmetik.de/",
+    "bookingUrl": "https://inara-kosmetik.salonized.com/services?layout=embed",
+    "bookingPlatform": "other",
+    "phone": "+49 176 20743436",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://inara-kosmetik.de/",
+      "https://www.instagram.com/inara_kosmetikstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.432529,
+    "lng": 11.083879,
+    "facebook": "https://www.facebook.com/inarakosmetikstudio",
+    "embed": true
+  },
+  {
+    "id": "fachwerk-haare-kosmetik-nuernberg",
+    "name": "Fachwerk haare.kosmetik",
+    "area": "nuernberg",
+    "address": "Weißgerbergasse 26, 90403 Nürnberg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.fachwerk-haare-kosmetik.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 2419555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fachwerk-haare-kosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.455021,
+    "lng": 11.072035,
+    "facebook": "https://www.facebook.com/Fachwerk.friseur.kosmetik"
+  },
+  {
+    "id": "beauty-by-ani-nuernberg",
+    "name": "Beauty By Ani",
+    "area": "nuernberg",
+    "address": "Humboldtstraße 104, 90459 Nürnberg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://beauty-by-ani.de",
+    "bookingUrl": "https://www.planity.com/de-DE/beauty-by-ani-90459-nurnberg",
+    "bookingPlatform": "planity",
+    "phone": "+49 911 3947957",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beauty-by-ani.de/",
+      "https://www.instagram.com/ani.g.beauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.438789,
+    "lng": 11.08079,
+    "facebook": "https://www.facebook.com/signsofbeauty",
+    "embed": true
+  },
+  {
+    "id": "hautlounge-kosmetikstudio-nuernberg",
+    "name": "Hautlounge Kosmetikstudio",
+    "area": "nuernberg",
+    "address": "Äußere Sulzbacher Straße 36, 90491 Nürnberg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://hautlounge.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlung 60 Min",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 190,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Diamant-Mikrodermabrasion",
+        "amount": 89,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hautlounge.de/",
+    "sourceUrls": [
+      "https://www.hautlounge.de/",
+      "https://www.instagram.com/alina__dacic"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.460754,
+    "lng": 11.106892,
+    "facebook": "https://www.facebook.com/people/Hautlounge/100062337296494"
+  },
+  {
+    "id": "studio-del-arte-nuernberg",
+    "name": "Studio del Arte",
+    "area": "nuernberg",
+    "address": "Fürther Str. 2A, 90429 Nürnberg",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.studio-del-arte.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 467648",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Behandlung - Men",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Behandlung - Woman",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.studio-del-arte.de/Leistungen/FACE/",
+    "sourceUrls": [
+      "http://www.studio-del-arte.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.449402,
+    "lng": 11.06399,
+    "facebook": "https://www.facebook.com/artedelstudio"
+  },
+  {
+    "id": "profil-institut-nuernberg",
+    "name": "Profil-Institut",
+    "area": "nuernberg",
+    "address": "Obstmarkt 7, 90403 Nürnberg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.profil-institut.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/profil-institut-by-sylvia-loh/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 911 2447150",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Signature HydraFacial",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial Classic",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial Clarify",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://profil-institut.de/",
+    "sourceUrls": [
+      "https://profil-institut.de/",
+      "https://www.instagram.com/profil_institut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.454842,
+    "lng": 11.078378,
+    "facebook": "https://www.facebook.com/profile.php?id=100082951556143",
+    "embed": false
+  },
+  {
+    "id": "art-of-contour-nuernberg",
+    "name": "Art Of Contour",
+    "area": "nuernberg",
+    "address": "Westtorgraben 5, 90429 Nürnberg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.art-of-contour.de/",
+    "bookingUrl": "https://salonkee.de/salon/art-of-contour-salon",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 911 9296520",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://art-of-contour.de/",
+      "https://www.instagram.com/art_of_contour"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.453438,
+    "lng": 11.069311,
+    "facebook": "https://www.facebook.com/artofcontourde",
+    "embed": false
+  },
+  {
+    "id": "wendy-glam-beauty-nuernberg",
+    "name": "Wendy Glam & Beauty",
+    "area": "nuernberg",
+    "address": "Breite Gasse 94, 90402 Nürnberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.wendyglam.de/",
+    "bookingUrl": "https://salonkee.de/salon/wendy-glam-beauty?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wendyglam.de/",
+      "https://www.instagram.com/wendy.glam.beauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.450474,
+    "lng": 11.071486,
+    "facebook": "https://www.facebook.com/wendyglam.de",
+    "embed": false
+  },
+  {
+    "id": "isna-beauty-center-nuernberg",
+    "name": "Isna-beauty Center",
+    "area": "nuernberg",
+    "address": "Peter-Henlein-Straße 39, 90459 Nürnberg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.isna-Beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 75872752",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Klassische Massage 60 Min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Ganzkörpermassage 60 Min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Entspannungsmassage 60 Min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://isna-beauty.de/preise.html",
+    "sourceUrls": [
+      "https://isna-beauty.de/",
+      "https://www.instagram.com/isna_beauty_center"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.441765,
+    "lng": 11.076303
+  },
+  {
+    "id": "schoenheitstreff-nuernberg",
+    "name": "Schönheitstreff",
+    "area": "nuernberg",
+    "address": "Eibacher Hauptstraße 50, 90451 Nürnberg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.schoenheitstreff.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 6427867",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://schoenheitstreff.com/",
+      "https://www.instagram.com/schoenheitstreff"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.404007,
+    "lng": 11.034819,
+    "facebook": "https://www.facebook.com/105700966217326"
+  },
+  {
+    "id": "liliana-kosmetikstudio-nuernberg",
+    "name": "Liliana Kosmetikstudio",
+    "area": "nuernberg",
+    "address": "Rennweg 36, 90489 Nürnberg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.liliana-kosmetikstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.liliana-kosmetikstudio.de/",
+      "https://www.instagram.com/lilianakosmetikstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.461597,
+    "lng": 11.095462,
+    "facebook": "https://www.facebook.com/Kosmetikstudio-Liliana-157352997659241"
+  },
+  {
+    "id": "liebmann-cosmetics-nuernberg",
+    "name": "Liebmann Cosmetics",
+    "area": "nuernberg",
+    "address": "Fischbacher Hauptstraße 140, 90475 Nürnberg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.liebmann-cosmetics.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 52038388",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.liebmann-cosmetics.de/",
+      "https://www.instagram.com/liebmanncosmetics"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.419407,
+    "lng": 11.189887,
+    "facebook": "https://www.facebook.com/liebmanncosmetics"
+  },
+  {
+    "id": "salon-1001-nuernberg",
+    "name": "Salon 1001",
+    "area": "nuernberg",
+    "address": "Gostenhofer Hauptstraße 27, 90443 Nürnberg",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.salon1001.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 6214813",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon1001.de/",
+      "https://www.tiktok.com/@salon1001.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.446953,
+    "lng": 11.064875,
+    "facebook": "https://www.facebook.com/163510667002233"
+  },
+  {
+    "id": "hair-department-nuernberg",
+    "name": "Hair Department",
+    "area": "nuernberg",
+    "address": "Karl-Grillenberger-Straße 1A, 90402 Nürnberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairdepartment.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 2403304",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damen Haarschnitt – w/s/f",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hairdepartment.de/preise/",
+    "sourceUrls": [
+      "https://hairdepartment.de/",
+      "https://www.instagram.com/hairdepartmentnuremberg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.452446,
+    "lng": 11.071536,
+    "facebook": "https://www.facebook.com/hairdepartmentnuremberg"
+  },
+  {
+    "id": "haarwerk-nuernberg",
+    "name": "Haarwerk",
+    "area": "nuernberg",
+    "address": "Rollnerstraße 33, 90408 Nürnberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarwerk-nbg.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 3677887",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt mit Frisur",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt ohne Frisur",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 63,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.haarwerk-nbg.de",
+    "sourceUrls": [
+      "http://www.haarwerk-nbg.de",
+      "https://www.instagram.com/haarwerk.nbg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.462139,
+    "lng": 11.082246,
+    "facebook": "https://www.facebook.com/haarwerk.nbg"
+  },
+  {
+    "id": "haarkunst-nuernberg",
+    "name": "Haarkunst Nuernberg",
+    "area": "nuernberg",
+    "address": "Irrerstraße 17, 90403 Nürnberg",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://haarkunst-nuernberg.de/",
+    "bookingUrl": "https://www.studiobookr.com/haarkunst-39155",
+    "bookingPlatform": "other",
+    "phone": "+49 911 14870665",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Just a Cut",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Maschinenschnitt",
+        "amount": 19,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://haarkunst-nuernberg.de/",
+    "sourceUrls": [
+      "https://haarkunst-nuernberg.de/",
+      "https://www.instagram.com/haarkunst_nuernberg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.455708,
+    "lng": 11.072679,
+    "facebook": "https://www.facebook.com/HaarkunstNuernberg",
+    "embed": true
+  },
+  {
+    "id": "hairline-hairdressers-nuremberg-nuernberg",
+    "name": "Hairline Hairdressers Nuremberg",
+    "area": "nuernberg",
+    "address": "Ziegelsteinstraße 139, 90411 Nürnberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairline-frisoer.de/",
+    "bookingUrl": "https://www.studiobookr.com/hairline-56566?dcc=1",
+    "bookingPlatform": "other",
+    "phone": "+49 911 5273880",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Master Damenschnitt & Styling",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarfarbe",
+        "amount": 56,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hairline-frisoer.de/beauty-essentials/preise",
+    "sourceUrls": [
+      "https://hairline-frisoer.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.483349,
+    "lng": 11.104673,
+    "facebook": "https://www.facebook.com/hairline.frisoer",
+    "embed": true
+  },
+  {
+    "id": "friseur-shirana-nuernberg",
+    "name": "Friseur Shirana",
+    "area": "nuernberg",
+    "address": "Fahrradstraße 19, 90429 Nürnberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-shirana.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 3202600",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-shirana.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.457348,
+    "lng": 11.039637
+  },
+  {
+    "id": "maxim-friseursalon-nuernberg",
+    "name": "Maxim Friseursalon",
+    "area": "nuernberg",
+    "address": "Maximilianstraße 40, 90429 Nürnberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.maxim-friseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 383038",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://maxim-friseur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.456223,
+    "lng": 11.041318
+  },
+  {
+    "id": "friseur-cayenn-toy-nuernberg",
+    "name": "Friseur Cayenn Toy",
+    "area": "nuernberg",
+    "address": "Sulzbacher Str. 66, 90489 Nürnberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.cayenntoy.de/",
+    "bookingUrl": "https://www.studiobookr.com/friseur-cayenn-toy-59967",
+    "bookingPlatform": "other",
+    "phone": "+49 911 5209870",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cayenntoy.de/leistungen",
+    "sourceUrls": [
+      "https://www.cayenntoy.de/",
+      "https://www.instagram.com/friseur_cayenntoy"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.458702,
+    "lng": 11.097746,
+    "facebook": "https://www.facebook.com/FriseurCayennToy",
+    "embed": true
+  },
+  {
+    "id": "mod-s-hair-salon-nuernberg",
+    "name": "Mod's Hair Salon",
+    "area": "nuernberg",
+    "address": "Trödelmarkt 40, 90403 Nürnberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.modshair-nuernberg.de/",
+    "bookingUrl": "https://modshair-nuernberg.belbo.com/termin",
+    "bookingPlatform": "other",
+    "phone": "+49 911 203001",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.modshair-nuernberg.de/",
+      "https://www.instagram.com/modshair_nuernberg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.453247,
+    "lng": 11.073939,
+    "facebook": "https://www.facebook.com/modshairnuernberg",
+    "embed": true
+  },
+  {
+    "id": "friseursalon-nadia-d-alessandro-nuernberg",
+    "name": "Friseursalon Nadia D'alessandro",
+    "area": "nuernberg",
+    "address": "Forsthofstraße 28, 90461 Nürnberg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseursalon-nadia-dalessandro.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/friseursalon-nadia-dalessandro-90461-nurnberg",
+    "bookingPlatform": "planity",
+    "phone": "+49 911 492848",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseursalon-nadia-dalessandro.de/",
+      "https://www.instagram.com/friseursalon_nadia_dalessandro"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.439152,
+    "lng": 11.094138,
+    "facebook": "https://www.facebook.com/Friseursalon-Nadia-DAlessandro-1041522459223706",
+    "embed": true
+  },
+  {
+    "id": "bodycenter-harmony-nuernberg",
+    "name": "Bodycenter Harmony",
+    "area": "nuernberg",
+    "address": "Breslauer Straße 251, 90471 Nürnberg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.bodycenter-harmony.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 63322338",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Ganzkörpermassage | Dauer: 60 Minuten",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bodycenter-harmony.de/",
+    "sourceUrls": [
+      "https://www.bodycenter-harmony.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.411598,
+    "lng": 11.144351,
+    "facebook": "https://www.facebook.com/Bodycenter.Harmony"
+  },
+  {
+    "id": "indira-s-wohlfuehloase-nuernberg",
+    "name": "Indira's Wohlfühloase",
+    "area": "nuernberg",
+    "address": "Obere Dorfstraße 22, 90427 Nürnberg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.indiras-wohlfuehloase.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 02340113",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.indiras-wohlfuehloase.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.518082,
+    "lng": 11.049209,
+    "facebook": "https://www.facebook.com/indiraswohlfuehloase"
+  },
+  {
+    "id": "cheevit-cheeva-thaimassage-nuernberg",
+    "name": "Cheevit Cheeva Thaimassage",
+    "area": "nuernberg",
+    "address": "Jakobstraße 11, 90402 Nürnberg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://cheevitcheeva.de/",
+    "bookingUrl": "https://www.studiobookr.com/cheevit-cheeva-thaimassage-nuernberg-72608",
+    "bookingPlatform": "other",
+    "phone": "+49 911 25300353",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cheevitcheeva.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.448837,
+    "lng": 11.073503,
+    "facebook": "https://www.facebook.com/cheevitcheevathaimassage",
+    "embed": true
+  },
+  {
+    "id": "elvira-wellnesskosmetik-nuernberg",
+    "name": "Elvira Wellnesskosmetik",
+    "area": "nuernberg",
+    "address": "Gibitzenhofstraße 16, 90443 Nürnberg",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.elvira-wellnesskosmetik.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 4793447",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.elvira-wellnesskosmetik.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.441128,
+    "lng": 11.067802,
+    "facebook": "https://www.facebook.com/778819392185175"
+  },
+  {
+    "id": "lanna-nuernberg",
+    "name": "LANNA",
+    "area": "nuernberg",
+    "address": "Ludwigstraße 46, 90402 Nürnberg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.lanna-thaimassage.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 171 9802579",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lanna-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.449242,
+    "lng": 11.068431,
+    "facebook": "https://www.facebook.com/316292585078245"
+  },
+  {
+    "id": "baan-hau-thai-massage-nuernberg",
+    "name": "Baan Hau Thai Massage",
+    "area": "nuernberg",
+    "address": "Rieterstraße 3, 90419 Nürnberg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.baan-hau.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 51757069",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle Ganzkörpermassage 60 Min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Kräuter- oder Kokos-Ölmassage 60 Min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Kräuterkompress Massage 60 Min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.baan-hau.de/",
+    "sourceUrls": [
+      "https://www.baan-hau.de/",
+      "https://www.instagram.com/baan_hau"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.46347,
+    "lng": 11.070371,
+    "facebook": "https://www.facebook.com/BaanHauThaimassage"
+  },
+  {
+    "id": "cosmedic-pamela-zink-nuernberg",
+    "name": "CosMedic Pamela Zink",
+    "area": "nuernberg",
+    "address": "Lindenplatz 2, 90455 Nürnberg",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.cosmedic-zink.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 91228077770",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung Basis 60 Min",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlungen Express 40 Min",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlungen Teen 50 Min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Hot Stone Massage 60 Min",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cosmedic-zink.de/",
+    "sourceUrls": [
+      "https://www.cosmedic-zink.de/",
+      "https://www.instagram.com/cosmediczink"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.351734,
+    "lng": 11.056482,
+    "facebook": "https://www.facebook.com/cosmediczink"
+  },
+  {
+    "id": "bim-s-thai-massages-nuernberg",
+    "name": "Bim's Thai Massages",
+    "area": "nuernberg",
+    "address": "Kirchenweg 32, 90419 Nürnberg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://bims-thaimassagen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 89035522",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://bims-thaimassagen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.461815,
+    "lng": 11.065104
+  },
+  {
+    "id": "shanti-garden-day-spa-nuernberg",
+    "name": "Shanti Garden Day Spa",
+    "area": "nuernberg",
+    "address": "Imhoffstraße 14, 90429 Nürnberg",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.shanti-garden.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 77286776",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Asiatisches Juwel Gesichtspflege & -Massage",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Shirodhara Stirnölguss 30 Min. + Abhyanga Massage",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.shanti-garden.de/preise/",
+    "sourceUrls": [
+      "http://www.shanti-garden.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.448376,
+    "lng": 11.059346,
+    "facebook": "https://www.facebook.com/524817390866197"
+  },
+  {
+    "id": "ofri-s-barber-friseur-nuernberg",
+    "name": "Ofri's Barber & Friseur",
+    "area": "nuernberg",
+    "address": "Glogauer Straße 30-38, 90473 Nürnberg",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.ofrisbarber.de/",
+    "bookingUrl": "https://www.studiobookr.com/ofri-s-barbershop-friseur-57787",
+    "bookingPlatform": "other",
+    "phone": "+49 911 98814917",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ofrisbarber.de/",
+      "https://www.instagram.com/ofrisbarber"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.40387,
+    "lng": 11.133835,
+    "facebook": "https://www.facebook.com/297757727797166",
+    "embed": true
+  },
+  {
+    "id": "kaissarschnitt-nuernberg",
+    "name": "Kaissarschnitt",
+    "area": "nuernberg",
+    "address": "Karl-Grillenberger-Straße 38, 90402 Nürnberg",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://WWW.KAISSARSCHNITT.DE/",
+    "bookingUrl": "https://www.planity.com/de-DE/friseur-kaisserschnitt-90402-nurnberg",
+    "bookingPlatform": "planity",
+    "phone": "+49 911 47896423",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen + Schneiden - kurz",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen + Schneiden - Mittel",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen + Schneiden - lang",
+        "amount": 47,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kaissarschnitt.de/leistungen",
+    "sourceUrls": [
+      "https://www.kaissarschnitt.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.451393,
+    "lng": 11.069279,
+    "facebook": "https://www.facebook.com/102503312535660",
+    "embed": true
+  },
+  {
+    "id": "nail-nature-nageldesignstudio-nuernberg",
+    "name": "Nail Nature Nageldesignstudio",
+    "area": "nuernberg",
+    "address": "Sulzbacher Str. 88, 90489 Nürnberg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.nail-nature.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 5889487",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nail-nature.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.459476,
+    "lng": 11.100573,
+    "facebook": "https://www.facebook.com/1235001213230360"
+  },
+  {
+    "id": "best-nails-beauty-salon-nuernberg",
+    "name": "Best Nails & Beauty Salon",
+    "area": "nuernberg",
+    "address": "Theresienstraße 22, 90403 Nürnberg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.bestnailsbeautysalon.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 93114815",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellac + Deluxe Maniküre",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bestnailsbeautysalon.de/preisliste",
+    "sourceUrls": [
+      "https://www.bestnailsbeautysalon.de/",
+      "https://www.instagram.com/bestnailsbeautysalon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.455761,
+    "lng": 11.079552,
+    "facebook": "https://www.facebook.com/bestnailsbeautysalon.nuernberg"
+  },
+  {
+    "id": "besneo-nuernberg",
+    "name": "Besneo",
+    "area": "nuernberg",
+    "address": "Fürther Str. 265, 90429 Nürnberg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.besneo.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 88998423",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellac + Deluxe Maniküre",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.besneo.de/preisliste",
+    "sourceUrls": [
+      "https://www.besneo.de/",
+      "https://www.instagram.com/besneo2018"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.459572,
+    "lng": 11.028183,
+    "facebook": "https://www.facebook.com/profile.php?id=61567041270045"
+  },
+  {
+    "id": "fancy-nails-by-ina-nuernberg",
+    "name": "Fancy Nails by Ina",
+    "area": "nuernberg",
+    "address": "Ludwig-Feuerbach-Straße 67, 90489 Nürnberg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.fancynails-by-ina.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 3404574",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung mit UV-Gel",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fancynails-by-ina.de/",
+    "sourceUrls": [
+      "https://www.fancynails-by-ina.de/",
+      "https://www.instagram.com/fancy_nails_by_ina"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.460747,
+    "lng": 11.101259,
+    "facebook": "https://www.facebook.com/fancynails.by.ina"
+  },
+  {
+    "id": "nail-point-nuernberg",
+    "name": "Nail Point",
+    "area": "nuernberg",
+    "address": "Widhalmstraße 1, 90459 Nürnberg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nail-Point-nora.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 47874548",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nail-point-nora.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.443859,
+    "lng": 11.085648,
+    "facebook": "https://www.facebook.com/1587600551473812"
+  },
+  {
+    "id": "topnails-nuernberg",
+    "name": "Topnails",
+    "area": "nuernberg",
+    "address": "Theresienstraße 24, 90403 Nürnberg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.kosmetik-luna.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 56706191",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlungen",
+        "amount": 49,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kosmetik-luna.de/",
+    "sourceUrls": [
+      "https://kosmetik-luna.de/",
+      "https://www.instagram.com/topnailsnuernberg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.45575,
+    "lng": 11.079736,
+    "facebook": "https://www.facebook.com/102234291654758"
+  },
+  {
+    "id": "spitzengefuehl-nuernberg",
+    "name": "SpitzengefÜHl",
+    "area": "nuernberg",
+    "address": "Schleifweg 29, 90409 Nürnberg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://spitzengefuehl-beautyshop.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": "https://spitzengefuehl-beautyshop.de/",
+    "sourceUrls": [
+      "https://spitzengefuehl-beautyshop.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.470871,
+    "lng": 11.084657,
+    "facebook": "https://www.facebook.com/spitzengefuehl"
+  },
+  {
+    "id": "emily-nailstudio-nuernberg",
+    "name": "Emily Nailstudio",
+    "area": "nuernberg",
+    "address": "Schwabacher Straße 82, 90439 Nürnberg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://emily-nails.jimdofree.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 81342230",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://emily-nails.jimdofree.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.437847,
+    "lng": 11.050917
+  },
+  {
+    "id": "nettys-nagelwelt-nuernberg",
+    "name": "Nettys Nagelwelt",
+    "area": "nuernberg",
+    "address": "Oberhaidelbacher Weg 6, 90482 Nürnberg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nettysnagelwelt.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 173 2036245",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nettysnagelwelt.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.464462,
+    "lng": 11.142903,
+    "facebook": "https://www.facebook.com/174115719391600"
+  },
+  {
+    "id": "my-nail-studio-nuernberg",
+    "name": "My Nail Studio",
+    "area": "nuernberg",
+    "address": "Fischbacher Hauptstraße 61A, 90475 Nürnberg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.sumupbookings.com/my-nail-studio",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 81785666",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sumupbookings.com/my-nail-studio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.417114,
+    "lng": 11.181226,
+    "facebook": "https://www.facebook.com/311528215702460"
+  },
+  {
+    "id": "stellar-beauty-salon-lpg-massage-permanent-make-up-nuernberg",
+    "name": "Stellar Beauty Salon Lpg Massage Permanent Make-up",
+    "area": "nuernberg",
+    "address": "Rollnerstraße 28, 90408 Nürnberg",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.stellarbeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 40060555",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 116.1,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.stellarbeauty.de/preise/",
+    "sourceUrls": [
+      "https://www.stellarbeauty.de/",
+      "https://www.instagram.com/lpg.massage.nurnberg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.461582,
+    "lng": 11.082631
+  },
+  {
+    "id": "davis-nagelstudio-nuernberg",
+    "name": "Davis Nagelstudio",
+    "area": "nuernberg",
+    "address": "Zeltnerstraße 11, 90443 Nürnberg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 2350720",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/506154696231573"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.446003,
+    "lng": 11.071838,
+    "facebook": "https://www.facebook.com/506154696231573",
+    "openData": true
+  },
+  {
+    "id": "rose-nails-weisser-turm-nuernberg",
+    "name": "Rose Nails Weißer Turm Nürnberg",
+    "area": "nuernberg",
+    "address": "Breite Gasse 94, 90402 Nürnberg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 98204593",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1840859099479240"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.45047,
+    "lng": 11.0715,
+    "facebook": "https://www.facebook.com/1840859099479240",
+    "openData": true
+  },
+  {
+    "id": "mc-nails-nuernberg",
+    "name": "MC Nails",
+    "area": "nuernberg",
+    "address": "Theatergasse 14, 90402 Nürnberg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 37856388",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/308596259484959"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.449814,
+    "lng": 11.079852,
+    "facebook": "https://www.facebook.com/308596259484959",
+    "openData": true
+  },
+  {
+    "id": "pink-white-nagelstudio-nuernberg-microblading-nuernberg",
+    "name": "Pink&White Nagelstudio Nürnberg & Microblading",
+    "area": "nuernberg",
+    "address": "Dombühler Straße 3, 90449 Nürnberg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 911 2522636",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/391736504237717"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.421162,
+    "lng": 11.030179,
+    "facebook": "https://www.facebook.com/391736504237717",
+    "openData": true
+  }
+]

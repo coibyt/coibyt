@@ -1,0 +1,1049 @@
+[
+  {
+    "id": "szenarium-friseure-mannheim",
+    "name": "Szenarium Friseure",
+    "area": "mannheim",
+    "address": "Willy-Brandt-Platz 7, 68161 Mannheim",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.szenarium-friseure.de/",
+    "bookingUrl": "https://phorest.com/book/salons/szenarium",
+    "bookingPlatform": "other",
+    "phone": "+49 621 1225248",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.szenarium-friseure.de/",
+      "https://www.instagram.com/szenariumfriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.479805,
+    "lng": 8.471413,
+    "facebook": "https://www.facebook.com/szenarium",
+    "embed": true
+  },
+  {
+    "id": "friseursalon-apropos-haare-mannheim",
+    "name": "Friseursalon Apropos Haare",
+    "area": "mannheim",
+    "address": "Tattersallstraße 41, 68165 Mannheim",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.aproposhaare.de/mannheim",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 40188240",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 194,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Färben",
+        "amount": 83,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Herren Haarschnitt Fade",
+        "amount": 41,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.aproposhaare.de/mannheim/",
+    "sourceUrls": [
+      "https://www.aproposhaare.de/mannheim/",
+      "https://www.instagram.com/aproposhaare"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.482872,
+    "lng": 8.474372
+  },
+  {
+    "id": "das-haarstudio-mannheim",
+    "name": "Das Haarstudio",
+    "area": "mannheim",
+    "address": "Viehhofstraße 3, 68165 Mannheim",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.dashaarstudio.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 443739",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dashaarstudio.net/",
+      "https://www.instagram.com/das_haarstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.47414,
+    "lng": 8.482541,
+    "facebook": "https://www.facebook.com/dashaarstudio.net"
+  },
+  {
+    "id": "knoop-friseure-mannheim",
+    "name": "Knoop Friseure Mannheim",
+    "area": "mannheim",
+    "address": "Spinnereistraße 3-7, 68307 Mannheim",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.hairdesign-by-knoop.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 7887514",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt & Styling",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz Coloration (Keine Strähnen)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt & Styling",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Verwöhnhaarwäsche & Maschinenschnitt",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://knoop-friseure-mannheim.de/",
+    "sourceUrls": [
+      "https://knoop-friseure-mannheim.de/",
+      "https://www.instagram.com/knoop_friseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.542557,
+    "lng": 8.449142,
+    "facebook": "https://www.facebook.com/KnoopFriseureMannheim"
+  },
+  {
+    "id": "hair-style-mannheim",
+    "name": "Hair&Style",
+    "area": "mannheim",
+    "address": "Seckenheimer Str. 61, 68165 Mannheim",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.hair-and-style-mannheim.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 71766991",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Pflege, Schneiden",
+        "amount": 44.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen + Föhnen kurz",
+        "amount": 29.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen + Föhnen mittel",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hair-and-style-mannheim.de/",
+    "sourceUrls": [
+      "https://www.hair-and-style-mannheim.de/",
+      "https://www.instagram.com/hairandstylemannheim"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.476749,
+    "lng": 8.485225,
+    "facebook": "https://www.facebook.com/HairandStyleMannheim"
+  },
+  {
+    "id": "salon-jaime-by-cosimo-mannheim",
+    "name": "Salon Jaime By Cosimo",
+    "area": "mannheim",
+    "address": "Soironstraße 10, 68167 Mannheim",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.salon-jaime.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 316751",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon-jaime.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.497643,
+    "lng": 8.489812
+  },
+  {
+    "id": "schneideraum-mannheim",
+    "name": "Schneideraum",
+    "area": "mannheim",
+    "address": "Viernheimer Weg 11, 68307 Mannheim",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.schneideraum-mannheim.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 1225055",
+    "prices": [
+      {
+        "service": "barbershop",
+        "label": "Herrenschnitt",
+        "amount": 31,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Herrenschnitt mit Maschine",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://schneideraum-mannheim.de/preise/",
+    "sourceUrls": [
+      "https://schneideraum-mannheim.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.549316,
+    "lng": 8.448191
+  },
+  {
+    "id": "friseursalon-fuchs-mannheim",
+    "name": "Friseursalon Fuchs",
+    "area": "mannheim",
+    "address": "Neckarstraße 54, 68259 Mannheim",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.friseursalon-fuchs.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 791095",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen / Schneiden / Föhnen",
+        "amount": 33,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Kammsträhnen",
+        "amount": 23,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseursalon-fuchs.de/",
+    "sourceUrls": [
+      "https://www.friseursalon-fuchs.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.481853,
+    "lng": 8.531912
+  },
+  {
+    "id": "nily-friseure-mannheim",
+    "name": "Nily Friseure",
+    "area": "mannheim",
+    "address": "Seckenheimer Str. 132, 68165 Mannheim",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.Nily-Friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 98168443",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe, Ansatzfarbe",
+        "amount": 58,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen / Balayage",
+        "amount": 78,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Föhnen",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nily-friseure.de/",
+    "sourceUrls": [
+      "https://www.nily-friseure.de/",
+      "https://www.instagram.com/nilyfriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.476284,
+    "lng": 8.486681,
+    "facebook": "https://www.facebook.com/NilyFriseure"
+  },
+  {
+    "id": "best-of-hair-mannheim",
+    "name": "Best Of Hair",
+    "area": "mannheim",
+    "address": "Marie-Bernays-Platz 14, 68309 Mannheim",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.best-of-hair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 7163007",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen oder Stylen",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Trocken schneiden",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen oder Stylen",
+        "amount": 26,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://best-of-hair.de/",
+    "sourceUrls": [
+      "https://best-of-hair.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.505089,
+    "lng": 8.526882
+  },
+  {
+    "id": "jarunee-thaimassage-mannheim",
+    "name": "Jarunee Thaimassage",
+    "area": "mannheim",
+    "address": "Ilvesheimer Straße 2, 68259 Mannheim",
+    "services": [
+      "massage"
+    ],
+    "website": "https://jarunee-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 05457227",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Orginal Thaimassage oder Thai-Ölmassage 60 Minuten",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jarunee-thaimassage.de/",
+    "sourceUrls": [
+      "https://www.jarunee-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.485474,
+    "lng": 8.537702
+  },
+  {
+    "id": "nirothra-thaimassage-mannheim",
+    "name": "Nirothra Thaimassage",
+    "area": "mannheim",
+    "address": "Berliner Straße 16, 68161 Mannheim",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.nirothra-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 4055817",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle Thaimassage 60 Minuten",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Hot Stone Massage 60 Minuten",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Ölmassage 60 Minuten",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://nirothra-massage.de/service-preise/",
+    "sourceUrls": [
+      "http://nirothra-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.486202,
+    "lng": 8.477763
+  },
+  {
+    "id": "chok-dee-thai-massage-mannheim",
+    "name": "Chok Dee Thai Massage",
+    "area": "mannheim",
+    "address": "Frühlingstrasse.28/Ecke, 68219 Mannheim",
+    "services": [
+      "massage"
+    ],
+    "website": "http://chokdeethai-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 43732963",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://chokdeethai-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.444405,
+    "lng": 8.530621,
+    "facebook": "https://www.facebook.com/305659716936712"
+  },
+  {
+    "id": "wellnessstimme-mannheim",
+    "name": "WellnessStimme Mannheim",
+    "area": "mannheim",
+    "address": "Veilchenstraße 22, 68309 Mannheim",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.wellnessstimme.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 97682827",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Diamant Mikrodermabrasion",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling mit Dermapen",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aqua Facial",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://wellness-stimme.de/",
+    "sourceUrls": [
+      "https://wellness-stimme.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.508919,
+    "lng": 8.509839,
+    "facebook": "https://www.facebook.com/389385501090578"
+  },
+  {
+    "id": "balance-your-body-wellnessmassage-mannheim",
+    "name": "Balance Your Body Wellnessmassage",
+    "area": "mannheim",
+    "address": "Hebelstraße 23, 68161 Mannheim",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.balanceyourbody.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 16608854",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://balanceyourbody.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.488773,
+    "lng": 8.479321
+  },
+  {
+    "id": "kosmetikstudio-kleopatra-mannheim",
+    "name": "Kosmetikstudio Kleopatra",
+    "area": "mannheim",
+    "address": "Collinistraße 28, 68161 Mannheim",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://studio-kleo.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 31958455",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studio-kleo.de/",
+      "https://www.instagram.com/kamila_wisotzki"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.489449,
+    "lng": 8.479899,
+    "facebook": "https://www.facebook.com/KosmetikstudioKleopatra"
+  },
+  {
+    "id": "kosmetikinstitut-am-waldpark-mannheim",
+    "name": "Kosmetikinstitut Am Waldpark",
+    "area": "mannheim",
+    "address": "Waldparkstraße 39, 68163 Mannheim",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikinstitut-am-waldpark.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 818189",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetik-am-waldpark.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.470291,
+    "lng": 8.467215,
+    "facebook": "https://www.facebook.com/KosmetikinstitutAmWaldpark"
+  },
+  {
+    "id": "relight-delight-cosmetic-paradies-mannheim",
+    "name": "Relight Delight Cosmetic Paradies",
+    "area": "mannheim",
+    "address": "Relaisstraße 88, 68219 Mannheim",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://wirkstoffkosmetik-shop.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtspflegeset frei von Parfüm",
+        "amount": 236,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://wirkstoffkosmetik-shop.de/",
+    "sourceUrls": [
+      "https://wirkstoffkosmetik-shop.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.433262,
+    "lng": 8.527228
+  },
+  {
+    "id": "seide-wax-kosmetik-mannheim",
+    "name": "Seide Wax & Kosmetik",
+    "area": "mannheim",
+    "address": "Meerfeldstraße 28, 68163 Mannheim",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.seide-wax-kosmetik.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 07301948",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung ( 75 min)",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Ausreinigungsbehandlung ( 60 min)",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Mikrodermabrasion ( 30 min)",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.seide-wax-kosmetik.de/gesichtsbehandlung/",
+    "sourceUrls": [
+      "https://www.seide-wax-kosmetik.de",
+      "https://www.instagram.com/seide_kosmetik_ma"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.475254,
+    "lng": 8.468304
+  },
+  {
+    "id": "lolo-s-mannheim",
+    "name": "Lolo's",
+    "area": "mannheim",
+    "address": "Lameystraße 24, 68165 Mannheim",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.s-lolos.de/",
+    "bookingUrl": "https://www.studiobookr.com/lolos-39304",
+    "bookingPlatform": "other",
+    "phone": "+49 621 448801",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Intensive Gesichtsreinigung 15 min",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.s-lolos.de/preise-friseur-mannheim/",
+    "sourceUrls": [
+      "https://www.s-lolos.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.486622,
+    "lng": 8.479334,
+    "embed": true
+  },
+  {
+    "id": "beauty-lounge-mannheim",
+    "name": "Beauty Lounge",
+    "area": "mannheim",
+    "address": "Dürerstraße 16, 68163 Mannheim",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.hairspa.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hairspa.de/",
+      "https://www.instagram.com/beauty_lounge_mannheim"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.478462,
+    "lng": 8.508298,
+    "facebook": "https://www.facebook.com/Beauty-Lounge-173589742716611"
+  },
+  {
+    "id": "unique-waxing-mannheim",
+    "name": "Unique Waxing Mannheim",
+    "area": "mannheim",
+    "address": "Seckenheimer Straße 118, 68165 Mannheim",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.unique-waxing.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 43295700",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Ausreinigungsbehandlung (60 min)",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.unique-waxing.de/service.html",
+    "sourceUrls": [
+      "http://www.unique-waxing.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.476578,
+    "lng": 8.485135
+  },
+  {
+    "id": "beauty-suite-mannheim",
+    "name": "Beauty Suite Mannheim",
+    "area": "mannheim",
+    "address": "Mosbacher Str. 28, 68259 Mannheim",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.beauty-suite-mannheim.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 23420311",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlung mit Massage",
+        "amount": 93,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aqua Facial",
+        "amount": 139,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.beauty-suite-ma.de/services-7",
+    "sourceUrls": [
+      "https://www.beauty-suite-ma.de/",
+      "https://www.instagram.com/beautysuitebyannarosak"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.496059,
+    "lng": 8.549006
+  },
+  {
+    "id": "aycos-kosmetik-studio-mannheim",
+    "name": "Aycos Kosmetik Studio",
+    "area": "mannheim",
+    "address": "Rheindammstraße 50, 68163 Mannheim",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.aycos-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 87207970",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "REVIDERM Cell Regeneration – Microdermabrasion ca. 75 Min.",
+        "amount": 119,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://aycos-kosmetik.de/",
+    "sourceUrls": [
+      "https://aycos-kosmetik.de/",
+      "https://www.instagram.com/aycoskosmetikstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.474812,
+    "lng": 8.46559,
+    "facebook": "https://www.facebook.com/aycoskosmetikstudio"
+  },
+  {
+    "id": "visione-cosmetics-neckarau-mannheim",
+    "name": "Visione Cosmetics Neckarau",
+    "area": "mannheim",
+    "address": "Neugasse 14, 68199 Mannheim",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.visione-cosmetics.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 80331699",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.visione-cosmetics.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.453094,
+    "lng": 8.484484,
+    "facebook": "https://www.facebook.com/202533376424923"
+  },
+  {
+    "id": "lucky-feet-and-funky-nails-mannheim",
+    "name": "Lucky Feet and Funky Nails Mannheim",
+    "area": "mannheim",
+    "address": "Taubergrund 2, 68259 Mannheim",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.funkynails-mannheim.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 45694722",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.funkynails-mannheim.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.497265,
+    "lng": 8.552227
+  },
+  {
+    "id": "tahaas-cosmetic-nails-mannheim",
+    "name": "TaHaas Cosmetic & Nails",
+    "area": "mannheim",
+    "address": "Bromberger Baumgang 28, 68307 Mannheim",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://TahaasCosmetics.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 4548109",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tahaascosmetics.de/",
+      "https://www.instagram.com/tahaascosmetics"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.542637,
+    "lng": 8.473371,
+    "facebook": "https://www.facebook.com/1388790717812198"
+  },
+  {
+    "id": "lashes-by-erika-wimpern-mannheim",
+    "name": "Lashes by Erika Wimpern",
+    "area": "mannheim",
+    "address": "Rheinhäuser Straße 47, 68165 Mannheim",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.wimpernmannheim.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wimpernmannheim.de/",
+      "https://www.instagram.com/wimpern_mannheim_erika"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.477592,
+    "lng": 8.480367,
+    "facebook": "https://www.facebook.com/Erikawimpern"
+  },
+  {
+    "id": "california-nails-mannheim",
+    "name": "California Nails",
+    "area": "mannheim",
+    "address": "Spreewaldallee 44-50, 68309 Mannheim",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 79941268",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1150324518389287"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.519363,
+    "lng": 8.556256,
+    "facebook": "https://www.facebook.com/1150324518389287",
+    "openData": true
+  },
+  {
+    "id": "daisies-nails-beauty-mannheim",
+    "name": "Daisies Nails & Beauty",
+    "area": "mannheim",
+    "address": "P4 9, 68161 Mannheim",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 29999567",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/346621479315320"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.486706,
+    "lng": 8.469546,
+    "facebook": "https://www.facebook.com/346621479315320",
+    "openData": true
+  },
+  {
+    "id": "sunnails-nagelstudio-mannheim",
+    "name": "Sunnails Nagelstudio Mannheim",
+    "area": "mannheim",
+    "address": "Q2 6, 68161 Mannheim",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 43740665",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/675286499003981"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.488564,
+    "lng": 8.468214,
+    "facebook": "https://www.facebook.com/675286499003981",
+    "openData": true
+  },
+  {
+    "id": "american-nails-o7-25-mannheim",
+    "name": "American Nails O7.25 Mannheim",
+    "area": "mannheim",
+    "address": "O7 9, 68161 Mannheim",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 86254401",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/429052443959756"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.484558,
+    "lng": 8.471909,
+    "facebook": "https://www.facebook.com/429052443959756",
+    "openData": true
+  },
+  {
+    "id": "neonails-mannheim",
+    "name": "Neonails Mannheim",
+    "area": "mannheim",
+    "address": "Q4 2, 68161 Mannheim",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 43727477",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1638850526392817"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.487621,
+    "lng": 8.468852,
+    "facebook": "https://www.facebook.com/1638850526392817",
+    "openData": true
+  },
+  {
+    "id": "glamour-hair-nails-mannheim",
+    "name": "Glamour Hair&Nails",
+    "area": "mannheim",
+    "address": "Waldstraße 189, 68305 Mannheim",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 3187094",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/165845080107657"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.522217,
+    "lng": 8.50558,
+    "facebook": "https://www.facebook.com/165845080107657",
+    "openData": true
+  },
+  {
+    "id": "the-lab-nail-bar-mannheim",
+    "name": "The Lab - Nail Bar Mannheim",
+    "area": "mannheim",
+    "address": "Käfertaler Straße 197A, 68167 Mannheim",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 43649161",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108621528756681"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.49799,
+    "lng": 8.493393,
+    "facebook": "https://www.facebook.com/108621528756681",
+    "openData": true
+  },
+  {
+    "id": "coco-nails-spa-mannheim",
+    "name": "Coco Nails & Spa",
+    "area": "mannheim",
+    "address": "P6 12, 68161 Mannheim",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 621 72454488",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/344265758779163"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.4865,
+    "lng": 8.471413,
+    "facebook": "https://www.facebook.com/344265758779163",
+    "openData": true
+  }
+]

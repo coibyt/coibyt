@@ -1,0 +1,3180 @@
+[
+  {
+    "id": "sunan-thai-massage-spa-frankfurt",
+    "name": "Sunan Thai Massage Spa",
+    "area": "frankfurt",
+    "address": "Osthafenplatz 4, 60314 Frankfurt",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.sunan.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/sunan-thai-massage-spa-ug/services?locale=de",
+    "bookingPlatform": "other",
+    "phone": "+49 69 94942222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sunan.de/",
+      "https://www.instagram.com/sunanthaispa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.110771,
+    "lng": 8.712619,
+    "facebook": "https://www.facebook.com/SunanThaiMassageSpa",
+    "embed": true
+  },
+  {
+    "id": "jaidee-thaimassage-frankfurt",
+    "name": "Jaidee Thaimassage",
+    "area": "frankfurt",
+    "address": "Dreieichstraße 24, 60594 Frankfurt",
+    "services": [
+      "massage"
+    ],
+    "website": "http://jaidee-thaimassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 96244747",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Oel-Ganzkoerpermassage mit HotStone 60 Minuten",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai-Ganzkoerpermassage ohne Oel 60 Minuten",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://jaidee-thaimassage.com/page2/page2.html",
+    "sourceUrls": [
+      "https://jaidee-thaimassage.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.105404,
+    "lng": 8.691979
+  },
+  {
+    "id": "warunee-thai-massage-frankfurt",
+    "name": "Warunee Thai Massage",
+    "area": "frankfurt",
+    "address": "Friedberger Landstraße 105, 60318 Frankfurt",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.w-t-m.info/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 95518399",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.w-t-m.info/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.125759,
+    "lng": 8.691284
+  },
+  {
+    "id": "green-mama-cosmetics-studio-frankfurt",
+    "name": "Green Mama Cosmetics Studio",
+    "area": "frankfurt",
+    "address": "Berger Straße 275, 60385 Frankfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.green-mama.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 547232",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://green-mama.de/",
+      "https://www.instagram.com/greenmama.frankfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.12949,
+    "lng": 8.712931
+  },
+  {
+    "id": "shiso-dayspa-frankfurt",
+    "name": "Shiso Dayspa",
+    "area": "frankfurt",
+    "address": "Elefantengasse 1, 60313 Frankfurt",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.shiso-dayspa.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Shiso-Massage 120 Min",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.shiso-dayspa.de/preise/",
+    "sourceUrls": [
+      "https://www.shiso-dayspa.de/",
+      "https://www.instagram.com/shisodayspa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.117222,
+    "lng": 8.686481,
+    "facebook": "https://www.facebook.com/shisodayspa"
+  },
+  {
+    "id": "sida-thaimassage-frankfurt",
+    "name": "Sida-thaimassage",
+    "area": "frankfurt",
+    "address": "Münchener Straße 24, 60329 Frankfurt",
+    "services": [
+      "massage"
+    ],
+    "website": "http://sida-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thaimassage-sida-frankfurt.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.107849,
+    "lng": 8.669459
+  },
+  {
+    "id": "permsap-wellness-thai-massage-frankfurt",
+    "name": "Permsap Wellness Thai Massage",
+    "area": "frankfurt",
+    "address": "Homburger Landstraße 673, 60437 Frankfurt",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.permsapthaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 37561766",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Öl Massage 60 Min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Hot Stone Massage 60 Min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Öl Massage mit heiß Kräuterkompresse 60 Min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.permsapthaimassage.de/preise-leistungen/",
+    "sourceUrls": [
+      "https://www.permsapthaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.182953,
+    "lng": 8.664447
+  },
+  {
+    "id": "raum-fuer-zeit-frankfurt",
+    "name": "Raum Für Zeit",
+    "area": "frankfurt",
+    "address": "Haingasse 11, 60388 Frankfurt",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.raumfuer-Zeit.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 6002198",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cabrera-feelgood.de/",
+      "https://www.instagram.com/cabrera_feelgood"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.157364,
+    "lng": 8.75628,
+    "facebook": "https://www.facebook.com/raumfuerzeitheike"
+  },
+  {
+    "id": "tongmadee-thai-massage-frankfurt",
+    "name": "Tongmadee Thai Massage",
+    "area": "frankfurt",
+    "address": "Haingrabenstraße 87, 60488 Frankfurt",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.tongmadee.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 97693847",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tongmadee.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.149796,
+    "lng": 8.619232,
+    "facebook": "https://www.facebook.com/1806946599601177"
+  },
+  {
+    "id": "sayam-thai-massage-frankfurt",
+    "name": "Sayam Thai Massage",
+    "area": "frankfurt",
+    "address": "Bruchfeldstraße 74, 60528 Frankfurt",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.sayam-thaimassage.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 67727296",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.sayam-thaimassage.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.086609,
+    "lng": 8.642924,
+    "facebook": "https://www.facebook.com/212307102153425"
+  },
+  {
+    "id": "banlang-thai-massage-frankfurt",
+    "name": "Banlang Thai Massage",
+    "area": "frankfurt",
+    "address": "Wilhelmshöher Straße 20, 60389 Frankfurt",
+    "services": [
+      "massage"
+    ],
+    "website": "https://banlang.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 83457881",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle Thaimassage 60 Minuten",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Hot Stone Massage 60 Minuten",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Kräuterstempel Massage 60 Minuten",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://banlang.de/",
+    "sourceUrls": [
+      "https://banlang.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.13887,
+    "lng": 8.717812
+  },
+  {
+    "id": "muscat-hairartist-ihr-friseur-in-frankfurt",
+    "name": "Muscat Hairartist - Ihr Friseur In Frankfurt",
+    "area": "frankfurt",
+    "address": "Große Bockenheimer Straße 37, 60313 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.muscat-hairartist.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 90029484",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Föhnen",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen – Natürliche Highlights & Tiefe",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://muscat-hairartist.de/preisliste-friseur-dienstleistungen-frankfurt/",
+    "sourceUrls": [
+      "https://muscat-hairartist.de/",
+      "https://www.instagram.com/muscathairartistfrankfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.114571,
+    "lng": 8.67387,
+    "facebook": "https://www.facebook.com/Muscat.HairArtist.Frankfurt.friseur"
+  },
+  {
+    "id": "style-pleasure-frankfurt",
+    "name": "Style Pleasure",
+    "area": "frankfurt",
+    "address": "Diesterwegstraße 7, 60594 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.style-pleasure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 66575930",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.style-pleasure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.101604,
+    "lng": 8.68183,
+    "facebook": "https://www.facebook.com/style.p.frankfurt"
+  },
+  {
+    "id": "haargenau-mercedes-gloria-frankfurt",
+    "name": "Haargenau Mercedes Gloria",
+    "area": "frankfurt",
+    "address": "Baumweg 20, 60316 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.haargenau-mercedes-gloria.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/haargenau-mercedes-gloria/",
+    "bookingPlatform": "treatwell",
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt & Styling",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://haargenau-mercedes-gloria.de/haargenau-mercedes-gloria-lockenspezialist-in-frankfurt-preise-dienstleistungen/",
+    "sourceUrls": [
+      "https://haargenau-mercedes-gloria.de/",
+      "https://www.instagram.com/haargenau_mercedes_gloria"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.118156,
+    "lng": 8.695106,
+    "facebook": "https://www.facebook.com/HaargenauMercedesGloria",
+    "embed": false
+  },
+  {
+    "id": "haarwerk-frankfurt",
+    "name": "Haarwerk Frankfurt",
+    "area": "frankfurt",
+    "address": "Hochstraße 33, 60313 Frankfurt",
+    "services": [
+      "friseur",
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.haarwerkfrankfurt.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 622728",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Blond-Friseur Strähnen, Ansatz, Tönung",
+        "amount": 170,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Föhnen S bis L",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen & Stylen S bis XL",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial™ Basic",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial™ – Akne & Repair",
+        "amount": 165,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial™ – Akne Behandlung",
+        "amount": 155,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://haarwerkfrankfurt.de/services",
+    "sourceUrls": [
+      "https://haarwerkfrankfurt.de/",
+      "https://www.instagram.com/haarwerkfrankfurt",
+      "https://www.tiktok.com/@haarwerkfrankfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.115936,
+    "lng": 8.675405,
+    "facebook": "https://www.facebook.com/haarwerkfrankfurt"
+  },
+  {
+    "id": "mo-s-hauptsache-der-friseur-frankfurt",
+    "name": "Mo's Hauptsache Der Friseur",
+    "area": "frankfurt",
+    "address": "Schäfergasse 42-44, 60313 Frankfurt",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.mos-hauptsache.de/",
+    "bookingUrl": "https://www.studiobookr.com/mo-s-hauptsache-61593",
+    "bookingPlatform": "other",
+    "phone": "+49 69 29925556",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, Styling",
+        "amount": 66,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mos-hauptsache.de/",
+    "sourceUrls": [
+      "https://mos-hauptsache.de/",
+      "https://www.instagram.com/moshauptsache"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.116592,
+    "lng": 8.685297,
+    "facebook": "https://www.facebook.com/moshauptsache",
+    "embed": true
+  },
+  {
+    "id": "pepelou-frankfurt",
+    "name": "Pepelou",
+    "area": "frankfurt",
+    "address": "Kleine Hochstraße 8, 60313 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.pepelou.de",
+    "bookingUrl": "https://www.fresha.com/providers/pepelou-qn3u81xr?pId=140740",
+    "bookingPlatform": "fresha",
+    "phone": "+49 69 47869699",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pepelou.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.11536,
+    "lng": 8.674288,
+    "facebook": "https://www.facebook.com/pages/PEPELOU/575033295862088",
+    "embed": false
+  },
+  {
+    "id": "der-frisoer-fechenheim-frankfurt",
+    "name": "Der Frisör Fechenheim",
+    "area": "frankfurt",
+    "address": "Baumertstraße 48, 60386 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.frisoer-fechenheim.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 411999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.frisoer-fechenheim.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.122135,
+    "lng": 8.769284,
+    "facebook": "https://www.facebook.com/464693230222051"
+  },
+  {
+    "id": "salon-s-78-frankfurt",
+    "name": "Salon S 78",
+    "area": "frankfurt",
+    "address": "Spessartstraße 11, 60385 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon-s78.de/",
+    "bookingUrl": "https://www.studiobookr.com/salon-s-78-57665",
+    "bookingPlatform": "other",
+    "phone": "+49 69 98957178",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Goldwell Haarfarbe",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 95,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 135,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://salon-s78.de/",
+    "sourceUrls": [
+      "https://salon-s78.de/",
+      "https://www.instagram.com/salon_s78"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.125648,
+    "lng": 8.708204,
+    "facebook": "https://www.facebook.com/Salon-S-78-406659416837401",
+    "embed": true
+  },
+  {
+    "id": "m2-hair-culture-frankfurt",
+    "name": "M2 Hair Culture",
+    "area": "frankfurt",
+    "address": "Hanauer Landstraße 192, 60314 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.m2-hairculture.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 42094909",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 160,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.m2-hairculture.com/",
+    "sourceUrls": [
+      "https://www.m2-hairculture.com/",
+      "https://www.instagram.com/m2hairculture"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.114265,
+    "lng": 8.723736,
+    "facebook": "https://www.facebook.com/M2hairculture"
+  },
+  {
+    "id": "haarstudio-hofmann-frankfurt",
+    "name": "Haarstudio Hofmann",
+    "area": "frankfurt",
+    "address": "Königsteiner Straße 115, 65929 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.Haarstudio-Hofmann.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 309959",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.haarstudio-hofmann.com/",
+    "sourceUrls": [
+      "https://www.haarstudio-hofmann.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.110455,
+    "lng": 8.538498
+  },
+  {
+    "id": "glattart-frankfurt",
+    "name": "Glattart",
+    "area": "frankfurt",
+    "address": "Oeder Weg 43, 60318 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://glattart.de/",
+    "bookingUrl": "http://www.salonkee.de/salon/salon-glattart?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 69 91507591",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatz Amm.Frei",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz Coloration",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen Medium",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://glattart.de/",
+    "sourceUrls": [
+      "https://glattart.de/",
+      "https://www.instagram.com/glattart_salon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.121082,
+    "lng": 8.68003,
+    "facebook": "https://www.facebook.com/Glattart-Antonella-Montalto-284930178226189",
+    "embed": false
+  },
+  {
+    "id": "good-hair-by-emel-frankfurt",
+    "name": "Good Hair By Emel",
+    "area": "frankfurt",
+    "address": "Voltastraße 78, 60486 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://goodhairbyemel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 79201657",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden, Styling – kurz",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden, Styling – lang",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen komplett – kurz",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://goodhairbyemel.de/preisliste/",
+    "sourceUrls": [
+      "https://goodhairbyemel.de/",
+      "https://www.instagram.com/good_hair_by_emel"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.117237,
+    "lng": 8.632526,
+    "facebook": "https://www.facebook.com/Good-Hair-By-Emel-1510431792423261"
+  },
+  {
+    "id": "mirel-friseure-frankfurt",
+    "name": "Mirel Friseure Frankfurt",
+    "area": "frankfurt",
+    "address": "Otto-Schott-Straße 1, 60438 Frankfurt",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://www.mirel-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 63197087",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mirel-friseure.de/",
+      "https://www.instagram.com/mirel_friseure_frankfurt",
+      "https://www.tiktok.com/@mirel_friseure_frankfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.176083,
+    "lng": 8.628478,
+    "facebook": "https://www.facebook.com/mirelfriseure"
+  },
+  {
+    "id": "boki-salon-frankfurt",
+    "name": "Boki Salon",
+    "area": "frankfurt",
+    "address": "Große Seestraße 36, 60486 Frankfurt",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.boki-salon.de",
+    "bookingUrl": "https://www.planity.com/de-DE/boki-salon-gmbh-60486-frankfurt-am-main",
+    "bookingPlatform": "planity",
+    "phone": "+49 69 95643956",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.boki-salon.de/",
+      "https://www.instagram.com/boki_salon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.120445,
+    "lng": 8.644647,
+    "facebook": "https://www.facebook.com/1752542218353036",
+    "embed": true
+  },
+  {
+    "id": "haarstudio-404-frankfurt",
+    "name": "Haarstudio 404",
+    "area": "frankfurt",
+    "address": "Eschersheimer Landstraße 404, 60433 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.studio404-frankfurt.de/kontakt-1/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 526554",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studio404-frankfurt.de/kontakt-1/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.148991,
+    "lng": 8.665449,
+    "facebook": "https://www.facebook.com/studio404.de"
+  },
+  {
+    "id": "haarscharf-frankfurt",
+    "name": "Haarscharf Frankfurt",
+    "area": "frankfurt",
+    "address": "Basaltstraße 46, 60487 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarscharf-frankfurt.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 776753",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://haarscharf-frankfurt.com/",
+      "https://www.instagram.com/maria_poursanidou"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.125504,
+    "lng": 8.643887,
+    "facebook": "https://www.facebook.com/HaarScharfFrankfurt"
+  },
+  {
+    "id": "friseursalon-freunde-frankfurt",
+    "name": "Friseursalon Freunde",
+    "area": "frankfurt",
+    "address": "Friedberger Landstraße 90, 60316 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://friseursalon-freunde.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 94943746",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseursalon-freunde.de/",
+      "https://www.instagram.com/freunde_haircare"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.125042,
+    "lng": 8.69202,
+    "facebook": "https://www.facebook.com/Freunde-Friseursalon-796900807101366"
+  },
+  {
+    "id": "mein-frisoerladen-by-kirsi-mathes-frankfurt",
+    "name": "Mein Frisörladen By Kirsi Mathes Frankfurt",
+    "area": "frankfurt",
+    "address": "Eckenheimer Landstraße 250, 60435 Frankfurt",
+    "services": [
+      "friseur",
+      "make-up"
+    ],
+    "website": "https://mein-frisoerladen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 544756",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen Halber Kopf",
+        "amount": 200,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://mein-frisoerladen.de/",
+    "sourceUrls": [
+      "https://mein-frisoerladen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.142296,
+    "lng": 8.683687
+  },
+  {
+    "id": "cut-club-frankfurt",
+    "name": "Cut Club",
+    "area": "frankfurt",
+    "address": "Bäckerweg 28, 60316 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.cutclub-ffm.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 94319292",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damen Haarschnitt",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Tönung Ansatz",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe Ansatz",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cutclub-ffm.de/",
+    "sourceUrls": [
+      "https://cutclub-ffm.de/",
+      "https://www.instagram.com/cutclub_ffm"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.121281,
+    "lng": 8.691868
+  },
+  {
+    "id": "haarstudio-magico-frankfurt",
+    "name": "Haarstudio Magico",
+    "area": "frankfurt",
+    "address": "Lurgiallee 6, 60439 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarstudio-magico.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 5890459",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haarstudio-magico.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.168877,
+    "lng": 8.638557,
+    "facebook": "https://www.facebook.com/pages/category/Hair-Salon/Haarstudio-Magico-525165197521974"
+  },
+  {
+    "id": "wedo-friseure-frankfurt",
+    "name": "WeDo - Friseure",
+    "area": "frankfurt",
+    "address": "Letzter Hasenpfad 2, 60598 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.wedo-friseure.de/",
+    "bookingUrl": "https://wedo.belbo.com/termin",
+    "bookingPlatform": "other",
+    "phone": "+49 69 69718888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wedo-friseure.de/",
+      "https://www.instagram.com/wedofriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.094337,
+    "lng": 8.68139,
+    "facebook": "https://www.facebook.com/wedofriseure",
+    "embed": true
+  },
+  {
+    "id": "pure-passion-hair-by-raquel-frankfurt",
+    "name": "Pure Passion Hair By Raquel",
+    "area": "frankfurt",
+    "address": "Berger Straße 12, 60316 Frankfurt",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.purepassion-hair.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/379495/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 69 20018877",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansätze (je nach Aufwand)",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Scheitelbereich (Ansatz)",
+        "amount": 150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.purepassion-hair.de/preise/",
+    "sourceUrls": [
+      "https://www.purepassion-hair.de/",
+      "https://www.instagram.com/purepassion_hair"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.118931,
+    "lng": 8.69306,
+    "embed": true
+  },
+  {
+    "id": "zach-der-haarschneider-frankfurt",
+    "name": "Zach Der Haarschneider",
+    "area": "frankfurt",
+    "address": "Friedberger Landstraße 115, 60318 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.zachderhaarschneider.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 79213995",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt: 9 4",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 94,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://zachderhaarschneider.de/",
+    "sourceUrls": [
+      "https://zachderhaarschneider.de/",
+      "https://www.instagram.com/zach_derhaarschneider"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.126766,
+    "lng": 8.691809,
+    "facebook": "https://www.facebook.com/Zach-der-Haarschneider-104731411002859"
+  },
+  {
+    "id": "dino-hair-frankfurt",
+    "name": "Dino Hair",
+    "area": "frankfurt",
+    "address": "Walther-Von-Cronberg-Platz 11, 60594 Frankfurt",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://dino-hair.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/dino-hair/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 69 60329707",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt",
+        "amount": 79,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen und Styling",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Herrenhaarschnitt",
+        "amount": 46,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dino-hair.de/friseur-ohne-termin-frankfurt/",
+    "sourceUrls": [
+      "https://dino-hair.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.105427,
+    "lng": 8.696925,
+    "embed": false
+  },
+  {
+    "id": "haarstudio-bela-and-celia-pereira-frankfurt",
+    "name": "Haarstudio Bela And Celia Pereira",
+    "area": "frankfurt",
+    "address": "Ginnheimer Straße 44, 60487 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarstudio-pereira.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 97097647",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haarstudio-pereira.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.127495,
+    "lng": 8.641107,
+    "facebook": "https://www.facebook.com/pages/Haarstudio%20Bela%20"
+  },
+  {
+    "id": "mirel-friseure-frankfurt-2",
+    "name": "Mirel Friseure",
+    "area": "frankfurt",
+    "address": "Altenhöferallee 80, 60438 Frankfurt",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.mirel-friseure.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 27277997",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mirel-friseure.de/",
+      "https://www.instagram.com/mirel_friseure_frankfurt",
+      "https://www.tiktok.com/@mirel_friseure_frankfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.178028,
+    "lng": 8.629301,
+    "facebook": "https://www.facebook.com/mirelfriseure"
+  },
+  {
+    "id": "amara-masters-of-hair-frankfurt",
+    "name": "Amara Masters Of Hair",
+    "area": "frankfurt",
+    "address": "Eschersheimer Landstraße 81, 60322 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://amara-mastersofhair.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/amara-masters-of-hair/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 69 90025770",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://amara-mastersofhair.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.123791,
+    "lng": 8.675083,
+    "embed": true
+  },
+  {
+    "id": "hair-design-by-flora-frankfurt",
+    "name": "Hair Design By Flora",
+    "area": "frankfurt",
+    "address": "Friesengasse 27, 60487 Frankfurt",
+    "services": [
+      "nagelstudio",
+      "friseur"
+    ],
+    "website": "http://www.hairdesignbyflora.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 90752206",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellac Aufschlag",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac Maniküre",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "(inkl. waschen,schneiden, föhnen)",
+        "amount": 43,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Neu Haarschnitt",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairdesignbyflora.de/preise/",
+    "sourceUrls": [
+      "https://www.hairdesignbyflora.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.123539,
+    "lng": 8.637819
+  },
+  {
+    "id": "corifee-frankfurt",
+    "name": "Corifee",
+    "area": "frankfurt",
+    "address": "Ziegelhüttenweg 2A, 60598 Frankfurt",
+    "services": [
+      "friseur",
+      "make-up"
+    ],
+    "website": "http://www.corifee.info/",
+    "bookingUrl": "https://www.studiobookr.com/corifee-61946",
+    "bookingPlatform": "other",
+    "phone": "+49 69 66370627",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.corifee.info/",
+      "https://www.instagram.com/corifee_frankfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.094933,
+    "lng": 8.681767,
+    "facebook": "https://www.facebook.com/240581789323883",
+    "embed": true
+  },
+  {
+    "id": "k1-friseure-frankfurt",
+    "name": "K1-Friseure",
+    "area": "frankfurt",
+    "address": "Glauburgstraße 38, 60318 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.k1-friseure.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 95504025",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Neuschnitt, Föhnen",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.k1-friseure.de",
+    "sourceUrls": [
+      "http://www.k1-friseure.de",
+      "https://www.instagram.com/dawidk1"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.126842,
+    "lng": 8.687234,
+    "facebook": "https://www.facebook.com/K1-Friseure-238652919591361"
+  },
+  {
+    "id": "salon-goldener-schnitt-frankfurt",
+    "name": "Salon Goldener Schnitt",
+    "area": "frankfurt",
+    "address": "Waldschmidtstraße 34, 60316 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.salon-goldener-schnitt.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 436070",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt ohne Waschen",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt mit Waschen",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe komplett",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-goldener-schnitt.de/",
+    "sourceUrls": [
+      "https://www.salon-goldener-schnitt.de/",
+      "https://www.instagram.com/salongoldenerschnitt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.118084,
+    "lng": 8.701845,
+    "facebook": "https://www.facebook.com/SalonGoldenerSchnitt"
+  },
+  {
+    "id": "charisma-haarkultur-frankfurt",
+    "name": "Charisma Haarkultur",
+    "area": "frankfurt",
+    "address": "Schillerstraße 30, 60313 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.charisma-haarkultur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 5975644",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://charisma-haarkultur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.116089,
+    "lng": 8.678966
+  },
+  {
+    "id": "coiffeur-torre-frankfurt",
+    "name": "Coiffeur Torre",
+    "area": "frankfurt",
+    "address": "Mainzer Landstraße 305, 60326 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.coiffeur-torre.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 7391333",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen + Schneiden Nasse Haare gehen",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen + Schneiden + Trocknen",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen + Conditioner + Schneiden + Stylen",
+        "amount": 57,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.coiffeur-torre.de/index.php/preise-2",
+    "sourceUrls": [
+      "http://www.coiffeur-torre.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.10236,
+    "lng": 8.6395
+  },
+  {
+    "id": "velvety-hair-style-frankfurt",
+    "name": "Velvety Hair & Style",
+    "area": "frankfurt",
+    "address": "Marktstraße 22, 60388 Frankfurt",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://velvety-hair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6109509080",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatz von",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz + Längen von",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://velvetyhair.de/",
+    "sourceUrls": [
+      "https://velvetyhair.de/",
+      "https://www.instagram.com/velvety_bergen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.155067,
+    "lng": 8.751591,
+    "facebook": "https://www.facebook.com/velvetyhairstyle"
+  },
+  {
+    "id": "hair-care-day-spa-frankfurt",
+    "name": "Hair Care & Day Spa",
+    "area": "frankfurt",
+    "address": "Berliner Straße 26, 60311 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://Www.studiosoap.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/420350/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 69 15055650",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe/Tönung Ansatz",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Paintings/Balayage",
+        "amount": 200,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://haircare-dayspa.sumupstore.com/seite/preisubersicht",
+    "sourceUrls": [
+      "https://haircare-dayspa.sumupstore.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.112114,
+    "lng": 8.683172,
+    "facebook": "https://www.facebook.com/103318454407010",
+    "embed": true
+  },
+  {
+    "id": "anil-friseure-frankfurt",
+    "name": "Anil Friseure",
+    "area": "frankfurt",
+    "address": "Myliusstraße 48, 60323 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.anil-friseure.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/anil-friseure-60323-frankfurt-am-main",
+    "bookingPlatform": "planity",
+    "phone": "+49 69 71431981",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarfarbe",
+        "amount": 119,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 152,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.anil-friseure.de/",
+    "sourceUrls": [
+      "https://www.anil-friseure.de/",
+      "https://www.instagram.com/anil.friseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.122101,
+    "lng": 8.661222,
+    "embed": true
+  },
+  {
+    "id": "westside-hair-and-beauty-frankfurt",
+    "name": "Westside Hair And Beauty",
+    "area": "frankfurt",
+    "address": "Beethovenstraße 56, 60325 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.westsidehairbeauty.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/321116/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 69 13020027",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen, Stylen",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz Farbe",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://westsidehairbeauty.de/",
+    "sourceUrls": [
+      "https://westsidehairbeauty.de/",
+      "https://www.instagram.com/westsidehairbeauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.118523,
+    "lng": 8.656774,
+    "facebook": "https://www.facebook.com/westsidehairbeauty",
+    "embed": true
+  },
+  {
+    "id": "beauty-skyline-frankfurt",
+    "name": "Beauty Skyline",
+    "area": "frankfurt",
+    "address": "Europa-Allee 33, 60327 Frankfurt",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-skyline.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 90743923",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Behandlung mit kleiner Ausreinigung, ca. 60 min.",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Behandlung mit großer Ausreinigung, ca. 80 min.",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beauty-skyline.com/gesicht.html",
+    "sourceUrls": [
+      "https://www.beauty-skyline.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.108425,
+    "lng": 8.648993
+  },
+  {
+    "id": "dermasthetics-frankfurt",
+    "name": "Dermasthetics",
+    "area": "frankfurt",
+    "address": "Große Bockenheimer Straße 37, 60313 Frankfurt",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://www.dermasthetics.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 92020595",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dermasthetics.de/",
+      "https://www.instagram.com/dermasthetics_frankfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.114571,
+    "lng": 8.67387,
+    "facebook": "https://www.facebook.com/Dermasthetics-468189479985885"
+  },
+  {
+    "id": "janneth-s-beauty-salon-frankfurt",
+    "name": "Janneth's Beauty Salon",
+    "area": "frankfurt",
+    "address": "Schleifergasse 1, 65929 Frankfurt",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.janneth.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 95640662",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen und schneiden",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "AquaFacial-Gesichtsreinigung",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.janneth.de/",
+    "sourceUrls": [
+      "https://www.janneth.de/",
+      "https://www.instagram.com/jannethsbeauty",
+      "https://www.tiktok.com/@jannethmontero2"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.100109,
+    "lng": 8.547324,
+    "facebook": "https://www.facebook.com/JannethsBeautySalonFrankfurt"
+  },
+  {
+    "id": "demoiselle-cosmetics-frankfurt",
+    "name": "Demoiselle Cosmetics",
+    "area": "frankfurt",
+    "address": "Hasengasse 19, 60311 Frankfurt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.demoiselle-cosmetics.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/308089/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 69 20284148",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "MIKRODERMABRASION, Gesicht, 6 Behandlungen je",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://demoiselle-cosmetics.de/preise/",
+    "sourceUrls": [
+      "https://demoiselle-cosmetics.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.113827,
+    "lng": 8.683499,
+    "embed": true
+  },
+  {
+    "id": "infinity-beauty-frankfurt",
+    "name": "Infinity Beauty",
+    "area": "frankfurt",
+    "address": "Lorscher Straße 14, 60489 Frankfurt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.theinfinitybeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 74305800",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.theinfinitybeauty.de/",
+      "https://www.instagram.com/theinfinitybeauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.12632,
+    "lng": 8.609976,
+    "facebook": "https://www.facebook.com/pages/category/Skin-Care-Service/Infinity-Beauty-306915890016875"
+  },
+  {
+    "id": "schoenheitszentrum-frankfurt",
+    "name": "Schönheitszentrum Frankfurt",
+    "area": "frankfurt",
+    "address": "Am Hauptbahnhof 10, 60329 Frankfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.aesthetikzentrum-frankfurt.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 95643613",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://xn--schnheitszentrum-frankfurt-evc.de/",
+      "https://www.instagram.com/schoenheitszentrum.frankfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.10783,
+    "lng": 8.665021,
+    "facebook": "https://www.facebook.com/schoenheitszentrumfrankfurt"
+  },
+  {
+    "id": "alla-beauty-kosmetikstudio-frankfurt",
+    "name": "Alla Beauty Kosmetikstudio",
+    "area": "frankfurt",
+    "address": "Vilbeler Straße 31, 60313 Frankfurt",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://www.xn--wimpernnagelverlngerung-frankfurt-v1c.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 57700477",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Klassische Massage 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Manuelle Massage 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Punktmassage 60 min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.xn--wimpernnagelverlngerung-frankfurt-v1c.de/massage/",
+    "sourceUrls": [
+      "https://www.xn--wimpernnagelverlngerung-frankfurt-v1c.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.116806,
+    "lng": 8.686301,
+    "facebook": "https://www.facebook.com/AllaBeautyFrankfurt"
+  },
+  {
+    "id": "hautzart-frankfurt",
+    "name": "Hautzart",
+    "area": "frankfurt",
+    "address": "Bruchstraße 4, 60594 Frankfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.haut-zart.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 13392117",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Kosmetik & Facials",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Fresh Face Basis-Kosmetikbehandlung",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Mikrodermabrasion",
+        "amount": 170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://haut-zart.de/preise/",
+    "sourceUrls": [
+      "https://haut-zart.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.102577,
+    "lng": 8.687009
+  },
+  {
+    "id": "cosmea-aesthetic-studio-frankfurt",
+    "name": "Cosmea Aesthetic Studio",
+    "area": "frankfurt",
+    "address": "Kranichsteiner Straße 2, 60598 Frankfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://cosmea.studio/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 97765994",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://cosmea.studio/",
+      "https://www.instagram.com/cosmea.studio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.100151,
+    "lng": 8.690782,
+    "facebook": "https://www.facebook.com/cosmea.studio"
+  },
+  {
+    "id": "plus-belle-kosmetik-frankfurt",
+    "name": "Plus Belle Kosmetik",
+    "area": "frankfurt",
+    "address": "Grüneburgweg 13, 60322 Frankfurt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.plus-belle.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 91501170",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.plus-belle.de/",
+      "https://www.instagram.com/wix"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.120789,
+    "lng": 8.674053,
+    "facebook": "https://www.facebook.com/WixDeutsch"
+  },
+  {
+    "id": "kosmetikstudio-zeitraum-frankfurt",
+    "name": "Kosmetikstudio Zeitraum",
+    "area": "frankfurt",
+    "address": "Schäfergasse 2A, 60313 Frankfurt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.zeitraum.care/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/377754/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 174 9406886",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zeitraum.care/",
+      "https://www.instagram.com/zeitraum_care"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.115005,
+    "lng": 8.684959,
+    "facebook": "https://www.facebook.com/Zeitraum-Hautpflege-erleben-946828932143757",
+    "embed": true
+  },
+  {
+    "id": "le-salon-junglas-frankfurt",
+    "name": "Le Salon Junglas",
+    "area": "frankfurt",
+    "address": "Danziger Platz 4, 60314 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-lesalon-junglas.de",
+    "bookingUrl": "https://www.planity.com/de-DE/le-salon-junglas-60314-frankfurt-am-main",
+    "bookingPlatform": "planity",
+    "phone": "+49 69 96751212",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Beratungsgespräch FARBE",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://friseur-lesalon-junglas.de/leistungen/",
+    "sourceUrls": [
+      "https://friseur-lesalon-junglas.de/",
+      "https://www.instagram.com/lesalonjunglas"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.112343,
+    "lng": 8.7064,
+    "facebook": "https://www.facebook.com/LeSalonJunglas",
+    "embed": true
+  },
+  {
+    "id": "villa-s-frankfurt",
+    "name": "Villa S",
+    "area": "frankfurt",
+    "address": "Myliusstraße 45, 60323 Frankfurt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.villa-s.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 70730645",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Gellack",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre / Peeling / Packung / Paraffinbad",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Diamant-Mikrodermabrasion Die Sanfte Art Der Hauterneuerung",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Ultraschall + Microdermabrasion",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Sauerstoff-Gesichtsbehandlung",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://villa-s.de/preisliste.html",
+    "sourceUrls": [
+      "https://villa-s.de/",
+      "https://www.instagram.com/villas_kosmetik_ffm"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.12141,
+    "lng": 8.661083,
+    "facebook": "https://www.facebook.com/Kosmetikinstitut-Villa-S-143586255716157"
+  },
+  {
+    "id": "beauty-star-frankfurt",
+    "name": "Beauty Star",
+    "area": "frankfurt",
+    "address": "Wittelsbacherallee 67, 60385 Frankfurt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.beautystar.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 65177700",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Intensiv-Booster-Gesichtsbehandlung: 60 Minuten",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetiksalon-frankfurt.beautystar.eu/preise/",
+    "sourceUrls": [
+      "https://kosmetiksalon-frankfurt.beautystar.eu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.120651,
+    "lng": 8.706174,
+    "facebook": "https://www.facebook.com/135447667061540"
+  },
+  {
+    "id": "beauty-for-you-frankfurt",
+    "name": "Beauty For You",
+    "area": "frankfurt",
+    "address": "Liebigstraße 17, 60323 Frankfurt",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://beautyforyou-frankfurt.de/contact/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre ohne Nagellack →",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Nagellack →",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac / Gellack →",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Neues Set mit Gel →",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyforyou-frankfurt.de/preise.html",
+    "sourceUrls": [
+      "https://beautyforyou-frankfurt.de/kontakt.html",
+      "https://www.instagram.com/beauty_for_you_frankfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.119183,
+    "lng": 8.665825,
+    "facebook": "https://www.facebook.com/Beauty-for-you"
+  },
+  {
+    "id": "villa-westfalia-cosmetic-department-frankfurt",
+    "name": "Villa Westfalia Cosmetic Department",
+    "area": "frankfurt",
+    "address": "Goethestraße 29, 60313 Frankfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.villawestfalia.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 92882650",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.villawestfalia.de/",
+      "https://www.instagram.com/villawestfalia_goethestrasse"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.114128,
+    "lng": 8.673409,
+    "facebook": "https://www.facebook.com/VillaWestfaliaCosmeticDepartment"
+  },
+  {
+    "id": "sandras-kosmetikstudio-frankfurt",
+    "name": "Sandras Kosmetikstudio",
+    "area": "frankfurt",
+    "address": "Hans-Thoma-Straße 10, 60596 Frankfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.sandras-kosmetikstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 60324554",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Behandlung",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sandras-kosmetikstudio.de/",
+    "sourceUrls": [
+      "https://www.sandras-kosmetikstudio.de/",
+      "https://www.instagram.com/sandraskosmetikstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.103268,
+    "lng": 8.677395
+  },
+  {
+    "id": "skinstyling-kosmetikinstitut-frankfurt",
+    "name": "Skinstyling Kosmetikinstitut",
+    "area": "frankfurt",
+    "address": "Uhlandstraße 13, 60314 Frankfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.skinstyling.de/",
+    "bookingUrl": "https://www.studiobookr.com/skinstyling-57747",
+    "bookingPlatform": "other",
+    "phone": "+49 179 1200841",
+    "prices": [],
+    "priceSourceUrl": "https://www.skinstyling.de/ultraschallbehandlung",
+    "sourceUrls": [
+      "https://www.skinstyling.de/",
+      "https://www.instagram.com/skinstyling_kosmetik_frankfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.109997,
+    "lng": 8.696864,
+    "facebook": "https://www.facebook.com/skinstylingkosmetikfrankfurt",
+    "embed": true
+  },
+  {
+    "id": "cosmetic-creativ-frankfurt",
+    "name": "Cosmetic Creativ Frankfurt",
+    "area": "frankfurt",
+    "address": "Eschersheimer Landstraße 302, 60320 Frankfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.cosmetic-creativ-frankfurt.de/",
+    "bookingUrl": "https://www.salonkee.de/salon/cosmetic-creativ",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 69 5870562",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cosmetic-creativ-frankfurt.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.141453,
+    "lng": 8.669417,
+    "embed": false
+  },
+  {
+    "id": "cho-beauty-hair-cosmetic-frankfurt",
+    "name": "Cho Beauty Hair & Cosmetic",
+    "area": "frankfurt",
+    "address": "Steinweg 7, 60313 Frankfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://cho-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 90738947",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cho-beauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.1134,
+    "lng": 8.677507
+  },
+  {
+    "id": "whitegarden-frankfurt",
+    "name": "WhiteGarden",
+    "area": "frankfurt",
+    "address": "Grusonstraße 7, 60314 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://whitegarden.de",
+    "bookingUrl": "https://salonkee.de/salon/whitegarden-gbr-natural-hair-make-up-concept?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 69 94944860",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe + Styling",
+        "amount": 177,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Pflanzenfarbe Ansatz + Styling",
+        "amount": 199,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://whitegarden.de/preise/",
+    "sourceUrls": [
+      "https://whitegarden.de",
+      "https://www.tiktok.com/@whitegarden.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.112293,
+    "lng": 8.706508,
+    "facebook": "https://www.facebook.com/105537954346397",
+    "embed": false
+  },
+  {
+    "id": "medeia-frankfurt",
+    "name": "Medeia",
+    "area": "frankfurt",
+    "address": "Gräfstraße 83, 60486 Frankfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.medeia-kosmetik.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 71378899",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.praxis-medeia.de/",
+      "https://www.instagram.com/medeiaskinpraxis"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.11982,
+    "lng": 8.649974,
+    "facebook": "https://www.facebook.com/KosmetikinstitutMedeia"
+  },
+  {
+    "id": "kosmetikinstitut-gia-lai-frankfurt",
+    "name": "Kosmetikinstitut Gia Lai",
+    "area": "frankfurt",
+    "address": "Otto-Schott-Straße 2, 60438 Frankfurt",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.koinri.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 26944966",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "1 zu 1 Wimpernverlängerung",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Volumen Technik",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://koinri.de/behandlungubersichtpreisliste/",
+    "sourceUrls": [
+      "https://koinri.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.177025,
+    "lng": 8.628246,
+    "facebook": "https://www.facebook.com/GiaLaiKosmetikinstitut"
+  },
+  {
+    "id": "skin-design-frankfurt",
+    "name": "Skin Design",
+    "area": "frankfurt",
+    "address": "Zeil 113, 60313 Frankfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.skindesign-frankfurt.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 29728844",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Medizinische Ausreinigung",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Medizinische Ausreinigung 1,5 Std",
+        "amount": 159,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://skindesign-frankfurt.de/preise-behandlungen/",
+    "sourceUrls": [
+      "https://skindesign-frankfurt.de/",
+      "https://www.instagram.com/skindesign_frankfurt",
+      "https://www.tiktok.com/@skindesign.ffm"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.113827,
+    "lng": 8.681388,
+    "facebook": "https://www.facebook.com/skindesignfrankfurt"
+  },
+  {
+    "id": "kosmetikatelier-im-westend-frankfurt",
+    "name": "Kosmetikatelier Im Westend",
+    "area": "frankfurt",
+    "address": "Arndtstraße 43, 60325 Frankfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikatelier-westend.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 34871170",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kosmetikatelier-westend.de/",
+      "https://www.instagram.com/kosmetikatelier_im_westend"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.117836,
+    "lng": 8.660225,
+    "facebook": "https://www.facebook.com/kosmetikatelier.im.westend"
+  },
+  {
+    "id": "augenweide-beauty-matters-frankfurt",
+    "name": "Augenweide - beauty matters",
+    "area": "frankfurt",
+    "address": "Emil-Claar-Straße 15, 60322 Frankfurt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://augenweide-frankfurt.de/",
+    "bookingUrl": "https://salonkee.de/salon/augenweide-beauty-matters?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 69 95196580",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack",
+        "amount": 93,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre + Gel Lack",
+        "amount": 93,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Hydrafacial",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Hydrafacial Upgrade",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Po Hydrafacial 45 min",
+        "amount": 249,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.augenweide-frankfurt.de/preise",
+    "sourceUrls": [
+      "https://www.augenweide-frankfurt.de/",
+      "https://www.instagram.com/augenweide_beautymatters"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.11734,
+    "lng": 8.67185,
+    "facebook": "https://www.facebook.com/172228052813759",
+    "embed": false
+  },
+  {
+    "id": "kosmetikstudio-beautylounge-frankfurt",
+    "name": "Kosmetikstudio Beautylounge Frankfurt",
+    "area": "frankfurt",
+    "address": "Kaulbachstraße 2, 60594 Frankfurt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://beautylounge-ffm.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/beautylounge-frankfurt-60594-frankfurt-am-main",
+    "bookingPlatform": "planity",
+    "phone": "+49 69 17428388",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial Signature Glow (60 Minuten)",
+        "amount": 169,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial Radiance (75 Minuten)",
+        "amount": 229,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautylounge-ffm.de/hydrafacial-frankfurt/",
+    "sourceUrls": [
+      "https://beautylounge-ffm.de/",
+      "https://www.instagram.com/beautyloungevero"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.100269,
+    "lng": 8.684122,
+    "facebook": "https://www.facebook.com/profile.php?id=100070508375246",
+    "embed": true
+  },
+  {
+    "id": "schoen-in-frankfurt",
+    "name": "Schön in Frankfurt",
+    "area": "frankfurt",
+    "address": "Bockenheimer Landstraße 111, 60325 Frankfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.schoen-in-frankfurt.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 40766410",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://schoen-in-frankfurt.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.119663,
+    "lng": 8.654949,
+    "facebook": "https://www.facebook.com/354625608557086"
+  },
+  {
+    "id": "kosmetik-bleibschoen-frankfurt",
+    "name": "Kosmetik Bleibschön",
+    "area": "frankfurt",
+    "address": "Eckenheimer Landstraße 285, 60320 Frankfurt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-bleibschoen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 95635685",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetik-bleibschoen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.13781,
+    "lng": 8.684504,
+    "facebook": "https://www.facebook.com/bleibschoen"
+  },
+  {
+    "id": "bebeautifulbycaro-frankfurt",
+    "name": "Bebeautifulbycaro",
+    "area": "frankfurt",
+    "address": "Eschersheimer Landstraße 9, 60322 Frankfurt",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.bebeautifulbycaro.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 173 5135428",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.bebeautifulbycaro.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.118622,
+    "lng": 8.678308,
+    "facebook": "https://www.facebook.com/blickfang.blickfang"
+  },
+  {
+    "id": "spa-five-lifecare-company-frankfurt",
+    "name": "Spa.five Lifecare Company",
+    "area": "frankfurt",
+    "address": "Gutzkowstraße 81, 60594 Frankfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.spafive.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 26914528",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.spafive.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.101967,
+    "lng": 8.681581
+  },
+  {
+    "id": "profeiler-frankfurt",
+    "name": "Profeiler",
+    "area": "frankfurt",
+    "address": "Kettenhofweg 66, 60325 Frankfurt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.pro-feiler.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 74227790",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.pro-feiler.com/",
+      "https://www.instagram.com/profeiler1st",
+      "https://www.tiktok.com/@profeiler"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.115898,
+    "lng": 8.663178
+  },
+  {
+    "id": "montagsfrei-frankfurt",
+    "name": "Montagsfrei",
+    "area": "frankfurt",
+    "address": "Schillerpassage, 60313 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://montagsfrei.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://montagsfrei.de/",
+      "https://www.instagram.com/montagsfrei.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.116016,
+    "lng": 8.677384,
+    "facebook": "https://www.facebook.com/montagsfrei"
+  },
+  {
+    "id": "carmen-kosmetik-institut-frankfurt",
+    "name": "Carmen Kosmetik Institut",
+    "area": "frankfurt",
+    "address": "Leipziger Straße 32, 60487 Frankfurt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.carmen-kosmetik.com/",
+    "bookingUrl": "https://connect.shore.com/bookings/carmen-fachkosmetik-und-med-fusspflege-institut/services?locale=de",
+    "bookingPlatform": "other",
+    "phone": "+49 69 79539768",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Innofacial",
+        "amount": 89,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Mikrodermabrasion",
+        "amount": 79,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://carmen-kosmetik.com/leistungen/",
+    "sourceUrls": [
+      "https://carmen-kosmetik.com/",
+      "https://www.instagram.com/carmen_fachkosmetik_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.121716,
+    "lng": 8.647808,
+    "facebook": "https://www.facebook.com/carmenmeister67",
+    "embed": true
+  },
+  {
+    "id": "haut-frankfurt",
+    "name": "Haut+",
+    "area": "frankfurt",
+    "address": "Friedberger Anlage 31, 60316 Frankfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.hautplus-frankfurt.de/",
+    "bookingUrl": "https://www.studiobookr.com/hautplus-67210",
+    "bookingPlatform": "other",
+    "phone": "+49 69 63197687",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hautplus-frankfurt.de/",
+      "https://www.instagram.com/hautplus_medical_beauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.118229,
+    "lng": 8.691871,
+    "facebook": "https://www.facebook.com/hautplusfrankfurt",
+    "embed": true
+  },
+  {
+    "id": "beauty-salon-beyouty-frankfurt",
+    "name": "Beauty Salon Beyouty Frankfurt",
+    "area": "frankfurt",
+    "address": "Glauburgstraße 39, 60318 Frankfurt",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://kosmetikstudiofrankfurt.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 59799030",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlung",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetikstudiofrankfurt.de/preise",
+    "sourceUrls": [
+      "https://www.kosmetikstudiofrankfurt.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.126633,
+    "lng": 8.687267,
+    "facebook": "https://www.facebook.com/beYouty"
+  },
+  {
+    "id": "beauty-mosaic-frankfurt",
+    "name": "Beauty Mosaic",
+    "area": "frankfurt",
+    "address": "Theobald-Christ-Straße 24, 60316 Frankfurt",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://kosmetikstudio-frankfurt-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 47866206",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetikstudio-frankfurt-beauty.de/",
+      "https://www.instagram.com/beautymosaic"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.114983,
+    "lng": 8.698088,
+    "facebook": "https://www.facebook.com/beautymosaickosmetikstudio"
+  },
+  {
+    "id": "saminas-kosmetik-salon-frankfurt",
+    "name": "Saminas Kosmetik Salon",
+    "area": "frankfurt",
+    "address": "Zeil 115, 60313 Frankfurt",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.saminaskosmetik.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung mit Büscheln",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung 1:1",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung 2D-6D",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.saminaskosmetik.com/wimpernverlaengerung-frankfurt/",
+    "sourceUrls": [
+      "https://www.saminaskosmetik.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.113884,
+    "lng": 8.681309,
+    "facebook": "https://www.facebook.com/410892915598980"
+  },
+  {
+    "id": "next-level-beauty-frankfurt",
+    "name": "Next Level Beauty Frankfurt",
+    "area": "frankfurt",
+    "address": "Germaniastraße 57, 60389 Frankfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.nlbffm.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 58866627",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nlbffm.de/",
+      "https://www.instagram.com/nlbeauty.frankfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.125912,
+    "lng": 8.700281
+  },
+  {
+    "id": "kyo-nails-frankfurt",
+    "name": "Kyo Nails",
+    "area": "frankfurt",
+    "address": "Oeder Weg 33, 60318 Frankfurt",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://KyoNails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 26943712",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellac (kratzfester Nagellack, bis 14 Tage haltbar)",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kyonails.de/unsere-leistungen",
+    "sourceUrls": [
+      "https://www.kyonails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.12059,
+    "lng": 8.679829
+  },
+  {
+    "id": "romeo-juliet-hair-nails-frankfurt",
+    "name": "Romeo & Juliet Hair & Nails",
+    "area": "frankfurt",
+    "address": "Schweizer Str. 12, 60594 Frankfurt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.romeoundjulia-sachsenhausen.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/romeo-julia-hair-nails-60594-frankfurt-am-main",
+    "bookingPlatform": "planity",
+    "phone": "+49 69 617688",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Föhnen, Styling ( k-m-l)",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Föhnen ( k-m-l)",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Färben",
+        "amount": 63,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.romeoundjulia-sachsenhausen.de/preise/",
+    "sourceUrls": [
+      "https://www.romeoundjulia-sachsenhausen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.10463,
+    "lng": 8.678331,
+    "facebook": "https://www.facebook.com/FriseureFrankfurt",
+    "embed": true
+  },
+  {
+    "id": "indira-nails-frankfurt",
+    "name": "Indira Nails",
+    "area": "frankfurt",
+    "address": "Alt-Griesheim 30, 65933 Frankfurt",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.indira-nails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 3858541",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre (mit oder ohne Lack)",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre + Shellac",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://indira-nails.lima-city.de/preisliste",
+    "sourceUrls": [
+      "https://indira-nails.lima-city.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.090698,
+    "lng": 8.606325,
+    "facebook": "https://www.facebook.com/gladys.indira.koch"
+  },
+  {
+    "id": "bloom-nails-frankfurt-am-main-frankfurt",
+    "name": "Bloom Nails - Frankfurt Am Main",
+    "area": "frankfurt",
+    "address": "Praunheimer Landstraße 216, 60488 Frankfurt",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.bloomnails.de/",
+    "bookingUrl": "https://bloom-1.salonized.com/services",
+    "bookingPlatform": "other",
+    "phone": "+49 69 74228680",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bloom-1.salonized.com/",
+      "https://www.instagram.com/bloomigram"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.14703,
+    "lng": 8.624421,
+    "embed": true
+  },
+  {
+    "id": "beauty-nails-frankfurt",
+    "name": "Beauty & Nails",
+    "area": "frankfurt",
+    "address": "Berliner Straße 6, 60311 Frankfurt",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.beautynails-frankfurt.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 79358480",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Ohne Maniküre",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautynails-frankfurt.de/preisliste/",
+    "sourceUrls": [
+      "https://www.beautynails-frankfurt.de/",
+      "https://www.instagram.com/BeautyNailsFrankfurt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.11245,
+    "lng": 8.685311,
+    "facebook": "https://www.facebook.com/BeautyandNailsFrankfurt"
+  },
+  {
+    "id": "kosmetik-und-nagel-studio-frankfurt",
+    "name": "Kosmetik und Nagel Studio",
+    "area": "frankfurt",
+    "address": "Friedberger Landstraße 128, 60316 Frankfurt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://nagelundkosmetikinstitut-guinot-frankfurt-am-main.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 447884",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellack",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack",
+        "amount": 44,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nagelundkosmetikinstitut-guinot-frankfurt-am-main.de/behandlungen-preise/preise/",
+    "sourceUrls": [
+      "https://www.nagelundkosmetikinstitut-guinot-frankfurt-am-main.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.127827,
+    "lng": 8.692268,
+    "facebook": "https://www.facebook.com/206736056089323"
+  },
+  {
+    "id": "nail-corner-frankfurt",
+    "name": "Nail Corner",
+    "area": "frankfurt",
+    "address": "Mendelssohnstraße 55, 60325 Frankfurt",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nailcorner.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 74743660",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailcorner.de/",
+      "https://www.instagram.com/legal"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.116177,
+    "lng": 8.657791,
+    "facebook": "https://www.facebook.com/1401729396745003"
+  },
+  {
+    "id": "skin-and-lashes-frankfurt",
+    "name": "Skin And Lashes",
+    "area": "frankfurt",
+    "address": "Alt-Ginnheim 13, 60431 Frankfurt",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.skin-and-lashes.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 20670561",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverdichtung",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling Polynukleotide/Lachs DNA",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.skin-and-lashes.com/menu",
+    "sourceUrls": [
+      "https://www.skin-and-lashes.com/",
+      "https://www.instagram.com/skinandlashes.ffm"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.143551,
+    "lng": 8.648672
+  },
+  {
+    "id": "salon-madame-monsieur-frankfurt",
+    "name": "Salon Madame Monsieur",
+    "area": "frankfurt",
+    "address": "Speyerer Str. 23, 60327 Frankfurt",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://salon-madame-monsieur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 30076276",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-madame-monsieur.de/",
+      "https://www.instagram.com/salonmadamemonsieur_ffm"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.107128,
+    "lng": 8.648878
+  },
+  {
+    "id": "permanent-make-up-studio-frankfurt",
+    "name": "Permanent Make Up Studio",
+    "area": "frankfurt",
+    "address": "Rödelheimer Bahnweg 8, 60489 Frankfurt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://permanentbeautystudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 173 6714594",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://permanentbeautystudio.de/",
+      "https://www.instagram.com/permanentbeautybybeo"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.125366,
+    "lng": 8.607574,
+    "facebook": "https://www.facebook.com/PermanentBeautybyBeo"
+  },
+  {
+    "id": "bocau-nail-studio-frankfurt",
+    "name": "BoCau Nail Studio",
+    "area": "frankfurt",
+    "address": "Zeil 5, 60313 Frankfurt",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 25421201",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/619796794754045"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.114792,
+    "lng": 8.693034,
+    "facebook": "https://www.facebook.com/619796794754045",
+    "openData": true
+  },
+  {
+    "id": "nagelstudio-lai-frankfurt",
+    "name": "Nagelstudio Lai",
+    "area": "frankfurt",
+    "address": "Wallstraße 4, 60594 Frankfurt",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 86090906",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1345092945528781"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.104889,
+    "lng": 8.689346,
+    "facebook": "https://www.facebook.com/1345092945528781",
+    "openData": true
+  },
+  {
+    "id": "hanie-nails-frankfurt",
+    "name": "Hanie Nails",
+    "area": "frankfurt",
+    "address": "Leipziger Str. 69, 60487 Frankfurt",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 94984689",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/486893831175803"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.123192,
+    "lng": 8.643478,
+    "facebook": "https://www.facebook.com/486893831175803",
+    "openData": true
+  },
+  {
+    "id": "lotus-nails-frankfurt-am-main-frankfurt",
+    "name": "Lotus Nails - Frankfurt am Main",
+    "area": "frankfurt",
+    "address": "Pfingstweidstraße 9, 60316 Frankfurt",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 90436966",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1414979712135977"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.115906,
+    "lng": 8.697015,
+    "facebook": "https://www.facebook.com/1414979712135977",
+    "openData": true
+  },
+  {
+    "id": "lyan-nails-lashes-frankfurt",
+    "name": "Lyan nails&lashes",
+    "area": "frankfurt",
+    "address": "Wiesenstraße 34, 60385 Frankfurt",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 69 21089789",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101093928735708"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.126732,
+    "lng": 8.704741,
+    "facebook": "https://www.facebook.com/101093928735708",
+    "openData": true
+  }
+]

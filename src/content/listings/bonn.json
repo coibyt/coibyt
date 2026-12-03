@@ -1,0 +1,1389 @@
+[
+  {
+    "id": "herr-winter-friseure-bonn",
+    "name": "Herr Winter Friseure",
+    "area": "bonn",
+    "address": "Thomas-Mann-Straße 31, 53111 Bonn",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.herrwinter.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 76999976",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://herrwinter.de/",
+      "https://www.instagram.com/herrwinter.hair"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.735382,
+    "lng": 7.095332,
+    "facebook": "https://www.facebook.com/herrwinterfriseure"
+  },
+  {
+    "id": "khatol-knoerzer-friseure-bonn",
+    "name": "Khatol Knörzer Friseure",
+    "area": "bonn",
+    "address": "Am Michaelshof 4B, 53177 Bonn",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://khatolknoerzer.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 38760690",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://khatolknoerzer.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.683571,
+    "lng": 7.152875,
+    "facebook": "https://www.facebook.com/KhatolKnoerzerFriseure"
+  },
+  {
+    "id": "salon-hladen-bonn",
+    "name": "Salon Hladen",
+    "area": "bonn",
+    "address": "Pützstraße 40, 53129 Bonn",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hladen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 238688",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt & Styling",
+        "amount": 54,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hladen.de/preise/",
+    "sourceUrls": [
+      "https://www.hladen.de/",
+      "https://www.instagram.com/hladen_sundermann"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.712669,
+    "lng": 7.109245,
+    "facebook": "https://www.facebook.com/pg/Salon-HLaden-38254890520747"
+  },
+  {
+    "id": "nikos-friseure-bonn",
+    "name": "Nikos Friseure",
+    "area": "bonn",
+    "address": "Belderberg 19, 53113 Bonn",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.nikos-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 638345",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nikos-friseure.de/",
+      "https://www.instagram.com/nikosfriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.735847,
+    "lng": 7.105074,
+    "facebook": "https://www.facebook.com/1643187925904559"
+  },
+  {
+    "id": "friseure-salm-bonn",
+    "name": "Friseure Salm",
+    "area": "bonn",
+    "address": "Bürgerstraße 2, 53173 Bonn",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://friseure-salm.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 3681591",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseure-salm.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.685005,
+    "lng": 7.154699,
+    "facebook": "https://www.facebook.com/FriseureSalm"
+  },
+  {
+    "id": "hair-by-batin-bonn",
+    "name": "Hair By Batin",
+    "area": "bonn",
+    "address": "Bonngasse 19, 53111 Bonn",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairbybatin.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 2809999",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe bis 2 cm) 70 bis",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen 80 bis",
+        "amount": 210,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen + Föhnen 35 bis",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairbybatin.de/",
+    "sourceUrls": [
+      "https://www.hairbybatin.de/",
+      "https://www.instagram.com/hairbybatin"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.736443,
+    "lng": 7.100969,
+    "facebook": "https://www.facebook.com/profile.php?id=100062990516068"
+  },
+  {
+    "id": "zimmermann-friseure-bonn",
+    "name": "Zimmermann Friseure",
+    "area": "bonn",
+    "address": "Euskirchener Straße 69, 53121 Bonn",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.zimmermann-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 623745",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zimmermann-friseure.de/",
+      "https://www.instagram.com/zimmermannfriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.723148,
+    "lng": 7.065715
+  },
+  {
+    "id": "haarstudio-bonn",
+    "name": "Haarstudio Bonn",
+    "area": "bonn",
+    "address": "Kölnstraße 97, 53111 Bonn",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarstudio-bonn.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 638705",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.haarstudio-bonn.com/",
+    "sourceUrls": [
+      "http://www.haarstudio-bonn.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.741367,
+    "lng": 7.097431,
+    "facebook": "https://www.facebook.com/profile.php?id=100007877298527"
+  },
+  {
+    "id": "fabulous-hairdresser-in-bonn",
+    "name": "Fabulous Hairdresser In Bonn",
+    "area": "bonn",
+    "address": "Kölnstraße 75, 53111 Bonn",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://fabuloushairdresser.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 92964560",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 58,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen / Highlights",
+        "amount": 185,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Oberkopfsträhnen",
+        "amount": 145,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://fabuloushairdresser.de/preise/",
+    "sourceUrls": [
+      "https://fabuloushairdresser.de/",
+      "https://www.instagram.com/fabuloushairdresser",
+      "https://www.tiktok.com/@fabuloushairdresser"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.740681,
+    "lng": 7.098514
+  },
+  {
+    "id": "schnittchen-frisoersalon-bonn",
+    "name": "Schnittchen Frisörsalon",
+    "area": "bonn",
+    "address": "Hermannstraße 10, 53225 Bonn",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.schnittchen-bonn.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 28618380",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen Kurz",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen Mittel",
+        "amount": 49,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen Lang",
+        "amount": 52,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.schnittchen-bonn.de/",
+    "sourceUrls": [
+      "https://www.schnittchen-bonn.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.738129,
+    "lng": 7.116352
+  },
+  {
+    "id": "coiffeur-yavuz-bonn",
+    "name": "Coiffeur Yavuz",
+    "area": "bonn",
+    "address": "Vorgebirgsstraße 18, 53111 Bonn",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://coiffeur-yavuz.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 9691204",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen Oder Legen",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Trockenhaarschnitt",
+        "amount": 34,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 43,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Trockenhaarschnitt",
+        "amount": 34,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.coiffeur-yavuz.de/preise-bonn/",
+    "sourceUrls": [
+      "https://www.coiffeur-yavuz.de/",
+      "https://www.instagram.com/coiffeur_yavuz"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.739452,
+    "lng": 7.090243
+  },
+  {
+    "id": "as-hair-bonn",
+    "name": "As Hair",
+    "area": "bonn",
+    "address": "Clemens-August-Straße 16, 53115 Bonn",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.as-hair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 654265",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Neuhaarschnitt",
+        "amount": 29,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Tönung und Farbe",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 47,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Cut Wash and Styling",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Neuhaarschnitt",
+        "amount": 29,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Herrenmaschschnitt",
+        "amount": 15,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://as-hair.de/",
+    "sourceUrls": [
+      "https://as-hair.de/",
+      "https://www.instagram.com/ashair_atelier_sigrid"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.723713,
+    "lng": 7.089443,
+    "facebook": "https://www.facebook.com/AS.Hair.Bonn"
+  },
+  {
+    "id": "kutscheid-friseure-bonn",
+    "name": "Kutscheid Friseure",
+    "area": "bonn",
+    "address": "Flughafenstraße 2, 53229 Bonn",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.kutscheidfriseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 461983",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt und Föhnstyling (kurz/lang)",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt extrem kurz mit trocknen",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt pur",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kutscheidfriseure.de/preise.php",
+    "sourceUrls": [
+      "https://kutscheidfriseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.75758,
+    "lng": 7.14736
+  },
+  {
+    "id": "sine-sine-professional-waxing-bonn",
+    "name": "Sine-sine Professional Waxing",
+    "area": "bonn",
+    "address": "Gerhard-Von-Are-Straße 4, 53111 Bonn",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://sine-sine.com/studios/haarentfernung-bonn.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 90909850",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Wellnessmaniküre",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sine-sine.com/studios/haarentfernung-bonn",
+    "sourceUrls": [
+      "https://www.sine-sine.com/studios/haarentfernung-bonn",
+      "https://www.instagram.com/sinesine_professional_waxing"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.73288,
+    "lng": 7.099238,
+    "facebook": "https://www.facebook.com/pages/Sine-Sine/111186438915850"
+  },
+  {
+    "id": "kosmetikstudio-im-brueckenforum-bonn",
+    "name": "Kosmetikstudio Im Brückenforum",
+    "area": "bonn",
+    "address": "Hermannstraße 2, 53225 Bonn",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikstudio-zahra.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 652128",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsreinigung",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion für narbige Haut",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetikstudio-zahra.de/behandlungen/",
+    "sourceUrls": [
+      "https://kosmetikstudio-zahra.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.738621,
+    "lng": 7.115903
+  },
+  {
+    "id": "beauty-werk-bonn",
+    "name": "Beauty Werk Bonn",
+    "area": "bonn",
+    "address": "Sankt Augustiner Straße 11, 53225 Bonn",
+    "services": [
+      "nagelstudio",
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautywerk-bonn.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 92989713",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellack",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe Ansatz",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe komplett bis Schulter",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe komplett ab Schulter",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.beautywerk-bonn.de",
+    "sourceUrls": [
+      "http://www.beautywerk-bonn.de",
+      "https://www.instagram.com/beautywerkbonn",
+      "https://www.tiktok.com/@beautywerkbonn"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.740025,
+    "lng": 7.118583,
+    "facebook": "https://www.facebook.com/BeautyWerkBonn.de"
+  },
+  {
+    "id": "rheinstyle-bonn",
+    "name": "Rheinstyle",
+    "area": "bonn",
+    "address": "Mainzer Straße 159, 53179 Bonn",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.rheinstyle-bonn.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 340925",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen + Schneiden + Föhnen",
+        "amount": 52,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 33.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://rheinstyle-bonn.de/",
+    "sourceUrls": [
+      "https://rheinstyle-bonn.de/",
+      "https://www.instagram.com/rheinstylemehlem"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.662201,
+    "lng": 7.190905,
+    "facebook": "https://www.facebook.com/Rheinstyle"
+  },
+  {
+    "id": "beauty-paradise-bonn",
+    "name": "Beauty Paradise",
+    "area": "bonn",
+    "address": "Schultheißstraße 1, 53225 Bonn",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.beauty-paradise.online/",
+    "bookingUrl": "https://beauty-paradise.belbo.com/login",
+    "bookingPlatform": "other",
+    "phone": "+49 228 38763199",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "BABOR Anti-Aging Gesichtsbehandlung 50 min",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Bio Microneedling, Schälkur 55 min",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling mit BioRePeel CL3 Gesicht 45 min",
+        "amount": 139,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beauty-paradise.online/preise/kosmetik",
+    "sourceUrls": [
+      "https://beauty-paradise.online/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.751984,
+    "lng": 7.128767,
+    "embed": true
+  },
+  {
+    "id": "panorama-kosmetikstudio-bonn",
+    "name": "Panorama Kosmetikstudio",
+    "area": "bonn",
+    "address": "Fürstenstraße 6, 53111 Bonn",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.panoramakosmetikstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 8371204",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://panoramakosmetikstudio.de/",
+      "https://www.instagram.com/panoramakosmetikstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.734425,
+    "lng": 7.101188,
+    "facebook": "https://www.facebook.com/Panorama-Kosmetikstudio-1881559628744846"
+  },
+  {
+    "id": "beauty-symphonie-bonn",
+    "name": "Beauty Symphonie",
+    "area": "bonn",
+    "address": "Kölnstraße 88, 53111 Bonn",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-symphonie.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 76799390",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beauty-symphonie.de/",
+      "https://www.instagram.com/beautysymphonie_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.742004,
+    "lng": 7.096063,
+    "facebook": "https://www.facebook.com/BeautySymphonie"
+  },
+  {
+    "id": "kosmetikstudio-walther-bonn",
+    "name": "Kosmetikstudio Walther",
+    "area": "bonn",
+    "address": "Gerhard-Rohlfs-Straße 24, 53173 Bonn",
+    "services": [
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.kosmetikstudio-walther.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 70174725",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "3 Gesichtsbehandlungen in max. 3 Wochen:",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Thalasso-Gesichtsbehandlung 120 Min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetik-im-villenviertel.de/gesichtsbehandlungen-2/",
+    "sourceUrls": [
+      "https://www.kosmetik-im-villenviertel.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.683933,
+    "lng": 7.162464
+  },
+  {
+    "id": "kosmetikinstitut-escher-bonn",
+    "name": "Kosmetikinstitut Escher Bonn",
+    "area": "bonn",
+    "address": "Clemens-August-Straße 7a, 53115 Bonn",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.kosmetik-escher.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 224844",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Kosmetikbehandlung mit Ultraschall",
+        "amount": 69,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kosmetik-escher.de/angebote/",
+    "sourceUrls": [
+      "https://kosmetik-escher.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.723782,
+    "lng": 7.089823,
+    "facebook": "https://www.facebook.com/p/Kosmetik-Institut-Escher-Bonn-100054443682858"
+  },
+  {
+    "id": "steve-lascaux-friseure-kosmetik-bonn",
+    "name": "Steve Lascaux Friseure & Kosmetik",
+    "area": "bonn",
+    "address": "Markt 36, 53111 Bonn",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.stevelascaux.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 6089676",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.stevelascaux.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.735653,
+    "lng": 7.101334,
+    "facebook": "https://www.facebook.com/Steve-Lascaux-Friseure-Kosmetik-271784166184575"
+  },
+  {
+    "id": "lovely-beauty-bonn",
+    "name": "Lovely Beauty Bonn",
+    "area": "bonn",
+    "address": "Wenzelgasse 21, 53111 Bonn",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.lovelybeautybonn.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lovelybeautybonn.de/",
+      "https://www.instagram.com/lovelybeautybonn"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.736683,
+    "lng": 7.102332,
+    "facebook": "https://www.facebook.com/Lovely-Beauty-Bonn-875721745807592"
+  },
+  {
+    "id": "ariaskincare-bonn",
+    "name": "Ariaskincare.bonn",
+    "area": "bonn",
+    "address": "Rochusstraße 202, 53123 Bonn",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://aria-skincare.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 41667955",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aria-skincare.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.715187,
+    "lng": 7.048793,
+    "facebook": "https://www.facebook.com/104136485250767"
+  },
+  {
+    "id": "kosmetikinstitut-blue-lagoon-bonn",
+    "name": "Kosmetikinstitut Blue Lagoon",
+    "area": "bonn",
+    "address": "Friedensplatz 16, 53111 Bonn",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.bluelagoon-bonn.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 227209270",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cosmetic-lagoon-bonn.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.737301,
+    "lng": 7.09807,
+    "facebook": "https://www.facebook.com/619027878181960"
+  },
+  {
+    "id": "juba-spa-bonn",
+    "name": "Juba Spa",
+    "area": "bonn",
+    "address": "Theaterplatz 28, 53177 Bonn",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://www.juba-spa.de",
+    "bookingUrl": "https://salonkee.de/salon/juba-spa?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 228 3692442",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.juba-spa.de",
+      "https://www.instagram.com/juba_spa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.683109,
+    "lng": 7.152812,
+    "facebook": "https://www.facebook.com/273172669939",
+    "embed": false
+  },
+  {
+    "id": "prayong-s-thaimassage-bonn",
+    "name": "Prayong's Thaimassage",
+    "area": "bonn",
+    "address": "Villemombler Straße 189, 53127 Bonn",
+    "services": [
+      "massage"
+    ],
+    "website": "https://prayongs-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 24375228",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://prayongs-thaimassage.de/",
+      "https://www.instagram.com/prayongstm"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.710499,
+    "lng": 7.067847,
+    "facebook": "https://www.facebook.com/PrayongTM"
+  },
+  {
+    "id": "bayan-thaimassage-bonn",
+    "name": "Bayan Thaimassage",
+    "area": "bonn",
+    "address": "Lengsdorfer Hauptstraße 40, 53127 Bonn",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.bayan-thaimassagen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 42285910",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bayan-thaimassagen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.712383,
+    "lng": 7.069263
+  },
+  {
+    "id": "thai-world-massage-bonn",
+    "name": "Thai World Massage",
+    "area": "bonn",
+    "address": "Kölnstraße 101, 53111 Bonn",
+    "services": [
+      "massage"
+    ],
+    "website": "http://thaimassagebonn.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 18417615",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thaimassagebonn.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.741444,
+    "lng": 7.097158,
+    "facebook": "https://www.facebook.com/1214250945398722"
+  },
+  {
+    "id": "sarita-thaimassage-bonn",
+    "name": "Sarita Thaimassage",
+    "area": "bonn",
+    "address": "Königswinterer Straße 54, 53227 Bonn",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.sarita-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 30427557",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sarita-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.73613,
+    "lng": 7.130571
+  },
+  {
+    "id": "beauty-wellness-bonn",
+    "name": "Beauty Wellness Bonn",
+    "area": "bonn",
+    "address": "Fontainengraben 56, 53123 Bonn",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://www.beauty-wellness-bonn.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 38765068",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Ayurvedische Massage (60 Minuten)",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beauty-wellness-bonn.de/",
+    "sourceUrls": [
+      "https://www.beauty-wellness-bonn.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.709042,
+    "lng": 7.04885
+  },
+  {
+    "id": "btstyle-bonn",
+    "name": "btStyle",
+    "area": "bonn",
+    "address": "Friesdorfer Straße 11, 53173 Bonn",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.btstyle.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 36024774",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.btstyle-badgodesberg.de/",
+      "https://www.instagram.com/btstyle.bonn"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.686287,
+    "lng": 7.151813,
+    "facebook": "https://www.facebook.com/479199038808828"
+  },
+  {
+    "id": "hyaluron-bonn",
+    "name": "Hyaluron-bonn",
+    "area": "bonn",
+    "address": "Königswinterer Straße 707, 53227 Bonn",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.hyaluron-bonn.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 72535867",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.hyaluron-bonn.com/",
+      "https://www.instagram.com/hyaluron_bonn"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.712593,
+    "lng": 7.166857
+  },
+  {
+    "id": "roses-thai-massage-bonn",
+    "name": "Roses Thai Massage",
+    "area": "bonn",
+    "address": "Akazienweg 8A, 53177 Bonn",
+    "services": [
+      "massage"
+    ],
+    "website": "https://roses-thai-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 53879811",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thaimassage 60 Minuten",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Warme Massage 60 Minuten",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromakerzenmassage mit warmem Öl 60 Minuten",
+        "amount": 125,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://roses-thai-massage.de/paar-massagen/",
+    "sourceUrls": [
+      "https://roses-thai-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.663383,
+    "lng": 7.154703,
+    "facebook": "https://www.facebook.com/roses.thai.massage"
+  },
+  {
+    "id": "mylaser-bonn",
+    "name": "MyLaser",
+    "area": "bonn",
+    "address": "Schlesienstraße 11, 53119 Bonn",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://mylaserzentrum.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 160 91467795",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mylazer.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.746803,
+    "lng": 7.051709,
+    "facebook": "https://www.facebook.com/277803858748940"
+  },
+  {
+    "id": "la-beaute-bonn",
+    "name": "La Beaute",
+    "area": "bonn",
+    "address": "Rheinstraße 5, 53179 Bonn",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.la-beaute-bonn.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 179 3255279",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Behandlungen Gesichtsbehandlungen",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlungen",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.atelier-femme.de/",
+    "sourceUrls": [
+      "https://www.atelier-femme.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.684254,
+    "lng": 7.169995,
+    "facebook": "https://www.facebook.com/106892454255904"
+  },
+  {
+    "id": "poonsup-traditionelle-thaimassage-bonn",
+    "name": "Poonsup Traditionelle Thaimassage",
+    "area": "bonn",
+    "address": "Endenicher Allee 53, 53121 Bonn",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.phun-sapp.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 62029030",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aromaöl Massage 60 Min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Tok Sen Massage 60 Min",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.phun-sapp.de/preise/preise.htm",
+    "sourceUrls": [
+      "http://www.phun-sapp.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.725601,
+    "lng": 7.078656
+  },
+  {
+    "id": "wellness-beauty-and-nails-bonn",
+    "name": "Wellness Beauty and Nails",
+    "area": "bonn",
+    "address": "Kurt-Georg-Kiesinger-Allee 1, 53175 Bonn",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.wellnessbeautybonn.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 3361696",
+    "prices": [],
+    "priceSourceUrl": "https://www.wellnessbeautynails.de/leistungen/hamam/",
+    "sourceUrls": [
+      "https://www.wellnessbeautynails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.704601,
+    "lng": 7.135431,
+    "facebook": "https://www.facebook.com/wellnessbeautynails"
+  },
+  {
+    "id": "schoenheitsatelier-exklusiv-bonn",
+    "name": "Schönheitsatelier EXKLUSIV",
+    "area": "bonn",
+    "address": "Kölnstraße 433, 53117 Bonn",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.exklusiv-nails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 6847874",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellack mit Maniküre",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://exklusiv-nails.de/leistungen-preise/",
+    "sourceUrls": [
+      "https://exklusiv-nails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.751522,
+    "lng": 7.075303,
+    "facebook": "https://www.facebook.com/Schönheitsatelier-EXKLUSIV-100714944681905"
+  },
+  {
+    "id": "nageldesign-ramersdorf-bonn",
+    "name": "Nageldesign Ramersdorf",
+    "area": "bonn",
+    "address": "Kreuzritterstraße 31, 53227 Bonn",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nageldesignramersdorf.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 8777909",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nageldesignramersdorf.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.724449,
+    "lng": 7.155018,
+    "facebook": "https://www.facebook.com/NageldesignRamersdorfDanielaWeberHuck"
+  },
+  {
+    "id": "elenails-bonn",
+    "name": "EleNails Bonn",
+    "area": "bonn",
+    "address": "Euskirchener Str. 52, 53121 Bonn",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.elenails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nails-for-fun.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.724083,
+    "lng": 7.06663,
+    "facebook": "https://www.facebook.com/921728727903661"
+  },
+  {
+    "id": "nail-salon-nails-for-fun-bonn",
+    "name": "Nail Salon Nails for fun - Bonn",
+    "area": "bonn",
+    "address": "Euskirchener Str. 52, 53121 Bonn",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nails-for-fun.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 9669553",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nails-for-fun.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.724068,
+    "lng": 7.066743,
+    "facebook": "https://www.facebook.com/102132232291194"
+  },
+  {
+    "id": "shining-star-bad-godesberg-bonn",
+    "name": "Shining Star Bad Godesberg",
+    "area": "bonn",
+    "address": "Alte Bahnhofstraße 22, 53173 Bonn",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "https://shiningstar-nails-beauty.de/shining-star-bad-godesberg-3/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 91258868",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Eyelash/ Wimpernverlängerung 3D-10D",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://shiningstar-nails-beauty.de/shining-star-bad-godesberg-3/",
+    "sourceUrls": [
+      "https://shiningstar-nails-beauty.de/shining-star-bad-godesberg-3/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.684593,
+    "lng": 7.156544,
+    "facebook": "https://www.facebook.com/157453270780284"
+  },
+  {
+    "id": "nagel-studio-in-bonn",
+    "name": "Nagel studio in Bonn",
+    "area": "bonn",
+    "address": "Am Fronhof 3, 53177 Bonn",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 228 36819939",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1380415565615577"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.682564,
+    "lng": 7.15271,
+    "facebook": "https://www.facebook.com/1380415565615577",
+    "openData": true
+  }
+]

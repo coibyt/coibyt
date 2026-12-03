@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Star, X } from "lucide-react";
 import { ReviewForm, Sticker } from "@/components/listings/review-form";
 
-type Lang = "vi" | "en" | "fi";
+type Lang = "vi" | "en" | "fi" | "de";
 interface Post {
   id: string;
   parentId: string | null;
@@ -61,6 +61,20 @@ const TEXT = {
     flagged: "Ilmoitettu, kiitos",
     photoAlt: "Kävijän lähettämä kuva",
   },
+  de: {
+    title: "Bewertungen",
+    first: "Bewerten Sie diesen Salon als Erste oder Erster.",
+    count: (n: number) => (n === 1 ? "1 Bewertung" : `${n} Bewertungen`),
+    stars: (n: number) => (n === 1 ? "1 Stern" : `${n} Sterne`),
+    write: "Bewertung schreiben",
+    close: "Schließen",
+    thanks: "Vielen Dank. Ihre Bewertung ist veröffentlicht.",
+    source: "Die Bewertungen stammen von Besuchern. VaraaAi prüft nicht, ob sie den Salon besucht haben. Ist etwas falsch oder beleidigend, tippen Sie auf Melden.",
+    reply: "Kommentieren",
+    flag: "Melden",
+    flagged: "Gemeldet, vielen Dank",
+    photoAlt: "Foto eines Besuchers",
+  },
 } as const;
 
 function Stars({ value, label, className = "h-4 w-4" }: { value: number; label: string; className?: string }) {
@@ -96,7 +110,7 @@ function Entry({ post: p, posts, depth, listingId, lang, reload }: { post: Post;
     <>
       <p className="min-w-0 text-sm">
         <span className="font-bold text-ink-900">{p.nickname}</span>{" "}
-        <span className="text-ink-500">· {new Date(p.createdAt).toLocaleDateString(lang === "vi" ? "vi-VN" : lang === "fi" ? "fi-FI" : "en-GB")}</span>
+        <span className="text-ink-500">· {new Date(p.createdAt).toLocaleDateString(lang === "vi" ? "vi-VN" : lang === "fi" ? "fi-FI" : lang === "de" ? "de-DE" : "en-GB")}</span>
         {p.email && <span className="block truncate text-xs text-ink-500">{p.email}</span>}
       </p>
       {p.rating && <Stars value={p.rating} label={t.stars(p.rating)} />}

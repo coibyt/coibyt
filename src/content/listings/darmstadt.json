@@ -1,0 +1,964 @@
+[
+  {
+    "id": "intercoiffure-delrue-darmstadt",
+    "name": "Intercoiffure Delrue",
+    "area": "darmstadt",
+    "address": "Rheinstraße 41, 64283 Darmstadt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.delrue.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 6018308",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.delrue.de/",
+      "https://www.instagram.com/intercoiffure_delrue"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.872147,
+    "lng": 8.645226,
+    "facebook": "https://www.facebook.com/IntercoiffureDelrue"
+  },
+  {
+    "id": "salon-tiam-darmstadt",
+    "name": "Salon Tiam",
+    "area": "darmstadt",
+    "address": "Julius-Reiber-Straße 2, 64293 Darmstadt",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://www.salon-tiam.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 1010283",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon-tiam.de/",
+      "https://www.instagram.com/salontiam"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.876434,
+    "lng": 8.647144,
+    "facebook": "https://www.facebook.com/SalonTiam"
+  },
+  {
+    "id": "sonjas-friseurladen-darmstadt",
+    "name": "Sonjas Friseurladen",
+    "area": "darmstadt",
+    "address": "Frankfurter Landstraße 165, 64291 Darmstadt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.sonjas-friseurladen.de/",
+    "bookingUrl": "https://www.studiobookr.com/sonjas-friseurladen-40219",
+    "bookingPlatform": "other",
+    "phone": "+49 6151 372588",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sonjas-friseurladen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.911663,
+    "lng": 8.656587,
+    "facebook": "https://www.facebook.com/103324579773865",
+    "embed": true
+  },
+  {
+    "id": "ethner-friseure-darmstadt",
+    "name": "Ethner Friseure",
+    "area": "darmstadt",
+    "address": "Eckhardtstraße 35, 64289 Darmstadt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.ethner-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ethner-friseure.de/",
+      "https://www.instagram.com/ethner_friseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.883499,
+    "lng": 8.656409,
+    "facebook": "https://www.facebook.com/Ethner-Friseure-1442620946046877"
+  },
+  {
+    "id": "bella-capelli-friseure-darmstadt",
+    "name": "Bella-capelli Friseure",
+    "area": "darmstadt",
+    "address": "Heinrich-Delp-Straße 8, 64297 Darmstadt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.bella-capelli.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 55934",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bella-capelli.de/",
+      "https://www.instagram.com/bellacapellifriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.818768,
+    "lng": 8.648219
+  },
+  {
+    "id": "hairstylist-camino-darmstadt",
+    "name": "Hairstylist Camino",
+    "area": "darmstadt",
+    "address": "Grafenstraße 39, 64283 Darmstadt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.salon-camino.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 8508717",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon-camino.de/",
+      "https://www.instagram.com/hairstylist.camino"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.870644,
+    "lng": 8.649499
+  },
+  {
+    "id": "haare-mittmann-darmstadt",
+    "name": "HAARE mittmann",
+    "area": "darmstadt",
+    "address": "Neckarstraße 12, 64283 Darmstadt",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.haare-mittmann.de",
+    "bookingUrl": "https://buchung.treatwell.de/place/369276/menu/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 6151 1010001",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt kurz",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt mittellang",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt lang",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt kurz",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt mittellang",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt mittellang / lang",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.haare-mittmann.de/",
+    "sourceUrls": [
+      "https://www.haare-mittmann.de/",
+      "https://www.instagram.com/haaremittmann",
+      "https://www.tiktok.com/@haaremittmann"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.870178,
+    "lng": 8.645747,
+    "facebook": "https://www.facebook.com/haaremittmann",
+    "embed": false
+  },
+  {
+    "id": "steinmetz-le-coiffeur-darmstadt",
+    "name": "Steinmetz Le Coiffeur",
+    "area": "darmstadt",
+    "address": "Heidelberger Landstraße 148, 64297 Darmstadt",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.steinmetz-lecoiffeur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 51067",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Föhnen",
+        "amount": 21,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen/Föhnen",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 28,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.steinmetz-lecoiffeur.de/preise/",
+    "sourceUrls": [
+      "https://www.steinmetz-lecoiffeur.de/",
+      "https://www.instagram.com/steinmetz_lecoiffeur_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.824638,
+    "lng": 8.644949,
+    "facebook": "https://www.facebook.com/pages/category/Beauty-Salon/Le-Coiffeur-Steinmetz-1861439684134453"
+  },
+  {
+    "id": "friseur-thieme-darmstadt-intercoiffeur-wilhelminen-darmstadt",
+    "name": "Friseur Thieme Darmstadt Intercoiffeur Wilhelminenstraße",
+    "area": "darmstadt",
+    "address": "Wilhelminenstraße 27, 64283 Darmstadt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-thieme.de",
+    "bookingUrl": "https://phorest.com/book/salons/friseurthiemeinhbeinohg1",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseur-thieme.de/",
+      "https://www.instagram.com/thieme_intercoiffeur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.869572,
+    "lng": 8.651841,
+    "facebook": "https://www.facebook.com/friseur.thieme",
+    "embed": true
+  },
+  {
+    "id": "friseur-struwwelliese-darmstadt",
+    "name": "Friseur Struwwelliese Darmstadt",
+    "area": "darmstadt",
+    "address": "Bismarckstraße 105, 64293 Darmstadt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.struwwelliese.net/",
+    "bookingUrl": "https://connect.shore.com/bookings/salon-struwwelliese/services?locale=de",
+    "bookingPlatform": "other",
+    "phone": "+49 6151 891291",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen + Föhnen",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden trocken",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen + Schneiden + Fönen",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://struwwelliese.net/leistungen/",
+    "sourceUrls": [
+      "https://struwwelliese.net/",
+      "https://www.instagram.com/salon_struwwelliese"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.874866,
+    "lng": 8.637206,
+    "facebook": "https://www.facebook.com/people/Struwwelliese/100041232352129",
+    "embed": true
+  },
+  {
+    "id": "icon-hair-salon-darmstadt",
+    "name": "Icon Hair Salon",
+    "area": "darmstadt",
+    "address": "Karlstraße 107, 64285 Darmstadt",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.heinerscut.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Classic Color ( Ansatz)",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Highlights ( bis 10 Strähnen)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Highlights ( 10 Strähnen)",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://heinerscut.de/",
+    "sourceUrls": [
+      "https://heinerscut.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.861702,
+    "lng": 8.653418
+  },
+  {
+    "id": "angelo-basile-hair-artist-darmstadt",
+    "name": "Angelo Basile Hair Artist",
+    "area": "darmstadt",
+    "address": "Moltkestraße 36, 64295 Darmstadt",
+    "services": [
+      "friseur",
+      "barbershop",
+      "make-up"
+    ],
+    "website": "http://www.angelo-basile.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/angelo-basile-hair-artist/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 6151 3680841",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.angelo-basile.de/",
+      "https://www.instagram.com/artistangelo"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.856213,
+    "lng": 8.639124,
+    "facebook": "https://www.facebook.com/Angelo-Basile-Hair-Artist-173459706039422",
+    "embed": true
+  },
+  {
+    "id": "moira-s-haarstudio-darmstadt",
+    "name": "Moira's Haarstudio",
+    "area": "darmstadt",
+    "address": "Roßdörfer Str. 14, 64287 Darmstadt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.moirashaarstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 45500",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 49.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen",
+        "amount": 25.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Cut & Go (Waschen und Schneiden)",
+        "amount": 26.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.moirashaarstudio.de/Preise/",
+    "sourceUrls": [
+      "http://www.moirashaarstudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.869381,
+    "lng": 8.663327,
+    "facebook": "https://www.facebook.com/429459914061294"
+  },
+  {
+    "id": "gylis-haarstudio-darmstadt",
+    "name": "Gylis Haarstudio",
+    "area": "darmstadt",
+    "address": "Heidelberger Landstraße 299, 64297 Darmstadt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://gylis-haarstudio.slue.io",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 56317",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://gylis-haarstudio.edan.io/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.814625,
+    "lng": 8.64491,
+    "facebook": "https://www.facebook.com/1439747546244451"
+  },
+  {
+    "id": "lofty-zweitfrisuren-darmstadt",
+    "name": "Lofty Zweitfrisuren",
+    "area": "darmstadt",
+    "address": "Rheinstr. 40 -42, 64283 Darmstadt",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.lofty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 317570",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lofty.de/",
+      "https://www.instagram.com/loftyperuecken"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.871746,
+    "lng": 8.643964,
+    "facebook": "https://www.facebook.com/loftyperuecken"
+  },
+  {
+    "id": "hunca-kosmetik-figur-studio-darmstadt",
+    "name": "Hunca Kosmetik & Figur Studio",
+    "area": "darmstadt",
+    "address": "In der Köhlertanne 73, 64295 Darmstadt",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://hunca-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 3686484",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Kurz Behandlung /Ausreinigung",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlung / Feuchtigkeitsbehandlung",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Anti - Aging Gesichtsbehandlung",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hunca-kosmetik.de/Preise",
+    "sourceUrls": [
+      "https://www.hunca-kosmetik.de/",
+      "https://www.instagram.com/hunca_kosmetik_darmstadt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.851173,
+    "lng": 8.631716,
+    "facebook": "https://www.facebook.com/Hunca.Kosmetik"
+  },
+  {
+    "id": "kosmetik-anabelle-scheer-darmstadt",
+    "name": "Kosmetik Anabelle Scheer",
+    "area": "darmstadt",
+    "address": "Rhönring 121, 64289 Darmstadt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-anabelle-scheer.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 9619060",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetik-anabelle-scheer.de/",
+      "https://www.instagram.com/kosmetik_anabelle_scheer2010"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.882111,
+    "lng": 8.662893,
+    "facebook": "https://www.facebook.com/130288917008218"
+  },
+  {
+    "id": "kosmetik-kibar-darmstadt",
+    "name": "Kosmetik Kibar",
+    "area": "darmstadt",
+    "address": "Dieburger Straße 36, 64287 Darmstadt",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://kosmetik-kibar.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 8615358",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetik-kibar.de/preise/",
+    "sourceUrls": [
+      "https://kosmetik-kibar.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.877537,
+    "lng": 8.663822
+  },
+  {
+    "id": "kosmetikinstitut-ladea-darmstadt",
+    "name": "Kosmetikinstitut ladea",
+    "area": "darmstadt",
+    "address": "Fritz-Bauer-Straße 44, 64295 Darmstadt",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.kosmetikstudio-becker-darmstadt.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/kosmetikinstitut-ladea-64295-darmstadt",
+    "bookingPlatform": "planity",
+    "phone": "+49 6151 9739782",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre 50 Min",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre klassisch",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre klassisch mit Lack",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung 120 Min",
+        "amount": 143,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling 60 Min",
+        "amount": 168,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlung 90 Min",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Diamant-Mikrodermabrasion 70 Min",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage 30 Min",
+        "amount": 44,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetikstudio-becker-darmstadt.de/",
+    "sourceUrls": [
+      "https://www.kosmetikstudio-becker-darmstadt.de/",
+      "https://www.instagram.com/kosmetik_ladea"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.866108,
+    "lng": 8.643512,
+    "facebook": "https://www.facebook.com/ladea.darmstadt",
+    "embed": true
+  },
+  {
+    "id": "institut-fuer-ganzheitskosmetik-darmstadt",
+    "name": "Institut für Ganzheitskosmetik Darmstadt",
+    "area": "darmstadt",
+    "address": "Elisabethenstraße 29, 64283 Darmstadt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://kosmetikstudio-niknam.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 999707",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://kosmetikstudio-niknam.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.870396,
+    "lng": 8.649203,
+    "facebook": "https://www.facebook.com/pages/Institut-f%C3%BCr-Ganzheitskosmetik-Darmstadt/796606147048425"
+  },
+  {
+    "id": "skin-aesthetics-darmstadt",
+    "name": "Skin Aesthetics Darmstadt",
+    "area": "darmstadt",
+    "address": "Schwanenstraße 37, 64297 Darmstadt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://skinaesthetics.de/?y_source=1_MjAyOTI4MjQ0MC01NTktbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 4925277",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://skinaesthetics.de/?y_source=1_MjAyOTI4MjQ0MC01NTktbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.819515,
+    "lng": 8.64524,
+    "facebook": "https://www.facebook.com/105339077648587"
+  },
+  {
+    "id": "kosmetikstudio-darmstadt-profiderma-darmstadt",
+    "name": "Kosmetikstudio Darmstadt Profiderma",
+    "area": "darmstadt",
+    "address": "Heinrichstraße 2, 64283 Darmstadt",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.profiderma.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/kosmetikstudio-darmstadt-profiderma-64283",
+    "bookingPlatform": "planity",
+    "phone": "+49 6151 1569555",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Diamant Microdermabrasion",
+        "amount": 119,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://profiderma.de/deluxe-gesichtsbehandlung/",
+    "sourceUrls": [
+      "https://profiderma.de/",
+      "https://www.instagram.com/profiderma.kosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.865582,
+    "lng": 8.647094,
+    "facebook": "https://www.facebook.com/profiderma.darmstadt",
+    "embed": true
+  },
+  {
+    "id": "ban-sabai-thaispa-massage-darmstadt",
+    "name": "Ban Sabai Thaispa Massage",
+    "area": "darmstadt",
+    "address": "Nieder-Ramstädter Straße 15, 64283 Darmstadt",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.bansabai-darmstadt.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 53182428",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bansabai-darmstadt.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.869194,
+    "lng": 8.658286
+  },
+  {
+    "id": "banyan-thai-massage-darmstadt",
+    "name": "Banyan Thai Massage",
+    "area": "darmstadt",
+    "address": "Adelungstraße 1, 64283 Darmstadt",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.banyan-thai-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 9811495",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://banyan-thai-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.871262,
+    "lng": 8.65079,
+    "facebook": "https://www.facebook.com/pg/BanyanDarmstadt/reviews"
+  },
+  {
+    "id": "sukanya-thaimassage-darmstadt",
+    "name": "Sukanya Thaimassage",
+    "area": "darmstadt",
+    "address": "Heidelberger Straße 38, 64285 Darmstadt",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.sukanya-thaimassage.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 1011841",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sukanya-thaimassage.de/",
+      "https://www.instagram.com/thaimassagesukanya"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.862465,
+    "lng": 8.64742,
+    "facebook": "https://www.facebook.com/sukanya.thaimassage"
+  },
+  {
+    "id": "thai-wellness-massage-rattana-darmstadt",
+    "name": "Thai Wellness Massage Rattana",
+    "area": "darmstadt",
+    "address": "Mollerstraße 45, 64289 Darmstadt",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.rattana-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 3684329",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rattana-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.883804,
+    "lng": 8.653805
+  },
+  {
+    "id": "chada-thai-massage-darmstadt",
+    "name": "Chada Thai Massage",
+    "area": "darmstadt",
+    "address": "Donnersbergring 20, 64295 Darmstadt",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.thai-massage-darmstadt.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "TRADITIONELLE THAIMASSAGE 60 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "AROMAÖLMASSAGE 60 min",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://thai-massage-darmstadt.de/chada/homepages/preise/",
+    "sourceUrls": [
+      "http://thai-massage-darmstadt.de/chada/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.861217,
+    "lng": 8.64469
+  },
+  {
+    "id": "thaimassage-rungtiwa-darmstadt",
+    "name": "Thaimassage Rungtiwa",
+    "area": "darmstadt",
+    "address": "Vor dem Obertor 4, 64291 Darmstadt",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.rungtiwa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 2766403",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thaimassage-rungtiwa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.912052,
+    "lng": 8.664021,
+    "facebook": "https://www.facebook.com/583095561828833"
+  },
+  {
+    "id": "peters-mobile-massage-darmstadt",
+    "name": "Peters Mobile Massage",
+    "area": "darmstadt",
+    "address": "Marienburgstraße 8, 64297 Darmstadt",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.peters-mobile-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 7892627",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aromaölmassage 60 Minuten",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Klassische-Massage 60 Minuten",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sportmassage 60 Minuten",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.peters-mobile-massage.de/preise",
+    "sourceUrls": [
+      "http://www.peters-mobile-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.816021,
+    "lng": 8.622886,
+    "facebook": "https://www.facebook.com/Darmstadt.PetersmobileMassage1"
+  },
+  {
+    "id": "mrport-darmstadt",
+    "name": "MRPORT",
+    "area": "darmstadt",
+    "address": "Heidelberger Str. 4, 64283 Darmstadt",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.mrport.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 7874468",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mrport.de/",
+      "https://www.instagram.com/mrport.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.866615,
+    "lng": 8.646775,
+    "facebook": "https://www.facebook.com/mrport.de"
+  },
+  {
+    "id": "connys-nagelstudio-darmstadt",
+    "name": "Connys Nagelstudio",
+    "area": "darmstadt",
+    "address": "Wilhelminenstraße 27, 64283 Darmstadt",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 295439",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1236626939703373"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.869862,
+    "lng": 8.651396,
+    "facebook": "https://www.facebook.com/1236626939703373",
+    "openData": true
+  },
+  {
+    "id": "new-york-nails-darmstadt",
+    "name": "New York Nails",
+    "area": "darmstadt",
+    "address": "Wilhelminenstraße 6, 64283 Darmstadt",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6151 7858378",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1439507789244430"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.869965,
+    "lng": 8.651875,
+    "facebook": "https://www.facebook.com/1439507789244430",
+    "openData": true
+  }
+]

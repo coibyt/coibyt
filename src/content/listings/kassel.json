@@ -1,0 +1,921 @@
+[
+  {
+    "id": "goethestern-friseure-kassel",
+    "name": "Goethestern Friseure",
+    "area": "kassel",
+    "address": "Lassallestraße 9, 34119 Kassel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.goethesternfriseure.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/goethestern-friseure-34119-kassel",
+    "bookingPlatform": "planity",
+    "phone": "+49 561 50346182",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.goethesternfriseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.314411,
+    "lng": 9.46706,
+    "facebook": "https://www.facebook.com/goethesternfriseure",
+    "embed": true
+  },
+  {
+    "id": "head-couture-kassel",
+    "name": "Head Couture",
+    "area": "kassel",
+    "address": "Friedrich-Ebert-Straße 132, 34119 Kassel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.headcouture.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 14038",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.headcouture.de/leistungen/",
+    "sourceUrls": [
+      "https://www.headcouture.de/",
+      "https://www.instagram.com/head_couture_kassel"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.316418,
+    "lng": 9.464789,
+    "facebook": "https://www.facebook.com/pages/category/Hair-Salon/HEAD-COUTURE-116436718371656"
+  },
+  {
+    "id": "haarwelt-kassel",
+    "name": "Haarwelt Kassel",
+    "area": "kassel",
+    "address": "Leipziger Straße 179, 34123 Kassel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarwelt-kassel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 53769",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.haarwelt-kassel.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.305508,
+    "lng": 9.5283
+  },
+  {
+    "id": "friseur-jeltsch-kassel",
+    "name": "Friseur Jeltsch",
+    "area": "kassel",
+    "address": "Obere Königsstraße 1, 34117 Kassel",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://friseurjeltsch.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 771361",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseurjeltsch.de/",
+      "https://www.instagram.com/friseur.jeltsch"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.31171,
+    "lng": 9.490954
+  },
+  {
+    "id": "chapman-s-color-cut-kassel",
+    "name": "Chapman's Color & Cut",
+    "area": "kassel",
+    "address": "Wilhelmshöher Allee 259, 34131 Kassel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-chapman.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 312935",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-chapman.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.313404,
+    "lng": 9.443841,
+    "facebook": "https://www.facebook.com/Chapmans-Color-Cut-1782754038483058"
+  },
+  {
+    "id": "geoffrey-friseur-kassel",
+    "name": "Geoffrey Friseur",
+    "area": "kassel",
+    "address": "Friedrichsstraße 17, 34117 Kassel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-geoffrey.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 777600",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfärbung",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe Komplett",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://geoffrey-friseur.de/?seite=preise",
+    "sourceUrls": [
+      "https://geoffrey-friseur.de/",
+      "https://www.instagram.com/geoffreyfriseur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.312035,
+    "lng": 9.490296,
+    "facebook": "https://www.facebook.com/1375264292798666"
+  },
+  {
+    "id": "hairlounge-kassel",
+    "name": "Hairlounge",
+    "area": "kassel",
+    "address": "Wolfsschlucht 31, 34117 Kassel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairlounge-friseur.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 780837",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden und selber Föhnen",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 52,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, selber Föhnen",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hairlounge-friseur.de/",
+    "sourceUrls": [
+      "https://hairlounge-friseur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.315712,
+    "lng": 9.495588,
+    "facebook": "https://www.facebook.com/pages/category/Hair-Salon/Friseur-HAIRLOUNGE-120291514689495"
+  },
+  {
+    "id": "friseur-open-hair-kassel",
+    "name": "Friseur Open Hair",
+    "area": "kassel",
+    "address": "Helmarshäuser Str. 2, 34128 Kassel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseuropenhair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 880808",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden fönen",
+        "amount": 25.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen schneiden fönen",
+        "amount": 28.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haubensträhnen kurz",
+        "amount": 32.25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.friseuropenhair.de/bedienungspreise/",
+    "sourceUrls": [
+      "https://www.friseuropenhair.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.336243,
+    "lng": 9.441335,
+    "facebook": "https://www.facebook.com/185041254848099"
+  },
+  {
+    "id": "mattenberg-friseur-kassel",
+    "name": "Mattenberg Friseur",
+    "area": "kassel",
+    "address": "Unter Dem Riedweg 2, 34132 Kassel",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://www.friseurkassel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 70562908",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Trockenhaarschnitt",
+        "amount": 27,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfärbung",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Trockenhaarschnitt",
+        "amount": 27,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt trocken",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseurkassel.de/",
+    "sourceUrls": [
+      "https://www.friseurkassel.de/",
+      "https://www.instagram.com/mattenberg_friseur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.269829,
+    "lng": 9.437114
+  },
+  {
+    "id": "hair-factory-kassel",
+    "name": "Hair Factory Kassel",
+    "area": "kassel",
+    "address": "Friedrich-Ebert-Straße 82, 34119 Kassel",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.haarmanufaktur-kassel.de/",
+    "bookingUrl": "https://www.studiobookr.com/haar-manufaktur-67291",
+    "bookingPlatform": "other",
+    "phone": "+49 561 76695635",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt",
+        "amount": 73.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzhaarfarbe/Grauabdeckung/Ton in Ton",
+        "amount": 61,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Babylights/Foliensträhnen halber Kopf",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.haarmanufaktur-kassel.de/preise/",
+    "sourceUrls": [
+      "https://www.haarmanufaktur-kassel.de/",
+      "https://www.instagram.com/haar.manufaktur.kassel"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.315739,
+    "lng": 9.475888,
+    "facebook": "https://www.facebook.com/haarmanufaktur.kassel",
+    "embed": true
+  },
+  {
+    "id": "satine-kosmetik-und-wohlfuehlsalon-kassel",
+    "name": "Satine Kosmetik Und Wohlfühlsalon",
+    "area": "kassel",
+    "address": "Auerstraße 20, 34121 Kassel",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.satine-kassel.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/satine-kosmetik-und-wohlfuehlsalon/",
+    "bookingPlatform": "treatwell",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.satine-kassel.de/nagel-wimpern/",
+    "sourceUrls": [
+      "https://www.satine-kassel.de/",
+      "https://www.instagram.com/satine_kassel"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.303474,
+    "lng": 9.471959,
+    "facebook": "https://www.facebook.com/people/Wohlf%C3%BChlsalon-Satine/100064260330602",
+    "embed": false
+  },
+  {
+    "id": "beautysalon-fraeulein-rosa-kassel",
+    "name": "Beautysalon Fräulein Rosa",
+    "area": "kassel",
+    "address": "Treppenstraße 1, 34117 Kassel",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://beautysalon-kassel.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/beautysalon-fraulein-rosa/services?locale=de",
+    "bookingPlatform": "other",
+    "phone": "+49 561 85012333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautysalon-kassel.de/",
+      "https://www.instagram.com/sarah_goergen_kolb"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.31477,
+    "lng": 9.49515,
+    "facebook": "https://www.facebook.com/Beautysalon-Fräulein-Rosa-1721933137828944",
+    "embed": false
+  },
+  {
+    "id": "beauty-complete-kassel",
+    "name": "Beauty Complete - Kassel",
+    "area": "kassel",
+    "address": "Wilhelmsstraße 15, 34117 Kassel",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://beauty-complete.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 7298610",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beauty-complete.de/",
+      "https://www.instagram.com/beauty_complete_kassel"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.313644,
+    "lng": 9.491936
+  },
+  {
+    "id": "salone-di-santo-kassel",
+    "name": "Salone di Santo",
+    "area": "kassel",
+    "address": "Königstor 39, 34117 Kassel",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.salone-disanto.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage / Highlights",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://salone-disanto.de/preise-friseur",
+    "sourceUrls": [
+      "https://salone-disanto.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.313473,
+    "lng": 9.480964,
+    "facebook": "https://www.facebook.com/245025922188199"
+  },
+  {
+    "id": "beautypoint-kassel",
+    "name": "Beautypoint",
+    "area": "kassel",
+    "address": "Backmeisterweg 17, 34131 Kassel",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.Beautypoint-Kassel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 81023331",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautypoint-kassel.de/",
+      "https://www.instagram.com/beautypointkassel"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.31012,
+    "lng": 9.445866,
+    "facebook": "https://www.facebook.com/beautypoint.kassel"
+  },
+  {
+    "id": "hautkontakt-kassel",
+    "name": "Hautkontakt",
+    "area": "kassel",
+    "address": "Kölnische Straße 61, 34117 Kassel",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.hautkontakt-kassel.net",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 7662363",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlung ca. 75 Minuten",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "QMS Gesichtsbehandlung ca. 90 Minuten",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "QMS 3D Gesichtsbehandlung ca. 90 Minuten",
+        "amount": 139,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hautkontakt-kassel.de/behandlungen/",
+    "sourceUrls": [
+      "https://hautkontakt-kassel.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.316715,
+    "lng": 9.485471
+  },
+  {
+    "id": "briana-beauty-studio-kassel",
+    "name": "Briana Beauty Studio",
+    "area": "kassel",
+    "address": "Wilhelmshöher Allee 175, 34121 Kassel",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.briana-beauty.de/",
+    "bookingUrl": "https://www.fresha.com/de/a/briana-beauty-studio-kassel-wilhelmshoher-allee-175-tukhqtc4",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Facials & Hautpflege",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Skin Glow Hydrafacial",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 119,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.briana-beauty.de/",
+    "sourceUrls": [
+      "https://www.briana-beauty.de/",
+      "https://www.instagram.com/briana_beauty_studio",
+      "https://www.tiktok.com/@brianabeautyacademy"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.312733,
+    "lng": 9.45754,
+    "facebook": "https://www.facebook.com/BrianaBeautyKassel",
+    "embed": false
+  },
+  {
+    "id": "sonia-beauty-med-institut-kassel",
+    "name": "Sonia Beauty-med Institut",
+    "area": "kassel",
+    "address": "Vogelsbergstraße 10, 34131 Kassel",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://kosmetikerin-kassel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 47513148",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre – mit lack",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre – mit LackVerstäkung Keratin",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre – mit shellac",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Behandlung - 90 Min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Basisbehandlung - 60 Min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Hautreinigung mit Diamant Microdermabrasion",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetikerin-kassel.de/preisliste/",
+    "sourceUrls": [
+      "https://kosmetikerin-kassel.de/",
+      "https://www.instagram.com/sonia_beautymed_institut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.307331,
+    "lng": 9.423078,
+    "facebook": "https://www.facebook.com/Nazanin.Beauty1"
+  },
+  {
+    "id": "dilabeauty-kassel",
+    "name": "DilaBeauty",
+    "area": "kassel",
+    "address": "Rudolf-Schwander-Str. 21, 34117 Kassel",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://dilabeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 92015235",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling & Hydra4Face",
+        "amount": 159,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dilabeauty.de/preise/",
+    "sourceUrls": [
+      "https://dilabeauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.318329,
+    "lng": 9.495139
+  },
+  {
+    "id": "your-beauty-kassel",
+    "name": "Your Beauty",
+    "area": "kassel",
+    "address": "Zum Hirtenkamp 1, 34128 Kassel",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://yourbeautykassel.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.yourbeautykassel.com/",
+      "https://www.instagram.com/yourbeauty_kassel"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.344425,
+    "lng": 9.444818,
+    "facebook": "https://www.facebook.com/profile.php?id=61555428161430"
+  },
+  {
+    "id": "herkules-beauty-kosmetik-kassel",
+    "name": "Herkules-beauty Kosmetik",
+    "area": "kassel",
+    "address": "Hüttenbergstr. 14, 34131 Kassel",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "https://herkules-beauty.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 491732775696",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://herkules-beauty.de",
+      "https://www.instagram.com/herkules_beauty_kassel"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.309746,
+    "lng": 9.389596
+  },
+  {
+    "id": "an-kang-chinesische-massage-kassel",
+    "name": "An Kang Chinesische Massage",
+    "area": "kassel",
+    "address": "Entenanger 14, 34117 Kassel",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.ankang-massage-kassel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 162 2189308",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "1.Ganzkörpermassage – 60 Min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "2.Aroma-Öl-Massage – 60 Min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "3.Meridian-Massage – 60 Min",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ankang-massage-kassel.de/",
+    "sourceUrls": [
+      "https://www.ankang-massage-kassel.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.315006,
+    "lng": 9.501426
+  },
+  {
+    "id": "nice-heil-gesundheitshalle-kassel",
+    "name": "Nice Heil Gesundheitshalle",
+    "area": "kassel",
+    "address": "Friedrich-Ebert-Straße 19, 34117 Kassel",
+    "services": [
+      "massage"
+    ],
+    "website": "https://melissayue.wixsite.com/chinesischemassage",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 92088452",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle chinesische Massage (TuiNa) 60 min",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Wellnessmassage zum Genießen 60 min",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Klassische chinesische Meridiane Massage 60 min",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://melissayue.wixsite.com/chinesischemassage",
+    "sourceUrls": [
+      "https://melissayue.wixsite.com/chinesischemassage"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.314377,
+    "lng": 9.486403
+  },
+  {
+    "id": "grand-spa-thai-massage-house-kassel",
+    "name": "Grand Spa Thai Massage House",
+    "area": "kassel",
+    "address": "Wilhelmshöher Allee 40, 34119 Kassel",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.grandspa-thaimassage.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 7669349",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://grandspa-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.312031,
+    "lng": 9.478737,
+    "facebook": "https://www.facebook.com/224706197562865"
+  },
+  {
+    "id": "glory-nails-kassel",
+    "name": "Glory Nails",
+    "area": "kassel",
+    "address": "Gobietstraße 4, 34123 Kassel",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.glorynails.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://glorynails.com/",
+      "https://www.instagram.com/glorynails.official",
+      "https://www.tiktok.com/@glorynails.official"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.285,
+    "lng": 9.506083,
+    "facebook": "https://www.facebook.com/glory.nails.gmbh"
+  },
+  {
+    "id": "kosmetik-permanent-make-up-nagelstudio-fusspflege-kassel",
+    "name": "Kosmetik Permanent Make Up Nagelstudio Fußpflege",
+    "area": "kassel",
+    "address": "Frankfurter Straße 272, 34134 Kassel",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://alnkosmetik.salonized.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 8746985",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://alnkosmetik.salonized.com:443/",
+      "https://www.instagram.com/kosmetikkassel.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.286282,
+    "lng": 9.469114,
+    "facebook": "https://www.facebook.com/ganzheitlichekosmetik.de"
+  },
+  {
+    "id": "dipping-nails-kassel",
+    "name": "Dipping Nails",
+    "area": "kassel",
+    "address": "Friedrich-Ebert-Straße 16, 34117 Kassel",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.dipping-nails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 92017122",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://dipping-nails.de/",
+      "https://www.instagram.com/dippingnailskassel"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.314575,
+    "lng": 9.487432,
+    "facebook": "https://www.facebook.com/dippingnailskassel"
+  },
+  {
+    "id": "kassel-cali-nails-kassel",
+    "name": "Kassel Cali Nails",
+    "area": "kassel",
+    "address": "Mauerstraße 11, 34117 Kassel",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://calibeautykassel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 70166268",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://calibeautykassel.de/",
+      "https://www.instagram.com/cali_beauty.kassel"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.31633,
+    "lng": 9.49606,
+    "facebook": "https://www.facebook.com/Kassel-Cali-Nails-584079005257020"
+  },
+  {
+    "id": "ht-nails-kassel",
+    "name": "HT Nails",
+    "area": "kassel",
+    "address": "Druselpl. 3, 34117 Kassel",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 561 93715068",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/999043776824304"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.316319,
+    "lng": 9.499943,
+    "facebook": "https://www.facebook.com/999043776824304",
+    "openData": true
+  }
+]

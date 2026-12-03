@@ -11,9 +11,8 @@ import { OfferCountdown } from "@/components/offer-countdown";
 import { AcademyHomeBanner } from "@/components/academy/academy-home-banner";
 import { categoryName } from "@/lib/category-names";
 import { visitorCountry } from "@/lib/visitor-country";
-import { MARKETS, directoryHrefForCategory, langOf, pagePath, placeName } from "@/lib/listings";
+import { MARKETS, countryOf, directoryHrefForCategory, langOf, pagePath, placeName } from "@/lib/listings";
 import { HomeMap } from "@/components/listings/home-map";
-import { MARKET_COUNTRY } from "@/components/listings/location-picker";
 import { ArrowRight, CalendarCheck, Check, MessageCircle, ShieldCheck, Sparkles, Store } from "lucide-react";
 import { OpenSupportButton, SupportLauncher } from "@/components/support-launcher";
 import { businessLandingStrings } from "@/lib/business-landing/strings";
@@ -79,7 +78,7 @@ export default async function HomePage({
       url: SITE,
       logo: `${SITE}/icons/icon-512.png`,
       description: t("heroSubtitle"),
-      areaServed: ["FI", "VN"],
+      areaServed: ["FI", "VN", "DE"],
       knowsLanguage: ["fi", "en", "vi"],
     },
     {
@@ -122,7 +121,7 @@ export default async function HomePage({
       {/* VaraaAi's map of the directory salons: opens when scrolled to (owner, 2026-12-02). */}
       <HomeMap
         locale={locale}
-        initial={country === "FI" ? "fi" : "vn"}
+        initial={country === "FI" ? "fi" : country === "DE" ? "berlin" : "vn"}
         country={country}
         cities={Object.values(MARKETS)
           .filter((mk) => mk.listings.length > 0)
@@ -132,7 +131,7 @@ export default async function HomePage({
             href: pagePath(mk, Object.keys(mk.services)[0], mk.city),
             count: mk.listings.length,
             center: mk.centers[mk.city],
-            country: MARKET_COUNTRY[mk.id],
+            country: countryOf(mk),
           }))}
       />
 

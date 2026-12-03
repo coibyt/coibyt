@@ -1,0 +1,1011 @@
+[
+  {
+    "id": "friseur-bredtmann-eastside-wuppertal",
+    "name": "Friseur Bredtmann Eastside",
+    "area": "wuppertal",
+    "address": "Berliner Straße 158, 42277 Wuppertal",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.bredtmann.de/",
+    "bookingUrl": "https://phorest.com/book/salons/bredtmanneastside",
+    "bookingPlatform": "other",
+    "phone": "+49 202 642064",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bredtmann.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.27507,
+    "lng": 7.220074,
+    "embed": true
+  },
+  {
+    "id": "eos-hair-concept-wuppertal",
+    "name": "Eos Hair Concept",
+    "area": "wuppertal",
+    "address": "Höhne 41, 42275 Wuppertal",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.eos-hairconcept.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 2545100",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damen Haarschnitt",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Frisurengestaltung Föhnen & Styling",
+        "amount": 22,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://eoshairconcept.de/",
+    "sourceUrls": [
+      "https://eoshairconcept.de/",
+      "https://www.instagram.com/eoshairconcept"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.270653,
+    "lng": 7.201195
+  },
+  {
+    "id": "salon-wassey-wuppertal",
+    "name": "Salon Wassey",
+    "area": "wuppertal",
+    "address": "Klingelholl 81, 42281 Wuppertal",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon-wassey.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 504708",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon-wassey.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.281174,
+    "lng": 7.200194,
+    "facebook": "https://www.facebook.com/pages/category/Hair-Salon/Salon-Wassey-337788462903276"
+  },
+  {
+    "id": "angelo-hofmann-salon-wuppertal",
+    "name": "Angelo Hofmann Salon",
+    "area": "wuppertal",
+    "address": "Deweerthstraße 2, 42107 Wuppertal",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.angelohofmann.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 89011668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://angelohofmann.de/",
+      "https://www.instagram.com/angelo_hofmann_salon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.26466,
+    "lng": 7.15172,
+    "facebook": "https://www.facebook.com/pages/category/Hair-Salon/Angelo-Hofmann-Salon-170368993537805"
+  },
+  {
+    "id": "maju-haarmoden-wuppertal",
+    "name": "Maju Haarmoden",
+    "area": "wuppertal",
+    "address": "Schwarzbach 179, 42277 Wuppertal",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.maju-haarmoden.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 660078",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt mit Frisur",
+        "amount": 44.5,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt ohne Frisur",
+        "amount": 35.5,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Messerhaarschnitt",
+        "amount": 46.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.maju-haarmoden.de/preise.html",
+    "sourceUrls": [
+      "https://www.maju-haarmoden.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.285435,
+    "lng": 7.229315,
+    "facebook": "https://www.facebook.com/HaarmodenMaju"
+  },
+  {
+    "id": "friseure-moda-capelli-da-enzo-wuppertal",
+    "name": "Friseure Moda Capelli Da Enzo",
+    "area": "wuppertal",
+    "address": "Kaiserstraße 28, 42329 Wuppertal",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.modacapelli.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 7691958",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt · Premium",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.modacapelli.de/",
+    "sourceUrls": [
+      "http://www.modacapelli.de/",
+      "https://www.instagram.com/moda_capelli_wuppertal"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.231976,
+    "lng": 7.072344
+  },
+  {
+    "id": "estetica-wuppertal",
+    "name": "Estetica",
+    "area": "wuppertal",
+    "address": "Friedrich-Ebert-Straße 87, 42103 Wuppertal",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.estetica.me/",
+    "bookingUrl": "https://www.phorest.com/salon/estetica-wuppertal/book/services?staffId=Y81OpF8Z0zSSyzn2CcaLsA",
+    "bookingPlatform": "other",
+    "phone": "+49 202 310571",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.estetica.me/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.253754,
+    "lng": 7.134158,
+    "facebook": "https://www.facebook.com/estetica.style",
+    "embed": true
+  },
+  {
+    "id": "hair-in-the-city-wuppertal",
+    "name": "Hair in the city",
+    "area": "wuppertal",
+    "address": "Gruitener Str. 84, 42327 Wuppertal",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hair-in-the-city.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 731072",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hair-in-the-city.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.231487,
+    "lng": 7.064296,
+    "facebook": "https://www.facebook.com/134668727217071"
+  },
+  {
+    "id": "hair-style4you-wuppertal",
+    "name": "Hair & Style4You",
+    "area": "wuppertal",
+    "address": "Rödiger Straße 76, 42283 Wuppertal",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hair-style4you.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/hair-style4you/services?locale=de&origin=standalone",
+    "bookingPlatform": "other",
+    "phone": "+49 202 2819539",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hair-style4you.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.273319,
+    "lng": 7.18772,
+    "facebook": "https://www.facebook.com/240306752648118",
+    "embed": true
+  },
+  {
+    "id": "ihr-friseur-hc-wuppertal",
+    "name": "Ihr Friseur Hc",
+    "area": "wuppertal",
+    "address": "Heinrich-Heine-Straße 48, 42327 Wuppertal",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.hc-ihrfriseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 29960663",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfärbung",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hc-ihrfriseur.de/",
+    "sourceUrls": [
+      "https://www.hc-ihrfriseur.de/",
+      "https://www.instagram.com/ihrfriseurhc"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.239216,
+    "lng": 7.091767,
+    "facebook": "https://www.facebook.com/IhrFriseurHC"
+  },
+  {
+    "id": "friseur-perres-wuppertal",
+    "name": "Friseur Perres",
+    "area": "wuppertal",
+    "address": "Schwarzbach 4, 42277 Wuppertal",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://friseur-perres.9gg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 662975",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseur-perres.9gg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.275776,
+    "lng": 7.223569
+  },
+  {
+    "id": "hulux-nails-lash-wuppertal",
+    "name": "Hulux - Nails & Lash",
+    "area": "wuppertal",
+    "address": "Calvinstraße 3, 42103 Wuppertal",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.hulux-wuppertal.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hulux-wuppertal.de/",
+      "https://www.instagram.com/hulux_nails_wpt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.256432,
+    "lng": 7.14803,
+    "facebook": "https://www.facebook.com/profile.php?id=61554643017417"
+  },
+  {
+    "id": "mobilefussfee-de-wuppertal",
+    "name": "mobilefussfee.de",
+    "area": "wuppertal",
+    "address": "Steinenfeld 2, 42107 Wuppertal",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.mobilefussfee.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 6805844",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mobilefussfee.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.265274,
+    "lng": 7.157791
+  },
+  {
+    "id": "barber-bredtmann-westside-wuppertal",
+    "name": "Barber Bredtmann Westside",
+    "area": "wuppertal",
+    "address": "Friedrich-Ebert-Straße 62, 42103 Wuppertal",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.bredtmann.de",
+    "bookingUrl": "https://phorest.com/book/salons/bredtmanneastside",
+    "bookingPlatform": "other",
+    "phone": "+49 202 305040",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bredtmann.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.254818,
+    "lng": 7.136113,
+    "facebook": "https://www.facebook.com/125631055198",
+    "embed": true
+  },
+  {
+    "id": "shesher-wuppertal",
+    "name": "Shesher",
+    "area": "wuppertal",
+    "address": "Friedrich-Ebert-Straße 66, 42103 Wuppertal",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.shesher.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 94697340",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.shesher.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.254738,
+    "lng": 7.135942,
+    "facebook": "https://www.facebook.com/234597223259162"
+  },
+  {
+    "id": "thai-sawasdee-massage-spa-wuppertal",
+    "name": "Thai Sawasdee Massage & Spa",
+    "area": "wuppertal",
+    "address": "Friedrich-Ebert-Straße 123, 42117 Wuppertal",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.sawasdee-massage-spa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sawasdee-massage-spa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.25145,
+    "lng": 7.129329
+  },
+  {
+    "id": "anma-thaimassage-wuppertal",
+    "name": "Anma Thaimassage",
+    "area": "wuppertal",
+    "address": "Mühlenweg 40, 42275 Wuppertal",
+    "services": [
+      "massage"
+    ],
+    "website": "http://anmathai.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 25346670",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://anmathai.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.274036,
+    "lng": 7.202604
+  },
+  {
+    "id": "the-wellness-wuppertal",
+    "name": "The Wellness",
+    "area": "wuppertal",
+    "address": "Hamburger Str. 48, 42109 Wuppertal",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.the-wellness.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 29544377",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Rückenmassage 60 min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.the-wellness.net/meine-leistungen",
+    "sourceUrls": [
+      "https://www.the-wellness.net/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.270592,
+    "lng": 7.146659,
+    "facebook": "https://www.facebook.com/1436222726594111"
+  },
+  {
+    "id": "ns-brows-microblading-permanent-make-up-wuppertal",
+    "name": "NS Brows Microblading&Permanent Make up",
+    "area": "wuppertal",
+    "address": "Westkotter Str. 95, 42277 Wuppertal",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.nsbrowsdiamantblading.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 72170140",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Individuelle Gesichtsbehandlung",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nsbrowsdiamantblading.de/preise/",
+    "sourceUrls": [
+      "https://www.nsbrowsdiamantblading.de/",
+      "https://www.instagram.com/diamantblading_wuppertal"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.280365,
+    "lng": 7.205966,
+    "facebook": "https://www.facebook.com/484380685099148"
+  },
+  {
+    "id": "thaimassage-namsai-by-namy-wuppertal",
+    "name": "Thaimassage Namsai By Namy",
+    "area": "wuppertal",
+    "address": "Schuchardstraße 18, 42275 Wuppertal",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.namsai.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 171 1197474",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thaimassage 60 Minuten",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromaöl Massage 60 Minuten",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Anti-Stress Massage 60 Minuten",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.namsai.de/blank",
+    "sourceUrls": [
+      "https://www.namsai.de/",
+      "https://www.instagram.com/namsaithaimassage"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.270653,
+    "lng": 7.199001
+  },
+  {
+    "id": "gold-spa-hamam-wuppertal",
+    "name": "Gold Spa Hamam",
+    "area": "wuppertal",
+    "address": "Böhler Weg 33, 42285 Wuppertal",
+    "services": [
+      "massage"
+    ],
+    "website": "https://goldspa-hamam.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 32369268",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://goldspa-hamam.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.246777,
+    "lng": 7.184829,
+    "facebook": "https://www.facebook.com/767077269825716"
+  },
+  {
+    "id": "kseniia-wuppertal",
+    "name": "Kseniia",
+    "area": "wuppertal",
+    "address": "Friedrich-Engels-Allee 51, 42285 Wuppertal",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://kseniia.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 28324959",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kseniia.de/",
+      "https://www.instagram.com/kseniiaschoenheitssalon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.257561,
+    "lng": 7.164298,
+    "facebook": "https://www.facebook.com/Kseniia-Scho"
+  },
+  {
+    "id": "kramer-s-studio-wuppertal",
+    "name": "Kramer's Studio",
+    "area": "wuppertal",
+    "address": "Rathausstraße 25, 42349 Wuppertal",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.kramersstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 89017575",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellac (orig. von CND)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kramersstudio.de/Preise-Produkte/",
+    "sourceUrls": [
+      "https://www.kramersstudio.de/",
+      "https://www.instagram.com/kramersstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.204025,
+    "lng": 7.13116
+  },
+  {
+    "id": "kosmetik-institut-by-vinous-suma-in-wuppertal-elbe-wuppertal",
+    "name": "Kosmetik-institut By Vinous Suma In Wuppertal Elberfeld",
+    "area": "wuppertal",
+    "address": "Burgstraße 1, 42103 Wuppertal",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetiksuma.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 72504296",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kosmetiksuma.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.257545,
+    "lng": 7.147041
+  },
+  {
+    "id": "yenice-beauty-wuppertal",
+    "name": "Yenice Beauty",
+    "area": "wuppertal",
+    "address": "Herzogstraße 42, 42103 Wuppertal",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://yenice.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://yenice.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.257111,
+    "lng": 7.142565
+  },
+  {
+    "id": "kosmetikinstitut-hautnah-wuppertal",
+    "name": "Kosmetikinstitut Hautnah",
+    "area": "wuppertal",
+    "address": "Hochstraße 77A, 42105 Wuppertal",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.hautnah-wuppertal.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 87001080",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hautnah-wuppertal.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.26099,
+    "lng": 7.141983,
+    "facebook": "https://www.facebook.com/1136606503066878"
+  },
+  {
+    "id": "kosmetikstudio-rena-wuppertal",
+    "name": "Kosmetikstudio Rena",
+    "area": "wuppertal",
+    "address": "Briller Straße 1, 42103 Wuppertal",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://anke-michalski.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 305301",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://anke-michalski.de/",
+      "https://www.instagram.com/kosmetikstudio_rena"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.254253,
+    "lng": 7.131757
+  },
+  {
+    "id": "haus-der-schoenheit-wuppertal",
+    "name": "Haus der Schönheit",
+    "area": "wuppertal",
+    "address": "Cronenberger Straße 229, 42119 Wuppertal",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.hausderschoenheit-wuppertal.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 4303785",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlungen Basis",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlungen De-Luxe",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Akne Basisbehandlung",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hausderschoenheit-wuppertal.de/preise/",
+    "sourceUrls": [
+      "https://www.hausderschoenheit-wuppertal.de/",
+      "https://www.instagram.com/haus_der_schoenheit_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.235046,
+    "lng": 7.146861,
+    "facebook": "https://www.facebook.com/profile.php?id=100063463605108"
+  },
+  {
+    "id": "venusa-kosmetikstudio-wuppertal",
+    "name": "Venusa Kosmetikstudio",
+    "area": "wuppertal",
+    "address": "Handelstraße 14, 42277 Wuppertal",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://venus-a.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 1379431",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.venus-a.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.280567,
+    "lng": 7.219747,
+    "facebook": "https://www.facebook.com/320554944758420"
+  },
+  {
+    "id": "roses-beauty-wuppertal",
+    "name": "Roses Beauty",
+    "area": "wuppertal",
+    "address": "Varresbecker Straße 84, 42115 Wuppertal",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.roses-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 5326633",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.roses-beauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.249565,
+    "lng": 7.103242
+  },
+  {
+    "id": "applaus-wuppertal",
+    "name": "Applaus",
+    "area": "wuppertal",
+    "address": "Hofkamp 86, 42103 Wuppertal",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.applaus-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 6982919",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Basisbehandlung ca. 1 Std.",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.applaus-kosmetik.de/behandlungen/preise/",
+    "sourceUrls": [
+      "http://www.applaus-kosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.258091,
+    "lng": 7.154087
+  },
+  {
+    "id": "salon-de-beaute-wuppertal",
+    "name": "Salon de Beauté Wuppertal",
+    "area": "wuppertal",
+    "address": "Luisenstraße 88, 42103 Wuppertal",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.salondebeaute-wuppertal.de",
+    "bookingUrl": "https://www.planity.com/de-DE/salon-de-beaute-wuppertal-42103",
+    "bookingPlatform": "planity",
+    "phone": "+49 202 97349618",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salondebeaute-wuppertal.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.256981,
+    "lng": 7.138385,
+    "facebook": "https://www.facebook.com/1411552385778103",
+    "embed": true
+  },
+  {
+    "id": "beautytal-permanent-makeup-studio-professionelle-w-wuppertal",
+    "name": "Beautytal - Permanent-MakeUp Studio & Professionelle Wimpernverlängerung",
+    "area": "wuppertal",
+    "address": "Blombachstraße 17, 42369 Wuppertal",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautytal.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 2322192",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling Gesicht",
+        "amount": 169,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "AquaFacial (45 Min)",
+        "amount": 165,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "AquaFacial Skin Deluxe (60 Min)",
+        "amount": 199,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautytal.de/kosmetik_in_wuppertal",
+    "sourceUrls": [
+      "https://beautytal.de/",
+      "https://www.instagram.com/pmu_beautytal"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.227905,
+    "lng": 7.198349,
+    "facebook": "https://www.facebook.com/beautytal.de"
+  },
+  {
+    "id": "makeup-affair-wuppertal",
+    "name": "Makeup-affair",
+    "area": "wuppertal",
+    "address": "Friedrich-Ebert-Straße 418, 42117 Wuppertal",
+    "services": [
+      "make-up"
+    ],
+    "website": "http://www.makeup-affair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 174 9158280",
+    "prices": [
+      {
+        "service": "make-up",
+        "label": "Tages Make-up",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Abend Make-up (ohne künstlicher Wimpern)",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Abend Make-up (inkl. künstlicher Wimpern)",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.makeup-affair.com/price-list/",
+    "sourceUrls": [
+      "https://www.makeup-affair.com/",
+      "https://www.instagram.com/makeupaffairatelier"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.246239,
+    "lng": 7.105983,
+    "facebook": "https://www.facebook.com/makeupaffair.de"
+  },
+  {
+    "id": "ah-facevision-wuppertal",
+    "name": "ah facevision",
+    "area": "wuppertal",
+    "address": "Platzhoffstraße 17, 42115 Wuppertal",
+    "services": [
+      "friseur",
+      "make-up"
+    ],
+    "website": "http://ah-facevision.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 173 7452782",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ah-facevision.com"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.256073,
+    "lng": 7.130431,
+    "facebook": "https://www.facebook.com/252462955797"
+  },
+  {
+    "id": "miss-nails-wuppertal",
+    "name": "Miss Nails",
+    "area": "wuppertal",
+    "address": "Werth 75, 42275 Wuppertal",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 3911625",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1400204033577308"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.27224,
+    "lng": 7.203776,
+    "facebook": "https://www.facebook.com/1400204033577308",
+    "openData": true
+  },
+  {
+    "id": "tn-nails-wuppertal-elberfeld-wuppertal",
+    "name": "Tn Nails Wuppertal Elberfeld",
+    "area": "wuppertal",
+    "address": "Kipdorf 5, 42103 Wuppertal",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 202 94609069",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/239464906238092"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.25705,
+    "lng": 7.14852,
+    "facebook": "https://www.facebook.com/239464906238092",
+    "openData": true
+  }
+]

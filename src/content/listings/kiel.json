@@ -1,0 +1,1111 @@
+[
+  {
+    "id": "beautyworldkiel",
+    "name": "Beautyworldkiel",
+    "area": "kiel",
+    "address": "Theodor-Heuss-Ring 124, 24143 Kiel",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.beautyworldkiel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 431 59676441",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Massage",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Wellness Maniküre",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Diamant Mikrodermabrasion",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial",
+        "amount": 129,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 99,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Ganzkörpermassage (60 Minuten)",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Paarmassage (1 Std)",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyworldkiel.de/preise/",
+    "sourceUrls": [
+      "https://beautyworldkiel.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.301937,
+    "lng": 10.139524
+  },
+  {
+    "id": "diamanten-libellen-beauty-studio-kiel",
+    "name": "Diamanten Libellen Beauty Studio",
+    "area": "kiel",
+    "address": "Königsweg 1, 24103 Kiel",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "https://dl-pro.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 74123999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dl-pro.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.317711,
+    "lng": 10.128527,
+    "facebook": "https://www.facebook.com/p/DiamantenLibellen-Beauty-100083343938765"
+  },
+  {
+    "id": "elite-kosmetikstudio-kiel",
+    "name": "Elite Kosmetikstudio",
+    "area": "kiel",
+    "address": "Gneisenaustraße 25, 24105 Kiel",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://elite-kosmetikstudio-kiel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 431 88882120",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Ausreinigungsbehandlung",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Diamant-Mikrodermabrasion",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://elite-kosmetikstudio-kiel.de/preisliste/",
+    "sourceUrls": [
+      "https://elite-kosmetikstudio-kiel.de/",
+      "https://www.instagram.com/elitekosmetikstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.340939,
+    "lng": 10.136142,
+    "facebook": "https://www.facebook.com/EliteKosmetikstudio"
+  },
+  {
+    "id": "me-you-cosmetic-kiel",
+    "name": "Me|you Cosmetic",
+    "area": "kiel",
+    "address": "Holtenauer Straße 178, 24105 Kiel",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.meyoucosmetic.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://meyoucosmetic.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.341644,
+    "lng": 10.13375
+  },
+  {
+    "id": "akzente-kosmetikinstitut-kiel",
+    "name": "Akzente Kosmetikinstitut",
+    "area": "kiel",
+    "address": "Rendsburger Landstraße 367, 24111 Kiel",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.akzente-kosmetik.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 41256266",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.akzente-kosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.300472,
+    "lng": 10.071173
+  },
+  {
+    "id": "aesthetic-face-beauty-salon-kiel",
+    "name": "Aesthetic Face Beauty Salon",
+    "area": "kiel",
+    "address": "Küterstraße 5, 24103 Kiel",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://aestheticface.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 172 5464736",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Professionelle Ausreinigung für problematische Haut",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://aestheticface.de/de/unsere-preise-2/",
+    "sourceUrls": [
+      "https://aestheticface.de/de/startseite/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.323612,
+    "lng": 10.137748
+  },
+  {
+    "id": "reinthaler-kosmetik-kiel",
+    "name": "Reinthaler Kosmetik",
+    "area": "kiel",
+    "address": "Achterwehrer Str. 14A, 24113 Kiel",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.susannreinthaler.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 431 697881",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Browlifting ohne färben",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Browlifting mit färben",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Trocken schneiden",
+        "amount": 24.5,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion Behandlung",
+        "amount": 84,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling Behandlung",
+        "amount": 137.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://susannreinthaler.de/preise/",
+    "sourceUrls": [
+      "https://susannreinthaler.de/",
+      "https://www.instagram.com/susannreinthaler"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.301109,
+    "lng": 10.084298,
+    "facebook": "https://www.facebook.com/susann.reinthaler"
+  },
+  {
+    "id": "mareli-beauty-kiel",
+    "name": "Mareli Beauty",
+    "area": "kiel",
+    "address": "Danewerkstraße 21, 24113 Kiel",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.marelibeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 33745911",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://marelibeauty.de/",
+      "https://www.instagram.com/marelibeauty_kiel"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.305481,
+    "lng": 10.111517,
+    "facebook": "https://www.facebook.com/Mareli-Beauty-246817679338542"
+  },
+  {
+    "id": "timeless-beauty-kiel",
+    "name": "Timeless Beauty Kiel",
+    "area": "kiel",
+    "address": "Westring 272, 24116 Kiel",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.tbaesthetics.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 8507925",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.tbaesthetics.de/services-2",
+    "sourceUrls": [
+      "https://www.tbaesthetics.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.327118,
+    "lng": 10.117114,
+    "facebook": "https://www.facebook.com/wix"
+  },
+  {
+    "id": "om-cosmetic-kiel",
+    "name": "Om Cosmetic",
+    "area": "kiel",
+    "address": "Kronshagener Weg 4, 24103 Kiel",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.om-cosmetic.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 431 8001165",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://om-cosmetic.de/",
+      "https://www.instagram.com/om_cosmetic_kiel"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.321392,
+    "lng": 10.125586
+  },
+  {
+    "id": "cookies-organic-spa-kiel",
+    "name": "Cookies Organic Spa",
+    "area": "kiel",
+    "address": "Legienstraße 18, 24103 Kiel",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.cookies-organic-spa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 431 98653433",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cookies-organic-spa.de/",
+      "https://www.instagram.com/cookies_organic_spa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.326706,
+    "lng": 10.132556,
+    "facebook": "https://www.facebook.com/cookiesorganicspa"
+  },
+  {
+    "id": "thai-massage-kiel",
+    "name": "Thai Massage Kiel",
+    "area": "kiel",
+    "address": "Knooper Weg 98, 24103 Kiel",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.kielthaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 431 98260778",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kielthaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.330448,
+    "lng": 10.128482
+  },
+  {
+    "id": "julie-rothaug-cosmetic-kiel",
+    "name": "Julie Rothaug Cosmetic",
+    "area": "kiel",
+    "address": "Holtenauer Straße 178, 24105 Kiel",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.julie-rothaug-cosmetic.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 20777157",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://julie-rothaug-cosmetic.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.341644,
+    "lng": 10.13375
+  },
+  {
+    "id": "wellnessmassage-service-poganski-mobile-massage-kiel",
+    "name": "Wellnessmassage-service Poganski Mobile Massage",
+    "area": "kiel",
+    "address": "Wrangelstraße 50, 24105 Kiel",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.wellnessmassage-kiel.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 494318886922",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wellnessmassage-kiel.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.339291,
+    "lng": 10.136725
+  },
+  {
+    "id": "healthy-nails-salon-kiel",
+    "name": "Healthy Nails Salon",
+    "area": "kiel",
+    "address": "Herzog-Friedrich-Straße 30, 24103 Kiel",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.healthy-nails.de/",
+    "bookingUrl": "https://www.fresha.com/de/book-now/healthy-nails-salon-o8qngpwb/all-offer?share&pId=963616",
+    "bookingPlatform": "fresha",
+    "phone": "+49 431 67070775",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung - UV Technik für Allergiker",
+        "amount": 179,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Radiance Microneedling",
+        "amount": 159,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Premium Diamant - Mikrodermabrasion",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.healthy-nails.de/blank-1",
+    "sourceUrls": [
+      "https://www.healthy-nails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.317963,
+    "lng": 10.130772,
+    "facebook": "https://www.facebook.com/1121638544649185",
+    "embed": false
+  },
+  {
+    "id": "hale-nails-spa-kiel",
+    "name": "Hale Nails & Spa",
+    "area": "kiel",
+    "address": "Rendsburger Landstraße 88A, 24113 Kiel",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.halenails-kiel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 431 28931599",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.halenails-kiel.de/",
+      "https://www.instagram.com/fashionnailsjuelich"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.305305,
+    "lng": 10.106366,
+    "facebook": "https://www.facebook.com/profile.php?id=100081288270764"
+  },
+  {
+    "id": "hairdress-by-antje-friseursalon-kiel",
+    "name": "Hairdress By Antje Friseursalon",
+    "area": "kiel",
+    "address": "Jungfernstieg 5, 24103 Kiel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairdress-by-antje.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 431 8881945",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hairdress-by-antje.de/",
+      "https://www.instagram.com/hairdressbyantje"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.323761,
+    "lng": 10.126407,
+    "facebook": "https://www.facebook.com/hairdress"
+  },
+  {
+    "id": "haarstudio-berry-kiel",
+    "name": "Haarstudio Berry",
+    "area": "kiel",
+    "address": "Gablenzstraße 1, 24114 Kiel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarstudio-berry.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 431 26090940",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Trockenhaarschnitt",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen-Föhnen oder Legen",
+        "amount": 27,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen-Schneiden-Föhnen",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.haarstudio-berry.de/leistungen/",
+    "sourceUrls": [
+      "http://www.haarstudio-berry.de/",
+      "https://www.instagram.com/haarstudioberry"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.311199,
+    "lng": 10.128206,
+    "facebook": "https://www.facebook.com/pg/haarstudioberryy"
+  },
+  {
+    "id": "friseur-barthol-kiel",
+    "name": "Friseur Barthol",
+    "area": "kiel",
+    "address": "Blücherplatz 8, 24105 Kiel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.bartholccc.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 431 87151",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen / legen",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen / legen",
+        "amount": 71,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarfarbe",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kiel-friseure.de/leistungen/friseur/",
+    "sourceUrls": [
+      "https://www.kiel-friseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.342892,
+    "lng": 10.136987,
+    "facebook": "https://www.facebook.com/bartholccc"
+  },
+  {
+    "id": "wellneshair-kiel",
+    "name": "Wellneshair",
+    "area": "kiel",
+    "address": "Gutenbergstraße 11, 24116 Kiel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.wellneshair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 431 8891599",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen | Schneiden | Föhnen",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://wellnes-hair.de/preise.html",
+    "sourceUrls": [
+      "https://wellnes-hair.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.331444,
+    "lng": 10.126152,
+    "facebook": "https://www.facebook.com/WellNesHair/timeline"
+  },
+  {
+    "id": "style-time-kiel",
+    "name": "Style Time",
+    "area": "kiel",
+    "address": "Olshausenstraße 77, 24106 Kiel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://styletime-kiel.de/",
+    "bookingUrl": "https://www.studiobookr.com/style-time-71215",
+    "bookingPlatform": "other",
+    "phone": "+49 431 69660585",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen / Schneiden / Fönen",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfärbung inkl. schneiden, föhnen",
+        "amount": 108,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Neufärbung inkl. föhnen und Pflege",
+        "amount": 98,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://styletime-kiel.de/",
+    "sourceUrls": [
+      "https://styletime-kiel.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.346718,
+    "lng": 10.104873,
+    "facebook": "https://www.facebook.com/126087898789625",
+    "embed": true
+  },
+  {
+    "id": "fockscher-hair-kiel",
+    "name": "Fockscher Hair",
+    "area": "kiel",
+    "address": "Holtenauer Straße 170, 24105 Kiel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.fockscher-hair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 431 25982798",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fockscher-hair.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.340557,
+    "lng": 10.133999
+  },
+  {
+    "id": "mambo-hairclub-kiel",
+    "name": "Mambo Hairclub",
+    "area": "kiel",
+    "address": "Feldstraße 68, 24105 Kiel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.mambo-hairclub.de/",
+    "bookingUrl": "https://www.studiobookr.com/mambo-hairclub-74328",
+    "bookingPlatform": "other",
+    "phone": "+49 431 3641952",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mambo-hairclub.de/",
+      "https://www.instagram.com/mambohairclub.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.338276,
+    "lng": 10.140138,
+    "facebook": "https://www.facebook.com/mambo.hairclub.kiel",
+    "embed": true
+  },
+  {
+    "id": "star-your-hairdresser-kiel",
+    "name": "Star Your Hairdresser",
+    "area": "kiel",
+    "address": "Ringstraße 63, 24114 Kiel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://star-ihr-friseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 431 6794193",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Trockenhaarschnitt",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen oder Legen",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 44,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://star-ihr-friseur.de/preise/",
+    "sourceUrls": [
+      "https://star-ihr-friseur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.31757,
+    "lng": 10.123687
+  },
+  {
+    "id": "haarstudio-liebreiz-kiel",
+    "name": "Haarstudio Liebreiz",
+    "area": "kiel",
+    "address": "Ellerbeker Weg 137, 24147 Kiel",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://haarstudio-liebreiz.de/",
+    "bookingUrl": "https://www.studiobookr.com/salon-carolin-67330",
+    "bookingPlatform": "other",
+    "phone": "+49 431 782757",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden ,föhnen, kurz",
+        "amount": 53.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen, mittel bis Schulterlänge",
+        "amount": 58.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen, lang",
+        "amount": 69.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://haarstudio-liebreiz.de/preise/",
+    "sourceUrls": [
+      "https://haarstudio-liebreiz.de/",
+      "https://www.instagram.com/liebreiz_ihr_haarstudio_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.306084,
+    "lng": 10.177197,
+    "facebook": "https://www.facebook.com/150780628124425",
+    "embed": true
+  },
+  {
+    "id": "hairlines-kiel",
+    "name": "Hairlines",
+    "area": "kiel",
+    "address": "Feldstraße 69, 24105 Kiel",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.hairlineskiel.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 431 28907072",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairlineskiel.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.338394,
+    "lng": 10.139776
+  },
+  {
+    "id": "hair-day-kiel",
+    "name": "Hair Day",
+    "area": "kiel",
+    "address": "Rendsburger Landstraße 81, 24113 Kiel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hair-day.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/hair-day-kiel/",
+    "bookingPlatform": "treatwell",
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, selber Föhnen",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Legen oder Föhnen: kurz",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Legen oder Föhnen: kurz",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hair-day.de/leistungen/",
+    "sourceUrls": [
+      "https://www.hair-day.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.305222,
+    "lng": 10.10688,
+    "facebook": "https://www.facebook.com/309409826096298",
+    "embed": false
+  },
+  {
+    "id": "star-herren-salon-kiel",
+    "name": "Star Herren Salon",
+    "area": "kiel",
+    "address": "Elisabethstraße 30, 24143 Kiel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.starkiel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 431 7759358",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://starkiel.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.314468,
+    "lng": 10.148454,
+    "facebook": "https://www.facebook.com/1865415920376121"
+  },
+  {
+    "id": "die-haarkultur-kiel",
+    "name": "Die Haarkultur",
+    "area": "kiel",
+    "address": "Lehmberg 11, 24103 Kiel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.die-haarkultur.de",
+    "bookingUrl": "https://salonkee.de/salon/die-haarkultur?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 431 98261998",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & selber Föhnen",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Föhnen",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.die-haarkultur.de/preise/",
+    "sourceUrls": [
+      "https://www.die-haarkultur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.330227,
+    "lng": 10.130059,
+    "facebook": "https://www.facebook.com/120900667967389",
+    "embed": false
+  },
+  {
+    "id": "glanzleistung-kiel",
+    "name": "Glanzleistung",
+    "area": "kiel",
+    "address": "Dreiecksplatz 10, 24103 Kiel",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://die-glanzleistung.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 431 71946060",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "HAARSCHNITT – Rette meine Frisette",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "HAARSCHNITT & Farbe",
+        "amount": 150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://die-glanzleistung.de/preise/",
+    "sourceUrls": [
+      "https://die-glanzleistung.de",
+      "https://www.instagram.com/glanzleistung.kiel"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.328529,
+    "lng": 10.134182,
+    "facebook": "https://www.facebook.com/glanzleistung.kiel"
+  },
+  {
+    "id": "salon-haar-genau-kiel",
+    "name": "Salon Haar-Genau",
+    "area": "kiel",
+    "address": "Gartenstraße 27, 24103 Kiel",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haargenau-kiel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 431 26096754",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haargenau-kiel.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.327103,
+    "lng": 10.131292,
+    "facebook": "https://www.facebook.com/Salon-Haargenau-Kiel-113038782086247"
+  },
+  {
+    "id": "handwerk-kiel",
+    "name": "HandWerk",
+    "area": "kiel",
+    "address": "Legienstraße 28, 24103 Kiel",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.handwerkkiel.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/handwerk-0637b4e2-d5ff-4903-bacc-f3d05d712067/services?locale=de",
+    "bookingPlatform": "other",
+    "phone": "+49 152 08683415",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.handwerkkiel.de/",
+      "https://www.instagram.com/handwerkkiel"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.327278,
+    "lng": 10.131468,
+    "facebook": "https://www.facebook.com/HandWerkKiel",
+    "embed": true
+  },
+  {
+    "id": "wunschwimper-kiel",
+    "name": "Wunschwimper",
+    "area": "kiel",
+    "address": "Rathausstraße 22, 24103 Kiel",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.wunschwimper.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/380540/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 177 3190523",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wunschwimper.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.322052,
+    "lng": 10.130088,
+    "embed": true
+  },
+  {
+    "id": "herrenfriseur-ist-kiel",
+    "name": "Herrenfriseur IST",
+    "area": "kiel",
+    "address": "Elisabeth Strasse 53, 24143 Kiel",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.ist-herrenfriseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ist-herrenfriseur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.312302,
+    "lng": 10.146803
+  },
+  {
+    "id": "salon-delal-kiel",
+    "name": "Salon Delal",
+    "area": "kiel",
+    "address": "Vinetaplatz 6, 24143 Kiel",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.salon-delal.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Färben",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt",
+        "amount": 17,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Maschinenschnitt",
+        "amount": 13,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://salon-delal.de/leistungen/",
+    "sourceUrls": [
+      "https://salon-delal.de/",
+      "https://www.instagram.com/friseursalon_delal_barber"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.311085,
+    "lng": 10.146397,
+    "facebook": "https://www.facebook.com/Salon-Delal-163657520312179"
+  }
+]

@@ -1,0 +1,1485 @@
+[
+  {
+    "id": "makemebeauty-dortmund",
+    "name": "Makemebeauty",
+    "area": "dortmund",
+    "address": "Kaiserstraße 124, 44135 Dortmund",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://makemebeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 9787576",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion (Diamond peeling)",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://makemebeauty.de/",
+    "sourceUrls": [
+      "https://makemebeauty.de/",
+      "https://www.instagram.com/dortmundmakemebeauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.513329,
+    "lng": 7.485238,
+    "facebook": "https://www.facebook.com/MakeMeBeautyDortmund"
+  },
+  {
+    "id": "kosmetik-institut-dorstfeld-dortmund",
+    "name": "Kosmetik Institut Dorstfeld",
+    "area": "dortmund",
+    "address": "Wittener Straße 6, 44149 Dortmund",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.kosmetik-dorstfeld.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 2069107",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellack für Füße",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Volumenwimpern (neu)",
+        "amount": 115,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling (2)",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Mikrodermabrasion",
+        "amount": 69,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Kleine Kosmetikbehandlung (1)",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://kosmetik-dorstfeld.de/",
+    "sourceUrls": [
+      "http://kosmetik-dorstfeld.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.51228,
+    "lng": 7.423087
+  },
+  {
+    "id": "lieblingsplatz-dortmund",
+    "name": "Lieblingsplatz",
+    "area": "dortmund",
+    "address": "Berghofer Straße 187, 44269 Dortmund",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.lieblingsplatzdortmund.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 16740327",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling, Gesicht 75 min",
+        "amount": 159,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lieblingsplatzdortmund.de/preise/",
+    "sourceUrls": [
+      "https://www.lieblingsplatzdortmund.de/",
+      "https://www.instagram.com/llkalichtenberg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.476826,
+    "lng": 7.538424,
+    "facebook": "https://www.facebook.com/Lieblingsplatz-102536511169445"
+  },
+  {
+    "id": "osy-afro-salon-dortmund",
+    "name": "Osy Afro Salon",
+    "area": "dortmund",
+    "address": "Brückstraße 20, 44135 Dortmund",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.osyhair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 11255951",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.osyhair.de/",
+      "https://www.instagram.com/osyhair",
+      "https://www.tiktok.com/@osyhair"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.515568,
+    "lng": 7.466407,
+    "facebook": "https://www.facebook.com/osyhair"
+  },
+  {
+    "id": "art-et-beaute-kosmetic-dortmund",
+    "name": "Art Et Beaute Kosmetic",
+    "area": "dortmund",
+    "address": "Florenzer Weg 18, 44269 Dortmund",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.artetbeaute.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 4191071",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Kombination aus Microneedling und JetPeel",
+        "amount": 149,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://artetbeaute.de/preisliste/",
+    "sourceUrls": [
+      "https://artetbeaute.de/",
+      "https://www.instagram.com/permanentmakeup.larissa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.503975,
+    "lng": 7.530866
+  },
+  {
+    "id": "delielis-cut-dortmund",
+    "name": "Delielis Cut",
+    "area": "dortmund",
+    "address": "Lindemannstraße 23, 44137 Dortmund",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.delieli-cut.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 136094",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen & Föhnen",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "(waschen & schneiden & selber föhnen)",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 39.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.delieli-cut.de/",
+    "sourceUrls": [
+      "http://www.delieli-cut.de/",
+      "https://www.instagram.com/delielis_cut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.505096,
+    "lng": 7.451085,
+    "facebook": "https://www.facebook.com/pages/deLieLis-Cut/556506274412848"
+  },
+  {
+    "id": "beauty-parlor-belviso-dortmund",
+    "name": "Beauty Parlor Belviso",
+    "area": "dortmund",
+    "address": "Kirchhörder Straße 73, 44229 Dortmund",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.belviso.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 7273121",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://belviso.de/",
+      "https://www.instagram.com/belviso.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.459042,
+    "lng": 7.476495,
+    "facebook": "https://www.facebook.com/BelvisoKosmetik"
+  },
+  {
+    "id": "beata-dziony-kosmetikstudio-dortmund",
+    "name": "Beata Dziony Kosmetikstudio",
+    "area": "dortmund",
+    "address": "Köln-Berliner-Straße 40, 44287 Dortmund",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://beata-dziony.de/",
+    "bookingUrl": "https://www.studiobookr.com/beata-dziony-kosmetikstudio-75225",
+    "bookingPlatform": "other",
+    "phone": "+49 231 56778105",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetik-dortmund.com/",
+      "https://www.instagram.com/beata.dziony.kosmetikinstitut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.494118,
+    "lng": 7.558751,
+    "facebook": "https://www.facebook.com/beatadzionykosmetikinstitut",
+    "embed": true
+  },
+  {
+    "id": "dermiste-dortmund",
+    "name": "Dermiste",
+    "area": "dortmund",
+    "address": "Berghofer Straße 144, 44269 Dortmund",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.derm-te.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 53058203",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.derm-te.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.478378,
+    "lng": 7.532394,
+    "facebook": "https://www.facebook.com/pages/Dermis-Te-Kosmetikinstitut/397365330359479"
+  },
+  {
+    "id": "beauty-by-fatos-dortmund",
+    "name": "Beauty By Fatos",
+    "area": "dortmund",
+    "address": "Mallinckrodtstraße 1, 44145 Dortmund",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.beautybyfatos.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/beauty-by-fatos/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 151 47113301",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung Neuanlage 1:1-Technik",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung",
+        "amount": 59,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "ProFacial ca. 75 Minuten",
+        "amount": 119,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautybyfatos.de/",
+    "sourceUrls": [
+      "https://www.beautybyfatos.de/",
+      "https://www.instagram.com/_beautybyfatos_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.525963,
+    "lng": 7.47202,
+    "facebook": "https://www.facebook.com/beautybyfatos",
+    "embed": false
+  },
+  {
+    "id": "kulig-dortmund",
+    "name": "Kulig",
+    "area": "dortmund",
+    "address": "Balkenstraße 17, 44137 Dortmund",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.kulig-der-friseur-dortmund.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 577211",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kulig-der-friseur-dortmund.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.512337,
+    "lng": 7.465728,
+    "facebook": "https://www.facebook.com/Friseur-Innung-Dortmund-und-L%C3%BCnen-Kompetenz-Zentrum-Friseur-425673977616568"
+  },
+  {
+    "id": "n16-kosmetikstudio-dortmund",
+    "name": "N16 Kosmetikstudio",
+    "area": "dortmund",
+    "address": "Wambeler Hellweg 95, 44143 Dortmund",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://n16kosmetikstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 41168947",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://n16kosmetikstudio.de/",
+      "https://www.instagram.com/n16_kosmetikstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.520622,
+    "lng": 7.520262,
+    "facebook": "https://www.facebook.com/profile.php?id=100090279542830"
+  },
+  {
+    "id": "beauty-femme-by-solin-dortmund",
+    "name": "Beauty Femme By Solin",
+    "area": "dortmund",
+    "address": "Berghofer Straße 136, 44269 Dortmund",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://beautyfemmebysolin.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 5826952",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://beautyfemmebysolin.de/",
+      "https://www.instagram.com/beautyfemmebysolin"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.478485,
+    "lng": 7.531338,
+    "facebook": "https://www.facebook.com/pages/category/Beauty--Cosmetic---Personal-Care/Beauty-Femme-by-Solin-110601980489364"
+  },
+  {
+    "id": "truemetics-kosmetikstudio-dortmund",
+    "name": "truemetics Kosmetikstudio",
+    "area": "dortmund",
+    "address": "Berghofer Straße 69, 44269 Dortmund",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.truemetics.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 30064959",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre 30 min",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac Maniküre 45 min",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Clearing Facial 60min",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Relax & Glow Facial 60 min",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion 75 min",
+        "amount": 119,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.truemetics.com/preise/",
+    "sourceUrls": [
+      "https://www.truemetics.com/",
+      "https://www.instagram.com/truemetics"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.481457,
+    "lng": 7.525534,
+    "facebook": "https://www.facebook.com/truemetics"
+  },
+  {
+    "id": "schoenheitssalon-rose-dortmund",
+    "name": "Schönheitssalon Rose",
+    "area": "dortmund",
+    "address": "Kaiserstraße 75, 44135 Dortmund",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-rose.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 51341212",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetik-rose.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.513145,
+    "lng": 7.481683,
+    "facebook": "https://www.facebook.com/Sch%C3%B6nheitssalon-ROSE-192643807419405"
+  },
+  {
+    "id": "rodi-kosmetik-dortmund",
+    "name": "Rodi-kosmetik",
+    "area": "dortmund",
+    "address": "Benninghofer Straße 101, 44269 Dortmund",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.rodi-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlung",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rodi-kosmetik.de/",
+    "sourceUrls": [
+      "https://www.rodi-kosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.479595,
+    "lng": 7.50631
+  },
+  {
+    "id": "friseur-huelsmann-dortmund",
+    "name": "Friseur Hülsmann Dortmund",
+    "area": "dortmund",
+    "address": "Nußbaumweg 5, 44143 Dortmund",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.friseur-huelsmann.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 515060",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sebk68.wixstudio.com/website"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.520248,
+    "lng": 7.519656
+  },
+  {
+    "id": "b-w-haarliebhaber-dortmund",
+    "name": "B&w Haarliebhaber",
+    "area": "dortmund",
+    "address": "Betenstraße 3, 44137 Dortmund",
+    "services": [
+      "friseur",
+      "barbershop",
+      "make-up"
+    ],
+    "website": "http://www.buw-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 160 5550705",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damenschnitt",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Langhaarschnitt",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Face Framing / Balayage",
+        "amount": 82,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Herrenschnitt",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Langhaarschnitt",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Calligraphy Cut – MEN",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Tages Make Up",
+        "amount": 34,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Abend Make Up",
+        "amount": 34,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Camouflage Make Up",
+        "amount": 34,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.haarliebhaber.de/preise/",
+    "sourceUrls": [
+      "https://www.haarliebhaber.de/",
+      "https://www.instagram.com/haarliebhaber",
+      "https://www.tiktok.com/@haarliebhaber"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.513142,
+    "lng": 7.466749,
+    "facebook": "https://www.facebook.com/haarliebhaber"
+  },
+  {
+    "id": "grace-coiffure-art-dortmund",
+    "name": "Grace Coiffure Art",
+    "area": "dortmund",
+    "address": "Lindemannstraße 33, 44137 Dortmund",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.grace-coiffure.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 134142",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, stylen",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://grace-coiffure.de/leistungen/",
+    "sourceUrls": [
+      "https://grace-coiffure.de/",
+      "https://www.instagram.com/gracecoiffureart"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.504227,
+    "lng": 7.451281,
+    "facebook": "https://www.facebook.com/gracecoiffureart"
+  },
+  {
+    "id": "meggis-hairdesign-dortmund",
+    "name": "Meggis Hairdesign",
+    "area": "dortmund",
+    "address": "Hohe Straße 37, 44139 Dortmund",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.meggis-hairdesign.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 143200",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damenschnitt",
+        "amount": 58,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.meggis-hairdesign.de/",
+    "sourceUrls": [
+      "https://www.meggis-hairdesign.de/",
+      "https://www.instagram.com/meggis_intercoiffure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.506115,
+    "lng": 7.459786,
+    "facebook": "https://www.facebook.com/IntercoiffureMeggis"
+  },
+  {
+    "id": "niko-hairdesign-dortmund",
+    "name": "Niko Hairdesign",
+    "area": "dortmund",
+    "address": "Redtenbacherstraße 3, 44139 Dortmund",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.niko-hairdesign.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 105060",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haubensträhnen",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz bis 2 cm",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.niko-hairdesign.de/angebot.php",
+    "sourceUrls": [
+      "http://www.niko-hairdesign.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.505402,
+    "lng": 7.455619
+  },
+  {
+    "id": "kinkys-friseur-im-park-dortmund",
+    "name": "Kinkys Friseur im Park",
+    "area": "dortmund",
+    "address": "Rittershausstraße 32, 44137 Dortmund",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.kinkys.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 149239",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe komplett",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kinkysfriseur.jimdoweb.com/preise/",
+    "sourceUrls": [
+      "https://kinkysfriseur.jimdoweb.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.509701,
+    "lng": 7.446939,
+    "facebook": "https://www.facebook.com/164397373616051"
+  },
+  {
+    "id": "hair-trend-by-heike-dortmund",
+    "name": "Hair Trend By Heike",
+    "area": "dortmund",
+    "address": "Am Heller 1, 44289 Dortmund",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.hair-trend.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 23043389990",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hair-trend.net/",
+      "https://www.instagram.com/hairtrendbyheike"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.47472,
+    "lng": 7.599478,
+    "facebook": "https://www.facebook.com/hairtrendbyheike"
+  },
+  {
+    "id": "friseursalon-klawitter-floer-dortmund",
+    "name": "Friseursalon Klawitter-Floer",
+    "area": "dortmund",
+    "address": "Eichholzstraße 36, 44289 Dortmund",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-kf.de/",
+    "bookingUrl": "https://phorest.com/book/salons/friseursalonklawitterfloer",
+    "bookingPlatform": "other",
+    "phone": "+49 230444655",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-kf.de/",
+      "https://www.instagram.com/friseur_kf"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.477707,
+    "lng": 7.597657,
+    "facebook": "https://www.facebook.com/friseurkf",
+    "embed": true
+  },
+  {
+    "id": "ihr-friseur-kamin-dortmund",
+    "name": "Ihr Friseur Kamin",
+    "area": "dortmund",
+    "address": "Gosestraße 31, 44143 Dortmund",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://friseurkamin.com/",
+    "bookingUrl": "https://salonkee.de/salon/ihr-friseur-kamin?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 231 596650",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseurkamin.com/",
+      "https://www.instagram.com/friseurkamin_dortmund"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.523792,
+    "lng": 7.519915,
+    "facebook": "https://www.facebook.com/friseurkamin",
+    "embed": false
+  },
+  {
+    "id": "friseur-haarmadio-dortmund",
+    "name": "Friseur Haarmadio",
+    "area": "dortmund",
+    "address": "Märkische Straße 96, 44141 Dortmund",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.haarmadio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 9098987",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://haarmadio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.504501,
+    "lng": 7.476592,
+    "facebook": "https://www.facebook.com/Salon-Haarmadio-364134844032291"
+  },
+  {
+    "id": "haar-style-serpil-dortmund",
+    "name": "Haar Style Serpil",
+    "area": "dortmund",
+    "address": "Willem-Van-Vloten-Straße 33, 44263 Dortmund",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarstyleserpil.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 4948111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haarstyleserpil.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.493633,
+    "lng": 7.49643
+  },
+  {
+    "id": "haarwerk-dortmund",
+    "name": "Haarwerk",
+    "area": "dortmund",
+    "address": "Liebigstraße 46, 44139 Dortmund",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarwerk-kreuzviertel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 102222",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Selberfönen",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Fönen",
+        "amount": 30.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://haarwerk-kreuzviertel.de/?page_id=213",
+    "sourceUrls": [
+      "https://haarwerk-kreuzviertel.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.503448,
+    "lng": 7.455002
+  },
+  {
+    "id": "hair-profili-by-luigi-dortmund",
+    "name": "Hair Profili By Luigi",
+    "area": "dortmund",
+    "address": "Prinzenstraße 9, 44135 Dortmund",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.hair-profili.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hair-profili.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.511757,
+    "lng": 7.465272
+  },
+  {
+    "id": "salon-hair-kirchhoff-willems-dortmund",
+    "name": "Salon Hair Kirchhoff Willems",
+    "area": "dortmund",
+    "address": "Hoher Wall 15, 44137 Dortmund",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://salonhair.de/",
+    "bookingUrl": "https://www.studiobookr.com/hair-57528?src=camp1",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt – Kurz (Ohren frei)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt – Mittel (Bis Schulterlänge)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt – Lang (Ab Schulterlänge)",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonhair.de/preise",
+    "sourceUrls": [
+      "https://salonhair.de/",
+      "https://www.instagram.com/hair_dortmund"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.513042,
+    "lng": 7.456887,
+    "facebook": "https://www.facebook.com/salonhairdortmund",
+    "embed": true
+  },
+  {
+    "id": "surapa-thai-massage-spa-dortmund",
+    "name": "Surapa Thai Massage & Spa",
+    "area": "dortmund",
+    "address": "Hombrucher Straße 62, 44225 Dortmund",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.surapa-thai-spa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 5892515",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle Thai-Massage 60 Min",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Intensive-Öl-Massage 60 Min",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Fuß-Zonen-Massage 60 Min",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://surapa-thai-spa.de/funktionsmassagen/",
+    "sourceUrls": [
+      "https://surapa-thai-spa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.476009,
+    "lng": 7.43655,
+    "facebook": "https://www.facebook.com/107416541682311"
+  },
+  {
+    "id": "yoyos-spa-dortmund",
+    "name": "Yoyos Spa",
+    "area": "dortmund",
+    "address": "Hansastraße 101, 44137 Dortmund",
+    "services": [
+      "massage"
+    ],
+    "website": "http://yoyos-spa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 22933887",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://yoyos-spa.de/",
+      "https://www.instagram.com/yoyos_spa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.510994,
+    "lng": 7.463032,
+    "facebook": "https://www.facebook.com/YoyosSpa"
+  },
+  {
+    "id": "suphawadi-thai-massage-dortmund",
+    "name": "Suphawadi Thai-massage",
+    "area": "dortmund",
+    "address": "Hörder Bahnhofstraße 9, 44263 Dortmund",
+    "services": [
+      "massage"
+    ],
+    "website": "http://suphawadi.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 61869210",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aroma-Öl-Massage 60 Min",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Hot-Stone-Massage 60 Min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Massage komplett 60 Min",
+        "amount": 54,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://suphawadi.de/Home",
+    "sourceUrls": [
+      "https://suphawadi.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.488743,
+    "lng": 7.497668
+  },
+  {
+    "id": "deluxe-spa-center-dortmund",
+    "name": "DeLuxe Spa Center",
+    "area": "dortmund",
+    "address": "Wambeler Hellweg 118, 44143 Dortmund",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.deluxe-spacenter.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 173 8275120",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Relaxing Massage 60 Minuten",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromaöl Kerzenmassage 60 Minuten",
+        "amount": 94,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://deluxe-spacenter.de/",
+    "sourceUrls": [
+      "https://deluxe-spacenter.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.521046,
+    "lng": 7.522934,
+    "facebook": "https://www.facebook.com/deluxe.spacenter"
+  },
+  {
+    "id": "concept-de-beaute-by-cansu-dortmund",
+    "name": "Concept De Beauté By Cansu",
+    "area": "dortmund",
+    "address": "Sölder Straße 72, 44289 Dortmund",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.concept-debeaute.de/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=2896644062076131205",
+    "bookingUrl": "https://buchung.treatwell.de/ort/concept-de-beaute/",
+    "bookingPlatform": "treatwell",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial Classic",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlung",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling (Gesicht)",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.concept-debeaute.de/services-3",
+    "sourceUrls": [
+      "https://www.concept-debeaute.de/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=2896644062076131205"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.498878,
+    "lng": 7.587799,
+    "embed": true
+  },
+  {
+    "id": "thongmai-thaimassage-dortmund",
+    "name": "Thongmai Thaimassage Dortmund",
+    "area": "dortmund",
+    "address": "Harkortstraße 105, 44225 Dortmund",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thongmai.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Lomi-Lomi-Massage „The Hawaiian\" 60 Min",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Traditionelle Thai-Massage 60 Min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Hot Stone Massage 60 Min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thongmai.de/",
+    "sourceUrls": [
+      "https://www.thongmai.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.47554,
+    "lng": 7.432285
+  },
+  {
+    "id": "aloespa-dortmund",
+    "name": "AloeSpa",
+    "area": "dortmund",
+    "address": "Pastoratsweg 8, 44229 Dortmund",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.aloespa.de",
+    "bookingUrl": "https://salonkee.de/salon/aloe-spa",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 151 16058197",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aloespa.de",
+      "https://www.instagram.com/aloespa.dayspa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.456551,
+    "lng": 7.460846,
+    "facebook": "https://www.facebook.com/aloespa.dayspa",
+    "embed": false
+  },
+  {
+    "id": "barbierhk-dortmund",
+    "name": "BarbierHK",
+    "area": "dortmund",
+    "address": "Hohe Straße 84, 44139 Dortmund",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.barbierhk.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 95099229",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.barbierhk.de/",
+      "https://www.instagram.com/barbierhk"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.502388,
+    "lng": 7.459044,
+    "facebook": "https://www.facebook.com/barbierhk"
+  },
+  {
+    "id": "barbier-zone-dortmund",
+    "name": "Barbier Zone Dortmund",
+    "area": "dortmund",
+    "address": "Hörder Phoenixseeallee 162a, 44263 Dortmund",
+    "services": [
+      "friseur",
+      "barbershop",
+      "kosmetikstudio"
+    ],
+    "website": "http://Www.barbier-zone.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 13763454",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarfarbe",
+        "amount": 41,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Cut & Fresh",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Boy's Cut & Fresh",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://barbier-zone.de/",
+    "sourceUrls": [
+      "https://barbier-zone.de/",
+      "https://www.instagram.com/barbierzone",
+      "https://www.tiktok.com/@barbierzone"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.485592,
+    "lng": 7.514664,
+    "facebook": "https://www.facebook.com/profile.php?id=61554927598558"
+  },
+  {
+    "id": "nails-lashes-hair-more-by-adriane-dortmund",
+    "name": "Nails, Lashes Hair & More By Adriane",
+    "area": "dortmund",
+    "address": "Wellinghofer Straße 56, 44263 Dortmund",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://adrianebeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 39525203",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://adrianebeauty.de/",
+      "https://www.instagram.com/nails_lashes_adriane",
+      "https://www.tiktok.com/@nails_lashes_adriane"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.484196,
+    "lng": 7.496787
+  },
+  {
+    "id": "nagelstudio-kosmetik-knauer-dortmund",
+    "name": "Nagelstudio & Kosmetik Knauer",
+    "area": "dortmund",
+    "address": "Köln-Berliner Straße 3, 44287 Dortmund",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://nagelstudioundkosmetik-knauer.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 162 6002014",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkungen I",
+        "amount": 48,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://nagelstudioundkosmetik-knauer.de/leistungen/",
+    "sourceUrls": [
+      "http://nagelstudioundkosmetik-knauer.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.492287,
+    "lng": 7.556056,
+    "facebook": "https://www.facebook.com/235977389792455"
+  },
+  {
+    "id": "nagelstudio-calas-dortmund",
+    "name": "Nagelstudio Calas",
+    "area": "dortmund",
+    "address": "Plaßstraße 2, 44319 Dortmund",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nagelstudio-calas.de/kontakt/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 79900498",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nagelstudio-calas.de/kontakt/",
+      "https://www.instagram.com/calasbeautytouch"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.558079,
+    "lng": 7.581996,
+    "facebook": "https://www.facebook.com/NagelstudioCalas"
+  },
+  {
+    "id": "nagelstudio-hohe-strasse-dortmund",
+    "name": "Nagelstudio Hohe Straße",
+    "area": "dortmund",
+    "address": "Hohe Str. 53, 44139 Dortmund",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nagelstudiohohestrasse.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 37626296",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nagelstudiohohestrasse.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.505039,
+    "lng": 7.459303,
+    "facebook": "https://www.facebook.com/1408928239371557"
+  },
+  {
+    "id": "newyork-nagelstudio-indupark-dortmund",
+    "name": "Newyork Nagelstudio Indupark",
+    "area": "dortmund",
+    "address": "Wulfshofstraße 6-8, 44149 Dortmund",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 96513376",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/185568822053767"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.49485,
+    "lng": 7.371103,
+    "facebook": "https://www.facebook.com/185568822053767",
+    "openData": true
+  },
+  {
+    "id": "navy-nails-beauty-dortmund",
+    "name": "Navy Nails &Beauty",
+    "area": "dortmund",
+    "address": "Alfred-Trappen-Straße 5, 44263 Dortmund",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 231 94190330",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106275187394384"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.489891,
+    "lng": 7.501982,
+    "facebook": "https://www.facebook.com/106275187394384",
+    "openData": true
+  },
+  {
+    "id": "lashstyle-beauty-dortmund",
+    "name": "Lashstyle & Beauty",
+    "area": "dortmund",
+    "address": "Viktoriastraße 18, 44135 Dortmund",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 23344890033",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/250873918824401"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.513233,
+    "lng": 7.469569,
+    "facebook": "https://www.facebook.com/250873918824401",
+    "openData": true
+  }
+]

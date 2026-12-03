@@ -1,0 +1,929 @@
+[
+  {
+    "id": "diesein-friseure-aachen",
+    "name": "Diesein Friseure Aachen",
+    "area": "aachen",
+    "address": "Pontstraße 170, 52062 Aachen",
+    "services": [
+      "friseur",
+      "barbershop",
+      "make-up"
+    ],
+    "website": "http://www.diesein-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 4009238",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Neuhaarschnitt",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Neuhaarschnitt",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.diesein-friseure.de/preise",
+    "sourceUrls": [
+      "https://www.diesein-friseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.781006,
+    "lng": 6.079131
+  },
+  {
+    "id": "adis-hairstudio-aachen",
+    "name": "Adis Hairstudio",
+    "area": "aachen",
+    "address": "Pontstraße 98, 52062 Aachen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.adis-hairstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 3696949",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden & Föhnen",
+        "amount": 39,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen",
+        "amount": 29,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Färben",
+        "amount": 49,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.adis-hairstudio.de/preise/",
+    "sourceUrls": [
+      "https://www.adis-hairstudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.779175,
+    "lng": 6.080899
+  },
+  {
+    "id": "hairzlich-friseur-aachen",
+    "name": "Hairzlich Friseur",
+    "area": "aachen",
+    "address": "Burtscheider Markt 4, 52066 Aachen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairzlich.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 9970688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairzlich.de/home",
+      "https://www.instagram.com/hairzlich_aachen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.763638,
+    "lng": 6.092849,
+    "facebook": "https://www.facebook.com/hairzlich.aachen"
+  },
+  {
+    "id": "friseursalon-scherereien-aachen",
+    "name": "Friseursalon Scherereien",
+    "area": "aachen",
+    "address": "Rosstraße 29, 52064 Aachen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.scherereien.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 47587819",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Färben / Ansatz",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.scherereien.com/",
+    "sourceUrls": [
+      "http://www.scherereien.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.77158,
+    "lng": 6.079532
+  },
+  {
+    "id": "unikat-friseur-aachen",
+    "name": "Unikat Friseur",
+    "area": "aachen",
+    "address": "Pontstraße 66, 52062 Aachen",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.unikat-ac.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 40006869",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://unikat-ac.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.778305,
+    "lng": 6.082106
+  },
+  {
+    "id": "blickroehre-aachen",
+    "name": "Blickröhre",
+    "area": "aachen",
+    "address": "Johanniterstraße 33, 52064 Aachen",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.blickroehre.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 57902657",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 20.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, selber Föhnen",
+        "amount": 31.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://blickroehre.de/",
+    "sourceUrls": [
+      "https://blickroehre.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.77393,
+    "lng": 6.076443
+  },
+  {
+    "id": "salon-hieke-aachen",
+    "name": "Salon Hieke",
+    "area": "aachen",
+    "address": "Marktplatz 7, 52078 Aachen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-hieke.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 526534",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-hieke.de/",
+      "https://www.instagram.com/friseur_hieke"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.748638,
+    "lng": 6.164533
+  },
+  {
+    "id": "mickartz-aachen",
+    "name": "mickartz",
+    "area": "aachen",
+    "address": "Alexanderstraße 1, 52062 Aachen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.mickartz-hair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 90089992",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mickartz.de/",
+      "https://www.instagram.com/mickartzhair"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.778072,
+    "lng": 6.088022,
+    "facebook": "https://www.facebook.com/mickartzhair"
+  },
+  {
+    "id": "stueber-stueber-friseure-aachen",
+    "name": "Stüber & Stüber Friseure",
+    "area": "aachen",
+    "address": "Monheimsallee 52, 52062 Aachen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.stueber-stueber.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 90078433",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.stueber-stueber.de/",
+      "https://www.instagram.com/stueber"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.781616,
+    "lng": 6.089916,
+    "facebook": "https://www.facebook.com/stueber"
+  },
+  {
+    "id": "salon-zauberschoen-aachen",
+    "name": "Salon Zauberschön",
+    "area": "aachen",
+    "address": "Theaterstraße 63, 52062 Aachen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon-zauberschoen.de/",
+    "bookingUrl": "https://www.studiobookr.com/salon-zauberschoen-77327",
+    "bookingPlatform": "other",
+    "phone": "+49 241 57900555",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe ohne Haarschnitt",
+        "amount": 124,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Tönung/Farbe komplett ohne Haarschnitt",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Signature Damenhaarschnitt",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-zauberschoen.de/dienstleistungen-preise",
+    "sourceUrls": [
+      "https://www.salon-zauberschoen.de/",
+      "https://www.instagram.com/zauberschoen_aachen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.770298,
+    "lng": 6.093287,
+    "embed": true
+  },
+  {
+    "id": "hair-by-safi-aachen",
+    "name": "Hair by SAFI",
+    "area": "aachen",
+    "address": "Roermonder Str. 330, 52072 Aachen",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.hairbysafi.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 46808681",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden",
+        "amount": 24,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen, Legen",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hairbysafi.de/unsere-preise/",
+    "sourceUrls": [
+      "https://hairbysafi.de/",
+      "https://www.instagram.com/hairbysafi_aachen_official"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.797226,
+    "lng": 6.063368,
+    "facebook": "https://www.facebook.com/friseur.aachen"
+  },
+  {
+    "id": "cutler-haircuts-aachen",
+    "name": "Cutler-Haircuts",
+    "area": "aachen",
+    "address": "Lütticher Straße 3, 52064 Aachen",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.cutler-haircuts.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 73579",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatz bis 2 cm",
+        "amount": 46,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen Oberkopf",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen komplett",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://cutler-haircuts.de/",
+    "sourceUrls": [
+      "https://cutler-haircuts.de/",
+      "https://www.instagram.com/cutler_haircuts"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.768505,
+    "lng": 6.073812,
+    "facebook": "https://www.facebook.com/cutlerHaircuts"
+  },
+  {
+    "id": "kosmetikstudio-beauty-am-tivoli-aachen",
+    "name": "Kosmetikstudio Beauty Am Tivoli",
+    "area": "aachen",
+    "address": "Krefelder Straße 121, 52070 Aachen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.tarlan-tosifi.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 178 6160797",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling Plus",
+        "amount": 175,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 135,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tarlan-tosifi.com/preise.html",
+    "sourceUrls": [
+      "https://www.tarlan-tosifi.com/",
+      "https://www.instagram.com/beauty_am_tivoli"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.787537,
+    "lng": 6.093454,
+    "facebook": "https://www.facebook.com/KosmetikstudioAachen"
+  },
+  {
+    "id": "skincare-medical-beauty-aachen",
+    "name": "Skincare Medical Beauty",
+    "area": "aachen",
+    "address": "Adalbertstraße 49, 52062 Aachen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.skincare-medicalbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.skincare-medicalbeauty.com/",
+      "https://www.instagram.com/skincare_aachen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.775211,
+    "lng": 6.090992
+  },
+  {
+    "id": "essential-beauty-aachen",
+    "name": "Essential Beauty",
+    "area": "aachen",
+    "address": "Viehhofstraße 3, 52066 Aachen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://essential-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 171 3092403",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://essential-beauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.761196,
+    "lng": 6.093685,
+    "facebook": "https://www.facebook.com/EssentialBeautyAachen"
+  },
+  {
+    "id": "kosmetikstudio-kalliopi-ourlaki-aachen",
+    "name": "Kosmetikstudio Kalliopi Ourlaki",
+    "area": "aachen",
+    "address": "Bendelstraße 15, 52062 Aachen",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.ourlaki.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 172 3043000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ourlaki.de/",
+      "https://www.instagram.com/kosmetik_ourlaki"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.77404,
+    "lng": 6.08058,
+    "facebook": "https://www.facebook.com/KosmetikOurlaki"
+  },
+  {
+    "id": "lima-beauty-aachen",
+    "name": "LIMA Beauty Aachen",
+    "area": "aachen",
+    "address": "Jakobstraße 127, 52064 Aachen",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.lima-Beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 9588044",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lima-beauty.de/",
+      "https://www.instagram.com/lima__beauty__aachen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.771301,
+    "lng": 6.076112,
+    "facebook": "https://www.facebook.com/LIMABeautyAachen"
+  },
+  {
+    "id": "aiyara-thai-massage-und-spa-aachen",
+    "name": "Aiyara Thai Massage Und Spa",
+    "area": "aachen",
+    "address": "Seilgraben 16, 52062 Aachen",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.aiyara-thaimassage-spa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 95784354",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aiyara-thaimassage-spa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.778435,
+    "lng": 6.086703
+  },
+  {
+    "id": "sila-thai-massage-spa-aachen",
+    "name": "Sila Thai Massage & Spa",
+    "area": "aachen",
+    "address": "Brüsseler Ring 20, 52074 Aachen",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.sila-thai.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sila-thai.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.752796,
+    "lng": 6.070811,
+    "facebook": "https://www.facebook.com/silathaispa"
+  },
+  {
+    "id": "buddha-thai-massage-aachen",
+    "name": "Buddha Thai Massage",
+    "area": "aachen",
+    "address": "Harscampstraße 78, 52062 Aachen",
+    "services": [
+      "massage"
+    ],
+    "website": "http://orientalisch-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://orientalisch-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.770824,
+    "lng": 6.092284,
+    "facebook": "https://www.facebook.com/1417057975240818"
+  },
+  {
+    "id": "dok-geow-thaimassage-aachen",
+    "name": "Dok Geow Thaimassage",
+    "area": "aachen",
+    "address": "Achterstraße 14, 52062 Aachen",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.dok-geow-thaimassage.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 46816135",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dok-geow-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.781498,
+    "lng": 6.087038,
+    "facebook": "https://www.facebook.com/DokGeowThaimassage"
+  },
+  {
+    "id": "samanta-spa-thai-massage-aachen",
+    "name": "Samanta Spa Thai Massage",
+    "area": "aachen",
+    "address": "Lagerhausstraße 17, 52064 Aachen",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.samanta-spa.com/",
+    "bookingUrl": "https://samantaspathaimassage.simplybook.it/v2/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.samanta-spa.com/",
+      "https://www.instagram.com/samanta_spa_aachen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.76852,
+    "lng": 6.08896,
+    "facebook": "https://www.facebook.com/148747201649236",
+    "embed": true
+  },
+  {
+    "id": "kimmys-beauty-nagelstudios-aachen",
+    "name": "Kimmys Beauty- & Nagelstudios",
+    "area": "aachen",
+    "address": "Elsassstraße 139, 52068 Aachen",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.kimmysstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Basic",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Premium Maniküre",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "UV-Shellac Lackierung",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kimmysstudio.de/preisliste/",
+    "sourceUrls": [
+      "https://kimmysstudio.de/",
+      "https://www.instagram.com/kimmys_nagelstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.778679,
+    "lng": 6.12116,
+    "facebook": "https://www.facebook.com/kimmys.nagelstudio"
+  },
+  {
+    "id": "nails-and-cosmetic-aachen",
+    "name": "Nails And Cosmetic",
+    "area": "aachen",
+    "address": "Franzstraße 2, 52064 Aachen",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.nails-co.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 94379393",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nails-co.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.771713,
+    "lng": 6.084264
+  },
+  {
+    "id": "dream-nails-lashes-aachen",
+    "name": "Dream Nails & Lashes",
+    "area": "aachen",
+    "address": "Alexianergraben 13, 52064 Aachen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.dreamnails-aachen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 18937183",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Handshellac",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Fußshellac",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.dreamnails-aachen.de/",
+    "sourceUrls": [
+      "http://www.dreamnails-aachen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.772057,
+    "lng": 6.083568,
+    "facebook": "https://www.facebook.com/290037697778072"
+  },
+  {
+    "id": "golden-nail-aachen",
+    "name": "Golden Nail Aachen",
+    "area": "aachen",
+    "address": "Theaterstraße 62, 52062 Aachen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://ddnailstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 99773175",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ddnailstudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.770706,
+    "lng": 6.091767,
+    "facebook": "https://www.facebook.com/ddnailstudio"
+  },
+  {
+    "id": "natalias-naildesign-aachen",
+    "name": "''Natalias Naildesign''",
+    "area": "aachen",
+    "address": "Trierer Str. 380, 52078 Aachen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nataliasnaildesign.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 16016104",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nataliasnaildesign.de/leistungen/",
+    "sourceUrls": [
+      "https://www.nataliasnaildesign.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.760818,
+    "lng": 6.138531,
+    "facebook": "https://www.facebook.com/227425400690046"
+  },
+  {
+    "id": "super-nails-nagelstudio-aachen",
+    "name": "Super Nails Nagelstudio",
+    "area": "aachen",
+    "address": "Kurhausstr. 6, 52062 Aachen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.supernails-aachen.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 47588720",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Wunsch auch mit Gellack lackieren oder",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Leistungen wie Maniküre + Parafinbadmassage",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.supernails-aachen.de/unsereleistungen.html",
+    "sourceUrls": [
+      "http://www.supernails-aachen.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.776741,
+    "lng": 6.089126
+  },
+  {
+    "id": "westenstil-aachen",
+    "name": "WestenStil",
+    "area": "aachen",
+    "address": "Oppenhoffallee 173, 52066 Aachen",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.westenstil.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/westenstil-barbershop-52066-ac",
+    "bookingPlatform": "planity",
+    "phone": "+49 241 56008516",
+    "prices": [
+      {
+        "service": "barbershop",
+        "label": "Meister-Cut",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Classic Cut",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Fade",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://westenstil.de/",
+    "sourceUrls": [
+      "https://westenstil.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.770962,
+    "lng": 6.111698,
+    "facebook": "https://www.facebook.com/westenstil",
+    "embed": true
+  },
+  {
+    "id": "baderknechte-aachen",
+    "name": "Baderknechte",
+    "area": "aachen",
+    "address": "Hirschgraben 7, 52062 Aachen",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.Baderknechte.de/",
+    "bookingUrl": "https://salonkee.de/salon/deine-baderknechte",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 241 47581295",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.baderknechte.de/",
+      "https://www.instagram.com/baderknechte"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.778622,
+    "lng": 6.083984,
+    "facebook": "https://www.facebook.com/Baderknechte",
+    "embed": false
+  },
+  {
+    "id": "brander-barber-aachen",
+    "name": "Brander Barber",
+    "area": "aachen",
+    "address": "Trierer Str. 780, 52078 Aachen",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.brander-barber.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/brander-barber-52078-aachen",
+    "bookingPlatform": "planity",
+    "phone": "+49 241 46833804",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://brander-barber.de/",
+      "https://www.instagram.com/brander.barber"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.749371,
+    "lng": 6.164356,
+    "facebook": "https://www.facebook.com/branderbarber78",
+    "embed": true
+  },
+  {
+    "id": "hugo-nails-beauty-aachen",
+    "name": "HUGO Nails & Beauty",
+    "area": "aachen",
+    "address": "Kapellenstraße 6, 52066 Aachen",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 241 91990235",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/123816079284993"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.761726,
+    "lng": 6.092251,
+    "facebook": "https://www.facebook.com/123816079284993",
+    "openData": true
+  }
+]

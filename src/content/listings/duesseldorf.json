@@ -1,0 +1,3363 @@
+[
+  {
+    "id": "kosmetik-cp-institut-duesseldorf",
+    "name": "Kosmetik Cp Institut",
+    "area": "duesseldorf",
+    "address": "Oststraße 57, 40210 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-cp-institut.com/",
+    "bookingUrl": "https://www.treatwell.de/ort/kosmetik-cp-institut/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 211 362475",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetik-cp-institut.com/",
+      "https://www.instagram.com/kosmetik_cp_institut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.224751,
+    "lng": 6.787964,
+    "embed": false
+  },
+  {
+    "id": "kosmetikstudio-katerina-duesseldorf",
+    "name": "Kosmetikstudio Katerina",
+    "area": "duesseldorf",
+    "address": "Blücherstraße 29, 40477 Düsseldorf",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://kosmetik-katerina.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetik-katerina.com/",
+      "https://www.instagram.com/katerina_das_kosmetikstudio_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.239204,
+    "lng": 6.783104,
+    "facebook": "https://www.facebook.com/katerinakosmetik"
+  },
+  {
+    "id": "absolute-beauty-duesseldorf",
+    "name": "Absolute Beauty",
+    "area": "duesseldorf",
+    "address": "Gneisenaustraße 1, 40477 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.absolutebeauty-duesseldorf.de/",
+    "bookingUrl": "https://calendly.com/absolutebeauty-duesseldorf/permanent-make-up",
+    "bookingPlatform": "other",
+    "phone": "+49 211 91185466",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.absolutebeauty-duesseldorf.de/",
+      "https://www.instagram.com/absolute_beauty_duesseldorf",
+      "https://www.tiktok.com/@absolute.beauty.d"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.237007,
+    "lng": 6.780339,
+    "facebook": "https://www.facebook.com/absolutebeautyduesseldorf",
+    "embed": false
+  },
+  {
+    "id": "kutsch-duesseldorf",
+    "name": "Kutsch",
+    "area": "duesseldorf",
+    "address": "Königsallee 30, 40212 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.drkutsch.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 86299277",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 250,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://drkutsch.de/preise/",
+    "sourceUrls": [
+      "https://drkutsch.de/",
+      "https://www.instagram.com/drkatharinakutsch"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.224548,
+    "lng": 6.780056,
+    "facebook": "https://www.facebook.com/praxisdrkatharinakutsch"
+  },
+  {
+    "id": "the-face-studio-duesseldorf",
+    "name": "The Face Studio",
+    "area": "duesseldorf",
+    "address": "Moltkestraße 40, 40477 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://thefacestudio.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/the-face-studio-moltkestrasse/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 176 21941577",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Basic Aquafacial",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Premium Aquafacial",
+        "amount": 139,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thefacestudio.de/aquafacial-behandlungen/",
+    "sourceUrls": [
+      "https://www.thefacestudio.de/",
+      "https://www.instagram.com/natalia_prada_expert"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.23946,
+    "lng": 6.787393,
+    "facebook": "https://www.facebook.com/thfcstd",
+    "embed": false
+  },
+  {
+    "id": "amie-beauty-salon-duesseldorf",
+    "name": "Amie Beauty Salon Düsseldorf",
+    "area": "duesseldorf",
+    "address": "Gerresheimer Straße 130, 40233 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://Amie-beauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 174 7779393",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://amie-beauty.com/",
+      "https://www.instagram.com/amie_beautysalon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.225685,
+    "lng": 6.802902,
+    "facebook": "https://www.facebook.com/pages/category/Barber-Shop/Mayo-Hair-Salon-D%C3%BCsseldorf-210517042312503"
+  },
+  {
+    "id": "hype-beauty-and-bar-concept-duesseldorf",
+    "name": "Hype Beauty And Bar Concept",
+    "area": "duesseldorf",
+    "address": "Berliner Allee 41, 40212 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://hypebeautyandbar.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 72918638",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hypebeautyandbar.de/",
+      "https://www.instagram.com/hypebeautyandbar"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.221359,
+    "lng": 6.781894
+  },
+  {
+    "id": "kosmetikstudio-biana-petrov-duesseldorf",
+    "name": "Kosmetikstudio Biana Petrov",
+    "area": "duesseldorf",
+    "address": "Bilker Allee 237, 40215 Düsseldorf",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmebi.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 3849406",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac CND / Gellack",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Reinigung, Peeling, Ausreinigung, Abschlußpflege",
+        "amount": 47,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmebi.de/dienstleistungen.html",
+    "sourceUrls": [
+      "https://www.kosmebi.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.210762,
+    "lng": 6.781934
+  },
+  {
+    "id": "skinthings-duesseldorf",
+    "name": "Skinthings",
+    "area": "duesseldorf",
+    "address": "Rethelstraße 47, 40237 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.skinthings.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 6885886",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://skinthings.de/",
+      "https://www.instagram.com/skinthings.beautyblog"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.23283,
+    "lng": 6.798129,
+    "facebook": "https://www.facebook.com/schnitzlerconceptgmbh"
+  },
+  {
+    "id": "kosmetik-an-der-uni-duesseldorf",
+    "name": "Kosmetik An Der Uni",
+    "area": "duesseldorf",
+    "address": "Moorenstraße 2, 40225 Düsseldorf",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.kosmetikanderuni.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 318799",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Signature Hydrafacial",
+        "amount": 149,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Booster Hydrafacial",
+        "amount": 169,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Hydrafacial Ultraschall",
+        "amount": 189,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetikanderuni.de/wachsbehandlung-1",
+    "sourceUrls": [
+      "https://www.kosmetikanderuni.de/",
+      "https://www.instagram.com/kosmetik_an_der_uni"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.19862,
+    "lng": 6.782974
+  },
+  {
+    "id": "awa-beauty-salon-duesseldorf",
+    "name": "Awa Beauty Salon",
+    "area": "duesseldorf",
+    "address": "Altenbrückstraße 5, 40599 Düsseldorf",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.awa-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 69513098",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen & Schneiden & Trocknen",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Schneiden & Föhnen (Legen)",
+        "amount": 32,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Dauerwelle, Schneiden, Föhnen",
+        "amount": 63,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.awa-beauty.de/leistungen",
+    "sourceUrls": [
+      "https://www.awa-beauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.180962,
+    "lng": 6.864096
+  },
+  {
+    "id": "nizza-kosmetik-institut-duesseldorf",
+    "name": "Nizza Kosmetik-institut",
+    "area": "duesseldorf",
+    "address": "Zeppelinstraße 2, 40231 Düsseldorf",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.nizza-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 2338800",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre ohne Lack",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Aufbaulack",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Farblack",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedlingbehandlung",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aqua-Facial",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Mikrodermabrasion Behandlung",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nizza-kosmetik.de/behandlungen/",
+    "sourceUrls": [
+      "https://www.nizza-kosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.203709,
+    "lng": 6.835409
+  },
+  {
+    "id": "dermabiomedical-duesseldorf",
+    "name": "DermaBioMedical",
+    "area": "duesseldorf",
+    "address": "Grafenberger Allee 135, 40237 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.dermabiomedical.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 73162518",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dermabiomedical.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.231564,
+    "lng": 6.808071,
+    "facebook": "https://www.facebook.com/188030451329693"
+  },
+  {
+    "id": "laser-aesthetik-duesseldorf",
+    "name": "Laser ÄSthetik",
+    "area": "duesseldorf",
+    "address": "Oststraße 80, 40210 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.laser-aesthetik-institut.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 91187466",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://laser-aesthetik-institut.de/",
+      "https://www.instagram.com/laser_aesthetik",
+      "https://www.tiktok.com/@laser_aesthetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.223274,
+    "lng": 6.787259,
+    "facebook": "https://www.facebook.com/645150845654279"
+  },
+  {
+    "id": "tara-beauty-duesseldorf",
+    "name": "Tara Beauty",
+    "area": "duesseldorf",
+    "address": "Ludenberger Straße 50, 40629 Düsseldorf",
+    "services": [
+      "nagelstudio",
+      "friseur"
+    ],
+    "website": "http://www.tara-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 17092387",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.tara-beauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.240448,
+    "lng": 6.833863
+  },
+  {
+    "id": "eco-beauty-concept-studio-duesseldorf",
+    "name": "Eco Beauty Concept Studio",
+    "area": "duesseldorf",
+    "address": "Fürstenwall 179, 40215 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.ecobeautyconcept.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/eco-beauty-concept/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 162 1674439",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ecobeautyconcept.de/behandlungen/gesichtbehandlung",
+    "sourceUrls": [
+      "https://www.ecobeautyconcept.de/",
+      "https://www.instagram.com/ecobeautyconcept"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.213757,
+    "lng": 6.783571,
+    "facebook": "https://www.facebook.com/fachkosmetikerindusseldorf",
+    "embed": false
+  },
+  {
+    "id": "the-beauty-and-the-beard-duesseldorf",
+    "name": "The Beauty And The Beard",
+    "area": "duesseldorf",
+    "address": "Corneliusstraße 112, 40215 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautyandbeard.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 42642626",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Reinigung | Peeling | Ausreinigung | Maske | Pflege",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling Einzelbehandlung",
+        "amount": 169,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyandbeard.de/",
+    "sourceUrls": [
+      "https://beautyandbeard.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.210354,
+    "lng": 6.7829
+  },
+  {
+    "id": "classic-beauty-premium-kosmetik-duesseldorf",
+    "name": "Classic Beauty Premium Kosmetik",
+    "area": "duesseldorf",
+    "address": "Bilker Straße 31, 40213 Düsseldorf",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-classic-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 1593251",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetik-classic-beauty.de/",
+      "https://www.instagram.com/classic_beauty_premiumkosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.220692,
+    "lng": 6.772692
+  },
+  {
+    "id": "koe-80-kosmetik-duesseldorf",
+    "name": "Kö 80 Kosmetik",
+    "area": "duesseldorf",
+    "address": "Königsallee 80, 40212 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.koe80.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.xn--k80-sna.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.220779,
+    "lng": 6.779477
+  },
+  {
+    "id": "viktoria-s-beauty-studio-duesseldorf",
+    "name": "Viktoria's Beauty Studio",
+    "area": "duesseldorf",
+    "address": "Corneliusstraße 88, 40215 Düsseldorf",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.viktoriasbeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.viktoriasbeauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.212502,
+    "lng": 6.782916,
+    "facebook": "https://www.facebook.com/viktoriasbeauty.studio"
+  },
+  {
+    "id": "yuliskin-kosmetik-studio-duesseldorf",
+    "name": "Yuliskin Kosmetik Studio",
+    "area": "duesseldorf",
+    "address": "Benderstraße 79, 40625 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://yuliskin.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 155 66325332",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 119,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://yuliskin.de/pages/services",
+    "sourceUrls": [
+      "https://yuliskin.de/",
+      "https://www.instagram.com/yuliskin.pro"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.237934,
+    "lng": 6.852443,
+    "facebook": "https://www.facebook.com/yuliskin.de"
+  },
+  {
+    "id": "jg-beauty-lifestyle-duesseldorf",
+    "name": "JG-Beauty&Lifestyle",
+    "area": "duesseldorf",
+    "address": "Friedrichstraße 89, 40217 Düsseldorf",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.julia-gostenig.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 8822500",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung Neuanlage",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://julia-gostenig.de/preise",
+    "sourceUrls": [
+      "https://julia-gostenig.de/",
+      "https://www.instagram.com/juliagostenig"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.212017,
+    "lng": 6.776641,
+    "facebook": "https://www.facebook.com/julia.gostenig"
+  },
+  {
+    "id": "jade-institut-duesseldorf",
+    "name": "Jade Institut",
+    "area": "duesseldorf",
+    "address": "Grupellostraße 33, 40210 Düsseldorf",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.jade-institut.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 95770952",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jade-institut.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.219975,
+    "lng": 6.788344,
+    "facebook": "https://www.facebook.com/Jade-Institut-1120113581432742"
+  },
+  {
+    "id": "arteo-beauty-and-health-duesseldorf",
+    "name": "Arteo Beauty and Health",
+    "area": "duesseldorf",
+    "address": "Johannstraße 37, 40476 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://m-akbas.de/medizinische-kosmetik/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://m-akbas.de/medizinische-kosmetik/",
+      "https://www.instagram.com/arteo_praxis_dr.akbas_kollegen"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.253223,
+    "lng": 6.778291,
+    "facebook": "https://www.facebook.com/plastische.aesthetische.chirurgie.duesseldorf"
+  },
+  {
+    "id": "beauty-boutique-duesseldorf",
+    "name": "Beauty Boutique",
+    "area": "duesseldorf",
+    "address": "Herzogstraße 18, 40217 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.beauty-boutique-duesseldorf.de/",
+    "bookingUrl": "https://phorest.com/book/salons/beautyboutiqueerinmezerinmezgb",
+    "bookingPlatform": "other",
+    "phone": "+49 211 56698500",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beauty-boutique-duesseldorf.de/",
+      "https://www.instagram.com/beauty_boutique_duesseldorf_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.215752,
+    "lng": 6.77803,
+    "facebook": "https://www.facebook.com/BeautyBoutiqueDuesseldorf",
+    "embed": true
+  },
+  {
+    "id": "aesthetika-peponi-kosmetik-duesseldorf",
+    "name": "Aesthetika Peponi Kosmetik",
+    "area": "duesseldorf",
+    "address": "Birkenstraße 107, 40233 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-peponi.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 99457405",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Reinigung | Ausreinigung | Hydrierung",
+        "amount": 179,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetik-peponi.de/behandlungspreise/",
+    "sourceUrls": [
+      "https://kosmetik-peponi.de/",
+      "https://www.instagram.com/aesthetikapeponi"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.226887,
+    "lng": 6.807241,
+    "facebook": "https://www.facebook.com/Kosmetik.Peponi"
+  },
+  {
+    "id": "salon-fuer-naturkosmetik-duesseldorf",
+    "name": "Salon Für Naturkosmetik",
+    "area": "duesseldorf",
+    "address": "Franklinstraße 50, 40479 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://salonfuernaturkosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 51917495",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://salonfuernaturkosmetik.de/",
+      "https://www.instagram.com/salonfuernaturkosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.236095,
+    "lng": 6.792279,
+    "facebook": "https://www.facebook.com/salon.fuer.naturkosmetik"
+  },
+  {
+    "id": "lora-house-of-beauty-duesseldorf",
+    "name": "Lora House Of Beauty",
+    "area": "duesseldorf",
+    "address": "Hüttenstraße 30, 40215 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.lorahouseofbeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 63330112",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen",
+        "amount": 59,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfärbung",
+        "amount": 59,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.lorahouseofbeauty.de/dienstleistungen",
+    "sourceUrls": [
+      "https://www.lorahouseofbeauty.de/",
+      "https://www.instagram.com/lora_houseofbeauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.216919,
+    "lng": 6.783623
+  },
+  {
+    "id": "hautzeit-kosmetik-fachinstitut-duesseldorf",
+    "name": "Hautzeit Kosmetik Fachinstitut",
+    "area": "duesseldorf",
+    "address": "Simrockstraße 100, 40235 Düsseldorf",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.kosmetik-hautzeit.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 3017528",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetik-hautzeit.de/",
+      "https://www.instagram.com/kosmetik_hautzeit"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.238663,
+    "lng": 6.822389,
+    "facebook": "https://www.facebook.com/hautzeit.kosmetik"
+  },
+  {
+    "id": "lelux-beauty-more-duesseldorf",
+    "name": "Lelux Beauty & More",
+    "area": "duesseldorf",
+    "address": "Am Wehrhahn 52, 40211 Düsseldorf",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://leluxbeautyandmore.wixsite.com/lelux-beauty-and-mor",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 14651782",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://leluxbeautyandmore.wixsite.com/lelux-beauty-and-mor/blank-3",
+    "sourceUrls": [
+      "https://leluxbeautyandmore.wixsite.com/lelux-beauty-and-mor",
+      "https://www.instagram.com/lelux.beauty",
+      "https://www.tiktok.com/@lelux.nrw"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.228806,
+    "lng": 6.792094,
+    "facebook": "https://www.facebook.com/leluxbeautyandmoreduesseldorf"
+  },
+  {
+    "id": "kogona-das-naturkosmetikstudio-duesseldorf",
+    "name": "kogona - das naturkosmetikstudio",
+    "area": "duesseldorf",
+    "address": "Kölner Landstraße 160, 40591 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://kogona.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 23990353",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kogona.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.189457,
+    "lng": 6.817458,
+    "facebook": "https://www.facebook.com/186504394707591"
+  },
+  {
+    "id": "schoeneberg-kosmetik-duesseldorf",
+    "name": "Schöneberg Kosmetik",
+    "area": "duesseldorf",
+    "address": "Bäckerstraße 6, 40213 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.schoeneberg-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 170 9330069",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Mikrodermabrasions",
+        "amount": 79,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://schoeneberg-kosmetik.de/",
+    "sourceUrls": [
+      "https://schoeneberg-kosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.222687,
+    "lng": 6.769338,
+    "facebook": "https://www.facebook.com/SchoenebergKosmetik"
+  },
+  {
+    "id": "babor-kosmetikstudio-duesseldorf",
+    "name": "BABOR Kosmetikstudio Düsseldorf",
+    "area": "duesseldorf",
+    "address": "Königsallee 60, 40212 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-koegalerie.de/",
+    "bookingUrl": "https://www.studiobookr.com/babor-institut-koe-galerie-61686",
+    "bookingPlatform": "other",
+    "phone": "+49 211 87638735",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetik-koegalerie.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.222824,
+    "lng": 6.780663,
+    "facebook": "https://www.facebook.com/1257622547721340",
+    "embed": true
+  },
+  {
+    "id": "thara-thai-massage-duesseldorf",
+    "name": "Thara Thai Massage",
+    "area": "duesseldorf",
+    "address": "Elisabethstraße 54A, 40217 Düsseldorf",
+    "services": [
+      "massage"
+    ],
+    "website": "https://tharathai-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 60030626",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Anti-Stress-Massage 60 Min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tharathai-massage.de/massagen-preise/",
+    "sourceUrls": [
+      "https://tharathai-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.212254,
+    "lng": 6.775442
+  },
+  {
+    "id": "kalaya-thai-massage-duesseldorf",
+    "name": "Kalaya Thai Massage",
+    "area": "duesseldorf",
+    "address": "Roßstraße 37, 40476 Düsseldorf",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.kalaya-thai-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 98468698",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kalaya-thai-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.244034,
+    "lng": 6.780931
+  },
+  {
+    "id": "de-medici-movement-spa-club-duesseldorf",
+    "name": "De-medici Movement & Spa Club",
+    "area": "duesseldorf",
+    "address": "Mühlenstraße 31, 40213 Düsseldorf",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://de-medici.info/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 16092864",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Classic Facial – Gesicht · 45 Min",
+        "amount": 135,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://de-medici.info/kosmetikde/",
+    "sourceUrls": [
+      "https://de-medici.info/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.227524,
+    "lng": 6.774286
+  },
+  {
+    "id": "tuerkisches-hamam-duesseldorf",
+    "name": "Türkisches Hamam Düsseldorf",
+    "area": "duesseldorf",
+    "address": "Birkenstraße 41, 40233 Düsseldorf",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.hamam-duesseldorf.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hamam-duesseldorf.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.227287,
+    "lng": 6.802141,
+    "facebook": "https://www.facebook.com/229463760491136"
+  },
+  {
+    "id": "tomys-thai-massage-duesseldorf",
+    "name": "Tomys Thai Massage",
+    "area": "duesseldorf",
+    "address": "Corellistraße 6, 40593 Düsseldorf",
+    "services": [
+      "massage"
+    ],
+    "website": "https://tomys-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 01814800",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tomys-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.153542,
+    "lng": 6.880634
+  },
+  {
+    "id": "hammam-sahara-dusseldorf-duesseldorf",
+    "name": "Hammam Sahara Dusseldorf",
+    "area": "duesseldorf",
+    "address": "Mintropstraße 21, 40215 Düsseldorf",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.hamamsahara.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 2713321",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Rücken-Ölentspannungsmassage (20 Min)",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Ganzkörper-Ölentspannungsmassage (45 Min)",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hamamsahara.de/preise/",
+    "sourceUrls": [
+      "https://www.hamamsahara.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.218121,
+    "lng": 6.788962,
+    "facebook": "https://www.facebook.com/hamamsahara"
+  },
+  {
+    "id": "dr-med-schrammek-flagship-store-duesseldorf",
+    "name": "Dr. Med. Schrammek Flagship Store",
+    "area": "duesseldorf",
+    "address": "Benrather Straße 18, 40213 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.schrammek.de/store",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 54262800",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.schrammek.de/store/",
+      "https://www.tiktok.com/@drschrammek"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.223244,
+    "lng": 6.776098,
+    "facebook": "https://www.facebook.com/schrammek"
+  },
+  {
+    "id": "wansabai-massage-and-beauty-duesseldorf",
+    "name": "Wansabai Massage and Beauty",
+    "area": "duesseldorf",
+    "address": "Ricarda-Huch-Straße 15, 40595 Düsseldorf",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.wansabai-thaiwellness.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 52167410",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.wansabai-thaiwellness.de/",
+      "https://www.instagram.com/wansabai_thaiwellness"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.138264,
+    "lng": 6.899082,
+    "facebook": "https://www.facebook.com/wansabai.thaiwellness"
+  },
+  {
+    "id": "momentum-spa-duesseldorf",
+    "name": "Momentum Spa",
+    "area": "duesseldorf",
+    "address": "Am Bonneshof 30A, 40474 Düsseldorf",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.momentum-spa.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 5180870",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.momentum-spa.de/",
+      "https://www.instagram.com/momentum_spa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.253647,
+    "lng": 6.766606,
+    "facebook": "https://www.facebook.com/MomentumSpa"
+  },
+  {
+    "id": "optimal-face-cosmetics-duesseldorf",
+    "name": "Optimal Face Cosmetics",
+    "area": "duesseldorf",
+    "address": "Benderstr. 148, 40625 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.optimal-face.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 178 6687893",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion",
+        "amount": 118,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.optimal-face.de/leistungen/",
+    "sourceUrls": [
+      "https://www.optimal-face.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.239368,
+    "lng": 6.846156
+  },
+  {
+    "id": "sri-trang-thaimassage-duesseldorf",
+    "name": "Sri Trang Thaimassage Düsseldorf",
+    "area": "duesseldorf",
+    "address": "Pempelforter Str. 47, 40211 Düsseldorf",
+    "services": [
+      "massage"
+    ],
+    "website": "https://sri-trang-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 38737898",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sri-trang-thaimassage.de/",
+      "https://www.instagram.com/sri.trang.thaimassage",
+      "https://www.tiktok.com/@sritrangthaimassa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.228748,
+    "lng": 6.791142,
+    "facebook": "https://www.facebook.com/people/Sri-Trang-Thaimassage-Düsseldorf/100091730442006"
+  },
+  {
+    "id": "fachinstitut-fuer-anti-aging-duesseldorf",
+    "name": "Fachinstitut Für Anti-aging",
+    "area": "duesseldorf",
+    "address": "Bruchstraße 72, 40235 Düsseldorf",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-griessner.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 9723894",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetik-griessner.de:443/",
+      "https://www.instagram.com/kosmetik_griessner"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.229004,
+    "lng": 6.818753,
+    "facebook": "https://www.facebook.com/p/Kosmetik-Griessner-100070443841241"
+  },
+  {
+    "id": "thai-orchid-massage-wellness-duesseldorf",
+    "name": "Thai Orchid Massage & Wellness",
+    "area": "duesseldorf",
+    "address": "Irenenstraße 98, 40468 Düsseldorf",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.thaiorchidee-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 93891579",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.thaiorchidee-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.269032,
+    "lng": 6.777398
+  },
+  {
+    "id": "azzurro-koerpertherapie-und-massage-duesseldorf",
+    "name": "Azzurro Körpertherapie Und Massage",
+    "area": "duesseldorf",
+    "address": "Lessingstraße 7, 40227 Düsseldorf",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.azzurro-bodytherapy.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Lomi Nui / Sport Massage 1 Std",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "1 Std Lomi Nui / Sport Massage",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://azzurro-bodytherapy.com/",
+    "sourceUrls": [
+      "https://azzurro-bodytherapy.com/",
+      "https://www.instagram.com/azzurro_bodytherapy"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.216492,
+    "lng": 6.792816
+  },
+  {
+    "id": "rose-s-thai-organic-spa-duesseldorf",
+    "name": "Rose's Thai Organic Spa",
+    "area": "duesseldorf",
+    "address": "Neusser Str. 35, 40219 Düsseldorf",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.rosethaiorganicspa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 26088860",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rosethaiorganicspa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.217136,
+    "lng": 6.765553,
+    "facebook": "https://www.facebook.com/292145544277794"
+  },
+  {
+    "id": "ricks-sports-massage-duesseldorf",
+    "name": "Ricks sports massage",
+    "area": "duesseldorf",
+    "address": "Jülicher Str. 106, 40477 Düsseldorf",
+    "services": [
+      "massage"
+    ],
+    "website": "http://ricks-sport-massage.de/",
+    "bookingUrl": "http://eTermin.net/ricks-sport-massage",
+    "bookingPlatform": "other",
+    "phone": "+49 172 1867288",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ricks-sport-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.243565,
+    "lng": 6.793726,
+    "facebook": "https://www.facebook.com/170284343392862",
+    "embed": true
+  },
+  {
+    "id": "scharf-geschnitten-duesseldorf",
+    "name": "Scharf Geschnitten",
+    "area": "duesseldorf",
+    "address": "Oststraße 37, 40211 Düsseldorf",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://scharfgeschnitten.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 1708753",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.scharfgeschnitten.de/",
+      "https://www.instagram.com/scharfgeschnitten"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.225922,
+    "lng": 6.788448,
+    "facebook": "https://www.facebook.com/scharfgeschnitten"
+  },
+  {
+    "id": "metropolis-hairtrends-duesseldorf",
+    "name": "Metropolis Hairtrends",
+    "area": "duesseldorf",
+    "address": "Cäcilienstraße 12, 40597 Düsseldorf",
+    "services": [
+      "friseur",
+      "make-up"
+    ],
+    "website": "https://metropolis-hairtrends.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 9762390",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Cut & Style (Typberatung, waschen, schneiden, föhnen)",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Hair-Dry (waschen, föhnen)",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://metropolis-hairtrends.de/women-preise/",
+    "sourceUrls": [
+      "https://metropolis-hairtrends.de/",
+      "https://www.instagram.com/metropolis_hairtrends"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.164452,
+    "lng": 6.873502,
+    "facebook": "https://www.facebook.com/Metropolis-Hairtrends-216533028363567"
+  },
+  {
+    "id": "hoffmann-friseure-duesseldorf",
+    "name": "Hoffmann Friseure",
+    "area": "duesseldorf",
+    "address": "Parkstraße 5, 40477 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hoffmann-friseure.de",
+    "bookingUrl": "https://buchung.treatwell.de/ort/hoffmann-friseure/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 211 9894760",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe bis 2 cm Inoa",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Beratung / Waschen / Schneiden / Föhnen",
+        "amount": 46,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hoffmann-friseure.de/preisliste/",
+    "sourceUrls": [
+      "https://www.hoffmann-friseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.238106,
+    "lng": 6.780479,
+    "facebook": "https://www.facebook.com/JoergHoffmannDuesseldorf",
+    "embed": true
+  },
+  {
+    "id": "kinky-cutters-duesseldorf",
+    "name": "Kinky Cutters",
+    "area": "duesseldorf",
+    "address": "Roßstraße 7, 40476 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.kinkycutters.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 4409964",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kinkycutters.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.242748,
+    "lng": 6.781931,
+    "facebook": "https://www.facebook.com/536690773026059"
+  },
+  {
+    "id": "hairdesign-sammy-duesseldorf",
+    "name": "Hairdesign Sammy",
+    "area": "duesseldorf",
+    "address": "Berliner Allee 30, 40212 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.hairdesign-sammy.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairdesign-sammy.de/",
+      "https://www.instagram.com/hairdesign_sammy"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.222034,
+    "lng": 6.782778
+  },
+  {
+    "id": "hauptsache-haare-duesseldorf",
+    "name": "Hauptsache Haare",
+    "area": "duesseldorf",
+    "address": "Schwerinstraße 38, 40477 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hauptsachehaare.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 1645714",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hauptsachehaare.de/",
+      "https://www.instagram.com/hauptsache_haare_duesseldorf"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.24028,
+    "lng": 6.777929,
+    "facebook": "https://www.facebook.com/hauptsachehaareduesseldorf"
+  },
+  {
+    "id": "friseur-um-haaresbreite-duesseldorf",
+    "name": "Friseur Um Haaresbreite",
+    "area": "duesseldorf",
+    "address": "Kölner Landstraße 146, 40591 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.friseurumhaaresbreite.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 56695437",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Girls & Boys, Haarschnitt trocken",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.friseurumhaaresbreite.de/",
+    "sourceUrls": [
+      "https://www.friseurumhaaresbreite.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.19006,
+    "lng": 6.816937
+  },
+  {
+    "id": "haarverlaengerung-duesseldorf-the-secret-society-duesseldorf",
+    "name": "Haarverlängerung Düsseldorf - The Secret Society",
+    "area": "duesseldorf",
+    "address": "Oberbilker Allee 233, 40227 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://tss.hair/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 162 1571060",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe / Ansatz blondieren",
+        "amount": 79,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe komplett",
+        "amount": 119,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Oberkopf strähnen",
+        "amount": 109,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.the-secret-society.shop/",
+    "sourceUrls": [
+      "https://www.the-secret-society.shop/",
+      "https://www.instagram.com/haarverlaengerung_duesseldorf"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.210064,
+    "lng": 6.802625
+  },
+  {
+    "id": "mod-s-hair-paris-duesseldorf",
+    "name": "Mod's Hair Paris Düsseldorf",
+    "area": "duesseldorf",
+    "address": "Benrather Straße 7, 40213 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.modshair-duesseldorf.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 131808",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.modshair-duesseldorf.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.222988,
+    "lng": 6.772599,
+    "facebook": "https://www.facebook.com/1063374667058151"
+  },
+  {
+    "id": "royal-hair-style-duesseldorf",
+    "name": "Royal Hair & Style",
+    "area": "duesseldorf",
+    "address": "Jahnstraße 2C, 40215 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://royalhair-style.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 41661205",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.royalhair-style.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.217144,
+    "lng": 6.780882
+  },
+  {
+    "id": "stifs-coiffeur-duesseldorf",
+    "name": "Stifs Coiffeur",
+    "area": "duesseldorf",
+    "address": "Am Steinebrück 35, 40589 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.stifs-coiffeur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 751666",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Teilfarbe",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe komplett",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.stifs-coiffeur.de/",
+    "sourceUrls": [
+      "https://www.stifs-coiffeur.de/",
+      "https://www.instagram.com/stifs_coiffeur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.168682,
+    "lng": 6.813981,
+    "facebook": "https://www.facebook.com/stifscoiffeur"
+  },
+  {
+    "id": "image-hair-group-duesseldorf",
+    "name": "Image Hair Group",
+    "area": "duesseldorf",
+    "address": "Grafenberger Allee 340, 40235 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.imagehairgroup.de/01_1-marco-overath-friseur-duesseldorf-philosophie.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 864760",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.imagehairgroup.de/01_1-marco-overath-friseur-duesseldorf-philosophie.html",
+      "https://www.instagram.com/image_hair_group"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.238708,
+    "lng": 6.822672,
+    "facebook": "https://www.facebook.com/Image-Hair-Group-124753870907953"
+  },
+  {
+    "id": "hair-tec-duesseldorf",
+    "name": "Hair Tec",
+    "area": "duesseldorf",
+    "address": "Börchemstraße 4, 40597 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.friseur-hairtec.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 717168",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen / Schneiden / Föhnen",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen / Föhnen",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz Farbe",
+        "amount": 57,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-hairtec.com/",
+    "sourceUrls": [
+      "https://www.friseur-hairtec.com/",
+      "https://www.instagram.com/hair.tec"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.163593,
+    "lng": 6.871509,
+    "facebook": "https://www.facebook.com/HairTec"
+  },
+  {
+    "id": "favoriten-duesseldorf",
+    "name": "Favoriten",
+    "area": "duesseldorf",
+    "address": "Fürstenwall 37, 40219 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.favoriten-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 3036960",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 90,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://favoriten-friseure.de/preise/",
+    "sourceUrls": [
+      "https://favoriten-friseure.de/",
+      "https://www.instagram.com/favoritenduesseldorf"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.214821,
+    "lng": 6.767814,
+    "facebook": "https://www.facebook.com/favoritenduesseldorf"
+  },
+  {
+    "id": "golden-christos-hair-duesseldorf",
+    "name": "Golden Christos Hair",
+    "area": "duesseldorf",
+    "address": "Fürstenwall 200, 40215 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.christoshair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 99437255",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen, Styling",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 46,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.christoshair.de/deluxe_neutral_leistungen/",
+    "sourceUrls": [
+      "https://www.christoshair.de/",
+      "https://www.instagram.com/christos_hair"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.213966,
+    "lng": 6.781226,
+    "facebook": "https://www.facebook.com/805671722801742"
+  },
+  {
+    "id": "josal-hairdesign-duesseldorf",
+    "name": "Josal Hairdesign",
+    "area": "duesseldorf",
+    "address": "Aachener Str. 70a, 40223 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.josal-hairdesign.de",
+    "bookingUrl": "https://www.studiobookr.com/josalhairdesign-58735",
+    "bookingPlatform": "other",
+    "phone": "+49 211 346543",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Cut & Go – erhöhter Aufwand, selbst föhnen",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Föhnen",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Föhnen – Haarlänge ab 30 cm",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.josal-hairdesign.de/",
+    "sourceUrls": [
+      "https://www.josal-hairdesign.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.203861,
+    "lng": 6.772577,
+    "facebook": "https://www.facebook.com/1608138542791329",
+    "embed": true
+  },
+  {
+    "id": "headzoo-derfriseur-duesseldorf",
+    "name": "Headzoo.derFriseur",
+    "area": "duesseldorf",
+    "address": "Benderstraße 18, 40625 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.headzoo.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/headzoo-der-friseur-40625-dusseldorf",
+    "bookingPlatform": "planity",
+    "phone": "+49 211 283744",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzcoloration",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://headzoo.de/",
+    "sourceUrls": [
+      "https://headzoo.de/",
+      "https://www.instagram.com/headzoo.derfriseur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.237144,
+    "lng": 6.857933,
+    "facebook": "https://www.facebook.com/HeadzooderFriseur",
+    "embed": true
+  },
+  {
+    "id": "roma-hairstyling-duesseldorf",
+    "name": "Roma Hairstyling",
+    "area": "duesseldorf",
+    "address": "Heyestraße 146, 40625 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.romahairstyling.de/",
+    "bookingUrl": "https://salonkee.de/salon/roma-hairstyling?rwg_token=AFd1xnEJ08amI3nGGZU9aatkv2hdwfbrxxKQ_SnA8mBWckvRP4LXFgxjLbGft_CbDFWjWGbipmy-HSt6OLxRkte0FQMqovwWBw%3D%3D",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 211 288416",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Styling",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz + Längen",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://roma-hairstyling.de/preisliste/",
+    "sourceUrls": [
+      "https://roma-hairstyling.de/",
+      "https://www.instagram.com/romahairstyling",
+      "https://www.tiktok.com/@romahairstyling"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.224041,
+    "lng": 6.863941,
+    "facebook": "https://www.facebook.com/p/roma-hairstyling-100062981631768",
+    "embed": false
+  },
+  {
+    "id": "friseur-la-beaute-duesseldorf",
+    "name": "Friseur La Beauté",
+    "area": "duesseldorf",
+    "address": "Worringer Straße 67, 40211 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.labeautehaircenter.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 93653370",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://labeautehaircenter.com/",
+      "https://www.instagram.com/labeaute2012",
+      "https://www.tiktok.com/@aimeebeaute2"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.22591,
+    "lng": 6.796199,
+    "facebook": "https://www.facebook.com/FriseurLaBeaute"
+  },
+  {
+    "id": "haartiste-solange-caillau-duesseldorf",
+    "name": "Haartiste Solange Caillau",
+    "area": "duesseldorf",
+    "address": "Mühlengasse 6, 40213 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haartiste.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 8629580",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.haartiste.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.23,
+    "lng": 6.77557,
+    "facebook": "https://www.facebook.com/210214845659094"
+  },
+  {
+    "id": "mali-friseursalon-duesseldorf",
+    "name": "Mali Friseursalon",
+    "area": "duesseldorf",
+    "address": "Berliner Allee 26, 40212 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://malifriseursalon.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 6022525",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen | Föhnen | Styling",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen | Schneiden | Föhnen I Styling",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Damen - Farbe Ansatzfärbung",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://malifriseursalon.de/leistungen/",
+    "sourceUrls": [
+      "https://malifriseursalon.de/",
+      "https://www.tiktok.com/@mali.friseursalon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.222343,
+    "lng": 6.782858
+  },
+  {
+    "id": "friseursalon-alexia-duesseldorf",
+    "name": "Friseursalon Alexia",
+    "area": "duesseldorf",
+    "address": "Pflugstraße 2, 40470 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://friseursalon-alexia.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 627400",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseursalon-alexia.de/",
+      "https://www.instagram.com/friseursalonalexia"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.257896,
+    "lng": 6.807368,
+    "facebook": "https://www.facebook.com/FriseursalonAlexia"
+  },
+  {
+    "id": "salon-shiva-duesseldorf",
+    "name": "Salon Shiva Düsseldorf",
+    "area": "duesseldorf",
+    "address": "Marschallstraße 5, 40477 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://salonshiva.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 4920563",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonshiva.de/",
+      "https://www.instagram.com/salonshiva_dusseldorf"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.2369,
+    "lng": 6.781209,
+    "facebook": "https://www.facebook.com/Salonshiva112"
+  },
+  {
+    "id": "hair-m-pur-hair-salon-duesseldorf",
+    "name": "Hair M Pur Hair Salon",
+    "area": "duesseldorf",
+    "address": "Karolingerstraße 81, 40223 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.haarmpur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 3111789",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen & Schneiden & Föhnen",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "NEU Haarschnitt & Föhnen",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Schneiden",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://haarmpur.de/",
+    "sourceUrls": [
+      "https://haarmpur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.205288,
+    "lng": 6.773844
+  },
+  {
+    "id": "pink-hair-duesseldorf",
+    "name": "Pink Hair",
+    "area": "duesseldorf",
+    "address": "Tußmannstraße 3, 40477 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.pinkhair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 460704",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen & Schneiden",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden & Föhnen",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen & Styling",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://pinkhair.de/preisliste",
+    "sourceUrls": [
+      "https://pinkhair.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.236362,
+    "lng": 6.793918
+  },
+  {
+    "id": "tolga-toy-hairdesign-duesseldorf",
+    "name": "Tolga Toy Hairdesign",
+    "area": "duesseldorf",
+    "address": "Neusser Straße 131, 40219 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.tolgatoy.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 305688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tolgatoy.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.211891,
+    "lng": 6.763268
+  },
+  {
+    "id": "comhair-duesseldorf",
+    "name": "Comhair",
+    "area": "duesseldorf",
+    "address": "Merowingerstraße 9, 40223 Düsseldorf",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.comhairfriseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 347379",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Legen",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Kneten",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Cut & Go",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Herrenhaarschnitt",
+        "amount": 28,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://bilkcomhair.de/",
+    "sourceUrls": [
+      "https://bilkcomhair.de/",
+      "https://www.instagram.com/friseurcomhair"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.206909,
+    "lng": 6.776878
+  },
+  {
+    "id": "chaarisma-for-hair-duesseldorf",
+    "name": "Chaarisma For Hair",
+    "area": "duesseldorf",
+    "address": "Brunnenstraße 60, 40223 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.chaarismaforhair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 15927322",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzcoloration",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.chaarismaforhair.de/",
+    "sourceUrls": [
+      "http://www.chaarismaforhair.de/",
+      "https://www.instagram.com/chaarismaforhair"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.20454,
+    "lng": 6.780561,
+    "facebook": "https://www.facebook.com/Chaarisma"
+  },
+  {
+    "id": "hairlounge-by-melih-duesseldorf",
+    "name": "Hairlounge By Melih",
+    "area": "duesseldorf",
+    "address": "Talstraße 32A, 40217 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.hairlounge-by-melih.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/hairlounge-by-melih/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 211 15875622",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairlounge-by-melih.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.215813,
+    "lng": 6.778867,
+    "embed": true
+  },
+  {
+    "id": "salon-by-jf-duesseldorf",
+    "name": "Salon By Jf",
+    "area": "duesseldorf",
+    "address": "Kaiserstraße 23, 40479 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salonbyjf.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 98940911",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonbyjf.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.233868,
+    "lng": 6.778537
+  },
+  {
+    "id": "damon-ramezani-coiffeur-duesseldorf",
+    "name": "Damon Ramezani Coiffeur",
+    "area": "duesseldorf",
+    "address": "Wallstraße 30, 40213 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.damonramezani.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 86937899",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://damonramezani.com/",
+      "https://www.instagram.com/damonramezani_official"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.225006,
+    "lng": 6.775333,
+    "facebook": "https://www.facebook.com/dam.bam.52"
+  },
+  {
+    "id": "mighair-duesseldorf",
+    "name": "Mighair",
+    "area": "duesseldorf",
+    "address": "Rathelbeckstraße 314, 40627 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.mighair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 52035620",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mighair.de/",
+      "https://www.instagram.com/mighair_duesseldorf"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.208096,
+    "lng": 6.882942
+  },
+  {
+    "id": "tarantino-hairstyling-duesseldorf",
+    "name": "Tarantino Hairstyling",
+    "area": "duesseldorf",
+    "address": "Heyestraße 88, 40625 Düsseldorf",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://tarantino-hairstyling.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 1718816",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen/Föhnen",
+        "amount": 31,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt",
+        "amount": 52,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Färben",
+        "amount": 51,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Herrenhaarschnitt",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tarantino-hairstyling.de/preise/",
+    "sourceUrls": [
+      "https://www.tarantino-hairstyling.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.228031,
+    "lng": 6.861037,
+    "facebook": "https://www.facebook.com/164661310243584"
+  },
+  {
+    "id": "coiffeur-avantage-duesseldorf",
+    "name": "Coiffeur Avantage",
+    "area": "duesseldorf",
+    "address": "Nikolaus-Knopp-Platz 18, 40549 Düsseldorf",
+    "services": [
+      "nagelstudio",
+      "friseur"
+    ],
+    "website": "http://www.coiffeur-avantage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 5637660",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://coiffeur-avantage.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.232414,
+    "lng": 6.72243,
+    "facebook": "https://www.facebook.com/764870490193384"
+  },
+  {
+    "id": "hairliche-zeiten-duesseldorf",
+    "name": "Hairliche Zeiten",
+    "area": "duesseldorf",
+    "address": "Kammerrathsfeldstraße 78, 40593 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://hairliche-zeiten.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 709839",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen,Schneiden, Föhnen oder Legen Kurz",
+        "amount": 48.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen,Schneiden, Föhnen oder Legen Mittel",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen,Schneiden, Föhnen oder Legen Lang",
+        "amount": 59,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://hairliche-zeiten.de/Leistungen/",
+    "sourceUrls": [
+      "http://hairliche-zeiten.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.14994,
+    "lng": 6.876161
+  },
+  {
+    "id": "friseur-hillebrand-team-duesseldorf",
+    "name": "Friseur Hillebrand Team",
+    "area": "duesseldorf",
+    "address": "Sistenichstraße 5, 40597 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://hillebrand-team.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 713334",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Freihand Strähnen",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Folien Strähnen",
+        "amount": 46.1,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hillebrand-team.de/",
+    "sourceUrls": [
+      "https://www.hillebrand-team.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.163578,
+    "lng": 6.87213,
+    "facebook": "https://www.facebook.com/Intercoiffure-Hillebrand-Team-829190870460146"
+  },
+  {
+    "id": "mk-haarstil-duesseldorf",
+    "name": "Mk Haarstil",
+    "area": "duesseldorf",
+    "address": "Herzogstraße 24, 40217 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.mkhaarstil.de/",
+    "bookingUrl": "https://phorest.com/book/salons/mkhaarstil",
+    "bookingPlatform": "other",
+    "phone": "+49 211 3112996",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mkhaarstil.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.215752,
+    "lng": 6.778307,
+    "embed": true
+  },
+  {
+    "id": "bishair-duesseldorf",
+    "name": "BisHair",
+    "area": "duesseldorf",
+    "address": "Schadowplatz 12, 40212 Düsseldorf",
+    "services": [
+      "barbershop"
+    ],
+    "website": "https://bishair.com/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/100035719/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 211 15892423",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bishair.com/",
+      "https://www.instagram.com/bis.hair"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.226524,
+    "lng": 6.781038,
+    "facebook": "https://www.facebook.com/Bis.Hair.Barber",
+    "embed": true
+  },
+  {
+    "id": "oliver-s-hair-duesseldorf",
+    "name": "Oliver's Hair",
+    "area": "duesseldorf",
+    "address": "Oststraße 50, 40211 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.olivershair.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.oliver-schmidt-hairdesign.de/",
+      "https://www.instagram.com/olivershairstyles"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.2253,
+    "lng": 6.788524,
+    "facebook": "https://www.facebook.com/olivershairstyles"
+  },
+  {
+    "id": "hair-concept-by-nuray-duesseldorf",
+    "name": "Hair Concept By Nuray",
+    "area": "duesseldorf",
+    "address": "Herderstraße 36, 40237 Düsseldorf",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairconceptbynuray.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 726889",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 58,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen Techniken",
+        "amount": 63,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hairconceptbynuray.de/preise/",
+    "sourceUrls": [
+      "https://hairconceptbynuray.de/",
+      "https://www.instagram.com/hairconceptbynuray"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.235703,
+    "lng": 6.799694,
+    "facebook": "https://www.facebook.com/hairconceptbynuray"
+  },
+  {
+    "id": "barber-bros-duesseldorf",
+    "name": "Barber Bros",
+    "area": "duesseldorf",
+    "address": "Schloßstraße 68, 40477 Düsseldorf",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.barberbros.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 15208264",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barberbros.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.24202,
+    "lng": 6.789994
+  },
+  {
+    "id": "barberia-italiana-duesseldorf",
+    "name": "Barberia Italiana",
+    "area": "duesseldorf",
+    "address": "Heyestraße 1, 40625 Düsseldorf",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://barberia-italiana.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 90228866",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barberia-italiana.de/",
+      "https://www.instagram.com/barberiaitaliana01"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.234497,
+    "lng": 6.861517,
+    "facebook": "https://www.facebook.com/barberiaitaliana01"
+  },
+  {
+    "id": "relax-cut-dusseldorf-duesseldorf",
+    "name": "Relax Cut Dusseldorf",
+    "area": "duesseldorf",
+    "address": "Scheurenstraße 14, 40215 Düsseldorf",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://relaxcut.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 94217169",
+    "prices": [
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://relaxcut.de/",
+    "sourceUrls": [
+      "https://relaxcut.de/",
+      "https://www.instagram.com/relax_cut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.218178,
+    "lng": 6.787816,
+    "facebook": "https://www.facebook.com/profile.php?id=100079997097491"
+  },
+  {
+    "id": "chatto-barber-duesseldorf",
+    "name": "Chatto Barber",
+    "area": "duesseldorf",
+    "address": "Graf-Adolf-Straße 39, 40210 Düsseldorf",
+    "services": [
+      "barbershop"
+    ],
+    "website": "https://www.chatto-barber.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 58317543",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.chatto-barber.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.218674,
+    "lng": 6.782985
+  },
+  {
+    "id": "alessandro-nails-lashes-duesseldorf",
+    "name": "Alessandro Nails & Lashes",
+    "area": "duesseldorf",
+    "address": "Helmholtzstraße 28, 40215 Düsseldorf",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.alessandro-nails-lashes.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 3691058",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Ohne Maniküre",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Nagellack lackieren",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.alessandro-nails-lashes.de/LEISTUNGEN-PREISE/",
+    "sourceUrls": [
+      "http://www.alessandro-nails-lashes.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.214676,
+    "lng": 6.787402
+  },
+  {
+    "id": "vu-nails-duesseldorf",
+    "name": "Vu nails",
+    "area": "duesseldorf",
+    "address": "Oststraße 39, 40211 Düsseldorf",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.vunails.de",
+    "bookingUrl": "https://connect.shore.com/bookings/vu-nails-lounge/services?locale=de",
+    "bookingPlatform": "other",
+    "phone": "+49 211 93654592",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Kürzen, feilen, Shellac",
+        "amount": 31,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "BiAB Gel (dünner als Acryl/Gel, stärker als Shellac)",
+        "amount": 49,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Classic (ohne Lack)",
+        "amount": 24,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://vunails.de/preise/",
+    "sourceUrls": [
+      "https://vunails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.225773,
+    "lng": 6.788432,
+    "facebook": "https://www.facebook.com/455099894541767",
+    "embed": true
+  },
+  {
+    "id": "cosmetic-nail-spa-duesseldorf",
+    "name": "Cosmetic Nail Spa",
+    "area": "duesseldorf",
+    "address": "Fischerstraße 1, 40477 Düsseldorf",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.cosmeticnailspa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 91198161",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Basis Maniküre",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung - 1:1 Volumentechnik",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverdichtung - 2D-3D Volumentechnik",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung - Classic",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung - Regeneration",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung - Feuchtigkeit & Frische",
+        "amount": 59,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://cosmeticnailspa.de/bang-gia/",
+    "sourceUrls": [
+      "http://cosmeticnailspa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.235634,
+    "lng": 6.777806,
+    "facebook": "https://www.facebook.com/cosmeticnailspa.de"
+  },
+  {
+    "id": "annie-s-nails-duesseldorf",
+    "name": "Annie's Nails",
+    "area": "duesseldorf",
+    "address": "Nordstraße 21, 40477 Düsseldorf",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.annies-nails.de",
+    "bookingUrl": "https://www.planity.com/de-DE/annies-nails-nail-salon-40477-dusseldorf",
+    "bookingPlatform": "planity",
+    "phone": "+49 211 16459579",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Gellack",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.annies-nails.de/",
+    "sourceUrls": [
+      "https://www.annies-nails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.23616,
+    "lng": 6.77881,
+    "facebook": "https://www.facebook.com/182877088522687",
+    "embed": true
+  },
+  {
+    "id": "nails-culture-duesseldorf",
+    "name": "Nails Culture",
+    "area": "duesseldorf",
+    "address": "Graf-Adolf-Straße 23, 40212 Düsseldorf",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.nails-culture.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 13726555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nails-culture.com/",
+      "https://www.instagram.com/nails.culture"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.218723,
+    "lng": 6.781411,
+    "facebook": "https://www.facebook.com/nailsculture4you"
+  },
+  {
+    "id": "nailfactory-duesseldorf",
+    "name": "Nailfactory Düsseldorf",
+    "area": "duesseldorf",
+    "address": "Glockenstraße 24, 40476 Düsseldorf",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.Nailfactory-DUS.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 98478433",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sumupbookings.com/nailfactory-duesseldorf",
+      "https://www.instagram.com/nailfactory_duesseldorf"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.245815,
+    "lng": 6.786494,
+    "facebook": "https://www.facebook.com/nailfactorygronau"
+  },
+  {
+    "id": "fashion-nails-duesseldorf",
+    "name": "Fashion Nails",
+    "area": "duesseldorf",
+    "address": "Venloer Str. 2, 40477 Düsseldorf",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.fashion-nails.org",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 16745399",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Klarlack",
+        "amount": 19,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fashion-nails.org/",
+    "sourceUrls": [
+      "https://www.fashion-nails.org/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.237106,
+    "lng": 6.778862,
+    "facebook": "https://www.facebook.com/539482976167658"
+  },
+  {
+    "id": "nagelstudio-handwerk-duesseldorf",
+    "name": "Nagelstudio Handwerk",
+    "area": "duesseldorf",
+    "address": "Ricarda-Huch-Straße 17, 40595 Düsseldorf",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.naildesign-duesseldorf.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 3458534",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.naildesign-duesseldorf.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.138306,
+    "lng": 6.89932
+  },
+  {
+    "id": "nicnail-nagelstudio-duesseldorf",
+    "name": "Nicnail Nagelstudio - Düsseldorf",
+    "area": "duesseldorf",
+    "address": "Luisenstraße 23, 40215 Düsseldorf",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.nicnail-nagelstudio-duesseldorf.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 173 5179365",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nicnail-nagelstudio-duesseldorf.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.217274,
+    "lng": 6.779062,
+    "facebook": "https://www.facebook.com/NicNailNagelstudio"
+  },
+  {
+    "id": "mabelle-kosmetik-nagelstudio-duesseldorf",
+    "name": "MaBelle Kosmetik & Nagelstudio",
+    "area": "duesseldorf",
+    "address": "Wagnerstraße 10, 40212 Düsseldorf",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.mabelle-studio.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/mabelle-nagelstudio/",
+    "bookingPlatform": "treatwell",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mabelle-studio.de/",
+      "https://www.instagram.com/mabelledusseldorf"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.226269,
+    "lng": 6.78526,
+    "facebook": "https://www.facebook.com/mabelle.kosmetik.nagelstudio",
+    "embed": false
+  },
+  {
+    "id": "kolibri-nail-duesseldorf",
+    "name": "Kolibri Nail",
+    "area": "duesseldorf",
+    "address": "Münsterstraße 497, 40472 Düsseldorf",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.kolibri-nail.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 2957180",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit lackieren",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit CND Vinylux",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kolibrinail.de.tl/Preise.htm",
+    "sourceUrls": [
+      "https://kolibrinail.de.tl/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.260887,
+    "lng": 6.811581,
+    "facebook": "https://www.facebook.com/186893651519588"
+  },
+  {
+    "id": "nagelstudio-am-zoo-duesseldorf",
+    "name": "Nagelstudio am Zoo",
+    "area": "duesseldorf",
+    "address": "Grunerstraße 38, 40239 Düsseldorf",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nagelstudio-zoo.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 41664538",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nagelstudio-zoo.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.243565,
+    "lng": 6.800894,
+    "facebook": "https://www.facebook.com/1447579985305450"
+  },
+  {
+    "id": "tn-beauty-nails-duesseldorf",
+    "name": "TN Beauty Nails",
+    "area": "duesseldorf",
+    "address": "Morsestraße 23, 40215 Düsseldorf",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://thi-ngoc.wixsite.com/tn-beauty-nail",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Acryl / Pulver System",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thi-ngoc.wixsite.com/tn-beauty-nail",
+    "sourceUrls": [
+      "https://thi-ngoc.wixsite.com/tn-beauty-nail",
+      "https://www.instagram.com/wix"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.211582,
+    "lng": 6.783406,
+    "facebook": "https://www.facebook.com/wix"
+  },
+  {
+    "id": "tommy-nails-duesseldorf",
+    "name": "Tommy Nails",
+    "area": "duesseldorf",
+    "address": "Mauerstraße 1, 40477 Düsseldorf",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://tommynails.wordpress.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 15821805",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tommynails.wordpress.com/",
+      "https://www.instagram.com/tommynails.duesseldorf"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.240028,
+    "lng": 6.781019,
+    "facebook": "https://www.facebook.com/profile.php?id=100090592557967"
+  },
+  {
+    "id": "aquaro-die-wimpernprofis-duesseldorf",
+    "name": "Aquaro Die Wimpernprofis",
+    "area": "duesseldorf",
+    "address": "Kölner Str. 166 Erdgeschoss, 40227 Düsseldorf",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.wimpernprofis.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 77920310",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://wimpernprofis.de/",
+      "https://www.instagram.com/aquaro_diewimpernprofis"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.219612,
+    "lng": 6.800291,
+    "facebook": "https://www.facebook.com/aquarowimpernprofis"
+  },
+  {
+    "id": "sk-lashes-duesseldorf",
+    "name": "SK-Lashes",
+    "area": "duesseldorf",
+    "address": "Sandträgerweg 24, 40627 Düsseldorf",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.sk-lashes.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 17478386",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sk-lashes.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.213909,
+    "lng": 6.847445
+  },
+  {
+    "id": "let-s-beauty-lashes-duesseldorf",
+    "name": "Let's Beauty Lashes",
+    "area": "duesseldorf",
+    "address": "Jägerstraße 24, 40231 Düsseldorf",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.LetsBeauty.de/",
+    "bookingUrl": "https://www.studiobookr.com/let-s-beauty-72239",
+    "bookingPlatform": "other",
+    "phone": "+49 211 41652718",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.letsbeauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.203701,
+    "lng": 6.837644,
+    "facebook": "https://www.facebook.com/1398957176989303",
+    "embed": true
+  },
+  {
+    "id": "becker-beauty-hair-makeup-duesseldorf",
+    "name": "Becker Beauty Hair & Makeup",
+    "area": "duesseldorf",
+    "address": "Ackerstraße 152, 40233 Düsseldorf",
+    "services": [
+      "friseur",
+      "make-up"
+    ],
+    "website": "http://www.beckerbeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 95216130",
+    "prices": [
+      {
+        "service": "make-up",
+        "label": "Haare & Makeup",
+        "amount": 176,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Make up",
+        "amount": 88,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "SFX Make up auf Anfrage (Kostenfaktor)",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beckerbeauty.de/preise",
+    "sourceUrls": [
+      "https://www.beckerbeauty.de/",
+      "https://www.instagram.com/beckerbeauty.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.229721,
+    "lng": 6.806689,
+    "facebook": "https://www.facebook.com/beckerbeautyde-623503774725230"
+  },
+  {
+    "id": "luca-faceartist-duesseldorf",
+    "name": "Luca Faceartist",
+    "area": "duesseldorf",
+    "address": "Rethelstraße 32, 40237 Düsseldorf",
+    "services": [
+      "make-up"
+    ],
+    "website": "http://www.luca-faceartist.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "make-up",
+        "label": "Soft Glam Make-up",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "make-up",
+        "label": "Glow Glam Make-up & Styling",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.luca-faceartist.com/preise",
+    "sourceUrls": [
+      "https://www.luca-faceartist.com/",
+      "https://www.instagram.com/lucafaceartist"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.231674,
+    "lng": 6.798634,
+    "facebook": "https://www.facebook.com/lucafaceartist"
+  },
+  {
+    "id": "foxx-nail-bar-duesseldorf",
+    "name": "FoxX Nail Bar",
+    "area": "duesseldorf",
+    "address": "Friedrichstraße 111, 40217 Düsseldorf",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 87594957",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/206784149857978"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.21104,
+    "lng": 6.776614,
+    "facebook": "https://www.facebook.com/206784149857978",
+    "openData": true
+  },
+  {
+    "id": "city-nails-duesseldorf",
+    "name": "City Nails",
+    "area": "duesseldorf",
+    "address": "Kölner Str. 279, 40227 Düsseldorf",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 98477899",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/436950059711212"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.214306,
+    "lng": 6.8051,
+    "facebook": "https://www.facebook.com/436950059711212",
+    "openData": true
+  },
+  {
+    "id": "beauty-nails-duesseldorf",
+    "name": "Beauty & Nails",
+    "area": "duesseldorf",
+    "address": "Am Wehrhahn 40, 40211 Düsseldorf",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 211 16979660",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/181427551898451"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 51.228413,
+    "lng": 6.791123,
+    "facebook": "https://www.facebook.com/181427551898451",
+    "openData": true
+  }
+]

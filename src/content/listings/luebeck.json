@@ -1,0 +1,871 @@
+[
+  {
+    "id": "suna-thai-massage-luebeck",
+    "name": "Suna Thai Massage",
+    "area": "luebeck",
+    "address": "Kronsforder Allee 25, 23560 Lübeck",
+    "services": [
+      "massage"
+    ],
+    "website": "http://suna-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 50787696",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.suna-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.854691,
+    "lng": 10.688892
+  },
+  {
+    "id": "anlay-thaimassage-luebeck",
+    "name": "Anlay Thaimassage",
+    "area": "luebeck",
+    "address": "Wahmstraße 85, 23552 Lübeck",
+    "services": [
+      "massage"
+    ],
+    "website": "http://anlay-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 70736838",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle Thai-Massage 60 Min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aroma Ölmassage 60 Min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Hot Stone Massage 60 Min",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.anlay-thaimassage.de/preise/",
+    "sourceUrls": [
+      "https://www.anlay-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.864799,
+    "lng": 10.690359
+  },
+  {
+    "id": "pothai-home-spa-luebeck",
+    "name": "Pothai Home Spa",
+    "area": "luebeck",
+    "address": "Angelnweg 12, 23558 Lübeck",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.pothai.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 2929731",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thaimassage-pothai-luebeck.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.855358,
+    "lng": 10.659421,
+    "facebook": "https://www.facebook.com/pothai.home.spa"
+  },
+  {
+    "id": "sa-tang-thai-massage-luebeck",
+    "name": "Sa Tang Thai massage",
+    "area": "luebeck",
+    "address": "Wahmstraße 63, 23552 Lübeck",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.sa-tang-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 70798749",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sa-tang-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.864983,
+    "lng": 10.689201,
+    "facebook": "https://www.facebook.com/259171170806010"
+  },
+  {
+    "id": "massage-mobil-luebeck",
+    "name": "Massage Mobil Lübeck",
+    "area": "luebeck",
+    "address": "Moltkestr. 18, 23564 Lübeck",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.massage-mobil-luebeck.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 56611116",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massageeinheit à 25 Min",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.massage-mobil-luebeck.de/massagearten-und-preise/",
+    "sourceUrls": [
+      "https://www.massage-mobil-luebeck.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.863075,
+    "lng": 10.699671
+  },
+  {
+    "id": "bodyspirit-natuerlich-entspannende-wellnessmassage-luebeck",
+    "name": "BodySpirit - natürlich, entspannende Wellnessmassagen",
+    "area": "luebeck",
+    "address": "Mittelschlag 17, 23560 Lübeck",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.bodyspiritluebeck.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 42836172",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bodyspiritluebeck.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.821339,
+    "lng": 10.59542,
+    "facebook": "https://www.facebook.com/302302320352520"
+  },
+  {
+    "id": "friseur-josupeit-luebeck",
+    "name": "Friseur Josupeit",
+    "area": "luebeck",
+    "address": "Travemünder Allee 23A, 23568 Lübeck",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-josupeit.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 34424",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-josupeit.de/",
+      "https://www.instagram.com/friseurjosupeit"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.882847,
+    "lng": 10.703243,
+    "facebook": "https://www.facebook.com/search/top"
+  },
+  {
+    "id": "alex-hairdesign-luebeck",
+    "name": "Alex Hairdesign",
+    "area": "luebeck",
+    "address": "Fackenburger Allee 32, 23554 Lübeck",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.alexhairdesign.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 42276",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.alexhairdesign.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.871628,
+    "lng": 10.668162
+  },
+  {
+    "id": "die-haaretter-112-luebeck",
+    "name": "Die HaaRetter 112",
+    "area": "luebeck",
+    "address": "Ziegelstraße 112, 23556 Lübeck",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.die-haaretter.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 893169",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatz ab 2 cm",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz ab 5 cm",
+        "amount": 46,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://die-haaretter.de/preise/",
+    "sourceUrls": [
+      "https://die-haaretter.de/",
+      "https://www.instagram.com/diehaaretter.112"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.864399,
+    "lng": 10.654593,
+    "facebook": "https://www.facebook.com/1766557076688213"
+  },
+  {
+    "id": "hairfashion-kuecknitz-luebeck",
+    "name": "Hairfashion Kücknitz",
+    "area": "luebeck",
+    "address": "Kirchplatz 10, 23569 Lübeck",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.hairfashion-kuecknitz.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairfashion-kuecknitz.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.913445,
+    "lng": 10.804606,
+    "facebook": "https://www.facebook.com/Hairfashion-K%C3%BCcknitz-250181981769768"
+  },
+  {
+    "id": "salon-martens-luebeck",
+    "name": "Salon Martens",
+    "area": "luebeck",
+    "address": "Schwartauer Allee 19, 23554 Lübeck",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon-martens-friseur.de/",
+    "bookingUrl": "https://www.fresha.com/de/book-now/salon-martens-yflocq5o/all-offer?share&pId=1429615",
+    "bookingPlatform": "fresha",
+    "phone": "+49 451 42333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-martens-friseur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.872749,
+    "lng": 10.674125,
+    "facebook": "https://www.facebook.com/SalonMartens",
+    "embed": false
+  },
+  {
+    "id": "l-andre-friseur-luebeck",
+    "name": "L'andre Friseur",
+    "area": "luebeck",
+    "address": "Roeckstraße 50A, 23568 Lübeck",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.landrefriseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 73804",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Trockenhaarschnitt",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen/ Styling",
+        "amount": 44,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.landrefriseur.de/preis",
+    "sourceUrls": [
+      "https://www.landrefriseur.de/",
+      "https://www.instagram.com/landrefriseur",
+      "https://www.tiktok.com/@landrefriseur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.874546,
+    "lng": 10.705759,
+    "facebook": "https://www.facebook.com/LandreFriseur"
+  },
+  {
+    "id": "friseur-tina-luebeck",
+    "name": "Friseur Tina",
+    "area": "luebeck",
+    "address": "Hüxterdamm 2B, 23552 Lübeck",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-tina.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 70799686",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen / föhnen",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz bis 2 cm",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen nach Aufwand",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-tina.de/frisier-preise/",
+    "sourceUrls": [
+      "https://www.friseur-tina.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.864716,
+    "lng": 10.693705
+  },
+  {
+    "id": "gildhorn-intercoiffure-luebeck",
+    "name": "GILDHORN Intercoiffure",
+    "area": "luebeck",
+    "address": "Arnimstraße 45A, 23566 Lübeck",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.gildhorn.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 61127598",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.gildhorn.de/",
+      "https://www.instagram.com/gildhorn_intercoiffure_luebeck"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.874458,
+    "lng": 10.718357,
+    "facebook": "https://www.facebook.com/Friseur.Luebeck"
+  },
+  {
+    "id": "frisurenhandwerk-luebeck",
+    "name": "Frisurenhandwerk Lübeck",
+    "area": "luebeck",
+    "address": "Ratzeburger Allee 53A, 23562 Lübeck",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.frisurenhandwerk-luebeck.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 596664",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.frisurenhandwerk-luebeck.de/",
+      "https://www.instagram.com/frisurenhandwerk.luebeck"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.848991,
+    "lng": 10.706573,
+    "facebook": "https://www.facebook.com/475924472437318"
+  },
+  {
+    "id": "die-friseurmeister-luebeck",
+    "name": "Die Friseurmeister",
+    "area": "luebeck",
+    "address": "Kronsforder Allee 42A, 23560 Lübeck",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://beautymaster-luebeck.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 56878",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen (kurz)",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen (lang)",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen nach Dauerwelle",
+        "amount": 111,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautymaster-luebeck.de/preise/",
+    "sourceUrls": [
+      "https://beautymaster-luebeck.de/",
+      "https://www.instagram.com/hair_design_beauty_master",
+      "https://www.tiktok.com/@hardegsenbeautymaster"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.850109,
+    "lng": 10.686522
+  },
+  {
+    "id": "lcn-beauty-center-luebeck",
+    "name": "Lcn Beauty Center",
+    "area": "luebeck",
+    "address": "Mengstraße 10, 23552 Lübeck",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.lcn-beauty-center.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 6933725",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Intensives Versiegelungssystem mit klarem Gellack",
+        "amount": 37,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.lcn-beauty-center.de/NAGEL-PFLEGE/",
+    "sourceUrls": [
+      "http://www.lcn-beauty-center.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.868347,
+    "lng": 10.685082,
+    "facebook": "https://www.facebook.com/dasbrauthausluebeck"
+  },
+  {
+    "id": "beautyway-aesthetik-zentrum-luebeck",
+    "name": "Beautyway Ästhetik Zentrum Lübeck",
+    "area": "luebeck",
+    "address": "Schlutuper Straße 8, 23566 Lübeck",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://beautyway-luebeck.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/beautyway-aesthetik-zentrum/services?locale=de",
+    "bookingPlatform": "other",
+    "phone": "+49 451 58594000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautyway-luebeck.de/",
+      "https://www.instagram.com/beautywayzentrum.luebeck"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.864338,
+    "lng": 10.721411,
+    "facebook": "https://www.facebook.com/beautywayzentrum",
+    "embed": true
+  },
+  {
+    "id": "beauty-concept-spa-luebeck",
+    "name": "Beauty Concept Spa",
+    "area": "luebeck",
+    "address": "Bernsteindreherweg 2, 23556 Lübeck",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.beauty-concept-hl.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 29288933",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "50 Minuten Ganzkörpermassage",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Dauer: 60 Minuten Ganzkörpermassage",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "60 Minuten Ganzkörpermassage",
+        "amount": 129,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beauty-concept-hl.de/massagen-5/",
+    "sourceUrls": [
+      "https://www.beauty-concept-hl.de",
+      "https://www.instagram.com/beauty_concept_spa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.869537,
+    "lng": 10.616945,
+    "facebook": "https://www.facebook.com/beautyconceptspa"
+  },
+  {
+    "id": "kosmetik-im-citti-park-luebeck",
+    "name": "Kosmetik im Citti Park",
+    "area": "luebeck",
+    "address": "Herrenholz 14, 23556 Lübeck",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-im-cittipark.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 49059434",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetik-im-cittipark.com/",
+      "https://www.instagram.com/kosmetikimcittipark"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.858036,
+    "lng": 10.62848,
+    "facebook": "https://www.facebook.com/Kosmetik-im-Citti-Park-L%C3%BCbeck-600490903796686"
+  },
+  {
+    "id": "biancas-luebeck",
+    "name": "BiancaS",
+    "area": "luebeck",
+    "address": "Engelsgrube 53, 23552 Lübeck",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.bianca-s.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 48997294",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Trockenhaarschnitt",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Föhnen",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlung",
+        "amount": 67,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bianca-s.de/leistungen/",
+    "sourceUrls": [
+      "https://www.bianca-s.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.871773,
+    "lng": 10.685804,
+    "facebook": "https://www.facebook.com/317815218291075"
+  },
+  {
+    "id": "beautyeffect-luebeck",
+    "name": "Beautyeffect",
+    "area": "luebeck",
+    "address": "Pommernring 51, 23569 Lübeck",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.beautyeffect-luebeck.de/impressum",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyeffect-luebeck.de/impressum",
+      "https://www.instagram.com/katja_beautyeffect"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.918198,
+    "lng": 10.824656,
+    "facebook": "https://www.facebook.com/BeautyEffectbyKatja"
+  },
+  {
+    "id": "auszeit-kosmetik-luebeck",
+    "name": "Auszeit Kosmetik Lübeck",
+    "area": "luebeck",
+    "address": "Prassekstraße 2, 23566 Lübeck",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.auszeit-luebeck.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 173 9263409",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial -Tiefenreinigung 2.0 80 min",
+        "amount": 125,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.auszeit-luebeck.de/behandlungen/",
+    "sourceUrls": [
+      "https://www.auszeit-luebeck.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.873089,
+    "lng": 10.724832
+  },
+  {
+    "id": "eva-kosmetikstudio-luebeck",
+    "name": "EVA Kosmetikstudio Lübeck",
+    "area": "luebeck",
+    "address": "Kastanienallee 38, 23562 Lübeck",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://eva-kosmetikstudio-luebeck.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 14031290",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://eva-kosmetikstudio-luebeck.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.84433,
+    "lng": 10.700293,
+    "facebook": "https://www.facebook.com/876734282445301"
+  },
+  {
+    "id": "elisa-beauty-luebeck",
+    "name": "Elisa Beauty",
+    "area": "luebeck",
+    "address": "Ritterstraße 13, 23558 Lübeck",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "https://elisa-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 20062139",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen/Föhnen - kurz -",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen/Föhnen oder Legen - kurz -",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe / Tönung - kurz",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://elisa-beauty.de/frisuren-preise",
+    "sourceUrls": [
+      "https://elisa-beauty.de/",
+      "https://www.instagram.com/elisa.beauty.luebeck"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.866837,
+    "lng": 10.662443,
+    "facebook": "https://www.facebook.com/ElisaBeautyLuebeck"
+  },
+  {
+    "id": "faceglow-luebeck",
+    "name": "Faceglow",
+    "area": "luebeck",
+    "address": "Kronsforder Landstraße 78, 23560 Lübeck",
+    "services": [
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.faceglow.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 3475709",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.faceglow.de/",
+      "https://www.instagram.com/faceglow_kosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.829105,
+    "lng": 10.657223
+  },
+  {
+    "id": "beautygram-institut-fuer-schoenheit-luebeck",
+    "name": "Beautygram Institut Für Schönheit",
+    "area": "luebeck",
+    "address": "Schwartauer Allee 4, 23554 Lübeck",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.Beautygram.pro/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 172 3601247",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautygram.pro/",
+      "https://www.instagram.com/beautygram__pro"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.869656,
+    "lng": 10.672471,
+    "facebook": "https://www.facebook.com/Beautygram-101464614607130"
+  },
+  {
+    "id": "cp-kosmetik-luebeck",
+    "name": "CP-Kosmetik",
+    "area": "luebeck",
+    "address": "Grönlandstraße 70, 23570 Lübeck",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.cp-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 172 5267550",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.cp-kosmetik.de/",
+      "https://www.instagram.com/christianekylvag"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.966801,
+    "lng": 10.857893,
+    "facebook": "https://www.facebook.com/christianekylvag"
+  },
+  {
+    "id": "lash-magic-wimpernstudio-luebeck",
+    "name": "Lash Magic Wimpernstudio",
+    "area": "luebeck",
+    "address": "Mühlenbrücke 4, 23552 Lübeck",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "https://lash-magic.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/lash-magic-wimpernstudio-maggy-jaros/services?locale=de&origin=standalone",
+    "bookingPlatform": "other",
+    "phone": "+49 176 24224957",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lash-magic.de/",
+      "https://www.instagram.com/lash_magic_wimpernstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.861176,
+    "lng": 10.689044,
+    "facebook": "https://www.facebook.com/lashmagicwimpernstudio",
+    "embed": true
+  },
+  {
+    "id": "happynailsundfriseursalon-in-der-muehlenstrasse-luebeck",
+    "name": "Happynailsundfriseursalon in der Mühlenstraße",
+    "area": "luebeck",
+    "address": "Mühlenstraße 17, 23552 Lübeck",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 3708696",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103671531821379"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.863949,
+    "lng": 10.686119,
+    "facebook": "https://www.facebook.com/103671531821379",
+    "openData": true
+  },
+  {
+    "id": "new-york-nails-luebeck",
+    "name": "New York Nails Lübeck",
+    "area": "luebeck",
+    "address": "Sandstraße 1, 23552 Lübeck",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 451 3969105",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/301612266703125"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 53.865444,
+    "lng": 10.686059,
+    "facebook": "https://www.facebook.com/301612266703125",
+    "openData": true
+  }
+]

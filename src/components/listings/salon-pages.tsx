@@ -20,6 +20,7 @@ const T = {
   vi: { title: "Xem trang của tiệm", website: "Website", open: "Mở trong tab mới", noFrame: "Website của tiệm chỉ xem được trên trang riêng.", openSite: "Mở website của tiệm" },
   en: { title: "See the salon's pages", website: "Website", open: "Open in a new tab", noFrame: "The salon's website can only be viewed on its own page.", openSite: "Open the salon's website" },
   fi: { title: "Salongin omat sivut", website: "Verkkosivut", open: "Avaa uuteen välilehteen", noFrame: "Salongin verkkosivut näkyvät vain omalla sivullaan.", openSite: "Avaa salongin verkkosivut" },
+  de: { title: "Seiten des Salons", website: "Website", open: "In neuem Tab öffnen", noFrame: "Die Website des Salons lässt sich nur auf ihrer eigenen Seite ansehen.", openSite: "Website des Salons öffnen" },
 } as const;
 const EVENT = { facebook: "fb", tiktok: "tt", instagram: "ig", website: "out" } as const;
 

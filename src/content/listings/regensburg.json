@@ -1,0 +1,1101 @@
+[
+  {
+    "id": "friseur-reitter-regensburg",
+    "name": "Friseur Reitter",
+    "area": "regensburg",
+    "address": "Weichser Weg 5, 93059 Regensburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-reitter.de",
+    "bookingUrl": "https://www.salonkee.de/salon/friseur-reitter?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 941 401738",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Cut & Go: Waschen, Schneiden (selber fönen)",
+        "amount": 49,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 48,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://friseur-reitter.de/",
+    "sourceUrls": [
+      "https://friseur-reitter.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.0261,
+    "lng": 12.115627,
+    "facebook": "https://www.facebook.com/friseurreitter.de/timeline",
+    "embed": false
+  },
+  {
+    "id": "brandt-friseure-regensburg",
+    "name": "Brandt Friseure",
+    "area": "regensburg",
+    "address": "Kumpfmühler Straße 11, 93047 Regensburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.brandt-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 561877",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.brandt-friseure.de/",
+      "https://www.instagram.com/brandtfriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.013283,
+    "lng": 12.088518,
+    "facebook": "https://www.facebook.com/Brandt-Friseure-184130518298746"
+  },
+  {
+    "id": "friseur-wagmueller-viereimergasse-regensburg",
+    "name": "Friseur Wagmüller Viereimergasse",
+    "area": "regensburg",
+    "address": "Viereimergasse 1, 93047 Regensburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.wagmueller.com/",
+    "bookingUrl": "https://phorest.com/book/salons/friseurwagmueller1",
+    "bookingPlatform": "other",
+    "phone": "+49 941 55610",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wagmueller.com/",
+      "https://www.instagram.com/friseur_wagmueller_regensburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.016937,
+    "lng": 12.097902,
+    "facebook": "https://www.facebook.com/friseurwagmueller",
+    "embed": true
+  },
+  {
+    "id": "besi-buki-friseursalon-regensburg",
+    "name": "Besi-Buki Friseursalon",
+    "area": "regensburg",
+    "address": "Isarstraße 5, 93057 Regensburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.besi-buki.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 41494",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 46,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen, Legen",
+        "amount": 36,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden",
+        "amount": 39,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://besi-buki.de/preise/",
+    "sourceUrls": [
+      "https://besi-buki.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.033714,
+    "lng": 12.11415,
+    "facebook": "https://www.facebook.com/1091451657619375"
+  },
+  {
+    "id": "ohlala-haare-regensburg",
+    "name": "Ohlala Haare",
+    "area": "regensburg",
+    "address": "Grasgasse 1, 93047 Regensburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://ohlala-haare.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 87834481",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarfarbe solo",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://ohlala-haare.de/",
+    "sourceUrls": [
+      "https://ohlala-haare.de/",
+      "https://www.instagram.com/ohlala_haare"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.016033,
+    "lng": 12.098519,
+    "facebook": "https://www.facebook.com/OHLALA_Haare-302633550377464"
+  },
+  {
+    "id": "hair-by-evelyn-regensburg",
+    "name": "Hair By Evelyn",
+    "area": "regensburg",
+    "address": "Frobenius-Forster-Straße 6, 93055 Regensburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.hair-by-evelyn.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 20915446",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen + Föhnen : kurz",
+        "amount": 21.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Messerhaarschnitt : kurz",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Wash and Go + selber föhnen kurz",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hair-by-evelyn.de/preislisten",
+    "sourceUrls": [
+      "https://www.hair-by-evelyn.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.02335,
+    "lng": 12.14631
+  },
+  {
+    "id": "art-of-hair-regensburg",
+    "name": "Art of hair Regensburg",
+    "area": "regensburg",
+    "address": "Prüfeninger Straße 61, 93049 Regensburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.artofhair-regensburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 21982",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://artofhair-regensburg.de/",
+      "https://www.instagram.com/artofhair_regensburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.016399,
+    "lng": 12.071718,
+    "facebook": "https://www.facebook.com/artofhairregensburg"
+  },
+  {
+    "id": "friseursalon-bronold-regensburg",
+    "name": "Friseursalon Bronold",
+    "area": "regensburg",
+    "address": "Isarstraße 19A, 93057 Regensburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseursalon-bronold.de",
+    "bookingUrl": "https://www.studiobookr.com/friseursalon-bronold-38798",
+    "bookingPlatform": "other",
+    "phone": "+49 941 40759",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://friseursalon-bronold.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.034016,
+    "lng": 12.118523,
+    "facebook": "https://www.facebook.com/280997702048674",
+    "embed": true
+  },
+  {
+    "id": "haarstudio-basel-regensburg",
+    "name": "Haarstudio Basel",
+    "area": "regensburg",
+    "address": "Baumhackergasse 1, 93047 Regensburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarstudio-basel.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 51503",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://haarstudio-basel.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.021034,
+    "lng": 12.094316,
+    "facebook": "https://www.facebook.com/485401254842618"
+  },
+  {
+    "id": "scherenschwester-regensburg",
+    "name": "Scherenschwester",
+    "area": "regensburg",
+    "address": "St.-Albans-Gasse 2, 93047 Regensburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.scherenschwester.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 59935222",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.scherenschwester.de/preise---leistungen.html",
+    "sourceUrls": [
+      "http://www.scherenschwester.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.021374,
+    "lng": 12.092192,
+    "facebook": "https://www.facebook.com/pg/Scherenschwester"
+  },
+  {
+    "id": "iconic-hair-regensburg",
+    "name": "Iconic Hair",
+    "area": "regensburg",
+    "address": "Unter den Schwibbögen 11, 93047 Regensburg",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://iconichair.de/",
+    "bookingUrl": "https://salonkee.de/salon/iconic-hair?lang=de",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 941 63088011",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe mit Schnitt und Föhnen",
+        "amount": 181,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Herrenhaarschnitt",
+        "amount": 43,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.iconichair.de/",
+    "sourceUrls": [
+      "https://www.iconichair.de/",
+      "https://www.instagram.com/iconichair.rgbg",
+      "https://www.tiktok.com/@iconichair.rgbg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.020275,
+    "lng": 12.09873,
+    "facebook": "https://www.facebook.com/109946708737453",
+    "embed": false
+  },
+  {
+    "id": "formschoen-friseure-regensburg",
+    "name": "Formschön Friseure",
+    "area": "regensburg",
+    "address": "Rote-Hahnen-Gasse 1A, 93047 Regensburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.formschoen-friseure.de/",
+    "bookingUrl": "https://www.phorest.com/salon/formschoenfriseure",
+    "bookingPlatform": "other",
+    "phone": "+49 941 59999529",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Coloration Ansatz",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen halber Kopf",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.formschoen-friseure.de/service-und-preise",
+    "sourceUrls": [
+      "https://www.formschoen-friseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.019161,
+    "lng": 12.093263,
+    "facebook": "https://www.facebook.com/111757657162621",
+    "embed": true
+  },
+  {
+    "id": "my-thai-massage-regensburg",
+    "name": "My Thai Massage Regensburg",
+    "area": "regensburg",
+    "address": "Ziegetsdorfer Straße 115, 93051 Regensburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.mythai-regensburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 83069569",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "MUSCHEL MASSAGE 60 Minuten",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "MASSAGE 60 Minuten",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mythai-regensburg.de/preise-aktionen",
+    "sourceUrls": [
+      "https://www.mythai-regensburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.010437,
+    "lng": 12.058322
+  },
+  {
+    "id": "wax-and-sugar-regensburg",
+    "name": "Wax And Sugar",
+    "area": "regensburg",
+    "address": "Schwanenplatz 1, 93047 Regensburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.waxandsugar.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 38135310",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.waxandsugar.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.018845,
+    "lng": 12.10239
+  },
+  {
+    "id": "shape-of-you-regensburg",
+    "name": "Shape Of You",
+    "area": "regensburg",
+    "address": "Aussiger Straße 14, 93057 Regensburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.shapeofyou.fit/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 89971129",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.shapeofyou.fit/",
+      "https://www.instagram.com/shapeofyou_regensburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.04142,
+    "lng": 12.122774,
+    "facebook": "https://www.facebook.com/profile.php?id=100089330772093"
+  },
+  {
+    "id": "day-spa-regensburg",
+    "name": "Day Spa Regensburg",
+    "area": "regensburg",
+    "address": "Weiße-Hahnen-Gasse 5, 93047 Regensburg",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.dayspa-regensburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 5865717",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dayspa-regensburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.020454,
+    "lng": 12.09781
+  },
+  {
+    "id": "thaimassage-orchid-regenbsurg-regensburg",
+    "name": "Thaimassage Orchid Regenbsurg",
+    "area": "regensburg",
+    "address": "Obere Bachgasse 12, 93047 Regensburg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://siam-orchid.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://siam-orchid.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.017639,
+    "lng": 12.094574,
+    "facebook": "https://www.facebook.com/profile.php?id=100057688157319"
+  },
+  {
+    "id": "suriyothai-thai-massage-praison-eder-regensburg",
+    "name": "Suriyothai Thai Massage Praison Eder",
+    "area": "regensburg",
+    "address": "Grasgasse 8, 93047 Regensburg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://suriyothai.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 20193474",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Ganzkörpermassage 60 Min.",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Hot Stone Massage 60 Min. 90 Min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Hot Stone Massage 60 Min.",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://suriyothai.de/",
+    "sourceUrls": [
+      "https://suriyothai.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.015751,
+    "lng": 12.098744
+  },
+  {
+    "id": "medical-wellness-regensburg",
+    "name": "Medical Wellness",
+    "area": "regensburg",
+    "address": "Metzer Str. 3, 93057 Regensburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.wellness-regensburg.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 28048236",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "REVIDERM Mikrodermabrasion",
+        "amount": 99,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Classic Grundbehandlung ohne MDA",
+        "amount": 99,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "PCA Peel Intense mit Mikrodermabrasion",
+        "amount": 145,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.wellness-regensburg.com/",
+    "sourceUrls": [
+      "https://www.wellness-regensburg.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.039894,
+    "lng": 12.130233,
+    "facebook": "https://www.facebook.com/436901669764678"
+  },
+  {
+    "id": "chang-thai-massage-regensburg",
+    "name": "Chang Thai Massage",
+    "area": "regensburg",
+    "address": "Prüfeninger Str. 74, 93049 Regensburg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://chang-massage.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 37805730",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Ganzkörper Relax Massage 30 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Hotstone | Kräuterstempel Massage 30 min",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://chang-massage.de",
+    "sourceUrls": [
+      "https://chang-massage.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.016026,
+    "lng": 12.067149,
+    "facebook": "https://www.facebook.com/106746799435040"
+  },
+  {
+    "id": "n-w-nagelstudio-regensburg",
+    "name": "N&w Nagelstudio",
+    "area": "regensburg",
+    "address": "Maximilian-Karl-Straße 1, 93051 Regensburg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.nw-nagelstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellac",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 21,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Nagellack lackieren",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Neuanlage 3D-Technik",
+        "amount": 135,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nw-nagelstudio.de/preise/",
+    "sourceUrls": [
+      "https://www.nw-nagelstudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.004025,
+    "lng": 12.086492
+  },
+  {
+    "id": "nagelstudio-green-nails-beauty-regensburg",
+    "name": "Nagelstudio Green Nails & Beauty",
+    "area": "regensburg",
+    "address": "Glockengasse 5, 93047 Regensburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.greennails.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 89966862",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.greennails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.01918,
+    "lng": 12.092006,
+    "facebook": "https://www.facebook.com/544834212213518"
+  },
+  {
+    "id": "hands-up-nagel-kosmetikstudio-regensburg",
+    "name": "Hands!Up Nagel-/Kosmetikstudio",
+    "area": "regensburg",
+    "address": "Jakobstr. 7, 93047 Regensburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://handsup-regensburg.info/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.handsup-regensburg.info/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.018768,
+    "lng": 12.087389,
+    "facebook": "https://www.facebook.com/about/privacy"
+  },
+  {
+    "id": "lady-s-nails-regensburg",
+    "name": "Lady's Nails",
+    "area": "regensburg",
+    "address": "Donaustaufer Straße 128, 93059 Regensburg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "https://www.ladysnails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 23386868",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "1:1 Technik",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ladysnails.de/",
+    "sourceUrls": [
+      "https://www.ladysnails.de/",
+      "https://www.instagram.com/ladys_nails_regensburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.028122,
+    "lng": 12.121422,
+    "facebook": "https://www.facebook.com/realladysnails.rgb"
+  },
+  {
+    "id": "fashion-nails-lashes-regensburg",
+    "name": "Fashion Nails & Lashes Regensburg",
+    "area": "regensburg",
+    "address": "Grasgasse 8, 93047 Regensburg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://fashionnails-regensburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 155 63368999",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Nagellack",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fashionnails-regensburg.de/",
+    "sourceUrls": [
+      "https://fashionnails-regensburg.de/",
+      "https://www.instagram.com/fashionnails.regensburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.015755,
+    "lng": 12.098771,
+    "facebook": "https://www.facebook.com/profile.php?id=61577976684174"
+  },
+  {
+    "id": "pinkyink-beauty-regensburg",
+    "name": "Pinkyink & Beauty",
+    "area": "regensburg",
+    "address": "Schöneberger Straße 3, 93053 Regensburg",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://pinkyinkandbeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 68200060",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pinkyinkandbeauty.de/",
+      "https://www.instagram.com/pinkyink.beauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.996235,
+    "lng": 12.12678,
+    "facebook": "https://www.facebook.com/profile.php?id=100083003664920"
+  },
+  {
+    "id": "marcia-kosmetik-regensburg",
+    "name": "Marcia Kosmetik",
+    "area": "regensburg",
+    "address": "Pappenheimerstraße 36, 93059 Regensburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.marcia-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 171 3347232",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.marcia-kosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.028969,
+    "lng": 12.111045
+  },
+  {
+    "id": "kosmetikstueberl-barche-regensburg",
+    "name": "Kosmetikstüberl Barche / Regensburg",
+    "area": "regensburg",
+    "address": "Donaustaufer Straße 10, 93059 Regensburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.kosmetik.bayern/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 42722",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetik.bayern/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.030186,
+    "lng": 12.104623,
+    "facebook": "https://www.facebook.com/KosmetikStueberl"
+  },
+  {
+    "id": "maas-hair-beauty-gabriella-friseursalon-regensburg",
+    "name": "Maas Hair Beauty Gabriella Friseursalon",
+    "area": "regensburg",
+    "address": "Puricellistraße 34, 93049 Regensburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.gabriella-maas.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 38399855",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen, stylen",
+        "amount": 54,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen",
+        "amount": 33,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haarfarbe",
+        "amount": 62,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.gabriella-maas.com/service.html",
+    "sourceUrls": [
+      "https://www.gabriella-maas.com"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.022865,
+    "lng": 12.059101
+  },
+  {
+    "id": "beauty-liner-regensburg-permanent-make-up-regensburg",
+    "name": "Beauty Liner Regensburg Permanent Make-up",
+    "area": "regensburg",
+    "address": "Adolf-Schmetzer-Straße 22, 93055 Regensburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://kosmetikbeautyliner.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 72817526",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetikbeautyliner.de/",
+      "https://www.instagram.com/legal"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.016537,
+    "lng": 12.11339,
+    "facebook": "https://www.facebook.com/beautyliner.regensburg"
+  },
+  {
+    "id": "lana-pfund-hair-make-up-beauty-regensburg",
+    "name": "Lana Pfund Hair Make-up Beauty",
+    "area": "regensburg",
+    "address": "Frankenstraße 7a, 93059 Regensburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.lanapfund.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 89794444",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt Damen",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Aveda Coloration Damen Ansatz",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Aveda Coloration – Heller färben",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.lanapfund.de/preisliste/",
+    "sourceUrls": [
+      "https://www.lanapfund.de/",
+      "https://www.instagram.com/lana_pfund_hair_makeup_beauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.027901,
+    "lng": 12.099679,
+    "facebook": "https://www.facebook.com/Lana-Pfund-Hair-Make-up-Beauty-288098065232981"
+  },
+  {
+    "id": "simply-domi-uv-wimpernverlaengerung-in-regensburg",
+    "name": "simply Domi - UV- Wimpernverlängerung in Regensburg",
+    "area": "regensburg",
+    "address": "Schöneberger Str. 3, 93053 Regensburg",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.simply-domi.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 29146599",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Neuset 2D + 3D",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Neuset 4D - 6D",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://simply-domi.de/",
+    "sourceUrls": [
+      "https://simply-domi.de/",
+      "https://www.instagram.com/simply_domi_regensburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.996216,
+    "lng": 12.126811,
+    "facebook": "https://www.facebook.com/366168206588237"
+  },
+  {
+    "id": "bio-nails-in-koewe-center-regensburg",
+    "name": "Bio Nails in köwe Center",
+    "area": "regensburg",
+    "address": "Dr.-Gessler-Straße 45, 93051 Regensburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 59853626",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/687218714724863"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.006947,
+    "lng": 12.061994,
+    "facebook": "https://www.facebook.com/687218714724863",
+    "openData": true
+  },
+  {
+    "id": "star-nails-regensburg",
+    "name": "Star Nails",
+    "area": "regensburg",
+    "address": "Hans-Hayder-Straße 2, 93059 Regensburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 60715890",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/231299537772083"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.033993,
+    "lng": 12.111822,
+    "facebook": "https://www.facebook.com/231299537772083",
+    "openData": true
+  },
+  {
+    "id": "gt-nails-regensburg",
+    "name": "GT Nails Regensburg",
+    "area": "regensburg",
+    "address": "Weichser Weg 5, 93059 Regensburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 78031144",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/257320298212547"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.02652,
+    "lng": 12.118097,
+    "facebook": "https://www.facebook.com/257320298212547",
+    "openData": true
+  },
+  {
+    "id": "the-nail-story-regensburg-naegel-kopfspa-haare-ges-regensburg",
+    "name": "The Nail Story Regensburg (Nägel - Kopfspa -Haare -Gesichtsbehandlung)",
+    "area": "regensburg",
+    "address": "Drei-Helm-Gasse 3, 93047 Regensburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 941 46579456",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/855825317621486"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.018795,
+    "lng": 12.097539,
+    "facebook": "https://www.facebook.com/855825317621486",
+    "openData": true
+  }
+]

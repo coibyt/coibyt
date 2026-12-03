@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { ArrowRight, CalendarCheck } from "lucide-react";
 import { prisma } from "@/lib/prisma";
 import { Link } from "@/i18n/navigation";
-import { alternatesFor, faqJsonLd, jsonLd, localizedUrl, metaDescription, SEO_LOCALES } from "@/lib/seo";
+import { faqJsonLd, jsonLd, localizedUrl, metaDescription } from "@/lib/seo";
 import { ogImage } from "@/lib/og-image";
 import { TrackLink } from "@/components/listings/track-link";
 import { SalonBanner } from "@/components/listings/salon-banner";
@@ -15,12 +15,15 @@ import { DirectoryMap, ShowOnMapButton } from "@/components/listings/directory-m
 import { varaaaiMapBusinesses } from "@/lib/listings/varaaai-map";
 import { relatedGuides } from "@/lib/listings/guides";
 import {
+  FROM_LABEL,
   LISTING_STRINGS,
   MARKETS,
   PLATFORM_NAME,
   SERVICE_EXCLUDE,
   SERVICE_MATCH,
+  directorySeo,
   fmtDate,
+  isDirectoryLocale,
   fmtMoney,
   isPlace,
   isService,
@@ -53,7 +56,7 @@ import {
 export type ListingParams = Promise<{ locale: string; service: string; place: string }>;
 
 function parse(m: Market, p: Awaited<ListingParams>) {
-  if (!(SEO_LOCALES as readonly string[]).includes(p.locale)) return null;
+  if (!isDirectoryLocale(p.locale)) return null;
   if (!isService(m, p.service) || !isPlace(m, p.place)) return null;
   return { lang: langOf(p.locale), service: p.service, place: p.place };
 }
@@ -123,7 +126,7 @@ export async function listingMetadata(marketId: MarketId, params: ListingParams)
   if (!d) return {};
   const t = LISTING_STRINGS[d.lang];
   const h1 = pageHeading(m, d.service, d.place, d.lang);
-  const title = d.lang === "fi" ? `${h1} – vertaa hintoja ja varaa aika | VaraaAi` : d.lang === "en" ? `${h1} – compare prices & book | VaraaAi` : `${h1} – so sánh giá & đặt lịch | VaraaAi`;
+  const title = d.lang === "fi" ? `${h1} – vertaa hintoja ja varaa aika | VaraaAi` : d.lang === "en" ? `${h1} – compare prices & book | VaraaAi` : d.lang === "de" ? `${h1} – Preise vergleichen & buchen | VaraaAi` : `${h1} – so sánh giá & đặt lịch | VaraaAi`;
   const description = metaDescription(
     `${t.intro(servicePhrase(m, d.service, d.lang), placeName(m, d.place, d.lang), d.total)}${d.range ? ` ${t.priceRange(d.range.lo, d.range.hi)}.` : ""}`,
   );
@@ -131,9 +134,8 @@ export async function listingMetadata(marketId: MarketId, params: ListingParams)
   return {
     title: { absolute: title },
     description,
-    alternates: alternatesFor(path, p.locale),
     // A page with hardly any salons is thin — keep it out of Google until it fills up.
-    robots: d.total >= 3 ? { index: true, follow: true } : { index: false, follow: true },
+    ...directorySeo(m, path, p.locale, d.total >= 3),
     openGraph: { title, description, url: localizedUrl(p.locale, path), siteName: "VaraaAi", type: "website", images: [ogImage(p.locale)] },
   };
 }
@@ -203,7 +205,7 @@ function OtherSalonCard({ l, m, service, lang, rating }: { l: Listing; m: Market
             <li key={x.label} className="flex items-center justify-between gap-3 py-1.5">
               <span className="text-ink-700">{x.label}</span>
               <span className="shrink-0 font-semibold text-ink-900">
-                {x.from ? (lang === "fi" ? "alk. " : lang === "en" ? "from " : "từ ") : ""}
+                {x.from ? `${FROM_LABEL[lang]} ` : ""}
                 {fmtMoney(x.amount, m.currency, lang)}
               </span>
             </li>
@@ -260,7 +262,7 @@ function OtherSalonCard({ l, m, service, lang, rating }: { l: Listing; m: Market
 }
 
 /** Salons of a city outside its named areas. */
-const OTHER_AREAS = { fi: "Muut alueet", en: "Other areas", vi: "Khu vực khác" } as const;
+const OTHER_AREAS = { fi: "Muut alueet", en: "Other areas", vi: "Khu vực khác", de: "Weitere Stadtteile" } as const;
 /** Cards shown in full per area; the rest of a long list is name and address only. */
 const FULL_CARDS = 25;
 

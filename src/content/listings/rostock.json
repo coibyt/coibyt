@@ -1,0 +1,851 @@
+[
+  {
+    "id": "beauty-villa-rostock",
+    "name": "Beauty Villa Rostock",
+    "area": "rostock",
+    "address": "Kurhausstraße 2, 18119 Rostock",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-villa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 8170817",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aqua Facial",
+        "amount": 97,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion",
+        "amount": 97,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Kosmetikbehandlung",
+        "amount": 86,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://beauty-villa.de/behandlungen-professionelle-kosmetik-in-warnemuende/",
+    "sourceUrls": [
+      "https://beauty-villa.de/",
+      "https://www.instagram.com/beautyvillarostock"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.178131,
+    "lng": 12.07862,
+    "facebook": "https://www.facebook.com/beautyvilla"
+  },
+  {
+    "id": "beauty-vital-concept-rostock",
+    "name": "Beauty Vital Concept",
+    "area": "rostock",
+    "address": "Kröpeliner Straße 21, 18055 Rostock",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.beauty-vital-concept.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 4901331",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beauty-vital-concept.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.088326,
+    "lng": 12.136655
+  },
+  {
+    "id": "allsenses-hair-and-beauty-rostock",
+    "name": "Allsenses Hair And Beauty",
+    "area": "rostock",
+    "address": "Barnstorfer Weg 46, 18057 Rostock",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.allsenses.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 45824691",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.allsenses.eu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.088043,
+    "lng": 12.121261
+  },
+  {
+    "id": "frisur-kosmetik-ostseewelle-rostock",
+    "name": "Frisur & Kosmetik Ostseewelle",
+    "area": "rostock",
+    "address": "Danziger Straße 55, 18107 Rostock",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.friseur-ostseewelle.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 714107",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-ostseewelle.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.142223,
+    "lng": 12.052935
+  },
+  {
+    "id": "die-kleine-drogerie-rostock",
+    "name": "Die Kleine Drogerie",
+    "area": "rostock",
+    "address": "Doberaner Straße 108, 18057 Rostock",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.die-kleine-drogerie-rostock.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 2016815",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.die-kleine-drogerie-rostock.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.091908,
+    "lng": 12.112843
+  },
+  {
+    "id": "schoensein-kosmetik-rostock",
+    "name": "SchönSein Kosmetik",
+    "area": "rostock",
+    "address": "Karl-Marx-Str. 75, 18057 Rostock",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://schoen-sein-kosmetik.de/",
+    "bookingUrl": "https://www.studiobookr.com/schoensein-kosmetik-daniela-jacobi-62626",
+    "bookingPlatform": "other",
+    "phone": "+49 152 08501856",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://schoen-sein-kosmetik.de/",
+      "https://www.instagram.com/kosmetik_schoen_sein"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.088928,
+    "lng": 12.103134,
+    "facebook": "https://www.facebook.com/Sch%C3%B6n-Sein-Kosmetik-104793481663624",
+    "embed": true
+  },
+  {
+    "id": "kosmetikinstitut-rostock",
+    "name": "Kosmetikinstitut Rostock",
+    "area": "rostock",
+    "address": "Steinstraße 10, 18055 Rostock",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikinstitut-rostock.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 172 1536797",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Volumentechnik",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetikinstitut-rostock.de/wimpern/",
+    "sourceUrls": [
+      "https://www.kosmetikinstitut-rostock.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.087696,
+    "lng": 12.140997
+  },
+  {
+    "id": "schoenheitsstudio-am-steintor-rostock",
+    "name": "Schönheitsstudio Am Steintor",
+    "area": "rostock",
+    "address": "Graf-Stauffenberg-Straße 1A, 18147 Rostock",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.kosmetik-studio-rostock.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Luxery Diamant-Microdermasion",
+        "amount": 69,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetik-studio-rostock.de/kosmetik-rostock/",
+    "sourceUrls": [
+      "https://www.kosmetik-studio-rostock.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.108879,
+    "lng": 12.137078,
+    "facebook": "https://www.facebook.com/kosmetik.16"
+  },
+  {
+    "id": "beautyconnectionrostock",
+    "name": "Beautyconnectionrostock",
+    "area": "rostock",
+    "address": "Bleicherstraße 5, 18055 Rostock",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautyconnection-rostock.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 37779088",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyconnection.de/",
+      "https://www.instagram.com/beautyconnectionschule"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.0854,
+    "lng": 12.145988,
+    "facebook": "https://www.facebook.com/cosmeticacademie"
+  },
+  {
+    "id": "schoene-auszeit-kosmetik-rostock",
+    "name": "Schöne Auszeit Kosmetik",
+    "area": "rostock",
+    "address": "Groß Kleiner Allee 4, 18109 Rostock",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://schoene-auszeit-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 172 4505706",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://schoene-auszeit-kosmetik.de/",
+      "https://www.instagram.com/schoene_auszeit.kosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.152721,
+    "lng": 12.081844
+  },
+  {
+    "id": "pecher-christiane-kosmetikstudio-rostock",
+    "name": "Pecher Christiane Kosmetikstudio",
+    "area": "rostock",
+    "address": "Aleksis-Kivi-Straße 14, 18106 Rostock",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikstudio-rostock.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetikstudio-rostock.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.128239,
+    "lng": 12.059018
+  },
+  {
+    "id": "friseur-krehaartiv-rostock",
+    "name": "Friseur Krehaartiv",
+    "area": "rostock",
+    "address": "Anastasiastraße 29, 18119 Rostock",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.krehaartiv-warnemuende.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 77871700",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Föhnen",
+        "amount": 54,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Selbst Föhnen",
+        "amount": 44,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen/ Glätten",
+        "amount": 38,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.krehaartiv-warnemuende.de/leistungen/",
+    "sourceUrls": [
+      "https://www.krehaartiv-warnemuende.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.178741,
+    "lng": 12.084579
+  },
+  {
+    "id": "haarwerkstatt-ktv-rostock",
+    "name": "Haarwerkstatt Ktv",
+    "area": "rostock",
+    "address": "Ottostraße 5, 18057 Rostock",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarwerkstatt-ktv.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 2105689",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haarwerkstatt-ktv.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.087311,
+    "lng": 12.117789,
+    "facebook": "https://www.facebook.com/Haarwerkstatt-Rostock-1438380833135849"
+  },
+  {
+    "id": "friedrichs-friseure-rostock",
+    "name": "Friedrichs Friseure",
+    "area": "rostock",
+    "address": "Graf-Schwerin-Straße 2, 18069 Rostock",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://friedrichsfriseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 85760337",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.friedrichsfriseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.100929,
+    "lng": 12.077621
+  },
+  {
+    "id": "schnitt-stil-rostock",
+    "name": "Schnitt & Stil Rostock",
+    "area": "rostock",
+    "address": "Parkstraße 63, 18057 Rostock",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.schnittundstil.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 2033770",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.schnittundstil.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.084866,
+    "lng": 12.115026
+  },
+  {
+    "id": "dybare-rostock",
+    "name": "Dybarè",
+    "area": "rostock",
+    "address": "Margaretenstraße 17, 18057 Rostock",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://dybare-rostock.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 2004373",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dybare-rostock.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.087143,
+    "lng": 12.115268
+  },
+  {
+    "id": "herer-voss-friseure-rostock",
+    "name": "Herer & Voß Friseure Rostock",
+    "area": "rostock",
+    "address": "Kölner Str. 11, 18057 Rostock",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://herervoss-friseure.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 2004041",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://herervoss-friseure.com/",
+      "https://www.instagram.com/herervoss_friseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.087978,
+    "lng": 12.099977,
+    "facebook": "https://www.facebook.com/profile.php?id=100041166525703"
+  },
+  {
+    "id": "salon-m-rostock",
+    "name": "Salon M",
+    "area": "rostock",
+    "address": "Heinrich-Schütz-Straße 20A, 18069 Rostock",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://ihr-salon-m.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/salon-m-inh-steffi-marquardt/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 152 54821771",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 27,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden",
+        "amount": 32,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe kurz",
+        "amount": 44,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://ihr-salon-m.de/leistungen/",
+    "sourceUrls": [
+      "https://ihr-salon-m.de/",
+      "https://www.instagram.com/ihr.salon.m"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.094013,
+    "lng": 12.090275,
+    "facebook": "https://www.facebook.com/ihr.salon.m",
+    "embed": false
+  },
+  {
+    "id": "haarmanufaktur-rostock",
+    "name": "Haarmanufaktur",
+    "area": "rostock",
+    "address": "Dornblüthstraße 7A, 18057 Rostock",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarmanufaktur-rostock.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 3757238",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haarmanufaktur-rostock.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.087246,
+    "lng": 12.104019,
+    "facebook": "https://www.facebook.com/1419509074968956"
+  },
+  {
+    "id": "haarstudio-hoelzke-rostock",
+    "name": "Haarstudio Hölzke",
+    "area": "rostock",
+    "address": "Anklamer Str. 1, 18057 Rostock",
+    "services": [
+      "friseur",
+      "make-up"
+    ],
+    "website": "http://www.haarstudio-hoelzke.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 2016873",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzcoloration",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 78,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Braut Make-Up",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.haarstudio-hoelzke.de/preise",
+    "sourceUrls": [
+      "https://www.haarstudio-hoelzke.de/",
+      "https://www.instagram.com/jh___haarstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.08786,
+    "lng": 12.101757,
+    "facebook": "https://www.facebook.com/127016557373082"
+  },
+  {
+    "id": "salon-newfashion-rostock",
+    "name": "Salon Newfashion",
+    "area": "rostock",
+    "address": "Roggentiner Weg 12, 18055 Rostock",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon-newfashion.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 680287",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe / Tönen",
+        "amount": 47,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-newfashion.de/",
+    "sourceUrls": [
+      "https://www.salon-newfashion.de/",
+      "https://www.instagram.com/new.fashion_friseur"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.077858,
+    "lng": 12.186598,
+    "facebook": "https://www.facebook.com/profile.php?id=100048632576418"
+  },
+  {
+    "id": "friseur-khair-rostock",
+    "name": "Friseur khair Rostock",
+    "area": "rostock",
+    "address": "Ulmenstraße 21A, 18057 Rostock",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-khair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 25222929",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Auffrischung zw deinen Balayagetermin",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe+ Längenausgleich",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://friseur-khair.de/studio/",
+    "sourceUrls": [
+      "https://friseur-khair.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.086067,
+    "lng": 12.11306,
+    "facebook": "https://www.facebook.com/207869459256576"
+  },
+  {
+    "id": "ok-massage-studio-rostock",
+    "name": "Ok Massage-Studio",
+    "area": "rostock",
+    "address": "Kröpeliner Str. 5, 18055 Rostock",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.ok-massage-rostock.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 25226922",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ok-massage-rostock.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.088345,
+    "lng": 12.138766,
+    "facebook": "https://www.facebook.com/OKMassageRostock"
+  },
+  {
+    "id": "aqua-am-schweizer-wald-rostock",
+    "name": "Aqua am Schweizer Wald",
+    "area": "rostock",
+    "address": "Tessiner Str. 103, 18055 Rostock",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://www.trihotel-rostock.de/wellness",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 6597641",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.trihotel-rostock.de/wellness",
+      "https://www.instagram.com/trihotel.rostock"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.08123,
+    "lng": 12.171919,
+    "facebook": "https://www.facebook.com/Trihotel.Rostock"
+  },
+  {
+    "id": "ban-nuad-thai-rostock",
+    "name": "Ban Nuad Thai",
+    "area": "rostock",
+    "address": "Doberaner Str. 104, 18057 Rostock",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.ban-nuad-thai.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 1285680",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.ban-nuad-thai.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.092144,
+    "lng": 12.112175,
+    "facebook": "https://www.facebook.com/109240607144683"
+  },
+  {
+    "id": "siam-thai-massage-rostock",
+    "name": "Siam Thai Massage Rostock",
+    "area": "rostock",
+    "address": "Barnstorfer Weg 4, 18057 Rostock",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.thai-massage-rostock.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.thai-massage-rostock.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.087955,
+    "lng": 12.120228,
+    "facebook": "https://www.facebook.com/siam.thaimassage.rostock"
+  },
+  {
+    "id": "schya-thai-massage-online-buchen-moeglich-rostock",
+    "name": "SCHYA Thai Massage-Online buchen möglich",
+    "area": "rostock",
+    "address": "Alexandrinenstraße 65, 18119 Rostock",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.xn--thaimassage-warnemnde-qic.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.xn--thaimassage-warnemnde-qic.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.179047,
+    "lng": 12.086444,
+    "facebook": "https://www.facebook.com/pages/Sawardee-Massage-Warnemünde/408335349223792"
+  },
+  {
+    "id": "thaimassage-rostock",
+    "name": "Thaimassage Rostock",
+    "area": "rostock",
+    "address": "Barnstorfer Weg 4, 18057 Rostock",
+    "services": [
+      "massage"
+    ],
+    "website": "http://Thai-Massage-Rostock.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.thai-massage-rostock.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.087955,
+    "lng": 12.120228,
+    "facebook": "https://www.facebook.com/siam.thaimassage.rostock"
+  },
+  {
+    "id": "hi-nails-rostock",
+    "name": "Hi Nails Rostock",
+    "area": "rostock",
+    "address": "Breite Str. 14, 18055 Rostock",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.hinailsrostock.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 162 6651105",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Gellack Maniküre",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Gellack für Hände",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hinailsrostock.com/treatments",
+    "sourceUrls": [
+      "https://www.hinailsrostock.com/",
+      "https://www.instagram.com/hinails.rostock",
+      "https://www.tiktok.com/@hinailsrostock"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.089294,
+    "lng": 12.134761,
+    "facebook": "https://www.facebook.com/profile.php?id=100091527220004"
+  },
+  {
+    "id": "wimpernstudio-wimperntraum-rostock",
+    "name": "Wimpernstudio Wimperntraum",
+    "area": "rostock",
+    "address": "Poststraße 25, 18119 Rostock",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://wimperntraum.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 46673007",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Neuanlage Volumentechnik",
+        "amount": 59,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hautmanufactur.de/",
+    "sourceUrls": [
+      "https://hautmanufactur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.174927,
+    "lng": 12.08709,
+    "facebook": "https://www.facebook.com/872037016213978"
+  },
+  {
+    "id": "city-nails-rostock",
+    "name": "City Nails",
+    "area": "rostock",
+    "address": "Friedhofsweg 45, 18057 Rostock",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 381 33734255",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103833187781062"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 54.087223,
+    "lng": 12.124349,
+    "facebook": "https://www.facebook.com/103833187781062",
+    "openData": true
+  }
+]

@@ -10,14 +10,16 @@ const S = {
   vi: { show: "Xem trang Facebook của tiệm", note: "Nội dung tải từ Facebook và có thể dùng cookie của Facebook." },
   en: { show: "Show the salon's Facebook page", note: "Loads from Facebook, which may use cookies." },
   fi: { show: "Näytä salongin Facebook-sivu", note: "Sisältö ladataan Facebookista, joka voi käyttää evästeitä." },
+  de: { show: "Facebook-Seite des Salons anzeigen", note: "Der Inhalt wird von Facebook geladen, das Cookies verwenden kann." },
 } as const;
 const SITE = {
   vi: { show: "Xem website của tiệm", note: "Nội dung tải từ website của tiệm và có thể dùng cookie." },
   en: { show: "Show the salon's website", note: "Loads from the salon's website, which may use cookies." },
   fi: { show: "Näytä salongin verkkosivut", note: "Sisältö ladataan salongin verkkosivuilta, jotka voivat käyttää evästeitä." },
+  de: { show: "Website des Salons anzeigen", note: "Der Inhalt wird von der Website des Salons geladen, die Cookies verwenden kann." },
 } as const;
 
-const LOADING = { vi: "Đang tải trang của tiệm…", en: "Loading the salon's page…", fi: "Ladataan salongin sivua…" } as const;
+const LOADING = { vi: "Đang tải trang của tiệm…", en: "Loading the salon's page…", fi: "Ladataan salongin sivua…", de: "Seite des Salons wird geladen…" } as const;
 
 export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang }: { id: string; name: string; href: string; compact?: boolean; headerOnly?: boolean; embed?: { app: "tiktok" | "instagram" | "website"; src: string }; lang: keyof typeof S }) {
   const box = useRef<HTMLDivElement>(null);
@@ -45,7 +47,7 @@ export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang 
     width: String(width),
     height: String(height),
     adapt_container_width: "true",
-    locale: lang === "vi" ? "vi_VN" : lang === "fi" ? "fi_FI" : "en_US",
+    locale: lang === "vi" ? "vi_VN" : lang === "fi" ? "fi_FI" : lang === "de" ? "de_DE" : "en_US",
   });
 
   const site = embed?.app === "website";

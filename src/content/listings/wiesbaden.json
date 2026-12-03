@@ -1,0 +1,1400 @@
+[
+  {
+    "id": "cut-and-care-wiesbaden",
+    "name": "Cut And Care",
+    "area": "wiesbaden",
+    "address": "Adolfsallee 44, 65185 Wiesbaden",
+    "services": [
+      "friseur",
+      "barbershop",
+      "make-up"
+    ],
+    "website": "https://www.cut-care.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 373754",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage / Ombré / Platinum Card inklusive Glossing",
+        "amount": 185,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Cut & Go, unisex, alle Längen",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Calligraphy Cut, Cut & Go",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Tages-Make-up",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "make-up",
+        "label": "Abend-Make-up",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.cut-care.de/salon/preise",
+    "sourceUrls": [
+      "https://www.cut-care.de/",
+      "https://www.instagram.com/cut_and_care_friseursalon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.071957,
+    "lng": 8.240929,
+    "facebook": "https://www.facebook.com/cut.care"
+  },
+  {
+    "id": "palais-de-beaute-aesthetic-room-wiesbaden",
+    "name": "Palais De Beauté Aesthetic Room",
+    "area": "wiesbaden",
+    "address": "Rheinstraße 59, 65185 Wiesbaden",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.palaisdebeaute.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/pdb-aesthetic-room/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 178 6001103",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://palaisdebeaute.de/",
+      "https://www.instagram.com/pdb.aestheticroom"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.077805,
+    "lng": 8.23704,
+    "embed": false
+  },
+  {
+    "id": "beautypoint-wiesbaden",
+    "name": "BeautyPoint Wiesbaden",
+    "area": "wiesbaden",
+    "address": "Drei-Lilien-Platz 1, 65183 Wiesbaden",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautypoint-wiesbaden.de/",
+    "bookingUrl": "https://www.studiobookr.com/beauty-point-74360",
+    "bookingPlatform": "other",
+    "phone": "+49 611 306900",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautypoint-wiesbaden.de/",
+      "https://www.instagram.com/beauty.point_wiesbaden"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.08466,
+    "lng": 8.24214,
+    "facebook": "https://www.facebook.com/beautypointwiesbaden",
+    "embed": true
+  },
+  {
+    "id": "minerva-s-beauty-angel-wiesbaden",
+    "name": "Minerva's Beauty Angel",
+    "area": "wiesbaden",
+    "address": "Göbenstraße 26, 65195 Wiesbaden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.minervas-beauty-angel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 13701773",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.minervas-beauty-angel.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.079422,
+    "lng": 8.225122
+  },
+  {
+    "id": "devine-hair-beauty-wiesbaden",
+    "name": "Devine Hair & Beauty",
+    "area": "wiesbaden",
+    "address": "Adelheidstraße 20, 65185 Wiesbaden",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://devine-hair-beauty-wiesbaden.jimdofree.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 90069284",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Blonde Strähnen Oberkopf für",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://devine-hair-beauty-wiesbaden.jimdofree.com/aktionen-angebote/",
+    "sourceUrls": [
+      "https://devine-hair-beauty-wiesbaden.jimdofree.com/",
+      "https://www.instagram.com/devine.hair.beauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.075939,
+    "lng": 8.240813,
+    "facebook": "https://www.facebook.com/Devine.Hair.Beauty.Wiesbaden"
+  },
+  {
+    "id": "haus-der-schoenheit-wiesbaden",
+    "name": "Haus Der Schönheit Wiesbaden",
+    "area": "wiesbaden",
+    "address": "Am Wiesenhang 36, 65207 Wiesbaden",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.haus-der-schoenheit-wiesbaden.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 3417734",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellack",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlung entsprechend Hauttyp, 1,5 Std",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://haus-der-schoenheit-wiesbaden.de/",
+    "sourceUrls": [
+      "https://haus-der-schoenheit-wiesbaden.de/",
+      "https://www.instagram.com/hausderschoenheitwiesbaden"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.083881,
+    "lng": 8.32335,
+    "facebook": "https://www.facebook.com/hausderschoenheitwiesbaden"
+  },
+  {
+    "id": "beauty-and-day-spa-wiesbaden",
+    "name": "Beauty and Day Spa",
+    "area": "wiesbaden",
+    "address": "An den Quellen 12, 65183 Wiesbaden",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.spa-wiesbaden.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 300745",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://spa-wiesbaden.de/",
+      "https://www.instagram.com/beauty.dayspa.wiesbaden"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.084198,
+    "lng": 8.242627,
+    "facebook": "https://www.facebook.com/161938097209024"
+  },
+  {
+    "id": "kosmetikstudio-iwanow-wiesbaden",
+    "name": "Kosmetikstudio-Iwanow",
+    "area": "wiesbaden",
+    "address": "Kaiser-Friedrich-Ring 77, 65185 Wiesbaden",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.Kosmetikstudio-Iwanow.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 5100356",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Classic – Gesichtsbehandlung",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Intensiv – Gesichtsbehandlung",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kosmetikstudio-iwanow.de/kosmetische-behandlungen/",
+    "sourceUrls": [
+      "https://kosmetikstudio-iwanow.de/",
+      "https://www.instagram.com/kosmetikstudio_iwanow"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.07132,
+    "lng": 8.239544,
+    "facebook": "https://www.facebook.com/KosmetikstudioIwanow"
+  },
+  {
+    "id": "kosmetik-van-wyngaarden-wiesbaden",
+    "name": "Kosmetik van Wyngaarden",
+    "area": "wiesbaden",
+    "address": "Taunusstraße 23, 65183 Wiesbaden",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-van-wyngaarden.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 405545",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetik-van-wyngaarden.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.087868,
+    "lng": 8.241616,
+    "facebook": "https://www.facebook.com/kosmetikvanwyngaarden"
+  },
+  {
+    "id": "kosmetikstudio-wiesbaden",
+    "name": "Kosmetikstudio",
+    "area": "wiesbaden",
+    "address": "Teutonenstraße 36, 65187 Wiesbaden",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.hautundharmonie.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 2383843",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hautundharmonie.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.066513,
+    "lng": 8.226156
+  },
+  {
+    "id": "ahava-wiesbaden",
+    "name": "Ahava",
+    "area": "wiesbaden",
+    "address": "Borsigstraße 36, 65205 Wiesbaden",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.ahava.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 6122536890",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://de.ahava.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.058823,
+    "lng": 8.328165,
+    "facebook": "https://www.facebook.com/AHAVA"
+  },
+  {
+    "id": "zaslavskij-aesthetics-wiesbaden",
+    "name": "Zaslavskij Aesthetics",
+    "area": "wiesbaden",
+    "address": "Parkstraße 29, 65189 Wiesbaden",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.zaslavskij.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 172 9405007",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Russische Maniküre ohne Lack",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Russische Maniküre mit Schellack",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Russische Maniküre mit Handmaske und Handmassage",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://zaslavskij.de/",
+    "sourceUrls": [
+      "https://zaslavskij.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.085266,
+    "lng": 8.258114
+  },
+  {
+    "id": "cornelia-jesinghausen-wiesbaden",
+    "name": "Cornelia Jesinghausen",
+    "area": "wiesbaden",
+    "address": "Alte Schmelze 19, 65201 Wiesbaden",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://visagerie-wiesbaden.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://visagerie-wiesbaden.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.047886,
+    "lng": 8.207808,
+    "facebook": "https://www.facebook.com/visagerie1"
+  },
+  {
+    "id": "schoenheit-schenken-kosmetik-wiesbaden",
+    "name": "Schönheit Schenken Kosmetik",
+    "area": "wiesbaden",
+    "address": "Sonnenberger Straße 56, 65193 Wiesbaden",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.schoenheit-schenk.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 160 91069717",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Gesichtsbehandlungen",
+        "amount": 99,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://schoenheit-schenken.de/",
+    "sourceUrls": [
+      "https://schoenheit-schenken.de/",
+      "https://www.instagram.com/schonheit_schenken_cosmetic_wi"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.086025,
+    "lng": 8.255164,
+    "facebook": "https://www.facebook.com/profile.php?id=100063623346562"
+  },
+  {
+    "id": "haar-couture-zollner-wiesbaden",
+    "name": "Haar Couture Zollner",
+    "area": "wiesbaden",
+    "address": "Saalgasse 30, 65183 Wiesbaden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarcouture-zollner.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 8901988",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://haarcouture-zollner.com/",
+      "https://www.instagram.com/haarcouturezollner"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.086441,
+    "lng": 8.241179,
+    "facebook": "https://www.facebook.com/HaarCoutureZollner"
+  },
+  {
+    "id": "friseur-minu-wiesbaden",
+    "name": "Friseur Minu",
+    "area": "wiesbaden",
+    "address": "Limesstraße 17, 65191 Wiesbaden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseurminu.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 500645",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen / Föhnen / Styling",
+        "amount": 32,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Färben",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.friseurminu.de/",
+    "sourceUrls": [
+      "http://www.friseurminu.de/",
+      "https://www.instagram.com/friseurminu"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.084316,
+    "lng": 8.28134
+  },
+  {
+    "id": "capelli-da-salvo-wiesbaden",
+    "name": "Capelli Da Salvo",
+    "area": "wiesbaden",
+    "address": "Lahnstraße 2, 65195 Wiesbaden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.capelli-da-salvo.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage * oder Strähnen",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://capelli-da-salvo.de/leistungen/",
+    "sourceUrls": [
+      "http://capelli-da-salvo.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.085373,
+    "lng": 8.224892
+  },
+  {
+    "id": "haar-atelier-friseure-mainz-kastel-wiesbaden",
+    "name": "Haar-Atelier Friseure Mainz-Kastel",
+    "area": "wiesbaden",
+    "address": "Ludwig-Wolker-Straße 2A, 55252 Wiesbaden",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://haar-atelier.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 613461785",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Föhnen, Einlegen, Locken, Glätten (Styling)",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden + Styling",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden ohne Styling (nur Fingerstyling)",
+        "amount": 51,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://haar-atelier.com/damen",
+    "sourceUrls": [
+      "https://haar-atelier.com/",
+      "https://www.instagram.com/haaratelier_mainz"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.015228,
+    "lng": 8.284915,
+    "facebook": "https://www.facebook.com/HaarAtelier.Friseure.Mainz"
+  },
+  {
+    "id": "coiffeur-niko-am-theater-wiesbaden",
+    "name": "Coiffeur Niko am Theater",
+    "area": "wiesbaden",
+    "address": "Christian-Zais-Straße 3, 65189 Wiesbaden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.coiffeur-niko.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 302545",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Föhnen",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 54,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://coiffeur-niko.de/",
+    "sourceUrls": [
+      "http://coiffeur-niko.de/",
+      "https://www.instagram.com/coiffeurniko"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.084293,
+    "lng": 8.246882,
+    "facebook": "https://www.facebook.com/Coiffeur-Niko-am-Theater-115944681764266"
+  },
+  {
+    "id": "studio-allure-wiesbaden",
+    "name": "Studio Allure",
+    "area": "wiesbaden",
+    "address": "Taunusstraße 25, 65183 Wiesbaden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://studioallure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 179 7363452",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Strähnen Klassische Highlights mit Folie",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://maisonallure.de/friseur-fur-frauen/",
+    "sourceUrls": [
+      "https://maisonallure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.087929,
+    "lng": 8.241489,
+    "facebook": "https://www.facebook.com/myAllureStudio"
+  },
+  {
+    "id": "antonio-hairstyling-wiesbaden",
+    "name": "Antonio Hairstyling",
+    "area": "wiesbaden",
+    "address": "Bahnhofstraße 55-57, 65185 Wiesbaden",
+    "services": [
+      "nagelstudio",
+      "friseur"
+    ],
+    "website": "http://www.antonio-hairstyling.de",
+    "bookingUrl": "https://www.planity.com/de-DE/antonio-hairstyling-65185-wiesbaden",
+    "bookingPlatform": "planity",
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 105,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 180,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://antonio-hairstyling.de/services-preise/",
+    "sourceUrls": [
+      "https://antonio-hairstyling.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.074715,
+    "lng": 8.242589,
+    "facebook": "https://www.facebook.com/315272158537737",
+    "embed": true
+  },
+  {
+    "id": "haarschneiderei-elio-wiesbaden",
+    "name": "Haarschneiderei Elio",
+    "area": "wiesbaden",
+    "address": "Dostojewskistraße 10, 65187 Wiesbaden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarschneidereielio.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/haarschneiderei--5/services?locale=de&origin=standalone",
+    "bookingPlatform": "other",
+    "phone": "+49 611 5315038",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt & BIOSTHETIQUE Special",
+        "amount": 57.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 42.5,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Färben oder Strähnen",
+        "amount": 114.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://haarschneiderei-wiesbaden.de/leistung-preise",
+    "sourceUrls": [
+      "https://haarschneiderei-wiesbaden.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.066776,
+    "lng": 8.224973,
+    "embed": true
+  },
+  {
+    "id": "friseursalon-schnaddels-wiesbaden",
+    "name": "Friseursalon Schnaddels",
+    "area": "wiesbaden",
+    "address": "Blücherplatz 3, 65195 Wiesbaden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.schnaddels-wiesbaden.de/",
+    "bookingUrl": "https://www.studiobookr.com/schnaddel-s-natuerlich-schoen-66467",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatz | Farbe",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Pflanzenfarbe",
+        "amount": 180,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://schnaddels.de/preise-leistungen/",
+    "sourceUrls": [
+      "https://schnaddels.de/",
+      "https://www.instagram.com/schnaddels.wiesbaden"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.080818,
+    "lng": 8.227704,
+    "facebook": "https://www.facebook.com/Schnaddels.Wiesbaden.Friseursalon",
+    "embed": true
+  },
+  {
+    "id": "bellisimo-hair-stylist-wiesbaden",
+    "name": "Bellisimo Hair Stylist Wiesbaden",
+    "area": "wiesbaden",
+    "address": "Schiersteiner Str. 19, 65187 Wiesbaden",
+    "services": [
+      "wimpernverlaengerung",
+      "friseur"
+    ],
+    "website": "https://www.bellissimo-hairstylist.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 13578837",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bellissimo-hairstylist.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.073284,
+    "lng": 8.230013,
+    "facebook": "https://www.facebook.com/Haarverl%C3%A4ngerungMICROBLADINGWimpernverl%C3%A4ngerung-wiesbaden-537110983106100"
+  },
+  {
+    "id": "the-hairgangsters-wiesbaden",
+    "name": "The Hairgangsters",
+    "area": "wiesbaden",
+    "address": "Barbarossastraße 19B, 65205 Wiesbaden",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://the-hairgangsters.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 9721598",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen / Schneiden / Föhnen",
+        "amount": 86,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen / Föhnen / Legen / Glätten",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen / Schneiden / selbst Föhnen",
+        "amount": 51,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://the-hairgangsters.de/preisliste/",
+    "sourceUrls": [
+      "https://the-hairgangsters.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.052956,
+    "lng": 8.305252
+  },
+  {
+    "id": "modefrisuren-elvir-wiesbaden",
+    "name": "Modefrisuren Elvir",
+    "area": "wiesbaden",
+    "address": "Sonnenberger Str. 82, 65193 Wiesbaden",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://modefrisuren-elvir.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 3086176",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Coloration Ansatz",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen Klassisch",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Cut & Go",
+        "amount": 58,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Golden Cut (nur langes Haar)",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "barbershop",
+        "label": "Spliss Cut",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://modefrisuren-elvir.de/",
+    "sourceUrls": [
+      "https://modefrisuren-elvir.de/",
+      "https://www.instagram.com/modefrisuren_elvir"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.09053,
+    "lng": 8.257081,
+    "facebook": "https://www.facebook.com/ModefrisurenElvir"
+  },
+  {
+    "id": "chynacut-wiesbaden",
+    "name": "Chynacut",
+    "area": "wiesbaden",
+    "address": "Bahnhofstraße 46, 65185 Wiesbaden",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.chynacut.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 36092002",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.chynacut.de/",
+      "https://www.instagram.com/chynacut"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.075237,
+    "lng": 8.242954,
+    "facebook": "https://www.facebook.com/chynacutwiesbaden"
+  },
+  {
+    "id": "goldrausch-friseure-wiesbaden",
+    "name": "Goldrausch Friseure",
+    "area": "wiesbaden",
+    "address": "Rheinstraße 99, 65185 Wiesbaden",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://goldrausch-friseure.de/",
+    "bookingUrl": "https://goldrausch.belbo.com/termin",
+    "bookingPlatform": "other",
+    "phone": "+49 611 305108",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 90,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.goldrausch-friseure.de/preise/",
+    "sourceUrls": [
+      "https://www.goldrausch-friseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.077583,
+    "lng": 8.23286,
+    "facebook": "https://www.facebook.com/Goldrausch.Friseure.Wiesbaden",
+    "embed": true
+  },
+  {
+    "id": "haarstudio-hani-wiesbaden",
+    "name": "Haarstudio Hani Wiesbaden",
+    "area": "wiesbaden",
+    "address": "Aarstraße 48, 65195 Wiesbaden",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://haarstudio-hani.jimdofree.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 402161",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Styling (Waschen & Föhnen)",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Spezialfarbe",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://haarstudio-hani.jimdofree.com/leistungen-preise/",
+    "sourceUrls": [
+      "https://haarstudio-hani.jimdofree.com/",
+      "https://www.instagram.com/haarstudiohani"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.089146,
+    "lng": 8.218009,
+    "facebook": "https://www.facebook.com/profile.php?id=100034959437350"
+  },
+  {
+    "id": "wellnesswunder-wiesbaden",
+    "name": "Wellnesswunder Wiesbaden",
+    "area": "wiesbaden",
+    "address": "Wilhelmstraße 28, 65183 Wiesbaden",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.wellnesswunder.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 9745830",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://wellnesswunder.eu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.08147,
+    "lng": 8.244575
+  },
+  {
+    "id": "lamduan-massage-wiesbaden",
+    "name": "Lamduan Massage",
+    "area": "wiesbaden",
+    "address": "Michelsberg 12, 65183 Wiesbaden",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.lamduan-massage.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 34132800",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.lamduan-massage.com"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.08276,
+    "lng": 8.238022,
+    "facebook": "https://www.facebook.com/107350076004864"
+  },
+  {
+    "id": "beruehrung-mit-herz-wiesbaden",
+    "name": "Berührung Mit Herz",
+    "area": "wiesbaden",
+    "address": "Nerostraße 28, 65183 Wiesbaden",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.beruehrung-mit-herz.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 1831105",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Energetische Ölmassagen/Körpermassagen 60 Minuten",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beruehrung-mit-herz.de/wp/?page_id=25",
+    "sourceUrls": [
+      "http://www.beruehrung-mit-herz.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.0877,
+    "lng": 8.240098
+  },
+  {
+    "id": "professional-nagelstudio-wiesbaden",
+    "name": "Professional Nagelstudio",
+    "area": "wiesbaden",
+    "address": "Rüdigerstraße 2, 65189 Wiesbaden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.professional-nagelstudio-wiesbaden.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Neu Naturnagelverstärkung transparent (säurefrei) - ca. 60 Min",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.professional-nagelstudio-wiesbaden.de/preisliste.html",
+    "sourceUrls": [
+      "https://www.professional-nagelstudio-wiesbaden.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.060471,
+    "lng": 8.26284,
+    "facebook": "https://www.facebook.com/professional.nagelstudio.wiesbaden"
+  },
+  {
+    "id": "bee-nails-wiesbaden",
+    "name": "Bee Nails",
+    "area": "wiesbaden",
+    "address": "Dotzheimer Straße 163, 65197 Wiesbaden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://beauty-nail.slue.io",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 5050208",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beauty-nail.edan.io/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.07653,
+    "lng": 8.210626,
+    "facebook": "https://www.facebook.com/633190050067064"
+  },
+  {
+    "id": "janin-s-nail-design-wiesbaden",
+    "name": "Janin's Nail Design",
+    "area": "wiesbaden",
+    "address": "Yorckstraße 2, 65195 Wiesbaden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.janinsnaildesign.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 6546317",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.janinsnaildesign.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.08139,
+    "lng": 8.229186,
+    "facebook": "https://www.facebook.com/330129773682993"
+  },
+  {
+    "id": "1900-la-maison-de-beaute-wiesbaden",
+    "name": "1900 La Maison De Beauté",
+    "area": "wiesbaden",
+    "address": "Schulgasse 5, 65183 Wiesbaden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.maison1900.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 17277733",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.maison1900.com/",
+      "https://www.instagram.com/maison1900_wiesbaden"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.081528,
+    "lng": 8.239227
+  },
+  {
+    "id": "a-tropicnails-wiesbaden",
+    "name": "A. Tropicnails",
+    "area": "wiesbaden",
+    "address": "Stettiner Str. 9, 65203 Wiesbaden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.tropicnails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 694664",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Shellac natürlich",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tropicnails.de/newpage8556f546",
+    "sourceUrls": [
+      "https://www.tropicnails.de/",
+      "https://www.instagram.com/fingernagelstudio_tropicnails"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.037476,
+    "lng": 8.239591,
+    "facebook": "https://www.facebook.com/431471563561694"
+  },
+  {
+    "id": "dan-nails-beauty-wiesbaden",
+    "name": "Dan Nails & Beauty",
+    "area": "wiesbaden",
+    "address": "Werderstraße 3, 65195 Wiesbaden",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "https://www.danbeautynails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 72456866",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.danbeautynails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.07851,
+    "lng": 8.22777
+  },
+  {
+    "id": "team-nails-wiesbaden",
+    "name": "Team Nails - Wiesbaden",
+    "area": "wiesbaden",
+    "address": "Schwalbacher Str. 1, 65185 Wiesbaden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://team-nails.slue.io",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 58088722",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://team-nails.edan.io/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.077946,
+    "lng": 8.237006,
+    "facebook": "https://www.facebook.com/676728382833340"
+  },
+  {
+    "id": "star-nails-biebrich-wiesbaden",
+    "name": "Star Nails Biebrich",
+    "area": "wiesbaden",
+    "address": "Str. d. Republik 17, 65203 Wiesbaden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://Starnailsbiebrich.de/",
+    "bookingUrl": "https://www.fresha.com/de/book-now/star-nails-biebrich-f469jz55/services?lid=2687456&share&pId=2601093",
+    "bookingPlatform": "fresha",
+    "phone": "+49 160 3283211",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Manikure.",
+        "amount": 15,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Shellac.",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Manikure & Shellac.",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://starnailsbiebrich.de/",
+    "sourceUrls": [
+      "https://starnailsbiebrich.de/",
+      "https://www.instagram.com/starnailsbiebrich"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.043228,
+    "lng": 8.241379,
+    "facebook": "https://www.facebook.com/starnailsbiebrich",
+    "embed": false
+  },
+  {
+    "id": "beauty-salon-nail-ly-wiesbaden-nagelstudio-wiesbaden",
+    "name": "Beauty Salon Nail-Ly Wiesbaden Nagelstudio",
+    "area": "wiesbaden",
+    "address": "Klarenthaler Straße 5, 65197 Wiesbaden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nail-ly.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 5852474",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung ♦",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nail-ly.de/preise.htm",
+    "sourceUrls": [
+      "https://www.nail-ly.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.078167,
+    "lng": 8.226688,
+    "facebook": "https://www.facebook.com/542507105821460"
+  },
+  {
+    "id": "the-nail-fairy-wiesbaden",
+    "name": "The Nail Fairy",
+    "area": "wiesbaden",
+    "address": "Matthias-Claudius-Straße 20, 65185 Wiesbaden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.thenailfairy.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 6966783",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Ohne Nagellack",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thenailfairy.de/preise/",
+    "sourceUrls": [
+      "https://www.thenailfairy.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.072926,
+    "lng": 8.238444,
+    "facebook": "https://www.facebook.com/Nageldesign.Wiesbaden"
+  },
+  {
+    "id": "barber-lounge-wiesbaden",
+    "name": "Barber Lounge Wiesbaden",
+    "area": "wiesbaden",
+    "address": "Rüdesheimer Str. 16, 65197 Wiesbaden",
+    "services": [
+      "friseur",
+      "make-up"
+    ],
+    "website": "https://www.friseur-wiesbaden.info/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 801398",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-wiesbaden.info/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.07523,
+    "lng": 8.228403,
+    "facebook": "https://www.facebook.com/about/privacy"
+  },
+  {
+    "id": "nail5-wiesbaden",
+    "name": "NAIL5",
+    "area": "wiesbaden",
+    "address": "Danziger Str. 27, 65191 Wiesbaden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 45048738",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/116803658483583"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.099102,
+    "lng": 8.262806,
+    "facebook": "https://www.facebook.com/116803658483583",
+    "openData": true
+  },
+  {
+    "id": "ll-a-nail-wiesbaden",
+    "name": "LL.A Nail wiesbaden",
+    "area": "wiesbaden",
+    "address": "Webergasse 25, 65183 Wiesbaden",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 611 33479842",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/202911263469654"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 50.084984,
+    "lng": 8.241626,
+    "facebook": "https://www.facebook.com/202911263469654",
+    "openData": true
+  }
+]

@@ -1,0 +1,1721 @@
+[
+  {
+    "id": "headline-friseursalon-karlsruhe",
+    "name": "Headline Friseursalon",
+    "area": "karlsruhe",
+    "address": "Amalienstraße 30, 76133 Karlsruhe",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://headline-karlsruhe.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 25385",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Classic Strähnen",
+        "amount": 95,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 180,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://headline-karlsruhe.de/",
+    "sourceUrls": [
+      "https://headline-karlsruhe.de/",
+      "https://www.instagram.com/headline_ka"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.009003,
+    "lng": 8.391835,
+    "facebook": "https://www.facebook.com/headline.karlsruhe"
+  },
+  {
+    "id": "diana-s-hair-world-karlsruhe",
+    "name": "Diana's Hair World",
+    "area": "karlsruhe",
+    "address": "Saarlandstraße 88, 76187 Karlsruhe",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://dianashaarwelt.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 5696964",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dianashaarwelt.com/",
+      "https://www.instagram.com/dianashaarwelt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.030228,
+    "lng": 8.340262,
+    "facebook": "https://www.facebook.com/DianasHaarwelt"
+  },
+  {
+    "id": "cut-frisuren-karlsruhe",
+    "name": "Cut Frisuren",
+    "area": "karlsruhe",
+    "address": "Markgrafenstraße 41, 76133 Karlsruhe",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.cut-frisuren.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 9377773",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cut-frisuren.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.007111,
+    "lng": 8.405571,
+    "facebook": "https://www.facebook.com/CUT-Frisuren-562519273814349"
+  },
+  {
+    "id": "family-friseur-karlsruhe",
+    "name": "Family Friseur",
+    "area": "karlsruhe",
+    "address": "Siemensallee 84, 76187 Karlsruhe",
+    "services": [
+      "make-up"
+    ],
+    "website": "http://www.family-friseur-karlsruhe.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 5964662",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.family-friseur-karlsruhe.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.028164,
+    "lng": 8.350231
+  },
+  {
+    "id": "hairlounge-muehlburg-karlsruhe",
+    "name": "Hairlounge Mühlburg",
+    "area": "karlsruhe",
+    "address": "Sophienstraße 232, 76185 Karlsruhe",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairlounge-muehlburg.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 5705555",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Föhnen / Einlegen / Glätteisen",
+        "amount": 27,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 180,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hairlounge-muehlburg.de/preise/",
+    "sourceUrls": [
+      "https://hairlounge-muehlburg.de/",
+      "https://www.instagram.com/hairlounge.muehlburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.010227,
+    "lng": 8.365383,
+    "facebook": "https://www.facebook.com/hairmuehlburg"
+  },
+  {
+    "id": "more-than-hair-karlsruhe",
+    "name": "More Than Hair",
+    "area": "karlsruhe",
+    "address": "Herrenstraße 35, 76133 Karlsruhe",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.morethanhair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 92099662",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.morethanhair.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.00798,
+    "lng": 8.39742,
+    "facebook": "https://www.facebook.com/260785770733503"
+  },
+  {
+    "id": "haarmacherei-karlsruhe",
+    "name": "Haarmacherei",
+    "area": "karlsruhe",
+    "address": "Pfinztalstraße 65, 76227 Karlsruhe",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarmacherei.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 9426225",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://haarmacherei.com/",
+      "https://www.instagram.com/haarmacherei.durlach"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.999279,
+    "lng": 8.468098,
+    "facebook": "https://www.facebook.com/Haarmacherei.KA"
+  },
+  {
+    "id": "haarsympathie-karlsruhe",
+    "name": "HaarSympathie",
+    "area": "karlsruhe",
+    "address": "Kaiserstraße 38, 76133 Karlsruhe",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://www.haarsympathie.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 3548458",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, selber föhnen",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Haarschnitt & Waschen & Föhnen",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "barbershop",
+        "label": "Neu-Haarschnitt & Waschen & Föhnen",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.haarsympathie.de/preise",
+    "sourceUrls": [
+      "https://www.haarsympathie.de/",
+      "https://www.instagram.com/haarsympathie"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.009533,
+    "lng": 8.407729,
+    "facebook": "https://www.facebook.com/HaarSympathie-1929869090584894"
+  },
+  {
+    "id": "friseur-j-d-foenix-karlsruhe",
+    "name": "Friseur J.d.fönix",
+    "area": "karlsruhe",
+    "address": "Pfinztalstraße 30, 76227 Karlsruhe",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "https://foenix-durlach.de/",
+    "bookingUrl": "https://www.studiobookr.com/friseur-j-d-foenix-74148",
+    "bookingPlatform": "other",
+    "phone": "+49 721 42608",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Bis 10 Foliensträhnen",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Kosmetisches Microneedling",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://foenix-durlach.de/",
+    "sourceUrls": [
+      "https://foenix-durlach.de/",
+      "https://www.instagram.com/foenix_durlach"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.999199,
+    "lng": 8.473416,
+    "facebook": "https://www.facebook.com/F%C3%B6nix-1395540147206806",
+    "embed": true
+  },
+  {
+    "id": "tydora-hair-karlsruhe",
+    "name": "Tydora Hair",
+    "area": "karlsruhe",
+    "address": "Jollystraße 53, 76137 Karlsruhe",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.tydorahair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz – Farbe oder Tönung",
+        "amount": 145,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Global – Farbe oder Tönung",
+        "amount": 175,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tydorahair.de/",
+    "sourceUrls": [
+      "https://tydorahair.de/",
+      "https://www.instagram.com/tydorahair"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.003441,
+    "lng": 8.388803,
+    "facebook": "https://www.facebook.com/TydoraHair"
+  },
+  {
+    "id": "haarstudio-wedlock-karlsruhe",
+    "name": "Haarstudio Wedlock",
+    "area": "karlsruhe",
+    "address": "Niddastraße 32, 76229 Karlsruhe",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarstudio-wedlock.de/",
+    "bookingUrl": "https://www.studiobookr.com/haarstudio-wedlock-67357",
+    "bookingPlatform": "other",
+    "phone": "+49 721 481857",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden und föhnen",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden",
+        "amount": 48,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://haarstudio-wedlock.de/",
+    "sourceUrls": [
+      "https://haarstudio-wedlock.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.010017,
+    "lng": 8.495369,
+    "facebook": "https://www.facebook.com/Haarstudio.Wedlock",
+    "embed": true
+  },
+  {
+    "id": "style-lab-hairdesign-karlsruhe",
+    "name": "Style Lab Hairdesign",
+    "area": "karlsruhe",
+    "address": "Rastatter Str. 91, 76199 Karlsruhe",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.stylelab.cc",
+    "bookingUrl": "https://buchung.treatwell.de/place/314161/menu/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 721 85145794",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damenhaarschnitt",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz und Längen",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.stylelab-hairdesign.de/preise/",
+    "sourceUrls": [
+      "https://www.stylelab-hairdesign.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.973148,
+    "lng": 8.403783,
+    "facebook": "https://www.facebook.com/122657441090266",
+    "embed": false
+  },
+  {
+    "id": "new-hairstore-karlsruhe",
+    "name": "New Hairstore",
+    "area": "karlsruhe",
+    "address": "Markgrafenstraße 36, 76133 Karlsruhe",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://newhairstore.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 3527180",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Strähnen, farbe, blondieren",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Einfarbige strähnen",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Mehrfarbige strähnen",
+        "amount": 110,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://newhairstore.de/",
+    "sourceUrls": [
+      "https://newhairstore.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.00742,
+    "lng": 8.40663
+  },
+  {
+    "id": "buchfink-hair-design-karlsruhe",
+    "name": "Buchfink Hair Design",
+    "area": "karlsruhe",
+    "address": "Binger Straße 1, 76185 Karlsruhe",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.buchfink.tv/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 7569343",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen 10 Folien",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen Ansatz",
+        "amount": 66,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.buchfink.tv/",
+    "sourceUrls": [
+      "https://www.buchfink.tv/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.024513,
+    "lng": 8.357482,
+    "facebook": "https://www.facebook.com/366625350167403"
+  },
+  {
+    "id": "yhw-your-hair-world-karlsruhe",
+    "name": "Yhw Your Hair World",
+    "area": "karlsruhe",
+    "address": "Kaiserpassage 2, 76133 Karlsruhe",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.your-hair-world.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.yhw.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.010105,
+    "lng": 8.397464,
+    "facebook": "https://www.facebook.com/YHWYOURHAIRWORLD"
+  },
+  {
+    "id": "haartreff-iris-karlsruhe",
+    "name": "Haartreff Iris",
+    "area": "karlsruhe",
+    "address": "Kirchhofstraße 35, 76149 Karlsruhe",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.haartreff-iris.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 4999094",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.haartreff-iris.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.048927,
+    "lng": 8.375907,
+    "facebook": "https://www.facebook.com/HaartreffIris"
+  },
+  {
+    "id": "amenta-cosmetic-karlsruhe",
+    "name": "Amenta Cosmetic",
+    "area": "karlsruhe",
+    "address": "Erbprinzenstraße 34, 76133 Karlsruhe",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.amenta.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 25559",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Kompakte Gesichtsbehandlung Pflege des Gesichts · 60 Minuten",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Foaming Enzyme mit Ausreinigung und Massage · 90 Minuten",
+        "amount": 145,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Hydrafacial Basic Reinigung und Hydratisierung · 60 Minuten",
+        "amount": 175,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.amenta.de/kosmetik/kosmetische-behandlung-kosten-preise.html",
+    "sourceUrls": [
+      "https://www.amenta.de/",
+      "https://www.instagram.com/amenta.cosmetic"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.009369,
+    "lng": 8.396126,
+    "facebook": "https://www.facebook.com/people/Amenta-Cosmetic-Karlsruhe/100064839318029"
+  },
+  {
+    "id": "hautnah-karlsruhe",
+    "name": "Hautnah",
+    "area": "karlsruhe",
+    "address": "Akademiestraße 9, 76133 Karlsruhe",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.hautnah-haarentfernung-karlsruhe.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 40244327",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hautnah-haarentfernung-karlsruhe.de/",
+      "https://www.instagram.com/hautnah_haarentfernung_ka"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.011654,
+    "lng": 8.397943,
+    "facebook": "https://www.facebook.com/hautnahkarlsruhe"
+  },
+  {
+    "id": "aesthetik-am-marktplatz-karlsruhe",
+    "name": "Ästhetik Am Marktplatz",
+    "area": "karlsruhe",
+    "address": "Kaiserstraße 72, 76133 Karlsruhe",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://aesthetik-ka.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://aesthetik-ka.de/",
+      "https://www.instagram.com/aesthetik_am_marktplatz"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.009705,
+    "lng": 8.404457,
+    "facebook": "https://www.facebook.com/AesthetikAmMarktplatz"
+  },
+  {
+    "id": "ipek-beauty-karlsruhe",
+    "name": "Ipek Beauty",
+    "area": "karlsruhe",
+    "address": "Kaiserallee 25, 76133 Karlsruhe",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://Ipek-beauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 46724146",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Neuset ·",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Neuset (2 Std. 3o Min.) ·",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ipek-beauty.de/preise/",
+    "sourceUrls": [
+      "https://ipek-beauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.010452,
+    "lng": 8.380992
+  },
+  {
+    "id": "salerno-artisti-karlsruhe",
+    "name": "Salerno Artisti",
+    "area": "karlsruhe",
+    "address": "Ludwig-Erhard-Allee 12, 76131 Karlsruhe",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salernoartisti.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 68069432",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salernoartisti.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.004463,
+    "lng": 8.417496,
+    "facebook": "https://www.facebook.com/search/top"
+  },
+  {
+    "id": "beauty-by-jenny-karlsruhe",
+    "name": "Beauty By Jenny",
+    "area": "karlsruhe",
+    "address": "Insterburger Straße 16, 76139 Karlsruhe",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-by-jenny.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 5044845",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beauty-by-jenny.de/",
+      "https://www.instagram.com/beautybyjenny_karlsruhe"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.037785,
+    "lng": 8.438726,
+    "facebook": "https://www.facebook.com/beabyjenny"
+  },
+  {
+    "id": "salon-beata-karlsruhe",
+    "name": "Salon Beata",
+    "area": "karlsruhe",
+    "address": "Ritterstraße 10, 76133 Karlsruhe",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salon-beata.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 5703428",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.salon-beata.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.009319,
+    "lng": 8.400826,
+    "facebook": "https://www.facebook.com/beata.schwerdtfeger"
+  },
+  {
+    "id": "city-cosmetic-karlsruhe",
+    "name": "City Cosmetic",
+    "area": "karlsruhe",
+    "address": "Kreuzstraße 3, 76133 Karlsruhe",
+    "services": [
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://citycosmetic-karlsruhe.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 3843131",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Cyto-Comm Facial Serum",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.citycosmetic-karlsruhe.de/",
+    "sourceUrls": [
+      "https://www.citycosmetic-karlsruhe.de/",
+      "https://www.instagram.com/citycosmetickarlsruhe"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.010036,
+    "lng": 8.405277
+  },
+  {
+    "id": "cocoon-cosmetics-karlsruhe",
+    "name": "Cocoon Cosmetics",
+    "area": "karlsruhe",
+    "address": "Rastatter Straße 54, 76199 Karlsruhe",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.cocooncosmetics.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 887903",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cocooncosmetics.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.972958,
+    "lng": 8.403482
+  },
+  {
+    "id": "skin-konzept-mk-karlsruhe",
+    "name": "Skin Konzept MK",
+    "area": "karlsruhe",
+    "address": "Pfauenstraße 16, 76199 Karlsruhe",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.skinkonzept-mk.com/",
+    "bookingUrl": "https://www.studiobookr.com/skin-konzept-martina-kasper-59486",
+    "bookingPlatform": "other",
+    "phone": "+49 721 40243786",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.skinkonzept-mk.com/",
+      "https://www.instagram.com/skin_konzept_anti_agekarlsruhe"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.970798,
+    "lng": 8.402591,
+    "facebook": "https://www.facebook.com/skinkonzeptmk",
+    "embed": true
+  },
+  {
+    "id": "mcos-beauty-karlsruhe",
+    "name": "Mcos Beauty",
+    "area": "karlsruhe",
+    "address": "Elbinger Straße 16D, 76139 Karlsruhe",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.mcos-beauty.de/",
+    "bookingUrl": "https://www.studiobookr.com/mcos-beauty-63600",
+    "bookingPlatform": "other",
+    "phone": "+49 721 95960640",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlung",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Deluxe Gesichtsbehandlung",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "HydraFacial – Bronze · Einzelbehandlung",
+        "amount": 139,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mcos-beauty.de/preise/",
+    "sourceUrls": [
+      "https://mcos-beauty.de/",
+      "https://www.instagram.com/mcosbeauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.041721,
+    "lng": 8.443206,
+    "facebook": "https://www.facebook.com/mcos-beauty-105690168518302",
+    "embed": true
+  },
+  {
+    "id": "skin-wellity-karlsruhe",
+    "name": "Skin Wellity",
+    "area": "karlsruhe",
+    "address": "Amalienstraße 13, 76133 Karlsruhe",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.skin-wellity.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://skin-wellity.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.007549,
+    "lng": 8.395427,
+    "facebook": "https://www.facebook.com/275816189139846"
+  },
+  {
+    "id": "danspa-cosmetics-karlsruhe",
+    "name": "Danspa Cosmetics",
+    "area": "karlsruhe",
+    "address": "Gellertstraße 21, 76185 Karlsruhe",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://danspa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 23902812",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://danspa.de/",
+      "https://www.instagram.com/danspa_cosmetics"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.010002,
+    "lng": 8.369584,
+    "facebook": "https://www.facebook.com/danspa.cosmetics"
+  },
+  {
+    "id": "grimm-s-fairytale-beauty-karlsruhe",
+    "name": "Grimm's Fairytale Beauty",
+    "area": "karlsruhe",
+    "address": "Karlstraße 102, 76137 Karlsruhe",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.grimms-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 2040427",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.grimms-kosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.999237,
+    "lng": 8.393715
+  },
+  {
+    "id": "beauty-beauty-karlsruhe",
+    "name": "Beauty & Beauty",
+    "area": "karlsruhe",
+    "address": "Rheinstraße 63, 76185 Karlsruhe",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautyundbeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 92123040",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautyundbeauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.011456,
+    "lng": 8.359237
+  },
+  {
+    "id": "comfort-schoenheit-karlsruhe",
+    "name": "Comfort & Schönheit",
+    "area": "karlsruhe",
+    "address": "Yorckstraße 27, 76185 Karlsruhe",
+    "services": [
+      "kosmetikstudio",
+      "make-up"
+    ],
+    "website": "http://www.comfort-schoenheit-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 40333662",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlungen mit hochwertigen Wirkstoffen.",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://comfort-schoenheit-kosmetik.de/behandlungen",
+    "sourceUrls": [
+      "https://comfort-schoenheit-kosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.008919,
+    "lng": 8.373801
+  },
+  {
+    "id": "balencio-kosmetik-karlsruhe",
+    "name": "Balencio Kosmetik",
+    "area": "karlsruhe",
+    "address": "Schwetzinger Straße 28A, 76139 Karlsruhe",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://balencio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://balencio-shop.de/",
+      "https://www.instagram.com/balenciokosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.03207,
+    "lng": 8.459827
+  },
+  {
+    "id": "kosmetik-braun-karlsruhe",
+    "name": "Kosmetik Braun",
+    "area": "karlsruhe",
+    "address": "Hubstraße 16, 76227 Karlsruhe",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-braun.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 495371",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetik-braun.de/",
+      "https://www.instagram.com/kosmetik.braun"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.002983,
+    "lng": 8.472374,
+    "facebook": "https://www.facebook.com/kosmetik.braun.ka"
+  },
+  {
+    "id": "kim-thai-massage-karlsruhe",
+    "name": "Kim Thai-massage",
+    "area": "karlsruhe",
+    "address": "Pfinztalstraße 94, 76227 Karlsruhe",
+    "services": [
+      "massage"
+    ],
+    "website": "http://kim-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 66530236",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai & Öl-Massage 60 Minuten",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromaöl-Massage 60 Minuten",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Kräuterstempel-Massage 60 Minuten",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kim-thaimassage.de/preise.html",
+    "sourceUrls": [
+      "https://kim-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.999966,
+    "lng": 8.465533
+  },
+  {
+    "id": "sijuma-karlsruhe",
+    "name": "Sijuma",
+    "area": "karlsruhe",
+    "address": "Jägerstraße 2, 76227 Karlsruhe",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.sijuma.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 9145836",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sijuma.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.999424,
+    "lng": 8.473835
+  },
+  {
+    "id": "sawasdee-thai-massage-karlsruhe",
+    "name": "Sawasdee Thai-Massage",
+    "area": "karlsruhe",
+    "address": "Kreuzstraße 26, 76133 Karlsruhe",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.sawasdee-thaimassagekurse.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 46720019",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://sawasdee-thaimassagekurse.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.006634,
+    "lng": 8.405888,
+    "facebook": "https://www.facebook.com/825352164230414"
+  },
+  {
+    "id": "parramee-buahom-thaimassage-karlsruhe",
+    "name": "Parramee Buahom Thaimassage",
+    "area": "karlsruhe",
+    "address": "Sophienstraße 66, 76133 Karlsruhe",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.parramee-buahomthaimassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 10310207",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.parramee-buahomthaimassage.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.007748,
+    "lng": 8.386882
+  },
+  {
+    "id": "sanja-cosmetics-karlsruhe",
+    "name": "SanJa cosmetics",
+    "area": "karlsruhe",
+    "address": "Karlstraße 73, 76137 Karlsruhe",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://sanja-cosmetics.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 9152530",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sanja-cosmetics.de/",
+      "https://www.instagram.com/sanjacosmeticska"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.000111,
+    "lng": 8.394156,
+    "facebook": "https://www.facebook.com/SanJacosmeticsKarlsruhe"
+  },
+  {
+    "id": "ginkgo-dayspa-karlsruhe",
+    "name": "Ginkgo DaySpa",
+    "area": "karlsruhe",
+    "address": "Ritterstraße 24, 76137 Karlsruhe",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.ginkgo-dayspa.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/ginkgo-dayspa/services?locale=de&layout=nolayout&theme_color=87a03e",
+    "bookingPlatform": "other",
+    "phone": "+49 151 26834559",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ginkgo-dayspa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.005119,
+    "lng": 8.398034,
+    "facebook": "https://www.facebook.com/GinkgoDaySpa",
+    "embed": true
+  },
+  {
+    "id": "tawan-siam-massage-karlsruhe",
+    "name": "Tawan Siam Massage",
+    "area": "karlsruhe",
+    "address": "Yorckstraße 9, 76185 Karlsruhe",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.tawan-siam-massage.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 60957316",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle Thaimassage 60 Minuten",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.tawan-siam-massage.de/preisliste.html",
+    "sourceUrls": [
+      "http://www.tawan-siam-massage.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.010166,
+    "lng": 8.374525
+  },
+  {
+    "id": "kinnaree-thai-massage-karlsruhe",
+    "name": "Kinnaree Thai-Massage",
+    "area": "karlsruhe",
+    "address": "Waldstr. 20, 76133 Karlsruhe",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.kinnaree-massage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle Thai Massage 60 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Öl Massage 60 min",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kinnaree-massage.de/preisliste/",
+    "sourceUrls": [
+      "https://www.kinnaree-massage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.010532,
+    "lng": 8.398338,
+    "facebook": "https://www.facebook.com/728919347221025"
+  },
+  {
+    "id": "sunans-thaimassage-karlsruhe",
+    "name": "Sunans Thaimassage",
+    "area": "karlsruhe",
+    "address": "Mathystr. 11, 76133 Karlsruhe",
+    "services": [
+      "massage"
+    ],
+    "website": "http://sunans-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 96886645",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sunans-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.002178,
+    "lng": 8.39487,
+    "facebook": "https://www.facebook.com/sunan.slodowski"
+  },
+  {
+    "id": "suwan-traditional-thai-massage-karlsruhe",
+    "name": "Suwan Traditional Thai Massage",
+    "area": "karlsruhe",
+    "address": "Honsellstraße 1B, 76185 Karlsruhe",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.suwanthaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 5164010",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://suwanthaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.01276,
+    "lng": 8.354921
+  },
+  {
+    "id": "spa-wellness-studio-scarlett-karlsruhe",
+    "name": "Spa & Wellness-studio Scarlett",
+    "area": "karlsruhe",
+    "address": "Durlacher Straße 33, 76229 Karlsruhe",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.wellness-studio-karlsruhe.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 91539480",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Vollmassage ca. 60 Min",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Vollmassage ca. 50 Min",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.wellness-studio-karlsruhe.de/massage-spa/",
+    "sourceUrls": [
+      "https://www.wellness-studio-karlsruhe.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.011646,
+    "lng": 8.490809
+  },
+  {
+    "id": "siri-thaimassagen-karlsruhe",
+    "name": "Siri Thaimassagen",
+    "area": "karlsruhe",
+    "address": "Amthausstraße 21, 76227 Karlsruhe",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.siri-thaimassagen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 66991406",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditionelle Thai-Massage 60 Min",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.siri-thaimassagen.de/",
+    "sourceUrls": [
+      "https://www.siri-thaimassagen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.997784,
+    "lng": 8.471083,
+    "facebook": "https://www.facebook.com/1104390289580590"
+  },
+  {
+    "id": "permanent-make-up-karlsruhe",
+    "name": "Permanent Make up Karlsruhe",
+    "area": "karlsruhe",
+    "address": "Erbprinzenstr. 34, 76133 Karlsruhe",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.permanent-make-up.net/?utm_source=GBP&utm_medium=organic",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 25559",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.permanent-make-up.net/?utm_source=GBP&utm_medium=organic"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.00935,
+    "lng": 8.396003
+  },
+  {
+    "id": "beauty-world-nails-karlsruhe",
+    "name": "Beauty World Nails",
+    "area": "karlsruhe",
+    "address": "Kaiserstraße 217, 76133 Karlsruhe",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://beautyworldnails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 47005416",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Basic Shellac",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://beautyworldnails.de/preisliste/",
+    "sourceUrls": [
+      "http://beautyworldnails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.009743,
+    "lng": 8.394587
+  },
+  {
+    "id": "princess-nails-nagel-kosmetikstudio-karlsruhe",
+    "name": "Princess Nails Nagel & Kosmetikstudio",
+    "area": "karlsruhe",
+    "address": "Sudetenstraße 13, 76187 Karlsruhe",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://princess-nails-karlsruhe.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 59791567",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Klassisch",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.princess-nails-karlsruhe.de/preise/",
+    "sourceUrls": [
+      "https://www.princess-nails-karlsruhe.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.030426,
+    "lng": 8.344025
+  },
+  {
+    "id": "angel-by-adina-nails-karlsruhe",
+    "name": "ANgel by Adina Nails",
+    "area": "karlsruhe",
+    "address": "Ernst-Würtenberger-Straße 1A, 76187 Karlsruhe",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.an-gel.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 15672984",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.an-gel.de/",
+      "https://www.instagram.com/nageldesign.trainer_adinanagl"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.034393,
+    "lng": 8.353526,
+    "facebook": "https://www.facebook.com/adina.nails.de"
+  },
+  {
+    "id": "delys-cosmetic-und-nagelsalon-karlsruhe",
+    "name": "Delys Cosmetic- Und Nagelsalon",
+    "area": "karlsruhe",
+    "address": "Karlstraße 20, 76133 Karlsruhe",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.delys.de/",
+    "bookingUrl": "https://www.studiobookr.com/delys-cosmetic-nagelstudio-64664",
+    "bookingPlatform": "other",
+    "phone": "+49 721 7880992",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Intensiv Maniküre",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Klarlack",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://delys.de/",
+    "sourceUrls": [
+      "https://delys.de/",
+      "https://www.instagram.com/delys_kosmetik_nagelstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.007565,
+    "lng": 8.394627,
+    "facebook": "https://www.facebook.com/deLysCosmetic",
+    "embed": true
+  },
+  {
+    "id": "mh-nails-nagelstudio-karlsruhe",
+    "name": "Mh Nails Nagelstudio - Karlsruhe",
+    "area": "karlsruhe",
+    "address": "Schillerstraße 15, 76135 Karlsruhe",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://perfect-nails-ka.de.tl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 4671408",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://perfect-nails-ka.de.tl/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.009712,
+    "lng": 8.379797
+  },
+  {
+    "id": "beauty-nails-josefina-karlsruhe",
+    "name": "Beauty Nails Josefina",
+    "area": "karlsruhe",
+    "address": "Karl-Hoffmann-Straße 2, 76137 Karlsruhe",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.josefinas.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/beauty-nails-josefina-76137-karlsruhe",
+    "bookingPlatform": "planity",
+    "phone": "+49 721 3841449",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung komplett bunt",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://josefinas.de/price-table/",
+    "sourceUrls": [
+      "https://josefinas.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.995899,
+    "lng": 8.402873,
+    "facebook": "https://www.facebook.com/100885198904464",
+    "embed": true
+  },
+  {
+    "id": "afro-sisters-hairstyle-and-makeup-karlsruhe",
+    "name": "Afro Sisters Hairstyle And Makeup",
+    "area": "karlsruhe",
+    "address": "Karlstraße 33, 76133 Karlsruhe",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.afrosisters.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 170 8881011",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://afrosisters.de/pages/preise-farbe",
+    "sourceUrls": [
+      "https://afrosisters.de/",
+      "https://www.instagram.com/afrosisters_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.00708,
+    "lng": 8.394939,
+    "facebook": "https://www.facebook.com/afrosisterskarlsruhe"
+  },
+  {
+    "id": "kitilash-karlsruhe",
+    "name": "KitiLash",
+    "area": "karlsruhe",
+    "address": "Kaiserstraße 68, 76133 Karlsruhe",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://kitilash.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 174 2310386",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Express Wimpernverlängerung New!",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Express Wimpernverlängerung",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kitilash.com/",
+    "sourceUrls": [
+      "https://www.kitilash.com/",
+      "https://www.instagram.com/kitilash001"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.009628,
+    "lng": 8.404708,
+    "facebook": "https://www.facebook.com/Salon.KitiLash"
+  },
+  {
+    "id": "heavenly-lashes-and-brows-karlsruhe",
+    "name": "Heavenly Lashes and Brows",
+    "area": "karlsruhe",
+    "address": "Litzelaustraße 9A, 76187 Karlsruhe",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.handgemacht-nailart.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 159 08106515",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "1:1 Technik Neuset Wimpern",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Volumentechnik Neuset",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.handgemacht-nailart.de/wimpernverlaengerung%20und%20microblading.htm",
+    "sourceUrls": [
+      "http://www.handgemacht-nailart.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.029881,
+    "lng": 8.337903,
+    "facebook": "https://www.facebook.com/225018587510252"
+  },
+  {
+    "id": "glorious-nails-karlsruhe",
+    "name": "Glorious Nails",
+    "area": "karlsruhe",
+    "address": "Ebertstraße 7, 76137 Karlsruhe",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 8009991239",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/249074572610252"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.994225,
+    "lng": 8.397252,
+    "facebook": "https://www.facebook.com/249074572610252",
+    "openData": true
+  },
+  {
+    "id": "newyork-nails-karlsruhe",
+    "name": "Newyork Nails Karlsruhe",
+    "area": "karlsruhe",
+    "address": "Durlacher Allee 111, 76137 Karlsruhe",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 38468068",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/401646683940181"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.004417,
+    "lng": 8.450508,
+    "facebook": "https://www.facebook.com/401646683940181",
+    "openData": true
+  },
+  {
+    "id": "happy-nails-karlsruhe",
+    "name": "Happy Nails",
+    "area": "karlsruhe",
+    "address": "Kaiserstraße 51, 76131 Karlsruhe",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 721 49910642",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/167298156629487"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 49.009102,
+    "lng": 8.412206,
+    "facebook": "https://www.facebook.com/167298156629487",
+    "openData": true
+  }
+]

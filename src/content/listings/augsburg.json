@@ -1,0 +1,1373 @@
+[
+  {
+    "id": "feinschnitt-der-meisterfriseur-augsburg",
+    "name": "Feinschnitt Der Meisterfriseur",
+    "area": "augsburg",
+    "address": "Bäckergasse 20, 86150 Augsburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.feinschnitt-meisterfriseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 80761902",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.feinschnitt-meisterfriseur.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.363178,
+    "lng": 10.902316
+  },
+  {
+    "id": "haarika-haarstudio-augsburg",
+    "name": "Haarika Haarstudio",
+    "area": "augsburg",
+    "address": "Hofackerstraße 22, 86179 Augsburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://haarstudio-haarika.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 65094796",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen / schneiden / föhnen",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen / schneiden",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Schneiden / föhnen",
+        "amount": 34,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://haarstudio-haarika.de/leistungen-und-preise.html",
+    "sourceUrls": [
+      "https://haarstudio-haarika.de/",
+      "https://www.instagram.com/haarstudio_haarika"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.311924,
+    "lng": 10.903844,
+    "facebook": "https://www.facebook.com/haarika.haarstudio"
+  },
+  {
+    "id": "hair-design-augsburg",
+    "name": "Hair Design Augsburg",
+    "area": "augsburg",
+    "address": "Maximilianstraße 65, 86150 Augsburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.hair-design.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 152215",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hair-design.de/",
+      "https://www.instagram.com/hairdesign.augsburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.365131,
+    "lng": 10.899831
+  },
+  {
+    "id": "hairdreamsstudio-augsburg",
+    "name": "Hairdreamsstudio Augsburg",
+    "area": "augsburg",
+    "address": "Bergstraße 23, 86199 Augsburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairdreams-studio-augsburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 9980440",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzvolumen dauerhaft",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen",
+        "amount": 48,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.angis-friseurstudio.de/preise/",
+    "sourceUrls": [
+      "https://www.angis-friseurstudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.350231,
+    "lng": 10.873673
+  },
+  {
+    "id": "donata-augsburg",
+    "name": "Donata",
+    "area": "augsburg",
+    "address": "Friedberger Straße 81, 86161 Augsburg",
+    "services": [
+      "nagelstudio",
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://www.donata-beauty-hair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 65088585",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://donata-beauty-hair.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.355412,
+    "lng": 10.930005
+  },
+  {
+    "id": "hillringhaus-hairdressing-augsburg",
+    "name": "Hillringhaus Hairdressing",
+    "area": "augsburg",
+    "address": "Feuerhausstraße 13, 86165 Augsburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-hillringhaus.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 711108",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen (kurz)",
+        "amount": 48.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen (mittel)",
+        "amount": 52.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden Föhnen (lang)",
+        "amount": 58.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-hillringhaus.de/preise/",
+    "sourceUrls": [
+      "https://www.friseur-hillringhaus.de/",
+      "https://www.instagram.com/stories"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.380337,
+    "lng": 10.921129,
+    "facebook": "https://www.facebook.com/friseurhillringhaus"
+  },
+  {
+    "id": "hauptsache-haare-augsburg",
+    "name": "Hauptsache Haare",
+    "area": "augsburg",
+    "address": "Blücherstraße 59, 86165 Augsburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hauptsachehaare.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 719019",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.hauptsachehaare.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.378048,
+    "lng": 10.923882
+  },
+  {
+    "id": "friseursalon-matteo-augsburg",
+    "name": "Friseursalon Matteo",
+    "area": "augsburg",
+    "address": "Sterngasse 2, 86150 Augsburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.salonmatteo.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 155656",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.salonmatteo.de/",
+      "https://www.instagram.com/friseursalon_matteo"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.369236,
+    "lng": 10.899373,
+    "facebook": "https://www.facebook.com/Friseursalon-Matteo-978117035557217"
+  },
+  {
+    "id": "headwork-friseur-augsburg",
+    "name": "Headwork Friseur",
+    "area": "augsburg",
+    "address": "Wintergasse 7, 86150 Augsburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.headwork-friseur.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 3196099",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.headwork-friseur.de/",
+      "https://www.instagram.com/headwork_augsburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.366512,
+    "lng": 10.899619,
+    "facebook": "https://www.facebook.com/profile.php?id=100037625056869"
+  },
+  {
+    "id": "mildenberger-friseure-augsburg",
+    "name": "Mildenberger Friseure",
+    "area": "augsburg",
+    "address": "Linke Brandstraße 24, 86167 Augsburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.mildenberger-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 7956949",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, stylen S",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, stylen M",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, stylen L",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mildenberger-friseure.de/",
+    "sourceUrls": [
+      "https://www.mildenberger-friseure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.387131,
+    "lng": 10.913853,
+    "facebook": "https://www.facebook.com/FriseurMildenberger"
+  },
+  {
+    "id": "haarstudio-langenwalter-augsburg",
+    "name": "Haarstudio Langenwalter",
+    "area": "augsburg",
+    "address": "Weldener Weg 3, 86156 Augsburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarstudio-langenwalter.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 465813",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Spitzenhaarschnitt",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haubensträhnen",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://haarstudio-langenwalter.de/",
+    "sourceUrls": [
+      "https://haarstudio-langenwalter.de/",
+      "https://www.instagram.com/haarstudiolangenwalter"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.395309,
+    "lng": 10.862127
+  },
+  {
+    "id": "friseur-stefan-augsburg",
+    "name": "Friseur Stefan",
+    "area": "augsburg",
+    "address": "Holzweg 31, 86156 Augsburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseurstefan.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.friseurstefan.com/",
+      "https://www.instagram.com/friseurstefan"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.390053,
+    "lng": 10.86438,
+    "facebook": "https://www.facebook.com/beautystudiostefan"
+  },
+  {
+    "id": "haarschneider-friseur-augsburg",
+    "name": "Haarschneider - Friseur Augsburg",
+    "area": "augsburg",
+    "address": "Pfladergasse 16, 86150 Augsburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.die-haarschneider.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 2195227",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe / Tönung",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage",
+        "amount": 145,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.die-haarschneider.eu/preisliste/",
+    "sourceUrls": [
+      "https://www.die-haarschneider.eu/",
+      "https://www.instagram.com/haarschneider_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.367878,
+    "lng": 10.899819,
+    "facebook": "https://www.facebook.com/haarschneider.augsburg"
+  },
+  {
+    "id": "andy-s-friseur-oase-augsburg",
+    "name": "Andy's Friseur Oase",
+    "area": "augsburg",
+    "address": "Königsberger Str. 91, 86167 Augsburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.andys-oase.de/index.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 715263",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen Schneiden",
+        "amount": 37.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen Schneiden Föhnen",
+        "amount": 51.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Nass Schneiden",
+        "amount": 34.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.andys-oase.de/",
+    "sourceUrls": [
+      "https://www.andys-oase.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.386806,
+    "lng": 10.919678,
+    "facebook": "https://www.facebook.com/107103460959882"
+  },
+  {
+    "id": "papillon-ayurveda-wellness-und-kosmetik-augsburg",
+    "name": "Papillon Ayurveda Wellness und Kosmetik",
+    "area": "augsburg",
+    "address": "Nanette-Streicher-Straße 4, 86199 Augsburg",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.papillon-augsburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://papillon-augsburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.348442,
+    "lng": 10.876303,
+    "facebook": "https://www.facebook.com/122989421136871"
+  },
+  {
+    "id": "ploy-thai-massage-augsburg",
+    "name": "Ploy Thai Massage",
+    "area": "augsburg",
+    "address": "Frauentorstraße 34, 86152 Augsburg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://ploythaimassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Ploy Thai-Massage „Nuad Thai“ 60 Minuten",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Ploy Öl-Massage „Ganzkörper“ mit neutralem Duft 60 Minuten",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Gua Sha“ Massage 60 Minuten",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ploythaimassage.com/massagen",
+    "sourceUrls": [
+      "https://ploythaimassage.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.375847,
+    "lng": 10.895608
+  },
+  {
+    "id": "lilawadie-thai-massage-augsburg",
+    "name": "Lilawadie Thai Massage",
+    "area": "augsburg",
+    "address": "Pfladergasse 6, 86150 Augsburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.lilawadie.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 44990901",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lilawadie.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.368176,
+    "lng": 10.899528,
+    "facebook": "https://www.facebook.com/lilawadie.thai"
+  },
+  {
+    "id": "sabay-jai-thaimassage-augsburg",
+    "name": "Sabay Jai Thaimassage Augsburg",
+    "area": "augsburg",
+    "address": "Radetzkystraße 3, 86165 Augsburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://sabay-jai.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 7292930",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Hot-Stone-Massage 120 Minuten",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Kräuterstempel-Aroma-Massage 120 Minuten",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thaimassage-augsburg.com/massagen-preise/",
+    "sourceUrls": [
+      "https://www.thaimassage-augsburg.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.376968,
+    "lng": 10.914611,
+    "facebook": "https://www.facebook.com/529697703829793"
+  },
+  {
+    "id": "thaimassage-augsburg",
+    "name": "Thaimassage Augsburg",
+    "area": "augsburg",
+    "address": "Gögginger Straße 9A, 86159 Augsburg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://thaimassage-leysoo.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 68107935",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thaimassage-leysoo.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.359158,
+    "lng": 10.889585
+  },
+  {
+    "id": "cosmetic-pure-augsburg",
+    "name": "Cosmetic Pure",
+    "area": "augsburg",
+    "address": "Oberschönenfelder Straße 1, 86199 Augsburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.cosmeticpure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 9986813",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cosmeticpure.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.314339,
+    "lng": 10.819745
+  },
+  {
+    "id": "grandel-augsburg",
+    "name": "Grandel",
+    "area": "augsburg",
+    "address": "Pfladergasse 7, 86150 Augsburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.grandel-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 32020",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.grandel.de/dr-grandel-kosmetik",
+      "https://www.instagram.com/dr.grandel.official"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.368084,
+    "lng": 10.899871,
+    "facebook": "https://www.facebook.com/dr.grandel"
+  },
+  {
+    "id": "steinborn-spa-augsburg",
+    "name": "Steinborn Spa",
+    "area": "augsburg",
+    "address": "Maximilianstraße 40, 86150 Augsburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://steinborn-spa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 5036602",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://steinborn-spa.com/",
+      "https://www.instagram.com/steinborn_spa"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.365429,
+    "lng": 10.898707,
+    "facebook": "https://www.facebook.com/steinbornspa"
+  },
+  {
+    "id": "valenti-relax-beauty-augsburg",
+    "name": "Valenti Relax & Beauty",
+    "area": "augsburg",
+    "address": "Olympiastraße 8, 86179 Augsburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.valenti-salon.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 43399221",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.valenti-salon.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.319221,
+    "lng": 10.904236,
+    "facebook": "https://www.facebook.com/Valenti-relax-beauty-690431134465652"
+  },
+  {
+    "id": "beauty-concept-by-oezlem-augsburg",
+    "name": "Beauty Concept By Özlem",
+    "area": "augsburg",
+    "address": "Lauterlech 15, 86152 Augsburg",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beautyconceptbyozlem.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/beauty-concept-by-ozlem-86152-augsburg",
+    "bookingPlatform": "planity",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyconceptbyozlem.de/",
+      "https://www.instagram.com/beautyconcept_byozlem"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.370754,
+    "lng": 10.904263,
+    "embed": true
+  },
+  {
+    "id": "visavis-kosmetik-augsburg",
+    "name": "Visavis Kosmetik",
+    "area": "augsburg",
+    "address": "Armenhausgasse 8, 86150 Augsburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.visaviskosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 45077382",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microdermabrasion",
+        "amount": 119,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.visaviskosmetik.de/index.php/preisliste",
+    "sourceUrls": [
+      "https://www.visaviskosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.363174,
+    "lng": 10.898443
+  },
+  {
+    "id": "home-of-beauty-augsburg",
+    "name": "Home Of Beauty",
+    "area": "augsburg",
+    "address": "Georgenstraße 9A, 86152 Augsburg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.hobaugsburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 157 55239900",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hobaugsburg.de/",
+      "https://www.instagram.com/home_of_beauty_bysilviadistler"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.376339,
+    "lng": 10.894282,
+    "facebook": "https://www.facebook.com/bysilviadistleraugsburg"
+  },
+  {
+    "id": "kosmetikstudio-fish-spa-more-augsburg",
+    "name": "Kosmetikstudio Fish Spa & More",
+    "area": "augsburg",
+    "address": "Heilig-Grab-Gasse 4, 86150 Augsburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.fishspa.de/",
+    "bookingUrl": "https://www.treatwell.de/ort/fish-spa-more-gmbh/",
+    "bookingPlatform": "treatwell",
+    "phone": "+49 821 24239828",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Basic (60 Min.) Klassische Gesichtsbehandlung",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Clean (45 Min.) = Mikrodermabrasion, Abschlusspflege",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Basic (60 Min.) = Mikrodermabrasion, Maske, Abschlusspflege",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fishspa.de/gesichtsbehandlungen",
+    "sourceUrls": [
+      "https://www.fishspa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.364754,
+    "lng": 10.900517,
+    "facebook": "https://www.facebook.com/fishspa.de",
+    "embed": false
+  },
+  {
+    "id": "kosmetikstudio-augsburg",
+    "name": "Kosmetikstudio Augsburg",
+    "area": "augsburg",
+    "address": "Luther-King-Straße 6, 86156 Augsburg",
+    "services": [
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "https://www.kosmetikstudioaugsburg.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/kosmetikstudio-augsburg-86156",
+    "bookingPlatform": "planity",
+    "phone": "+49 821 20920589",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Individuelle Gesichtsbehandlung",
+        "amount": 250,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kosmetikstudioaugsburg.de/leistungen/",
+    "sourceUrls": [
+      "https://kosmetikstudioaugsburg.de/",
+      "https://www.instagram.com/kosmetikstudioaugsburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.372307,
+    "lng": 10.861444,
+    "embed": true
+  },
+  {
+    "id": "lasercenter-augsburg",
+    "name": "Lasercenter Augsburg",
+    "area": "augsburg",
+    "address": "Maximilianstraße 65, 86150 Augsburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.lasercenter-augsburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 5086206",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lasercenter-augsburg.de/",
+      "https://www.instagram.com/lasercenter.augsburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.365131,
+    "lng": 10.899831,
+    "facebook": "https://www.facebook.com/lasercenteraugsburg"
+  },
+  {
+    "id": "alexandra-kosmetik-augsburg",
+    "name": "Alexandra Kosmetik",
+    "area": "augsburg",
+    "address": "Glückstraße 14A, 86153 Augsburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://alexandra-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Classic Facial",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Premium Facial",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Luxury Facial",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://alexandra-kosmetik.de/",
+    "sourceUrls": [
+      "https://alexandra-kosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.37923,
+    "lng": 10.886199
+  },
+  {
+    "id": "swissness-hair-and-beauty-augsburg",
+    "name": "Swissness Hair And Beauty",
+    "area": "augsburg",
+    "address": "Haunstetter Straße 222, 86179 Augsburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairbeauty-swissness.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 65070333",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, föhnen",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, föhnen",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hairbeauty-swissness.de/",
+    "sourceUrls": [
+      "https://hairbeauty-swissness.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.322205,
+    "lng": 10.908434,
+    "facebook": "https://www.facebook.com/swissnesshairbeauty"
+  },
+  {
+    "id": "beauty-concept-mr-and-mrs-fusspflege-augsburg",
+    "name": "Beauty Concept Mr And Mrs Fusspflege",
+    "area": "augsburg",
+    "address": "Königsbrunner Straße 73, 86179 Augsburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://beautyconceptmrundmrs.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautyconceptmrundmrs.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.298988,
+    "lng": 10.900429,
+    "facebook": "https://www.facebook.com/people/Beauty-Concept-Mr-Mrs/100043333977322"
+  },
+  {
+    "id": "feinschliff-augsburg",
+    "name": "Feinschliff",
+    "area": "augsburg",
+    "address": "Gabelsbergerstraße 73, 86199 Augsburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.feinschliff-aesthetik.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/feinschliff-praxis-fuer-aesthetik/services?locale=de",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Phyto-Stammzellen-Gesichtsbehandlung für hohe Ansprüche",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://feinschliff-aesthetik.de/kosmetische-behandlungen/",
+    "sourceUrls": [
+      "https://feinschliff-aesthetik.de/",
+      "https://www.instagram.com/feinschliffaesthetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.350338,
+    "lng": 10.873076,
+    "facebook": "https://www.facebook.com/350124618376066",
+    "embed": true
+  },
+  {
+    "id": "timeout-kosmetikstudio-augsburg",
+    "name": "Timeout Kosmetikstudio",
+    "area": "augsburg",
+    "address": "Milchberg 21, 86150 Augsburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.timeout-kosmetikstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 22516125",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 145,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling + Säurepeeling",
+        "amount": 165,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Säurepeeling, Porenreinigung + Microneedling und Nano Mask",
+        "amount": 185,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.timeout-kosmetikstudio.de/preise/",
+    "sourceUrls": [
+      "https://www.timeout-kosmetikstudio.de/",
+      "https://www.instagram.com/timeout.cosmetology_",
+      "https://www.tiktok.com/@x10cosmetology"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.362049,
+    "lng": 10.902392
+  },
+  {
+    "id": "it-nails-augsburg",
+    "name": "It-nails",
+    "area": "augsburg",
+    "address": "Schertlinstraße 25, 86159 Augsburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://it-nails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 24414396",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Crossover-Gel Maniküre",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.it-nails.de/preise/",
+    "sourceUrls": [
+      "https://www.it-nails.de/",
+      "https://www.instagram.com/it_nails_by_georgia"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.352962,
+    "lng": 10.896686,
+    "facebook": "https://www.facebook.com/ItNails.de"
+  },
+  {
+    "id": "t-a-nagelstudio-augsburg",
+    "name": "T.A. Nagelstudio - Augsburg",
+    "area": "augsburg",
+    "address": "Augsburger Straße 29, 86157 Augsburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.tanagelstudio.com/",
+    "bookingUrl": "https://www.planity.com/de-DE/ta-nagelstudio-86157-augsburg",
+    "bookingPlatform": "planity",
+    "phone": "+49 821 4981979",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tanagelstudio.com/",
+      "https://www.instagram.com/t.a.nagelstudio",
+      "https://www.tiktok.com/@tanagelstudio"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.362694,
+    "lng": 10.870397,
+    "facebook": "https://www.facebook.com/tanagelstudio",
+    "embed": true
+  },
+  {
+    "id": "safila-nails-augsburg",
+    "name": "Safila Nails",
+    "area": "augsburg",
+    "address": "Leharstraße 11, 86179 Augsburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://www.safila-nails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 24290532",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.safila-nails.de/",
+      "https://www.instagram.com/safila.nails"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.297783,
+    "lng": 10.897591,
+    "facebook": "https://www.facebook.com/Safila-Nails-152173071501248"
+  },
+  {
+    "id": "kamila-nails-more-augsburg",
+    "name": "Kamila Nails & More",
+    "area": "augsburg",
+    "address": "Heilig-Kreuz-Straße 11, 86152 Augsburg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.nails-more.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 159585",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nageldesign-kosmetik-augsburg.de/nagelpflege/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.372063,
+    "lng": 10.891092
+  },
+  {
+    "id": "d-d-nails-augsburg",
+    "name": "D & D Nails",
+    "area": "augsburg",
+    "address": "Hirblinger Str. 154, 86156 Augsburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.dunja-nails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 29970760",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dunja-nails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.394684,
+    "lng": 10.866013,
+    "facebook": "https://www.facebook.com/908582052535339"
+  },
+  {
+    "id": "blue-dolphin-nails-augsburg",
+    "name": "Blue Dolphin Nails",
+    "area": "augsburg",
+    "address": "Stralsunder Straße 9, 86167 Augsburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.bluedolphinnails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 24682416",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "UV-Lack (Shellac) bis zu 4 Wochen Halt",
+        "amount": 26.9,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bluedolphinnails.de/preise/",
+    "sourceUrls": [
+      "https://www.bluedolphinnails.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.384712,
+    "lng": 10.908853,
+    "facebook": "https://www.facebook.com/116528425079260"
+  },
+  {
+    "id": "fusspflege-augsburg",
+    "name": "Fußpflege",
+    "area": "augsburg",
+    "address": "Bergstr. 2, 86199 Augsburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://lassen-sie-sich-verwoehnen.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 163 7409694",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lassen-sie-sich-verwoehnen.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.35004,
+    "lng": 10.877823
+  },
+  {
+    "id": "nails-by-moer-augsburg",
+    "name": "Nails By Moer",
+    "area": "augsburg",
+    "address": "Von-Ysenburg-Straße 26E, 86169 Augsburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.nails-by-moer.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 2194928",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nails-by-moer.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.40168,
+    "lng": 10.918816
+  },
+  {
+    "id": "aux-the-barber-augsburg",
+    "name": "Aux The Barber",
+    "area": "augsburg",
+    "address": "Ulmer Straße 216, 86156 Augsburg",
+    "services": [
+      "barbershop"
+    ],
+    "website": "https://www.aux-the-barber.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 29721866",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aux-the-barber.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.379917,
+    "lng": 10.851833,
+    "facebook": "https://www.facebook.com/auxthebarbersezersoylu"
+  },
+  {
+    "id": "mylashes-augsburg",
+    "name": "MyLashes",
+    "area": "augsburg",
+    "address": "Leisenmahd 1, 86179 Augsburg",
+    "services": [
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.mylashes-augsburg.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/mylashes-86179-augsburg",
+    "bookingPlatform": "planity",
+    "phone": "+49 176 96587701",
+    "prices": [
+      {
+        "service": "wimpernverlaengerung",
+        "label": "Wimpernverlängerung des unteren Wimpernkranzes",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mylashes-augsburg.de/preise/",
+    "sourceUrls": [
+      "https://mylashes-augsburg.de/",
+      "https://www.instagram.com/evi_furman_wimpern",
+      "https://www.tiktok.com/@evifurman"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.320427,
+    "lng": 10.905394,
+    "facebook": "https://www.facebook.com/MyLashesAugsburg",
+    "embed": true
+  },
+  {
+    "id": "ryna-beauty-nails-augsburg",
+    "name": "Ryna Beauty Nails - Augsburg",
+    "area": "augsburg",
+    "address": "Bürgermeister-Aurnhammer-Straße 47, 86199 Augsburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 99833620",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/436730936183434"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.337284,
+    "lng": 10.867991,
+    "facebook": "https://www.facebook.com/436730936183434",
+    "openData": true
+  },
+  {
+    "id": "finest-nails-augsburg",
+    "name": "Finest Nails",
+    "area": "augsburg",
+    "address": "Schärtlstr. 2, 86156 Augsburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 56764016",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/758899070788300"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.380264,
+    "lng": 10.859794,
+    "facebook": "https://www.facebook.com/758899070788300",
+    "openData": true
+  },
+  {
+    "id": "nynails-augsburg",
+    "name": "NYnails Augsburg",
+    "area": "augsburg",
+    "address": "City-Galerie, 86153 Augsburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 80063899",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1865282030452264"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.37009,
+    "lng": 10.895251,
+    "facebook": "https://www.facebook.com/1865282030452264",
+    "openData": true
+  },
+  {
+    "id": "blue-sky-nails-augsburg",
+    "name": "Blue Sky Nails Augsburg",
+    "area": "augsburg",
+    "address": "Gögginger Straße 119, 86199 Augsburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 821 58971909",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1456787114373120"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.34771,
+    "lng": 10.87752,
+    "facebook": "https://www.facebook.com/1456787114373120",
+    "openData": true
+  }
+]

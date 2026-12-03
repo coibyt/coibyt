@@ -4,7 +4,7 @@ import { SEO_LOCALES, SITE, absoluteUrl, localizedUrl } from "@/lib/seo";
 import { coursePageSlugs, liveLessons } from "@/lib/academy";
 import { courseImage } from "@/lib/academy/course-media";
 import { wikiSitemap } from "@/lib/wiki/sitemap";
-import { MARKETS, listingsFor, pagePath, places, profilePath, serviceSlugs, varaaaiSlugsFor } from "@/lib/listings";
+import { MARKETS, countryOf, listingsFor, pagePath, places, profilePath, serviceSlugs, varaaaiSlugsFor, type Market } from "@/lib/listings";
 
 // Built from the database on every request, so a new salon, product or
 // fanpage post is in the sitemap the moment it goes live — no rebuild.
@@ -39,6 +39,12 @@ function entry(path: string, priority: number, changeFrequency: Freq, lastModifi
     alternates: { languages: Object.fromEntries(SEO_LOCALES.map((l) => [l, url(l)])) },
     ...(imgs.length ? { images: imgs } : {}),
   };
+}
+
+/** A directory page; Germany's also exist in German. */
+function directoryEntry(m: Market, path: string, priority: number, freq: Freq, at?: Date): Entry {
+  const e = entry(path, priority, freq, at);
+  return countryOf(m) === "DE" ? { ...e, alternates: { languages: { ...e.alternates?.languages, de: localizedUrl("de", path) } } } : e;
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -157,11 +163,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         .flatMap((s) => places(m).map((pl) => ({ s, pl })))
         .filter(({ s, pl }) => listingsFor(m, s, pl).length + varaaaiSlugsFor(m, pl).length >= 3)
         .map(({ s, pl }) =>
-          entry(pagePath(m, s, pl), pl === m.city ? 0.8 : 0.7, "weekly", latestCheck(listingsFor(m, s, pl).map((l) => l.checkedAt))),
+          directoryEntry(m, pagePath(m, s, pl), pl === m.city ? 0.8 : 0.7, "weekly", latestCheck(listingsFor(m, s, pl).map((l) => l.checkedAt))),
         ),
     ),
     // One page per directory salon (/salonki/…, /tiem/…).
-    ...Object.values(MARKETS).flatMap((m) => m.listings.map((l) => entry(profilePath(m, l.id), 0.5, "monthly", latestCheck([l.checkedAt])))),
+    ...Object.values(MARKETS).flatMap((m) => m.listings.map((l) => directoryEntry(m, profilePath(m, l.id), 0.5, "monthly", latestCheck([l.checkedAt])))),
     entry("/privacy", 0.2, "yearly"),
     entry("/terms", 0.2, "yearly"),
     ...categories.map((c) => entry(qs(c.slug), 0.8, "daily", byCategory.get(c.slug))),

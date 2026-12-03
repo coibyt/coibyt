@@ -1,0 +1,1036 @@
+[
+  {
+    "id": "friseur-magdeburg-hair-design-by-wilke-magdeburg",
+    "name": "Friseur Magdeburg Hair Design by Wilke",
+    "area": "magdeburg",
+    "address": "Keplerstraße 11B, 39104 Magdeburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.friseur-magdeburg.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-magdeburg.de",
+      "https://www.instagram.com/friseur_magdeburg_hairdesign"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.121883,
+    "lng": 11.630428,
+    "facebook": "https://www.facebook.com/salonhairdesign"
+  },
+  {
+    "id": "ypsilon-hairstyle-magdeburg",
+    "name": "Ypsilon Hairstyle",
+    "area": "magdeburg",
+    "address": "Einsteinstraße 5, 39104 Magdeburg",
+    "services": [
+      "friseur",
+      "make-up"
+    ],
+    "website": "http://www.y-hairstyle.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 55931993",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.y-hairstyle.de/",
+      "https://www.instagram.com/ypsilonhairstyle"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.121746,
+    "lng": 11.627953,
+    "facebook": "https://www.facebook.com/YpsilonHairstyle"
+  },
+  {
+    "id": "life-haarstudio-magdeburg",
+    "name": "Life Haarstudio",
+    "area": "magdeburg",
+    "address": "Cracauer Straße 60, 39114 Magdeburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.life-haarstudio.de/salon/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Trocken schneiden",
+        "amount": 26,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen | Foliensträhnen",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage Technik (inklusive Glossing)",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.life-haarstudio.de/preisliste/",
+    "sourceUrls": [
+      "https://www.life-haarstudio.de/salon/",
+      "https://www.instagram.com/lifehaarstudio_magdeburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.119659,
+    "lng": 11.658779,
+    "facebook": "https://www.facebook.com/LifeHaarstudio"
+  },
+  {
+    "id": "salon-kopfarbeit-magdeburg",
+    "name": "Salon Kopfarbeit",
+    "area": "magdeburg",
+    "address": "Spielhagenstraße 12, 39110 Magdeburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.kopfarbeit-md.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 8190509",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kopfarbeit-md.de/",
+      "https://www.instagram.com/kopfarbeitmd"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.127327,
+    "lng": 11.605155,
+    "facebook": "https://www.facebook.com/kopf.arbeit.9"
+  },
+  {
+    "id": "friseur-handgemacht-magdeburg",
+    "name": "Friseur Handgemacht",
+    "area": "magdeburg",
+    "address": "Immermannstraße 23, 39108 Magdeburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-handgemacht.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 58251905",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, fönen kurz",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, fönen mittel",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, fönen lang",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-handgemacht.de/preise",
+    "sourceUrls": [
+      "https://www.friseur-handgemacht.de/",
+      "https://www.instagram.com/friseur_handgemacht"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.135239,
+    "lng": 11.60831,
+    "facebook": "https://www.facebook.com/FriseurHandgemacht"
+  },
+  {
+    "id": "haupt-haar-magdeburg",
+    "name": "Haupt-haar",
+    "area": "magdeburg",
+    "address": "Lübecker Straße 71, 39124 Magdeburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haupt-haar.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 2583038",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.haupt-haar.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.16571,
+    "lng": 11.633562
+  },
+  {
+    "id": "pophair-magdeburg",
+    "name": "Pophair",
+    "area": "magdeburg",
+    "address": "Ulrichplatz 6, 39104 Magdeburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.pophair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Strähnentechnik",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Balayage / Babylights / Ombré",
+        "amount": 170,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Föhnen für kurzes Haar",
+        "amount": 34,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pophair.de/haarpflege-shop/preise/",
+    "sourceUrls": [
+      "https://pophair.de/",
+      "https://www.instagram.com/pophair_coiffeur",
+      "https://www.tiktok.com/@pophairshop"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.130016,
+    "lng": 11.634472,
+    "facebook": "https://www.facebook.com/pophair.friseur"
+  },
+  {
+    "id": "haarstudio-szenario-magdeburg",
+    "name": "Haarstudio Szenario",
+    "area": "magdeburg",
+    "address": "Karl-Schurz-Straße 1, 39114 Magdeburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarstudio-szenario.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 88698490",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.haarstudio-szenario.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.120853,
+    "lng": 11.657583
+  },
+  {
+    "id": "so-hairlich-magdeburg",
+    "name": "SO'Hairlich",
+    "area": "magdeburg",
+    "address": "Blankenburger Str. 20, 39118 Magdeburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.sohairlich.de/",
+    "bookingUrl": "https://www.studiobookr.com/so-hairlich-71130",
+    "bookingPlatform": "other",
+    "phone": "+49 391 6200592",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Damenhaarschitt mit föhnen 30 min",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Damenhaarschitt mit föhnen 45 min",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Damenhaarschitt mit föhnen 60 min",
+        "amount": 60.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sohairlich.de/preisliste/",
+    "sourceUrls": [
+      "https://www.sohairlich.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.100395,
+    "lng": 11.598101,
+    "facebook": "https://www.facebook.com/165379836854088",
+    "embed": true
+  },
+  {
+    "id": "haarspalterei-magdeburg",
+    "name": "Haarspalterei Magdeburg",
+    "area": "magdeburg",
+    "address": "Johannes-R.-Becher-Straße 42, 39128 Magdeburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.haarspalterei-magdeburg.de/",
+    "bookingUrl": "https://buchung.treatwell.de/ort/431023/menue/",
+    "bookingPlatform": "treatwell",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haarspalterei-magdeburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.167473,
+    "lng": 11.62401,
+    "facebook": "https://www.facebook.com/profile.php?id=61557186850115",
+    "embed": true
+  },
+  {
+    "id": "hellas-frisiersalon-magdeburg",
+    "name": "Hellas Frisiersalon",
+    "area": "magdeburg",
+    "address": "Lessingstraße 62, 39108 Magdeburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://hellas-frisiersalon.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 7335668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hellas-frisiersalon.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.125458,
+    "lng": 11.610947,
+    "facebook": "https://www.facebook.com/FriseurStadtfeld"
+  },
+  {
+    "id": "friseur-auszeit-magdeburg",
+    "name": "Friseur Auszeit",
+    "area": "magdeburg",
+    "address": "Bruno-Taut-Ring 3A, 39130 Magdeburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-auszeit.com",
+    "bookingUrl": "https://www.studiobookr.com/friseur-auszeit-magdeburg-76271?src=webseite&brand=0&smc=0",
+    "bookingPlatform": "other",
+    "phone": "+49 391 7224503",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Schneiden",
+        "amount": 32.5,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Fönen",
+        "amount": 47.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://friseur-auszeit.com/preise/",
+    "sourceUrls": [
+      "https://friseur-auszeit.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.147972,
+    "lng": 11.581663,
+    "facebook": "https://www.facebook.com/562929427220785",
+    "embed": true
+  },
+  {
+    "id": "hairricane-magdeburg",
+    "name": "Hairricane",
+    "area": "magdeburg",
+    "address": "Große Diesdorfer Str. 231, 39108 Magdeburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.hairricane.com/",
+    "bookingUrl": "https://www.studiobookr.com/hairricane-69960?brand=0&head=0&empl=0&cont=0&rev=0&smc=0",
+    "bookingPlatform": "other",
+    "phone": "+49 391 6109146",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mikeblonde.com/",
+      "https://www.instagram.com/hairricanemd"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.130116,
+    "lng": 11.613555,
+    "facebook": "https://www.facebook.com/HairricaneMD",
+    "embed": true
+  },
+  {
+    "id": "hairzstueck-magdeburg",
+    "name": "Hairzstück",
+    "area": "magdeburg",
+    "address": "Halberstädter Str. 135, 39112 Magdeburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.xn--hairzstck-magdeburg-cbc.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 99000890",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.xn--hairzstck-magdeburg-cbc.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.109283,
+    "lng": 11.599428,
+    "facebook": "https://www.facebook.com/pages/Hairzst%C3%BCck/196031747259092"
+  },
+  {
+    "id": "kosmetikstudio-perfect-nails-magdeburg",
+    "name": "Kosmetikstudio Perfect Nails",
+    "area": "magdeburg",
+    "address": "Spielhagenstraße 12, 39110 Magdeburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://thedia8.wixsite.com/perfect-nails",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 40591742",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thedia8.wixsite.com/perfect-nails",
+      "https://www.instagram.com/kosmetikstudio_perfect_nails"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.127335,
+    "lng": 11.605092,
+    "facebook": "https://www.facebook.com/NagelstudioPefectNailsFusspflegeDenkert"
+  },
+  {
+    "id": "samy-nagelstudio-magdeburg",
+    "name": "Samy Nagelstudio",
+    "area": "magdeburg",
+    "address": "Am Schraderhof 72, 39116 Magdeburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.samy-nagelstudio.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 7279135",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Mikrodermabrasion - (60min)",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.samy-nagelstudio.de/angebot.html",
+    "sourceUrls": [
+      "https://www.samy-nagelstudio.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.095219,
+    "lng": 11.577836
+  },
+  {
+    "id": "beauty-dream-kosmetikstudio-magdeburg",
+    "name": "Beauty Dream Kosmetikstudio",
+    "area": "magdeburg",
+    "address": "Danzstraße 9, 39104 Magdeburg",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://www.beauty-dream.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 2580501",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Kosmetikbehandlung (Basis) 1,5 h",
+        "amount": 113,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beauty-dream.de/leistungen/",
+    "sourceUrls": [
+      "https://beauty-dream.de/",
+      "https://www.instagram.com/beauty_dream_magdeburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.124596,
+    "lng": 11.632179,
+    "facebook": "https://www.facebook.com/BeautyDreamMagdeburg"
+  },
+  {
+    "id": "korona-schoenheitssalon-magdeburg",
+    "name": "Korona Schönheitssalon",
+    "area": "magdeburg",
+    "address": "Büchnerstraße 11, 39114 Magdeburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.korona-schoenheitssalon.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 63190550",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.korona-schoenheitssalon.de/",
+      "https://www.instagram.com/korona_schoenheitssalon"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.122482,
+    "lng": 11.653828,
+    "facebook": "https://www.facebook.com/Korona01"
+  },
+  {
+    "id": "salon-doppelpack-magdeburg",
+    "name": "Salon Doppelpack",
+    "area": "magdeburg",
+    "address": "Breiter Weg 10, 39104 Magdeburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.salondoppelpack.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 5556362",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Naturnagelverstärkung",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Maniküre",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Feine Maniküre",
+        "amount": 37,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salondoppelpack.de/nageldesign/",
+    "sourceUrls": [
+      "https://www.salondoppelpack.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.127254,
+    "lng": 11.634139,
+    "facebook": "https://www.facebook.com/541870286007248"
+  },
+  {
+    "id": "babor-beauty-spa-magdeburg",
+    "name": "Babor Beauty Spa",
+    "area": "magdeburg",
+    "address": "Geisslerstraße 3, 39104 Magdeburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.babor-beautyspa-heinrichs.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 602756",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetik-heinrichs.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.11779,
+    "lng": 11.62849
+  },
+  {
+    "id": "kosmetikstudio-glow-beauty-magdeburg",
+    "name": "Kosmetikstudio Glow Beauty - Magdeburg",
+    "area": "magdeburg",
+    "address": "Große Münzstraße 6, 39104 Magdeburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://glowbeauty-md.de/",
+    "bookingUrl": "https://www.planity.com/de-DE/kosmetikstudio-glow-beauty-39104-magdeburg",
+    "bookingPlatform": "planity",
+    "phone": "+49 391 2544164",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Klassische Spa Maniküre",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Wellness Spa Maniküre",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Klassische Gesichtsbehandlung",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Aquafacial Peel Glow Booster",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://glowbeauty-md.de/preise/",
+    "sourceUrls": [
+      "https://glowbeauty-md.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.132248,
+    "lng": 11.634615,
+    "facebook": "https://www.facebook.com/kosmetikstudioglowbeauty",
+    "embed": true
+  },
+  {
+    "id": "babor-beautyspa-banse-magdeburg",
+    "name": "Babor Beautyspa Banse",
+    "area": "magdeburg",
+    "address": "Universitätsplatz 10, 39104 Magdeburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://babor-beautyspa-banse.de/",
+    "bookingUrl": "https://www.studiobookr.com/babor-beauty-spa-banse-72746",
+    "bookingPlatform": "other",
+    "phone": "+49 391 5612558",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://babor-beautyspa-banse.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.138199,
+    "lng": 11.638724,
+    "facebook": "https://www.facebook.com/BaborBeautySpaMagdeburg.CorinaBanse",
+    "embed": true
+  },
+  {
+    "id": "kosmetikstudio-charisma-magdeburg",
+    "name": "Kosmetikstudio Charisma",
+    "area": "magdeburg",
+    "address": "Ziolkowskistraße 20, 39126 Magdeburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikstudio-charisma.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 177 8657735",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Kosmetikbehandlungen Grundbehandlung",
+        "amount": 59,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Kosmetikbehandlung inkl. spezieller Algenmaske je nach Hauttyp",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetikstudio-charisma.eu/preise/",
+    "sourceUrls": [
+      "https://kosmetikstudio-charisma.eu/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.175175,
+    "lng": 11.629845,
+    "facebook": "https://www.facebook.com/kosmetikcharisma"
+  },
+  {
+    "id": "schoenheitsstudio-jaenicke-magdeburg",
+    "name": "Schönheitsstudio Jänicke",
+    "area": "magdeburg",
+    "address": "Adolf-Jentzen-Straße 4, 39116 Magdeburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.schoenheitsstudio-jaenicke.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 41705139",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.schoenheitsstudio-jaenicke.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.091778,
+    "lng": 11.572438
+  },
+  {
+    "id": "kosmetik-de-luxe-magdeburg",
+    "name": "Kosmetik De Luxe",
+    "area": "magdeburg",
+    "address": "Keplerstraße 10, 39104 Magdeburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikdeluxe.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 160 8855858",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kosmetikdeluxe.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.122086,
+    "lng": 11.629757
+  },
+  {
+    "id": "institute-diva-magdeburg",
+    "name": "Institute Diva",
+    "area": "magdeburg",
+    "address": "Albert-Vater-Straße 102, 39108 Magdeburg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung"
+    ],
+    "website": "http://www.institut-diva.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Neuanlage (Naturnagelverstärkung)",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.institut-diva.de/leistungen-preisliste.php",
+    "sourceUrls": [
+      "https://www.institut-diva.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.13966,
+    "lng": 11.610169,
+    "facebook": "https://www.facebook.com/nagelstudiodiva"
+  },
+  {
+    "id": "velvet-line-kosmetikstudio-magdeburg",
+    "name": "Velvet Line Kosmetikstudio",
+    "area": "magdeburg",
+    "address": "Tismarstraße 5, 39108 Magdeburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://www.velvetline-kosmetik.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 5566125",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.velvetline-kosmetik.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.137165,
+    "lng": 11.611422
+  },
+  {
+    "id": "art-of-ivory-cosmetic-magdeburg",
+    "name": "Art Of Ivory Cosmetic",
+    "area": "magdeburg",
+    "address": "Olvenstedter Straße 9, 39108 Magdeburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.art-of-ivory.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 55995546",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.art-of-ivory.de/",
+      "https://www.instagram.com/art_of_ivory_cosmetic"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.133678,
+    "lng": 11.619084,
+    "facebook": "https://www.facebook.com/Art.of.Ivory"
+  },
+  {
+    "id": "salon-helena-magdeburg",
+    "name": "Salon Helena",
+    "area": "magdeburg",
+    "address": "Lübecker Straße 105, 39124 Magdeburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://salon-helena.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 2527868",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Cleansing - Ausreinigung ohne Maske",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Cleansing - Ausreinigung mit Maske",
+        "amount": 44,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-helena.de/kosmetik",
+    "sourceUrls": [
+      "https://www.salon-helena.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.158772,
+    "lng": 11.635858
+  },
+  {
+    "id": "relaxarium-magdeburg",
+    "name": "Relaxarium",
+    "area": "magdeburg",
+    "address": "Halberstädter Str. 103, 39112 Magdeburg",
+    "services": [
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "http://RELAXarium-magdeburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 66264650",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "RegenerationMikrodermabrasion + Ultraschall ca. 60 Min",
+        "amount": 71,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromaöl-Relax Ganzkörpermassage ca. 55 Min",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Hot Stone Massage ca. 60 Min",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Kräuterstempelmassage ca. 60 Min",
+        "amount": 87,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.relaxarium-magdeburg.de/service/preise/",
+    "sourceUrls": [
+      "https://www.relaxarium-magdeburg.de/",
+      "https://www.instagram.com/relaxarium_magdeburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.111298,
+    "lng": 11.60367,
+    "facebook": "https://www.facebook.com/RELAXarium.Magdeburg"
+  },
+  {
+    "id": "in-lakech-wellnessmassage-elizabeth-villegas-jimen-magdeburg",
+    "name": "In Lakech Wellnessmassage Elizabeth Villegas Jiménez",
+    "area": "magdeburg",
+    "address": "Hegelstr. 28, 39104 Magdeburg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.inlakech-wellnessmassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 56938181",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Bambus Massage 60 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Beruhigende Massage 60 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Holistische Massage 60 min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.inlakech-wellnessmassage.de/massagen",
+    "sourceUrls": [
+      "https://www.inlakech-wellnessmassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.119011,
+    "lng": 11.629962
+  },
+  {
+    "id": "babor-magdeburg",
+    "name": "Babor",
+    "area": "magdeburg",
+    "address": "Düppler Mühlenstraße 30, 39130 Magdeburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.zeitmoment.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 72712571",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zeitmoment.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.14716,
+    "lng": 11.589374,
+    "facebook": "https://www.facebook.com/zeitmoment"
+  },
+  {
+    "id": "thaimassage-sa-magdeburg",
+    "name": "Thaimassage Sa",
+    "area": "magdeburg",
+    "address": "Lemsdorfer Weg 12, 39112 Magdeburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.thaimassage-sa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 174 8379268",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thaimassage-sa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.110249,
+    "lng": 11.603918,
+    "facebook": "https://www.facebook.com/111850630653131"
+  },
+  {
+    "id": "princess-lashes-and-beauty-microblading-magdeburg",
+    "name": "Princess Lashes And Beauty Microblading",
+    "area": "magdeburg",
+    "address": "Hugo-Junkers-Allee 83A, 39128 Magdeburg",
+    "services": [
+      "wimpernverlaengerung",
+      "friseur"
+    ],
+    "website": "http://www.princess-lashes-beauty-microblading.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 50388102",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.princess-lashes-beauty-microblading.de/",
+      "https://www.instagram.com/princesslashesundbeauty"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.14959,
+    "lng": 11.599369,
+    "facebook": "https://www.facebook.com/Princess-Lashes-Beauty-Microblading-NK-Extension-Exklusivpartner-1502373823396841"
+  },
+  {
+    "id": "barberella-magdeburg",
+    "name": "Barberella",
+    "area": "magdeburg",
+    "address": "Hebbelstraße 1, 39108 Magdeburg",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://www.barberella.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 391 5067250",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.barberella.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 52.135494,
+    "lng": 11.620956,
+    "facebook": "https://www.facebook.com/1412918879006241"
+  }
+]

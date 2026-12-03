@@ -1,0 +1,1504 @@
+[
+  {
+    "id": "beauty-story-freiburg",
+    "name": "Beauty Story",
+    "area": "freiburg",
+    "address": "Moltkestraße 18, 79098 Freiburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "massage"
+    ],
+    "website": "https://www.beautystoryfreiburg.de/",
+    "bookingUrl": "https://beautystoryfreiburg.belbo.com/termin",
+    "bookingPlatform": "other",
+    "phone": "+49 761 38493181",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Lack",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellack",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautystoryfreiburg.de/nagel-fusspflege/",
+    "sourceUrls": [
+      "https://beautystoryfreiburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.994492,
+    "lng": 7.843465,
+    "embed": true
+  },
+  {
+    "id": "rosi-troll-cosmetics-freiburg",
+    "name": "Rosi Troll Cosmetics",
+    "area": "freiburg",
+    "address": "Basler Landstraße 57, 79111 Freiburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.rosi-troll.de/",
+    "bookingUrl": "https://connect.shore.com/bookings/rosi-troll-kosmetikinstitut-09e2e970-75cc-4653-9502-897952eb4ef3/services?locale=de&origin=standalone",
+    "bookingPlatform": "other",
+    "phone": "+49 761 2109673",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 134,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rosi-troll.de/",
+    "sourceUrls": [
+      "https://www.rosi-troll.de/",
+      "https://www.instagram.com/rosi.troll_kosmetik"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.982071,
+    "lng": 7.798658,
+    "facebook": "https://www.facebook.com/rosi.troll",
+    "embed": true
+  },
+  {
+    "id": "kosmetikstudio-zur-perle-freiburg",
+    "name": "Kosmetikstudio Zur Perle",
+    "area": "freiburg",
+    "address": "Herrenstraße 49, 79098 Freiburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetikstudiozurperle.de/",
+    "bookingUrl": "https://www.studiobookr.com/beauty-spa-zur-perle-60852",
+    "bookingPlatform": "other",
+    "phone": "+49 761 21727222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetikstudiozurperle.de/",
+      "https://www.instagram.com/kosmetikstudio_zur_perle"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.994141,
+    "lng": 7.853907,
+    "facebook": "https://www.facebook.com/kosmetikstudiozurperle",
+    "embed": true
+  },
+  {
+    "id": "a-beautiful-life-freiburg",
+    "name": "A Beautiful Life",
+    "area": "freiburg",
+    "address": "Leopoldring 1, 79098 Freiburg",
+    "services": [
+      "friseur",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.a-beautiful-life.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 5958813",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Foliensträhnen",
+        "amount": 105,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.a-beautiful-life.de/behandlungen/haare/",
+    "sourceUrls": [
+      "https://www.a-beautiful-life.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.998268,
+    "lng": 7.853317
+  },
+  {
+    "id": "beauty-is-yours-freiburg",
+    "name": "Beauty Is Yours",
+    "area": "freiburg",
+    "address": "Zähringer Straße 373, 79108 Freiburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://beautyisyours.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 72793261",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautyisyours.de/",
+      "https://www.instagram.com/beautyisyours2019"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.024807,
+    "lng": 7.860506,
+    "facebook": "https://www.facebook.com/beautystrudioebringen"
+  },
+  {
+    "id": "kosmetik-harmonie-sonja-kerstin-hartmann-freiburg",
+    "name": "Kosmetik & Harmonie - Sonja-Kerstin Hartmann",
+    "area": "freiburg",
+    "address": "Gartenstraße 5, 79098 Freiburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.kosmetik-harmonie.net/",
+    "bookingUrl": "https://www.studiobookr.com/kosmetik-harmonie-sonja-kerstin-hartmann-67503",
+    "bookingPlatform": "other",
+    "phone": "+49 761 46677",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetik-harmonie.net/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.992199,
+    "lng": 7.848075,
+    "facebook": "https://www.facebook.com/Andrea-Mitter-Kosmetik-Harmonie-225513954246260",
+    "embed": true
+  },
+  {
+    "id": "atelier-fluid-freiburg",
+    "name": "Atelier Fluid",
+    "area": "freiburg",
+    "address": "Mercystraße 49, 79100 Freiburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://www.atelierfluid.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "INTENSIV REINIGENDE GESICHTSBEHANDLUNG 60 min",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling 60 min",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling 45 min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.atelierfluid.com/kosmetik",
+    "sourceUrls": [
+      "https://www.atelierfluid.com/",
+      "https://www.instagram.com/atelier.fluid"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.977898,
+    "lng": 7.839003
+  },
+  {
+    "id": "avantgarde-cosmetics-freiburg",
+    "name": "Avantgarde Cosmetics",
+    "area": "freiburg",
+    "address": "Fischerau 4, 79098 Freiburg",
+    "services": [
+      "nagelstudio",
+      "wimpernverlaengerung",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.avantgarde-cosmetics.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 5853114",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.avantgarde-cosmetics.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.993111,
+    "lng": 7.849292
+  },
+  {
+    "id": "alicias-beauty-and-glam-freiburg",
+    "name": "Alicias Beauty And Glam",
+    "area": "freiburg",
+    "address": "Schwendistraße 21, 79102 Freiburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio",
+      "massage",
+      "make-up"
+    ],
+    "website": "https://aliciasbeautyandglam.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 151 74207815",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Klassische Ganzkörpermassage 60min",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapie Ganzkörpermassage 60min",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Abhyanga- ayurvedische Ganzkörpermassage 60min",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://aliciasbeautyandglam.com/massagen/",
+    "sourceUrls": [
+      "https://aliciasbeautyandglam.com/",
+      "https://www.instagram.com/aliciasbeautyandglam"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.989822,
+    "lng": 7.863274
+  },
+  {
+    "id": "kosmetik-institut-skin-beauty-freiburg",
+    "name": "Kosmetik-Institut Skin & Beauty",
+    "area": "freiburg",
+    "address": "Heckerstraße 27, 79114 Freiburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.skinundbeauty.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre Superior",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.skinundbeauty.de/preisliste/",
+    "sourceUrls": [
+      "https://www.skinundbeauty.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.989357,
+    "lng": 7.800692,
+    "facebook": "https://www.facebook.com/2075652066058544"
+  },
+  {
+    "id": "friseur-roth-am-stadttheater-freiburg",
+    "name": "Friseur Roth Am Stadttheater",
+    "area": "freiburg",
+    "address": "Bertoldstraße 44, 79098 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-roth-freiburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 2021020",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen – Schneiden – Frisur",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe / Tönung (nur Ansatz)",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe / Tönung (mit Längenveredelung)",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.friseur-roth-freiburg.de/Preise/",
+    "sourceUrls": [
+      "http://www.friseur-roth-freiburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.995522,
+    "lng": 7.844922
+  },
+  {
+    "id": "kajo-friseure-freiburg",
+    "name": "Kajo Friseure Freiburg",
+    "area": "freiburg",
+    "address": "Kaiser-Joseph-Straße 214, 79098 Freiburg",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "https://kajo-friseure.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 36889399",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen & Föhnen",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Grauhaar-Kaschierung & Haarschnitt",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatzfarbe Föhnen",
+        "amount": 145,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kajo-friseure.de/preise/",
+    "sourceUrls": [
+      "https://kajo-friseure.de/",
+      "https://www.instagram.com/kajo_friseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.995224,
+    "lng": 7.850007
+  },
+  {
+    "id": "creativ-coiffeur-loeffler-freiburg",
+    "name": "Creativ Coiffeur Löffler",
+    "area": "freiburg",
+    "address": "Günterstalstraße 15, 79102 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.friseur-loeffler.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 73574",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt Damen",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen mit Föhnen",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt +",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-loeffler.com/preisliste",
+    "sourceUrls": [
+      "https://www.friseur-loeffler.com/",
+      "https://www.instagram.com/wix",
+      "https://www.tiktok.com/@wix"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.988518,
+    "lng": 7.848088,
+    "facebook": "https://www.facebook.com/WixStudio"
+  },
+  {
+    "id": "szenario-frisoere-freiburg",
+    "name": "Szenario Frisöre",
+    "area": "freiburg",
+    "address": "Gartenstraße 18, 79098 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.szenario-frisoere.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 35090",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Tönung / Farbe",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.szenario-frisoere.de/preise",
+    "sourceUrls": [
+      "https://www.szenario-frisoere.de/",
+      "https://www.instagram.com/szenariofrisoere"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.991562,
+    "lng": 7.84682
+  },
+  {
+    "id": "semeraro-hairlounge-freiburg",
+    "name": "Semeraro Hairlounge",
+    "area": "freiburg",
+    "address": "Kaiser-Joseph-Straße 252, 79098 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.semeraro-hairlounge.de/",
+    "bookingUrl": "https://salonkee.de/salon/semeraro-hair-lounge-freiburg",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 761 29281491",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://semeraro-hairlounge.de/",
+      "https://www.instagram.com/semeraro.hairlounge"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.993832,
+    "lng": 7.848802,
+    "facebook": "https://www.facebook.com/people/Semeraro-hair-lounge/100050442018221",
+    "embed": false
+  },
+  {
+    "id": "stadtfriseur-frerich-freiburg",
+    "name": "Stadtfriseur Frerich",
+    "area": "freiburg",
+    "address": "Konviktstraße 16, 79098 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://stadtfriseurfrerich.de/",
+    "bookingUrl": "https://shop.phorest.com/businesses/aOQxaVWBlmxY1rA1X6P11g/branches/kFv4w8s0b2t7wqxjYiiFXA/products",
+    "bookingPlatform": "other",
+    "phone": "+49 761 35322",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.stadtfriseurfrerich.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.993889,
+    "lng": 7.854498,
+    "facebook": "https://www.facebook.com/StadtfriseurFrerich",
+    "embed": false
+  },
+  {
+    "id": "art-of-hair-nicoleta-gross-freiburg",
+    "name": "Art Of Hair Nicoleta Gross",
+    "area": "freiburg",
+    "address": "Nußmannstraße 16, 79098 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.artofhair-nicoleta.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 23276",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen & Schneiden",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen & Föhnen",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen & Styling",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.artofhair-nicoleta.de/",
+    "sourceUrls": [
+      "https://www.artofhair-nicoleta.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.996681,
+    "lng": 7.853923,
+    "facebook": "https://www.facebook.com/Art-of-Hair-408503595999640"
+  },
+  {
+    "id": "vici-frisoer-freiburg",
+    "name": "Vici Frisör",
+    "area": "freiburg",
+    "address": "Leopoldring 5, 79098 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.frisoer-vici.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 2171421",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Haarschnitt Elektro",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt Trend&Classic",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Haarschnitt Glamour",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.frisoer-vici.de/preise/",
+    "sourceUrls": [
+      "https://www.frisoer-vici.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.998138,
+    "lng": 7.853782
+  },
+  {
+    "id": "prestige-friseur-freiburg",
+    "name": "Prestige Friseur",
+    "area": "freiburg",
+    "address": "Kaiser-Joseph-Straße 255, 79098 Freiburg",
+    "services": [
+      "friseur",
+      "barbershop"
+    ],
+    "website": "http://friseur-freiburg.de/",
+    "bookingUrl": "https://www.phorest.com/salon/prestigejuliaklein",
+    "bookingPlatform": "other",
+    "phone": "+49 761 86163",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen (kurz / mittel)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Schneiden, Föhnen (lang)",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Komplettfarbe oder Intensivtönung (kurz / mittel)",
+        "amount": 83,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.prestige-friseur.de/leistungen-und-preise/",
+    "sourceUrls": [
+      "https://www.prestige-friseur.de/",
+      "https://www.instagram.com/prestige_friseur_freiburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.992451,
+    "lng": 7.849216,
+    "facebook": "https://www.facebook.com/Prestige-Friseur-654620041262415",
+    "embed": true
+  },
+  {
+    "id": "schink-the-hairdressers-freiburg",
+    "name": "Schink The Hairdressers",
+    "area": "freiburg",
+    "address": "Schwarzwaldstraße 22, 79102 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.schink100.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 71142",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.schink100.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.98996,
+    "lng": 7.8567,
+    "facebook": "https://www.facebook.com/schink.friseure"
+  },
+  {
+    "id": "friseur-ganter-freiburg",
+    "name": "Friseur Ganter",
+    "area": "freiburg",
+    "address": "Reichenbachstraße 16, 79117 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.friseurganter.de/",
+    "bookingUrl": "https://www.studiobookr.com/friseur-ganter-74825",
+    "bookingPlatform": "other",
+    "phone": "+49 761 63102",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, schneiden, fönen",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen, Neuschnitt ( 5 cm), fönen",
+        "amount": 54,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.friseurganter.de/service-und-preise/damen/",
+    "sourceUrls": [
+      "https://www.friseurganter.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.968895,
+    "lng": 7.910307,
+    "embed": true
+  },
+  {
+    "id": "kaisers-schnitt-freiburg",
+    "name": "Kaisers Schnitt",
+    "area": "freiburg",
+    "address": "Propsteiweg 15, 79112 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.kaisers-schnitt.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 766551270",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Beratung, Waschen, Schneiden, Föhnen: XS",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Beratung, Waschen, Schneiden, Föhnen: S",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Beratung, Waschen, Schneiden, Föhnen: M",
+        "amount": 68,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kaisers-schnitt.com/",
+    "sourceUrls": [
+      "https://www.kaisers-schnitt.com/",
+      "https://www.instagram.com/kaisersschnitt"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.022087,
+    "lng": 7.722553,
+    "facebook": "https://www.facebook.com/Kaisersschnitt"
+  },
+  {
+    "id": "modefriseur-roth-freiburg",
+    "name": "Modefriseur Roth",
+    "area": "freiburg",
+    "address": "Salzstraße 6, 79098 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://friseur-roth.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 22325",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.friseur-roth.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.99453,
+    "lng": 7.850227
+  },
+  {
+    "id": "francek-friseure-freiburg",
+    "name": "Francek Friseure",
+    "area": "freiburg",
+    "address": "Basler Straße 16, 79100 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.francek.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 404014",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://francek.de/",
+      "https://www.instagram.com/francekfriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.987995,
+    "lng": 7.845754
+  },
+  {
+    "id": "gutjahr-hairlounge-freiburg",
+    "name": "Gutjahr Hairlounge Freiburg",
+    "area": "freiburg",
+    "address": "Ellen-Gottlieb-Straße 11, 79106 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.gutjahr-hairlounge.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 28528780",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://gutjahr-hairlounge.de/",
+      "https://www.instagram.com/gutjahr_hairlounge"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.014256,
+    "lng": 7.848099,
+    "facebook": "https://www.facebook.com/gutjahrhairlounge"
+  },
+  {
+    "id": "dein-frisoer-freiburg",
+    "name": "Dein Frisör",
+    "area": "freiburg",
+    "address": "Unterdorf 18, 79112 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.xn--dein-frisr-mcb.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 7664408118",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Waschen-Schneiden-Föhnen",
+        "amount": 62,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Waschen-Schneiden-Selber Föhnen",
+        "amount": 58,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz Farbe",
+        "amount": 62,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.xn--dein-frisr-mcb.com/",
+    "sourceUrls": [
+      "https://www.xn--dein-frisr-mcb.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.00164,
+    "lng": 7.717516
+  },
+  {
+    "id": "haarwerk-freiburg",
+    "name": "Haarwerk Freiburg",
+    "area": "freiburg",
+    "address": "Tennenbacher Str. 50, 79106 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.haarwerk-freiburg.de/",
+    "bookingUrl": "https://salonkee.de/salon/haarwerk-freiburg",
+    "bookingPlatform": "salonkee",
+    "phone": "+49 761 2022102",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haarwerk-freiburg.de/",
+      "https://www.instagram.com/haarwerkfreiburg",
+      "https://www.tiktok.com/@haarwerk.freiburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.006851,
+    "lng": 7.845544,
+    "facebook": "https://www.facebook.com/HAARWERKFREIBURG",
+    "embed": false
+  },
+  {
+    "id": "friseur-via-style-freiburg",
+    "name": "Friseur Via Style",
+    "area": "freiburg",
+    "address": "Lehener Str. 37, 79106 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://www.viastyle.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 38450688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.viastyle-freiburg.de/",
+      "https://www.instagram.com/friseur_via_style_"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.000778,
+    "lng": 7.838687,
+    "facebook": "https://www.facebook.com/Friseur-Via-Style-639568399506753"
+  },
+  {
+    "id": "die-zwei-hair-freiburg",
+    "name": "Die Zwei Hair",
+    "area": "freiburg",
+    "address": "Günterstalstraße 40, 79100 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "http://diezweihair.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 7076587",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://diezweihair.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.985596,
+    "lng": 7.847339
+  },
+  {
+    "id": "friseur-e-n-g-e-m-a-n-n-freiburg",
+    "name": "Friseur E N G E M A N N",
+    "area": "freiburg",
+    "address": "Sautierstraße 29, 79104 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://www.friseur-engemann.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 37962",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Farbe oder Tönung Ansatz",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Farbe oder Tönung Ganzes Haar",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "friseur",
+        "label": "Strähnen (nach Aufwand)",
+        "amount": 47,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.friseur-engemann.de/leistungen",
+    "sourceUrls": [
+      "https://www.friseur-engemann.de/",
+      "https://www.instagram.com/engemannfriseure"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.004894,
+    "lng": 7.852915
+  },
+  {
+    "id": "g-s-frisurenberatung-freiburg",
+    "name": "G&s Frisurenberatung",
+    "area": "freiburg",
+    "address": "Bertoldstraße 14, 79098 Freiburg",
+    "services": [
+      "friseur"
+    ],
+    "website": "https://friseur-giesen-schneider.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 26242",
+    "prices": [
+      {
+        "service": "friseur",
+        "label": "Färben Ansatz",
+        "amount": 59,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Ansatz",
+        "amount": 78,
+        "from": true
+      },
+      {
+        "service": "friseur",
+        "label": "Haubensträhnen",
+        "amount": 78,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://friseur-giesen-schneider.de/preisliste/",
+    "sourceUrls": [
+      "https://friseur-giesen-schneider.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.995125,
+    "lng": 7.848375
+  },
+  {
+    "id": "freiburger-thai-massage-herdern-freiburg",
+    "name": "Freiburger Thai Massage Herdern",
+    "area": "freiburg",
+    "address": "Hauptstraße 76, 79104 Freiburg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.freiburger-thaimassage-herdern.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 51975268",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.freiburger-thaimassage-herdern.de/",
+      "https://www.instagram.com/freiburg_thaimassage_herdern"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.006725,
+    "lng": 7.864294
+  },
+  {
+    "id": "nammon-thai-massage-freiburg",
+    "name": "Nammon Thai Massage",
+    "area": "freiburg",
+    "address": "Sundgauallee 112, 79110 Freiburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://nammon.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 15189280",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nammon.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.011471,
+    "lng": 7.810563
+  },
+  {
+    "id": "kosmetikstudio-harmonie-beauty-wellness-freiburg",
+    "name": "Kosmetikstudio Harmonie Beauty & Wellness",
+    "area": "freiburg",
+    "address": "Dunantstraße 16, 79110 Freiburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "https://harmoniebeautywellness.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 61299183",
+    "prices": [],
+    "priceSourceUrl": "https://harmoniebeautywellness.de/",
+    "sourceUrls": [
+      "https://harmoniebeautywellness.de/",
+      "https://www.instagram.com/harmonie.beauty.wellness"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.006466,
+    "lng": 7.829644,
+    "facebook": "https://www.facebook.com/harmoniebeautywellness"
+  },
+  {
+    "id": "siam-thai-massage-freiburg",
+    "name": "Siam Thai Massage Freiburg",
+    "area": "freiburg",
+    "address": "Andreas-Hofer-Straße 27, 79111 Freiburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.siamthaimassage-freiburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 88784016",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.siamthaimassage-freiburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.978947,
+    "lng": 7.809049
+  },
+  {
+    "id": "silawadee-thai-massage-freiburg",
+    "name": "Silawadee Thai Massage",
+    "area": "freiburg",
+    "address": "Blumenstraße 39, 79111 Freiburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.silawadee.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 4797779",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.silawadee.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.982006,
+    "lng": 7.803177,
+    "facebook": "https://www.facebook.com/SilawadeeThaiMassage"
+  },
+  {
+    "id": "baan-thai-massage-freiburg",
+    "name": "Baan Thai Massage",
+    "area": "freiburg",
+    "address": "Bertoldstraße 51, 79098 Freiburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://Www.baanthaifreiburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 76999870",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://baanthaifreiburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.995903,
+    "lng": 7.844127
+  },
+  {
+    "id": "ban-aomphai-thaimassage-freiburg",
+    "name": "Ban Aomphai Thaimassage Freiburg",
+    "area": "freiburg",
+    "address": "Kartäuserstraße 26, 79102 Freiburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://aomphai-thaimassage.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 2909658",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aomphai-thaimassage.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.991749,
+    "lng": 7.856414,
+    "facebook": "https://www.facebook.com/1009066072556849"
+  },
+  {
+    "id": "beauty-wellness-roja-freiburg",
+    "name": "Beauty Wellness Roja",
+    "area": "freiburg",
+    "address": "Freiburger Straße 26, 79112 Freiburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://beauty-wellness-roja.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 76644051723",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beauty-wellness-roja.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.99966,
+    "lng": 7.718429
+  },
+  {
+    "id": "ban-bura-thaimassage-freiburg",
+    "name": "Ban-bura Thaimassage",
+    "area": "freiburg",
+    "address": "Sternwaldstraße 4, 79102 Freiburg",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.banbura.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Ban-Bura Thaimassage mit Öl 60 Minuten",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Intensive Problemzonen Massage 60 Minuten",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Ban-Bura Thai Aromaöl-Massage 60 Minuten",
+        "amount": 57,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.banbura.de",
+    "sourceUrls": [
+      "https://www.banbura.de"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.988449,
+    "lng": 7.859731
+  },
+  {
+    "id": "shiatsu-work-freiburg",
+    "name": "Shiatsu-work",
+    "area": "freiburg",
+    "address": "Poststraße 3, 79098 Freiburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.shiatsu-work.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 696002",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://shiatsu-work.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.997631,
+    "lng": 7.844723
+  },
+  {
+    "id": "manao-thaimassage-spa-freiburg",
+    "name": "Manao Thaimassage & Spa",
+    "area": "freiburg",
+    "address": "Hans-Sachs-Gasse 9, 79098 Freiburg",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.manaothaimassage-spa.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 176 23300822",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.manaothaimassage-spa.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.996418,
+    "lng": 7.843251,
+    "facebook": "https://www.facebook.com/412579568604129"
+  },
+  {
+    "id": "r79-remos-barberei-freiburg",
+    "name": "R79 Remos Barberei",
+    "area": "freiburg",
+    "address": "Konviktstraße 9, 79098 Freiburg",
+    "services": [
+      "barbershop"
+    ],
+    "website": "http://remos-barberei.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 48984612",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.remos-barberei.com/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.994556,
+    "lng": 7.85507,
+    "facebook": "https://www.facebook.com/660595677710502"
+  },
+  {
+    "id": "natur-nails-freiburg",
+    "name": "Natur Nails Freiburg",
+    "area": "freiburg",
+    "address": "Friedrichring 16, 79098 Freiburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://www.home.regioseiten.com/naturnails",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 76695027",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.home.regioseiten.com/naturnails"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.99799,
+    "lng": 7.851426,
+    "facebook": "https://www.facebook.com/262360734251890"
+  },
+  {
+    "id": "queen-nails-freiburg",
+    "name": "Queen Nails Freiburg",
+    "area": "freiburg",
+    "address": "Grünwälderstraße 21, 79098 Freiburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://queennails.carrd.co/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 152 35835458",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://queennails.carrd.co/",
+      "https://www.instagram.com/queennailsfreiburg"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.994007,
+    "lng": 7.851265,
+    "facebook": "https://www.facebook.com/profile.php?id=61551241337898"
+  },
+  {
+    "id": "natalies-nagelstudio-freiburg",
+    "name": "Natalies Nagelstudio",
+    "area": "freiburg",
+    "address": "Malteserordensstraße 1, 79111 Freiburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://natalies-nagelstudio-freiburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 178 5633355",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://natalies-nagelstudio-freiburg.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.981171,
+    "lng": 7.795091,
+    "facebook": "https://www.facebook.com/nataliesnagelstudio"
+  },
+  {
+    "id": "nails-more-freiburg",
+    "name": "Nails&More",
+    "area": "freiburg",
+    "address": "Reutebachgasse 17, 79108 Freiburg",
+    "services": [
+      "nagelstudio",
+      "kosmetikstudio"
+    ],
+    "website": "http://www.isabellas-naillounge.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 171 5872313",
+    "prices": [
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Nagellack",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nagelstudio",
+        "label": "Maniküre mit Shellac",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.isabellas-naillounge.de/preise/",
+    "sourceUrls": [
+      "http://www.isabellas-naillounge.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 48.022919,
+    "lng": 7.861111,
+    "facebook": "https://www.facebook.com/640268166015030"
+  },
+  {
+    "id": "beauty-and-mohr-kosmetik-permanent-make-up-nagel-d-freiburg",
+    "name": "Beauty and Mohr Kosmetik Permanent Make Up Nagel Design",
+    "area": "freiburg",
+    "address": "Merzhauser Str. 1, 79100 Freiburg",
+    "services": [
+      "kosmetikstudio"
+    ],
+    "website": "http://www.beauty-and-mohr.de",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 4014606",
+    "prices": [
+      {
+        "service": "kosmetikstudio",
+        "label": "Ausreinigung, Maske, Abschlusspflege.",
+        "amount": 69,
+        "from": true
+      },
+      {
+        "service": "kosmetikstudio",
+        "label": "Microneedling",
+        "amount": 139,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.beauty-and-mohr.de/preise/",
+    "sourceUrls": [
+      "https://www.beauty-and-mohr.de/"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.985996,
+    "lng": 7.836448,
+    "facebook": "https://www.facebook.com/102590845970439"
+  },
+  {
+    "id": "american-beauty-nails-freiburg",
+    "name": "American Beauty Nails",
+    "area": "freiburg",
+    "address": "Schwarzwaldstraße 78, 79102 Freiburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "https://americanbeautynails-imzo-freiburg.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 179 2398536",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://americanbeautynails-imzo-freiburg.de/",
+      "https://www.instagram.com/american_beautynails_zo"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.988644,
+    "lng": 7.860478,
+    "facebook": "https://www.facebook.com/beautynails.zo.freiburg"
+  },
+  {
+    "id": "long-nails-freiburg",
+    "name": "Long Nails Freiburg",
+    "area": "freiburg",
+    "address": "Salzstraße 25/27, 79098 Freiburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": "http://long-nails.de/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 38369282",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.long-nails.de/",
+      "https://www.instagram.com/longnails_fr",
+      "https://www.tiktok.com/@longnails_fr"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.994282,
+    "lng": 7.852245,
+    "facebook": "https://www.facebook.com/106083048488023"
+  },
+  {
+    "id": "ally-beauty-nails-freiburg",
+    "name": "Ally Beauty Nails Freiburg",
+    "area": "freiburg",
+    "address": "Salzstraße 9, 79098 Freiburg",
+    "services": [
+      "nagelstudio"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+49 761 51200201",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/364406214326796"
+    ],
+    "checkedAt": "2026-12-03",
+    "lat": 47.994461,
+    "lng": 7.85097,
+    "facebook": "https://www.facebook.com/364406214326796",
+    "openData": true
+  }
+]
