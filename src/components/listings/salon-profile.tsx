@@ -14,6 +14,7 @@ import { ChatButton } from "@/components/listings/chat-button";
 import { SalonPages, type SalonPage } from "@/components/listings/salon-pages";
 import { ReportClosed } from "@/components/listings/report-closed";
 import { SalonReviews } from "@/components/listings/salon-reviews";
+import { SalonActions } from "@/components/listings/salon-actions";
 import siteEmbeds from "@/content/salon-site-embeds.json";
 import facebookEmbeds from "@/content/facebook-embeds.json";
 import { DirectoryMap } from "@/components/listings/directory-map";
@@ -157,6 +158,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
           </nav>
           <h1 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">{l.name}</h1>
           <p className="mt-3 text-sm text-primary-100 sm:text-base">{l.address}</p>
+          <SalonActions id={l.id} name={l.name} address={l.address} path={profilePath(m, l.id)} lang={lang} />
           <div className="mt-5 flex flex-wrap gap-2">
             {l.services.map((sv) => (
               <Link key={sv} href={pagePath(m, sv, l.area)} className="rounded-full border border-white/30 px-3.5 py-1.5 text-sm font-semibold text-white hover:bg-white/10">

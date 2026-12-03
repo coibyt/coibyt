@@ -2,8 +2,9 @@
 
 import { useState, useRef, useEffect } from "react";
 import { signOut } from "next-auth/react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { savedStrings } from "@/lib/saved-strings";
 import {
   ChevronDown,
   LayoutDashboard,
@@ -12,6 +13,7 @@ import {
   LogOut,
   MessageCircle,
   Heart,
+  Bookmark,
   Newspaper,
   Gift,
   UserCircle,
@@ -27,6 +29,7 @@ export function NavUserMenu({
   role?: string;
 }) {
   const t = useTranslations("nav");
+  const locale = useLocale();
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
@@ -78,6 +81,7 @@ export function NavUserMenu({
           <MenuLink href="/account/loyalty" icon={Gift} label={t("loyalty")} />
           <MenuLink href="/account/messages" icon={MessageCircle} label={t("inbox")} />
           <MenuLink href="/account/following" icon={Heart} label={t("following")} />
+          <MenuLink href="/saved" icon={Bookmark} label={savedStrings(locale).title} />
           <MenuLink href="/account/feed" icon={Newspaper} label={t("feed")} />
           <button
             onClick={() => signOut()}

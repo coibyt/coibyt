@@ -11,6 +11,7 @@ import { FooterAppDownload } from "@/components/footer-app-download";
 import { CookieSettingsLink } from "@/components/cookie-consent";
 import { academyNavLabel, academyOwnerNavLabel } from "@/lib/academy/strings";
 import { wikiStrings } from "@/lib/wiki/strings";
+import { savedStrings } from "@/lib/saved-strings";
 
 export async function Footer() {
   const [t, locale] = await Promise.all([getTranslations("footer"), getLocale()]);
@@ -121,6 +122,7 @@ export async function Footer() {
           links={[
             { href: "/", label: t("forCustomers") },
             { href: "/account/bookings", label: "" },
+            { href: "/saved", label: savedStrings(locale).title },
             { href: "/academy", label: academyNavLabel(locale) },
             { href: "/wiki", label: wikiStrings(locale).nav },
           ].filter((l) => l.label)}

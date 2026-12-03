@@ -7,7 +7,7 @@
 
 const VISITOR_ID_KEY = "varaaai_visitor_id";
 
-function visitorId() {
+export function visitorId() {
   try {
     const existing = localStorage.getItem(VISITOR_ID_KEY);
     if (existing) return existing;
