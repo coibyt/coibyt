@@ -585,7 +585,7 @@
     "website": "https://kauneushoitolasolido.fi/",
     "bookingUrl": "https://varaa.timma.fi/kauneushoitolasolido",
     "bookingPlatform": "timma",
-    "phone": null,
+    "phone": "050 440 8052",
     "prices": [
       {
         "service": "kasvohoidot",
@@ -681,7 +681,7 @@
     "website": "https://parturikampaamosami.fi/",
     "bookingUrl": "https://fiivu.fi/yritykset/parturi-kampaamo-sami/",
     "bookingPlatform": "other",
-    "phone": null,
+    "phone": "040 553 3864",
     "prices": [
       {
         "service": "kampaamo",
@@ -738,7 +738,7 @@
     "website": "https://ylojarvenosteopatiakeskus.fi/",
     "bookingUrl": "https://nettivaraus5.ajas.fi/ajanvaraus.php?lid=db966d3fc9db",
     "bookingPlatform": "other",
-    "phone": null,
+    "phone": "040 370 8154",
     "prices": [
       {
         "service": "hieronta",

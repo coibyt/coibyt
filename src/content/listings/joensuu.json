@@ -154,7 +154,7 @@
     "website": "https://www.kauneushoitolajaana.com/",
     "bookingUrl": "https://timma.fi/reservation/kauneushoitolajaana",
     "bookingPlatform": "timma",
-    "phone": null,
+    "phone": "045 806 4260",
     "prices": [
       {
         "service": "ripsienpidennykset",
@@ -887,7 +887,7 @@
     "website": "https://www.mmparturi.fi/",
     "bookingUrl": "https://www.mmparturi.fi/ajanvaraus/",
     "bookingPlatform": "own",
-    "phone": null,
+    "phone": "044 248 4880",
     "prices": [
       {
         "service": "parturi",
@@ -975,7 +975,7 @@
     "website": "https://www.tuukanhieronta.fi/",
     "bookingUrl": "https://varaa.tuukanhieronta.fi/",
     "bookingPlatform": "own",
-    "phone": null,
+    "phone": "040 706 9785",
     "prices": [
       {
         "service": "hieronta",

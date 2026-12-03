@@ -601,7 +601,7 @@
     "website": "https://tyynihoitola.fi/",
     "bookingUrl": null,
     "bookingPlatform": null,
-    "phone": null,
+    "phone": "041 545 7097",
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
@@ -652,7 +652,7 @@
     "website": "https://pandoraesthetics.fi/",
     "bookingUrl": "https://booksalon.fi/pandora",
     "bookingPlatform": "booksalon",
-    "phone": null,
+    "phone": "044 211 4620",
     "prices": [
       {
         "service": "ripsienpidennykset",
@@ -697,7 +697,7 @@
     "website": "https://www.flowtila.fi/",
     "bookingUrl": "https://www.flowtila.fi/ajanvaraus",
     "bookingPlatform": "timma",
-    "phone": null,
+    "phone": "040 552 2925",
     "prices": [
       {
         "service": "hieronta",

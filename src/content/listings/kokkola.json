@@ -649,7 +649,7 @@
     "website": "https://hierojakokkola.fi/",
     "bookingUrl": "https://vello.fi/tuijan-terveyshoitola/",
     "bookingPlatform": "other",
-    "phone": null,
+    "phone": "040 765 4597",
     "prices": [
       {
         "service": "hieronta",
@@ -692,7 +692,7 @@
     "website": "https://mroom.com/fi/parturit/kokkola/",
     "bookingUrl": null,
     "bookingPlatform": null,
-    "phone": null,
+    "phone": "050 363 5394",
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
@@ -719,7 +719,7 @@
     "website": "http://parturikampaamo-sn.fi/",
     "bookingUrl": null,
     "bookingPlatform": null,
-    "phone": null,
+    "phone": "050 449 6303",
     "prices": [
       {
         "service": "kampaamo",
@@ -815,7 +815,7 @@
     "website": "http://www.kpedu.fi/",
     "bookingUrl": null,
     "bookingPlatform": null,
-    "phone": null,
+    "phone": "040 808 5593",
     "prices": [],
     "priceSourceUrl": null,
     "sourceUrls": [
@@ -891,7 +891,7 @@
     "website": "http://ekokampaamokaisa.com/",
     "bookingUrl": "https://timma.fi/ekokampaamokaisa",
     "bookingPlatform": "timma",
-    "phone": null,
+    "phone": "040 350 0204",
     "prices": [
       {
         "service": "kampaamo",
