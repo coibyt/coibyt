@@ -388,6 +388,14 @@ function servicesForStaff(services: ServiceOption[], staffId: string): ServiceOp
   return services.filter((s) => s.staffIds.includes(staffId));
 }
 
+/** Staff who do the service, plus the one who has the appointment now. Everyone when the
+ * service is no longer on the list or nobody is set up for it. */
+function staffForService<S extends { id: string }>(staff: S[], services: ServiceOption[], serviceId: string, currentStaffId: string): S[] {
+  const ids = services.find((s) => s.id === serviceId)?.staffIds ?? [];
+  if (!staff.some((s) => ids.includes(s.id))) return staff;
+  return staff.filter((s) => ids.includes(s.id) || s.id === currentStaffId);
+}
+
 interface AddOnOption {
   id: string;
   name: string;
@@ -3514,7 +3522,7 @@ export function BookingCalendar({
                       });
                     }}
                   >
-                    {staff.map((s) => (
+                    {staffForService(staff, services, editBooking.serviceId, editBooking.staffId).map((s) => (
                       <option key={s.id} value={s.id}>
                         {s.name}
                       </option>
