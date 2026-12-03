@@ -171,7 +171,7 @@ export function SalonReviews({ id, name, lang }: { id: string; name: string; lan
   const average = reviews.reduce((sum, r) => sum + r.rating, 0) / (reviews.length || 1);
 
   return (
-    <section id="danh-gia">
+    <section id="danh-gia" className="scroll-mt-24">
       <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.title}</h2>
       <div className="mt-4 rounded-3xl border border-ink-100 bg-white p-5 sm:p-6">
         {reviews.length > 0 ? (

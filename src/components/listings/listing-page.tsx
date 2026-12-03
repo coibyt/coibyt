@@ -138,6 +138,32 @@ export async function listingMetadata(marketId: MarketId, params: ListingParams)
   };
 }
 
+interface Rating {
+  avg: number;
+  count: number;
+  /** The newest review that says something. */
+  quote: string | null;
+}
+
+/** Visitors' reviews of the directory salons shown on the page (salon-reviews.tsx). */
+async function visitorRatings(others: Listing[]): Promise<Map<string, Rating>> {
+  const rows = await prisma.listingReview.findMany({
+    where: { listingId: { in: others.map((l) => l.id) }, parentId: null, status: "VISIBLE" },
+    select: { listingId: true, rating: true, comment: true },
+    orderBy: { createdAt: "desc" },
+  });
+  const out = new Map<string, Rating>();
+  for (const id of new Set(rows.map((x) => x.listingId))) {
+    const mine = rows.filter((x) => x.listingId === id);
+    out.set(id, {
+      avg: mine.reduce((s, x) => s + (x.rating ?? 0), 0) / mine.length,
+      count: mine.length,
+      quote: mine.find((x) => x.comment)?.comment ?? null,
+    });
+  }
+  return out;
+}
+
 function Stars({ avg, count, lang }: { avg: number | null; count: number; lang: Lang }) {
   if (avg === null || count === 0) return null;
   return (
@@ -147,7 +173,7 @@ function Stars({ avg, count, lang }: { avg: number | null; count: number; lang: 
   );
 }
 
-function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; service: string; lang: Lang }) {
+function OtherSalonCard({ l, m, service, lang, rating }: { l: Listing; m: Market; service: string; lang: Lang; rating?: Rating }) {
   const t = LISTING_STRINGS[lang];
   const profile = `${lang === "vi" ? "" : `/${lang}`}${profilePath(m, l.id)}`;
   const prices = l.prices.filter((x) => x.service === service);
@@ -160,6 +186,13 @@ function OtherSalonCard({ l, m, service, lang }: { l: Listing; m: Market; servic
           return <SalonBanner name={l.name} area={b.area} services={b.services} fromPrice={b.fromPrice} fromLabel={b.fromLabel} heading />;
         })()}
       </Link>
+      {rating && (
+        <Link href={`${profilePath(m, l.id)}#danh-gia`} className="mt-3 flex min-h-[44px] items-center gap-2 rounded-2xl bg-[#fbf5e8] px-4 py-2 text-sm text-[#8a6a2a] hover:bg-[#f6ecd5]">
+          <span className="shrink-0 font-bold">{LISTING_STRINGS[lang].rating(rating.avg.toFixed(1).replace(".", lang === "en" ? "." : ","), rating.count)}</span>
+          {rating.quote && <span className="min-w-0 truncate italic text-ink-600">“{rating.quote}”</span>}
+          <ArrowRight className="ml-auto h-4 w-4 shrink-0" aria-hidden />
+        </Link>
+      )}
       <div className="mt-3 flex flex-wrap items-start justify-between gap-2">
         <p className="text-sm text-ink-500">{l.address}</p>
         {platform && <span className="rounded-full bg-mist-100 px-2.5 py-0.5 text-xs font-medium text-ink-600">{t.bookVia(platform)}</span>}
@@ -249,7 +282,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
   const groups = isCity ? [...m.areas, m.city].map((a) => ({ area: a, items: others.filter((o) => o.area === a) })) : [{ area: place, items: others }];
   const path = (s: string, pl: string) => pagePath(m, s, pl);
   const guides = relatedGuides(kindOf(m, service), p.locale);
-  const mapOwn = await varaaaiMapBusinesses(m, service);
+  const [mapOwn, ratings] = await Promise.all([varaaaiMapBusinesses(m, service), visitorRatings(others)]);
 
   const structured = [
     {
@@ -391,7 +424,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
                 )}
                 <ul className="grid gap-4">
                   {g.items.slice(0, FULL_CARDS).map((l) => (
-                    <OtherSalonCard key={l.id} l={l} m={m} service={service} lang={lang} />
+                    <OtherSalonCard key={l.id} l={l} m={m} service={service} lang={lang} rating={ratings.get(l.id)} />
                   ))}
                 </ul>
                 {g.items.length > FULL_CARDS && (
@@ -401,6 +434,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
                         <Link href={profilePath(m, l.id)} className="block rounded-2xl border border-ink-100 bg-white px-4 py-3 hover:border-primary-200">
                           <span className="block truncate font-semibold text-ink-900">{l.name}</span>
                           <span className="block truncate text-xs text-ink-500">{l.address}</span>
+                          <Stars avg={ratings.get(l.id)?.avg ?? null} count={ratings.get(l.id)?.count ?? 0} lang={lang} />
                         </Link>
                       </li>
                     ))}
