@@ -10,6 +10,7 @@ import { ogImage } from "@/lib/og-image";
 import { TrackLink } from "@/components/listings/track-link";
 import { SalonBanner } from "@/components/listings/salon-banner";
 import { QuietIcon } from "@/components/listings/chat-button";
+import { NextTimes } from "@/components/listings/next-times";
 import { LocationPicker } from "@/components/listings/location-picker";
 import { DirectoryMap, ShowOnMapButton } from "@/components/listings/directory-map";
 import { varaaaiMapBusinesses } from "@/lib/listings/varaaai-map";
@@ -62,6 +63,9 @@ function parse(m: Market, p: Awaited<ListingParams>) {
   return { lang: langOf(p.locale), service: p.service, place: p.place };
 }
 
+/** Not what a new customer books: refills, removals and repairs. */
+const NOT_FOR_NEW = /huolto|poisto|korjaus|junior|refill|infill|removal|repair|dặm|tháo|sửa|auffüllen|entfern/i;
+
 async function varaaaiSalons(m: Market, service: string, place: string) {
   const slugs = varaaaiSlugsFor(m, place);
   if (slugs.length === 0) return [];
@@ -79,7 +83,7 @@ async function varaaaiSalons(m: Market, service: string, place: string) {
       lng: true,
       coverUrl: true,
       reviews: { where: { status: "APPROVED" }, select: { rating: true } },
-      services: { where: { active: true }, select: { name: true, priceCents: true, currency: true }, orderBy: { sortOrder: "asc" } },
+      services: { where: { active: true }, select: { id: true, name: true, priceCents: true, currency: true, _count: { select: { bookings: true } } }, orderBy: { sortOrder: "asc" } },
     },
   });
   return slugs
@@ -89,7 +93,10 @@ async function varaaaiSalons(m: Market, service: string, place: string) {
       const matching = r.services.filter((s) => s.currency === m.currency && SERVICE_MATCH[kind].test(s.name) && !SERVICE_EXCLUDE[kind].test(s.name));
       // Prices are stored in the smallest unit: cents, or whole đồng for VND.
       const unit = m.currency === "VND" ? 1 : 100;
+      const popular = matching.filter((s) => !NOT_FOR_NEW.test(s.name)).sort((a, b) => b._count.bookings - a._count.bookings)[0] ?? matching[0];
       return {
+        // The service whose free times the card shows; names may carry emoji.
+        popular: popular ? { id: popular.id, name: popular.name.replace(/[\p{Extended_Pictographic}\uFE0F\u200D]/gu, "").replace(/\s+/g, " ").trim() } : null,
         slug: r.slug,
         name: r.name,
         address: [r.addressLine, r.city].filter(Boolean).join(", "),
@@ -422,6 +429,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
                           ))}
                         </ul>
                       )}
+                      {o.popular && <NextTimes slug={o.slug} service={o.popular} lang={lang} prefix={prefix} />}
                       <TrackLink
                         href={`${prefix}/b/${o.slug}`}
                         event={`book:${o.slug}`}
