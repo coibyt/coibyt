@@ -176,6 +176,17 @@ async function visitorRatings(others: Listing[]): Promise<Map<string, Rating>> {
   return out;
 }
 
+/** Salons with at least 3 reviews and 4 stars come first, best first; the rest
+ * keep their (random) order. More reviews weigh more, so 3 × 5 stars doesn't
+ * beat 50 reviews at 4.9. The page says so (LISTING_STRINGS.othersOrder). */
+function bestRatedFirst(salons: Listing[], ratings: Map<string, Rating>): Listing[] {
+  const score = (l: Listing) => {
+    const r = ratings.get(l.id);
+    return r && r.count >= 3 && r.avg >= 4 ? (r.avg * r.count + 4 * 5) / (r.count + 5) : 0;
+  };
+  return [...salons].sort((a, b) => score(b) - score(a));
+}
+
 function Stars({ avg, count, lang }: { avg: number | null; count: number; lang: Lang }) {
   if (avg === null || count === 0) return null;
   return (
@@ -281,7 +292,9 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
   const p = await params;
   const d = await load(m, p);
   if (!d) notFound();
-  const { lang, service, place, own, others, range, total } = d;
+  const { lang, service, place, own, range, total } = d;
+  const [mapOwn, ratings] = await Promise.all([varaaaiMapBusinesses(m, service), visitorRatings(d.others)]);
+  const others = bestRatedFirst(d.others, ratings);
   const t = LISTING_STRINGS[lang];
   const h1 = pageHeading(m, service, place, lang);
   const prefix = lang === "vi" ? "" : `/${lang}`;
@@ -294,7 +307,6 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
   const groups = isCity ? [...m.areas, m.city].map((a) => ({ area: a, items: others.filter((o) => o.area === a) })) : [{ area: place, items: others }];
   const path = (s: string, pl: string) => pagePath(m, s, pl);
   const guides = relatedGuides(kindOf(m, service), p.locale);
-  const [mapOwn, ratings] = await Promise.all([varaaaiMapBusinesses(m, service), visitorRatings(others)]);
 
   const structured = [
     {
@@ -419,7 +431,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
 
         <section>
           <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{own.length > 0 ? t.othersTitle(pName) : t.allTitle(pName)}</h2>
-          <p className="mt-1 text-sm text-ink-500">{t.othersSub}</p>
+          <p className="mt-1 text-sm text-ink-500">{t.othersSub} {t.othersOrder}</p>
           {others.length === 0 && <p className="mt-4 text-sm text-ink-500">{t.empty}</p>}
           {groups.map((g) =>
             g.items.length === 0 ? null : (
