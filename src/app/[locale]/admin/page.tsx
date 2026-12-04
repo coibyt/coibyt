@@ -37,7 +37,7 @@ export default async function AdminPendingPage({
     prisma.pwaInstall.count({ where: { createdAt: { gte: sevenDaysAgo } } }),
     prisma.siteVisit.groupBy({ by: ["visitorId"], where: { createdAt: { gte: startOfTodayUtc } } }),
     prisma.siteVisit.groupBy({ by: ["visitorId"], where: { createdAt: { gte: onlineSince } } }),
-    prisma.toolEvent.groupBy({ by: ["tool", "event"], where: { createdAt: { gte: thirtyDaysAgo } }, _count: true }),
+    prisma.toolEvent.groupBy({ by: ["tool", "event"], where: { tool: { notIn: ["listing", "listing_like"] }, createdAt: { gte: thirtyDaysAgo } }, _count: true }),
   ]);
   const toolCount = (tool: string, event: string) => toolEvents.find((e) => e.tool === tool && e.event === event)?._count ?? 0;
   const vi = locale === "vi";

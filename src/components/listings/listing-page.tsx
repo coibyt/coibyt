@@ -245,9 +245,9 @@ function OtherSalonCard({ l, m, service, lang, rating }: { l: Listing; m: Market
           {ownWebsite(l) && ownWebsite(l) !== l.bookingUrl && <QuietIcon id={l.id} app="website" profile={profile} lang={lang} />}
         </div>
         {l.phone && (
-          <a href={`tel:${l.phone.replace(/[^\d+]/g, "")}`} className="rounded-full px-3 py-2 text-sm font-medium text-ink-600 hover:text-primary-700">
+          <TrackLink href={`tel:${l.phone.replace(/[^\d+]/g, "")}`} event={`tel:${l.id}`} className="rounded-full px-3 py-2 text-sm font-medium text-ink-600 hover:text-primary-700">
             {t.call} {l.phone}
-          </a>
+          </TrackLink>
         )}
       </div>
       <ShowOnMapButton id={l.id} center={mapFocus(m, l)} lang={lang} />
