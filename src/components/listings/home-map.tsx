@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import { Link } from "@/i18n/navigation";
 import type { MapBusiness, MapPin } from "@/components/search-map";
 import { trackListing } from "@/components/listings/track-link";
+import { PLACE_CHIP, PLACE_CHIP_HERE, PLACE_CHIP_IDLE, PLACE_HERE, PLACE_IDLE, PLACE_ROW, PlaceStep } from "@/components/listings/place-step";
 
 // "Find salons near you" on the home page: VaraaAi's map of the city's
 // salons with their prices. It opens by itself when the visitor scrolls
@@ -25,6 +26,10 @@ export interface HomeMapCity {
   center: [number, number];
   /** Country code of the city ("FI", "VN"). */
   country: string;
+  countryName: string;
+  /** Province, region or state. */
+  region: string;
+  areas: { id: string; name: string; center: [number, number]; href: string }[];
 }
 
 const T = {
@@ -36,7 +41,7 @@ const T = {
     locating: "Đang tìm vị trí…",
     denied: "Không lấy được vị trí. Hãy cho phép truy cập vị trí trong trình duyệt.",
     list: "Xem danh sách",
-    other: "Quốc gia khác",
+    other: "Quốc gia khác", area: "Khu vực", allAreas: "Tất cả khu vực",
     salons: (n: number) => `${n} tiệm`,
   },
   en: {
@@ -47,7 +52,7 @@ const T = {
     locating: "Finding you…",
     denied: "Couldn't get your location. Please allow location access in your browser.",
     list: "See the list",
-    other: "Other countries",
+    other: "Other countries", area: "Area", allAreas: "All areas",
     salons: (n: number) => `${n} salons`,
   },
   fi: {
@@ -58,7 +63,7 @@ const T = {
     locating: "Haetaan sijaintia…",
     denied: "Sijaintia ei saatu. Salli sijainnin käyttö selaimessa.",
     list: "Näytä lista",
-    other: "Muut maat",
+    other: "Muut maat", area: "Alue", allAreas: "Kaikki alueet",
     salons: (n: number) => `${n} salonkia`,
   },
   de: {
@@ -69,7 +74,7 @@ const T = {
     locating: "Standort wird gesucht…",
     denied: "Standort nicht verfügbar. Bitte erlauben Sie den Standortzugriff im Browser.",
     list: "Liste ansehen",
-    other: "Andere Länder",
+    other: "Andere Länder", area: "Ort", allAreas: "Alle Stadtteile",
     salons: (n: number) => `${n} Salons`,
   },
 } as const;
@@ -89,7 +94,7 @@ export function HomeMap({
   cities: HomeMapCity[];
   initial: string;
   locale: string;
-  /** The visitor's country: only its cities show until "Other countries" is tapped. */
+  /** The visitor's country: its regions come first, other countries below. */
   country: string | null;
 }) {
   const lang = locale === "fi" || locale === "en" || locale === "de" ? locale : "vi";
@@ -102,11 +107,64 @@ export function HomeMap({
   const [error, setError] = useState<string | null>(null);
   const box = useRef<HTMLDivElement>(null);
   const current = cities.find((c) => c.market === city);
-  const [showAll, setShowAll] = useState(false);
+  const [area, setArea] = useState<string | null>(null);
+  const menu = useRef<HTMLDetailsElement>(null);
+  const district = current?.areas.find((a) => a.id === area) ?? null;
   const local = cities.filter((c) => c.country === country);
-  // A visitor from a country without a directory sees every city.
-  const shownCities = showAll || local.length === 0 ? cities : local;
-  const hasOthers = local.length > 0 && local.length < cities.length;
+  // One city of each other country, for its name. Without a directory country of their own, visitors see them all.
+  const others = cities.filter((c, i) => c.country !== country && cities.findIndex((x) => x.country === c.country) === i);
+
+  function choose(market: string, areaId: string | null = null) {
+    setCity(market);
+    setArea(areaId);
+    setVisible(true);
+    if (menu.current) menu.current.open = false;
+  }
+
+  const cityButton = (c: HomeMapCity, label: string, note: string) => (
+    <button key={c.market} type="button" onClick={() => choose(c.market)} className={`mt-2 ${PLACE_ROW} ${c.market === city ? PLACE_HERE : PLACE_IDLE}`}>
+      <span className="min-w-0 truncate">
+        {label}
+        <span className="ml-2 text-xs font-medium text-ink-400">{note}</span>
+      </span>
+    </button>
+  );
+
+  const districts = (c: HomeMapCity) => (
+    <div className="mt-2 flex flex-wrap gap-2">
+      {[{ id: null, name: t.allAreas }, ...c.areas].map((a) => (
+        <button key={a.id ?? "all"} type="button" onClick={() => choose(c.market, a.id)} className={`${PLACE_CHIP} ${c.market === city && a.id === area ? PLACE_CHIP_HERE : PLACE_CHIP_IDLE}`}>
+          {a.name}
+        </button>
+      ))}
+    </div>
+  );
+
+  const regions = (code: string) => {
+    const mine = cities.filter((c) => c.country === code);
+    return [...new Set(mine.map((c) => c.region))].map((region) => {
+      const list = mine.filter((c) => c.region === region);
+      const one = list.length === 1 ? list[0] : null;
+      // A region with one city needs no separate step for it.
+      const note = (c: HomeMapCity) => (c.name === region ? t.salons(c.count) : `${c.name} · ${t.salons(c.count)}`);
+      if (one && one.areas.length === 0) return cityButton(one, region, note(one));
+      return (
+        <PlaceStep key={region} label={region} note={one ? note(one) : t.salons(list.reduce((n, c) => n + c.count, 0))} group={`home-region-${code}`} here={list.some((c) => c.market === city)}>
+          {one
+            ? districts(one)
+            : list.map((c) =>
+                c.areas.length === 0 ? (
+                  cityButton(c, c.name, t.salons(c.count))
+                ) : (
+                  <PlaceStep key={c.market} label={c.name} note={t.salons(c.count)} group={`home-city-${region}`} here={c.market === city}>
+                    {districts(c)}
+                  </PlaceStep>
+                ),
+              )}
+        </PlaceStep>
+      );
+    });
+  };
 
   // Open by itself when the visitor scrolls near the map.
   useEffect(() => {
@@ -152,7 +210,7 @@ export function HomeMap({
         const nearest = [...cities].sort((a, b) => km(here, a.center) - km(here, b.center))[0];
         if (nearest && km(here, nearest.center) < 80) {
           setCity(nearest.market);
-          if (nearest.country !== country) setShowAll(true);
+          setArea(null);
         }
       },
       () => {
@@ -188,35 +246,30 @@ export function HomeMap({
           </button>
         </div>
 
-        <div className="mt-6 flex gap-2 overflow-x-auto pb-2 sm:flex-wrap sm:overflow-visible sm:pb-0">
-          {shownCities.map((c) => (
-            <button
-              key={c.market}
-              type="button"
-              onClick={() => setCity(c.market)}
-              className={`shrink-0 rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
-                c.market === city ? "bg-primary-800 text-white" : "border border-[#e8d3a6] bg-white text-ink-700 hover:border-[#b08a3e]"
-              }`}
-            >
-              {c.name} <span className={c.market === city ? "text-[#e8d3a6]" : "text-ink-400"}>· {t.salons(c.count)}</span>
-            </button>
-          ))}
-          {hasOthers && !showAll && (
-            <button
-              type="button"
-              onClick={() => setShowAll(true)}
-              className="shrink-0 rounded-full px-3 py-2 text-sm font-semibold text-primary-700 hover:underline"
-            >
-              🌍 {t.other}
-            </button>
-          )}
-        </div>
+        {/* Country → region → city → district, like the chooser on the area pages. */}
+        <details ref={menu} className="group mt-6 max-w-2xl rounded-2xl border border-[#e8d3a6] bg-white">
+          <summary className="flex min-h-[52px] cursor-pointer list-none items-center gap-2 px-4 py-3 text-sm font-semibold text-ink-900 [&::-webkit-details-marker]:hidden">
+            <span className="text-ink-400">{t.area}:</span>
+            <span className="min-w-0 flex-1 truncate">{[current.countryName, current.name, ...(district ? [district.name] : [])].join(" › ")}</span>
+            <span aria-hidden className="transition-transform group-open:rotate-180">▾</span>
+          </summary>
+          <div className="max-h-[60vh] overflow-y-auto border-t border-ink-100 px-4 pb-4 pt-1">
+            {local.length > 0 && regions(local[0].country)}
+            {others.length > 0 && local.length > 0 && <p className="mt-4 border-t border-ink-100 pt-3 text-sm font-semibold text-primary-700">🌍 {t.other}</p>}
+            {others.map((c) => (
+              <PlaceStep key={c.country} label={c.countryName} group="home-country" here={c.country === current.country}>
+                {regions(c.country)}
+              </PlaceStep>
+            ))}
+          </div>
+        </details>
         {error && <p className="mt-3 text-sm text-berry-500">{error}</p>}
 
         <div ref={box} className="mt-5 h-[60vh] min-h-[380px] overflow-hidden rounded-[2rem] border border-[#e8d3a6]/70 bg-mist-50 shadow-[0_30px_60px_-40px_rgba(46,26,71,0.5)]">
           {visible && shown ? (
             <SearchMap
-              key={`${current.market}-${meHere ? "me" : "city"}`}
+              key={`${current.market}-${district?.id ?? (meHere ? "me" : "city")}`}
+              focus={district?.center ?? null}
               businesses={shown.businesses}
               pins={shown.pins}
               locale={locale}
@@ -227,8 +280,8 @@ export function HomeMap({
             <div className="h-full w-full animate-pulse bg-[radial-gradient(circle_at_30%_30%,#efe7f7,transparent_55%),radial-gradient(circle_at_70%_70%,#fbf5e8,transparent_50%)]" />
           )}
         </div>
-        <Link href={current.href} className="mt-4 inline-flex text-sm font-semibold text-primary-700 hover:underline">
-          {t.list} · {current.name} →
+        <Link href={(district ?? current).href} className="mt-4 inline-flex text-sm font-semibold text-primary-700 hover:underline">
+          {t.list} · {(district ?? current).name} →
         </Link>
       </div>
     </section>

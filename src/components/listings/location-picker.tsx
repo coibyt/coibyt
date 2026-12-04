@@ -14,13 +14,8 @@ import {
   type Lang,
   type Market,
 } from "@/lib/listings";
-import { REGION_OF } from "@/lib/listings/regions";
-
-const COUNTRY: Record<Country, Record<Lang, string>> = {
-  FI: { fi: "Suomi", en: "Finland", vi: "Phần Lan", de: "Finnland" },
-  VN: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam", de: "Vietnam" },
-  DE: { fi: "Saksa", en: "Germany", vi: "Đức", de: "Deutschland" },
-};
+import { COUNTRY_NAME, REGION_OF } from "@/lib/listings/regions";
+import { PLACE_CHIP, PLACE_CHIP_HERE, PLACE_CHIP_IDLE, PLACE_HERE, PLACE_IDLE, PLACE_ROW, PlaceStep } from "@/components/listings/place-step";
 
 const T = {
   fi: { label: "Alue", choose: "Valitse alue", all: "Kaikki alueet", otherCountries: "Muut maat" },
@@ -29,30 +24,10 @@ const T = {
   vi: { label: "Khu vực", choose: "Chọn tỉnh, thành phố", all: "Tất cả khu vực", otherCountries: "Xem quốc gia khác" },
 } as const;
 
-const ROW = "flex min-h-[48px] items-center gap-2 rounded-xl border px-4 py-2.5 text-base font-bold";
-const IDLE = "border-ink-100 text-ink-900 hover:border-primary-200";
-const HERE = "border-primary-600 bg-primary-50 text-primary-800";
-
-/** A row that opens the next step below it; opening one closes its neighbours. */
-function Step({ label, note, group, open, here, children }: { label: string; note?: string; group: string; open?: boolean; here?: boolean; children: React.ReactNode }) {
-  return (
-    <details name={group} open={open} className="mt-2 [&[open]>summary>span:last-child]:rotate-180">
-      <summary className={`cursor-pointer list-none [&::-webkit-details-marker]:hidden ${ROW} ${here ? HERE : IDLE}`}>
-        <span className="min-w-0 flex-1 truncate">
-          {label}
-          {note && <span className="ml-2 text-xs font-medium text-ink-400">{note}</span>}
-        </span>
-        <span aria-hidden className="shrink-0 text-ink-400 transition-transform">▾</span>
-      </summary>
-      <div className="ml-3 border-l-2 border-[#e8d3a6] pb-1 pl-3">{children}</div>
-    </details>
-  );
-}
-
 export function LocationPicker({ m, service, place, lang }: { m: Market; service: string; place: string; lang: Lang }) {
   const t = T[lang];
   const kind = kindOf(m, service);
-  const here = [COUNTRY[countryOf(m)][lang], placeName(m, m.city, lang), ...(place !== m.city ? [placeName(m, place, lang)] : [])].join(" › ");
+  const here = [COUNTRY_NAME[countryOf(m)][lang], placeName(m, m.city, lang), ...(place !== m.city ? [placeName(m, place, lang)] : [])].join(" › ");
   const all = Object.values(MARKETS);
   const regionOf = (mk: Market) => REGION_OF.get(mk.city) ?? placeName(mk, mk.city, lang);
 
@@ -66,9 +41,7 @@ export function LocationPicker({ m, service, place, lang }: { m: Market; service
         <Link
           key={a}
           href={pagePath(mk, serviceIn(mk), a)}
-          className={`inline-flex min-h-[40px] items-center rounded-full border px-3.5 text-sm font-semibold ${
-            mk.id === m.id && a === place ? "border-primary-600 bg-primary-600 text-white" : "border-ink-100 text-ink-700 hover:border-primary-200"
-          }`}
+          className={`${PLACE_CHIP} ${mk.id === m.id && a === place ? PLACE_CHIP_HERE : PLACE_CHIP_IDLE}`}
         >
           {a === mk.city ? t.all : placeName(mk, a, lang)}
         </Link>
@@ -77,7 +50,7 @@ export function LocationPicker({ m, service, place, lang }: { m: Market; service
   );
 
   const cityLink = (mk: Market, label: string, note?: string) => (
-    <Link key={mk.id} href={pagePath(mk, serviceIn(mk), mk.city)} className={`mt-2 ${ROW} ${mk.id === m.id ? HERE : IDLE}`}>
+    <Link key={mk.id} href={pagePath(mk, serviceIn(mk), mk.city)} className={`mt-2 ${PLACE_ROW} ${mk.id === m.id ? PLACE_HERE : PLACE_IDLE}`}>
       <span className="min-w-0 truncate">
         {label}
         {note && <span className="ml-2 text-xs font-medium text-ink-400">{note}</span>}
@@ -97,23 +70,23 @@ export function LocationPicker({ m, service, place, lang }: { m: Market; service
         const note = name === region ? undefined : name;
         if (areasIn(mk).length === 0) return cityLink(mk, region, note);
         return (
-          <Step key={region} label={region} note={note} group={`region-${c}`} open={isHere} here={isHere}>
+          <PlaceStep key={region} label={region} note={note} group={`region-${c}`} open={isHere} here={isHere}>
             {areaLinks(mk)}
-          </Step>
+          </PlaceStep>
         );
       }
       return (
-        <Step key={region} label={region} group={`region-${c}`} open={isHere} here={isHere}>
+        <PlaceStep key={region} label={region} group={`region-${c}`} open={isHere} here={isHere}>
           {cities.map((mk) =>
             areasIn(mk).length === 0 ? (
               cityLink(mk, placeName(mk, mk.city, lang))
             ) : (
-              <Step key={mk.id} label={placeName(mk, mk.city, lang)} group={`city-${region}`} open={mk.id === m.id} here={mk.id === m.id}>
+              <PlaceStep key={mk.id} label={placeName(mk, mk.city, lang)} group={`city-${region}`} open={mk.id === m.id} here={mk.id === m.id}>
                 {areaLinks(mk)}
-              </Step>
+              </PlaceStep>
             ),
           )}
-        </Step>
+        </PlaceStep>
       );
     });
   };
@@ -131,7 +104,7 @@ export function LocationPicker({ m, service, place, lang }: { m: Market; service
       </summary>
       <div className="border-t border-ink-100 px-4 pb-4 pt-3">
         <p className="text-xs font-bold uppercase tracking-wide text-ink-400">{t.choose}</p>
-        <p className="mt-3 text-sm font-bold text-ink-500">{COUNTRY[countryOf(m)][lang]}</p>
+        <p className="mt-3 text-sm font-bold text-ink-500">{COUNTRY_NAME[countryOf(m)][lang]}</p>
         {regions(countryOf(m))}
         {others.length > 0 && (
           <details className="group/other mt-4 border-t border-ink-100 pt-3">
@@ -141,9 +114,9 @@ export function LocationPicker({ m, service, place, lang }: { m: Market; service
               <span aria-hidden className="transition-transform group-open/other:rotate-180">▾</span>
             </summary>
             {others.map((c) => (
-              <Step key={c} label={COUNTRY[c][lang]} group="country">
+              <PlaceStep key={c} label={COUNTRY_NAME[c][lang]} group="country">
                 {regions(c)}
-              </Step>
+              </PlaceStep>
             ))}
           </details>
         )}

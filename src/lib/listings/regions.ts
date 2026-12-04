@@ -1,3 +1,11 @@
+import type { Country, Lang } from "./index";
+
+export const COUNTRY_NAME: Record<Country, Record<Lang, string>> = {
+  FI: { fi: "Suomi", en: "Finland", vi: "Phần Lan", de: "Finnland" },
+  VN: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam", de: "Vietnam" },
+  DE: { fi: "Saksa", en: "Germany", vi: "Đức", de: "Deutschland" },
+};
+
 // Which province, region or state each directory city belongs to, for the area
 // chooser (location-picker.tsx). Names as used in the country itself. Vietnamese
 // provinces are the familiar ones from before the 2025 mergers, which the salons'

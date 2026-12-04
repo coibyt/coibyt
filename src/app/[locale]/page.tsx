@@ -11,8 +11,9 @@ import { OfferCountdown } from "@/components/offer-countdown";
 import { AcademyHomeBanner } from "@/components/academy/academy-home-banner";
 import { categoryName } from "@/lib/category-names";
 import { visitorCountry } from "@/lib/visitor-country";
-import { MARKETS, countryOf, directoryHrefForCategory, langOf, pagePath, placeName } from "@/lib/listings";
+import { directoryHrefForCategory, langOf } from "@/lib/listings";
 import { HomeMap } from "@/components/listings/home-map";
+import { homeCities } from "@/lib/listings/home-cities";
 import { ArrowRight, CalendarCheck, Check, MessageCircle, ShieldCheck, Sparkles, Store } from "lucide-react";
 import { OpenSupportButton, SupportLauncher } from "@/components/support-launcher";
 import { businessLandingStrings } from "@/lib/business-landing/strings";
@@ -123,16 +124,7 @@ export default async function HomePage({
         locale={locale}
         initial={country === "FI" ? "fi" : country === "DE" ? "berlin" : "vn"}
         country={country}
-        cities={Object.values(MARKETS)
-          .filter((mk) => mk.listings.length > 0)
-          .map((mk) => ({
-            market: mk.id,
-            name: placeName(mk, mk.city, langOf(locale)),
-            href: pagePath(mk, Object.keys(mk.services)[0], mk.city),
-            count: mk.listings.length,
-            center: mk.centers[mk.city],
-            country: countryOf(mk),
-          }))}
+        cities={homeCities(langOf(locale))}
       />
 
       <FeaturedNearby locale={locale} title={t("featuredTitle")} />
