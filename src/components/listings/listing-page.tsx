@@ -64,7 +64,7 @@ function parse(m: Market, p: Awaited<ListingParams>) {
 async function varaaaiSalons(m: Market, service: string, place: string) {
   const slugs = varaaaiSlugsFor(m, place);
   if (slugs.length === 0) return [];
-  const offers = (s: string, name: string) => SERVICE_MATCH[kindOf(m, s)].test(name) && !SERVICE_EXCLUDE[kindOf(m, s)].test(name);
+  const kind = kindOf(m, service);
   const rows = await prisma.business.findMany({
     // Not filtered by category: a salon's categories are often incomplete
     // (a branch tagged only "spa"), so its actual services decide below.
@@ -85,7 +85,7 @@ async function varaaaiSalons(m: Market, service: string, place: string) {
     .map((slug) => rows.find((r) => r.slug === slug))
     .filter((r): r is NonNullable<typeof r> => !!r)
     .map((r) => {
-      const matching = r.services.filter((s) => s.currency === m.currency && offers(service, s.name));
+      const matching = r.services.filter((s) => s.currency === m.currency && SERVICE_MATCH[kind].test(s.name) && !SERVICE_EXCLUDE[kind].test(s.name));
       // Prices are stored in the smallest unit: cents, or whole đồng for VND.
       const unit = m.currency === "VND" ? 1 : 100;
       return {
@@ -100,21 +100,16 @@ async function varaaaiSalons(m: Market, service: string, place: string) {
         reviewCount: r.reviews.length,
         prices: matching.slice(0, 4).map((s) => ({ label: s.name, amount: s.priceCents / unit })),
         all: matching.map((s) => s.priceCents / unit),
-        /** Every directory service the salon does (URL slugs). */
-        does: serviceSlugs(m).filter((x) => r.services.some((s) => offers(x, s.name))),
       };
     })
-    .filter((o) => o.does.length > 0);
+    .filter((o) => o.all.length > 0);
 }
 
 async function load(m: Market, p: Awaited<ListingParams>) {
   const ok = parse(m, p);
   if (!ok) return null;
   const { lang, service, place } = ok;
-  const salons = await varaaaiSalons(m, service, place);
-  const own = salons.filter((o) => o.all.length > 0);
-  // VaraaAi salons here that don't do this service: shown on top too, with what they do.
-  const ownOther = salons.filter((o) => o.all.length === 0);
+  const own = await varaaaiSalons(m, service, place);
   // In a new random order each time the page is refreshed, so no salon is always first.
   const others = shuffled(listingsFor(m, service, place));
   const amounts = [
@@ -122,7 +117,7 @@ async function load(m: Market, p: Awaited<ListingParams>) {
     ...others.flatMap((l) => l.prices.filter((x) => x.service === service).map((x) => x.amount)),
   ].filter((n) => n > 0);
   const range = amounts.length >= 3 ? { lo: fmtMoney(Math.min(...amounts), m.currency, lang), hi: fmtMoney(Math.max(...amounts), m.currency, lang) } : null;
-  return { lang, service, place, own, ownOther, others, range, total: own.length + others.length };
+  return { lang, service, place, own, others, range, total: own.length + others.length };
 }
 
 export async function listingMetadata(marketId: MarketId, params: ListingParams): Promise<Metadata> {
@@ -297,7 +292,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
   const p = await params;
   const d = await load(m, p);
   if (!d) notFound();
-  const { lang, service, place, own, ownOther, range, total } = d;
+  const { lang, service, place, own, range, total } = d;
   const [mapOwn, ratings] = await Promise.all([varaaaiMapBusinesses(m, service), visitorRatings(d.others)]);
   const others = bestRatedFirst(d.others, ratings);
   const t = LISTING_STRINGS[lang];
@@ -428,40 +423,6 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
                       <ShowOnMapButton id={o.slug} center={o.lat !== null && o.lng !== null ? [o.lat, o.lng] : m.centers[place] ?? m.centers[m.city]} lang={lang} />
                     </div>
                   </div>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
-
-        {ownOther.length > 0 && (
-          <section>
-            {own.length === 0 && <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.bookNowTitle}</h2>}
-            <p className="mt-1 text-sm text-ink-500">{t.otherServicesSub}</p>
-            <ul className="mt-4 grid grid-cols-1 gap-3">
-              {ownOther.map((o) => (
-                <li key={o.slug} className="flex flex-col gap-4 rounded-3xl border-2 border-[#e8d3a6] bg-white p-4 shadow-md sm:flex-row sm:items-center">
-                  <div className="flex min-w-0 flex-1 items-center gap-4">
-                    {o.coverUrl && (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img src={o.coverUrl} alt="" className="h-20 w-20 shrink-0 rounded-2xl object-cover" loading="lazy" />
-                    )}
-                    <div className="min-w-0">
-                      <div className="flex flex-wrap items-center gap-2">
-                        <h3 className="text-lg font-bold leading-tight text-ink-900">{o.name}</h3>
-                        <Stars avg={o.avg} count={o.reviewCount} lang={lang} />
-                      </div>
-                      <p className="mt-0.5 text-sm text-ink-500">{o.address}</p>
-                      <p className="mt-1 text-sm font-medium text-ink-700">{o.does.map((s) => serviceName(m, s, lang)).join(" · ")}</p>
-                    </div>
-                  </div>
-                  <TrackLink
-                    href={`${prefix}/b/${o.slug}`}
-                    event={`book:${o.slug}`}
-                    className="inline-flex shrink-0 justify-center rounded-full bg-primary-600 px-5 py-3 text-sm font-bold text-white shadow hover:bg-primary-700"
-                  >
-                    {t.bookNow} →
-                  </TrackLink>
                 </li>
               ))}
             </ul>
