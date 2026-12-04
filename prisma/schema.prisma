@@ -1353,6 +1353,8 @@ model BookingExtraService {
   staff       Staff?    @relation(fields: [staffId], references: [id], onDelete: SetNull)
   startsAt    DateTime?
   endsAt      DateTime?
+  // The salon's own note on this service (the main one's is Booking.customerNote).
+  note        String?   @db.Text
 
   @@index([bookingId])
   @@index([staffId, startsAt])

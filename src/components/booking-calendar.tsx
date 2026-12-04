@@ -68,6 +68,8 @@ interface ServiceSlotView {
   endsAt: string;
   staffId: string | null;
   staffName: string | null;
+  serviceId: string | null;
+  note: string | null;
 }
 
 interface CalendarBooking {
@@ -126,8 +128,13 @@ type CalendarBlock = CalendarBooking & {
   priceCents: number;
 };
 
+/** One appointment in the edit form. A customer's visit can have several, each in its own tab. */
 interface EditBookingDraft {
   bookingId: string;
+  /** Set when the booking holds several services: the one this tab edits. */
+  slotKey?: string;
+  serviceName: string;
+  customerHasEmail: boolean;
   startsAt: Date;
   endsAt: Date;
   staffId: string;
@@ -140,6 +147,23 @@ interface EditBookingDraft {
   customerPhone: string;
   customerEmail: string;
 }
+
+/** What the edit form sends for one appointment. */
+const editPayload = (d: EditBookingDraft) =>
+  JSON.stringify({
+    slotKey: d.slotKey,
+    serviceId: d.serviceId || undefined,
+    staffId: d.staffId || undefined,
+    startsAt: d.startsAt.toISOString(),
+    endsAt: d.endsAt.toISOString(),
+    addOnIds: d.slotKey && d.slotKey !== "primary" ? undefined : d.addOnIds,
+    priceCents: toSmallestUnit(Number(d.priceAmount) || 0, d.currency),
+    customerNote: d.customerNote,
+    customerName: d.customerName,
+    customerPhone: d.customerPhone.trim() || undefined,
+    customerEmail: d.customerEmail || undefined,
+    notify: false,
+  });
 
 // "Đến quầy thanh toán" — the dashboard's pay-at-the-counter checkout. Line
 // prices start from the booking's own service/add-on prices but the salon
@@ -388,6 +412,14 @@ function servicesForStaff(services: ServiceOption[], staffId: string): ServiceOp
   return services.filter((s) => s.staffIds.includes(staffId));
 }
 
+/** The staff member's services, plus the booked one even when they aren't set up for it. */
+function editServiceOptions(services: ServiceOption[], d: EditBookingDraft) {
+  const own = servicesForStaff(services, d.staffId);
+  const options = own.map((s) => ({ id: s.id, name: s.name, priceCents: (s.staffPrices?.[d.staffId] ?? s.priceCents) as number | null, currency: s.currency }));
+  if (own.some((s) => s.id === d.serviceId)) return options;
+  return [{ id: d.serviceId, name: services.find((s) => s.id === d.serviceId)?.name ?? d.serviceName, priceCents: null, currency: d.currency }, ...options];
+}
+
 /** Staff who do the service, plus the one who has the appointment now. Everyone when the
  * service is no longer on the list or nobody is set up for it. */
 function staffForService<S extends { id: string }>(staff: S[], services: ServiceOption[], serviceId: string, currentStaffId: string): S[] {
@@ -496,13 +528,15 @@ interface PendingReschedule {
 }
 
 /** Multi-service visits (several blocks of one booking) — vi / en / fi. */
-const GROUP_TEXT: Record<string, { of: (i: number, n: number) => string; title: string; one: string; all: (n: number) => string; hint: (n: number) => string }> = {
+const GROUP_TEXT: Record<string, { of: (i: number, n: number) => string; title: string; one: string; all: (n: number) => string; hint: (n: number) => string; visit: (n: number) => string; tabs: string }> = {
   vi: {
     of: (i, n) => `${i}/${n}`,
     title: "Lịch này gồm nhiều dịch vụ",
     one: "Chỉ dời dịch vụ này",
     all: (n) => `Dời cả ${n} dịch vụ`,
     hint: (n) => `Một lần đặt gồm ${n} dịch vụ nối tiếp nhau — hủy là hủy cả nhóm.`,
+    visit: (n) => `Khách này có ${n} lịch hẹn trong ngày — bấm bút chì để sửa từng lịch.`,
+    tabs: "Các lịch hẹn của khách",
   },
   en: {
     of: (i, n) => `${i}/${n}`,
@@ -510,6 +544,8 @@ const GROUP_TEXT: Record<string, { of: (i: number, n: number) => string; title: 
     one: "Move only this service",
     all: (n) => `Move all ${n} services`,
     hint: (n) => `One visit with ${n} services back-to-back — cancelling cancels them all.`,
+    visit: (n) => `This customer has ${n} appointments that day — tap the pencil to edit each one.`,
+    tabs: "The customer's appointments",
   },
   fi: {
     of: (i, n) => `${i}/${n}`,
@@ -517,6 +553,8 @@ const GROUP_TEXT: Record<string, { of: (i: number, n: number) => string; title: 
     one: "Siirrä vain tämä palvelu",
     all: (n) => `Siirrä kaikki ${n} palvelua`,
     hint: (n) => `Yksi käynti, ${n} palvelua peräkkäin — peruminen peruu kaikki.`,
+    visit: (n) => `Asiakkaalla on ${n} varausta samana päivänä — muokkaa niitä kynästä.`,
+    tabs: "Asiakkaan varaukset",
   },
 };
 
@@ -665,7 +703,17 @@ export function BookingCalendar({
   const [loading, setLoading] = useState(true);
   const [activeBooking, setActiveBooking] = useState<CalendarBooking | null>(null);
   const [showCancelPicker, setShowCancelPicker] = useState(false);
-  const [editBooking, setEditBooking] = useState<EditBookingDraft | null>(null);
+  // The edit form: one tab per appointment of the customer's visit.
+  // `saved` is what each tab would have sent before any change.
+  const [editTabs, setEditTabs] = useState<{ draft: EditBookingDraft; saved: string }[]>([]);
+  const [editTab, setEditTab] = useState(0);
+  const editBooking = editTabs[editTab]?.draft ?? null;
+  /** Updates the open tab (the customer's details are the same in all of them); null closes the form. */
+  function setEditBooking(next: EditBookingDraft | null) {
+    if (!next) return setEditTabs([]);
+    const { customerName, customerPhone, customerEmail } = next;
+    setEditTabs((tabs) => tabs.map((t, i) => ({ ...t, draft: i === editTab ? next : { ...t.draft, customerName, customerPhone, customerEmail } })));
+  }
   const [savingEdit, setSavingEdit] = useState(false);
   const [editError, setEditError] = useState<string | null>(null);
   const [updating, setUpdating] = useState(false);
@@ -699,7 +747,7 @@ export function BookingCalendar({
   const PT = personalTimeLabels(locale);
   const [pendingReschedule, setPendingReschedule] = useState<PendingReschedule | null>(null);
   // After a move: ask whether to email the customer their new time.
-  const [notifyPrompt, setNotifyPrompt] = useState<{ bookingId: string; customerName: string; startsAt: Date } | null>(null);
+  const [notifyPrompt, setNotifyPrompt] = useState<{ bookingIds: string[]; customerName: string; startsAt: Date } | null>(null);
   const [notifyBusy, setNotifyBusy] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   useEffect(() => {
@@ -711,7 +759,11 @@ export function BookingCalendar({
   async function sendRescheduleEmail() {
     if (!notifyPrompt) return;
     setNotifyBusy(true);
-    const res = await fetch(`/api/business/bookings/${notifyPrompt.bookingId}/notify-reschedule`, { method: "POST" }).catch(() => null);
+    let res: Response | null = null;
+    for (const id of notifyPrompt.bookingIds) {
+      res = await fetch(`/api/business/bookings/${id}/notify-reschedule`, { method: "POST" }).catch(() => null);
+      if (!res?.ok) break;
+    }
     setNotifyBusy(false);
     setNotifyPrompt(null);
     setNotice(
@@ -934,6 +986,23 @@ export function BookingCalendar({
       ),
     [bookings]
   );
+
+  // Which appointments belong to one customer's visit: several services in one
+  // booking, or several bookings the same day. Only visits with two or more.
+  const visitOf = useMemo(() => {
+    const visits = new Map<string, CalendarBlock[]>();
+    for (const b of calendarBlocks) {
+      const id = `${b.customerId}|${formatInTimeZone(b.startsAt, businessTimezone, "yyyy-MM-dd")}`;
+      visits.set(id, [...(visits.get(id) ?? []), b]);
+    }
+    const of = new Map<string, { id: string; i: number; n: number }>();
+    for (const [id, blocks] of visits) {
+      if (blocks.length < 2) continue;
+      blocks.sort((x, y) => x.startsAt.localeCompare(y.startsAt));
+      blocks.forEach((b, i) => of.set(blockKey(b), { id, i: i + 1, n: blocks.length }));
+    }
+    return of;
+  }, [calendarBlocks, businessTimezone]);
 
   function bookingsOnDay(day: Date) {
     return calendarBlocks.filter((b) => shownStaff(b.staffId) && isSameDay(toZonedTime(new Date(b.startsAt), businessTimezone), day));
@@ -1230,22 +1299,43 @@ export function BookingCalendar({
     return () => window.removeEventListener(CUSTOMER_REVIEW_EVENT, onDecision);
   }, []);
 
-  function startEditBooking(booking: CalendarBooking) {
+  function startEditBooking(booking: CalendarBooking & { slotKey?: string }) {
     setEditError(null);
-    setEditBooking({
-      bookingId: booking.id,
-      startsAt: new Date(booking.startsAt),
-      endsAt: new Date(booking.endsAt),
-      staffId: booking.staffId ?? staff[0]?.id ?? "",
-      serviceId: booking.serviceId,
-      addOnIds: booking.addOnIds,
-      priceAmount: String(fromSmallestUnit(booking.priceCents, booking.currency)),
-      currency: booking.currency,
-      customerNote: booking.customerNote ?? "",
-      customerName: booking.customerName,
-      customerPhone: booking.customerPhone ?? "",
-      customerEmail: booking.customerEmail ?? "",
-    });
+    const day = (iso: string) => formatInTimeZone(iso, businessTimezone, "yyyy-MM-dd");
+    // The booking itself plus the customer's other bookings that day.
+    const visit = [
+      booking,
+      ...bookings.filter((b) => b.id !== booking.id && b.customerId === booking.customerId && day(b.startsAt) === day(booking.startsAt)),
+    ];
+    const drafts = visit
+      .flatMap((b) =>
+        b.slots.map((sl): EditBookingDraft => {
+          const single = b.slots.length === 1;
+          const withAddOns = sl.kind === "primary" ? b.addOns.reduce((sum, x) => sum + x.priceCents, 0) : 0;
+          return {
+            bookingId: b.id,
+            slotKey: single ? undefined : sl.key,
+            serviceName: sl.name,
+            customerHasEmail: b.customerHasEmail,
+            startsAt: new Date(sl.startsAt),
+            endsAt: new Date(sl.endsAt),
+            staffId: sl.staffId ?? (single ? (staff[0]?.id ?? "") : ""),
+            serviceId: sl.serviceId ?? "",
+            addOnIds: sl.kind === "primary" ? b.addOnIds : [],
+            priceAmount: String(fromSmallestUnit(single ? b.priceCents : sl.priceCents + withAddOns, b.currency)),
+            currency: b.currency,
+            customerNote: sl.note ?? "",
+            customerName: booking.customerName,
+            customerPhone: booking.customerPhone ?? "",
+            customerEmail: booking.customerEmail ?? "",
+          };
+        })
+      )
+      .filter((d) => canActOn(d.staffId))
+      .sort((x, y) => x.startsAt.getTime() - y.startsAt.getTime());
+    const open = drafts.findIndex((d) => d.bookingId === booking.id && (!booking.slotKey || !d.slotKey || d.slotKey === booking.slotKey));
+    setEditTabs(drafts.map((draft) => ({ draft, saved: editPayload(draft) })));
+    setEditTab(Math.max(0, open));
   }
 
   // Opens a booking straight into its own edit form from a customer's visit
@@ -1459,51 +1549,54 @@ export function BookingCalendar({
   }
 
   async function submitEditBooking() {
-    if (!editBooking) return;
     setSavingEdit(true);
     setEditError(null);
-    const res = await fetch(`/api/business/bookings/${editBooking.bookingId}`, {
-      method: "PATCH",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        serviceId: editBooking.serviceId,
-        staffId: editBooking.staffId || undefined,
-        startsAt: editBooking.startsAt.toISOString(),
-        endsAt: editBooking.endsAt.toISOString(),
-        addOnIds: editBooking.addOnIds,
-        priceCents: toSmallestUnit(Number(editBooking.priceAmount) || 0, editBooking.currency),
-        customerNote: editBooking.customerNote,
-        customerName: editBooking.customerName,
-        customerPhone: editBooking.customerPhone.trim() || undefined,
-        customerEmail: editBooking.customerEmail || undefined,
-        notify: false,
-      }),
-    });
-    setSavingEdit(false);
-    if (!res.ok) {
-      const data = await res.json().catch(() => ({}));
-      setEditError(
-        data.error === "SLOT_UNAVAILABLE"
-          ? locale === "vi"
-            ? "Khung giờ này đã có lịch hẹn khác."
-            : locale === "fi" ? "Tämä aika on jo varattu." : "That time is already booked."
-          : data.error === "EMAIL_IN_USE"
+    const tabs = [...editTabs];
+    const moved: EditBookingDraft[] = [];
+    const askToNotify = () =>
+      moved.length > 0 && setNotifyPrompt({ bookingIds: moved.map((d) => d.bookingId), customerName: moved[0].customerName, startsAt: moved[0].startsAt });
+    for (let i = 0; i < tabs.length; i++) {
+      const { draft, saved } = tabs[i];
+      const body = editPayload(draft);
+      if (body === saved) continue;
+      const res = await fetch(`/api/business/bookings/${draft.bookingId}`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body,
+      }).catch(() => null);
+      if (!res?.ok) {
+        const data = (await res?.json().catch(() => null)) ?? {};
+        // Stay on the one that failed; those already saved aren't sent again.
+        setEditTabs(tabs);
+        setEditTab(i);
+        setSavingEdit(false);
+        askToNotify();
+        reloadBookings();
+        setEditError(
+          data.error === "SLOT_UNAVAILABLE"
             ? locale === "vi"
-              ? "Email này đã được dùng cho một tài khoản khác."
-              : locale === "fi" ? "Tämä sähköposti on jo toisen tilin käytössä." : "That email is already used by another account."
-            : locale === "vi"
-              ? "Có lỗi xảy ra, vui lòng thử lại."
-              : locale === "fi" ? "Jokin meni pieleen, yritä uudelleen." : "Something went wrong, please try again."
-      );
-      return;
+              ? "Khung giờ này đã có lịch hẹn khác."
+              : locale === "fi" ? "Tämä aika on jo varattu." : "That time is already booked."
+            : data.error === "EMAIL_IN_USE"
+              ? locale === "vi"
+                ? "Email này đã được dùng cho một tài khoản khác."
+                : locale === "fi" ? "Tämä sähköposti on jo toisen tilin käytössä." : "That email is already used by another account."
+              : locale === "vi"
+                ? "Có lỗi xảy ra, vui lòng thử lại."
+                : locale === "fi" ? "Jokin meni pieleen, yritä uudelleen." : "Something went wrong, please try again."
+        );
+        return;
+      }
+      tabs[i] = { draft, saved: body };
+      const { scheduleChanged } = await res.json().catch(() => ({ scheduleChanged: false }));
+      if (scheduleChanged && (draft.customerHasEmail || isRealEmail(draft.customerEmail))) {
+        moved.push(draft);
+      }
     }
-    const { scheduleChanged } = await res.json().catch(() => ({ scheduleChanged: false }));
-    const edited = bookings.find((b) => b.id === editBooking.bookingId);
-    if (scheduleChanged && (edited?.customerHasEmail || isRealEmail(editBooking.customerEmail))) {
-      setNotifyPrompt({ bookingId: editBooking.bookingId, customerName: editBooking.customerName, startsAt: editBooking.startsAt });
-    }
+    setSavingEdit(false);
     setEditBooking(null);
     setActiveBooking(null);
+    askToNotify();
     reloadBookings();
   }
 
@@ -1527,7 +1620,7 @@ export function BookingCalendar({
     }
     const { timeChanged } = await res.json().catch(() => ({ timeChanged: false }));
     if (timeChanged && block.customerHasEmail) {
-      setNotifyPrompt({ bookingId: block.id, customerName: block.customerName, startsAt: newStartsAt });
+      setNotifyPrompt({ bookingIds: [block.id], customerName: block.customerName, startsAt: newStartsAt });
     }
     await reloadBookings();
   }
@@ -2235,6 +2328,7 @@ export function BookingCalendar({
     const live = ["PENDING_PAYMENT", "CONFIRMED"].includes(b.status);
     const online = b.source === "WEBSITE";
     const own = live ? (online ? onlineColors : bookingColors) : null;
+    const visit = visitOf.get(blockKey(b));
     const ownStyle = own ? { backgroundColor: own.bg, color: own.text, borderColor: own.text } : {};
     return (
       <button
@@ -2258,7 +2352,7 @@ export function BookingCalendar({
                 ? "bg-violet-50 border-violet-500 text-violet-800"
                 : STATUS_BG[b.status] ?? "bg-mist-100 border-ink-400 text-ink-700"
         } ${isUnconfirmed(b) ? "!border-dashed !border-amber-500 !ring-amber-300" : ""} ${
-          activeBooking?.id === b.id && b.slots.length > 1 ? "!ring-2 !ring-primary-400" : ""
+          visit && activeVisit?.id === visit.id ? "!ring-2 !ring-primary-400" : ""
         }`}
         title={isUnconfirmed(b) ? P.unconfirmedHint : b.status === "PENDING_APPROVAL" ? P.pendingApproval : online ? sourceLabels.online : sourceLabels.manual}
         style={
@@ -2273,13 +2367,13 @@ export function BookingCalendar({
             : { ...ownStyle, top, height }
         }
       >
-        <p className="flex items-center gap-1 truncate font-medium leading-tight opacity-70">
-          <span className="truncate">{timeLabel}</span>
+        <p className="flex items-center gap-1 truncate font-medium leading-tight">
+          <span className="truncate opacity-70">{timeLabel}</span>
           {b.recurringEveryWeeks ? <Repeat className="ml-auto h-2.5 w-2.5 shrink-0 opacity-70" aria-label="↻" /> : null}
-          {b.slots.length > 1 && (
-            <span className="ml-auto inline-flex shrink-0 items-center gap-0.5 rounded-full bg-black/5 px-1 text-[9px] font-bold" title={G.hint(b.slots.length)}>
-              <Link2 className="h-2.5 w-2.5" />
-              {G.of(b.slots.findIndex((sl) => sl.key === b.slotKey) + 1, b.slots.length)}
+          {visit && (
+            <span className="ml-auto inline-flex shrink-0 items-center gap-0.5 rounded-full bg-[#2e1a47] px-1.5 py-0.5 text-[10px] font-bold leading-none text-[#e8d3a6]" title={G.visit(visit.n)}>
+              <Link2 className="h-3 w-3" aria-hidden />
+              {G.of(visit.i, visit.n)}
             </span>
           )}
         </p>
@@ -2309,6 +2403,7 @@ export function BookingCalendar({
     );
   }
 
+  const activeVisit = activeBooking ? visitOf.get(`${activeBooking.id}|${(activeBooking as Partial<CalendarBlock>).slotKey ?? "primary"}`) : undefined;
   const showLocalTime = !!viewerTimezone && viewerTimezone !== businessTimezone;
 
   // Colour key: who made the booking.
@@ -3101,6 +3196,12 @@ export function BookingCalendar({
                   {G.hint(activeBooking.slots.length)}
                 </p>
               )}
+              {activeVisit && activeVisit.n > activeBooking.slots.length && (
+                <p className="flex items-center gap-1.5 rounded-lg bg-primary-50 px-2.5 py-1.5 text-xs font-semibold text-primary-800">
+                  <Link2 className="h-3.5 w-3.5 shrink-0" />
+                  {G.visit(activeVisit.n)}
+                </p>
+              )}
               <ul className="space-y-2">
                 {activeBooking.slots.map((sl) => (
                   <li key={sl.key} className="rounded-lg border border-ink-100 p-2">
@@ -3118,6 +3219,7 @@ export function BookingCalendar({
                       {formatInTimeZone(sl.endsAt, businessTimezone, "HH:mm")}
                       {sl.staffName ? ` · ${sl.staffName}` : ""}
                     </p>
+                    {sl.kind === "extra" && sl.note && <p className="mt-1 whitespace-pre-line text-xs text-ink-700">{sl.note}</p>}
                   </li>
                 ))}
                 {activeBooking.addOns.map((a) => (
@@ -3455,6 +3557,32 @@ export function BookingCalendar({
                 <X className="h-5 w-5" />
               </button>
             </div>
+            {editTabs.length > 1 && (
+              <div role="tablist" aria-label={G.tabs} className="-mx-1 mb-4 flex shrink-0 gap-2 overflow-x-auto px-1 pb-1">
+                {editTabs.map(({ draft }, i) => {
+                  const on = i === editTab;
+                  return (
+                    <button
+                      key={`${draft.bookingId}|${draft.slotKey ?? ""}`}
+                      type="button"
+                      role="tab"
+                      aria-selected={on}
+                      onClick={() => setEditTab(i)}
+                      className={`min-w-[8.5rem] max-w-[11rem] flex-1 rounded-xl border px-3 py-2 text-left transition ${
+                        on ? "border-[#2e1a47] bg-[#2e1a47] text-white" : "border-ink-100 bg-white text-ink-700 hover:bg-mist-50"
+                      }`}
+                    >
+                      <span className={`flex items-center gap-1 text-xs font-semibold ${on ? "text-[#e8d3a6]" : "text-ink-500"}`}>
+                        <Link2 className="h-3 w-3 shrink-0" aria-hidden />
+                        {formatInTimeZone(draft.startsAt, businessTimezone, "HH:mm")}
+                        <span className="truncate">{staff.find((x) => x.id === draft.staffId)?.name ?? ""}</span>
+                      </span>
+                      <span className="block truncate text-sm font-semibold">{draft.serviceName}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            )}
             <div className="min-h-0 flex-1 space-y-3 overflow-y-auto pr-1">
               <div>
                 <label className="label">{locale === "vi" ? "Ngày & giờ" : locale === "fi" ? "Päivä ja aika" : "Date & time"}</label>
@@ -3502,25 +3630,8 @@ export function BookingCalendar({
                   <select
                     className="input"
                     value={editBooking.staffId}
-                    onChange={(e) => {
-                      const newStaffId = e.target.value;
-                      const eligible = servicesForStaff(services, newStaffId);
-                      const stillValid = eligible.some((s) => s.id === editBooking.serviceId);
-                      const fallback = !stillValid ? eligible[0] : undefined;
-                      setEditBooking({
-                        ...editBooking,
-                        staffId: newStaffId,
-                        ...(fallback
-                          ? {
-                              serviceId: fallback.id,
-                              addOnIds: [],
-                              priceAmount: String(fromSmallestUnit(fallback.priceCents, fallback.currency)),
-                              currency: fallback.currency,
-                              endsAt: addMinutes(editBooking.startsAt, fallback.durationMin),
-                            }
-                          : {}),
-                      });
-                    }}
+                    // Another staff member, same service at the same price.
+                    onChange={(e) => setEditBooking({ ...editBooking, staffId: e.target.value })}
                   >
                     {staffForService(staff, services, editBooking.serviceId, editBooking.staffId).map((s) => (
                       <option key={s.id} value={s.id}>
@@ -3532,41 +3643,32 @@ export function BookingCalendar({
               )}
               <div>
                 <label className="label">{locale === "vi" ? "Dịch vụ" : locale === "fi" ? "Palvelu" : "Service"}</label>
-                {servicesForStaff(services, editBooking.staffId).length === 0 ? (
-                  <p className="text-sm text-berry-500">
-                    {locale === "vi"
-                      ? "Nhân viên này chưa được gán dịch vụ nào. Vào mục Nhân viên để thêm."
-                      : locale === "fi" ? "Tälle työntekijälle ei ole vielä lisätty palveluita – lisää niitä Henkilökunta-sivulla." : "This staff member has no services assigned yet — add some from the Staff page."}
-                  </p>
-                ) : (
-                  <select
-                    className="input"
-                    value={editBooking.serviceId}
-                    onChange={(e) => {
-                      const sv = services.find((s) => s.id === e.target.value);
-                      setEditBooking({
-                        ...editBooking,
-                        serviceId: e.target.value,
-                        addOnIds: [],
-                        ...(sv
-                          ? {
-                              priceAmount: String(fromSmallestUnit(sv.priceCents, sv.currency)),
-                              currency: sv.currency,
-                              endsAt: addMinutes(editBooking.startsAt, sv.durationMin),
-                            }
-                          : {}),
-                      });
-                    }}
-                  >
-                    {servicesForStaff(services, editBooking.staffId).map((sv) => (
-                      <option key={sv.id} value={sv.id}>
-                        {sv.name} — {formatMoney(sv.priceCents, sv.currency, locale)}
-                      </option>
-                    ))}
-                  </select>
-                )}
+                <select
+                  className="input"
+                  value={editBooking.serviceId}
+                  onChange={(e) => {
+                    const sv = services.find((s) => s.id === e.target.value);
+                    if (!sv) return;
+                    setEditBooking({
+                      ...editBooking,
+                      serviceId: sv.id,
+                      serviceName: sv.name,
+                      addOnIds: [],
+                      priceAmount: String(fromSmallestUnit(sv.staffPrices?.[editBooking.staffId] ?? sv.priceCents, sv.currency)),
+                      currency: sv.currency,
+                      endsAt: addMinutes(editBooking.startsAt, sv.durationMin),
+                    });
+                  }}
+                >
+                  {editServiceOptions(services, editBooking).map((sv) => (
+                    <option key={sv.id} value={sv.id}>
+                      {sv.name}
+                      {sv.priceCents === null ? "" : ` — ${formatMoney(sv.priceCents, sv.currency, locale)}`}
+                    </option>
+                  ))}
+                </select>
               </div>
-              {addOnsForService(addOns, editBooking.serviceId).length > 0 && (
+              {(!editBooking.slotKey || editBooking.slotKey === "primary") && addOnsForService(addOns, editBooking.serviceId).length > 0 && (
                 <div>
                   <label className="label">{locale === "vi" ? "Dịch vụ phụ" : locale === "fi" ? "Lisäpalvelut" : "Add-ons"}</label>
                   <div className="space-y-1.5">
@@ -3656,8 +3758,7 @@ export function BookingCalendar({
                 disabled={
                   savingEdit ||
                   !editBooking.customerName.trim() ||
-                  editBooking.endsAt <= editBooking.startsAt ||
-                  servicesForStaff(services, editBooking.staffId).length === 0
+                  editTabs.some((t) => t.draft.endsAt <= t.draft.startsAt)
                 }
                 onClick={submitEditBooking}
                 className="btn-primary"
@@ -4601,15 +4702,15 @@ function QuarterHourField({ value, onChange }: { value: string; onChange: (next:
     : [0, 15, 30, 45, minute].sort((a, b) => a - b);
   const pad = (n: number) => String(n).padStart(2, "0");
   return (
-    <div className="grid grid-cols-[1fr_auto_auto] gap-2">
+    <div className="grid grid-cols-2 gap-2 sm:grid-cols-[minmax(0,1fr)_5rem_5rem]">
       <input
         type="date"
-        className="input"
+        className="input col-span-2 min-w-0 sm:col-span-1"
         value={date}
         onChange={(e) => e.target.value && onChange(`${e.target.value}T${hh}:${mm}`)}
       />
       <select
-        className="input !w-20"
+        className="input"
         value={hh}
         onChange={(e) => onChange(`${date}T${e.target.value}:${mm}`)}
       >
@@ -4620,7 +4721,7 @@ function QuarterHourField({ value, onChange }: { value: string; onChange: (next:
         ))}
       </select>
       <select
-        className="input !w-20"
+        className="input"
         value={mm}
         onChange={(e) => onChange(`${date}T${hh}:${e.target.value}`)}
       >

@@ -14,6 +14,7 @@ import { sendBookingRescheduledEmail } from "@/lib/booking-service";
 import { seesBookingContact } from "@/lib/contact-visibility";
 import { emailStaffAboutBooking } from "@/lib/staff-booking-email";
 import { serviceSlots } from "@/lib/booking-slots";
+import { editBookingSlot } from "@/lib/booking-slot-edit";
 import { approveBooking, awardOnTimePoints, customerReliability, declineBooking } from "@/lib/booking-protect";
 import { countMatchingForBooking } from "@/lib/waitlist";
 
@@ -73,6 +74,8 @@ export async function GET(
           name: true,
           priceCents: true,
           durationMin: true,
+          serviceId: true,
+          note: true,
           staffId: true,
           startsAt: true,
           endsAt: true,
@@ -133,6 +136,9 @@ export async function GET(
 }
 
 const patchSchema = z.object({
+  // A booking with several services: which one is edited ("primary" or the
+  // extra's id). priceCents is then that service's price, not the total.
+  slotKey: z.string().max(40).optional(),
   status: z.enum(["CONFIRMED", "COMPLETED", "CANCELLED", "NO_SHOW"]).optional(),
   cancelReason: z.enum(["CANCELLED_BY_CUSTOMER", "CANCELLED_BY_SALON"]).optional(),
   // No-show protection (src/lib/booking-protect.ts): the salon approves or
@@ -175,17 +181,23 @@ export async function PATCH(
   const businessId = access.business.id;
   const scopeStaffId = bookingActionScope(access);
 
-  const booking = await prisma.booking.findFirst({
-    where: { id, businessId, ...(scopeStaffId ? { staffId: scopeStaffId } : {}) },
-    include: { service: true, customer: true },
-  });
-  if (!booking) return NextResponse.json({ error: "NOT_FOUND" }, { status: 404 });
-
   const parsed = patchSchema.safeParse(await req.json());
   if (!parsed.success) {
     return NextResponse.json({ error: parsed.error.flatten() }, { status: 400 });
   }
   const data = parsed.data;
+
+  // Editing one service of a visit is open to whoever does that service.
+  const scope = !scopeStaffId
+    ? {}
+    : data.slotKey && !data.status && !data.approval && !data.customerConfirmed
+      ? { OR: [{ staffId: scopeStaffId }, { extraServices: { some: { staffId: scopeStaffId } } }] }
+      : { staffId: scopeStaffId };
+  const booking = await prisma.booking.findFirst({
+    where: { id, businessId, ...scope },
+    include: { service: true, customer: true, _count: { select: { extraServices: true } } },
+  });
+  if (!booking) return NextResponse.json({ error: "NOT_FOUND" }, { status: 404 });
   if (scopeStaffId && data.staffId !== undefined && data.staffId !== scopeStaffId) {
     return NextResponse.json({ error: "FORBIDDEN" }, { status: 403 });
   }
@@ -240,6 +252,12 @@ export async function PATCH(
     return NextResponse.json({ error: "NO_CHANGES" }, { status: 400 });
   }
 
+  // A calendar page opened before services had their own tab sends one
+  // service's price as the whole visit's, which left another service at 0.
+  if (!data.slotKey && data.priceCents !== undefined && booking._count.extraServices > 0) {
+    return NextResponse.json({ error: "RELOAD" }, { status: 409 });
+  }
+
   try {
     // Re-read from the catalog rather than trusting whatever name/price the
     // client might send — same "never trust the client" rule as creating a
@@ -265,6 +283,30 @@ export async function PATCH(
           email: data.customerEmail,
         },
       });
+    }
+
+    if (data.slotKey) {
+      const result = await editBookingSlot({
+        bookingId: id,
+        businessId,
+        key: data.slotKey,
+        isOwner: access.isOwner,
+        scopeStaffId,
+        edit: {
+          serviceId: data.serviceId,
+          staffId: data.staffId,
+          startsAt: data.startsAt ? new Date(data.startsAt) : undefined,
+          endsAt: data.endsAt ? new Date(data.endsAt) : undefined,
+          priceCents: data.priceCents,
+          note: data.customerNote,
+          addOnIds: data.addOnIds,
+        },
+      });
+      if ("error" in result) return NextResponse.json({ error: result.error }, { status: result.status });
+      if (data.slotKey === "primary" && (result.scheduleChanged || (data.staffId && data.staffId !== booking.staffId))) {
+        await emailStaffAboutBooking(id, "moved", { actorStaffId: access.staffId, previousStaffId: booking.staffId, previousStartsAt: booking.startsAt });
+      }
+      return NextResponse.json({ scheduleChanged: result.scheduleChanged });
     }
 
     let service = booking.service;

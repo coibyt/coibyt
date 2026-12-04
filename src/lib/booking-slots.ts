@@ -5,6 +5,8 @@ export interface SlotSource {
   staffId: string | null;
   staff: { name: string } | null;
   service: { name: string };
+  serviceId?: string;
+  customerNote?: string | null;
   addOns: { priceCents: number; durationMin: number }[];
   extraServices: {
     id: string;
@@ -15,6 +17,8 @@ export interface SlotSource {
     startsAt: Date | null;
     endsAt: Date | null;
     staff: { name: string } | null;
+    serviceId?: string | null;
+    note?: string | null;
   }[];
 }
 
@@ -28,6 +32,8 @@ export interface ServiceSlot {
   endsAt: Date;
   staffId: string | null;
   staffName: string | null;
+  serviceId: string | null;
+  note: string | null;
 }
 
 /** Each service in a booking as its own block: time, staff and price. Extras
@@ -60,6 +66,8 @@ export function serviceSlots(b: SlotSource): ServiceSlot[] {
       endsAt: primaryEnd,
       staffId: b.staffId,
       staffName: b.staff?.name ?? null,
+      serviceId: b.serviceId ?? null,
+      note: b.customerNote ?? null,
     },
   ];
 
@@ -77,6 +85,8 @@ export function serviceSlots(b: SlotSource): ServiceSlot[] {
       endsAt,
       staffId: placed ? e.staffId : b.staffId,
       staffName: placed ? (e.staff?.name ?? null) : (b.staff?.name ?? null),
+      serviceId: e.serviceId ?? null,
+      note: e.note ?? null,
     });
   }
   return slots;

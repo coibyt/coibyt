@@ -99,6 +99,7 @@ export async function createRecurringSeries(
             name: e.name,
             priceCents: e.priceCents,
             durationMin: e.durationMin,
+            note: e.note,
             staffId: e.staffId,
             startsAt: e.startsAt ? new Date(e.startsAt.getTime() + delta) : null,
             endsAt: e.endsAt ? new Date(e.endsAt.getTime() + delta) : null,

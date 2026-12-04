@@ -98,6 +98,8 @@ export async function GET(req: Request) {
           name: true,
           priceCents: true,
           durationMin: true,
+          serviceId: true,
+          note: true,
           staffId: true,
           startsAt: true,
           endsAt: true,
