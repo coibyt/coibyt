@@ -2,9 +2,9 @@
  * languages get English). Lesson content is in curriculum.ts. */
 
 const vi = {
-  metaTitle: "Học viện VaraaAi — Video hướng dẫn từng bước",
+  metaTitle: "Học nghề nail, mi, tóc, spa online miễn phí | VaraaAi",
   metaDescription:
-    "Video hướng dẫn có giọng thuyết minh từng bước cho mọi tính năng của VaraaAi: đặt lịch, thẻ tích điểm, poster QR, bảng giá, quản lý salon. Học xong có bài kiểm tra, điểm thưởng và huy hiệu.",
+    "Hơn 60 video dạy nghề làm đẹp từng bước: sơn gel, đắp bột, nối mi, cắt tóc, chăm sóc da, massage. Học miễn phí trên điện thoại, có bài kiểm tra.",
   eyebrow: "Học viện VaraaAi",
   heroTitle: "Xem video, làm theo,",
   heroAccent: "thành thạo trong vài phút",
@@ -103,9 +103,9 @@ const vi = {
 type S = typeof vi;
 
 const en: S = {
-  metaTitle: "VaraaAi Academy — step-by-step video lessons",
+  metaTitle: "Free Online Beauty Courses: Nails, Lashes, Hair, Spa | VaraaAi",
   metaDescription:
-    "Narrated, subtitled video lessons for every VaraaAi feature: booking, loyalty cards, QR posters, price lists and running a salon. Each lesson ends with a quick quiz, points and badges.",
+    "60+ step-by-step videos: gel polish, acrylic nails, lash extensions, haircuts, facials and massage. Learn free on your phone, with a quiz after each lesson.",
   eyebrow: "VaraaAi Academy",
   heroTitle: "Watch, follow along,",
   heroAccent: "get it done in minutes",
@@ -202,9 +202,9 @@ const en: S = {
 };
 
 const fi: S = {
-  metaTitle: "VaraaAi-akatemia — opetusvideot vaihe vaiheelta",
+  metaTitle: "Ilmaiset kauneusalan verkkokurssit: kynnet, ripset | VaraaAi",
   metaDescription:
-    "Selostetut ja tekstitetyt opetusvideot kaikista VaraaAin toiminnoista: ajanvaraus, kanta-asiakaskortit, QR-julisteet, hinnastot ja salongin hallinta. Jokaisen oppitunnin lopussa on pikavisa, pisteitä ja merkkejä.",
+    "Yli 60 opetusvideota vaihe vaiheelta: geelilakkaus, akryylikynnet, ripsienpidennykset, hiustenleikkuu, kasvohoito ja hieronta. Opi ilmaiseksi puhelimella.",
   eyebrow: "VaraaAi-akatemia",
   heroTitle: "Katso, tee perässä,",
   heroAccent: "opit muutamassa minuutissa",

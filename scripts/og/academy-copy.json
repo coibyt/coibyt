@@ -42,16 +42,20 @@
       "c2": "Miễn phí",
       "c2s": "Không cần đăng nhập"
     },
-    "main": {
-      "eyebrow": "Học viện",
-      "title": "Học nghề<br>làm đẹp<br><em>chuẩn châu Âu</em>",
+    "learn": {
+      "eyebrow": "Học viện VaraaAi · Học nghề",
+      "title": "Học nghề làm đẹp<br><em>chuẩn châu Âu</em>",
       "chips": [
         "Nail",
         "Mi",
         "Tóc",
         "Spa"
       ],
-      "cta": "Vào học miễn phí"
+      "cta": "Vào học ngay",
+      "c1": "60+ video dạy nghề",
+      "c1s": "Lý thuyết + thực hành",
+      "c2": "Điểm, huy hiệu",
+      "c2s": "Bài kiểm tra sau mỗi bài"
     }
   },
   "en": {
@@ -97,16 +101,20 @@
       "c2": "Free",
       "c2s": "No sign-in needed"
     },
-    "main": {
-      "eyebrow": "Academy",
-      "title": "Learn beauty<br><em>the European<br>way</em>",
+    "learn": {
+      "eyebrow": "VaraaAi Academy · Learn the trade",
+      "title": "Learn beauty skills<br><em>the European way</em>",
       "chips": [
         "Nails",
         "Lashes",
         "Hair",
         "Spa"
       ],
-      "cta": "Start learning free"
+      "cta": "Start learning",
+      "c1": "60+ craft videos",
+      "c1s": "Theory + practice",
+      "c2": "Points &amp; badges",
+      "c2s": "A quiz after every lesson"
     }
   },
   "fi": {
@@ -152,16 +160,20 @@
       "c2": "Ilmainen",
       "c2s": "Ei kirjautumista"
     },
-    "main": {
-      "eyebrow": "Akatemia",
-      "title": "Opi kauneusalaa<br><em>eurooppalaiseen<br>tapaan</em>",
+    "learn": {
+      "eyebrow": "VaraaAi-akatemia · Opi ammatti",
+      "title": "Opi kauneusalaa<br><em>eurooppalaisittain</em>",
       "chips": [
         "Kynnet",
         "Ripset",
         "Hiukset",
         "Spa"
       ],
-      "cta": "Aloita ilmaiseksi"
+      "cta": "Aloita nyt",
+      "c1": "Yli 60 opetusvideota",
+      "c1s": "Teoria + käytäntö",
+      "c2": "Pisteet ja merkit",
+      "c2s": "Testi jokaisen tunnin jälkeen"
     }
   }
 }

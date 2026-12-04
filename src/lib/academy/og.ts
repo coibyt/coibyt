@@ -60,7 +60,7 @@ export const isAudience = (v: unknown): v is Audience => v === "pro" || v === "o
 /** The banner of the plain /academy link. */
 export function academyMainImage(locale: string, alt: string) {
   const lang = locale === "vi" || locale === "fi" ? locale : "en";
-  return { url: `/og/academy-main-${lang}.jpg`, width: 1200, height: 630, alt };
+  return { url: `/og/academy-learn-${lang}.jpg`, width: 1200, height: 630, alt };
 }
 
 export function academyTabOg(tab: Audience, locale: string) {
