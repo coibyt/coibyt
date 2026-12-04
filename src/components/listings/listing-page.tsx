@@ -110,7 +110,8 @@ async function load(m: Market, p: Awaited<ListingParams>) {
   if (!ok) return null;
   const { lang, service, place } = ok;
   const own = await varaaaiSalons(m, service, place);
-  const others = listingsFor(m, service, place);
+  // In a new random order each time the page is refreshed, so no salon is always first.
+  const others = shuffled(listingsFor(m, service, place));
   const amounts = [
     ...own.flatMap((o) => o.all),
     ...others.flatMap((l) => l.prices.filter((x) => x.service === service).map((x) => x.amount)),
@@ -138,6 +139,15 @@ export async function listingMetadata(marketId: MarketId, params: ListingParams)
     ...directorySeo(m, path, p.locale, d.total >= 3),
     openGraph: { title, description, url: localizedUrl(p.locale, path), siteName: "VaraaAi", type: "website", images: [ogImage(p.locale)] },
   };
+}
+
+function shuffled<T>(items: T[]): T[] {
+  const out = [...items];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
 }
 
 interface Rating {
