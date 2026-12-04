@@ -1,10 +1,11 @@
 import { NextResponse } from "next/server";
 import { contactCustomersToday } from "@/lib/contact-visibility";
 import { customerScopeBusinessIds, getBusinessAccess } from "@/lib/current-business";
+import { looksLikePhone, phoneSimilarity } from "@/lib/phone-match";
 import { prisma } from "@/lib/prisma";
 
 /** Looks up customers who've booked with this business before, matching by
- * name or phone — powers the "book for a customer" autocomplete so an owner
+ * name or phone (a number that is about 70 % right is enough) — powers the "book for a customer" autocomplete so an owner
  * entering a walk-in doesn't have to retype details for a repeat visitor. */
 export async function GET(req: Request) {
   const access = await getBusinessAccess();
@@ -35,10 +36,22 @@ export async function GET(req: Request) {
     take: 50,
   });
 
-  const seen = new Map<string, { id: string; name: string; phone: string | null; email: string }>();
+  const seen = new Map<string, { id: string; name: string; phone: string | null; email: string; similar?: boolean }>();
+  if (looksLikePhone(q)) {
+    const people = await prisma.user.findMany({
+      where: { phone: { not: null }, bookings: { some: { businessId: { in: businessIds } } } },
+      select: { id: true, name: true, phone: true, email: true },
+    });
+    people
+      .map((c) => ({ c, score: phoneSimilarity(q, c.phone ?? "") }))
+      .filter((x) => x.score > 0)
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 8)
+      .forEach(({ c, score }) => seen.set(c.id, { ...c, similar: score < 1 }));
+  }
   for (const b of bookings) {
-    if (!seen.has(b.customer.id)) seen.set(b.customer.id, b.customer);
     if (seen.size >= 8) break;
+    if (!seen.has(b.customer.id)) seen.set(b.customer.id, b.customer);
   }
 
   // Staff find customers by name or phone, but only see contact details

@@ -197,6 +197,8 @@ interface CustomerMatch {
   name: string;
   phone: string | null;
   email: string;
+  /** The phone number is close to the typed one, not the same. */
+  similar?: boolean;
 }
 
 interface CustomerDetail {
@@ -738,6 +740,8 @@ export function BookingCalendar({
   const [creatingBooking, setCreatingBooking] = useState(false);
   const [newBookingError, setNewBookingError] = useState<string | null>(null);
   const [customerMatches, setCustomerMatches] = useState<CustomerMatch[]>([]);
+  // The field being typed in: its text is searched and the list opens under it.
+  const [matchField, setMatchField] = useState<"name" | "phone" | null>(null);
   const [timeOff, setTimeOff] = useState<TimeOffBlock[]>([]);
   // The owner changing how long a locked "at another branch" block lasts here.
   const [editExternal, setEditExternal] = useState<ExternalBusyBlock | null>(null);
@@ -1793,22 +1797,51 @@ export function BookingCalendar({
     });
   }
 
+  const matchQuery = ((matchField === "phone" ? newBooking?.customerPhone : matchField === "name" ? newBooking?.customerName : "") ?? "").trim();
   useEffect(() => {
-    const phone = newBooking?.customerPhone.trim() ?? "";
-    const name = newBooking?.customerName.trim() ?? "";
-    const q = phone.length >= 3 ? phone : name;
-    if (q.length < 2) {
-      setCustomerMatches([]);
-      return;
-    }
+    if (matchQuery.length < (matchField === "phone" ? 3 : 2)) return setCustomerMatches([]);
+    let gone = false;
     const handle = setTimeout(() => {
-      fetch(`/api/business/customers/search?q=${encodeURIComponent(q)}`)
+      fetch(`/api/business/customers/search?q=${encodeURIComponent(matchQuery)}`)
         .then((r) => r.json())
-        .then((data) => setCustomerMatches(data.customers ?? []))
-        .catch(() => setCustomerMatches([]));
+        .then((data) => !gone && setCustomerMatches(data.customers ?? []))
+        .catch(() => {});
     }, 250);
-    return () => clearTimeout(handle);
-  }, [newBooking?.customerName, newBooking?.customerPhone]);
+    return () => {
+      gone = true;
+      clearTimeout(handle);
+    };
+  }, [matchQuery, matchField]);
+
+  /** Earlier customers who fit what is being typed, under that field. */
+  function renderCustomerMatches() {
+    if (customerMatches.length === 0) return null;
+    return (
+      <ul className="absolute z-10 mt-1 max-h-64 w-full overflow-auto rounded-xl border border-ink-100 bg-white shadow-popover">
+        {customerMatches.map((c) => (
+          <li key={c.id}>
+            <button
+              type="button"
+              // Keeps the field focused, so the list is still there for the click.
+              onMouseDown={(e) => e.preventDefault()}
+              onClick={() => pickCustomerMatch(c)}
+              className="flex min-h-[44px] w-full flex-col justify-center px-3 py-2 text-left text-sm hover:bg-mist-50"
+            >
+              <span className="font-medium text-ink-900">{c.name}</span>
+              {c.phone && (
+                <span className="text-xs text-ink-500">
+                  {c.phone}
+                  {c.similar && (
+                    <span className="ml-2 font-semibold text-[#8a6a2a]">{locale === "vi" ? "Số gần giống" : locale === "fi" ? "Lähes sama numero" : "Similar number"}</span>
+                  )}
+                </span>
+              )}
+            </button>
+          </li>
+        ))}
+      </ul>
+    );
+  }
 
   function pickCustomerMatch(c: CustomerMatch) {
     setNewBooking((prev) =>
@@ -1816,7 +1849,7 @@ export function BookingCalendar({
         ? { ...prev, customerName: c.name, customerPhone: c.phone ?? "", customerEmail: c.email, customerId: c.phone ? null : c.id }
         : prev
     );
-    setCustomerMatches([]);
+    setMatchField(null);
   }
 
   async function submitNewBooking() {
@@ -4415,25 +4448,12 @@ export function BookingCalendar({
                   required
                   className="input"
                   value={newBooking.customerName}
+                  onFocus={() => setMatchField("name")}
+                  onBlur={() => setMatchField(null)}
                   onChange={(e) => setNewBooking({ ...newBooking, customerName: e.target.value, customerId: null })}
                   autoComplete="off"
                 />
-                {customerMatches.length > 0 && (
-                  <ul className="absolute z-10 mt-1 w-full overflow-hidden rounded-xl border border-ink-100 bg-white shadow-popover">
-                    {customerMatches.map((c) => (
-                      <li key={c.id}>
-                        <button
-                          type="button"
-                          onClick={() => pickCustomerMatch(c)}
-                          className="flex w-full flex-col px-3 py-2 text-left text-sm hover:bg-mist-50"
-                        >
-                          <span className="font-medium text-ink-900">{c.name}</span>
-                          {c.phone && <span className="text-xs text-ink-400">{c.phone}</span>}
-                        </button>
-                      </li>
-                    ))}
-                  </ul>
-                )}
+                {matchField === "name" && renderCustomerMatches()}
               </div>
               <div className="relative">
                 <label className="label">{locale === "vi" ? "Số điện thoại" : locale === "fi" ? "Puhelinnumero" : "Phone number"}</label>
@@ -4445,11 +4465,15 @@ export function BookingCalendar({
                   <input
                     required
                     className="input"
+                    inputMode="tel"
                     value={newBooking.customerPhone}
+                    onFocus={() => setMatchField("phone")}
+                    onBlur={() => setMatchField(null)}
                     onChange={(e) => setNewBooking({ ...newBooking, customerPhone: e.target.value })}
                     autoComplete="off"
                   />
                 )}
+                {matchField === "phone" && renderCustomerMatches()}
               </div>
               <div>
                 <label className="label">
