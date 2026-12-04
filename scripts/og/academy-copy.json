@@ -56,6 +56,20 @@
       "c1s": "Lý thuyết + thực hành",
       "c2": "Điểm, huy hiệu",
       "c2s": "Bài kiểm tra sau mỗi bài"
+    },
+    "business": {
+      "eyebrow": "Dành cho chủ salon",
+      "title": "Salon đông khách,<br><em>quản lý nhẹ nhàng</em>",
+      "chips": [
+        "Đặt lịch 24/7",
+        "Thẻ tích điểm",
+        "Báo cáo doanh thu"
+      ],
+      "cta": "Đăng ký salon",
+      "c1": "Lịch hẹn mới",
+      "c1s": "Sơn gel · 14:00 hôm nay",
+      "c2": "Nhắc lịch tự động",
+      "c2s": "Khách ít quên hẹn hơn"
     }
   },
   "en": {
@@ -115,6 +129,20 @@
       "c1s": "Theory + practice",
       "c2": "Points &amp; badges",
       "c2s": "A quiz after every lesson"
+    },
+    "business": {
+      "eyebrow": "For salon owners",
+      "title": "A busier salon,<br><em>an easier day</em>",
+      "chips": [
+        "24/7 booking",
+        "Loyalty cards",
+        "Income reports"
+      ],
+      "cta": "Register your salon",
+      "c1": "New booking",
+      "c1s": "Gel polish · today 14:00",
+      "c2": "Automatic reminders",
+      "c2s": "Fewer missed visits"
     }
   },
   "fi": {
@@ -174,6 +202,20 @@
       "c1s": "Teoria + käytäntö",
       "c2": "Pisteet ja merkit",
       "c2s": "Testi jokaisen tunnin jälkeen"
+    },
+    "business": {
+      "eyebrow": "Salongin omistajille",
+      "title": "Enemmän asiakkaita,<br><em>kevyempi arki</em>",
+      "chips": [
+        "Ajanvaraus 24/7",
+        "Kanta-asiakaskortit",
+        "Raportit"
+      ],
+      "cta": "Rekisteröi salonki",
+      "c1": "Uusi varaus",
+      "c1s": "Geelilakkaus · tänään 14.00",
+      "c2": "Muistutukset itsestään",
+      "c2s": "Vähemmän unohdettuja aikoja"
     }
   }
 }

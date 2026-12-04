@@ -4,7 +4,8 @@
 // banner on Facebook, Messenger, Zalo, WhatsApp and X (see
 // src/lib/academy/og.ts). Same look as build-og.mjs; needs Chrome and ffmpeg.
 // "learn" is the banner of the plain /academy link. One banner only: add its
-// name (… learn).
+// name (… learn). "business" is the banner of the salon owner links
+// (src/lib/business-og.ts).
 import { spawn, spawnSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
@@ -15,7 +16,7 @@ const repo = path.resolve(here, "../..");
 const asset = (f) => pathToFileURL(path.join(here, f)).href;
 const LOGO = pathToFileURL(path.join(repo, "public/icons/icon-512.png")).href;
 const COPY = JSON.parse(fs.readFileSync(path.join(here, "academy-copy.json"), "utf8"));
-const ICONS = { pro: ["▶", "🏆"], owner: ["✓", "▶"], customer: ["✓", "★"], learn: ["▶", "🏆"] };
+const ICONS = { pro: ["▶", "🏆"], owner: ["✓", "▶"], customer: ["✓", "★"], learn: ["▶", "🏆"], business: ["✓", "🔔"] };
 
 function html(tab, t) {
   const [i1, i2] = ICONS[tab];
@@ -34,7 +35,7 @@ body{position:relative;font-family:'Be Vietnam Pro',sans-serif;color:#fff;backgr
 .brand .dom{font-size:14px;font-weight:600;letter-spacing:.24em;color:#e8d3a6;margin-top:2px}
 .eyebrow{font-size:17px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#e8d3a6;display:inline-flex;align-items:center;gap:14px;white-space:nowrap}
 .eyebrow:before{content:"";width:40px;height:2px;flex:none;background:linear-gradient(90deg,#e8d3a6,#c99a3f)}
-h1{display:inline-block;font-size:72px;line-height:${tab === "learn" ? 1.2 : 1.06};font-weight:700;letter-spacing:-.01em;margin-top:22px}
+h1{display:inline-block;font-size:72px;line-height:${(tab === "learn" || tab === "business") ? 1.2 : 1.06};font-weight:700;letter-spacing:-.01em;margin-top:22px}
 h1 em{font-style:italic;background:linear-gradient(90deg,#f3e2bb,#d9b25c);-webkit-background-clip:text;color:transparent;padding-right:6px}
 .chips{display:inline-flex;gap:10px;margin-top:30px;flex-wrap:nowrap}
 .chip{padding:10px 18px;border-radius:999px;font-size:19px;font-weight:600;white-space:nowrap;background:rgba(255,255,255,.08);border:1px solid rgba(232,211,166,.35)}
@@ -50,7 +51,7 @@ h1 em{font-style:italic;background:linear-gradient(90deg,#f3e2bb,#d9b25c);-webki
 </style></head><body>
 <div class="glow" style="width:520px;height:520px;left:-120px;top:-160px;background:rgba(98,79,137,.55)"></div>
 <div class="glow" style="width:460px;height:460px;left:360px;bottom:-260px;background:rgba(201,154,63,.28)"></div>
-<div class="brand"><img src="${LOGO}"><div><div class="name">Varaa<b>Ai</b></div><div class="dom">VARAAAI.COM/ACADEMY</div></div></div>
+<div class="brand"><img src="${LOGO}"><div><div class="name">Varaa<b>Ai</b></div><div class="dom">${tab === "business" ? "VARAAAI.COM" : "VARAAAI.COM/ACADEMY"}</div></div></div>
 <div id="copy" style="position:absolute;left:64px;top:168px;width:560px">
   <div class="eyebrow">${t.eyebrow}</div><br>
   <h1 class="serif">${t.title}</h1><br>
@@ -58,13 +59,13 @@ h1 em{font-style:italic;background:linear-gradient(90deg,#f3e2bb,#d9b25c);-webki
 </div>
 <div class="cta">✦ ${t.cta} <span>· miễn phí</span></div>
 <div class="photo"><img src="${asset(`academy-${tab}.jpg`)}"></div>
-<div class="card c1" style="left:618px;top:${tab === "learn" ? 70 : 104}px"><div class="ic" style="background:linear-gradient(135deg,#f0d9a0,#b08a3e);color:#1f182d">${i1}</div><div><div class="t">${t.c1}</div><div class="s">${t.c1s}</div></div></div>
+<div class="card c1" style="left:618px;top:${(tab === "learn" || tab === "business") ? 70 : 104}px"><div class="ic" style="background:linear-gradient(135deg,#f0d9a0,#b08a3e);color:#1f182d">${i1}</div><div><div class="t">${t.c1}</div><div class="s">${t.c1s}</div></div></div>
 <div class="card c2" style="right:30px;bottom:42px"><div class="ic" style="background:linear-gradient(135deg,#8b76b9,#40325c)">${i2}</div><div><div class="t">${t.c2}</div><div class="s">${t.c2s}</div></div></div>
 <script>
 document.fonts.ready.then(() => {
   const fit = (el, maxW, maxH, min) => { let f = parseFloat(getComputedStyle(el).fontSize); while (f > min && (el.scrollWidth > maxW || el.offsetHeight > maxH)) { f -= 1; el.style.fontSize = f + "px"; } };
   fit(document.querySelector(".eyebrow"), 560, 30, 11);
-  const h1 = document.querySelector("h1"); h1.style.whiteSpace = "nowrap"; fit(h1, 560, ${tab === "learn" ? 176 : 150}, 30);
+  const h1 = document.querySelector("h1"); h1.style.whiteSpace = "nowrap"; fit(h1, 560, ${(tab === "learn" || tab === "business") ? 176 : 150}, 30);
   const chips = document.querySelector(".chips");
   let cf = 19; while (cf > 12 && chips.scrollWidth > 560) { cf -= 1; chips.querySelectorAll(".chip").forEach((c) => { c.style.fontSize = cf + "px"; c.style.padding = (cf * 0.5) + "px " + (cf * 0.85) + "px"; }); }
   document.querySelectorAll(".card").forEach((c) => { fit(c.querySelector(".t"), 260, 60, 12); fit(c.querySelector(".s"), 260, 40, 11); });

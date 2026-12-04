@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Suspense } from "react";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
@@ -6,7 +7,13 @@ import { getTranslations } from "next-intl/server";
 import { BusinessApplyForm } from "@/components/business-apply-form";
 import { PendingBanner } from "@/components/pending-banner";
 import { PlatformAffiliateCookieSetter } from "@/components/platform-affiliate-cookie-setter";
+import { businessMetadata } from "@/lib/business-og";
 import { categoryName } from "@/lib/category-names";
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  return businessMetadata(locale);
+}
 
 export default async function BusinessApplyPage({
   params,

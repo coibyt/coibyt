@@ -37,6 +37,7 @@ import { routing } from "@/i18n/routing";
 import { PlatformAffiliateCookieSetter } from "@/components/platform-affiliate-cookie-setter";
 import { OfferCountdown } from "@/components/offer-countdown";
 import { OpenSupportButton, SupportLauncher } from "@/components/support-launcher";
+import { businessMetadata } from "@/lib/business-og";
 import { businessLandingStrings, type BusinessLandingStrings } from "@/lib/business-landing/strings";
 import { supportCenterStrings } from "@/lib/support-ai/strings";
 import { liteStrings } from "@/lib/loyalty-lite-strings";
@@ -46,8 +47,7 @@ import { spotlightStrings, type SpotlightStrings } from "@/lib/business-landing/
 import { InstallAppButton } from "@/components/install-app-button";
 import { BusinessMapShowcase } from "@/components/business-map-showcase";
 import { businessMapStrings } from "@/lib/business-landing/map-strings";
-import { ogImage } from "@/lib/og-image";
-import { alternatesFor, faqJsonLd, jsonLd } from "@/lib/seo";
+import { faqJsonLd, jsonLd } from "@/lib/seo";
 import { ExplainerVideo } from "@/components/explainer-video";
 import { explainerVideo } from "@/lib/explainer-videos";
 
@@ -58,14 +58,7 @@ const pageUrl = (locale: string) => `${SITE}${locale === routing.defaultLocale ?
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const { locale } = await params;
-  const t = businessLandingStrings(locale);
-  const title = `${t.hero.title} ${t.hero.titleAccent} — VaraaAi`;
-  return {
-    title,
-    description: t.hero.subtitle,
-    alternates: alternatesFor("/business", locale),
-    openGraph: { title, description: t.hero.subtitle, url: pageUrl(locale), siteName: "VaraaAi", type: "website", images: [ogImage(locale)] },
-  };
+  return businessMetadata(locale);
 }
 
 // Icons for each feature group's 6 features, in the order of the copy.
