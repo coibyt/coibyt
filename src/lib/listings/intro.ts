@@ -1,0 +1,98 @@
+// The text under the heading of a directory page, which Google also shows as the
+// page's description (owner, 2026-12-04: write it for search, like Timma does).
+// It names the service and the place the way people search for them.
+import type { Lang, ServiceSlug } from "./index";
+
+/** "in Helsinki" in Finnish: every place has its own ending. */
+const FI_IN: Record<string, string> = {
+  helsinki: "Helsingissä", kamppi: "Kampissa", hakaniemi: "Hakaniemessä", sornainen: "Sörnäisissä", kallio: "Kalliossa", toolo: "Töölössä", itakeskus: "Itäkeskuksessa", pasila: "Pasilassa",
+  espoo: "Espoossa", tapiola: "Tapiolassa", leppavaara: "Leppävaarassa", matinkyla: "Matinkylässä",
+  vantaa: "Vantaalla", tikkurila: "Tikkurilassa", myyrmaki: "Myyrmäessä",
+  tampere: "Tampereella", "tampere-keskusta": "Tampereen keskustassa", kaleva: "Kalevassa", lielahti: "Lielahdessa",
+  turku: "Turussa", "turku-keskusta": "Turun keskustassa", kupittaa: "Kupittaalla",
+  oulu: "Oulussa", "oulu-keskusta": "Oulun keskustassa", haukipudas: "Haukiputaalla",
+  lahti: "Lahdessa", kuopio: "Kuopiossa", jyvaskyla: "Jyväskylässä", pori: "Porissa", hameenlinna: "Hämeenlinnassa", rovaniemi: "Rovaniemellä", joensuu: "Joensuussa", seinajoki: "Seinäjoella", vaasa: "Vaasassa",
+  kokkola: "Kokkolassa", kouvola: "Kouvolassa", porvoo: "Porvoossa", lappeenranta: "Lappeenrannassa", jarvenpaa: "Järvenpäässä", hyvinkaa: "Hyvinkäällä", lohja: "Lohjalla", salo: "Salossa", rauma: "Raumalla",
+  mikkeli: "Mikkelissä", kotka: "Kotkassa", kerava: "Keravalla", kirkkonummi: "Kirkkonummella", tuusula: "Tuusulassa", nurmijarvi: "Nurmijärvellä", vihti: "Vihdissä", riihimaki: "Riihimäellä", nokia: "Nokialla",
+  ylojarvi: "Ylöjärvellä", kangasala: "Kangasalla", sastamala: "Sastamalassa", raisio: "Raisiossa", forssa: "Forssassa", imatra: "Imatralla", savonlinna: "Savonlinnassa", kajaani: "Kajaanissa", iisalmi: "Iisalmessa",
+  kemi: "Kemissä", tornio: "Torniossa",
+};
+export function fiIn(place: string, name: string) {
+  return FI_IN[place] ?? `alueella ${name}`;
+}
+/** "Kampissa, Helsingissä"; a city and its centre already say which city. */
+function fiWhere(place: string, city: string, name: string) {
+  const own = fiIn(place, name);
+  return place === city || place.startsWith(`${city}-`) || !FI_IN[place] || !FI_IN[city] ? own : `${own}, ${FI_IN[city]}`;
+}
+
+/** [what to book or look for, the variants people search for]. */
+const WORDS: Record<ServiceSlug, Record<Lang, [string, string]>> = {
+  ripsienpidennykset: {
+    fi: ["Varaa ripsienpidennykset", "Klassiset ripset, hybridiripset, volyymiripset vai ripsihuolto?"],
+    en: ["Book eyelash extensions", "Classic, hybrid or volume lashes, or a refill?"],
+    vi: ["tiệm nối mi", "Cần nối mi classic, hybrid, volume hay dặm mi?"],
+    de: ["Wimpernverlängerung", "1:1-Technik, Hybrid, Volumenwimpern oder Auffüllen?"],
+  },
+  geelikynnet: {
+    fi: ["Varaa geelikynnet", "Geelilakkaus, rakennekynnet vai kynsihuolto?"],
+    en: ["Book gel nails", "Gel polish, nail extensions or a manicure?"],
+    vi: ["tiệm nail", "Cần sơn gel, đắp móng hay chăm sóc móng?"],
+    de: ["Nagelstudio", "Maniküre, Shellac, Gelnägel oder Auffüllen?"],
+  },
+  hieronta: {
+    fi: ["Varaa hieronta", "Klassinen hieronta, urheiluhieronta vai rentouttava hieronta?"],
+    en: ["Book a massage", "Classic, sports or relaxing massage?"],
+    vi: ["tiệm massage", "Cần massage thư giãn, massage body hay massage thể thao?"],
+    de: ["Massage", "Klassische Massage, Sportmassage oder Entspannungsmassage?"],
+  },
+  kasvohoidot: {
+    fi: ["Varaa kasvohoito", "Syväpuhdistus, kosteuttava hoito vai anti-age-hoito?"],
+    en: ["Book a facial", "Deep cleansing, a hydrating facial or anti-ageing care?"],
+    vi: ["spa chăm sóc da mặt", "Cần làm sạch sâu, cấp ẩm hay chăm sóc da mụn?"],
+    de: ["Kosmetikstudio", "Ausreinigung, Feuchtigkeitspflege oder Anti-Aging-Behandlung?"],
+  },
+  kampaamo: {
+    fi: ["Varaa aika kampaamoon", "Hiustenleikkuu, hiusten värjäys, raidat vai balayage?"],
+    en: ["Book a hair appointment", "Haircut, hair colour, highlights or balayage?"],
+    vi: ["salon tóc", "Cần cắt, nhuộm, uốn hay tạo kiểu tóc?"],
+    de: ["Friseur", "Haarschnitt, Farbe, Strähnen oder Balayage?"],
+  },
+  parturi: {
+    fi: ["Varaa aika parturiin", "Miesten hiustenleikkuu, fade vai parran muotoilu?"],
+    en: ["Book a barber appointment", "Men's haircut, fade or beard trim?"],
+    vi: ["tiệm cắt tóc nam", "Cần cắt tóc nam, fade hay tỉa râu?"],
+    de: ["Barbershop", "Herrenhaarschnitt, Fade oder Bartpflege?"],
+  },
+  meikkaus: {
+    fi: ["Varaa meikkaus", "Juhlameikki, häämeikki vai koemeikki?"],
+    en: ["Book a make-up artist", "Party make-up, bridal make-up or a trial?"],
+    vi: ["nơi trang điểm", "Cần trang điểm dự tiệc, cô dâu hay trang điểm thử?"],
+    de: ["Make-up-Artist", "Abend-Make-up, Braut-Make-up oder Probetermin?"],
+  },
+};
+
+/** `lead` is also the page's description on Google; `more` follows it on the page. */
+export function listingIntro(x: { kind: ServiceSlug; lang: Lang; place: string; city: string; name: string; fullName: string; total: number }): { lead: string; more: string } {
+  const [what, kinds] = WORDS[x.kind][x.lang];
+  const n = x.total > 1 ? x.total : null;
+  if (x.lang === "fi")
+    return {
+      lead: `${what} ${fiWhere(x.place, x.city, x.name)}. Vertaa ${n ? `${n} salongin` : "salonkien"} hintoja ja sijaintia ja varaa sinulle sopiva aika.`,
+      more: `${kinds} Katso palvelut ja hinnat salonkien sivuilta.`,
+    };
+  if (x.lang === "en")
+    return {
+      lead: `${what} in ${x.fullName}. Compare the prices and locations of ${n ? `${n} salons` : "salons"} and book a time that suits you.`,
+      more: `${kinds} See services and prices on each salon's page.`,
+    };
+  if (x.lang === "de")
+    return {
+      lead: `${what} in ${x.fullName} gesucht? Vergleichen Sie Preise und Lage ${n ? `von ${n} Salons` : "der Salons"} und buchen Sie Ihren Wunschtermin.`,
+      more: `${kinds} Leistungen und Preise stehen auf der Seite des Salons.`,
+    };
+  return {
+    lead: `Tìm ${what} ở ${x.fullName}? So sánh giá và vị trí của ${n ? `${n} tiệm` : "các tiệm"}, rồi đặt lịch giờ bạn muốn.`,
+    more: `${kinds} Xem dịch vụ và bảng giá trên trang của từng tiệm.`,
+  };
+}

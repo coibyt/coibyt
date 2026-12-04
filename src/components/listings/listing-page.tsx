@@ -13,6 +13,7 @@ import { QuietIcon } from "@/components/listings/chat-button";
 import { LocationPicker } from "@/components/listings/location-picker";
 import { DirectoryMap, ShowOnMapButton } from "@/components/listings/directory-map";
 import { varaaaiMapBusinesses } from "@/lib/listings/varaaai-map";
+import { listingIntro } from "@/lib/listings/intro";
 import { relatedGuides } from "@/lib/listings/guides";
 import {
   FROM_LABEL,
@@ -41,10 +42,10 @@ import {
   otherCityLinks,
   pageHeading,
   pagePath,
+  placeInCity,
   placeName,
   profilePath,
   serviceName,
-  servicePhrase,
   serviceSlugs,
   varaaaiSlugsFor,
   type Lang,
@@ -120,6 +121,13 @@ async function load(m: Market, p: Awaited<ListingParams>) {
   return { lang, service, place, own, others, range, total: own.length + others.length };
 }
 
+function introOf(m: Market, service: string, place: string, lang: Lang, total: number) {
+  const name = placeName(m, place, lang);
+  // German says "Berlin Mitte", the others "Kamppi, Helsinki".
+  const fullName = lang === "de" && place !== m.city ? `${m.cityTail.de ?? m.cityTail.en} ${name}` : placeInCity(m, place, lang);
+  return listingIntro({ kind: kindOf(m, service), lang, place, city: m.city, name, fullName, total });
+}
+
 export async function listingMetadata(marketId: MarketId, params: ListingParams): Promise<Metadata> {
   const m = MARKETS[marketId];
   const p = await params;
@@ -129,7 +137,7 @@ export async function listingMetadata(marketId: MarketId, params: ListingParams)
   const h1 = pageHeading(m, d.service, d.place, d.lang);
   const title = d.lang === "fi" ? `${h1} – vertaa hintoja ja varaa aika | VaraaAi` : d.lang === "en" ? `${h1} – compare prices & book | VaraaAi` : d.lang === "de" ? `${h1} – Preise vergleichen & buchen | VaraaAi` : `${h1} – so sánh giá & đặt lịch | VaraaAi`;
   const description = metaDescription(
-    `${t.intro(servicePhrase(m, d.service, d.lang), placeName(m, d.place, d.lang), d.total)}${d.range ? ` ${t.priceRange(d.range.lo, d.range.hi)}.` : ""}`,
+    `${introOf(m, d.service, d.place, d.lang, d.total).lead}${d.range ? ` ${t.priceRange(d.range.lo, d.range.hi)}.` : ""}`,
   );
   const path = pagePath(m, d.service, d.place);
   return {
@@ -300,6 +308,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
   const prefix = lang === "vi" ? "" : `/${lang}`;
   const faq = listingFaq(m, service, place, lang, range);
   const isCity = place === m.city;
+  const intro = introOf(m, service, place, lang, total);
   const pName = placeName(m, place, lang);
   // Only areas that have salons for this service (a new area may still be empty).
   const filled = m.areas.filter((a) => listingsFor(m, service, a).length + varaaaiSlugsFor(m, a).length > 0);
@@ -315,7 +324,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
       name: h1,
       itemListElement: [
         ...own.map((o) => ({ "@type": "BeautySalon", name: o.name, address: o.address, url: localizedUrl(p.locale, `/b/${o.slug}`) })),
-        ...others.map((l) => ({ "@type": "BeautySalon", name: l.name, address: l.address, ...(l.website ? { url: l.website } : {}) })),
+        ...others.map((l) => ({ "@type": "BeautySalon", name: l.name, address: l.address, url: localizedUrl(p.locale, profilePath(m, l.id)), ...(l.website ? { sameAs: l.website } : {}) })),
       ].map((item, i) => ({ "@type": "ListItem", position: i + 1, item })),
     },
     {
@@ -350,7 +359,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
           </nav>
           <h1 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">{h1}</h1>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-primary-100 sm:text-base">
-            {t.intro(servicePhrase(m, service, lang), pName, total)}
+            {intro.lead} {intro.more}
           </p>
           {range && (
             <p className="mt-4 inline-flex rounded-full border border-[#e8d3a6]/40 bg-white/10 px-4 py-1.5 text-sm font-semibold text-[#e8d3a6]">

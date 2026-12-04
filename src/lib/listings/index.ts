@@ -7,6 +7,7 @@
 // date), each with a link to the salon's own booking page and a "claim this
 // page" link.
 import activity from "@/content/listing-activity.json";
+import { fiIn } from "./intro";
 import { loadCity } from "./load";
 import { alternatesFor, localizedUrl } from "@/lib/seo";
 import { DE_CITIES, DE_IDS, type DeCityId } from "./de-cities";
@@ -138,7 +139,6 @@ export interface Market {
   cityTail: L;
   /** Vietnamese-market wording that differs from the kind's default name. */
   names?: Partial<Record<string, Partial<L>>>;
-  phrases?: Partial<Record<string, Partial<L>>>;
 }
 
 /** The Finnish markets' services (URL slug = kind of service). */
@@ -194,7 +194,6 @@ function onePageVnCity(id: OnePageVn): Market {
     cityTail: names,
     centers: { [id]: c.center },
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
-    phrases: { "lam-nail": { vi: "nail" } },
   };
 }
 
@@ -228,7 +227,6 @@ function deCity(id: DeCityId): Market {
     cityTail: { fi: c.en, en: c.en, vi: c.en, de: c.de },
     centers: { [id]: c.center, ...Object.fromEntries(Object.entries(c.areas).map(([a, x]) => [a, x.center])) },
     names: { nagelstudio: { vi: "Làm nail", en: "Nail salons" }, kosmetikstudio: { vi: "Spa chăm sóc da mặt" } },
-    phrases: { nagelstudio: { vi: "nail" } },
   };
 }
 
@@ -478,7 +476,6 @@ export const MARKETS: Record<MarketId, Market> = {
     },
     // Vietnamese names as people search them ("salon tóc quận 1", "spa chăm sóc da mặt quận 1").
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
-    phrases: { "lam-nail": { vi: "nail" } },
   },
   // Hà Nội: a second Vietnamese city, sharing /salon/… and /tiem/… with
   // Ho Chi Minh City (the route picks the city by its place slugs).
@@ -524,7 +521,6 @@ export const MARKETS: Record<MarketId, Market> = {
     },
     cityTail: { vi: "Hà Nội", en: "Hanoi", fi: "Hanoi" },
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
-    phrases: { "lam-nail": { vi: "nail" } },
   },
   // Đà Nẵng: a third Vietnamese city, also under /salon/… and /tiem/….
   dn: {
@@ -561,7 +557,6 @@ export const MARKETS: Record<MarketId, Market> = {
     },
     cityTail: { vi: "Đà Nẵng", en: "Da Nang", fi: "Da Nang" },
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
-    phrases: { "lam-nail": { vi: "nail" } },
   },
   // Hải Phòng and Cần Thơ, also under /salon/… and /tiem/….
   hp: {
@@ -597,7 +592,6 @@ export const MARKETS: Record<MarketId, Market> = {
     },
     cityTail: { vi: "Hải Phòng", en: "Hai Phong", fi: "Hai Phong" },
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
-    phrases: { "lam-nail": { vi: "nail" } },
   },
   // Huế.
   hue: {
@@ -629,7 +623,6 @@ export const MARKETS: Record<MarketId, Market> = {
     },
     cityTail: { vi: "Huế", en: "Hue", fi: "Hue" },
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
-    phrases: { "lam-nail": { vi: "nail" } },
   },
   // Vũng Tàu.
   vt: {
@@ -663,7 +656,6 @@ export const MARKETS: Record<MarketId, Market> = {
     },
     cityTail: { vi: "Vũng Tàu", en: "Vung Tau", fi: "Vung Tau" },
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
-    phrases: { "lam-nail": { vi: "nail" } },
   },
   // Nha Trang.
   nt: {
@@ -699,7 +691,6 @@ export const MARKETS: Record<MarketId, Market> = {
     },
     cityTail: { vi: "Nha Trang", en: "Nha Trang", fi: "Nha Trang" },
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
-    phrases: { "lam-nail": { vi: "nail" } },
   },
   // Biên Hòa.
   bh: {
@@ -735,7 +726,6 @@ export const MARKETS: Record<MarketId, Market> = {
     },
     cityTail: { vi: "Biên Hòa", en: "Bien Hoa", fi: "Bien Hoa" },
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
-    phrases: { "lam-nail": { vi: "nail" } },
   },
   // Cần Thơ.
   ct: {
@@ -769,7 +759,6 @@ export const MARKETS: Record<MarketId, Market> = {
     },
     cityTail: { vi: "Cần Thơ", en: "Can Tho", fi: "Can Tho" },
     names: { "lam-nail": { vi: "Làm nail" }, "lam-toc": { vi: "Salon tóc" }, "cham-soc-da-mat": { vi: "Spa chăm sóc da mặt" } },
-    phrases: { "lam-nail": { vi: "nail" } },
   },
   ...(Object.fromEntries(ONE_PAGE_VN.map((id) => [id, onePageVnCity(id)])) as Record<OnePageVn, Market>),
   ...(Object.fromEntries(DE_IDS.map((id) => [id, deCity(id)])) as Record<DeCityId, Market>),
@@ -896,20 +885,6 @@ export function serviceName(m: Market, service: string, lang: Lang) {
   return m.names?.[service]?.[lang] ?? SERVICE_NAME[kindOf(m, service)]?.[lang] ?? service;
 }
 
-/** The service inside a sentence ("tekee ripsienpidennyksiä"). */
-const SERVICE_PHRASE: Record<ServiceSlug, Record<Lang, string>> = {
-  ripsienpidennykset: { fi: "ripsienpidennyksiä", en: "eyelash extensions", vi: "nối mi", de: "Wimpernverlängerungen" },
-  geelikynnet: { fi: "geelilakkauksia ja rakennekynsiä", en: "gel polish and nail extensions", vi: "sơn gel và đắp móng", de: "Maniküre, Gelnägel und Nagelmodellage" },
-  hieronta: { fi: "hierontaa", en: "massage", vi: "massage", de: "Massagen" },
-  kasvohoidot: { fi: "kasvohoitoja", en: "facials", vi: "chăm sóc da mặt", de: "Gesichtsbehandlungen" },
-  kampaamo: { fi: "hiustenleikkauksia ja värjäyksiä", en: "haircuts and colouring", vi: "cắt và nhuộm tóc", de: "Haarschnitte und Farbe" },
-  parturi: { fi: "parturipalveluja", en: "men's haircuts", vi: "cắt tóc nam", de: "Herrenhaarschnitte und Bartpflege" },
-  meikkaus: { fi: "meikkauksia", en: "make-up", vi: "trang điểm", de: "Make-up" },
-};
-export function servicePhrase(m: Market, service: string, lang: Lang) {
-  return m.phrases?.[service]?.[lang] ?? SERVICE_PHRASE[kindOf(m, service)][lang];
-}
-
 export const PLATFORM_NAME: Record<string, string> = {
   timma: "Timma",
   booksalon: "Booksalon",
@@ -950,8 +925,6 @@ export function fmtDate(iso: string, lang: Lang) {
 export const LISTING_STRINGS = {
   fi: {
     crumb: "Salongit",
-    intro: (s: string, p: string, n: number) =>
-      `${n} salonkia alueella ${p} tekee ${s}. Vertaa hintoja ja sijaintia ja varaa aika suoraan.`,
     priceRange: (lo: string, hi: string) => `Hinnat noin ${lo}–${hi}`,
     bookNowTitle: "Varaa heti VaraaAissa",
     bookNowSub: "Näet vapaat ajat ja varaus vahvistuu heti, ilman puhelua.",
@@ -983,8 +956,6 @@ export const LISTING_STRINGS = {
   },
   en: {
     crumb: "Salons",
-    intro: (s: string, p: string, n: number) =>
-      `${n} salons in ${p} offering ${s}. Compare prices and locations, then book directly.`,
     priceRange: (lo: string, hi: string) => `Prices about ${lo}–${hi}`,
     bookNowTitle: "Book instantly on VaraaAi",
     bookNowSub: "See free times and get your booking confirmed at once, no phone call needed.",
@@ -1016,8 +987,6 @@ export const LISTING_STRINGS = {
   },
   vi: {
     crumb: "Salon",
-    intro: (s: string, p: string, n: number) =>
-      `${n} tiệm ở ${p} làm ${s}. So sánh giá, vị trí và đặt lịch trực tiếp.`,
     priceRange: (lo: string, hi: string) => `Giá khoảng ${lo}–${hi}`,
     bookNowTitle: "Đặt ngay trên VaraaAi",
     bookNowSub: "Xem giờ trống và được xác nhận ngay, không cần gọi điện.",
@@ -1049,7 +1018,6 @@ export const LISTING_STRINGS = {
   },
   de: {
     crumb: "Salons",
-    intro: (s: string, p: string, n: number) => `${n} Salons in ${p} bieten ${s} an. Vergleichen Sie Preise und Lage und buchen Sie direkt.`,
     priceRange: (lo: string, hi: string) => `Preise etwa ${lo}–${hi}`,
     bookNowTitle: "Sofort buchen bei VaraaAi",
     bookNowSub: "Sie sehen freie Termine und bekommen sofort eine Bestätigung, ganz ohne Anruf.",
@@ -1104,7 +1072,7 @@ export function listingFaq(m: Market, slug: string, place: string, lang: Lang, r
   if (service === "ripsienpidennykset") {
     if (lang === "fi")
       return [
-        [`Paljonko ripsienpidennykset maksavat: ${p}?`, range ? `Tämän sivun salongeissa ripsienpidennysten ja huoltojen hinnat ovat noin ${range.lo}–${range.hi}. Huolto on yleensä halvempi kuin uudet ripset.` : "Hinta riippuu tekniikasta (klassiset, hybridi, volyymi). Katso salonkien hinnat yltä."],
+        [`Paljonko ripsienpidennykset maksavat ${fiIn(place, p)}?`, range ? `Tämän sivun salongeissa ripsienpidennysten ja huoltojen hinnat ovat noin ${range.lo}–${range.hi}. Huolto on yleensä halvempi kuin uudet ripset.` : "Hinta riippuu tekniikasta (klassiset, hybridi, volyymi). Katso salonkien hinnat yltä."],
         ["Kuinka usein ripset huolletaan?", "Yleensä 2–4 viikon välein, kun luonnonripset vaihtuvat ja osa pidennyksistä irtoaa."],
         ["Mitä eroa on klassisilla ja volyymiripsillä?", "Klassisissa yksi pidennys kiinnitetään yhteen luonnonripseen. Volyymiripsissä yhteen ripseen kiinnitetään useampi kevyt kuitu, jolloin lopputulos on tuuheampi. Hybridi yhdistää molemmat."],
       ];
@@ -1122,7 +1090,7 @@ export function listingFaq(m: Market, slug: string, place: string, lang: Lang, r
   }
   if (lang === "fi")
     return [
-      [`Paljonko geelikynnet maksavat: ${p}?`, range ? `Tämän sivun salongeissa hinnat ovat noin ${range.lo}–${range.hi}. Geelilakkaus on yleensä edullisempi kuin rakennekynnet.` : "Hinta riippuu siitä, onko kyseessä geelilakkaus vai rakennekynnet. Katso salonkien hinnat yltä."],
+      [`Paljonko geelikynnet maksavat ${fiIn(place, p)}?`, range ? `Tämän sivun salongeissa hinnat ovat noin ${range.lo}–${range.hi}. Geelilakkaus on yleensä edullisempi kuin rakennekynnet.` : "Hinta riippuu siitä, onko kyseessä geelilakkaus vai rakennekynnet. Katso salonkien hinnat yltä."],
       ["Mitä eroa on geelilakkauksella ja rakennekynsillä?", "Geelilakkaus on kestävä lakka omien kynsien päälle. Rakennekynsillä kynsiä pidennetään tai vahvistetaan geelillä tai akryylillä."],
       ["Kuinka kauan geelikynnet kestävät?", "Yleensä 2–4 viikkoa, jonka jälkeen kynnet huolletaan tai lakka poistetaan."],
     ];
