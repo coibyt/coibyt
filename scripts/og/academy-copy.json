@@ -41,6 +41,17 @@
       "c1s": "Nhận xác nhận ngay",
       "c2": "Miễn phí",
       "c2s": "Không cần đăng nhập"
+    },
+    "main": {
+      "eyebrow": "Học viện",
+      "title": "Học nghề<br>làm đẹp<br><em>chuẩn châu Âu</em>",
+      "chips": [
+        "Nail",
+        "Mi",
+        "Tóc",
+        "Spa"
+      ],
+      "cta": "Vào học miễn phí"
     }
   },
   "en": {
@@ -85,6 +96,17 @@
       "c1s": "Instant confirmation",
       "c2": "Free",
       "c2s": "No sign-in needed"
+    },
+    "main": {
+      "eyebrow": "Academy",
+      "title": "Learn beauty<br><em>the European<br>way</em>",
+      "chips": [
+        "Nails",
+        "Lashes",
+        "Hair",
+        "Spa"
+      ],
+      "cta": "Start learning free"
     }
   },
   "fi": {
@@ -129,6 +151,17 @@
       "c1s": "Vahvistus heti",
       "c2": "Ilmainen",
       "c2s": "Ei kirjautumista"
+    },
+    "main": {
+      "eyebrow": "Akatemia",
+      "title": "Opi kauneusalaa<br><em>eurooppalaiseen<br>tapaan</em>",
+      "chips": [
+        "Kynnet",
+        "Ripset",
+        "Hiukset",
+        "Spa"
+      ],
+      "cta": "Aloita ilmaiseksi"
     }
   }
 }

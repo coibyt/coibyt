@@ -4,8 +4,7 @@ import { bridgeCards, catalogue, courseCards, liveLessons } from "@/lib/academy"
 import { AcademyCatalogue } from "@/components/academy/academy-catalogue";
 import { coursePageStrings } from "@/lib/academy/course-page-strings";
 import { academyStrings } from "@/lib/academy/strings";
-import { ogImage } from "@/lib/og-image";
-import { academyTabOg, isAudience } from "@/lib/academy/og";
+import { academyMainImage, academyTabOg, isAudience } from "@/lib/academy/og";
 import { AcademyShareLinks } from "@/components/academy/academy-share-links";
 import { SITE, alternatesFor, jsonLd, localizedUrl } from "@/lib/seo";
 import { ArrowRight, BookOpen } from "lucide-react";
@@ -32,12 +31,13 @@ export async function generateMetadata({ params, searchParams }: { params: Param
       twitter: { card: "summary_large_image", title: og.title, description: og.description, images: [og.image.url] },
     };
   }
+  const image = academyMainImage(locale, s.metaTitle);
   return {
     title: s.metaTitle,
     description: s.metaDescription,
     alternates: alternatesFor("/academy", locale),
-    openGraph: { title: s.metaTitle, description: s.metaDescription, url: localizedUrl(locale, "/academy"), siteName: "VaraaAi", type: "website", images: [ogImage(locale)] },
-    twitter: { card: "summary_large_image", title: s.metaTitle, description: s.metaDescription },
+    openGraph: { title: s.metaTitle, description: s.metaDescription, url: localizedUrl(locale, "/academy"), siteName: "VaraaAi", type: "website", images: [image] },
+    twitter: { card: "summary_large_image", title: s.metaTitle, description: s.metaDescription, images: [image.url] },
   };
 }
 

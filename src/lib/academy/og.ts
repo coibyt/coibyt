@@ -57,6 +57,12 @@ const fi: TabCopy = {
 
 export const isAudience = (v: unknown): v is Audience => v === "pro" || v === "owner" || v === "customer";
 
+/** The banner of the plain /academy link. */
+export function academyMainImage(locale: string, alt: string) {
+  const lang = locale === "vi" || locale === "fi" ? locale : "en";
+  return { url: `/og/academy-main-${lang}.jpg`, width: 1200, height: 630, alt };
+}
+
 export function academyTabOg(tab: Audience, locale: string) {
   const lang = locale === "vi" || locale === "fi" ? locale : "en";
   const copy = (lang === "vi" ? vi : lang === "fi" ? fi : en)[tab];
