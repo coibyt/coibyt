@@ -74,4 +74,7 @@ export const AREA_STRINGS: Record<AreaLocale, { name: string; title: string; int
   },
 };
 
+/** The language whose section has this URL slug (a visitor reading in another language still gets the post). */
+export const hubLocale = (slug: string) => (Object.keys(AREA_HUB_SLUG) as AreaLocale[]).find((l) => AREA_HUB_SLUG[l] === slug) ?? null;
+
 export const areaLocale = (locale: string): AreaLocale => (locale === "fi" || locale === "en" ? locale : "vi");

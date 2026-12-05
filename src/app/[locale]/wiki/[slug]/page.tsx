@@ -9,7 +9,7 @@ import { CategoryView } from "@/components/wiki/category-view";
 import { plain } from "@/components/wiki/parts";
 import { AreaHubView } from "@/components/wiki/area-views";
 import { liveAreaPosts } from "@/lib/wiki-areas";
-import { AREA_HUB_SLUG, AREA_STRINGS } from "@/lib/wiki-areas/types";
+import { AREA_STRINGS, hubLocale } from "@/lib/wiki-areas/types";
 
 // "Làm đẹp theo khu vực" posts go live on a schedule, so these pages are rebuilt every few minutes.
 export const revalidate = 300;
@@ -22,10 +22,11 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const { locale, slug } = await params;
   const lang = contentLocale(locale);
 
-  if (slug === AREA_HUB_SLUG[lang]) {
-    const a = AREA_STRINGS[lang];
+  const areaLang = hubLocale(slug);
+  if (areaLang) {
+    const a = AREA_STRINGS[areaLang];
     const title = `${a.metaTitle} | VaraaAi Wiki`;
-    const url = localizedUrl(lang, `/wiki/${slug}`);
+    const url = localizedUrl(areaLang, `/wiki/${slug}`);
     return { title: { absolute: title }, description: metaDescription(a.intro, 158), alternates: { canonical: url }, openGraph: { title, description: metaDescription(a.intro, 158), url, siteName: "VaraaAi", type: "website" } };
   }
 
@@ -80,14 +81,16 @@ export default async function WikiSlugPage({ params }: { params: Params }) {
   const home = { "@type": "ListItem", position: 1, name: s.home, item: localizedUrl(lang, "") || SITE };
   const hub = { "@type": "ListItem", position: 2, name: s.wiki, item: localizedUrl(lang, "/wiki") };
 
-  if (slug === AREA_HUB_SLUG[lang]) {
-    const posts = await liveAreaPosts(lang);
+  // The section is in the language its URL belongs to (/wiki/khu-vuc = Vietnamese), whatever the visitor's interface language.
+  const areaLang = hubLocale(slug);
+  if (areaLang) {
+    const posts = await liveAreaPosts(areaLang);
     if (!posts.length) notFound();
-    const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [home, hub, { "@type": "ListItem", position: 3, name: AREA_STRINGS[lang].name, item: localizedUrl(lang, `/wiki/${slug}`) }] };
+    const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [home, hub, { "@type": "ListItem", position: 3, name: AREA_STRINGS[areaLang].name, item: localizedUrl(areaLang, `/wiki/${slug}`) }] };
     return (
       <>
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(crumbs)} />
-        <AreaHubView lang={lang} posts={posts} />
+        <AreaHubView lang={areaLang} posts={posts} />
       </>
     );
   }

@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SITE, absoluteUrl, faqJsonLd, jsonLd, localizedUrl } from "@/lib/seo";
-import { contentLocale } from "@/lib/wiki";
 import { wikiStrings } from "@/lib/wiki/strings";
 import { findAreaPost, liveAreaPosts } from "@/lib/wiki-areas";
-import { AREA_HUB_SLUG, AREA_STRINGS } from "@/lib/wiki-areas/types";
+import { AREA_HUB_SLUG, AREA_STRINGS, hubLocale } from "@/lib/wiki-areas/types";
 import { AreaPostView, areaImage } from "@/components/wiki/area-views";
 import { plain } from "@/components/wiki/parts";
 
@@ -15,8 +14,9 @@ type Params = Promise<{ locale: string; slug: string; post: string }>;
 
 async function load(params: Params) {
   const { locale, slug, post } = await params;
-  const lang = contentLocale(locale);
-  if (slug !== AREA_HUB_SLUG[lang]) return null;
+  // The post is in the language of its section's URL, whatever the visitor's interface language.
+  const lang = hubLocale(slug);
+  if (!lang) return null;
   const p = await findAreaPost(lang, post);
   return p ? { locale, lang, p, url: localizedUrl(lang, `/wiki/${slug}/${p.slug}`) } : null;
 }
