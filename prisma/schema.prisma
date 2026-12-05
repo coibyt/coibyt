@@ -2791,3 +2791,28 @@ model AcademyFollow {
   @@unique([userId, courseId])
   @@index([courseId])
 }
+
+/// "Làm đẹp theo khu vực" (/wiki/khu-vuc, owner 2026-12-05): an article about one service in one
+/// directory area (src/lib/listings), written ahead and put in a queue. A post is live once
+/// `publishAt` has passed; queued posts get their `publishAt` from the admin's schedule
+/// (PlatformSetting "wikiAreaSchedule"), in `position` order. `publishAt` null = not scheduled (paused).
+model WikiAreaPost {
+  id          String    @id @default(cuid())
+  locale      String    @db.VarChar(8)
+  slug        String
+  marketId    String    @db.VarChar(32)
+  service     String    @db.VarChar(64)
+  place       String    @db.VarChar(64)
+  title       String    @db.VarChar(255)
+  metaTitle   String    @db.VarChar(255)
+  description String    @db.VarChar(400)
+  /// WikiAreaBody (src/lib/wiki-areas/types.ts).
+  body        Json
+  position    Int       @default(0)
+  publishAt   DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  @@unique([locale, slug])
+  @@index([publishAt])
+}

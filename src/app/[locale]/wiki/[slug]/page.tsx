@@ -7,6 +7,12 @@ import { wikiStrings } from "@/lib/wiki/strings";
 import { ArticleView } from "@/components/wiki/article-view";
 import { CategoryView } from "@/components/wiki/category-view";
 import { plain } from "@/components/wiki/parts";
+import { AreaHubView } from "@/components/wiki/area-views";
+import { liveAreaPosts } from "@/lib/wiki-areas";
+import { AREA_HUB_SLUG, AREA_STRINGS } from "@/lib/wiki-areas/types";
+
+// "Làm đẹp theo khu vực" posts go live on a schedule, so these pages are rebuilt every few minutes.
+export const revalidate = 300;
 
 type Params = Promise<{ locale: string; slug: string }>;
 
@@ -15,6 +21,13 @@ const PUBLISHER = { "@type": "Organization", name: "VaraaAi", url: SITE, logo: {
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const { locale, slug } = await params;
   const lang = contentLocale(locale);
+
+  if (slug === AREA_HUB_SLUG[lang]) {
+    const a = AREA_STRINGS[lang];
+    const title = `${a.metaTitle} | VaraaAi Wiki`;
+    const url = localizedUrl(lang, `/wiki/${slug}`);
+    return { title: { absolute: title }, description: metaDescription(a.intro, 158), alternates: { canonical: url }, openGraph: { title, description: metaDescription(a.intro, 158), url, siteName: "VaraaAi", type: "website" } };
+  }
 
   const category = findCategory(locale, slug);
   if (category) {
@@ -66,6 +79,18 @@ export default async function WikiSlugPage({ params }: { params: Params }) {
   const s = wikiStrings(lang);
   const home = { "@type": "ListItem", position: 1, name: s.home, item: localizedUrl(lang, "") || SITE };
   const hub = { "@type": "ListItem", position: 2, name: s.wiki, item: localizedUrl(lang, "/wiki") };
+
+  if (slug === AREA_HUB_SLUG[lang]) {
+    const posts = await liveAreaPosts(lang);
+    if (!posts.length) notFound();
+    const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [home, hub, { "@type": "ListItem", position: 3, name: AREA_STRINGS[lang].name, item: localizedUrl(lang, `/wiki/${slug}`) }] };
+    return (
+      <>
+        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(crumbs)} />
+        <AreaHubView lang={lang} posts={posts} />
+      </>
+    );
+  }
 
   const category = findCategory(locale, slug);
   if (category) {

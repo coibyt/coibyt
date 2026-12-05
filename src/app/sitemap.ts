@@ -3,7 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { SEO_LOCALES, SITE, absoluteUrl, localizedUrl } from "@/lib/seo";
 import { coursePageSlugs, liveLessons } from "@/lib/academy";
 import { courseImage } from "@/lib/academy/course-media";
-import { wikiSitemap } from "@/lib/wiki/sitemap";
+import { wikiAreaSitemap, wikiSitemap } from "@/lib/wiki/sitemap";
 import { MARKETS, countryOf, listingsFor, pagePath, places, profilePath, serviceSlugs, varaaaiSlugsFor, type Market } from "@/lib/listings";
 
 // Built from the database on every request, so a new salon, product or
@@ -155,6 +155,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...liveLessons().map((l) => entry(`/academy/${l.slug}`, 0.6, "monthly", new Date(l.video!.published), [l.video!.poster])),
     // The Wiki: one written article per Academy lesson, only in the languages it is written in.
     ...wikiSitemap().map((e) => ({ ...e, url: e.url.replace(/&/g, "&amp;") })),
+    ...(await wikiAreaSitemap()),
     entry("/support", 0.4, "monthly"),
     entry("/directory", 0.3, "daily", newest),
     // Salon directories (/salongit/…, /salon/…): only pages with enough salons to be indexed.

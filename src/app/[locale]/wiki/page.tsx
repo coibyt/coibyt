@@ -5,6 +5,9 @@ import { Link } from "@/i18n/navigation";
 import { pick } from "@/lib/academy/types";
 import { SITE, absoluteUrl, jsonLd, localizedUrl } from "@/lib/seo";
 import { categorySlug, contentLocale, latestArticles, liveCategories, searchArticles, sectionAlternates, wikiArticles, wikiPath } from "@/lib/wiki";
+import { liveAreaPosts } from "@/lib/wiki-areas";
+import { AREA_HUB_SLUG, AREA_STRINGS } from "@/lib/wiki-areas/types";
+import { AreaPostCard } from "@/components/wiki/area-views";
 import { FEATURED, START_HERE } from "@/lib/wiki/featured";
 import { wikiStrings } from "@/lib/wiki/strings";
 import type { WikiArticle } from "@/lib/wiki/types";
@@ -44,6 +47,7 @@ export default async function WikiHubPage({ params, searchParams }: { params: Pa
   const all = wikiArticles(locale);
   const latest = latestArticles(locale);
   const chapters = liveCategories(locale);
+  const areaPosts = await liveAreaPosts(lang, 3);
   const picked = named(all, FEATURED);
   const featured = [...picked, ...latest.filter((a) => !picked.includes(a))].slice(0, 4);
   const cover = featured[0];
@@ -242,6 +246,26 @@ export default async function WikiHubPage({ params, searchParams }: { params: Pa
               </aside>
             )}
           </section>
+
+          {/* the newest "Làm đẹp theo khu vực" posts */}
+          {areaPosts.length > 0 && (
+            <section className="container pt-14 sm:pt-16">
+              <div className="flex flex-wrap items-end justify-between gap-2">
+                <h2 className={`${SERIF} text-2xl font-bold text-ink-900 sm:text-[2rem]`}>{AREA_STRINGS[lang].name}</h2>
+                <Link href={`/wiki/${AREA_HUB_SLUG[lang]}`} className="inline-flex items-center gap-1 text-sm font-bold text-primary-600 hover:text-primary-800">
+                  {s.seeAll}
+                  <ArrowRight className="h-4 w-4" aria-hidden />
+                </Link>
+              </div>
+              <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                {areaPosts.map((p) => (
+                  <li key={p.slug}>
+                    <AreaPostCard p={p} lang={lang} />
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           {/* one shelf per chapter */}
           {chapters.map(({ category, articles }) => (

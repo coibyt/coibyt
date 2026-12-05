@@ -3,6 +3,8 @@
 import type { MetadataRoute } from "next";
 import { pick } from "@/lib/academy/types";
 import { SITE, localizedUrl } from "@/lib/seo";
+import { areaPostPath, liveAreaPosts } from "@/lib/wiki-areas";
+import { AREA_HUB_SLUG } from "@/lib/wiki-areas/types";
 import { articleVideo, liveCategories, translations, wikiArticles, wikiLocales, wikiPath } from "@/lib/wiki";
 
 type Entry = MetadataRoute.Sitemap[number];
@@ -76,4 +78,16 @@ export function wikiLlmsLines(): string[] {
   }
   lines.push("");
   return lines;
+}
+
+/** The published "Làm đẹp theo khu vực" posts and their section pages. */
+export async function wikiAreaSitemap(): Promise<Entry[]> {
+  const out: Entry[] = [];
+  for (const l of ["vi", "en", "fi"] as const) {
+    const posts = await liveAreaPosts(l);
+    if (!posts.length) continue;
+    out.push({ url: localizedUrl(l, `/wiki/${AREA_HUB_SLUG[l]}`), lastModified: posts[0].publishAt ?? undefined, changeFrequency: "weekly", priority: 0.7 });
+    for (const p of posts) out.push({ url: localizedUrl(l, areaPostPath(l, p.slug, AREA_HUB_SLUG[l])), lastModified: p.updatedAt > (p.publishAt ?? p.updatedAt) ? p.updatedAt : (p.publishAt ?? undefined), changeFrequency: "monthly", priority: 0.6 });
+  }
+  return out;
 }
