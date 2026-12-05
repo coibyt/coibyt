@@ -89,7 +89,7 @@ export async function moveBooking(bookingId: string, fromBusinessId: string, own
 
   // Income already reported or the customer already rated: it happened here.
   const [report, review] = await Promise.all([
-    prisma.staffIncomeReport.findUnique({ where: { bookingId }, select: { id: true } }),
+    prisma.staffIncomeReport.findFirst({ where: { OR: [{ bookingId }, { extraServiceId: { in: b.extraServices.map((x) => x.id) } }] }, select: { id: true } }),
     prisma.customerReview.findUnique({ where: { bookingId }, select: { id: true } }),
   ]);
   if (report || review) return { ok: false, error: "ALREADY_DONE" };

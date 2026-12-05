@@ -2358,6 +2358,10 @@ model StaffIncomeReport {
   // A booking — or, for personal time that can earn money (Tuyển người mẫu,
   // see INCOME_KINDS in src/lib/personal-time.ts), that StaffTimeOff row.
   bookingId      String?   @unique
+  // One extra service of that visit (BookingExtraService.id) when someone other
+  // than the booking's own staff member did it: their part has its own report
+  // (bookingId stays null). See src/lib/income.ts.
+  extraServiceId String?   @unique
   timeOffId      String?   @unique
   // The booking's staff member (null when the booking had none).
   staffId        String?

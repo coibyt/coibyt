@@ -948,6 +948,7 @@ export function IncomeManager({
           locale={locale}
           booking={{
             id: reportingOverdue.id,
+            extra: !!reportingOverdue.extraServiceId,
             customerName: reportingOverdue.customerName,
             serviceName: reportingOverdue.serviceName,
             staffName: reportingOverdue.staffName,
@@ -970,8 +971,9 @@ export function IncomeManager({
         <IncomeReportModal
           locale={locale}
           booking={{
-            id: (editing.bookingId ?? editing.timeOffId)!,
-            timeOff: !editing.bookingId,
+            id: (editing.bookingId ?? editing.extraServiceId ?? editing.timeOffId)!,
+            timeOff: !editing.bookingId && !editing.extraServiceId,
+            extra: !!editing.extraServiceId,
             customerName: editing.customerName,
             serviceName: editing.serviceName,
             staffName: editing.staffName,

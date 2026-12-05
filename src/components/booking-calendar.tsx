@@ -3453,9 +3453,20 @@ export function BookingCalendar({
             {/* What was collected for this booking — the owner, or the staff
                 member who did it, reports it for the owner to approve. */}
             {(activeBooking.status === "CONFIRMED" || activeBooking.status === "COMPLETED") &&
-              (isOwner || (!!viewerStaffId && activeBooking.staffId === viewerStaffId)) && (
-                <IncomeReportButton key={activeBooking.id} bookingId={activeBooking.id} locale={locale} />
-              )}
+              (isOwner || (!!viewerStaffId && activeBooking.staffId === viewerStaffId)) &&
+              (() => {
+                // A service another staff member did in this visit is their own report.
+                const ownStaff = bookings.find((x) => x.id === activeBooking.id)?.staffId ?? activeBooking.staffId;
+                const extraId =
+                  (activeBooking as Partial<CalendarBlock>).slotKey && (activeBooking as Partial<CalendarBlock>).slotKey !== "primary" && activeBooking.staffId && activeBooking.staffId !== ownStaff
+                    ? (activeBooking as Partial<CalendarBlock>).slotKey
+                    : undefined;
+                return extraId ? (
+                  <IncomeReportButton key={extraId} extraServiceId={extraId} locale={locale} />
+                ) : (
+                  <IncomeReportButton key={activeBooking.id} bookingId={activeBooking.id} locale={locale} />
+                );
+              })()}
 
             {activeBooking.status !== "CANCELLED" && canActOn(activeBooking.staffId) && new Date(activeBooking.endsAt) <= new Date() && (
               <div className="mt-4 border-t border-ink-100 pt-4">

@@ -140,6 +140,7 @@ export function IncomeReminderAlarm({ locale }: { locale: string }) {
           locale={locale}
           booking={{
             id: reporting.id,
+            extra: !!reporting.extraServiceId,
             customerName: reporting.customerName,
             serviceName: reporting.serviceName,
             staffName: reporting.staffName,

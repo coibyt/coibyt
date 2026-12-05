@@ -40,9 +40,11 @@ const FIELD =
   "w-full rounded-2xl border border-ink-100 bg-white px-3 py-2.5 text-sm text-ink-900 outline-none transition focus:border-primary-400 focus:ring-4 focus:ring-primary-100 disabled:bg-mist-50";
 
 interface BookingInfo {
-  /** The booking's id — or the personal time block's, when `timeOff`. */
+  /** The booking's id — or the personal time block's, when `timeOff`, or the
+   * extra service's, when `extra` (a service another staff member did). */
   id: string;
   timeOff?: boolean;
+  extra?: boolean;
   customerName: string;
   serviceName: string;
   staffName: string | null;
@@ -76,7 +78,7 @@ function amountText(cents: number, currency: string) {
 
 /** The button on a booking: "Report income", or the report's status once
  * there is one. Opens the report form. */
-export function IncomeReportButton({ bookingId, timeOffId, locale }: { bookingId?: string; timeOffId?: string; locale: string }) {
+export function IncomeReportButton({ bookingId, extraServiceId, timeOffId, locale }: { bookingId?: string; extraServiceId?: string; timeOffId?: string; locale: string }) {
   const S = incomeStrings(locale);
   const [state, setState] = useState<{ booking: BookingInfo; report: IncomeReportJson | null; isOwner: boolean; me: string | null } | null>(null);
   const [open, setOpen] = useState(false);
@@ -84,19 +86,23 @@ export function IncomeReportButton({ bookingId, timeOffId, locale }: { bookingId
   useEffect(() => {
     let cancelled = false;
     setState(null);
-    const q = timeOffId ? `timeOffId=${encodeURIComponent(timeOffId)}` : `bookingId=${encodeURIComponent(bookingId ?? "")}`;
+    const q = timeOffId
+      ? `timeOffId=${encodeURIComponent(timeOffId)}`
+      : extraServiceId
+        ? `extraServiceId=${encodeURIComponent(extraServiceId)}`
+        : `bookingId=${encodeURIComponent(bookingId ?? "")}`;
     fetch(`/api/business/income?${q}`)
       .then((r) => (r.ok ? r.json() : null))
       .then(
         (d) =>
           !cancelled &&
           d &&
-          setState({ booking: { ...d.booking, timeOff: !!timeOffId }, report: d.report, isOwner: !!d.isOwner, me: d.me ?? null }),
+          setState({ booking: { ...d.booking, timeOff: !!timeOffId, extra: !!extraServiceId }, report: d.report, isOwner: !!d.isOwner, me: d.me ?? null }),
       );
     return () => {
       cancelled = true;
     };
-  }, [bookingId, timeOffId]);
+  }, [bookingId, extraServiceId, timeOffId]);
 
   if (!state) return null;
   const r = state.report;
@@ -328,7 +334,7 @@ export function IncomeReportModal({
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        ...(booking.timeOff ? { timeOffId: booking.id } : { bookingId: booking.id }),
+        ...(booking.timeOff ? { timeOffId: booking.id } : booking.extra ? { extraServiceId: booking.id } : { bookingId: booking.id }),
         cashCents: totals.p.cash,
         bankCents: totals.p.bank,
         mobilePayCents: totals.p.mobilePay,

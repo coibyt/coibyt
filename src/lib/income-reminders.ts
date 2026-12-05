@@ -4,7 +4,7 @@ import { sendMail } from "@/lib/mailer";
 import { sendPushToUser } from "@/lib/push";
 import { SITE_URL } from "@/lib/email/ui";
 import { incomeReminderEmail } from "@/lib/email/income-reminder-email";
-import { REPORTABLE_STATUSES } from "@/lib/income";
+import { bookingShareCents, otherStaffExtras, REPORTABLE_STATUSES } from "@/lib/income";
 
 /** Reminders for staff who haven't reported the income of a booking 24 hours
  * after it ended: an alarm in their dashboard/app (IncomeReminderAlarm) and a
@@ -17,7 +17,10 @@ const LOOKBACK_DAYS = 14;
 const HOUR = 60 * 60 * 1000;
 
 export interface OverdueBooking {
+  /** The booking's id, or the extra service's when `extraServiceId` is set. */
   id: string;
+  /** Set for a service of the visit that another staff member did (their own report). */
+  extraServiceId: string | null;
   customerName: string;
   serviceName: string;
   staffId: string | null;
@@ -49,34 +52,62 @@ export async function overdueBookings(business: ReportingBusiness, staffId?: str
   const bookings = await prisma.booking.findMany({
     where: {
       businessId: business.id,
-      staffId: staffId ?? { not: null },
+      // Their own bookings, and visits where they did one of the services.
+      ...(staffId ? { OR: [{ staffId }, { extraServices: { some: { staffId } } }] } : { OR: [{ staffId: { not: null } }, { extraServices: { some: { staffId: { not: null } } } }] }),
       status: { in: REPORTABLE_STATUSES as ("CONFIRMED" | "COMPLETED")[] },
       startsAt,
       endsAt: { gte: from, lte: new Date(now - OVERDUE_HOURS * HOUR) },
     },
-    include: { service: { select: { name: true } }, customer: { select: { name: true } }, staff: { select: { name: true } } },
+    include: {
+      service: { select: { name: true } },
+      customer: { select: { name: true } },
+      staff: { select: { name: true } },
+      extraServices: { select: { id: true, name: true, staffId: true, priceCents: true, startsAt: true, staff: { select: { name: true } } } },
+    },
     orderBy: { endsAt: "asc" },
     take: 200,
   });
   if (bookings.length === 0) return [];
   const reported = await prisma.staffIncomeReport.findMany({
-    where: { bookingId: { in: bookings.map((b) => b.id) } },
-    select: { bookingId: true },
+    where: { OR: [{ bookingId: { in: bookings.map((b) => b.id) } }, { extraServiceId: { in: bookings.flatMap((b) => b.extraServices.map((x) => x.id)) } }] },
+    select: { bookingId: true, extraServiceId: true },
   });
-  const done = new Set(reported.map((r) => r.bookingId));
-  return bookings
-    .filter((b) => !done.has(b.id))
-    .map((b) => ({
-      id: b.id,
-      customerName: b.customer.name ?? "",
-      serviceName: b.service.name,
-      staffId: b.staffId,
-      staffName: b.staff?.name ?? null,
-      startsAt: b.startsAt.toISOString(),
-      endsAt: b.endsAt.toISOString(),
-      expectedCents: b.priceCents,
-      currency: b.currency,
-    }));
+  const done = new Set(reported.flatMap((r) => [r.bookingId, r.extraServiceId]).filter(Boolean));
+  const out: OverdueBooking[] = [];
+  for (const b of bookings) {
+    const customerName = b.customer.name ?? "";
+    if (b.staffId && (!staffId || b.staffId === staffId) && !done.has(b.id)) {
+      out.push({
+        id: b.id,
+        extraServiceId: null,
+        customerName,
+        serviceName: b.service.name,
+        staffId: b.staffId,
+        staffName: b.staff?.name ?? null,
+        startsAt: b.startsAt.toISOString(),
+        endsAt: b.endsAt.toISOString(),
+        expectedCents: bookingShareCents(b, b.extraServices),
+        currency: b.currency,
+      });
+    }
+    // Services another staff member did in the same visit: theirs to report.
+    for (const x of otherStaffExtras(b, b.extraServices)) {
+      if ((staffId && x.staffId !== staffId) || done.has(x.id)) continue;
+      out.push({
+        id: x.id,
+        extraServiceId: x.id,
+        customerName,
+        serviceName: x.name,
+        staffId: x.staffId,
+        staffName: x.staff?.name ?? null,
+        startsAt: (x.startsAt ?? b.startsAt).toISOString(),
+        endsAt: b.endsAt.toISOString(),
+        expectedCents: x.priceCents,
+        currency: b.currency,
+      });
+    }
+  }
+  return out;
 }
 
 /** The window owners would expect a reminder email in: daytime, salon time. */

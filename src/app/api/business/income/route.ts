@@ -3,7 +3,7 @@ import { auth } from "@/auth";
 import type { BusinessAccess } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
 import { Prisma } from "@prisma/client";
-import { amountsFrom, canReport, incomeAccess, incomeReportSchema, PHOTO_SELECT, reportJson, reportWithPhotos, REPORTABLE_STATUSES, sameAmounts } from "@/lib/income";
+import { amountsFrom, bookingShareCents, canReport, incomeAccess, incomeReportSchema, PHOTO_SELECT, reportJson, reportWithPhotos, REPORTABLE_STATUSES, sameAmounts } from "@/lib/income";
 import { pickAmounts, type IncomeAmounts } from "@/lib/income-math";
 import { INCOME_KINDS, isPersonalTimeKind, personalTimeLabel } from "@/lib/personal-time";
 
@@ -12,13 +12,54 @@ const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 /** What a report is for — a booking, or a personal time block that can earn
  * money (Tuyển người mẫu) — as the form shows it and the report stores it.
  * Null when it doesn't exist or this person may not report it. */
-async function resolveTarget(access: BusinessAccess, target: { bookingId?: string | null; timeOffId?: string | null }) {
+async function resolveTarget(access: BusinessAccess, target: { bookingId?: string | null; extraServiceId?: string | null; timeOffId?: string | null }) {
+  if (target.extraServiceId) {
+    // A service of a visit that someone other than the booking's staff member did.
+    const extra = await prisma.bookingExtraService.findUnique({
+      where: { id: target.extraServiceId },
+      include: { staff: { select: { name: true } }, booking: { include: { customer: { select: { name: true } } } } },
+    });
+    if (!extra || !extra.staffId || extra.staffId === extra.booking.staffId) return null;
+    const booking = extra.booking;
+    if (!canReport(access, { businessId: booking.businessId, staffId: extra.staffId })) return null;
+    const at = extra.startsAt ?? booking.startsAt;
+    return {
+      key: { extraServiceId: extra.id },
+      reportable: REPORTABLE_STATUSES.includes(booking.status),
+      info: {
+        id: extra.id,
+        customerName: booking.customer.name ?? "",
+        serviceName: extra.name,
+        staffName: extra.staff?.name ?? null,
+        startsAt: at.toISOString(),
+        expectedCents: extra.priceCents,
+        currency: booking.currency,
+        status: booking.status,
+      },
+      snapshot: {
+        staffId: extra.staffId,
+        staffName: extra.staff?.name ?? null,
+        customerName: (booking.customer.name ?? "").slice(0, 160),
+        serviceName: extra.name.slice(0, 200),
+        serviceAt: at,
+        expectedCents: extra.priceCents,
+        currency: booking.currency,
+      },
+    };
+  }
   if (target.bookingId) {
     const booking = await prisma.booking.findUnique({
       where: { id: target.bookingId },
-      include: { service: { select: { name: true } }, staff: { select: { name: true } }, customer: { select: { name: true } } },
+      include: {
+        service: { select: { name: true } },
+        staff: { select: { name: true } },
+        customer: { select: { name: true } },
+        extraServices: { select: { staffId: true, priceCents: true } },
+      },
     });
     if (!booking || !canReport(access, booking)) return null;
+    // Services another staff member did are theirs to report.
+    const share = bookingShareCents(booking, booking.extraServices);
     return {
       key: { bookingId: booking.id },
       reportable: REPORTABLE_STATUSES.includes(booking.status),
@@ -28,7 +69,7 @@ async function resolveTarget(access: BusinessAccess, target: { bookingId?: strin
         serviceName: booking.service.name,
         staffName: booking.staff?.name ?? null,
         startsAt: booking.startsAt.toISOString(),
-        expectedCents: booking.priceCents,
+        expectedCents: share,
         currency: booking.currency,
         status: booking.status,
       },
@@ -38,7 +79,7 @@ async function resolveTarget(access: BusinessAccess, target: { bookingId?: strin
         customerName: (booking.customer.name ?? "").slice(0, 160),
         serviceName: booking.service.name.slice(0, 200),
         serviceAt: booking.startsAt,
-        expectedCents: booking.priceCents,
+        expectedCents: share,
         currency: booking.currency,
       },
     };
@@ -79,7 +120,7 @@ async function resolveTarget(access: BusinessAccess, target: { bookingId?: strin
   return null;
 }
 
-/** ?bookingId= or ?timeOffId= — that one's report (or null) and what is due,
+/** ?bookingId=, ?extraServiceId= or ?timeOffId= — that one's report (or null) and what is due,
  * for the report form. Otherwise the list for the Doanh thu page: every
  * report for the owner, only their own for a staff member, in [from, to]. */
 export async function GET(req: Request) {
@@ -88,9 +129,10 @@ export async function GET(req: Request) {
   const { searchParams } = new URL(req.url);
 
   const bookingId = searchParams.get("bookingId");
+  const extraServiceId = searchParams.get("extraServiceId");
   const timeOffId = searchParams.get("timeOffId");
-  if (bookingId || timeOffId) {
-    const target = await resolveTarget(access, { bookingId, timeOffId });
+  if (bookingId || extraServiceId || timeOffId) {
+    const target = await resolveTarget(access, { bookingId, extraServiceId, timeOffId });
     if (!target) return NextResponse.json({ error: "NOT_FOUND" }, { status: 404 });
     const existing = await prisma.staffIncomeReport.findUnique({ where: target.key, select: { id: true } });
     const report = existing ? await reportWithPhotos(existing.id) : null;

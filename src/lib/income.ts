@@ -26,8 +26,10 @@ export { GIFT_DISCOUNTS, giftNet } from "@/lib/income-math";
 
 export const incomeReportSchema = z
   .object({
-    // One of the two: a booking, or a personal time block that can earn money.
+    // One of three: a booking, one extra service of it that another staff member
+    // did, or a personal time block that can earn money.
     bookingId: z.string().min(1).max(40).optional(),
+    extraServiceId: z.string().min(1).max(40).optional(),
     timeOffId: z.string().min(1).max(40).optional(),
     cashCents: cents.default(0),
     bankCents: cents.default(0),
@@ -46,7 +48,7 @@ export const incomeReportSchema = z
     // Owner correcting someone else's report: the reason the staff member sees.
     ownerEditNote: z.string().trim().max(1000).optional(),
   })
-  .refine((d) => !!d.bookingId !== !!d.timeOffId, { message: "TARGET" })
+  .refine((d) => [d.bookingId, d.extraServiceId, d.timeOffId].filter(Boolean).length === 1, { message: "TARGET" })
   .refine((d) => d.cashCents + d.bankCents + d.mobilePayCents + d.onlineCents + d.giftCard1Cents + d.giftCard2Cents + d.tipCents > 0, { message: "EMPTY" });
 
 /** The stored amounts for what was entered: codes tidied, total worked out. */
@@ -90,6 +92,18 @@ export async function incomeAccess(): Promise<BusinessAccess | null> {
   return access;
 }
 
+/** The extra services of a visit that someone other than the booking's own
+ * staff member did: each is that person's to report (reportTarget "extra").
+ * The rest of the visit, and its total minus these, is the booking's report. */
+export function otherStaffExtras<E extends { staffId: string | null; priceCents: number }>(booking: { staffId: string | null }, extras: E[]): E[] {
+  return extras.filter((e) => !!e.staffId && e.staffId !== booking.staffId);
+}
+/** What the booking's own staff member should collect: the visit's total
+ * minus the services other staff did. */
+export function bookingShareCents(booking: { staffId: string | null; priceCents: number }, extras: { staffId: string | null; priceCents: number }[]) {
+  return Math.max(0, booking.priceCents - otherStaffExtras(booking, extras).reduce((n, e) => n + e.priceCents, 0));
+}
+
 /** Owners report for any booking; staff only for their own. */
 export function canReport(access: BusinessAccess, booking: { businessId: string; staffId: string | null }) {
   if (booking.businessId !== access.business.id) return false;
@@ -119,6 +133,7 @@ export function reportJson(r: StaffIncomeReport & { photos: PhotoRow[] }) {
   return {
     id: r.id,
     bookingId: r.bookingId,
+    extraServiceId: r.extraServiceId,
     timeOffId: r.timeOffId,
     staffId: r.staffId,
     staffName: r.staffName,
