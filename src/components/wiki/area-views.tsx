@@ -104,7 +104,8 @@ export function AreaHubView({ lang, posts }: { lang: AreaLocale; posts: PostCard
 /** One post: the stored text, with the area's salons read live from the directory. */
 export async function AreaPostView({ lang, locale, post, related }: { lang: AreaLocale; locale: string; post: { title: string; marketId: string; service: string; place: string; publishAt: Date | null; body: WikiAreaBody }; related: PostCard[] }) {
   const a = AREA_STRINGS[lang];
-  const live = await areaSalons(post.marketId, post.service, post.place, locale);
+  // Prices in the post's own language, like its text.
+  const live = await areaSalons(post.marketId, post.service, post.place, lang);
   const cta = live && (
     <Link href={live.listHref} className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#f0d9a0] via-[#e8d3a6] to-[#c9a25a] px-5 py-3 text-sm font-extrabold text-[#1a1326] shadow-card transition hover:brightness-105">
       <CalendarCheck className="h-4 w-4" aria-hidden />
@@ -128,7 +129,7 @@ export async function AreaPostView({ lang, locale, post, related }: { lang: Area
           <div className="mt-8 max-w-3xl">
             <p className="text-sm font-bold text-[#e8d3a6]">{a.published} {date(post.publishAt, lang)}</p>
             <h1 className={`${SERIF} mt-3 text-[2rem] font-bold leading-[1.16] sm:text-[2.75rem] sm:leading-[1.12]`}>{post.title}</h1>
-            <p className="mt-5 text-base leading-relaxed text-white/80 sm:text-lg">{rich(post.body.intro, lang)}</p>
+            <p className="mt-5 text-base leading-relaxed text-white/80 sm:text-lg [&_strong]:text-[#e8d3a6]">{rich(post.body.intro, lang)}</p>
             {cta && <div className="mt-7">{cta}</div>}
           </div>
         </div>
