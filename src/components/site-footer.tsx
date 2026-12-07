@@ -58,6 +58,7 @@ export function SiteFooter({
   todayWeekday,
   branches,
   hasShop = false,
+  hasOffers = false,
 }: {
   locale: string;
   slug: string;
@@ -72,6 +73,7 @@ export function SiteFooter({
   todayWeekday: number | null;
   branches: SiteBranch[];
   hasShop?: boolean;
+  hasOffers?: boolean;
 }) {
   const s = siteStrings(locale);
   const prefix = sitePrefix(locale);
@@ -111,7 +113,7 @@ export function SiteFooter({
           <div>
             <p className={heading}>{s.quickLinks}</p>
             <ul className="space-y-3 text-sm">
-              {siteNavLinks(locale, slug, hasShop).map((l) => (
+              {siteNavLinks(locale, slug, hasShop, hasOffers).map((l) => (
                 <li key={l.key}>
                   <a href={l.href} className="transition-colors hover:text-lp-deep-ink">
                     {l.label}

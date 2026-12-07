@@ -1,11 +1,14 @@
 import Image from "next/image";
-import { siteStrings, sitePrefix } from "@/lib/site-content";
+import { siteStrings } from "@/lib/site-content";
+import { siteExtraStrings } from "@/lib/site-extra-strings";
 
-export type SiteNavKey = "home" | "services" | "shop" | "booking" | "about" | "contact";
+export type SiteNavKey = "home" | "services" | "offers" | "shop" | "booking" | "about" | "contact";
 
-/** `hasShop`: the salon sells products, so the menu links to its shop. */
-export function siteNavLinks(locale: string, slug: string, hasShop = false) {
+/** `hasShop`: the salon sells products, so the menu links to its shop.
+ * `hasOffers`: it has published offer pages. */
+export function siteNavLinks(locale: string, slug: string, hasShop = false, hasOffers = false) {
   const s = siteStrings(locale);
+  const x = siteExtraStrings(locale);
   // These are all /site/* pages themselves — they live outside the
   // [locale] segment and take their locale from `?locale=`, never from a
   // URL path prefix, so every internal link carries it forward explicitly
@@ -14,9 +17,8 @@ export function siteNavLinks(locale: string, slug: string, hasShop = false) {
   return [
     { key: "home" as const, label: s.navHome, href: `/site/${slug}?locale=${locale}` },
     { key: "services" as const, label: s.navServices, href: `/site/${slug}/services?locale=${locale}` },
-    // The shop itself is a platform page (it needs the cart and sign-in), so
-    // this one link leaves /site — painted in the same palette over there.
-    ...(hasShop ? [{ key: "shop" as const, label: s.navShop, href: `${sitePrefix(locale)}/b/${slug}/products` }] : []),
+    ...(hasOffers ? [{ key: "offers" as const, label: x.navOffers, href: `/site/${slug}/offers?locale=${locale}` }] : []),
+    ...(hasShop ? [{ key: "shop" as const, label: s.navShop, href: `/site/${slug}/shop?locale=${locale}` }] : []),
     { key: "booking" as const, label: s.navBooking, href: `/site/${slug}/booking?locale=${locale}` },
     { key: "about" as const, label: s.navAbout, href: `/site/${slug}/about?locale=${locale}` },
     { key: "contact" as const, label: s.navContact, href: `/site/${slug}/contact?locale=${locale}` },

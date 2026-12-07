@@ -12,6 +12,12 @@ import type { Metadata } from "next";
 import { siteMetadata } from "@/lib/site-seo";
 import { salonJsonLd } from "@/lib/seo-salon";
 import { SITE, jsonLd } from "@/lib/seo";
+import { SiteSocialRow } from "@/components/site-social";
+import { SiteOfferCards, getRunningOffers } from "@/components/offers/site-offer-cards";
+import { getShopProducts } from "@/lib/shop-data";
+import { ShopProductCard } from "@/components/shop-product-card";
+import { EmbedProviders } from "@/app/embed/providers";
+import { siteExtraStrings } from "@/lib/site-extra-strings";
 
 const HERO_SLIDE_SLOTS = ["hero-slide-0", "hero-slide-1", "hero-slide-2", "hero-slide-3", "hero-slide-4"];
 const STAT_COLS: Record<number, string> = { 1: "sm:grid-cols-1", 2: "sm:grid-cols-2", 3: "sm:grid-cols-3", 4: "sm:grid-cols-4" };
@@ -81,6 +87,13 @@ export default async function BusinessSitePage({
   const s = siteStrings(locale);
   const prefix = sitePrefix(locale);
   const { label: statusLabel, status } = siteStatusLabel(locale, b);
+  const x = siteExtraStrings(locale);
+  const [offers, featured] = await Promise.all([
+    b._count.offerPages > 0 ? getRunningOffers(b.id, locale, 3) : Promise.resolve([]),
+    b._count.products > 0
+      ? getShopProducts(b.id).then((ps) => [...ps.filter((p) => p.featured), ...ps.filter((p) => !p.featured)].slice(0, 4))
+      : Promise.resolve([]),
+  ]);
 
   const imageUrl = (slot: string) => {
     const img = landing.images.find((i) => i.slot === slot);
@@ -154,6 +167,7 @@ export default async function BusinessSitePage({
                   {s.viewAllServices}
                 </a>
               </div>
+              <SiteSocialRow contact={b} onDark className="mt-6" />
               {(ratingChip || statusLabel) && (
                 <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-white/85">
                   {ratingChip}
@@ -184,6 +198,7 @@ export default async function BusinessSitePage({
                 secondaryLabel={s.viewAllServices}
               />
             </div>
+            <SiteSocialRow contact={b} className="mt-7 justify-center" />
             {ratingChip && <div className="mt-8 text-sm text-lp-muted">{ratingChip}</div>}
           </div>
         </section>
@@ -217,6 +232,7 @@ export default async function BusinessSitePage({
                     secondaryLabel={s.viewAllServices}
                   />
                 </div>
+                <SiteSocialRow contact={b} className="mt-7" />
                 {ratingChip && <div className="mt-10 text-sm text-lp-muted">{ratingChip}</div>}
               </div>
               <div className="relative mx-auto w-full max-w-md lg:max-w-none">
@@ -266,6 +282,23 @@ export default async function BusinessSitePage({
           </div>
         </div>
       </section>
+
+      {/* ---------- Offers ---------- */}
+      {offers.length > 0 && (
+        <section className="bg-lp-bg pt-20 sm:pt-28">
+          <div className="container">
+            <SectionHeading eyebrow={x.offersEyebrow} title={x.runningTitle} subtitle={x.offersText} />
+            <SiteOfferCards offers={offers} slug={slug} locale={locale} />
+            {b._count.offerPages > offers.length && (
+              <div className="mt-10 text-center">
+                <a href={`/site/${slug}/offers?locale=${locale}`} className="inline-flex items-center gap-2 border-b border-lp-gold pb-1 text-sm font-semibold text-lp-ink">
+                  {x.allOffers} <ArrowRight className="h-4 w-4" />
+                </a>
+              </div>
+            )}
+          </div>
+        </section>
+      )}
 
       {/* ---------- About ---------- */}
       {landing.introEnabled && (landing.introTitle || landing.introText || introImage) && (
@@ -512,6 +545,30 @@ export default async function BusinessSitePage({
                   </figcaption>
                 </figure>
               ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ---------- Featured products ---------- */}
+      {featured.length > 0 && (
+        <section className="bg-lp-bg py-20 sm:py-28">
+          <div className="container">
+            <SectionHeading eyebrow={x.shopEyebrow} title={x.featuredTitle} subtitle={x.shopText} />
+            <EmbedProviders requestedLocale={locale}>
+              <div className="grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4 lg:gap-x-8">
+                {featured.map((p) => (
+                  <ShopProductCard key={p.id} product={p} slug={slug} locale={locale} />
+                ))}
+              </div>
+            </EmbedProviders>
+            <div className="mt-12 text-center">
+              <a
+                href={`/site/${slug}/shop?locale=${locale}`}
+                className="inline-flex items-center gap-2 rounded-full border border-lp-ink/20 px-8 py-4 text-sm font-semibold text-lp-ink transition-colors hover:border-lp-ink"
+              >
+                {x.viewShop} <ArrowRight className="h-4 w-4" />
+              </a>
             </div>
           </div>
         </section>

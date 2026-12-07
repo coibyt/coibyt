@@ -17,6 +17,7 @@ export function SiteHeader({
   statusLabel,
   statusOpen,
   hasShop = false,
+  hasOffers = false,
 }: {
   locale: string;
   slug: string;
@@ -29,11 +30,12 @@ export function SiteHeader({
   statusLabel: string | null;
   statusOpen: boolean;
   hasShop?: boolean;
+  hasOffers?: boolean;
 }) {
   const s = siteStrings(locale);
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const links = siteNavLinks(locale, slug, hasShop);
+  const links = siteNavLinks(locale, slug, hasShop, hasOffers);
   const bookingHref = links.find((l) => l.key === "booking")!.href;
 
   useEffect(() => {

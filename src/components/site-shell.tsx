@@ -6,6 +6,8 @@ import { directionsUrl, openStatus, type SiteBusiness } from "@/lib/site-page";
 import { SiteHeader } from "@/components/site-header";
 import type { SiteNavKey } from "@/components/site-brand";
 import { SiteFooter, minutesToTime, type SiteBranch } from "@/components/site-footer";
+import { WhatsAppIcon, whatsAppHref } from "@/components/site-social";
+import { siteExtraStrings } from "@/lib/site-extra-strings";
 
 export function siteAddress(b: { addressLine: string | null; city: string | null }) {
   return [b.addressLine, b.city].filter(Boolean).join(", ") || null;
@@ -35,6 +37,9 @@ export function SiteShell({
   active,
   preview,
   children,
+  bookHref,
+  bookLabel,
+  theme,
 }: {
   locale: string;
   business: SiteBusiness;
@@ -42,14 +47,23 @@ export function SiteShell({
   active: SiteNavKey;
   preview: boolean;
   children: ReactNode;
+  /** Where the phone bar's main button goes (an offer page books on itself). */
+  bookHref?: string;
+  bookLabel?: string;
+  /** Colour theme when the page has its own (an offer page without a website). */
+  theme?: string | null;
 }) {
   const s = siteStrings(locale);
+  const x = siteExtraStrings(locale);
+  const wa = whatsAppHref(business.whatsapp);
+  const hasShop = business._count.products > 0;
+  const hasOffers = business._count.offerPages > 0;
   const address = siteAddress(business);
   const { status, label } = siteStatusLabel(locale, business);
-  const bookingHref = `/site/${business.slug}/booking?locale=${locale}`;
+  const bookingHref = bookHref ?? `/site/${business.slug}/booking?locale=${locale}`;
 
   return (
-    <div style={siteThemeStyle(business.landingPage?.theme)} className="min-h-screen bg-lp-bg pb-20 text-lp-ink antialiased sm:pb-0">
+    <div style={siteThemeStyle(business.landingPage?.theme ?? theme)} className="min-h-screen bg-lp-bg pb-24 text-lp-ink antialiased sm:pb-0">
       {preview && (
         <div className="flex items-center justify-center gap-2 bg-amber-400 px-4 py-2 text-center text-xs font-semibold text-amber-950">
           <Eye className="h-4 w-4 shrink-0" />
@@ -66,7 +80,8 @@ export function SiteShell({
         address={address}
         statusLabel={label}
         statusOpen={!!status?.open}
-        hasShop={business._count.products > 0}
+        hasShop={hasShop}
+        hasOffers={hasOffers}
       />
 
       <main>{children}</main>
@@ -84,28 +99,40 @@ export function SiteShell({
         hours={business.hours}
         todayWeekday={status?.weekday ?? null}
         branches={branches}
-        hasShop={business._count.products > 0}
+        hasShop={hasShop}
+        hasOffers={hasOffers}
       />
 
-      {/* Thumb-reach actions on phones. */}
+      {/* Thumb-reach actions on phones: book, call, WhatsApp. */}
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-lp-line bg-lp-bg/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur-xl sm:hidden">
-        <div className="flex gap-3">
+        <div className="flex items-center gap-3">
+          <a
+            href={bookingHref}
+            className="flex flex-1 items-center justify-center gap-2 rounded-full bg-lp-accent py-4 text-base font-semibold text-lp-accent-ink shadow-[0_10px_30px_-10px_rgb(var(--lp-accent)/0.8)]"
+          >
+            <CalendarCheck className="h-5 w-5" />
+            {bookLabel ?? x.book}
+          </a>
           {business.phone && (
             <a
               href={`tel:${business.phone}`}
-              className="flex flex-1 items-center justify-center gap-2 rounded-full border border-lp-line bg-lp-card py-3.5 text-sm font-semibold text-lp-ink"
+              aria-label={x.call}
+              className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-lp-gold/60 bg-lp-card text-lp-ink"
             >
-              <Phone className="h-4 w-4 text-lp-accent" />
-              {s.call}
+              <Phone className="h-5 w-5" />
             </a>
           )}
-          <a
-            href={bookingHref}
-            className="flex flex-[1.6] items-center justify-center gap-2 rounded-full bg-lp-accent py-3.5 text-sm font-semibold text-lp-accent-ink shadow-[0_10px_30px_-10px_rgb(var(--lp-accent)/0.8)]"
-          >
-            <CalendarCheck className="h-4 w-4" />
-            {s.bookNow}
-          </a>
+          {wa && (
+            <a
+              href={wa}
+              target="_blank"
+              rel="noopener"
+              aria-label={x.chat}
+              className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-lp-gold/60 bg-lp-card text-lp-ink"
+            >
+              <WhatsAppIcon className="h-6 w-6" />
+            </a>
+          )}
         </div>
       </div>
     </div>
