@@ -13,6 +13,7 @@ import { categoryName } from "@/lib/category-names";
 import { visitorCountry } from "@/lib/visitor-country";
 import { directoryHrefForCategory, langOf } from "@/lib/listings";
 import { HomeMap } from "@/components/listings/home-map";
+import { MAP_START, mapCountryFor } from "@/lib/listings/map-country";
 import { homeCities } from "@/lib/listings/home-cities";
 import { ArrowRight, CalendarCheck, Check, MessageCircle, ShieldCheck, Sparkles, Store } from "lucide-react";
 import { OpenSupportButton, SupportLauncher } from "@/components/support-launcher";
@@ -122,8 +123,8 @@ export default async function HomePage({
       {/* VaraaAi's map of the directory salons: opens when scrolled to (owner, 2026-12-02). */}
       <HomeMap
         locale={locale}
-        initial={country === "FI" ? "fi" : country === "DE" ? "berlin" : "vn"}
-        country={country}
+        initial={MAP_START[mapCountryFor(country, locale) ?? "VN"]}
+        country={mapCountryFor(country)}
         cities={homeCities(langOf(locale))}
       />
 

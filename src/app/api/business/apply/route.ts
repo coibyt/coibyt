@@ -4,7 +4,8 @@ import bcrypt from "bcryptjs";
 import { ACTIVE_BUSINESS_COOKIE } from "@/lib/current-business";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
-import { businessApplicationSchema, businessApplicationWithAccountSchema } from "@/lib/validations";
+import { businessApplicationSchema, businessApplicationWithAccountSchema, businessQuickApplySchema } from "@/lib/validations";
+import { clientIp, rateLimit } from "@/lib/rate-limit";
 import { currencyForCountry, timezoneForCountry } from "@/lib/countries";
 import { slugify } from "@/lib/slugify";
 import { sendVerificationEmail } from "@/lib/email-verification";
@@ -46,6 +47,34 @@ export async function POST(req: Request) {
     ownerEmail = user.email;
     ownerLocale = user.locale;
     ownerEmailVerified = user.emailVerified;
+  } else if (body?.quick === true) {
+    // The 3-field sign-up of the salon-owner page: salon name, email and
+    // password. The owner's name starts as the salon's, the category as nails
+    // and the address empty; the dashboard asks for the rest.
+    if (!rateLimit(`quick-apply:${await clientIp()}`, 10, 60 * 60_000)) {
+      return NextResponse.json({ error: "RATE_LIMIT" }, { status: 429 });
+    }
+    const parsed = businessQuickApplySchema.safeParse(body);
+    if (!parsed.success) {
+      return NextResponse.json({ error: parsed.error.flatten() }, { status: 400 });
+    }
+    const { name, email, password, country, locale } = parsed.data;
+    if (await prisma.user.findUnique({ where: { email } })) {
+      return NextResponse.json({ error: "EMAIL_IN_USE" }, { status: 409 });
+    }
+    const category =
+      (await prisma.category.findUnique({ where: { slug: "nails" }, select: { id: true } })) ??
+      (await prisma.category.findFirstOrThrow({ select: { id: true } }));
+    businessInput = { name, country, categoryId: category.id } as z.infer<typeof businessApplicationSchema>;
+
+    const newUser = await prisma.user.create({
+      data: { name, email, password: await bcrypt.hash(password, 12), ...(locale ? { locale } : {}) },
+    });
+    ownerId = newUser.id;
+    ownerName = newUser.name;
+    ownerEmail = newUser.email;
+    ownerLocale = newUser.locale;
+    ownerEmailVerified = newUser.emailVerified;
   } else {
     // A visitor with no account yet can apply directly — the extra
     // name/email/password fields create their user row in this same
