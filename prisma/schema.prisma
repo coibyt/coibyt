@@ -2806,6 +2806,8 @@ model WikiAreaPost {
   title       String    @db.VarChar(255)
   metaTitle   String    @db.VarChar(255)
   description String    @db.VarChar(400)
+  /// Photo at the top of the post and on its card (site path under public/wiki/khu-vuc/); null = the chapter banner.
+  image       String?   @db.VarChar(255)
   /// WikiAreaBody (src/lib/wiki-areas/types.ts).
   body        Json
   position    Int       @default(0)

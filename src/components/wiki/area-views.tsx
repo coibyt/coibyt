@@ -22,7 +22,8 @@ const CHAPTER: Record<ServiceSlug, WikiCategoryId> = {
 };
 
 /** The picture of a post: the wiki chapter's banner of its kind of service. */
-export function areaImage(marketId: string, service: string) {
+export function areaImage(marketId: string, service: string, own?: string | null) {
+  if (own) return own;
   const m = MARKETS[marketId as MarketId];
   const kind = m && service in m.services ? kindOf(m, service) : "kampaamo";
   return wikiCategory(CHAPTER[kind]).image;
@@ -34,7 +35,7 @@ export function AreaPostCard({ p, lang }: { p: PostCard; lang: AreaLocale }) {
   return (
     <Link href={areaPostPath(lang, p.slug, AREA_HUB_SLUG[lang])} className="group flex h-full flex-col overflow-hidden rounded-3xl bg-white shadow-card ring-1 ring-ink-100 transition hover:-translate-y-0.5 hover:shadow-popover">
       <span className="relative block aspect-[16/9] overflow-hidden bg-primary-50">
-        <Image src={areaImage(p.marketId, p.service)} alt="" fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="object-cover transition duration-500 group-hover:scale-[1.04]" />
+        <Image src={areaImage(p.marketId, p.service, p.image)} alt={p.image ? p.title : ""} fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="object-cover transition duration-500 group-hover:scale-[1.04]" />
       </span>
       <span className="flex flex-1 flex-col p-4 sm:p-5">
         <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#8a6a2a]">
@@ -102,7 +103,7 @@ export function AreaHubView({ lang, posts }: { lang: AreaLocale; posts: PostCard
 }
 
 /** One post: the stored text, with the area's salons read live from the directory. */
-export async function AreaPostView({ lang, locale, post, related }: { lang: AreaLocale; locale: string; post: { title: string; marketId: string; service: string; place: string; publishAt: Date | null; body: WikiAreaBody }; related: PostCard[] }) {
+export async function AreaPostView({ lang, locale, post, related }: { lang: AreaLocale; locale: string; post: { title: string; marketId: string; service: string; place: string; image: string | null; publishAt: Date | null; body: WikiAreaBody }; related: PostCard[] }) {
   const a = AREA_STRINGS[lang];
   // Prices in the post's own language, like its text.
   const live = await areaSalons(post.marketId, post.service, post.place, lang);
@@ -122,7 +123,7 @@ export async function AreaPostView({ lang, locale, post, related }: { lang: Area
   return (
     <div className="overflow-x-clip">
       <section className="relative isolate overflow-hidden bg-[#1a1326] text-white">
-        <Image src={areaImage(post.marketId, post.service)} alt="" fill priority sizes="100vw" className="-z-20 object-cover object-right opacity-50" />
+        <Image src={areaImage(post.marketId, post.service, post.image)} alt={post.image ? post.title : ""} fill priority sizes="100vw" className={`-z-20 object-cover object-right ${post.image ? "opacity-45" : "opacity-50"}`} />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#1a1326] via-[#1a1326]/90 to-[#1a1326]/40" />
         <div className="container pb-12 pt-5 sm:pb-14 sm:pt-7">
           <Crumbs lang={lang} last={post.title} hubLink />

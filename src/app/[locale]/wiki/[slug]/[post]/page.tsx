@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const x = await load(params);
   if (!x) return {};
   const { p, url } = x;
-  const image = { url: absoluteUrl(areaImage(p.marketId, p.service))!, width: 1600, height: 900, alt: p.title };
+  const image = { url: absoluteUrl(areaImage(p.marketId, p.service, p.image))!, width: 1600, height: 900, alt: p.title };
   return {
     title: { absolute: p.metaTitle },
     description: p.description,
@@ -49,7 +49,7 @@ export default async function AreaPostPage({ params }: { params: Params }) {
     "@type": "Article",
     headline: p.title,
     description: p.description,
-    image: [absoluteUrl(areaImage(p.marketId, p.service))],
+    image: [absoluteUrl(areaImage(p.marketId, p.service, p.image))],
     datePublished: p.publishAt?.toISOString(),
     dateModified: p.updatedAt > (p.publishAt ?? p.updatedAt) ? p.updatedAt.toISOString() : p.publishAt?.toISOString(),
     inLanguage: lang,

@@ -14,7 +14,7 @@ export async function liveAreaPosts(locale: AreaLocale, take?: number) {
       where: { locale, ...live() },
       orderBy: { publishAt: "desc" },
       take,
-      select: { slug: true, title: true, description: true, marketId: true, service: true, place: true, publishAt: true, updatedAt: true },
+      select: { slug: true, title: true, description: true, image: true, marketId: true, service: true, place: true, publishAt: true, updatedAt: true },
     });
   } catch {
     return [];

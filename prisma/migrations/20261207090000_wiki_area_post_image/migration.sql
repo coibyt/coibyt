@@ -1,0 +1,1 @@
+ALTER TABLE `WikiAreaPost` ADD COLUMN `image` VARCHAR(255) NULL;
