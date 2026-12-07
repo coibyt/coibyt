@@ -1,6 +1,6 @@
 /** The chapters of the Wiki. Each one gathers the articles written from one
  * or more Academy courses and links back to those courses. */
-import { l3, type L3 } from "@/lib/academy/types";
+import { l3, pick, type L3 } from "@/lib/academy/types";
 import type { WikiCategoryId } from "@/lib/wiki/types";
 
 export interface WikiCategory {
@@ -22,7 +22,14 @@ export interface WikiCategory {
   courses: string[];
   /** Slugs of the matching course pages: /academy/khoa-hoc/<slug>. */
   coursePages: string[];
+  /** The German texts (the Academy itself has no German, so they are kept apart from the L3 fields). */
+  de: Record<CategoryText, string>;
 }
+
+type CategoryText = "slug" | "name" | "title" | "blurb" | "intro" | "metaTitle";
+
+/** A chapter text in the wiki language `lang` (vi, en, fi or de). */
+export const catText = (c: WikiCategory, field: CategoryText, lang: string) => (lang === "de" ? c.de[field] : pick(c[field], lang));
 
 export const WIKI_CATEGORIES: WikiCategory[] = [
   {
@@ -44,6 +51,14 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
     image: "/academy/khoa-hoc/hoc-nail-online.jpg",
     courses: ["p-nail"],
     coursePages: ["hoc-nail-online"],
+    de: {
+      slug: "nageldesign",
+      name: "Nageldesign",
+      title: "Nageldesign-Wissen: Gellack, Aufbaugel, Acryl und Verlängerungen",
+      blurb: "Gellack, Ablösen, Aufbaugel, Acryl, Verlängerungen, French und Nagelpflege.",
+      intro: "Diese Artikel entstehen aus den Lektionen des Nagelkurses der VaraaAi Academy. Zu jedem Thema gibt es zwei Artikel: einer erklärt, warum die Arbeit so gemacht wird, der andere führt Schritt für Schritt durch die Ausführung. Lesen, das Video auf der Seite ansehen und an Tips üben, bevor Sie an Kundinnen arbeiten.",
+      metaTitle: "Nageldesign-Wissen: Gellack, Acryl, Verlängerungen",
+    },
   },
   {
     id: "lash",
@@ -64,6 +79,14 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
     image: "/academy/khoa-hoc/hoc-noi-mi-online.jpg",
     courses: ["p-lash"],
     coursePages: ["hoc-noi-mi-online"],
+    de: {
+      slug: "wimpern",
+      name: "Wimpern",
+      title: "Wimpern-Wissen: Classic, Volumen, Hybrid und Wimpernlifting",
+      blurb: "Vorbereitung, Classic, Volumen, Hybrid, Lash Mapping, Auffüllen, Entfernen und Lifting.",
+      intro: "Wimpernverlängerung findet direkt am Auge der Kundin statt, deshalb kommt das Wissen vor der Hand. Dieses Kapitel schreibt die Lektionen des Wimpernkurses aus: Vorbereitung, Wahl von Länge, Biegung und Stärke, der Umgang mit Kleber und die Fälle, in denen man eine Behandlung ablehnt. Zu jedem Artikel gehört das Lektionsvideo.",
+      metaTitle: "Wimpern-Wissen: Classic, Volumen, Hybrid, Lifting",
+    },
   },
   {
     id: "hair",
@@ -84,6 +107,14 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
     image: "/academy/khoa-hoc/hoc-cat-toc-online.jpg",
     courses: ["p-hair"],
     coursePages: ["hoc-cat-toc-online"],
+    de: {
+      slug: "friseur",
+      name: "Friseur",
+      title: "Friseur-Wissen: Herren- und Damenschnitte, Fade, Stufen, Pony und Föhnen",
+      blurb: "Beratung, Abteilen, Herrenschnitt, Fade, Bob, Stufenschnitt, Pony und Föhnen.",
+      intro: "Ein guter Haarschnitt beginnt mit der Beratung und dem Abteilen, erst danach mit der Schere. Dieses Kapitel schreibt den Friseurkurs aus: Herrenschnitt, Fade, Bob, Stufenschnitt, Pony und Föhnen, jeweils mit dem Video der Lektion.",
+      metaTitle: "Friseur-Wissen: Schnitte, Fade, Stufen, Föhnen",
+    },
   },
   {
     id: "spa",
@@ -104,6 +135,14 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
     image: "/academy/khoa-hoc/hoc-spa-cham-soc-da.jpg",
     courses: ["p-spa"],
     coursePages: ["hoc-spa-cham-soc-da"],
+    de: {
+      slug: "spa-hautpflege",
+      name: "Spa & Hautpflege",
+      title: "Spa- und Hautpflege-Wissen: Hautanalyse, Gesichtsbehandlung, Massage, Waxing",
+      blurb: "Hautanalyse, Gesichtsbehandlung, Gesichts- und Körpermassage, Waxing, Hand- und Fußpflege.",
+      intro: "Spa-Arbeit heißt, sich um die Haut und den Körper eines anderen Menschen zu kümmern, deshalb steht am Anfang immer das Hinsehen und Nachfragen. Dieses Kapitel schreibt den Kurs Spa und Hautpflege aus: Hautanalyse, Gesichtsbehandlung, Gesichts- und Körpermassage, Waxing sowie Hand- und Fußpflege, mit den Fällen, in denen man nicht behandelt.",
+      metaTitle: "Spa und Hautpflege: Gesichtsbehandlung, Massage, Waxing",
+    },
   },
   {
     id: "safety",
@@ -124,6 +163,14 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
     image: "/academy/khoa-hoc/ve-sinh-an-toan-salon.jpg",
     courses: ["p-safety"],
     coursePages: ["ve-sinh-an-toan-salon"],
+    de: {
+      slug: "hygiene-sicherheit",
+      name: "Hygiene & Sicherheit",
+      title: "Hygiene und Sicherheit im Kosmetikstudio",
+      blurb: "Instrumente desinfizieren, Händehygiene, Handschuhe, Allergien und Zwischenfälle.",
+      intro: "Ein sauberes, sicheres Studio hält Kundinnen länger als jede Aktion. Dieses Kapitel schreibt die Lektionen zu Hygiene und Sicherheit aus: Instrumente nach jeder Kundin, Händewaschen und Handschuhe, Allergien auf Chemikalien, wann man nicht behandelt und was bei einem Zwischenfall zu tun ist. Die Vorschriften unterscheiden sich je nach Land und Stadt, fragen Sie deshalb bei der zuständigen Behörde nach.",
+      metaTitle: "Hygiene und Sicherheit im Nagel-, Wimpern- und Kosmetikstudio",
+    },
   },
   {
     id: "salon",
@@ -144,6 +191,14 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
     image: "/academy/khoa-hoc/quan-ly-salon-hang-ngay.jpg",
     courses: ["o-start", "o-daily", "o-grow"],
     coursePages: ["mo-salon-dat-lich-online", "quan-ly-salon-hang-ngay", "mo-rong-chuoi-salon"],
+    de: {
+      slug: "salonmanagement",
+      name: "Salonmanagement",
+      title: "Salonmanagement: Termine, Team, Umsatz und Lager",
+      blurb: "Salon bei VaraaAi einrichten, Leistungen, Team, Kalender, Kasse, Umsatz und Lager.",
+      intro: "Ein Kapitel für Saloninhaber: den Salon online bringen, damit rund um die Uhr gebucht werden kann, Leistungen, Team und Öffnungszeiten einrichten und den Alltag mit Kalender, Kasse, Umsatz und Lager führen. Die Artikel folgen den Lektionen für Inhaber in der VaraaAi Academy und zeigen jeden Schritt in der kostenlosen Software VaraaAi.",
+      metaTitle: "Salonmanagement: Termine, Team, Umsatz",
+    },
   },
   {
     id: "marketing",
@@ -164,6 +219,14 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
     image: "/academy/khoa-hoc/thu-hut-khach-cho-salon.jpg",
     courses: ["o-reach", "o-retain"],
     coursePages: ["thu-hut-khach-cho-salon", "giu-chan-khach-hang-salon"],
+    de: {
+      slug: "salonmarketing",
+      name: "Marketing & Kundenbindung",
+      title: "Salonmarketing: neue Kundinnen gewinnen und Stammkundinnen halten",
+      blurb: "Buchungslink, QR-Plakate, Preislisten, Website, Treuekarten, Gutscheine und E-Mails.",
+      intro: "Neue Kundinnen kommen über viele Wege: Google, Facebook, das Plakat an der Tür, die Empfehlung einer Stammkundin. Dieses Kapitel zeigt, was ein kleiner Salon selbst tun kann: den Buchungslink teilen, QR-Plakate drucken, eine Preisliste erstellen, eine Website öffnen, Treuekarten ausgeben, Gutscheine verkaufen und Kundinnen per E-Mail erreichen.",
+      metaTitle: "Salonmarketing: Neukunden und Kundenbindung",
+    },
   },
   {
     id: "booking",
@@ -184,6 +247,14 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
     image: "/academy/khoa-hoc/huong-dan-dat-lich-lam-dep.jpg",
     courses: ["c-start", "c-bookings", "c-perks"],
     coursePages: ["huong-dan-dat-lich-lam-dep", "quan-ly-lich-hen-lam-dep", "the-thanh-vien-the-qua-tang"],
+    de: {
+      slug: "buchungsratgeber",
+      name: "Online buchen",
+      title: "Beauty-Termine online buchen: so geht es",
+      blurb: "Salon finden, buchen, Termin ändern oder absagen, Nachrichten, Kundenkarten und Gutscheine.",
+      intro: "Ein Kapitel für Kundinnen und Kunden: einen Salon in der Nähe finden, Nägel, Haare, Wimpern oder Spa in einer Minute buchen, Termine prüfen und absagen, dem Salon schreiben sowie Kundenkarten und Gutscheine nutzen. Zu jedem Artikel gehört ein Video, aufgenommen auf den echten Bildschirmen.",
+      metaTitle: "Beauty-Termine online buchen",
+    },
   },
   {
     id: "tips",
@@ -204,6 +275,14 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
     image: "/academy/khoa-hoc/kien-thuc-noi-mi-lam-mong.jpg",
     courses: ["c-moja-beauty"],
     coursePages: ["kien-thuc-noi-mi-lam-mong"],
+    de: {
+      slug: "beauty-tipps",
+      name: "Beauty-Tipps",
+      title: "Tipps zu Wimpern, Nägeln und Brauen: wissen, was man bucht",
+      blurb: "Wimpernstile und Biegungen, Gel oder BIAB, Nagelformen, Brauen und Pflege zu Hause.",
+      intro: "Ein Kapitel für alle, die Beauty-Behandlungen buchen: welcher Wimpernstil und welche Biegung zu Ihren Augen passt, wie sich Gel von BIAB unterscheidet, warum Gelnägel sich lösen und wie man Wimpern und Brauen zu Hause pflegt. Die Artikel beruhen auf dem kurzen Kurs des Salons Moja Beauty in Helsinki in der VaraaAi Academy, jeweils mit Video.",
+      metaTitle: "Tipps zu Wimpern, Nägeln und Brauen",
+    },
   },
 ];
 

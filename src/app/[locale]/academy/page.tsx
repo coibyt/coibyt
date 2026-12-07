@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { catText } from "@/lib/wiki/categories";
 import { AcademyHub } from "@/components/academy/academy-hub";
 import { bridgeCards, catalogue, courseCards, liveLessons } from "@/lib/academy";
 import { AcademyCatalogue } from "@/components/academy/academy-catalogue";
@@ -88,7 +89,7 @@ export default async function AcademyPage({ params }: { params: Params }) {
               {wikiChapters.map(({ category, articles }) => (
                 <li key={category.id}>
                   <Link href={`/wiki/${categorySlug(category, locale)}`} className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1.5 text-sm font-semibold ring-1 ring-white/15 transition hover:bg-white/20">
-                    {pick(category.name, wikiLang)}
+                    {catText(category, "name", wikiLang)}
                     <span className="text-xs text-[#e8d3a6]">{articles.length}</span>
                   </Link>
                 </li>

@@ -1,5 +1,6 @@
 /** The Wiki's part of /sitemap.xml and /llms.txt. Each page is listed in the
  * languages it is actually written in, with hreflang links between them. */
+import { catText } from "@/lib/wiki/categories";
 import type { MetadataRoute } from "next";
 import { pick } from "@/lib/academy/types";
 import { SITE, localizedUrl } from "@/lib/seo";
@@ -31,7 +32,7 @@ export function wikiSitemap(): Entry[] {
   for (const l of locales)
     for (const { category, articles } of liveCategories(l)) {
       const c = chapters.get(category.id) ?? { id: category.id, langs: {}, image: category.image, updated: "" };
-      c.langs[l] = localizedUrl(l, `/wiki/${pick(category.slug, l)}`);
+      c.langs[l] = localizedUrl(l, `/wiki/${catText(category, "slug", l)}`);
       c.updated = articles.reduce((d, a) => (a.updated > d ? a.updated : d), c.updated);
       chapters.set(category.id, c);
     }
@@ -61,7 +62,7 @@ export function wikiLlmsLines(): string[] {
   if (!locales.length) return [];
   // English first when it exists (llms.txt is written in English), then Vietnamese, where every article starts.
   const order = [...locales].sort((a, b) => (a === "en" ? -1 : b === "en" ? 1 : a === "vi" ? -1 : b === "vi" ? 1 : 0));
-  const names: Record<string, string> = { vi: "Vietnamese", en: "English", fi: "Finnish" };
+  const names: Record<string, string> = { vi: "Vietnamese", en: "English", fi: "Finnish", de: "German" };
   const lines = [
     "## VaraaAi Wiki (knowledge base)",
     "Long-form articles written from the VaraaAi Academy lessons: nail, lash, hair and spa craft, salon hygiene and safety, salon management and marketing, and how customers book. Each article has step-by-step instructions, pictures, an FAQ and the lesson video.",
@@ -69,7 +70,7 @@ export function wikiLlmsLines(): string[] {
   for (const l of order) {
     lines.push("", `### Articles in ${names[l]}`, `- [VaraaAi Wiki](${localizedUrl(l, "/wiki")}): all chapters and the newest articles`);
     for (const { category, articles } of liveCategories(l)) {
-      lines.push(`- [${pick(category.name, l)}](${localizedUrl(l, `/wiki/${pick(category.slug, l)}`)}): ${pick(category.blurb, l)}`);
+      lines.push(`- [${catText(category, "name", l)}](${localizedUrl(l, `/wiki/${catText(category, "slug", l)}`)}): ${catText(category, "blurb", l)}`);
       for (const a of articles) {
         const video = articleVideo(a);
         lines.push(`  - [${a.title}](${localizedUrl(l, wikiPath(a))}): ${a.excerpt}${video ? ` (lesson video ${Math.round(video.video.seconds / 60)} min)` : ""}`);

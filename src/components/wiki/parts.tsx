@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { catText } from "@/lib/wiki/categories";
 import type { ReactNode } from "react";
 import { AlertTriangle, BookOpen, Clock, Info, Lightbulb, PlayCircle } from "lucide-react";
 import { Link } from "@/i18n/navigation";
@@ -166,7 +167,7 @@ export function Block({ block, lang = "vi" }: { block: WikiBlock; lang?: string 
 export function cardMeta(a: WikiArticle) {
   const lesson = findLesson(a.lesson);
   return {
-    category: pick(wikiCategory(a.category).name, a.locale),
+    category: catText(wikiCategory(a.category), "name", a.locale),
     style: lesson?.style ?? null,
     minutes: readMinutes(a),
     video: lesson?.video ? fmtDuration(lesson.video.seconds) : null,

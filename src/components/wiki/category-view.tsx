@@ -4,7 +4,7 @@ import { Link } from "@/i18n/navigation";
 import { courseSeoBySlug } from "@/lib/academy/course-pages";
 import { pick } from "@/lib/academy/types";
 import { categoryArticles, categorySlug, contentLocale, liveCategories } from "@/lib/wiki";
-import type { WikiCategory } from "@/lib/wiki/categories";
+import { catText, type WikiCategory } from "@/lib/wiki/categories";
 import { wikiStrings } from "@/lib/wiki/strings";
 import { ArticleCard, SERIF } from "@/components/wiki/parts";
 
@@ -31,12 +31,12 @@ export function CategoryView({ category, locale }: { category: WikiCategory; loc
               {s.wiki}
             </Link>
             <ChevronRight className="h-3.5 w-3.5" aria-hidden />
-            <span className="text-[#e8d3a6]">{pick(category.name, lang)}</span>
+            <span className="text-[#e8d3a6]">{catText(category, "name", lang)}</span>
           </nav>
           <div className="mt-8 max-w-3xl">
             <p className="text-sm font-bold text-[#e8d3a6]">{s.articles(articles.length)}</p>
-            <h1 className={`${SERIF} mt-3 text-[2rem] font-bold leading-[1.16] sm:text-5xl sm:leading-[1.12]`}>{pick(category.title, lang)}</h1>
-            <p className="mt-5 text-base leading-relaxed text-white/80 sm:text-lg">{pick(category.intro, lang)}</p>
+            <h1 className={`${SERIF} mt-3 text-[2rem] font-bold leading-[1.16] sm:text-5xl sm:leading-[1.12]`}>{catText(category, "title", lang)}</h1>
+            <p className="mt-5 text-base leading-relaxed text-white/80 sm:text-lg">{catText(category, "intro", lang)}</p>
           </div>
         </div>
       </section>
@@ -64,7 +64,7 @@ export function CategoryView({ category, locale }: { category: WikiCategory; loc
               {courses.map((c) => (
                 <li key={c.slug}>
                   <Link href={`/academy/khoa-hoc/${c.slug}`} className="group flex h-full items-center gap-3 rounded-2xl bg-white/[0.07] p-4 ring-1 ring-white/15 transition hover:bg-white/[0.12] hover:ring-[#e8d3a6]/60">
-                    <span className="min-w-0 flex-1 text-[15px] font-bold leading-snug">{pick(c.metaTitle, lang)}</span>
+                    <span className="min-w-0 flex-1 text-[15px] font-bold leading-snug">{pick(c.metaTitle, lang === "de" ? "en" : lang)}</span>
                     <ArrowRight className="h-4 w-4 shrink-0 text-[#e8d3a6]" aria-hidden />
                   </Link>
                 </li>
@@ -81,7 +81,7 @@ export function CategoryView({ category, locale }: { category: WikiCategory; loc
             {others.map(({ category: c, articles: list }) => (
               <li key={c.id}>
                 <Link href={`/wiki/${categorySlug(c, locale)}`} className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-bold text-ink-900 ring-1 ring-ink-100 transition hover:ring-[#e8d3a6]">
-                  {pick(c.name, lang)}
+                  {catText(c, "name", lang)}
                   <span className="text-xs font-semibold text-ink-400">{list.length}</span>
                 </Link>
               </li>

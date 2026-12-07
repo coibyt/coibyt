@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { catText } from "@/lib/wiki/categories";
 import { ArrowLeft, ArrowRight, BookOpen, CalendarDays, Check, ChevronDown, ChevronRight, GraduationCap, ListOrdered, PlayCircle, ShieldAlert } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { fmtDuration } from "@/lib/academy/progress";
@@ -32,7 +33,8 @@ export function ArticleView({ article }: { article: WikiArticle }) {
   const coursePage = lesson ? courseSeoById(lesson.course)?.slug : null;
   const howTo = article.howTo;
   const howToId = howTo?.id ?? "cac-buoc";
-  const notice = lesson?.notice ? pick(lesson.notice, lang) : null;
+  // The lesson's own safety note exists in vi/en/fi; a German article carries its caveats in its own text.
+  const notice = lesson?.notice && lang !== "de" ? pick(lesson.notice, lang) : null;
   const isCraft = ["nail", "lash", "hair", "spa", "safety"].includes(article.category);
 
   // Table of contents in reading order: the sections, with the steps where they sit.
@@ -113,7 +115,7 @@ export function ArticleView({ article }: { article: WikiArticle }) {
             </Link>
             <ChevronRight className="h-3.5 w-3.5" aria-hidden />
             <Link href={`/wiki/${categorySlug(category, lang)}`} className="text-[#e8d3a6] hover:text-white">
-              {pick(category.name, lang)}
+              {catText(category, "name", lang)}
             </Link>
           </nav>
           <div className="mx-auto mt-8 max-w-3xl lg:mx-0 lg:max-w-4xl">
@@ -399,7 +401,7 @@ export function ArticleView({ article }: { article: WikiArticle }) {
           <div className="flex flex-wrap items-end justify-between gap-2">
             <h2 className={`${SERIF} text-2xl font-bold text-ink-900 sm:text-[2rem]`}>{s.related}</h2>
             <Link href={`/wiki/${categorySlug(category, lang)}`} className="inline-flex items-center gap-1 text-sm font-bold text-primary-600 hover:text-primary-800">
-              {pick(category.name, lang)}
+              {catText(category, "name", lang)}
               <ArrowRight className="h-4 w-4" aria-hidden />
             </Link>
           </div>
