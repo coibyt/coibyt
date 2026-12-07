@@ -1,0 +1,161 @@
+import type { Metadata } from "next";
+import { Suspense } from "react";
+import { notFound } from "next/navigation";
+import { ChevronLeft, Clock } from "lucide-react";
+import { prisma } from "@/lib/prisma";
+import { formatMoney } from "@/lib/money";
+import { getSiteBranches } from "@/lib/site-branches";
+import { resolveSiteLocale, siteAccess, SITE_BUSINESS_SELECT } from "@/lib/site-page";
+import { SiteShell } from "@/components/site-shell";
+import { EmbedProviders } from "@/app/embed/providers";
+import { BookingWidget } from "@/components/booking-widget";
+import { AffiliateCookieSetter } from "@/components/affiliate-cookie-setter";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string; serviceId: string }>;
+}): Promise<Metadata> {
+  const { slug, serviceId } = await params;
+  const service = await prisma.service.findFirst({
+    where: { id: serviceId, business: { slug }, active: true },
+    select: { name: true, business: { select: { name: true } } },
+  });
+  if (!service) return {};
+  return { title: `${service.name} | ${service.business.name}`, robots: { index: false } };
+}
+
+/** Booking inside the salon's own website: the same booking flow as the
+ * VaraaAi page, but the salon's header, menu, colours and footer stay. */
+export default async function SiteBookServicePage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ slug: string; serviceId: string }>;
+  searchParams: Promise<{ locale?: string; extra?: string; date?: string; time?: string; staff?: string }>;
+}) {
+  const { slug, serviceId } = await params;
+  const { locale: rawLocale, extra, date, time, staff } = await searchParams;
+  const extraServiceIds = extra?.split(",").filter(Boolean) ?? [];
+
+  const business = await prisma.business.findUnique({ where: { slug }, select: SITE_BUSINESS_SELECT });
+  const { preview } = await siteAccess(business);
+  const b = business!;
+  const locale = resolveSiteLocale(rawLocale, b.defaultLocale);
+
+  const [branches, booking, service, extraServices] = await Promise.all([
+    getSiteBranches(b.ownerId),
+    prisma.business.findUnique({
+      where: { id: b.id },
+      select: {
+        timezone: true,
+        bankName: true,
+        bankAccountNumber: true,
+        bankAccountName: true,
+        bankBic: true,
+        cancellationPolicy: true,
+        cancellationWindowHours: true,
+      },
+    }),
+    prisma.service.findFirst({
+      where: { id: serviceId, businessId: b.id, active: true },
+      include: {
+        staff: {
+          include: { staff: { include: { avatar: { select: { id: true, updatedAt: true } } } } },
+        },
+        addOns: { where: { addOn: { active: true } }, include: { addOn: true } },
+      },
+    }),
+    extraServiceIds.length
+      ? prisma.service.findMany({
+          where: { id: { in: extraServiceIds }, businessId: b.id, active: true },
+          select: { id: true, name: true, priceCents: true, durationMin: true },
+        })
+      : Promise.resolve([]),
+  ]);
+  if (!service || !booking) notFound();
+
+  const staffOptions = service.staff.filter((s) => s.staff.active);
+  const back = locale === "vi" ? "Tất cả dịch vụ" : locale === "fi" ? "Kaikki palvelut" : "All services";
+
+  return (
+    <SiteShell locale={locale} business={b} branches={branches} active="booking" preview={preview} hideMobileBar>
+      <EmbedProviders requestedLocale={locale}>
+        <div className="bg-lp-bg">
+          <div className="container max-w-3xl pb-16 pt-8 sm:pt-12">
+            <Suspense fallback={null}>
+              <AffiliateCookieSetter businessId={b.id} />
+            </Suspense>
+            <a
+              href={`/site/${slug}/booking?locale=${locale}`}
+              className="mb-5 inline-flex items-center gap-1 text-sm font-medium text-lp-muted hover:text-lp-accent"
+            >
+              <ChevronLeft className="h-4 w-4" />
+              {back}
+            </a>
+            <div className="relative mb-6 overflow-hidden rounded-[2rem] bg-lp-deep p-6 text-lp-deep-ink shadow-xl sm:p-8">
+              <div className="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full bg-lp-accent/30 blur-3xl" />
+              <div className="pointer-events-none absolute inset-3 rounded-[1.6rem] border border-lp-gold/25" />
+              <div className="relative flex items-center gap-4">
+                <div className="min-w-0 flex-1">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.3em] text-lp-gold">{b.name}</p>
+                  <h1 className="mt-2 font-serif text-2xl font-medium leading-tight sm:text-3xl">{service.name}</h1>
+                  <p className="mt-2 inline-flex items-center gap-1 text-sm opacity-80">
+                    <Clock className="h-3.5 w-3.5" />
+                    {service.durationMin} min
+                  </p>
+                </div>
+                <span className="shrink-0 font-serif text-2xl text-lp-gold sm:text-3xl">
+                  {formatMoney(service.priceCents, service.currency, locale)}
+                </span>
+              </div>
+            </div>
+
+            <BookingWidget
+              businessSlug={slug}
+              service={{
+                id: service.id,
+                name: service.name,
+                priceCents: service.priceCents,
+                depositCents: service.depositCents,
+                currency: service.currency,
+                durationMin: service.durationMin,
+              }}
+              staffOptions={staffOptions.map((link) => ({
+                id: link.staff.id,
+                name: link.staff.name,
+                avatarUrl: link.staff.avatar
+                  ? `/api/staff-avatar/${link.staff.id}?v=${link.staff.avatar.updatedAt.getTime()}`
+                  : null,
+                priceCentsOverride: link.priceCentsOverride,
+                durationMinOverride: link.durationMinOverride,
+                staffMessage: link.staff.staffMessage,
+                videoUrls: Array.isArray(link.staff.videoUrls) ? (link.staff.videoUrls as string[]) : [],
+              }))}
+              addOnOptions={service.addOns.map((link) => ({
+                id: link.addOn.id,
+                name: link.addOn.name,
+                priceCents: link.addOn.priceCents,
+                durationMin: link.addOn.durationMin,
+              }))}
+              extraServices={extraServices}
+              bankInfo={{
+                bankName: booking.bankName,
+                bankAccountNumber: booking.bankAccountNumber,
+                bankAccountName: booking.bankAccountName,
+                bankBic: booking.bankBic,
+              }}
+              cancellationPolicy={booking.cancellationPolicy}
+              cancellationWindowHours={booking.cancellationWindowHours}
+              locale={locale}
+              businessTimezone={booking.timezone}
+              initialDate={date}
+              initialTime={time}
+              initialStaffId={staff}
+            />
+          </div>
+        </div>
+      </EmbedProviders>
+    </SiteShell>
+  );
+}

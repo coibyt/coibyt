@@ -2,7 +2,7 @@ import Image from "next/image";
 import { ArrowRight, ArrowUpRight, CalendarCheck, Clock, Quote, Sparkles, Users } from "lucide-react";
 import { prisma } from "@/lib/prisma";
 import { formatMoney } from "@/lib/money";
-import { siteStrings, sitePrefix } from "@/lib/site-content";
+import { siteStrings } from "@/lib/site-content";
 import { getSiteBranches } from "@/lib/site-branches";
 import { resolveSiteLocale, siteAccess, SITE_BUSINESS_SELECT } from "@/lib/site-page";
 import { HeroSlider } from "@/components/hero-slider";
@@ -18,6 +18,7 @@ import { getShopProducts } from "@/lib/shop-data";
 import { ShopProductCard } from "@/components/shop-product-card";
 import { EmbedProviders } from "@/app/embed/providers";
 import { siteExtraStrings } from "@/lib/site-extra-strings";
+import { SereneHome } from "@/components/site-serene-home";
 
 const HERO_SLIDE_SLOTS = ["hero-slide-0", "hero-slide-1", "hero-slide-2", "hero-slide-3", "hero-slide-4"];
 const STAT_COLS: Record<number, string> = { 1: "sm:grid-cols-1", 2: "sm:grid-cols-2", 3: "sm:grid-cols-3", 4: "sm:grid-cols-4" };
@@ -85,7 +86,6 @@ export default async function BusinessSitePage({
 
   const locale = resolveSiteLocale(rawLocale, b.defaultLocale);
   const s = siteStrings(locale);
-  const prefix = sitePrefix(locale);
   const { label: statusLabel, status } = siteStatusLabel(locale, b);
   const x = siteExtraStrings(locale);
   const [offers, featured] = await Promise.all([
@@ -136,6 +136,138 @@ export default async function BusinessSitePage({
   ].filter((x): x is { value: string; label: string; Icon: typeof Sparkles | null } => !!x);
 
   const structuredData = preview ? null : await salonJsonLd(slug, locale, `${SITE}/site/${slug}`);
+
+  const tail = (
+    <>
+      {/* ---------- Featured products ---------- */}
+      {featured.length > 0 && (
+        <section className="bg-lp-bg py-20 sm:py-28">
+          <div className="container">
+            <SectionHeading eyebrow={x.shopEyebrow} title={x.featuredTitle} subtitle={x.shopText} />
+            <EmbedProviders requestedLocale={locale}>
+              <div className="grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4 lg:gap-x-8">
+                {featured.map((p) => (
+                  <ShopProductCard key={p.id} product={p} slug={slug} locale={locale} siteLinks />
+                ))}
+              </div>
+            </EmbedProviders>
+            <div className="mt-12 text-center">
+              <a
+                href={`/site/${slug}/shop?locale=${locale}`}
+                className="inline-flex items-center gap-2 rounded-full border border-lp-ink/20 px-8 py-4 text-sm font-semibold text-lp-ink transition-colors hover:border-lp-ink"
+              >
+                {x.viewShop} <ArrowRight className="h-4 w-4" />
+              </a>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ---------- Gift cards ---------- */}
+      {giftCards.length > 0 && (
+        <section className="bg-lp-surface py-20 sm:py-24">
+          <div className="container max-w-4xl">
+            <SectionHeading title={locale === "vi" ? "Thẻ quà tặng" : locale === "fi" ? "Lahjakortit" : "Gift cards"} />
+            <div className="text-ink-900">
+              <GiftCardSale
+                locale={locale}
+                cards={giftCards.map((c) => ({
+                  id: c.id,
+                  name: c.name,
+                  serviceName: c.service.name,
+                  discountPercent: c.discountPercent,
+                  validDays: c.validDays,
+                  maxUses: c.maxUses,
+                  salePriceCents: c.salePriceCents,
+                  currency: c.currency,
+                }))}
+              />
+            </div>
+          </div>
+        </section>
+      )}
+
+      <SiteCta locale={locale} slug={slug} phone={b.phone} />
+    </>
+  );
+
+  if (landing.design === "SERENE") {
+    const groups = await prisma.serviceGroup.findMany({
+      where: { businessId: b.id },
+      orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }],
+      select: {
+        id: true,
+        name: true,
+        services: { where: { active: true }, orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }], take: 8 },
+      },
+    });
+    const tabGroups = (groups.some((g) => g.services.length) ? groups : [{ id: "all", name: s.servicesEyebrow, services }])
+      .filter((g) => g.services.length > 0)
+      .map((g) => ({
+        id: g.id,
+        name: g.name,
+        services: g.services.map((sv) => ({
+          id: sv.id,
+          name: sv.name,
+          meta: `${sv.durationMin} ${s.min}${sv.description ? ` · ${sv.description}` : ""}`,
+          price: formatMoney(sv.priceCents, sv.currency, locale),
+          href: `/site/${slug}/book/${sv.id}?locale=${locale}`,
+        })),
+      }));
+    return (
+      <SiteShell locale={locale} business={b} branches={branches} active="home" preview={preview}>
+        {structuredData && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(structuredData)} />}
+        <SereneHome
+          locale={locale}
+          slug={slug}
+          name={b.name}
+          contact={b}
+          eyebrow={landing.heroEyebrow}
+          title={heroTitle}
+          text={heroText}
+          bookHref={ctaHref(landing.heroButtonTarget, landing.heroButtonUrl)}
+          bookLabel={heroButton}
+          servicesHref={servicesHref}
+          statusLabel={statusLabel}
+          open={!!status?.open}
+          rating={avgRating}
+          reviewCount={reviewCount}
+          heroSlides={heroSlides}
+          intro={{
+            enabled: landing.introEnabled,
+            title: landing.introTitle,
+            text: landing.introText,
+            image: introImage,
+            buttonLabel: landing.introButtonLabel,
+            buttonHref: ctaHref(landing.introButtonTarget, landing.introButtonUrl),
+          }}
+          services={{ enabled: landing.servicesEnabled, title: landing.servicesTitle, groups: tabGroups, total: serviceCount }}
+          offers={offers}
+          moreOffers={b._count.offerPages > offers.length}
+          highlights={{
+            enabled: landing.highlightsEnabled,
+            title: landing.highlightsTitle,
+            items: landing.highlights.map((h) => ({ id: h.id, title: h.title, description: h.description })),
+          }}
+          gallery={{ enabled: landing.galleryEnabled, title: landing.galleryTitle, images: gallery }}
+          team={{
+            enabled: landing.teamEnabled,
+            members: staff.map((m) => ({
+              id: m.id,
+              name: m.name,
+              title: m.title,
+              avatar: m.avatar ? `/api/staff-avatar/${m.id}?v=${m.avatar.updatedAt.getTime()}` : null,
+            })),
+          }}
+          reviews={{
+            enabled: landing.reviewsEnabled,
+            items: reviews.map((r) => ({ id: r.id, comment: r.comment, rating: r.rating, name: r.customer.name })),
+          }}
+          tail={tail}
+        />
+      </SiteShell>
+    );
+  }
 
   return (
     <SiteShell locale={locale} business={b} branches={branches} active="home" preview={preview}>
@@ -367,7 +499,7 @@ export default async function BusinessSitePage({
               {services.map((sv) => (
                 <a
                   key={sv.id}
-                  href={`${prefix}/b/${slug}/book/${sv.id}`}
+                  href={`/site/${slug}/book/${sv.id}?locale=${locale}`}
                   className="group -mx-4 rounded-2xl px-4 py-5 transition-colors hover:bg-lp-card"
                 >
                   <div className="flex items-baseline gap-3">
@@ -550,55 +682,7 @@ export default async function BusinessSitePage({
         </section>
       )}
 
-      {/* ---------- Featured products ---------- */}
-      {featured.length > 0 && (
-        <section className="bg-lp-bg py-20 sm:py-28">
-          <div className="container">
-            <SectionHeading eyebrow={x.shopEyebrow} title={x.featuredTitle} subtitle={x.shopText} />
-            <EmbedProviders requestedLocale={locale}>
-              <div className="grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4 lg:gap-x-8">
-                {featured.map((p) => (
-                  <ShopProductCard key={p.id} product={p} slug={slug} locale={locale} siteLinks />
-                ))}
-              </div>
-            </EmbedProviders>
-            <div className="mt-12 text-center">
-              <a
-                href={`/site/${slug}/shop?locale=${locale}`}
-                className="inline-flex items-center gap-2 rounded-full border border-lp-ink/20 px-8 py-4 text-sm font-semibold text-lp-ink transition-colors hover:border-lp-ink"
-              >
-                {x.viewShop} <ArrowRight className="h-4 w-4" />
-              </a>
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* ---------- Gift cards ---------- */}
-      {giftCards.length > 0 && (
-        <section className="bg-lp-surface py-20 sm:py-24">
-          <div className="container max-w-4xl">
-            <SectionHeading title={locale === "vi" ? "Thẻ quà tặng" : locale === "fi" ? "Lahjakortit" : "Gift cards"} />
-            <div className="text-ink-900">
-              <GiftCardSale
-                locale={locale}
-                cards={giftCards.map((c) => ({
-                  id: c.id,
-                  name: c.name,
-                  serviceName: c.service.name,
-                  discountPercent: c.discountPercent,
-                  validDays: c.validDays,
-                  maxUses: c.maxUses,
-                  salePriceCents: c.salePriceCents,
-                  currency: c.currency,
-                }))}
-              />
-            </div>
-          </div>
-        </section>
-      )}
-
-      <SiteCta locale={locale} slug={slug} phone={b.phone} />
+      {tail}
     </SiteShell>
   );
 }

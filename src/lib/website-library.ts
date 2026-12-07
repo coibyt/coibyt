@@ -119,7 +119,7 @@ export async function applyLibraryWebsite(businessId: string, demoSlug: string, 
   // Design and texts
   const data: Record<string, unknown> = {};
   if (parts.design) {
-    Object.assign(data, { theme: src.theme, heroLayout: src.heroLayout, introLayout: src.introLayout });
+    Object.assign(data, { theme: src.theme, design: src.design, heroLayout: src.heroLayout, introLayout: src.introLayout });
   }
   if (parts.texts) {
     for (const f of TEXT_FIELDS) data[f] = fix(src[f]);

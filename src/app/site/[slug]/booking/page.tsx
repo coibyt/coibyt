@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Check, ChevronRight } from "lucide-react";
 import { prisma } from "@/lib/prisma";
-import { siteStrings, sitePrefix } from "@/lib/site-content";
+import { siteStrings } from "@/lib/site-content";
 import { getSiteBranches } from "@/lib/site-branches";
 import { resolveSiteLocale, siteAccess, SITE_BUSINESS_SELECT } from "@/lib/site-page";
 import { PageHero, SiteShell } from "@/components/site-shell";
@@ -44,11 +44,10 @@ export default async function BusinessBookingPage({
 
   const locale = resolveSiteLocale(rawLocale, b.defaultLocale);
   const s = siteStrings(locale);
-  const prefix = sitePrefix(locale);
   const [branches, catNames] = await Promise.all([getSiteBranches(b.ownerId), categoryNameMap(locale)]);
 
   return (
-    <SiteShell locale={locale} business={b} branches={branches} active="booking" preview={preview}>
+    <SiteShell locale={locale} business={b} branches={branches} active="booking" preview={preview} hideMobileBar>
       <PageHero eyebrow={s.onlineBooking247} title={s.bookingPageTitle} subtitle={s.bookingPageSubtitleFallback} />
 
       {branches.length > 1 && (
@@ -106,7 +105,8 @@ export default async function BusinessBookingPage({
               }))}
               groups={b.serviceGroups}
               locale={locale}
-              bookBasePath={`${prefix}/b/${slug}/book`}
+              bookBasePath={`/site/${slug}/book`}
+              extraQueryParams={{ locale }}
               showFinder={b.services.length > 8}
               finderTopClass="top-16"
             />

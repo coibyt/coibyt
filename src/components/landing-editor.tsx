@@ -25,6 +25,7 @@ import { SITE_THEME_KEYS, themeColor, type SiteThemeKey } from "@/lib/site-theme
 export interface LandingData {
   id: string;
   theme: SiteThemeKey;
+  design: "CLASSIC" | "SERENE";
   heroLayout: LandingLayout;
   heroEyebrow: string | null;
   heroTitle: string | null;
@@ -71,6 +72,8 @@ export function LandingEditor({ landing }: { landing: LandingData }) {
 
   const [theme, setTheme] = useState<SiteThemeKey>(landing.theme);
   const [savingTheme, setSavingTheme] = useState<SiteThemeKey | null>(null);
+  const [design, setDesign] = useState(landing.design);
+  const [savingDesign, setSavingDesign] = useState<string | null>(null);
   const [toggles, setToggles] = useState<Record<Toggle, boolean>>({
     introEnabled: landing.introEnabled,
     highlightsEnabled: landing.highlightsEnabled,
@@ -108,6 +111,16 @@ export function LandingEditor({ landing }: { landing: LandingData }) {
     const res = await putLanding({ theme: next }).catch(() => null);
     setSavingTheme(null);
     if (!res?.ok) setTheme(prev);
+  }
+
+  async function pickDesign(next: "CLASSIC" | "SERENE") {
+    if (next === design) return;
+    const prev = design;
+    setDesign(next);
+    setSavingDesign(next);
+    const res = await putLanding({ design: next }).catch(() => null);
+    setSavingDesign(null);
+    if (!res?.ok) setDesign(prev);
   }
 
   async function toggle(key: Toggle, value: boolean) {
@@ -149,6 +162,45 @@ export function LandingEditor({ landing }: { landing: LandingData }) {
 
   return (
     <div className="space-y-8">
+      {/* ---------- Design ---------- */}
+      <section className="card space-y-5 p-5 sm:p-6">
+        <div>
+          <h2 className="text-lg font-bold text-ink-900">{L.designTitle}</h2>
+          <p className="mt-1 text-sm text-ink-400">{L.designHint}</p>
+        </div>
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          {(["CLASSIC", "SERENE"] as const).map((key) => {
+            const on = design === key;
+            const [name, mood] = L.designs[key];
+            return (
+              <button
+                key={key}
+                type="button"
+                onClick={() => pickDesign(key)}
+                className={`group relative overflow-hidden rounded-2xl border text-left transition-all ${
+                  on ? "border-primary-500 ring-4 ring-primary-100" : "border-ink-100 hover:-translate-y-0.5 hover:shadow-card"
+                }`}
+              >
+                <DesignMiniature design={key} theme={theme} />
+                <div className="flex items-start justify-between gap-2 bg-white px-4 py-3">
+                  <span className="min-w-0">
+                    <span className="block text-sm font-semibold text-ink-900">{name}</span>
+                    <span className="block text-xs text-ink-400">{mood}</span>
+                  </span>
+                  {savingDesign === key ? (
+                    <Loader2 className="mt-0.5 h-4 w-4 shrink-0 animate-spin text-primary-500" />
+                  ) : on ? (
+                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary-500 text-white">
+                      <Check className="h-3 w-3" strokeWidth={3} />
+                    </span>
+                  ) : null}
+                </div>
+              </button>
+            );
+          })}
+        </div>
+      </section>
+
       {/* ---------- Theme ---------- */}
       <section className="card space-y-5 p-5 sm:p-6">
         <div>
@@ -325,6 +377,33 @@ export function LandingEditor({ landing }: { landing: LandingData }) {
 }
 
 /** A tiny drawing of the public site in one palette. */
+/** A tiny sketch of each home page design in the chosen colours. */
+function DesignMiniature({ design, theme }: { design: "CLASSIC" | "SERENE"; theme: SiteThemeKey }) {
+  const c = (k: Parameters<typeof themeColor>[1]) => themeColor(theme, k);
+  if (design === "SERENE")
+    return (
+      <div className="flex h-28 flex-col items-center gap-1.5 px-4 pt-3" style={{ background: c("surface") }}>
+        <span className="h-1.5 w-24 rounded-full" style={{ background: c("ink"), opacity: 0.8 }} />
+        <span className="h-1 w-16 rounded-full" style={{ background: c("muted"), opacity: 0.5 }} />
+        <span className="mt-1 flex items-end gap-1.5">
+          <span className="h-10 w-7 rounded-t-full" style={{ background: c("gold"), opacity: 0.55 }} />
+          <span className="h-14 w-10 rounded-t-full" style={{ background: c("accent") }} />
+          <span className="h-9 w-7 rounded-t-full" style={{ background: c("gold"), opacity: 0.55 }} />
+        </span>
+        <span className="-mx-4 mt-auto h-2.5 w-[calc(100%+2rem)]" style={{ background: c("accent") }} />
+      </div>
+    );
+  return (
+    <div className="relative h-28 overflow-hidden" style={{ background: c("deep") }}>
+      <span className="absolute inset-0" style={{ background: `linear-gradient(90deg, ${c("deep")} 35%, ${c("accent")} 140%)` }} />
+      <span className="absolute left-4 top-6 h-2 w-24 rounded-full" style={{ background: c("deepInk") }} />
+      <span className="absolute left-4 top-10 h-2 w-16 rounded-full" style={{ background: c("deepInk"), opacity: 0.7 }} />
+      <span className="absolute left-4 top-16 h-4 w-16 rounded-full" style={{ background: c("accent") }} />
+      <span className="absolute inset-x-4 bottom-0 h-4 rounded-t-lg" style={{ background: c("card") }} />
+    </div>
+  );
+}
+
 function ThemeMiniature({ theme }: { theme: SiteThemeKey }) {
   const c = (k: Parameters<typeof themeColor>[1]) => themeColor(theme, k);
   return (

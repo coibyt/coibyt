@@ -1684,6 +1684,8 @@ model LandingPage {
   // Colour palette of the whole public site — a key of SITE_THEMES in
   // src/lib/site-theme.ts ("ROSE" | "CHAMPAGNE" | "NOIR" | "EMERALD" | "LAVENDER").
   theme String @default("ROSE")
+  // Home page design: "CLASSIC" or "SERENE" (spa and wellness).
+  design String @default("CLASSIC") @db.VarChar(20)
 
   // Hero — the top section. Layout: "FULL" (photos behind the text) |
   // "IMAGE_RIGHT" | "IMAGE_LEFT" | "TEXT_ONLY".

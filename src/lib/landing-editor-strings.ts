@@ -14,6 +14,12 @@ const STRINGS = {
     view: "Xem website",
     copy: "Sao chép link",
     copied: "Đã sao chép",
+    designTitle: "Kiểu thiết kế",
+    designHint: "Bố cục và chuyển động của trang chủ. Đổi kiểu không mất chữ hay ảnh.",
+    designs: {
+      CLASSIC: ["Cổ điển", "Gọn gàng, hợp mọi tiệm: tóc, nail, mi"],
+      SERENE: ["Serene", "Mềm mại, chuyển động chậm: spa, da mặt, trang điểm"],
+    },
     themeTitle: "Bộ màu của website",
     themeHint: "Chọn một phong cách — cả website đổi màu ngay lập tức.",
     themes: {
@@ -67,6 +73,12 @@ const STRINGS = {
     view: "View website",
     copy: "Copy link",
     copied: "Copied",
+    designTitle: "Design",
+    designHint: "Layout and motion of the home page. Switching keeps your texts and photos.",
+    designs: {
+      CLASSIC: ["Classic", "Clean, fits every salon: hair, nails, lashes"],
+      SERENE: ["Serene", "Soft, slow motion: spa, facials, makeup"],
+    },
     themeTitle: "Website colours",
     themeHint: "Pick a style — the whole website changes colour instantly.",
     themes: {
@@ -120,6 +132,12 @@ const STRINGS = {
     view: "Avaa sivu",
     copy: "Kopioi linkki",
     copied: "Kopioitu",
+    designTitle: "Ulkoasu",
+    designHint: "Etusivun asettelu ja liike. Tekstit ja kuvat säilyvät.",
+    designs: {
+      CLASSIC: ["Klassinen", "Selkeä, sopii kaikille: hiukset, kynnet, ripset"],
+      SERENE: ["Serene", "Pehmeä ja rauhallinen: spa, kasvohoidot, meikki"],
+    },
     themeTitle: "Sivun värit",
     themeHint: "Valitse tyyli — koko sivu vaihtaa värit heti.",
     themes: {

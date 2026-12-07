@@ -114,12 +114,21 @@ const config: Config = {
           to: { opacity: "1", transform: "translateY(0)" },
         },
         "press-fill": { from: { transform: "scaleX(0)" }, to: { transform: "scaleX(1)" } },
+        // Serene website design (spa and wellness).
+        marquee: { from: { transform: "translateX(0)" }, to: { transform: "translateX(-50%)" } },
+        "float-y": { "0%,100%": { transform: "translateY(0)" }, "50%": { transform: "translateY(-14px)" } },
+        kenburns: { from: { transform: "scale(1)" }, to: { transform: "scale(1.12)" } },
       },
       animation: {
         "fade-in": "fade-in 180ms ease-out",
         "slide-up": "slide-up 220ms cubic-bezier(0.16,1,0.3,1)",
         // Length must match LONG_PRESS_MS in booking-calendar.tsx.
         "press-fill": "press-fill 900ms linear forwards",
+        marquee: "marquee 38s linear infinite",
+        "marquee-slow": "marquee 70s linear infinite",
+        "float-y": "float-y 7s ease-in-out infinite",
+        "spin-slow": "spin 22s linear infinite",
+        kenburns: "kenburns 14s ease-out infinite alternate",
       },
     },
   },

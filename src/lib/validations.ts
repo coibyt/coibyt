@@ -207,6 +207,7 @@ const layoutSchema = z.enum(["IMAGE_RIGHT", "IMAGE_LEFT", "TEXT_ONLY"]);
 
 export const landingPageSchema = z.object({
   theme: z.enum(["ROSE", "CHAMPAGNE", "NOIR", "EMERALD", "LAVENDER"]).optional(),
+  design: z.enum(["CLASSIC", "SERENE"]).optional(),
   heroLayout: z.enum(["FULL", "IMAGE_RIGHT", "IMAGE_LEFT", "TEXT_ONLY"]).optional(),
   heroEyebrow: z.string().max(120).optional(),
   heroTitle: z.string().max(150).optional(),

@@ -40,6 +40,7 @@ export function SiteShell({
   bookHref,
   bookLabel,
   theme,
+  hideMobileBar = false,
 }: {
   locale: string;
   business: SiteBusiness;
@@ -52,6 +53,8 @@ export function SiteShell({
   bookLabel?: string;
   /** Colour theme when the page has its own (an offer page without a website). */
   theme?: string | null;
+  /** Pages with their own sticky booking bar (the booking pages) hide the phone bar. */
+  hideMobileBar?: boolean;
 }) {
   const s = siteStrings(locale);
   const x = siteExtraStrings(locale);
@@ -63,7 +66,7 @@ export function SiteShell({
   const bookingHref = bookHref ?? `/site/${business.slug}/booking?locale=${locale}`;
 
   return (
-    <div style={siteThemeStyle(business.landingPage?.theme ?? theme)} className="min-h-screen bg-lp-bg pb-24 text-lp-ink antialiased sm:pb-0">
+    <div style={siteThemeStyle(business.landingPage?.theme ?? theme)} className={`min-h-screen bg-lp-bg text-lp-ink antialiased ${hideMobileBar ? "" : "pb-24 sm:pb-0"}`}>
       {preview && (
         <div className="flex items-center justify-center gap-2 bg-amber-400 px-4 py-2 text-center text-xs font-semibold text-amber-950">
           <Eye className="h-4 w-4 shrink-0" />
@@ -104,6 +107,7 @@ export function SiteShell({
       />
 
       {/* Thumb-reach actions on phones: book, call, WhatsApp. */}
+      {!hideMobileBar && (
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-lp-line bg-lp-bg/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur-xl sm:hidden">
         <div className="flex items-center gap-3">
           <a
@@ -135,6 +139,7 @@ export function SiteShell({
           )}
         </div>
       </div>
+      )}
     </div>
   );
 }

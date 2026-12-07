@@ -1,7 +1,7 @@
 import { CalendarCheck, Clock, ShieldCheck } from "lucide-react";
 import { prisma } from "@/lib/prisma";
 import { formatMoney } from "@/lib/money";
-import { siteStrings, sitePrefix } from "@/lib/site-content";
+import { siteStrings } from "@/lib/site-content";
 import { getSiteBranches } from "@/lib/site-branches";
 import { resolveSiteLocale, siteAccess, SITE_BUSINESS_SELECT } from "@/lib/site-page";
 import { PageHero, SiteCta, SiteShell } from "@/components/site-shell";
@@ -44,7 +44,6 @@ export default async function BusinessServicesPage({
 
   const locale = resolveSiteLocale(rawLocale, b.defaultLocale);
   const s = siteStrings(locale);
-  const prefix = sitePrefix(locale);
   const [branches, catNames] = await Promise.all([getSiteBranches(b.ownerId), categoryNameMap(locale)]);
 
   const groupIdSet = new Set(b.serviceGroups.map((g) => g.id));
@@ -69,7 +68,7 @@ export default async function BusinessServicesPage({
     sections.push({ id: "other", name: sections.length > 0 ? s.services : "", services: ungrouped });
   }
 
-  const bookingHref = (serviceId: string) => `${prefix}/b/${slug}/book/${serviceId}`;
+  const bookingHref = (serviceId: string) => `/site/${slug}/book/${serviceId}?locale=${locale}`;
 
   return (
     <SiteShell locale={locale} business={b} branches={branches} active="services" preview={preview}>
