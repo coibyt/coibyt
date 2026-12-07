@@ -23,7 +23,7 @@ export async function generateMetadata({
 }
 
 /** The salon's shop inside its own website: same menu, colours and footer.
- * Product pages and checkout use the shop's platform pages and cart. */
+ * Product pages open inside the site too; checkout uses the shop cart. */
 export default async function SiteShopPage({
   params,
   searchParams,
@@ -55,7 +55,7 @@ export default async function SiteShopPage({
     <SiteShell locale={locale} business={b} branches={branches} active="shop" preview={preview}>
       <PageHero eyebrow={x.shopEyebrow} title={x.shopTitle} subtitle={x.shopText} />
       <EmbedProviders requestedLocale={locale}>
-        <ProductShop products={products} groups={groups} slug={slug} locale={locale} />
+        <ProductShop products={products} groups={groups} slug={slug} locale={locale} siteLinks />
         <ProductCartWidget businessId={b.id} businessSlug={slug} businessName={b.name} locale={locale} />
       </EmbedProviders>
     </SiteShell>

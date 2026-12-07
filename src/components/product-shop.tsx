@@ -17,11 +17,11 @@ function Eyebrow({ children }: { children: React.ReactNode }) {
   );
 }
 
-function Grid({ items, slug, locale, eager = 0 }: { items: ShopProduct[]; slug: string; locale: string; eager?: number }) {
+function Grid({ items, slug, locale, eager = 0, siteLinks = false }: { items: ShopProduct[]; slug: string; locale: string; eager?: number; siteLinks?: boolean }) {
   return (
     <div className="grid grid-cols-2 gap-x-4 gap-y-10 sm:grid-cols-3 sm:gap-x-6 lg:grid-cols-4 lg:gap-x-8">
       {items.map((p, i) => (
-        <ShopProductCard key={p.id} product={p} slug={slug} locale={locale} priority={i < eager} />
+        <ShopProductCard key={p.id} product={p} slug={slug} locale={locale} priority={i < eager} siteLinks={siteLinks} />
       ))}
     </div>
   );
@@ -34,11 +34,13 @@ export function ProductShop({
   groups,
   slug,
   locale,
+  siteLinks = false,
 }: {
   products: ShopProduct[];
   groups: { id: string; name: string }[];
   slug: string;
   locale: string;
+  siteLinks?: boolean;
 }) {
   const S = shopStrings(locale);
   const [query, setQuery] = useState("");
@@ -150,7 +152,7 @@ export function ProductShop({
               <section>
                 <Eyebrow>{S.featuredEyebrow}</Eyebrow>
                 <h2 className="mb-8 mt-3 font-serif text-3xl font-medium text-lp-ink sm:text-4xl">{S.featuredTitle}</h2>
-                <Grid items={featured} slug={slug} locale={locale} eager={4} />
+                <Grid items={featured} slug={slug} locale={locale} siteLinks={siteLinks} eager={4} />
               </section>
             )}
             {liveGroups.map((g) => (
@@ -159,7 +161,7 @@ export function ProductShop({
                   <h2 className="font-serif text-3xl font-medium text-lp-ink sm:text-4xl">{g.name}</h2>
                   <span className="text-sm text-lp-muted">{fill(S.results, { n: products.filter((p) => p.groupId === g.id).length })}</span>
                 </div>
-                <Grid items={bySort(products.filter((p) => p.groupId === g.id))} slug={slug} locale={locale} />
+                <Grid items={bySort(products.filter((p) => p.groupId === g.id))} slug={slug} locale={locale} siteLinks={siteLinks} />
               </section>
             ))}
             {ungrouped.length > 0 && (
@@ -169,14 +171,14 @@ export function ProductShop({
                     <h2 className="font-serif text-3xl font-medium text-lp-ink sm:text-4xl">{S.otherProducts}</h2>
                   </div>
                 )}
-                <Grid items={bySort(ungrouped)} slug={slug} locale={locale} eager={featured.length ? 0 : 4} />
+                <Grid items={bySort(ungrouped)} slug={slug} locale={locale} siteLinks={siteLinks} eager={featured.length ? 0 : 4} />
               </section>
             )}
           </div>
         ) : filtered.length > 0 ? (
           <>
             <p className="mb-8 text-sm text-lp-muted">{fill(S.results, { n: filtered.length })}</p>
-            <Grid items={filtered} slug={slug} locale={locale} eager={4} />
+            <Grid items={filtered} slug={slug} locale={locale} siteLinks={siteLinks} eager={4} />
           </>
         ) : (
           <div className="py-20 text-center">

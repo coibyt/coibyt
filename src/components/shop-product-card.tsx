@@ -49,19 +49,23 @@ export function ShopProductCard({
   locale,
   previewImages,
   priority = false,
+  siteLinks = false,
 }: {
   product: ShopProduct;
   slug: string;
   locale: string;
   previewImages?: string[];
   priority?: boolean;
+  /** Link to the product page inside the salon's own website (/site/…). */
+  siteLinks?: boolean;
 }) {
   const S = shopStrings(locale);
   const cart = useProductCart(slug);
   const [added, setAdded] = useState(false);
   const images = previewImages ?? p.imageIds.map((id) => `/api/product-image/${id}`);
   const pct = discountPct(p.priceCents, p.compareAtCents);
-  const href = `/b/${slug}/products/${p.id}`;
+  const href = siteLinks ? `/site/${slug}/shop/${p.id}?locale=${locale}` : `/b/${slug}/products/${p.id}`;
+  const ItemLink = siteLinks ? "a" : Link;
 
   function add(e: React.MouseEvent) {
     e.preventDefault();
@@ -180,14 +184,14 @@ export function ShopProductCard({
   return (
     <article className="group">
       <div className="relative">
-        <Link href={href} className={linkClass}>
+        <ItemLink href={href} className={linkClass}>
           {media}
-        </Link>
+        </ItemLink>
         {addButton}
       </div>
-      <Link href={href} className={linkClass} tabIndex={-1}>
+      <ItemLink href={href} className={linkClass} tabIndex={-1}>
         {info}
-      </Link>
+      </ItemLink>
     </article>
   );
 }

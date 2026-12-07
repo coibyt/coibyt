@@ -89,7 +89,7 @@ export default async function BusinessSitePage({
   const { label: statusLabel, status } = siteStatusLabel(locale, b);
   const x = siteExtraStrings(locale);
   const [offers, featured] = await Promise.all([
-    b._count.offerPages > 0 ? getRunningOffers(b.id, locale, 3) : Promise.resolve([]),
+    b._count.offerPages > 0 ? getRunningOffers(b.id, locale, 4) : Promise.resolve([]),
     b._count.products > 0
       ? getShopProducts(b.id).then((ps) => [...ps.filter((p) => p.featured), ...ps.filter((p) => !p.featured)].slice(0, 4))
       : Promise.resolve([]),
@@ -558,7 +558,7 @@ export default async function BusinessSitePage({
             <EmbedProviders requestedLocale={locale}>
               <div className="grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4 lg:gap-x-8">
                 {featured.map((p) => (
-                  <ShopProductCard key={p.id} product={p} slug={slug} locale={locale} />
+                  <ShopProductCard key={p.id} product={p} slug={slug} locale={locale} siteLinks />
                 ))}
               </div>
             </EmbedProviders>

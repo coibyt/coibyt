@@ -64,7 +64,7 @@ export function SiteOfferCards({ offers, slug, locale }: { offers: SiteOfferCard
   const s = offerPageStrings(locale);
   const x = siteExtraStrings(locale);
   return (
-    <div className={`grid gap-6 ${offers.length === 1 ? "mx-auto max-w-xl" : offers.length === 2 ? "sm:grid-cols-2" : "sm:grid-cols-2 lg:grid-cols-3"}`}>
+    <div className={`grid gap-6 ${offers.length === 1 ? "mx-auto max-w-xl" : offers.length === 4 ? "mx-auto max-w-5xl sm:grid-cols-2" : offers.length === 2 ? "sm:grid-cols-2" : "sm:grid-cols-2 lg:grid-cols-3"}`}>
       {offers.map((o) => (
         <a
           key={o.slug}
