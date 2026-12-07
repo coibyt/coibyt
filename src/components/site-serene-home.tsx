@@ -190,7 +190,7 @@ export function SereneHome(p: SereneHomeProps) {
 
       {/* ---------- About ---------- */}
       {p.intro.enabled && (p.intro.title || p.intro.text) && (
-        <section className="bg-lp-bg py-20 sm:py-28">
+        <section className="overflow-hidden bg-lp-bg py-20 sm:py-28">
           <div className="container grid items-center gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-24">
             {p.intro.image && (
               <Reveal className="relative mx-auto w-full max-w-sm sm:max-w-md">
