@@ -10,7 +10,7 @@ export const dynamic = "force-dynamic";
 export async function GET() {
   const salons = await prisma.business
     .findMany({
-      where: { status: "APPROVED" },
+      where: { status: "APPROVED", isDemo: false },
       select: { slug: true, name: true, city: true, categories: { select: { category: { select: { slug: true } } } } },
       orderBy: { updatedAt: "desc" },
       take: 200,

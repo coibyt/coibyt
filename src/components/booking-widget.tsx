@@ -457,7 +457,11 @@ export function BookingWidget({
                 ? locale === "vi"
                   ? "Vui lòng điền đầy đủ thông tin của bạn."
                   : locale === "fi" ? "Täytä kaikki tietosi." : "Please fill in all your details."
-                : tPay("failed")
+                : data.error === "DEMO_SALON"
+                  ? locale === "vi"
+                    ? "Đây là tiệm mẫu để xem thử website, chưa nhận đặt lịch thật."
+                    : locale === "fi" ? "Tämä on mallisalonki, joka esittelee verkkosivua. Se ei ota vastaan oikeita varauksia." : "This is a demo salon showing the website. It doesn't take real bookings."
+                  : tPay("failed")
         );
         return;
       }

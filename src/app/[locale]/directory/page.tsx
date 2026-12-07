@@ -125,7 +125,7 @@ export default async function SitemapPage({ params }: { params: Promise<{ locale
       select: { slug: true, nameVi: true, nameEn: true },
     }),
     prisma.business.findMany({
-      where: { status: "APPROVED" },
+      where: { status: "APPROVED", isDemo: false },
       select: {
         slug: true,
         name: true,

@@ -14,7 +14,7 @@ async function featuredSalons() {
   const country = (await cookies()).get("varaaai-country")?.value?.toUpperCase();
   const pick = (where: object) =>
     prisma.business.findMany({
-      where: { status: "APPROVED", coverUrl: { not: null }, ...where },
+      where: { status: "APPROVED", isDemo: false, coverUrl: { not: null }, ...where },
       select: {
         id: true,
         slug: true,
@@ -43,7 +43,7 @@ async function featuredSalons() {
 
 /** Every salon on the site: VaraaAi's own and the directory's, rounded down to a hundred. */
 async function salonCount() {
-  const own = await prisma.business.count({ where: { status: "APPROVED" } });
+  const own = await prisma.business.count({ where: { status: "APPROVED", isDemo: false } });
   return Math.floor((own + ALL_LISTINGS.length) / 100) * 100;
 }
 

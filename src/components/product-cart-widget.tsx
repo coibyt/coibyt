@@ -164,7 +164,15 @@ export function ProductCartWidget({
     const data = await res?.json().catch(() => null);
     if (!res?.ok) {
       setError(
-        data?.error === "NO_BANK_INFO" ? S.errBank : data?.error === "PRODUCT_UNAVAILABLE" ? S.errUnavailable : S.errGeneric
+        data?.error === "NO_BANK_INFO"
+          ? S.errBank
+          : data?.error === "PRODUCT_UNAVAILABLE"
+            ? S.errUnavailable
+            : data?.error === "DEMO_SALON"
+              ? locale === "vi"
+                ? "Đây là tiệm mẫu để xem thử website, chưa nhận đơn hàng thật."
+                : locale === "fi" ? "Tämä on mallisalonki. Se ei ota vastaan oikeita tilauksia." : "This is a demo salon. It doesn't take real orders."
+              : S.errGeneric
       );
       return;
     }

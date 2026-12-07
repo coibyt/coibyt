@@ -25,6 +25,7 @@ export async function POST(req: Request) {
     where: { id: businessId, status: "APPROVED" },
   });
   if (!business) return NextResponse.json({ error: "NOT_FOUND" }, { status: 404 });
+  if (business.isDemo) return NextResponse.json({ error: "DEMO_SALON" }, { status: 403 });
 
   if (paymentMethod === "BANK_TRANSFER" && !business.bankName) {
     return NextResponse.json({ error: "NO_BANK_INFO" }, { status: 400 });

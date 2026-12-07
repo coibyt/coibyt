@@ -93,12 +93,12 @@ export function SiteOfferCards({ offers, slug, locale }: { offers: SiteOfferCard
           <div className="flex flex-1 flex-col p-6">
             <h3 className="font-serif text-2xl font-medium leading-snug text-lp-ink">{o.title}</h3>
             {o.subtitle && <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-lp-muted">{o.subtitle}</p>}
-            <div className="mt-auto flex items-end justify-between gap-3 pt-5">
+            <div className="mt-auto flex flex-wrap items-end justify-between gap-3 pt-5">
               {o.priceCents !== null && o.offerCents !== null ? (
                 <div>
                   {o.serviceName && <p className="line-clamp-1 text-xs text-lp-muted">{o.serviceName}</p>}
                   <p className="flex items-baseline gap-2">
-                    <span className="font-serif text-3xl font-semibold text-lp-accent">{formatMoney(o.offerCents, o.currency, locale)}</span>
+                    <span className="font-serif text-2xl font-semibold text-lp-accent sm:text-3xl">{formatMoney(o.offerCents, o.currency, locale)}</span>
                     {o.pct > 0 && <span className="text-sm text-lp-muted line-through">{formatMoney(o.priceCents, o.currency, locale)}</span>}
                   </p>
                 </div>

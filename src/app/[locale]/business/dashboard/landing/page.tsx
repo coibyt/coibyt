@@ -8,6 +8,8 @@ import type { LandingLayout } from "@/components/landing-section-card";
 import { ReadOnlyBanner } from "@/components/read-only-banner";
 import { LandingTemplatePicker } from "@/components/offers/landing-template-picker";
 import { WebsiteExtrasCard } from "@/components/offers/website-extras-card";
+import { WebsiteLibraryPicker } from "@/components/offers/website-library-picker";
+import { listLibraryWebsites } from "@/lib/website-library";
 
 export default async function LandingDashboardPage({
   params,
@@ -22,10 +24,10 @@ export default async function LandingDashboardPage({
   }
   const business = await prisma.business.findUniqueOrThrow({
     where: { id: owned.businessId },
-    select: { slug: true },
+    select: { slug: true, defaultCurrency: true },
   });
 
-  const [landing, services, staff, reviews] = await Promise.all([
+  const [landing, services, staff, reviews, library] = await Promise.all([
     prisma.landingPage.upsert({
       where: { businessId: owned.businessId },
       update: {},
@@ -38,6 +40,7 @@ export default async function LandingDashboardPage({
     prisma.service.count({ where: { businessId: owned.businessId, active: true } }),
     prisma.staff.count({ where: { businessId: owned.businessId, active: true } }),
     prisma.review.count({ where: { businessId: owned.businessId, status: "APPROVED", comment: { not: null } } }),
+    owned.isOwner ? listLibraryWebsites() : Promise.resolve([]),
   ]);
 
   const imageUrl = (slot: string) => {
@@ -49,6 +52,13 @@ export default async function LandingDashboardPage({
     <div className="space-y-6">
       {!owned.isOwner && <ReadOnlyBanner locale={locale} />}
       <LandingPublishCard slug={business.slug} initialPublished={landing.published} readOnly={!owned.isOwner} />
+      {owned.isOwner && (
+        <WebsiteLibraryPicker
+          locale={locale}
+          websites={library.filter((w) => w.slug !== business.slug)}
+          salonCurrency={business.defaultCurrency}
+        />
+      )}
       {owned.isOwner && <LandingTemplatePicker locale={locale} />}
       {owned.isOwner && <WebsiteExtrasCard locale={locale} slug={business.slug} />}
       <LandingEditor

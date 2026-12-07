@@ -158,6 +158,9 @@ export async function POST(req: Request) {
     if (err instanceof SlotUnavailableError) {
       return NextResponse.json({ error: "SLOT_UNAVAILABLE" }, { status: 409 });
     }
+    if (err instanceof Error && err.message === "DEMO_SALON") {
+      return NextResponse.json({ error: "DEMO_SALON" }, { status: 403 });
+    }
     if (err instanceof Error && err.message === "BUSINESS_SUSPENDED") {
       return NextResponse.json({ error: "BUSINESS_SUSPENDED" }, { status: 403 });
     }

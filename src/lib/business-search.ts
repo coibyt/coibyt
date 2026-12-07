@@ -82,6 +82,7 @@ export async function searchBusinesses({ q, city, category, country }: SearchPar
 
   const where: Prisma.BusinessWhereInput = {
     status: "APPROVED",
+    isDemo: false,
     ...(country ? { country } : {}),
     AND: [
       ...(city ? [{ OR: [{ city: { contains: city } }, { addressLine: { contains: city } }] }] : []),
@@ -136,7 +137,7 @@ export async function searchBusinesses({ q, city, category, country }: SearchPar
 export async function countriesWithSalons(): Promise<string[]> {
   const rows = await prisma.business.groupBy({
     by: ["country"],
-    where: { status: "APPROVED" },
+    where: { status: "APPROVED", isDemo: false },
     _count: true,
     orderBy: { _count: { country: "desc" } },
   });
@@ -149,6 +150,7 @@ export async function citiesWithSalons(category?: string, country?: string | nul
     by: ["city"],
     where: {
       status: "APPROVED",
+      isDemo: false,
       city: { not: null },
       ...(country ? { country } : {}),
       ...(category ? { categories: { some: { category: { slug: category } } } } : {}),

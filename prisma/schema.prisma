@@ -347,6 +347,9 @@ model Business {
   createdAt  DateTime  @default(now())
   updatedAt  DateTime  @updatedAt
   approvedAt DateTime?
+  // A demo salon (website template): hidden from search and maps, takes no
+  // real bookings or orders.
+  isDemo Boolean @default(false)
 
   // Set once, at signup, when this salon came in through a platform
   // affiliate's referral link (see PlatformAffiliate and

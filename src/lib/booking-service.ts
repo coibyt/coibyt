@@ -100,6 +100,8 @@ export async function createBookingAndPayment(params: {
     include: { business: { include: { owner: { select: { id: true, name: true, email: true } } } } },
   });
   if (service.business.status === "SUSPENDED") throw new Error("BUSINESS_SUSPENDED");
+  // A demo salon (website template) shows the booking flow but takes none.
+  if (service.business.isDemo && params.source !== "MANUAL") throw new Error("DEMO_SALON");
   const staff = await prisma.staff.findUnique({ where: { id: params.staffId } });
   const staffOverride = await prisma.staffService.findUnique({
     where: { staffId_serviceId: { staffId: params.staffId, serviceId: params.serviceId } },

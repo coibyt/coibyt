@@ -52,7 +52,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [categories, businesses] = await Promise.all([
     prisma.category.findMany({ select: { slug: true } }),
     prisma.business.findMany({
-      where: { status: "APPROVED" },
+      where: { status: "APPROVED", isDemo: false },
       select: {
         id: true,
         slug: true,
