@@ -348,7 +348,7 @@ export const TEMPLATES: Record<TemplateKey, Template> = {
     theme: "ROSE",
     name: { vi: "Salon làm đẹp", en: "Beauty salon", fi: "Kauneushoitola", de: "Beautysalon" },
     hero: img("GENERAL", "hero.jpg"),
-    gallery: [img("GENERAL", "g1.jpg"), img("NAIL", "g3.jpg"), img("HAIR", "g3.jpg")],
+    gallery: [img("GENERAL", "g1.jpg"), img("GENERAL", "g2.jpg"), img("GENERAL", "g3.jpg")],
     site: {
       vi: {
         eyebrow: "Beauty salon · {city}",
