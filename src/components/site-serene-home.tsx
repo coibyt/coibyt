@@ -65,7 +65,8 @@ function Heading({ eyebrow, title, sub, light = false }: { eyebrow?: string; tit
 
 /** A slowly turning ring of text, like a stamp, for the hero. */
 function TurningBadge({ text }: { text: string }) {
-  const label = `${text} ✦ ${text} ✦ `;
+  // Short names go round twice; the text is stretched to fill the ring exactly.
+  const label = text.length <= 11 ? `${text} ✦ ${text} ✦ ` : `${text} ✦ `;
   return (
     <div className="relative h-28 w-28 sm:h-36 sm:w-36">
       <svg viewBox="0 0 120 120" className="absolute inset-0 h-full w-full animate-spin-slow motion-reduce:animate-none" aria-hidden>
@@ -73,8 +74,10 @@ function TurningBadge({ text }: { text: string }) {
           <path id="serene-ring" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0" />
         </defs>
         <circle cx="60" cy="60" r="59" className="fill-lp-card" />
-        <text className="fill-lp-ink" style={{ fontSize: "9.5px", letterSpacing: "2.6px", textTransform: "uppercase" }}>
-          <textPath href="#serene-ring">{label}</textPath>
+        <text className="fill-lp-ink" style={{ fontSize: "9.5px", textTransform: "uppercase" }}>
+          <textPath href="#serene-ring" textLength={286} lengthAdjust="spacing">
+            {label}
+          </textPath>
         </text>
       </svg>
       <span className="absolute inset-0 flex items-center justify-center">
