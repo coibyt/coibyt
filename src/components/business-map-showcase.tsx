@@ -51,38 +51,37 @@ export function BusinessMapShowcase({ locale }: { locale: string }) {
   const M = businessMapStrings(locale);
 
   return (
-    <section id="search-map" className="relative isolate scroll-mt-20 overflow-hidden bg-gradient-to-b from-white via-primary-50/40 to-white py-16 sm:py-24">
+    <section id="search-map" className="relative isolate scroll-mt-20 overflow-hidden bg-gradient-to-b from-white via-primary-50/40 to-white py-14 sm:py-20">
       <div className="pointer-events-none absolute -right-40 top-10 -z-10 h-[28rem] w-[28rem] rounded-full bg-coral-200/30 blur-3xl" />
       <div className="pointer-events-none absolute -left-40 bottom-0 -z-10 h-[28rem] w-[28rem] rounded-full bg-primary-200/40 blur-3xl" />
 
-      <div className="container grid items-center gap-12 lg:grid-cols-[1fr_1.05fr] lg:gap-16">
+      <div className="container grid items-center gap-10 lg:grid-cols-[1fr_1.05fr] lg:gap-16">
         <div>
           <span className="inline-flex items-center gap-2 rounded-full bg-primary-100 px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-primary-700">
             <MapIcon className="h-3.5 w-3.5" />
             {M.eyebrow}
           </span>
-          <h2 className="mt-5 font-serif text-3xl font-bold leading-[1.12] tracking-tight text-ink-900 sm:text-[2.6rem]">
+          <h2 className="mt-4 font-serif text-[1.75rem] font-bold leading-[1.15] tracking-tight text-ink-900 sm:text-4xl">
             {M.title}{" "}
             <span className="bg-gradient-to-r from-primary-600 via-coral-500 to-coral-400 bg-clip-text text-transparent">{M.titleAccent}</span>
           </h2>
-          <p className="mt-5 text-base leading-relaxed text-ink-700 sm:text-lg">{M.body}</p>
+          <p className="mt-4 text-[15px] leading-relaxed text-ink-700 sm:text-base">{M.body}</p>
 
-          <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+          <ul className="mt-6 grid gap-2.5">
             {M.points.map((p, i) => {
               const Icon = POINT_ICONS[i];
               return (
-                <li key={p.title} className={`rounded-2xl bg-white p-5 shadow-card ring-1 ${i === 2 ? "ring-coral-200" : "ring-ink-100"}`}>
-                  <span className={`flex h-10 w-10 items-center justify-center rounded-xl ${i === 2 ? "bg-coral-50 text-coral-500" : "bg-primary-50 text-primary-600"}`}>
-                    <Icon className="h-5 w-5" />
+                <li key={p.title} className="flex items-center gap-3">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-primary-50 text-primary-600">
+                    <Icon className="h-4 w-4" />
                   </span>
-                  <p className="mt-3 font-bold text-ink-900">{p.title}</p>
-                  <p className="mt-1 text-sm leading-relaxed text-ink-700">{p.body}</p>
+                  <span className="text-sm font-semibold text-ink-900 sm:text-base">{p.title}</span>
                 </li>
               );
             })}
           </ul>
 
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+          <div className="mt-7 flex flex-col gap-2 sm:flex-row sm:items-center">
             <Link
               href="/business/apply"
               className="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-coral-400 to-coral-500 px-7 py-4 text-base font-bold text-white shadow-[0_12px_32px_-8px_rgba(236,106,71,0.8)] transition-transform hover:scale-[1.02]"
@@ -92,7 +91,7 @@ export function BusinessMapShowcase({ locale }: { locale: string }) {
             </Link>
             <Link
               href="/search?view=map"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-4 font-semibold text-ink-900 ring-1 ring-ink-100 transition hover:ring-primary-300"
+              className="inline-flex items-center justify-center gap-1.5 self-center px-2 py-2 text-sm font-semibold text-primary-700 underline-offset-4 hover:underline sm:self-auto"
             >
               {M.seeMap}
               <ArrowRight className="h-4 w-4" />
@@ -101,7 +100,7 @@ export function BusinessMapShowcase({ locale }: { locale: string }) {
         </div>
 
         {/* Illustrated map */}
-        <div className="relative mx-auto w-full max-w-xl" aria-hidden>
+        <div className="relative mx-auto w-full max-w-md lg:max-w-xl" aria-hidden>
           <div className="relative aspect-[400/340] overflow-hidden rounded-[2rem] shadow-[0_40px_80px_-30px_rgba(31,24,45,0.45)] ring-1 ring-ink-100">
             <MapArt />
 
