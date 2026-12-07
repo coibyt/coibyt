@@ -2,6 +2,7 @@ import { ArrowRight, LocateFixed, Map as MapIcon, MapPin, Megaphone, Users } fro
 import { Link } from "@/i18n/navigation";
 import { businessMapStrings } from "@/lib/business-landing/map-strings";
 import { HomeMap } from "@/components/listings/home-map";
+import { MAP_START, mapCountryFor } from "@/lib/listings/map-country";
 import { homeCities } from "@/lib/listings/home-cities";
 import { langOf } from "@/lib/listings";
 import { visitorCountry } from "@/lib/visitor-country";
@@ -68,8 +69,8 @@ export async function BusinessMapShowcase({ locale }: { locale: string }) {
           <HomeMap
             bare
             locale={locale}
-            initial={country === "FI" ? "fi" : country === "DE" ? "berlin" : "vn"}
-            country={country}
+            initial={MAP_START[mapCountryFor(country, locale) ?? "VN"]}
+            country={mapCountryFor(country)}
             cities={homeCities(langOf(locale))}
           />
         </div>

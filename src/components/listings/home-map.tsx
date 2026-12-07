@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import { Link } from "@/i18n/navigation";
 import type { MapBusiness, MapPin } from "@/components/search-map";
 import { trackListing } from "@/components/listings/track-link";
+import { MAP_START, countryFromTimezone, mapCountryFor } from "@/lib/listings/map-country";
 import { PLACE_CHIP, PLACE_CHIP_HERE, PLACE_CHIP_IDLE, PLACE_HERE, PLACE_IDLE, PLACE_ROW, PlaceStep } from "@/components/listings/place-step";
 
 // "Find salons near you" on the home page: VaraaAi's map of the city's
@@ -113,11 +114,15 @@ export function HomeMap({
   const [area, setArea] = useState<string | null>(null);
   const menu = useRef<HTMLDetailsElement>(null);
   const district = current?.areas.find((a) => a.id === area) ?? null;
-  const local = cities.filter((c) => c.country === country);
+  // The server's guess of the visitor's country, else the browser's time zone (below).
+  const [place, setPlace] = useState(country);
+  const chosen = useRef(false);
+  const local = cities.filter((c) => c.country === place);
   // One city of each other country, for its name. Without a directory country of their own, visitors see them all.
-  const others = cities.filter((c, i) => c.country !== country && cities.findIndex((x) => x.country === c.country) === i);
+  const others = cities.filter((c, i) => c.country !== place && cities.findIndex((x) => x.country === c.country) === i);
 
   function choose(market: string, areaId: string | null = null) {
+    chosen.current = true;
     setCity(market);
     setArea(areaId);
     setVisible(true);
@@ -169,6 +174,16 @@ export function HomeMap({
     });
   };
 
+  // When the server could not tell the country, the browser's time zone can:
+  // a Vietnamese owner in Helsinki gets the Finnish map and menu.
+  useEffect(() => {
+    if (country) return;
+    const guess = mapCountryFor(countryFromTimezone());
+    if (!guess || chosen.current) return;
+    setPlace(guess);
+    if (cities.some((c) => c.market === MAP_START[guess])) setCity(MAP_START[guess]);
+  }, [country, cities]);
+
   // Open by itself when the visitor scrolls near the map.
   useEffect(() => {
     const el = box.current;
@@ -212,6 +227,7 @@ export function HomeMap({
         // Switch to the nearest city we have.
         const nearest = [...cities].sort((a, b) => km(here, a.center) - km(here, b.center))[0];
         if (nearest && km(here, nearest.center) < 80) {
+          chosen.current = true;
           setCity(nearest.market);
           setArea(null);
         }
