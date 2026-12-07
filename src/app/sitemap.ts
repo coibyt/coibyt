@@ -143,6 +143,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     entry("", 1, "daily", newest),
     entry("/business", 0.8, "weekly"),
+    entry("/website", 0.8, "weekly"),
     entry("/app", 0.6, "monthly"),
     entry("/loyalty-lite", 0.7, "monthly"),
     entry("/salon-check", 0.6, "monthly"),

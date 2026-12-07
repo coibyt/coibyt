@@ -2,13 +2,14 @@ import { cookies } from "next/headers";
 import { prisma } from "@/lib/prisma";
 import { ADMIN_ACT_COOKIE } from "@/lib/current-business";
 import { WebsiteRequestsAdmin } from "@/components/offers/website-requests-admin";
+import { WebsiteCodesAdmin } from "@/components/website-codes-admin";
 
 export const dynamic = "force-dynamic";
 
 /** Admin › Làm website hộ: build requests, and salon domains waiting to be
  * added on the hosting. */
 export default async function AdminWebsiteRequestsPage() {
-  const [requests, domains, acting] = await Promise.all([
+  const [requests, domains, acting, codes] = await Promise.all([
     prisma.websiteRequest.findMany({
       orderBy: { createdAt: "desc" },
       take: 200,
@@ -20,8 +21,22 @@ export default async function AdminWebsiteRequestsPage() {
       include: { business: { select: { slug: true, name: true } } },
     }),
     (async () => (await cookies()).get(ADMIN_ACT_COOKIE)?.value ?? null)(),
+    prisma.websiteGiftCode.findMany({ orderBy: { createdAt: "desc" }, take: 200 }),
   ]);
   return (
+    <>
+    <WebsiteCodesAdmin
+      codes={codes.map((c) => ({
+        id: c.id,
+        code: c.code,
+        months: c.months,
+        maxUses: c.maxUses,
+        uses: c.uses,
+        expiresAt: c.expiresAt?.toISOString() ?? null,
+        active: c.active,
+        note: c.note,
+      }))}
+    />
     <WebsiteRequestsAdmin
       actingBusinessId={acting}
       requests={requests.map((r) => ({
@@ -47,5 +62,6 @@ export default async function AdminWebsiteRequestsPage() {
         business: d.business,
       }))}
     />
+    </>
   );
 }

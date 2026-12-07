@@ -10,6 +10,7 @@ import { LandingTemplatePicker } from "@/components/offers/landing-template-pick
 import { WebsiteExtrasCard } from "@/components/offers/website-extras-card";
 import { WebsiteLibraryPicker } from "@/components/offers/website-library-picker";
 import { listLibraryWebsites } from "@/lib/website-library";
+import { WebsitePlanCard } from "@/components/website-plan-card";
 
 export default async function LandingDashboardPage({
   params,
@@ -52,6 +53,7 @@ export default async function LandingDashboardPage({
     <div className="space-y-6">
       {!owned.isOwner && <ReadOnlyBanner locale={locale} />}
       <LandingPublishCard slug={business.slug} initialPublished={landing.published} readOnly={!owned.isOwner} />
+      {owned.isOwner && landing.planUntil && <WebsitePlanCard locale={locale} until={landing.planUntil.toISOString()} />}
       {owned.isOwner && (
         <WebsiteLibraryPicker
           locale={locale}

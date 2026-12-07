@@ -36,13 +36,19 @@ function signupEventOk(event: string) {
   return /^(view|focus|open|submit|success|fail|exists|zalo|wa|chat)(:[a-z0-9_-]{1,60})?$/.test(event);
 }
 
+/** /website (self-serve website plan): page view, a template previewed or
+ * opened, the sheet submitted, success and failure — ":<template slug>" on some. */
+function websitePlanEventOk(event: string) {
+  return /^(page|view|open|submit|success|fail)(:[a-z0-9-]{2,80})?$/.test(event);
+}
+
 /** Public — anonymous usage counters for the free marketing tools. */
 export async function POST(req: Request) {
   const body = await req.json().catch(() => null);
   const tool = typeof body?.tool === "string" ? body.tool : "";
   const event = typeof body?.event === "string" ? body.event : "";
   const ok =
-    tool === "listing" ? listingEventOk(event) : tool === "business_signup" ? signupEventOk(event) : !!ALLOWED[tool]?.includes(event);
+    tool === "listing" ? listingEventOk(event) : tool === "business_signup" ? signupEventOk(event) : tool === "website_plan" ? websitePlanEventOk(event) : !!ALLOWED[tool]?.includes(event);
   if (!ok) return NextResponse.json({ ok: false }, { status: 400 });
   if (!rateLimit(`tool-ev:${await clientIp()}`, 120, 60 * 60_000)) return NextResponse.json({ ok: false }, { status: 429 });
   const visitorId = typeof body?.visitorId === "string" && /^[\w-]{8,64}$/.test(body.visitorId) ? body.visitorId : null;

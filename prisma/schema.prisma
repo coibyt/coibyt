@@ -1701,6 +1701,12 @@ model LandingPage {
   // Home page design: "CLASSIC" or "SERENE" (spa and wellness).
   design String @default("CLASSIC") @db.VarChar(20)
 
+  // Self-serve website plan (the /website page): paid or free until this day.
+  // Null for websites made before the plan, which it does not touch.
+  planUntil DateTime?
+  // The last gift code used, as typed (upper case).
+  planCode  String?   @db.VarChar(40)
+
   // Hero — the top section. Layout: "FULL" (photos behind the text) |
   // "IMAGE_RIGHT" | "IMAGE_LEFT" | "TEXT_ONLY".
   heroLayout       String  @default("IMAGE_RIGHT")
@@ -2926,4 +2932,18 @@ model WebsiteRequest {
 
   @@index([businessId])
   @@index([status])
+}
+
+// Gift codes printed in ads: a salon that starts a website with one gets it
+// free for `months`. Made by the admin (Admin › Làm website hộ).
+model WebsiteGiftCode {
+  id        String    @id @default(cuid())
+  code      String    @unique @db.VarChar(40)
+  months    Int       @default(12)
+  maxUses   Int?
+  uses      Int       @default(0)
+  expiresAt DateTime?
+  active    Boolean   @default(true)
+  note      String?
+  createdAt DateTime  @default(now())
 }

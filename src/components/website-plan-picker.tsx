@@ -1,0 +1,328 @@
+"use client";
+
+import { useEffect, useId, useState } from "react";
+import { signIn } from "next-auth/react";
+import { Check, ExternalLink, Eye, EyeOff, Gift, Loader2, Sparkles, X } from "lucide-react";
+import { Link } from "@/i18n/navigation";
+import { trackAdsConversion } from "@/lib/ads-conversions";
+import { formatMoney } from "@/lib/money";
+import { fillIn, websitePlanStrings } from "@/lib/website-plan-strings";
+import { TRIAL_DAYS, WEBSITE_PRICE_VND } from "@/lib/website-plan-constants";
+import type { LibraryWebsite } from "@/lib/website-library";
+
+export type PickerViewer = { kind: "guest" } | { kind: "customer" } | { kind: "owner"; salonName: string };
+
+type CodeState = { status: "idle" | "checking" } | { status: "ok"; months: number } | { status: "error"; error: "NOT_FOUND" | "USED_UP" | "EXPIRED" | "ALREADY_USED" };
+
+const INPUT =
+  "block w-full rounded-xl border border-ink-200 bg-white px-4 py-3 text-base text-ink-900 placeholder:text-ink-300 focus:border-primary-500 focus:outline-none focus:ring-4 focus:ring-primary-100";
+
+function track(event: string) {
+  try {
+    const body = JSON.stringify({ tool: "website_plan", event });
+    if (typeof navigator.sendBeacon === "function") navigator.sendBeacon("/api/tools/events", new Blob([body], { type: "application/json" }));
+  } catch {
+    // Counting never blocks the page.
+  }
+}
+
+/** The salon's country from the browser's time zone, else the page language. */
+function guessCountry(locale: string) {
+  try {
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    if (tz === "Asia/Ho_Chi_Minh" || tz === "Asia/Saigon") return "VN";
+    if (tz === "Europe/Helsinki") return "FI";
+    if (tz === "Europe/Berlin") return "DE";
+  } catch {}
+  return locale === "vi" ? "VN" : locale === "de" ? "DE" : "FI";
+}
+
+/** The template cards of /website and the sheet that turns one into the
+ * visitor's own website: sign-up (or the signed-in owner's salon), gift code,
+ * then the template is copied and published. */
+export function WebsitePlanPicker({
+  templates,
+  locale,
+  viewer,
+  initialCode,
+}: {
+  templates: LibraryWebsite[];
+  locale: string;
+  viewer: PickerViewer;
+  initialCode: string;
+}) {
+  const t = websitePlanStrings(locale);
+  const price = formatMoney(WEBSITE_PRICE_VND, "VND", locale);
+  const [open, setOpen] = useState<LibraryWebsite | null>(null);
+
+  return (
+    <>
+      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {templates.map((tpl) => (
+          <article key={tpl.slug} className="overflow-hidden rounded-[28px] border border-ink-100 bg-white shadow-[0_24px_60px_-40px_rgba(31,24,45,0.55)]">
+            <div className="relative aspect-[4/3] bg-mist-100">
+              {tpl.heroImage && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={tpl.heroImage} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
+              )}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent" />
+              <div className="absolute inset-x-0 bottom-0 p-5 text-white">
+                <h3 className="text-2xl font-extrabold leading-tight">{tpl.name}</h3>
+                <p className="mt-1 text-sm text-white/85">
+                  {tpl.services} {t.services} · {tpl.products} {t.products} · {tpl.offers} {t.offers}
+                </p>
+              </div>
+            </div>
+            <div className="flex gap-3 p-4">
+              <a
+                href={`/site/${tpl.slug}?locale=${tpl.locale}`}
+                target="_blank"
+                rel="noopener"
+                onClick={() => track(`view:${tpl.slug}`)}
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-ink-200 px-4 py-3 text-sm font-bold text-ink-900 hover:border-primary-300"
+              >
+                <ExternalLink className="h-4 w-4" />
+                {t.view}
+              </a>
+              <button
+                type="button"
+                onClick={() => {
+                  track(`open:${tpl.slug}`);
+                  setOpen(tpl);
+                }}
+                className="inline-flex flex-[1.3] items-center justify-center gap-2 rounded-full bg-primary-700 px-4 py-3 text-sm font-bold text-white shadow-lg shadow-primary-900/20 hover:bg-primary-800"
+              >
+                <Sparkles className="h-4 w-4" />
+                {t.use}
+              </button>
+            </div>
+          </article>
+        ))}
+      </div>
+      {open && <StartSheet template={open} locale={locale} viewer={viewer} initialCode={initialCode} price={price} onClose={() => setOpen(null)} />}
+    </>
+  );
+}
+
+function StartSheet({
+  template,
+  locale,
+  viewer,
+  initialCode,
+  price,
+  onClose,
+}: {
+  template: LibraryWebsite;
+  locale: string;
+  viewer: PickerViewer;
+  initialCode: string;
+  price: string;
+  onClose: () => void;
+}) {
+  const t = websitePlanStrings(locale);
+  const ids = useId();
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [show, setShow] = useState(false);
+  const [code, setCode] = useState(initialCode);
+  const [codeState, setCodeState] = useState<CodeState>({ status: "idle" });
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<{ text: string; signIn?: boolean } | null>(null);
+  const [done, setDone] = useState<{ slug: string; approved: boolean; until: string } | null>(null);
+
+  useEffect(() => {
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, []);
+
+  // Check the code a moment after typing stops.
+  useEffect(() => {
+    const value = code.trim();
+    if (!value) {
+      setCodeState({ status: "idle" });
+      return;
+    }
+    setCodeState({ status: "checking" });
+    const timer = setTimeout(async () => {
+      const res = await fetch(`/api/website/code?code=${encodeURIComponent(value)}`).catch(() => null);
+      const data = (await res?.json().catch(() => null)) as { ok: boolean; months?: number; error?: string } | null;
+      if (data?.ok && data.months) setCodeState({ status: "ok", months: data.months });
+      else setCodeState({ status: "error", error: (data?.error as "NOT_FOUND") ?? "NOT_FOUND" });
+    }, 450);
+    return () => clearTimeout(timer);
+  }, [code]);
+
+  const codeError = (key: "NOT_FOUND" | "USED_UP" | "EXPIRED" | "ALREADY_USED") => fillIn(t.codeErr[key], { days: TRIAL_DAYS });
+
+  async function onSubmit(e: React.FormEvent) {
+    e.preventDefault();
+    if (codeState.status === "error" || codeState.status === "checking") return;
+    setError(null);
+
+    if (viewer.kind === "guest") {
+      if (password.length < 8) {
+        setError({ text: t.short });
+        return;
+      }
+      setLoading(true);
+      track("submit");
+      const res = await fetch("/api/business/apply", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ quick: true, name, email, password, country: guessCountry(locale), locale: ["vi", "en", "fi", "de"].includes(locale) ? locale : "en" }),
+      }).catch(() => null);
+      if (!res?.ok) {
+        setLoading(false);
+        const data = await res?.json().catch(() => ({}));
+        if (data?.error === "EMAIL_IN_USE") setError({ text: t.emailInUse, signIn: true });
+        else setError({ text: res?.status === 429 ? t.tooMany : t.error });
+        track("fail");
+        return;
+      }
+      trackAdsConversion("businessSignup");
+      await signIn("credentials", { email, password, redirect: false });
+    } else {
+      setLoading(true);
+      track("submit");
+    }
+
+    const res = await fetch("/api/website/start", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ template: template.slug, code: code.trim() }),
+    }).catch(() => null);
+    const data = (await res?.json().catch(() => null)) as { ok?: boolean; slug?: string; approved?: boolean; until?: string; error?: string } | null;
+    setLoading(false);
+    if (!res?.ok || !data?.ok || !data.slug || !data.until) {
+      const err = data?.error;
+      if (err === "NOT_FOUND" || err === "USED_UP" || err === "EXPIRED" || err === "ALREADY_USED") setCodeState({ status: "error", error: err });
+      else setError({ text: t.error });
+      track("fail");
+      return;
+    }
+    track(`success:${template.slug}`);
+    setDone({ slug: data.slug, approved: !!data.approved, until: data.until });
+  }
+
+  const until = done ? new Date(done.until).toLocaleDateString(locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-GB") : "";
+
+  return (
+    <div className="fixed inset-0 z-[80] flex items-end justify-center bg-ink-900/50 backdrop-blur-sm sm:items-center sm:p-4" onClick={onClose}>
+      <div
+        role="dialog"
+        aria-modal="true"
+        onClick={(e) => e.stopPropagation()}
+        className="max-h-[92vh] w-full max-w-md overflow-y-auto rounded-t-[28px] bg-white p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-2xl animate-slide-up sm:rounded-[28px] sm:p-7"
+      >
+        <div className="mb-4 flex items-start justify-between gap-3">
+          <h2 className="text-xl font-extrabold leading-tight text-ink-900">{done ? t.doneTitle : fillIn(t.sheetTitle, { name: template.name })}</h2>
+          <button type="button" onClick={onClose} aria-label={t.close} className="-mr-1 -mt-1 rounded-full p-2 text-ink-400 hover:bg-ink-50">
+            <X className="h-5 w-5" />
+          </button>
+        </div>
+
+        {done ? (
+          <div className="space-y-4">
+            <p className="flex items-center gap-2 rounded-2xl bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-800">
+              <Check className="h-4 w-4 shrink-0" />
+              {fillIn(t.doneFree, { date: until })}
+            </p>
+            <p className="text-sm leading-relaxed text-ink-700">{done.approved ? t.doneLive : fillIn(t.doneVerify, { email: email || "…" })}</p>
+            <div className="flex flex-col gap-2 sm:flex-row">
+              {done.approved && (
+                <a href={`/site/${done.slug}?locale=${locale}`} className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-ink-200 px-5 py-3 text-sm font-bold text-ink-900">
+                  <ExternalLink className="h-4 w-4" />
+                  {t.openSite}
+                </a>
+              )}
+              <Link href={done.approved ? "/business/dashboard/landing" : "/business/apply"} className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-primary-700 px-5 py-3 text-sm font-bold text-white">
+                {t.edit}
+              </Link>
+            </div>
+          </div>
+        ) : viewer.kind === "customer" ? (
+          <div className="space-y-4">
+            <p className="text-sm leading-relaxed text-ink-700">{t.customer}</p>
+            <Link href="/business/apply" className="inline-flex w-full items-center justify-center rounded-full bg-primary-700 px-5 py-3 text-sm font-bold text-white">
+              {t.customerCta}
+            </Link>
+          </div>
+        ) : (
+          <form onSubmit={onSubmit} className="space-y-3">
+            {viewer.kind === "owner" ? (
+              <div className="rounded-2xl bg-mist-50 px-4 py-3 text-sm text-ink-700">
+                <p className="font-semibold text-ink-900">{fillIn(t.forSalon, { name: viewer.salonName })}</p>
+                <p className="mt-1 text-xs text-ink-400">{t.replaceNote}</p>
+              </div>
+            ) : (
+              <>
+                <div>
+                  <label htmlFor={`${ids}-name`} className="mb-1 block text-sm font-semibold text-ink-700">{t.salon}</label>
+                  <input id={`${ids}-name`} required minLength={2} maxLength={120} autoComplete="organization" value={name} onChange={(e) => setName(e.target.value)} placeholder={t.salonPh} className={INPUT} />
+                </div>
+                <div>
+                  <label htmlFor={`${ids}-email`} className="mb-1 block text-sm font-semibold text-ink-700">{t.email}</label>
+                  <input id={`${ids}-email`} type="email" required autoComplete="email" inputMode="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder={t.emailPh} className={INPUT} />
+                </div>
+                <div>
+                  <label htmlFor={`${ids}-pw`} className="mb-1 block text-sm font-semibold text-ink-700">{t.password}</label>
+                  <div className="relative">
+                    <input id={`${ids}-pw`} type={show ? "text" : "password"} required minLength={8} maxLength={72} autoComplete="new-password" value={password} onChange={(e) => setPassword(e.target.value)} placeholder={t.passwordPh} className={`${INPUT} pr-12`} />
+                    <button type="button" onClick={() => setShow((s) => !s)} aria-label="👁" className="absolute inset-y-0 right-1 my-1 rounded-lg px-3 text-ink-400 hover:bg-ink-50">
+                      {show ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+                    </button>
+                  </div>
+                </div>
+              </>
+            )}
+
+            <div>
+              <label htmlFor={`${ids}-code`} className="mb-1 flex items-center gap-1.5 text-sm font-semibold text-ink-700">
+                <Gift className="h-4 w-4 text-[#b08a3e]" />
+                {t.code}
+              </label>
+              <input
+                id={`${ids}-code`}
+                value={code}
+                onChange={(e) => setCode(e.target.value.toUpperCase())}
+                placeholder={t.codePh}
+                autoCapitalize="characters"
+                className={`${INPUT} font-mono tracking-wider`}
+              />
+              <p className="mt-1.5 min-h-[1.25rem] text-xs">
+                {codeState.status === "checking" && <Loader2 className="h-3.5 w-3.5 animate-spin text-ink-400" />}
+                {codeState.status === "ok" && <span className="font-semibold text-emerald-700">✓ {fillIn(t.codeOk, { months: codeState.months })}</span>}
+                {codeState.status === "error" && <span className="text-berry-500">{codeError(codeState.error)}</span>}
+                {codeState.status === "idle" && <span className="text-ink-400">{fillIn(t.noCode, { days: TRIAL_DAYS, price })}</span>}
+              </p>
+            </div>
+
+            {error && (
+              <p className="rounded-xl bg-berry-50 px-3 py-2 text-sm text-berry-500" role="alert">
+                {error.text}{" "}
+                {error.signIn && (
+                  <Link href={`/auth/sign-in?callbackUrl=${encodeURIComponent(`/website${code ? `?ma=${code}` : ""}`)}`} className="font-semibold underline">
+                    {t.signIn}
+                  </Link>
+                )}
+              </p>
+            )}
+
+            <button
+              type="submit"
+              disabled={loading || codeState.status === "checking" || codeState.status === "error"}
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#d9b25c] via-[#c99a3f] to-[#b9852d] px-6 py-4 text-base font-bold text-white shadow-[0_14px_28px_-14px_rgba(185,133,45,0.95)] disabled:opacity-60"
+            >
+              {loading && <Loader2 className="h-5 w-5 animate-spin" />}
+              {loading ? t.sending : t.submit}
+            </button>
+            <p className="text-center text-[11px] leading-snug text-ink-400">{t.terms}</p>
+          </form>
+        )}
+      </div>
+    </div>
+  );
+}
