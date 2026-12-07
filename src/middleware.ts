@@ -9,10 +9,59 @@ const intl = createMiddleware(routing);
 // Accept-Language header — otherwise a shared Vietnamese link previews in English.
 const PREVIEW_BOTS = /facebookexternalhit|facebot|meta-externalagent|zalo|whatsapp|telegrambot|twitterbot|linkedinbot|slackbot|discordbot|skypeuripreview|viber|pinterest/i;
 
-export default function middleware(req: NextRequest) {
+// Paths the platform pages never touch: API routes, Next internals, the
+// chrome-less embed/site pages, the /q/ short links printed in QR posters,
+// the /s/ and /c/ short booking links salons send in messages. Files (a dot
+// in the path) are skipped too.
+const SKIP = /^\/(api|trpc|_next|_vercel|embed|site|q\/|s\/|c\/)/;
+
+// Our own hosts. Any other host may be a salon's own domain (SiteDomain).
+const OWN_HOST = /(^|\.)varaaai\.com$|^localhost$|^127\.0\.0\.1$|^\[::1\]$|hostingersite\.com$|hstgr\.|^\d+\.\d+\.\d+\.\d+$/;
+const hostCache = new Map<string, { slug: string | null; at: number }>();
+
+/** The salon slug a custom domain shows, cached for 5 minutes per host. */
+async function slugForHost(host: string): Promise<string | null> {
+  const hit = hostCache.get(host);
+  if (hit && Date.now() - hit.at < 5 * 60 * 1000) return hit.slug;
+  let slug: string | null = hit?.slug ?? null;
+  try {
+    const res = await fetch(`https://varaaai.com/api/site-domain?host=${encodeURIComponent(host)}`, { cache: "no-store" });
+    if (res.ok) slug = ((await res.json()) as { slug: string | null }).slug;
+  } catch {
+    // Keep the last answer if the lookup fails.
+  }
+  hostCache.set(host, { slug, at: Date.now() });
+  return slug;
+}
+
+export default async function middleware(req: NextRequest) {
+  const { pathname, searchParams } = req.nextUrl;
+  const skipped = SKIP.test(pathname) || pathname.includes(".");
+
+  // A salon's own domain (mojabeauty.fi) shows its website. Unknown hosts
+  // that aren't registered fall through to the normal handling below.
+  const host = (req.headers.get("x-forwarded-host") ?? req.headers.get("host") ?? "")
+    .split(",")[0]
+    .split(":")[0]
+    .trim()
+    .toLowerCase()
+    .replace(/^www\./, "");
+  if (host && !OWN_HOST.test(host) && !skipped) {
+    const slug = await slugForHost(host);
+    if (slug) {
+      // Booking, account and dashboard pages live on varaaai.com itself.
+      if (/^\/([a-z]{2,3}\/)?(b|booking|account|auth|business|loyalty)(\/|$)/.test(pathname)) {
+        return NextResponse.redirect(`https://varaaai.com${pathname}${req.nextUrl.search}`);
+      }
+      const url = req.nextUrl.clone();
+      url.pathname = `/site/${slug}${pathname === "/" ? "" : pathname}`;
+      return NextResponse.rewrite(url);
+    }
+  }
+  if (skipped) return NextResponse.next();
+
   // Loyalty QRs used to open the salon dashboard with ?code=; the card now
   // has its own page that everyone (and the salon's staff) can use.
-  const { pathname, searchParams } = req.nextUrl;
   const oldCardQr = pathname.match(/^(\/[a-z]{2,3})?\/business\/dashboard\/loyalty\/?$/);
   const code = searchParams.get("code");
   if (oldCardQr && code) {
@@ -30,8 +79,7 @@ export default function middleware(req: NextRequest) {
 }
 
 export const config = {
-  // Skip API routes, Next internals, the chrome-less embed/site pages, the
-  // /q/ short links printed in QR posters, the /s/ and /c/ short booking
-  // links salons send in messages, and files with an extension.
-  matcher: ["/((?!api|trpc|_next|_vercel|embed|site|q/|s/|c/|.*\\..*).*)"],
+  // Every path except static build files; SKIP above keeps the platform's
+  // own handling exactly as before for our own hosts.
+  matcher: ["/((?!_next/static|_next/image).*)"],
 };

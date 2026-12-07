@@ -4,6 +4,10 @@ import { prisma } from "@/lib/prisma";
 import type { Business } from "@prisma/client";
 
 export const ACTIVE_BUSINESS_COOKIE = "varaaai_business";
+/** Set by an admin who opens a salon's dashboard to build its website for it
+ * ("Làm website hộ") — only honoured while that salon has a WebsiteRequest
+ * IN_PROGRESS, i.e. the salon asked for it. */
+export const ADMIN_ACT_COOKIE = "varaaai_admin_act";
 
 /** Every branch the user owns, oldest first. */
 export async function listOwnedBusinesses(userId: string) {
@@ -66,6 +70,28 @@ export interface BusinessAccess {
 export async function getBusinessAccess(): Promise<BusinessAccess | null> {
   const session = await auth();
   if (!session?.user) return null;
+
+  if (session.user.role === "ADMIN") {
+    const actId = (await cookies()).get(ADMIN_ACT_COOKIE)?.value;
+    if (actId) {
+      const request = await prisma.websiteRequest.findFirst({
+        where: { businessId: actId, status: "IN_PROGRESS" },
+        select: { business: true },
+      });
+      if (request?.business) {
+        return {
+          business: request.business,
+          isOwner: true,
+          permissions: OWNER_PERMISSIONS,
+          canViewCustomerContactInfo: false,
+          contactTodayOnly: false,
+          canUseInventory: true,
+          canViewAllBookings: true,
+          viewOnlyEverywhere: false,
+        };
+      }
+    }
+  }
 
   const ownedAll = await listOwnedBusinesses(session.user.id);
   // An owner can run several branches; the one they last switched to (see

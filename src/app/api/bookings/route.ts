@@ -136,6 +136,7 @@ export async function POST(req: Request) {
       assignments,
       affiliateCode,
       discountCode: data.discountCode,
+      offerPageId: data.offerPageId,
       newAccountEmail,
     });
 

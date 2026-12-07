@@ -149,6 +149,7 @@ export function BookingWidget({
   initialDate,
   initialTime,
   initialStaffId,
+  offer,
 }: {
   businessSlug: string;
   service: ServiceInfo;
@@ -173,6 +174,11 @@ export function BookingWidget({
   initialTime?: string;
   /** The staff member a wait-list / rebook link asks for (ignored when unknown). */
   initialStaffId?: string;
+  /** Set on an offer page (/site/<slug>/o/<offer>): the offer's discount is
+   * shown and applied (the server re-checks it), the gift-card code field is
+   * hidden, and the page's tracking pixels hear about the booking through a
+   * "varaaai:booking" window event before the browser moves on. */
+  offer?: { id: string; discountPercent: number; label: string };
 }) {
   const t = useTranslations("service");
   const tPay = useTranslations("payment");
@@ -237,7 +243,9 @@ export function BookingWidget({
   // re-validates and redeems it server-side, never trusting this.
   const [discountCode, setDiscountCode] = useState("");
   const [discountChecking, setDiscountChecking] = useState(false);
-  const [discount, setDiscount] = useState<{ percent: number; name: string } | null>(null);
+  const [discount, setDiscount] = useState<{ percent: number; name: string } | null>(
+    offer && offer.discountPercent > 0 ? { percent: offer.discountPercent, name: offer.label } : null
+  );
   const [discountError, setDiscountError] = useState<string | null>(null);
 
   const selectedAddOns = addOnOptions.filter((a) => selectedAddOnIds.has(a.id));
@@ -424,7 +432,8 @@ export function BookingWidget({
           paymentProvider: provider,
           addOnIds: Array.from(selectedAddOnIds),
           extraServiceIds: extraServices.map((s) => s.id),
-          discountCode: discount ? discountCode.trim() : undefined,
+          discountCode: discount && !offer ? discountCode.trim() : undefined,
+          offerPageId: offer?.id,
           ...(isGuest
             ? {
                 guestName,
@@ -456,6 +465,13 @@ export function BookingWidget({
         await signIn("credentials", { email: guestEmail, password: guestPassword, redirect: false });
       }
       notifyHostPageOfBooking(totalServiceCents, service.currency);
+      if (offer) {
+        window.dispatchEvent(
+          new CustomEvent("varaaai:booking", { detail: { valueCents: totalServiceCents, currency: service.currency } })
+        );
+        // Give the ad pixels a moment to send before the page changes.
+        await new Promise((r) => setTimeout(r, 700));
+      }
       window.location.href = data.redirectUrl;
     } catch {
       setError(tPay("failed"));
@@ -927,6 +943,7 @@ export function BookingWidget({
             </label>
             <textarea id="note" value={note} onChange={(e) => setNote(e.target.value)} rows={3} className="input !rounded-2xl" />
           </div>
+          {!offer && (
           <div>
             <p className="label">{locale === "vi" ? "Mã giảm giá" : locale === "fi" ? "Alennuskoodi" : "Discount code"}</p>
             <div className="flex gap-2">
@@ -958,6 +975,7 @@ export function BookingWidget({
             )}
             {discountError && <p className="mt-1.5 text-xs text-berry-500">{discountError}</p>}
           </div>
+          )}
         </div>
       </Step>
 

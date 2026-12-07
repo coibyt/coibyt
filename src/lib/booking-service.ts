@@ -78,6 +78,11 @@ export async function createBookingAndPayment(params: {
    * the booking itself. Only valid for the exact service the gift card was
    * sold for. */
   discountCode?: string;
+  /** The offer page (OfferPage) the customer booked on — re-validated here:
+   * while that offer runs for this service, its discountPercent comes off the
+   * base service price (instead of a gift card), and the booking keeps the id
+   * so the salon sees how many bookings the page brought. */
+  offerPageId?: string;
   /** Set when this checkout's guest form also created the customer's
    * account — passed through to the confirmation email so it can mention
    * the new account (never the password itself). */
@@ -147,9 +152,20 @@ export async function createBookingAndPayment(params: {
     (!giftCardPurchase.expiresAt || giftCardPurchase.expiresAt > new Date()) &&
     giftCardPurchase.businessId === params.businessId &&
     giftCardPurchase.giftCard.serviceId === params.serviceId;
-  const discountCents = discountValid
-    ? Math.round((effectiveServicePriceCents * giftCardPurchase!.giftCard.discountPercent) / 100)
-    : 0;
+  const offer = params.offerPageId
+    ? await prisma.offerPage.findFirst({
+        where: { id: params.offerPageId, businessId: params.businessId },
+        select: { id: true, published: true, endsAt: true, serviceId: true, discountPercent: true },
+      })
+    : null;
+  const offerApplies =
+    !!offer && offer.published && (!offer.endsAt || offer.endsAt > new Date()) && offer.serviceId === params.serviceId && offer.discountPercent > 0;
+  const giftCardApplies = discountValid && !offerApplies;
+  const discountCents = offerApplies
+    ? Math.round((effectiveServicePriceCents * offer!.discountPercent) / 100)
+    : giftCardApplies
+      ? Math.round((effectiveServicePriceCents * giftCardPurchase!.giftCard.discountPercent) / 100)
+      : 0;
 
   const totalPriceCents =
     effectiveServicePriceCents + addOnPriceSum + extraServicePriceSum - discountCents;
@@ -262,6 +278,7 @@ export async function createBookingAndPayment(params: {
         status: needsApproval ? "PENDING_APPROVAL" : isOffline ? "CONFIRMED" : "PENDING_PAYMENT",
         source: params.source ?? "WEBSITE",
         notificationEmailsEnabled: params.sendNotificationEmails ?? true,
+        offerPageId: offer?.id ?? null,
       },
     });
 
@@ -295,7 +312,7 @@ export async function createBookingAndPayment(params: {
       });
     }
 
-    if (discountValid) {
+    if (giftCardApplies) {
       await tx.giftCardRedemption.create({
         data: { purchaseId: giftCardPurchase!.id, bookingId: created.id },
       });

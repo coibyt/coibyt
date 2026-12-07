@@ -369,6 +369,9 @@ model Business {
   services                Service[]
   serviceGroups           ServiceGroup[]
   landingPage             LandingPage?
+  offerPages              OfferPage[]
+  siteDomains             SiteDomain[]
+  websiteRequests         WebsiteRequest[]
   staff                   Staff[]
   bookings                Booking[]
   reviews                 Review[]
@@ -1065,6 +1068,9 @@ model Booking {
   platformAffiliate                PlatformAffiliate? @relation(fields: [platformAffiliateId], references: [id])
   platformAffiliateCommissionCents Int?
 
+  // The ad landing page (OfferPage) this booking was made on, if any.
+  offerPageId String?
+
   payment        Payment?
   review         Review?
   customerReview CustomerReview?
@@ -1079,6 +1085,7 @@ model Booking {
   @@index([platformAffiliateId])
   @@index([recurringRuleId])
   @@index([rebookReminderAt])
+  @@index([offerPageId])
 }
 
 // A booking the salon repeats every N weeks (weekly colour, monthly nails):
@@ -2817,4 +2824,87 @@ model WikiAreaPost {
 
   @@unique([locale, slug])
   @@index([publishAt])
+}
+
+// An ad landing page ("trang ưu đãi"): one offer on one service, e.g. "Lashes
+// -30% this week", with a countdown to endsAt, the salon's own tracking pixels
+// and the booking form right on the page (/site/<slug>/o/<offer slug>).
+// discountPercent is really applied by createBooking while the offer runs.
+// content is { [locale]: OfferContent } (src/lib/offers/types.ts).
+model OfferPage {
+  id              String    @id @default(cuid())
+  businessId      String
+  business        Business  @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  slug            String    @db.VarChar(80)
+  published       Boolean   @default(false)
+  template        String    @default("GENERAL") @db.VarChar(20)
+  theme           String    @default("ROSE") @db.VarChar(20)
+  serviceId       String?
+  discountPercent Int       @default(0)
+  endsAt          DateTime?
+  defaultLocale   String    @default("vi") @db.VarChar(8)
+  content         Json
+  // A template photo (/templates/...) — an uploaded OfferImage wins over it.
+  imageUrl        String?   @db.VarChar(255)
+  metaPixelId     String?   @db.VarChar(40)
+  tiktokPixelId   String?   @db.VarChar(40)
+  googleAdsId     String?   @db.VarChar(40)
+  googleAdsLabel  String?   @db.VarChar(80)
+  // What the salon says it spent on ads for this page (for cost per booking).
+  adSpendCents    Int       @default(0)
+  views           Int       @default(0)
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  image OfferImage?
+
+  @@unique([businessId, slug])
+}
+
+model OfferImage {
+  id          String    @id @default(cuid())
+  offerPageId String    @unique
+  offerPage   OfferPage @relation(fields: [offerPageId], references: [id], onDelete: Cascade)
+  data        Bytes
+  mimeType    String    @db.VarChar(40)
+  updatedAt   DateTime  @updatedAt
+}
+
+// A salon's own domain pointing at its VaraaAi website (src/middleware.ts
+// maps the host to /site/<slug>). status: PENDING until the DNS points at us
+// and the hosting has the domain, then ACTIVE.
+model SiteDomain {
+  id         String    @id @default(cuid())
+  businessId String
+  business   Business  @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  hostname   String    @unique @db.VarChar(253)
+  status     String    @default("PENDING") @db.VarChar(20)
+  verifiedAt DateTime?
+  createdAt  DateTime  @default(now())
+
+  @@index([businessId])
+}
+
+// "Làm website hộ": a salon or a visitor asks VaraaAi to build the website.
+// status: NEW | IN_PROGRESS | DONE | CANCELLED. While IN_PROGRESS, an admin
+// may open that salon's dashboard to build the site (src/lib/current-business.ts).
+model WebsiteRequest {
+  id         String    @id @default(cuid())
+  businessId String?
+  business   Business? @relation(fields: [businessId], references: [id], onDelete: SetNull)
+  package    String    @db.VarChar(20)
+  name       String    @db.VarChar(120)
+  email      String
+  phone      String?   @db.VarChar(40)
+  salonName  String    @db.VarChar(160)
+  city       String?   @db.VarChar(120)
+  locale     String    @db.VarChar(8)
+  message    String?   @db.Text
+  status     String    @default("NEW") @db.VarChar(20)
+  adminNote  String?   @db.Text
+  createdAt  DateTime  @default(now())
+  updatedAt  DateTime  @updatedAt
+
+  @@index([businessId])
+  @@index([status])
 }

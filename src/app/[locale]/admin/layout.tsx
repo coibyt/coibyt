@@ -40,6 +40,11 @@ export default async function AdminLayout({
       badge: (await prisma.listingReport.groupBy({ by: ["listingId"], where: { handledAt: null } })).length,
     },
     { href: "/admin/wiki-areas", label: locale === "vi" ? "Bài viết theo khu vực" : locale === "fi" ? "Alueartikkelit" : "Area articles" },
+    {
+      href: "/admin/website-requests",
+      label: locale === "vi" ? "Làm website hộ" : locale === "fi" ? "Sivustotilaukset" : "Website requests",
+      badge: (await prisma.websiteRequest.count({ where: { status: "NEW" } })) + (await prisma.siteDomain.count({ where: { status: "PENDING" } })),
+    },
     { href: "/admin/academy", label: locale === "vi" ? "Học viện: người học" : locale === "fi" ? "Akatemian opiskelijat" : "Academy learners" },
     {
       href: "/admin/support",

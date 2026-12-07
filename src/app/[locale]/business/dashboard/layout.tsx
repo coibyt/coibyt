@@ -1,6 +1,8 @@
 import { auth } from "@/auth";
+import { offersStrings } from "@/lib/offers/dashboard-strings";
 import { prisma } from "@/lib/prisma";
-import { getBusinessAccess, listOwnedBusinesses } from "@/lib/current-business";
+import { ADMIN_ACT_COOKIE, getBusinessAccess, listOwnedBusinesses } from "@/lib/current-business";
+import { cookies } from "next/headers";
 import { BranchSwitcher } from "@/components/branch-switcher";
 import { staffBranches } from "@/lib/staff-branches";
 import { ownerSupportUnreadCount } from "@/lib/support";
@@ -101,6 +103,7 @@ export default async function BusinessDashboardLayout({
     ...(isOwner ? [{ href: "/business/dashboard/staff", label: t("staff") }] : []),
     ...(canViewReadOnlyPages ? [{ href: "/business/dashboard/fanpage", label: t("fanpage") }] : []),
     ...(canViewReadOnlyPages ? [{ href: "/business/dashboard/landing", label: tDash("landing.nav") }] : []),
+    ...(canViewReadOnlyPages ? [{ href: "/business/dashboard/offers", label: offersStrings(locale).nav }] : []),
     ...(canViewReadOnlyPages ? [{ href: "/business/dashboard/marketing", label: tDash("marketing.nav"), locked }] : []),
     ...(canViewReadOnlyPages ? [{ href: "/business/dashboard/gift-cards", label: tDash("giftCards.nav") }] : []),
     // Staff who work with bookings scan loyalty cards and issue new ones.
@@ -161,6 +164,11 @@ export default async function BusinessDashboardLayout({
       <DashboardSidebar links={links} title={t("dashboardTitle")} />
       <DashboardBody switcher={switcher} branchColor={branchColor}>
         <div key={business.id} className="contents">
+          {session?.user?.role === "ADMIN" && (await cookies()).get(ADMIN_ACT_COOKIE)?.value === business.id && (
+            <a href={`/admin/website-requests`} className="mb-4 block rounded-2xl bg-amber-100 px-4 py-3 text-sm font-semibold text-amber-900">
+              VaraaAi đang làm website hộ: {business.name}. Bấm để quay lại trang quản trị và thoát.
+            </a>
+          )}
           {children}
         </div>
       </DashboardBody>

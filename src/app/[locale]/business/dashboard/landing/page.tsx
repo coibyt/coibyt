@@ -6,6 +6,8 @@ import { LandingPublishCard } from "@/components/landing-publish-card";
 import { LandingEditor } from "@/components/landing-editor";
 import type { LandingLayout } from "@/components/landing-section-card";
 import { ReadOnlyBanner } from "@/components/read-only-banner";
+import { LandingTemplatePicker } from "@/components/offers/landing-template-picker";
+import { WebsiteExtrasCard } from "@/components/offers/website-extras-card";
 
 export default async function LandingDashboardPage({
   params,
@@ -47,7 +49,10 @@ export default async function LandingDashboardPage({
     <div className="space-y-6">
       {!owned.isOwner && <ReadOnlyBanner locale={locale} />}
       <LandingPublishCard slug={business.slug} initialPublished={landing.published} readOnly={!owned.isOwner} />
+      {owned.isOwner && <LandingTemplatePicker locale={locale} />}
+      {owned.isOwner && <WebsiteExtrasCard locale={locale} slug={business.slug} />}
       <LandingEditor
+        key={landing.updatedAt.getTime()}
         landing={{
           id: landing.id,
           theme: isSiteTheme(landing.theme) ? landing.theme : "ROSE",

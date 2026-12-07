@@ -175,6 +175,9 @@ export const createBookingSchema = z.object({
   // A gift-card purchase code entered at checkout (see GiftCardPurchase) —
   // re-validated server-side in createBookingAndPayment, never trusted here.
   discountCode: z.string().max(40).optional(),
+  // The offer page the booking was made on (OfferPage) — re-validated in
+  // createBookingAndPayment.
+  offerPageId: z.string().cuid().optional(),
   // Only required when the request has no signed-in session — see
   // POST /api/bookings, which finds-or-creates the User by email before
   // calling createBookingAndPayment. Presence/length is still enforced here;
