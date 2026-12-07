@@ -123,7 +123,7 @@ export async function AreaPostView({ lang, locale, post, related }: { lang: Area
   return (
     <div className="overflow-x-clip">
       <section className="relative isolate overflow-hidden bg-[#1a1326] text-white">
-        <Image src={areaImage(post.marketId, post.service, post.image)} alt={post.image ? post.title : ""} fill priority sizes="100vw" className={`-z-20 object-cover object-right ${post.image ? "opacity-45" : "opacity-50"}`} />
+        <Image src={areaImage(post.marketId, post.service, post.image)} alt="" fill sizes="100vw" className="-z-20 object-cover object-right opacity-40" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#1a1326] via-[#1a1326]/90 to-[#1a1326]/40" />
         <div className="container pb-12 pt-5 sm:pb-14 sm:pt-7">
           <Crumbs lang={lang} last={post.title} hubLink />
@@ -138,6 +138,11 @@ export async function AreaPostView({ lang, locale, post, related }: { lang: Area
 
       <div className="container grid gap-10 pb-20 pt-4 lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-12">
         <article className="max-w-[720px] text-[17px] leading-[1.75] text-ink-700">
+          {post.image && (
+            <figure className="relative -mt-10 aspect-[16/9] overflow-hidden rounded-3xl bg-primary-50 shadow-popover ring-1 ring-ink-100 sm:-mt-12">
+              <Image src={post.image} alt={post.title} fill priority sizes="(min-width: 1024px) 720px, 100vw" className="object-cover" />
+            </figure>
+          )}
           {post.body.sections.slice(0, half).map(section)}
 
           {live && live.salons.length > 0 && (
