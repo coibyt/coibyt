@@ -49,6 +49,17 @@ export const businessApplicationWithAccountSchema = businessApplicationSchema.ex
   smsMarketingOptIn: z.boolean().optional(),
 });
 
+/** The 3-field sign-up on the salon-owner page (salon name, email, password).
+ * Address, phone and services are filled in later in the dashboard. */
+export const businessQuickApplySchema = z.object({
+  quick: z.literal(true),
+  name: z.string().trim().min(2).max(120),
+  email: z.string().trim().toLowerCase().email(),
+  password: z.string().min(8).max(72),
+  country: z.string().length(2),
+  locale: z.enum(["vi", "en", "fi", "de"]).optional(),
+});
+
 export const serviceSchema = z.object({
   name: z.string().min(2).max(120),
   description: z.string().max(2000).optional(),

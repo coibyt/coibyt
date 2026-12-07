@@ -38,6 +38,7 @@ import { supportCenterStrings } from "@/lib/support-ai/strings";
 import { liteStrings } from "@/lib/loyalty-lite-strings";
 import { spotlightStrings } from "@/lib/business-landing/spotlight";
 import { BusinessMapShowcase } from "@/components/business-map-showcase";
+import { BusinessQuickSignup, BusinessSignupDock } from "@/components/business-quick-signup";
 import { businessMapStrings } from "@/lib/business-landing/map-strings";
 import { faqJsonLd, jsonLd } from "@/lib/seo";
 import { ExplainerVideo } from "@/components/explainer-video";
@@ -83,7 +84,8 @@ export default async function BusinessLandingPage({ params }: { params: Params }
   const spot = spotlightStrings(locale);
   const map = businessMapStrings(locale);
   const video = explainerVideo("business", locale);
-  const applyHref = `${locale === routing.defaultLocale ? "" : `/${locale}`}/business/apply`;
+  // Every sign-up button of the page goes to the 3-field form at the top.
+  const applyHref = "#quick-signup";
   const faq = [t.faq[0], { q: map.faqQ, a: map.faqA }, t.faq[1], spot.faq, ...t.faq.slice(2)];
   // For search engines and AI assistants: what VaraaAi is, that it's free,
   // and the questions answered on this page.
@@ -119,29 +121,24 @@ export default async function BusinessLandingPage({ params }: { params: Params }
       <section className="relative isolate overflow-hidden bg-[#1a1326] text-white">
         <div className="pointer-events-none absolute -left-40 -top-40 -z-10 h-[32rem] w-[32rem] rounded-full bg-primary-500/40 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-48 right-0 -z-10 h-[30rem] w-[30rem] rounded-full bg-coral-500/20 blur-3xl" />
-        <div className={`container grid items-center gap-12 pt-12 sm:pt-16 lg:grid-cols-[1.05fr_1fr] lg:pt-20 ${video ? "pb-32 sm:pb-44 lg:pb-20" : "pb-14 lg:pb-20"}`}>
+        <div className={`container grid items-center gap-12 pt-8 sm:pt-16 lg:grid-cols-[1.05fr_1fr] lg:pt-20 ${video ? "pb-32 sm:pb-44 lg:pb-20" : "pb-14 lg:pb-20"}`}>
           <div className="text-center lg:text-left">
             <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-xs font-semibold text-[#e8d3a6] ring-1 ring-[#e8d3a6]/25 backdrop-blur">
               <Sparkles className="h-3.5 w-3.5" />
               {t.hero.badge}
             </span>
-            <h1 className="mt-5 font-serif text-[2.4rem] font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
+            <h1 className="mt-4 font-serif text-[2rem] font-bold sm:mt-5 leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
               {t.hero.title}
               <br />
               <span className="bg-gradient-to-r from-peach-200 via-coral-400 to-primary-300 bg-clip-text text-transparent">
                 {t.hero.titleAccent}
               </span>
             </h1>
-            <p className="mx-auto mt-5 max-w-xl text-[15px] leading-relaxed text-white/75 sm:text-lg lg:mx-0">{t.hero.subtitle}</p>
-            <div className="mt-7 flex flex-col items-center gap-3 sm:flex-row sm:justify-center lg:justify-start">
-              <Link href="/business/apply" className={`${CTA_CORAL} w-full sm:w-auto`}>
-                {t.hero.cta}
-                <ArrowRight className="h-5 w-5" />
-              </Link>
-              <OpenSupportButton className="inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold text-white/85 ring-1 ring-white/20 transition-colors hover:bg-white/10 sm:py-4 sm:text-base">
-                <MessageCircle className="h-4 w-4" />
-                {t.hero.chatCta}
-              </OpenSupportButton>
+            {/* Phones go straight from the promise to the form; the ad already told the rest. */}
+            <p className="mx-auto mt-5 hidden max-w-xl leading-relaxed text-white/75 sm:block sm:text-lg lg:mx-0">{t.hero.subtitle}</p>
+            {/* The 3-field sign-up, right here (owner, 2026-12-07) */}
+            <div className="mt-7">
+              <BusinessQuickSignup locale={locale} />
             </div>
             <ul className="mt-6 flex flex-wrap justify-center gap-x-4 gap-y-1.5 text-[13px] text-white/70 sm:text-sm lg:justify-start">
               {t.hero.trust.map((item) => (
@@ -236,10 +233,10 @@ export default async function BusinessLandingPage({ params }: { params: Params }
           ))}
         </ol>
         <div className="mt-8 flex justify-center">
-          <Link href="/business/apply" className={`${CTA_CORAL} w-full sm:w-auto`}>
+          <a href={applyHref} className={`${CTA_CORAL} w-full sm:w-auto`}>
             {t.hero.cta}
             <ArrowRight className="h-5 w-5" />
-          </Link>
+          </a>
         </div>
       </section>
 
@@ -304,13 +301,14 @@ export default async function BusinessLandingPage({ params }: { params: Params }
           <h2 className="max-w-2xl font-serif text-[1.75rem] font-bold leading-tight sm:text-5xl">{t.final.title}</h2>
           <p className="max-w-lg text-white/75">{t.final.body}</p>
           <OfferCountdown locale={locale} compact />
-          <Link href="/business/apply" className={`${CTA_CORAL} mt-2 w-full sm:w-auto`}>
+          <a href={applyHref} className={`${CTA_CORAL} mt-2 w-full sm:w-auto`}>
             {t.final.cta}
             <ArrowRight className="h-5 w-5" />
-          </Link>
+          </a>
         </div>
       </section>
 
+      <BusinessSignupDock locale={locale} />
       <SupportLauncher
         locale={locale}
         center={center}

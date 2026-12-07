@@ -109,7 +109,7 @@ export function SupportLauncher({
       )}
 
       {!open && (
-        <div className="fixed bottom-4 right-4 z-50 flex flex-col items-end gap-3 sm:bottom-6 sm:right-6">
+        <div className="fixed bottom-4 right-4 z-50 flex flex-col items-end gap-3 transition-[bottom] duration-300 sm:bottom-6 sm:right-6 [[data-signup-dock]_&]:bottom-24 lg:[[data-signup-dock]_&]:bottom-6">
           {teaser && (
             <div className="relative max-w-[260px] animate-slide-up rounded-2xl rounded-br-md bg-white p-3.5 pr-8 text-sm text-ink-700 shadow-popover ring-1 ring-ink-100">
               <button

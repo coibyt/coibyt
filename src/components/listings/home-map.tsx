@@ -90,8 +90,11 @@ export function HomeMap({
   initial,
   locale,
   country,
+  bare = false,
 }: {
   cities: HomeMapCity[];
+  /** Just the area chooser and the map, for a column of another section (the salon-owner page). */
+  bare?: boolean;
   initial: string;
   locale: string;
   /** The visitor's country: its regions come first, other countries below. */
@@ -226,6 +229,50 @@ export function HomeMap({
   // "Near me" only centers the map when the visitor is in the shown city.
   const meHere = me && km(me, current.center) < 80 ? me : null;
 
+  const chooserAndMap = (
+    <>
+      {/* Country → region → city → district, like the chooser on the area pages. */}
+      <details ref={menu} className={`group ${bare ? "" : "mt-6"} max-w-2xl rounded-2xl border border-[#e8d3a6] bg-white`}>
+        <summary className="flex min-h-[52px] cursor-pointer list-none items-center gap-2 px-4 py-3 text-sm font-semibold text-ink-900 [&::-webkit-details-marker]:hidden">
+          <span className="text-ink-400">{t.area}:</span>
+          <span className="min-w-0 flex-1 truncate">{[current.countryName, current.name, ...(district ? [district.name] : [])].join(" › ")}</span>
+          <span aria-hidden className="transition-transform group-open:rotate-180">▾</span>
+        </summary>
+        <div className="max-h-[60vh] overflow-y-auto border-t border-ink-100 px-4 pb-4 pt-1">
+          {local.length > 0 && regions(local[0].country)}
+          {others.length > 0 && local.length > 0 && <p className="mt-4 border-t border-ink-100 pt-3 text-sm font-semibold text-primary-700">🌍 {t.other}</p>}
+          {others.map((c) => (
+            <PlaceStep key={c.country} label={c.countryName} group="home-country" here={c.country === current.country}>
+              {regions(c.country)}
+            </PlaceStep>
+          ))}
+        </div>
+      </details>
+      {error && <p className="mt-3 text-sm text-berry-500">{error}</p>}
+
+      <div ref={box} className={`mt-5 ${bare ? "h-[440px] sm:h-[500px]" : "h-[60vh] min-h-[380px]"} overflow-hidden rounded-[2rem] border border-[#e8d3a6]/70 bg-mist-50 shadow-[0_30px_60px_-40px_rgba(46,26,71,0.5)]`}>
+        {visible && shown ? (
+          <SearchMap
+            key={`${current.market}-${district?.id ?? (meHere ? "me" : "city")}`}
+            focus={district?.center ?? null}
+            businesses={shown.businesses}
+            pins={shown.pins}
+            locale={locale}
+            userLocation={meHere}
+            className="h-full"
+          />
+        ) : (
+          <div className="h-full w-full animate-pulse bg-[radial-gradient(circle_at_30%_30%,#efe7f7,transparent_55%),radial-gradient(circle_at_70%_70%,#fbf5e8,transparent_50%)]" />
+        )}
+      </div>
+      <Link href={(district ?? current).href} className="mt-4 inline-flex text-sm font-semibold text-primary-700 hover:underline">
+        {t.list} · {(district ?? current).name} →
+      </Link>
+    </>
+  );
+
+  if (bare) return <div>{chooserAndMap}</div>;
+
   return (
     <section className="bg-[#faf7f2]">
       <div className="container py-16 sm:py-20">
@@ -246,43 +293,7 @@ export function HomeMap({
           </button>
         </div>
 
-        {/* Country → region → city → district, like the chooser on the area pages. */}
-        <details ref={menu} className="group mt-6 max-w-2xl rounded-2xl border border-[#e8d3a6] bg-white">
-          <summary className="flex min-h-[52px] cursor-pointer list-none items-center gap-2 px-4 py-3 text-sm font-semibold text-ink-900 [&::-webkit-details-marker]:hidden">
-            <span className="text-ink-400">{t.area}:</span>
-            <span className="min-w-0 flex-1 truncate">{[current.countryName, current.name, ...(district ? [district.name] : [])].join(" › ")}</span>
-            <span aria-hidden className="transition-transform group-open:rotate-180">▾</span>
-          </summary>
-          <div className="max-h-[60vh] overflow-y-auto border-t border-ink-100 px-4 pb-4 pt-1">
-            {local.length > 0 && regions(local[0].country)}
-            {others.length > 0 && local.length > 0 && <p className="mt-4 border-t border-ink-100 pt-3 text-sm font-semibold text-primary-700">🌍 {t.other}</p>}
-            {others.map((c) => (
-              <PlaceStep key={c.country} label={c.countryName} group="home-country" here={c.country === current.country}>
-                {regions(c.country)}
-              </PlaceStep>
-            ))}
-          </div>
-        </details>
-        {error && <p className="mt-3 text-sm text-berry-500">{error}</p>}
-
-        <div ref={box} className="mt-5 h-[60vh] min-h-[380px] overflow-hidden rounded-[2rem] border border-[#e8d3a6]/70 bg-mist-50 shadow-[0_30px_60px_-40px_rgba(46,26,71,0.5)]">
-          {visible && shown ? (
-            <SearchMap
-              key={`${current.market}-${district?.id ?? (meHere ? "me" : "city")}`}
-              focus={district?.center ?? null}
-              businesses={shown.businesses}
-              pins={shown.pins}
-              locale={locale}
-              userLocation={meHere}
-              className="h-full"
-            />
-          ) : (
-            <div className="h-full w-full animate-pulse bg-[radial-gradient(circle_at_30%_30%,#efe7f7,transparent_55%),radial-gradient(circle_at_70%_70%,#fbf5e8,transparent_50%)]" />
-          )}
-        </div>
-        <Link href={(district ?? current).href} className="mt-4 inline-flex text-sm font-semibold text-primary-700 hover:underline">
-          {t.list} · {(district ?? current).name} →
-        </Link>
+        {chooserAndMap}
       </div>
     </section>
   );

@@ -30,12 +30,19 @@ function listingEventOk(event: string) {
   return m[1] === "book" ? VARAAAI_SLUGS.has(m[2]) : LISTING_IDS.has(m[2]) || VARAAAI_SLUGS.has(m[2]);
 }
 
+/** Salon-owner page (/business) quick sign-up: each step, optionally followed
+ * by ":<utm_content of the ad>" so the funnel can be read per ad. */
+function signupEventOk(event: string) {
+  return /^(view|focus|open|submit|success|fail|exists|zalo|wa|chat)(:[a-z0-9_-]{1,60})?$/.test(event);
+}
+
 /** Public — anonymous usage counters for the free marketing tools. */
 export async function POST(req: Request) {
   const body = await req.json().catch(() => null);
   const tool = typeof body?.tool === "string" ? body.tool : "";
   const event = typeof body?.event === "string" ? body.event : "";
-  const ok = tool === "listing" ? listingEventOk(event) : !!ALLOWED[tool]?.includes(event);
+  const ok =
+    tool === "listing" ? listingEventOk(event) : tool === "business_signup" ? signupEventOk(event) : !!ALLOWED[tool]?.includes(event);
   if (!ok) return NextResponse.json({ ok: false }, { status: 400 });
   if (!rateLimit(`tool-ev:${await clientIp()}`, 120, 60 * 60_000)) return NextResponse.json({ ok: false }, { status: 429 });
   const visitorId = typeof body?.visitorId === "string" && /^[\w-]{8,64}$/.test(body.visitorId) ? body.visitorId : null;
