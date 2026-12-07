@@ -17,7 +17,7 @@ const onlyOk = args[0] === "--only-ok";
 const only = checkOnly ? args.slice(1) : [];
 /** Files without problems, as "<locale>/<file>"; with --only-ok they are written to the path given after it. */
 const ok = [];
-const NAMES = { vi: "VI_ARTICLES", en: "EN_ARTICLES", fi: "FI_ARTICLES" };
+const NAMES = { vi: "VI_ARTICLES", en: "EN_ARTICLES", fi: "FI_ARTICLES", de: "DE_ARTICLES" };
 const CATEGORIES = ["nail", "lash", "hair", "spa", "safety", "salon", "marketing", "booking", "tips"];
 const ident = (file) => "a_" + file.replace(/\.ts$/, "").replace(/[^a-zA-Z0-9]/g, "_");
 const read = (p) => readFileSync(join(root, p), "utf8").replace(/\r\n/g, "\n");
@@ -46,7 +46,10 @@ for (const [locale, name] of Object.entries(NAMES)) {
         .filter((f) => f.endsWith(".ts") && f !== "index.ts")
         .sort()
     : [];
-  const chapterSlugs = new Set([...chapters.matchAll(/slug: l3\("([^"]+)", "([^"]+)", "([^"]+)"\)/g)].map((m) => m[{ vi: 1, en: 2, fi: 3 }[locale]]));
+  const chapterSlugs =
+    locale === "de"
+      ? new Set([...chapters.matchAll(/\n {4}de: \{\n {6}slug: "([^"]+)"/g)].map((m) => m[1]))
+      : new Set([...chapters.matchAll(/slug: l3\("([^"]+)", "([^"]+)", "([^"]+)"\)/g)].map((m) => m[{ vi: 1, en: 2, fi: 3 }[locale]]));
   const slugs = new Map();
   for (const f of files) {
     const id = f.replace(/\.ts$/, "");
@@ -159,10 +162,10 @@ for (const [locale, name] of Object.entries(NAMES)) {
       if (/\*\*[^*]*$/m.test(all.replace(/\*\*[^*]+\*\*/g, ""))) warn("an unclosed ** bold mark");
       const words = all.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").split(/\s+/).filter(Boolean).length;
       if (words < (locale === "vi" ? 1100 : 750)) warn(`only ${words} words`);
-      // Finnish inflects words, so there each word only has to appear with its first five letters.
+      // Finnish and German inflect words, so there each word only has to appear with its first five letters.
       const first = (a.intro?.[0] ?? "").toLowerCase();
       const kw = (a.keyword ?? "").toLowerCase();
-      const hasKeyword = locale === "fi" ? kw.split(/\s+/).every((w) => first.includes(w.slice(0, Math.min(w.length, 5)))) : first.includes(kw);
+      const hasKeyword = locale === "fi" || locale === "de" ? kw.split(/\s+/).every((w) => first.includes(w.slice(0, Math.min(w.length, 5)))) : first.includes(kw);
       if (a.keyword && !hasKeyword) warn("the first paragraph does not contain the main keyword");
       if (locale !== "vi" && /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i.test(all + a.title)) warn("contains Vietnamese letters: translate every quoted button name too");
       if (!say.length && only.length) console.log(`  ok ${locale}/${f}: ${words} words, ${pics.length} pictures, /wiki/${a.slug}`);

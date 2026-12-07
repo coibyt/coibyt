@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { catText } from "@/lib/wiki/categories";
 import { notFound } from "next/navigation";
 import { pick } from "@/lib/academy/types";
 import { SITE, absoluteUrl, faqJsonLd, jsonLd, localizedUrl, metaDescription } from "@/lib/seo";
@@ -32,13 +33,13 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
 
   const category = findCategory(locale, slug);
   if (category) {
-    const title = `${pick(category.metaTitle, lang)} | VaraaAi Wiki`;
-    const description = metaDescription(pick(category.intro, lang), 158);
-    const image = { url: absoluteUrl(category.image)!, width: 1600, height: 900, alt: pick(category.title, lang) };
+    const title = `${catText(category, "metaTitle", lang)} | VaraaAi Wiki`;
+    const description = metaDescription(catText(category, "intro", lang), 158);
+    const image = { url: absoluteUrl(category.image)!, width: 1600, height: 900, alt: catText(category, "title", lang) };
     return {
       title: { absolute: title },
       description,
-      alternates: sectionAlternates(locale, (l) => `/wiki/${pick(category.slug, l)}`),
+      alternates: sectionAlternates(locale, (l) => `/wiki/${catText(category, "slug", l)}`),
       openGraph: { title, description, url: localizedUrl(lang, `/wiki/${categorySlug(category, locale)}`), siteName: "VaraaAi", type: "website", images: [image] },
       twitter: { card: "summary_large_image", title, description, images: [image.url] },
     };
@@ -63,7 +64,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
       type: "article",
       publishedTime: `${article.published}T08:00:00+02:00`,
       modifiedTime: `${article.updated}T08:00:00+02:00`,
-      section: pick(wikiCategory(article.category).name, article.locale),
+      section: catText(wikiCategory(article.category), "name", article.locale),
       tags: article.keywords,
       images: [og],
     },
@@ -103,8 +104,8 @@ export default async function WikiSlugPage({ params }: { params: Params }) {
     const pageLd = {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
-      name: pick(category.title, lang),
-      description: pick(category.intro, lang),
+      name: catText(category, "title", lang),
+      description: catText(category, "intro", lang),
       url,
       inLanguage: lang,
       image: absoluteUrl(category.image),
@@ -116,7 +117,7 @@ export default async function WikiSlugPage({ params }: { params: Params }) {
         itemListElement: articles.map((a, i) => ({ "@type": "ListItem", position: i + 1, name: a.title, url: localizedUrl(lang, wikiPath(a)) })),
       },
     };
-    const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [home, hub, { "@type": "ListItem", position: 3, name: pick(category.name, lang), item: url }] };
+    const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [home, hub, { "@type": "ListItem", position: 3, name: catText(category, "name", lang), item: url }] };
     return (
       <>
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(pageLd)} />
@@ -154,7 +155,7 @@ export default async function WikiSlugPage({ params }: { params: Params }) {
     datePublished: `${article.published}T08:00:00+02:00`,
     dateModified: `${article.updated}T08:00:00+02:00`,
     inLanguage: article.locale,
-    articleSection: pick(cat.name, article.locale),
+    articleSection: catText(cat, "name", article.locale),
     keywords: [article.keyword, ...article.keywords].join(", "),
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     url,
@@ -188,7 +189,7 @@ export default async function WikiSlugPage({ params }: { params: Params }) {
     itemListElement: [
       home,
       hub,
-      { "@type": "ListItem", position: 3, name: pick(cat.name, article.locale), item: localizedUrl(article.locale, `/wiki/${categorySlug(cat, article.locale)}`) },
+      { "@type": "ListItem", position: 3, name: catText(cat, "name", article.locale), item: localizedUrl(article.locale, `/wiki/${categorySlug(cat, article.locale)}`) },
       { "@type": "ListItem", position: 4, name: article.title, item: url },
     ],
   };

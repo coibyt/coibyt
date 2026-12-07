@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { catText } from "@/lib/wiki/categories";
 import Image from "next/image";
 import { ArrowRight, ChevronRight, GraduationCap, Search, Store } from "lucide-react";
 import { Link } from "@/i18n/navigation";
@@ -47,7 +48,9 @@ export default async function WikiHubPage({ params, searchParams }: { params: Pa
   const all = wikiArticles(locale);
   const latest = latestArticles(locale);
   const chapters = liveCategories(locale);
-  const areaPosts = await liveAreaPosts(lang, 3);
+  // The area posts are written in vi, en and fi only.
+  const areaLang = lang === "de" ? null : lang;
+  const areaPosts = areaLang ? await liveAreaPosts(areaLang, 3) : [];
   const picked = named(all, FEATURED);
   const featured = [...picked, ...latest.filter((a) => !picked.includes(a))].slice(0, 4);
   const cover = featured[0];
@@ -127,7 +130,7 @@ export default async function WikiHubPage({ params, searchParams }: { params: Pa
                 {chapters.map(({ category }) => (
                   <li key={category.id}>
                     <Link href={`/wiki/${categorySlug(category, locale)}`} className="inline-block rounded-full bg-white/10 px-3.5 py-1.5 text-sm font-semibold text-white ring-1 ring-white/15 transition hover:bg-white/20 hover:ring-[#e8d3a6]/60">
-                      {pick(category.name, lang)}
+                      {catText(category, "name", lang)}
                     </Link>
                   </li>
                 ))}
@@ -202,8 +205,8 @@ export default async function WikiHubPage({ params, searchParams }: { params: Pa
                     </span>
                     <span className="absolute inset-0 bg-gradient-to-t from-[#150f20] via-[#150f20]/35 to-transparent" />
                     <span className="absolute inset-x-0 bottom-0 block p-3.5 text-white sm:p-5">
-                      <span className={`${SERIF} block text-lg font-bold leading-tight sm:text-2xl`}>{pick(category.name, lang)}</span>
-                      <span className="mt-1.5 hidden text-[13px] leading-snug text-white/75 sm:line-clamp-2 sm:block">{pick(category.blurb, lang)}</span>
+                      <span className={`${SERIF} block text-lg font-bold leading-tight sm:text-2xl`}>{catText(category, "name", lang)}</span>
+                      <span className="mt-1.5 hidden text-[13px] leading-snug text-white/75 sm:line-clamp-2 sm:block">{catText(category, "blurb", lang)}</span>
                       <span className="mt-2 inline-block text-xs font-bold text-[#e8d3a6]">{s.articles(articles.length)}</span>
                     </span>
                   </Link>
@@ -248,11 +251,11 @@ export default async function WikiHubPage({ params, searchParams }: { params: Pa
           </section>
 
           {/* the newest "Làm đẹp theo khu vực" posts */}
-          {areaPosts.length > 0 && (
+          {areaLang && areaPosts.length > 0 && (
             <section className="container pt-14 sm:pt-16">
               <div className="flex flex-wrap items-end justify-between gap-2">
-                <h2 className={`${SERIF} text-2xl font-bold text-ink-900 sm:text-[2rem]`}>{AREA_STRINGS[lang].name}</h2>
-                <Link href={`/wiki/${AREA_HUB_SLUG[lang]}`} className="inline-flex items-center gap-1 text-sm font-bold text-primary-600 hover:text-primary-800">
+                <h2 className={`${SERIF} text-2xl font-bold text-ink-900 sm:text-[2rem]`}>{AREA_STRINGS[areaLang].name}</h2>
+                <Link href={`/wiki/${AREA_HUB_SLUG[areaLang]}`} className="inline-flex items-center gap-1 text-sm font-bold text-primary-600 hover:text-primary-800">
                   {s.seeAll}
                   <ArrowRight className="h-4 w-4" aria-hidden />
                 </Link>
@@ -260,7 +263,7 @@ export default async function WikiHubPage({ params, searchParams }: { params: Pa
               <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 {areaPosts.map((p) => (
                   <li key={p.slug}>
-                    <AreaPostCard p={p} lang={lang} />
+                    <AreaPostCard p={p} lang={areaLang} />
                   </li>
                 ))}
               </ul>
@@ -271,7 +274,7 @@ export default async function WikiHubPage({ params, searchParams }: { params: Pa
           {chapters.map(({ category, articles }) => (
             <section key={category.id} className="container pt-14 sm:pt-16">
               <div className="flex flex-wrap items-end justify-between gap-2">
-                <h2 className={`${SERIF} text-2xl font-bold text-ink-900 sm:text-[2rem]`}>{pick(category.name, lang)}</h2>
+                <h2 className={`${SERIF} text-2xl font-bold text-ink-900 sm:text-[2rem]`}>{catText(category, "name", lang)}</h2>
                 <Link href={`/wiki/${categorySlug(category, locale)}`} className="inline-flex items-center gap-1 text-sm font-bold text-primary-600 hover:text-primary-800">
                   {s.seeAll} ({articles.length})
                   <ArrowRight className="h-4 w-4" aria-hidden />

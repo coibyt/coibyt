@@ -4,21 +4,27 @@ import type { Metadata } from "next";
 import { VI_ARTICLES } from "@/content/wiki/vi";
 import { EN_ARTICLES } from "@/content/wiki/en";
 import { FI_ARTICLES } from "@/content/wiki/fi";
+import { DE_ARTICLES } from "@/content/wiki/de";
 import { findLesson, lessonsOfCourse, videoFor } from "@/lib/academy";
 import { pick } from "@/lib/academy/types";
-import { SEO_LOCALES, localizedUrl } from "@/lib/seo";
-import { WIKI_CATEGORIES, wikiCategory, type WikiCategory } from "@/lib/wiki/categories";
+import { localizedUrl } from "@/lib/seo";
+import { WIKI_CATEGORIES, wikiCategory, type WikiCategory, catText } from "@/lib/wiki/categories";
 import type { WikiArticle, WikiCategoryId, WikiLocale } from "@/lib/wiki/types";
 
-const BY_LOCALE: Record<WikiLocale, WikiArticle[]> = { vi: VI_ARTICLES, en: EN_ARTICLES, fi: FI_ARTICLES };
+const BY_LOCALE: Record<WikiLocale, WikiArticle[]> = { vi: VI_ARTICLES, en: EN_ARTICLES, fi: FI_ARTICLES, de: DE_ARTICLES };
+
+/** The languages the wiki is written in (German too, although the rest of the site's SEO pages are vi/en/fi). */
+export const WIKI_LANGS: WikiLocale[] = ["vi", "en", "fi", "de"];
+
+const isWikiLocale = (l: string): l is WikiLocale => (WIKI_LANGS as string[]).includes(l);
 
 /** Languages that have articles of their own. */
-export const wikiLocales = () => SEO_LOCALES.filter((l) => BY_LOCALE[l].length > 0);
+export const wikiLocales = () => WIKI_LANGS.filter((l) => BY_LOCALE[l].length > 0);
 
 /** The language the wiki is read in by a visitor in `locale`: their own when
  * it has articles, else English, else Vietnamese (where every article starts). */
 export function contentLocale(locale: string): WikiLocale {
-  if ((locale === "vi" || locale === "en" || locale === "fi") && BY_LOCALE[locale].length > 0) return locale;
+  if (isWikiLocale(locale) && BY_LOCALE[locale].length > 0) return locale;
   return BY_LOCALE.en.length > 0 ? "en" : "vi";
 }
 
@@ -37,7 +43,7 @@ export const findArticle = (locale: string, slug: string) => BY_LOCALE[contentLo
 
 export const categoryArticles = (locale: string, id: WikiCategoryId) => wikiArticles(locale).filter((a) => a.category === id);
 
-export const categorySlug = (c: WikiCategory, locale: string) => pick(c.slug, contentLocale(locale));
+export const categorySlug = (c: WikiCategory, locale: string) => catText(c, "slug", contentLocale(locale));
 
 export const findCategory = (locale: string, slug: string) => WIKI_CATEGORIES.find((c) => categorySlug(c, locale) === slug) ?? null;
 
@@ -53,7 +59,7 @@ export const articleForLesson = (lessonSlug: string, locale: string) => BY_LOCAL
 /** The same article in each language that has it. */
 export function translations(article: WikiArticle): Partial<Record<WikiLocale, WikiArticle>> {
   const out: Partial<Record<WikiLocale, WikiArticle>> = {};
-  for (const l of SEO_LOCALES) {
+  for (const l of WIKI_LANGS) {
     const t = BY_LOCALE[l].find((a) => a.lesson === article.lesson);
     if (t) out[l] = t;
   }
@@ -64,7 +70,7 @@ export function translations(article: WikiArticle): Partial<Record<WikiLocale, W
 export function articleAlternates(article: WikiArticle): Metadata["alternates"] {
   const t = translations(article);
   const languages: Record<string, string> = {};
-  for (const l of SEO_LOCALES) if (t[l]) languages[l] = localizedUrl(l, wikiPath(t[l]));
+  for (const l of WIKI_LANGS) if (t[l]) languages[l] = localizedUrl(l, wikiPath(t[l]));
   const fallback = t.vi ?? t.en ?? article;
   languages["x-default"] = localizedUrl(fallback.locale, wikiPath(fallback));
   return { canonical: localizedUrl(article.locale, wikiPath(article)), languages };
@@ -139,7 +145,7 @@ export function searchArticles(locale: string, query: string) {
   return wikiArticles(locale)
     .map((a) => {
       const title = fold(`${a.title} ${a.keyword}`);
-      const rest = fold(`${a.keywords.join(" ")} ${a.excerpt} ${a.takeaways.join(" ")} ${pick(wikiCategory(a.category).name, a.locale)}`);
+      const rest = fold(`${a.keywords.join(" ")} ${a.excerpt} ${a.takeaways.join(" ")} ${catText(wikiCategory(a.category), "name", a.locale)}`);
       let score = 0;
       for (const w of words) {
         if (title.includes(w)) score += 3;

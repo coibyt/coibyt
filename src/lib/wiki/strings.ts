@@ -203,13 +203,80 @@ const fi: Strings = {
   readArticleBody: "Tästä oppitunnista on Wikissä kokonainen artikkeli kuvineen ja usein kysyttyine kysymyksineen.",
 };
 
+const de: Strings = {
+  nav: "Beauty-Wiki",
+  home: "Startseite",
+  wiki: "Wiki",
+  hubTitle: "Das Wiki für Beauty-Handwerk und Salonführung",
+  hubLead:
+    "Was Profis für Nägel, Wimpern, Haare und Spa wissen müssen und wie man einen Salon führt, ausgeschrieben aus den Lektionen der VaraaAi Academy. Zu jedem Artikel gehört das Video der Lektion.",
+  hubMetaTitle: "VaraaAi Wiki: Nägel, Wimpern, Haare, Spa und Salonführung",
+  hubMetaDescription:
+    "Kostenlose Artikel zu Nageldesign, Wimpernverlängerung, Haarschnitt, Spa-Behandlungen und Salonführung. Jeder Artikel enthält das Video der VaraaAi Academy.",
+  searchLabel: "Artikel suchen",
+  searchPlaceholder: "Artikel suchen, z. B. Gellack, Classic-Wimpern…",
+  searchButton: "Suchen",
+  searchResults: (n, q) => `${n} ${n === 1 ? "Artikel" : "Artikel"} zu „${q}“`,
+  searchNone: (q) => `Zu „${q}“ gibt es noch keine Artikel. Versuchen Sie ein kürzeres Wort oder wählen Sie unten ein Kapitel.`,
+  searchClear: "Alle Artikel anzeigen",
+  featured: "Empfohlen",
+  chapters: "Kapitel",
+  chaptersLead: "Wählen Sie das Handwerk oder die Aufgabe, die Sie interessiert.",
+  latest: "Neueste Artikel",
+  startHere: "Hier anfangen",
+  startHereLead: "Die Grundlagen für Neueinsteiger, in der Reihenfolge zum Lesen.",
+  allIn: (name) => `Alle Artikel: ${name}`,
+  seeAll: "Alle anzeigen",
+  articles: (n) => `${n} Artikel`,
+  minutes: (n) => `${n} Min. Lesezeit`,
+  videoMinutes: (t) => `Video ${t}`,
+  updated: "Aktualisiert",
+  theory: "Theorie",
+  practice: "Praxis",
+  by: "Verfasst von",
+  byName: "Redaktion der VaraaAi Academy",
+  takeaways: "Das Wichtigste in Kürze",
+  toc: "In diesem Artikel",
+  videoTitle: "Video zur Lektion",
+  videoNote: "Dies ist die Originallektion der VaraaAi Academy. Zum Abspielen hier drücken.",
+  videoLang: (lang) => (lang === "vi" ? "Kommentar auf Vietnamesisch" : lang === "fi" ? "Kommentar auf Finnisch" : "Kommentar auf Englisch"),
+  supplies: "Das brauchen Sie",
+  step: "Schritt",
+  faq: "Häufige Fragen",
+  sources: "Quellen",
+  notice: "Hinweis",
+  disclaimer:
+    "Dieser Artikel dient dem Lernen. Er ersetzt keine Ausbildung unter Anleitung und keine Zulassung. Halten Sie sich an die Anweisungen des Produktherstellers und an die Vorschriften an Ihrem Arbeitsort.",
+  lessonCtaTitle: "Diese Lektion in der Academy fortsetzen",
+  lessonCtaBody: "Das ganze Video ansehen, das kurze Quiz machen und den Fortschritt speichern. Kostenlos.",
+  lessonCta: "Lektion öffnen",
+  courseCta: "Den ganzen Kurs ansehen",
+  tryTitle: "Den Salon mit VaraaAi führen, kostenlos",
+  tryBody: "Online-Buchungen rund um die Uhr, automatische Erinnerungen, Treuekarten, Gutscheine und eine eigene Website für Ihren Salon. Ohne Kreditkarte.",
+  tryCta: "Buchungsseite erstellen",
+  bookTitle: "Salon finden und in einer Minute buchen",
+  bookBody: "Echte freie Zeiten sehen, ohne Anruf buchen und vor dem Termin eine Erinnerung erhalten.",
+  bookCta: "Salon in Ihrer Nähe finden",
+  related: "Verwandte Artikel",
+  prev: "Zurück",
+  next: "Weiter",
+  pairTheory: "Die Theorie zu diesem Thema lesen",
+  pairPractice: "Die Praxis Schritt für Schritt lesen",
+  courseOf: "Kurse in der Academy",
+  inChapter: "Artikel in diesem Kapitel",
+  keywords: "Stichwörter",
+  academyImageAlt: "Werkzeuge für Nägel, Wimpern, Haare und Spa rund um ein offenes Notizbuch auf einem Marmortisch",
+  readArticle: "Den ganzen Artikel lesen",
+  readArticleBody: "Zu dieser Lektion gibt es im Wiki einen ausführlichen Artikel mit Bildern und Antworten auf häufige Fragen.",
+};
+
 export type WikiStrings = Strings;
 
-export const wikiStrings = (locale: string): Strings => (locale === "vi" ? vi : locale === "fi" ? fi : en);
+export const wikiStrings = (locale: string): Strings => (locale === "vi" ? vi : locale === "fi" ? fi : locale === "de" ? de : en);
 
 /** "26 tháng 11, 2026" / "26 November 2026" / "26.11.2026". */
 export function wikiDate(iso: string, locale: string) {
   const d = new Date(`${iso}T12:00:00Z`);
-  const tag = locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-GB";
+  const tag = locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : locale === "de" ? "de-DE" : "en-GB";
   return new Intl.DateTimeFormat(tag, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(d);
 }
