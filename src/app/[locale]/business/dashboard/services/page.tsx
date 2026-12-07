@@ -27,6 +27,7 @@ export default async function ServicesPage({
         staff: {
           select: { staffId: true, priceCentsOverride: true, durationMinOverride: true },
         },
+        images: { select: { id: true }, orderBy: [{ sortOrder: "asc" }, { id: "asc" }] },
       },
       orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }],
     }),
@@ -58,8 +59,9 @@ export default async function ServicesPage({
   return (
     <div className={siteSerif.variable}>
       <ServicesManager
-        initialServices={services.map((s) => ({
+        initialServices={services.map(({ images, ...s }) => ({
           ...s,
+          imageIds: images.map((i) => i.id),
           staffAssignments: s.staff.map((x) => ({
             staffId: x.staffId,
             priceCentsOverride: x.priceCentsOverride,

@@ -6,7 +6,7 @@ import { ArrowUpRight } from "lucide-react";
 export type ServiceTabGroup = {
   id: string;
   name: string;
-  services: { id: string; name: string; meta: string; price: string; href: string }[];
+  services: { id: string; name: string; meta: string; price: string; href: string; image?: string | null }[];
 };
 
 /** The Serene design's treatment menu: one tab per service group, each a
@@ -40,6 +40,15 @@ export function SiteServiceTabs({ groups, bookLabel }: { groups: ServiceTabGroup
         {current.services.map((sv) => (
           <li key={sv.id}>
             <a href={sv.href} className="group flex items-center gap-4 py-5 transition-[padding] duration-300 hover:pl-2">
+              {sv.image && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  src={sv.image}
+                  alt=""
+                  loading="lazy"
+                  className="h-16 w-16 shrink-0 rounded-full object-cover ring-1 ring-lp-gold/40 ring-offset-2 ring-offset-lp-bg transition-transform duration-500 group-hover:scale-105 sm:h-20 sm:w-20"
+                />
+              )}
               <span className="min-w-0 flex-1">
                 <span className="block font-serif text-xl text-lp-ink sm:text-2xl">{sv.name}</span>
                 <span className="mt-1 block truncate text-sm text-lp-muted">{sv.meta}</span>

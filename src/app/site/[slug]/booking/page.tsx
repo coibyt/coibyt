@@ -36,7 +36,11 @@ export default async function BusinessBookingPage({
     select: {
       ...SITE_BUSINESS_SELECT,
       serviceGroups: { orderBy: [{ sortOrder: "asc" }, { id: "asc" }] },
-      services: { where: { active: true }, orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }] },
+      services: {
+        where: { active: true },
+        orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }],
+        include: { images: { select: { id: true }, orderBy: [{ sortOrder: "asc" }, { id: "asc" }], take: 1 } },
+      },
     },
   });
   const { preview } = await siteAccess(business);
@@ -101,7 +105,7 @@ export default async function BusinessBookingPage({
             <ServiceSelectionList
               services={b.services.map((sv) => ({
                 ...sv,
-                categoryName: sv.categoryId ? (catNames.get(sv.categoryId) ?? null) : null,
+                categoryName: sv.categoryId ? (catNames.get(sv.categoryId) ?? null) : null, imageId: sv.images[0]?.id ?? null,
               }))}
               groups={b.serviceGroups}
               locale={locale}

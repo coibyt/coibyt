@@ -204,7 +204,11 @@ export async function applyLibraryWebsite(businessId: string, demoSlug: string, 
     }
     const last = await prisma.service.aggregate({ where: { businessId }, _max: { sortOrder: true } });
     let order = (last._max.sortOrder ?? -1) + 1;
-    const services = await prisma.service.findMany({ where: { businessId: demo.id, active: true }, orderBy: { sortOrder: "asc" } });
+    const services = await prisma.service.findMany({
+      where: { businessId: demo.id, active: true },
+      orderBy: { sortOrder: "asc" },
+      include: { images: { orderBy: { sortOrder: "asc" } } },
+    });
     for (const s of services) {
       if (serviceIdByName.has(key(s.name))) {
         result.skipped++;
@@ -222,6 +226,7 @@ export async function applyLibraryWebsite(businessId: string, demoSlug: string, 
           priceCents: s.priceCents,
           currency: salon.defaultCurrency,
           sortOrder: order++,
+          images: { create: s.images.map((i) => ({ imageData: i.imageData, imageMimeType: i.imageMimeType, sortOrder: i.sortOrder })) },
         },
       });
       serviceIdByName.set(key(s.name), ns.id);

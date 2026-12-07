@@ -1,3 +1,4 @@
+import { serviceImageUrl } from "@/lib/service-images";
 import Image from "next/image";
 import { ArrowRight, ArrowUpRight, CalendarCheck, Clock, Quote, Sparkles, Users } from "lucide-react";
 import { prisma } from "@/lib/prisma";
@@ -198,10 +199,15 @@ export default async function BusinessSitePage({
       select: {
         id: true,
         name: true,
-        services: { where: { active: true }, orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }], take: 8 },
+        services: {
+          where: { active: true },
+          orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }],
+          take: 8,
+          include: { images: { select: { id: true }, orderBy: [{ sortOrder: "asc" }, { id: "asc" }], take: 1 } },
+        },
       },
     });
-    const tabGroups = (groups.some((g) => g.services.length) ? groups : [{ id: "all", name: s.servicesEyebrow, services }])
+    const tabGroups = (groups.some((g) => g.services.length) ? groups : [{ id: "all", name: s.servicesEyebrow, services: services.map((sv) => ({ ...sv, images: [] as { id: string }[] })) }])
       .filter((g) => g.services.length > 0)
       .map((g) => ({
         id: g.id,
@@ -212,6 +218,7 @@ export default async function BusinessSitePage({
           meta: `${sv.durationMin} ${s.min}${sv.description ? ` · ${sv.description}` : ""}`,
           price: formatMoney(sv.priceCents, sv.currency, locale),
           href: `/site/${slug}/book/${sv.id}?locale=${locale}`,
+          image: sv.images[0] ? serviceImageUrl(sv.images[0].id) : null,
         })),
       }));
     return (

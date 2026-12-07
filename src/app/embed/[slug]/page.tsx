@@ -22,7 +22,11 @@ export default async function EmbedBusinessPage({
   const business = await prisma.business.findUnique({
     where: { slug },
     include: {
-      services: { where: { active: true }, orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }] },
+      services: {
+        where: { active: true },
+        orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }],
+        include: { images: { select: { id: true }, orderBy: [{ sortOrder: "asc" }, { id: "asc" }], take: 1 } },
+      },
       serviceGroups: { orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }] },
       reviews: { where: { status: "APPROVED" }, select: { rating: true } },
     },
@@ -76,7 +80,7 @@ export default async function EmbedBusinessPage({
       <ServiceSelectionList
         services={business.services.map((s) => ({
           ...s,
-          categoryName: s.categoryId ? (catNames.get(s.categoryId) ?? null) : null,
+          categoryName: s.categoryId ? (catNames.get(s.categoryId) ?? null) : null, imageId: s.images[0]?.id ?? null,
         }))}
         groups={business.serviceGroups}
         locale={locale}

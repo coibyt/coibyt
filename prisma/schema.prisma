@@ -894,10 +894,24 @@ model Service {
   bookingExtra BookingExtraService[]
   giftCards    GiftCard[]
   waitlist     WaitlistEntry[]
+  images       ServiceImage[]
 
   @@index([businessId])
   @@index([categoryId])
   @@index([groupId])
+}
+
+// Photos of a service, shown on the salon website and booking page. Bytes on
+// the row, like ProductImage (Hostinger's deploy wipes public/uploads).
+model ServiceImage {
+  id            String  @id @default(cuid())
+  serviceId     String
+  service       Service @relation(fields: [serviceId], references: [id], onDelete: Cascade)
+  imageData     Bytes   @db.LongBlob
+  imageMimeType String
+  sortOrder     Int     @default(0)
+
+  @@index([serviceId])
 }
 
 model StaffService {

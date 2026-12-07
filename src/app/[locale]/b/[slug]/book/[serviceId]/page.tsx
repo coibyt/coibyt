@@ -6,6 +6,7 @@ import { ChevronLeft, Clock } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { formatMoney } from "@/lib/money";
 import { BookingWidget } from "@/components/booking-widget";
+import { ServiceGallery } from "@/components/service-gallery";
 import { AffiliateCookieSetter } from "@/components/affiliate-cookie-setter";
 
 export default async function BookServicePage({
@@ -48,6 +49,7 @@ export default async function BookServicePage({
         where: { addOn: { active: true } },
         include: { addOn: true },
       },
+      images: { select: { id: true }, orderBy: [{ sortOrder: "asc" }, { id: "asc" }] },
     },
   });
   if (!service) notFound();
@@ -80,6 +82,7 @@ export default async function BookServicePage({
         <ChevronLeft className="h-4 w-4" />
         {business.name}
       </Link>
+      <ServiceGallery imageIds={service.images.map((i) => i.id)} name={service.name} rounded="rounded-[28px]" />
       <div className="relative mb-5 overflow-hidden rounded-[28px] bg-gradient-to-br from-primary-700 via-primary-800 to-primary-900 p-5 text-white shadow-xl shadow-primary-900/10 sm:p-7">
         <div className="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full bg-coral-400/25 blur-3xl" />
         <div className="relative flex items-center gap-4">

@@ -93,7 +93,11 @@ export default async function BusinessProfilePage({
     prisma.business.findUnique({
       where: { slug },
       include: {
-        services: { where: { active: true }, orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }] },
+        services: {
+        where: { active: true },
+        orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }],
+        include: { images: { select: { id: true }, orderBy: [{ sortOrder: "asc" }, { id: "asc" }], take: 1 } },
+      },
         serviceGroups: { orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }] },
         staff: { where: { active: true } },
         reviews: {
@@ -327,7 +331,7 @@ export default async function BusinessProfilePage({
               <ServiceSelectionList
                 services={business.services.map((s) => ({
                   ...s,
-                  categoryName: s.categoryId ? (catNames.get(s.categoryId) ?? null) : null,
+                  categoryName: s.categoryId ? (catNames.get(s.categoryId) ?? null) : null, imageId: s.images[0]?.id ?? null,
                 }))}
                 groups={business.serviceGroups}
                 locale={locale}

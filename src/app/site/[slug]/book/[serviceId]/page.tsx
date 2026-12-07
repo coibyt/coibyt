@@ -9,6 +9,7 @@ import { resolveSiteLocale, siteAccess, SITE_BUSINESS_SELECT } from "@/lib/site-
 import { SiteShell } from "@/components/site-shell";
 import { EmbedProviders } from "@/app/embed/providers";
 import { BookingWidget } from "@/components/booking-widget";
+import { ServiceGallery } from "@/components/service-gallery";
 import { AffiliateCookieSetter } from "@/components/affiliate-cookie-setter";
 
 export async function generateMetadata({
@@ -64,6 +65,7 @@ export default async function SiteBookServicePage({
           include: { staff: { include: { avatar: { select: { id: true, updatedAt: true } } } } },
         },
         addOns: { where: { addOn: { active: true } }, include: { addOn: true } },
+        images: { select: { id: true }, orderBy: [{ sortOrder: "asc" }, { id: "asc" }] },
       },
     }),
     extraServiceIds.length
@@ -93,6 +95,7 @@ export default async function SiteBookServicePage({
               <ChevronLeft className="h-4 w-4" />
               {back}
             </a>
+            <ServiceGallery imageIds={service.images.map((i) => i.id)} name={service.name} />
             <div className="relative mb-6 overflow-hidden rounded-[2rem] bg-lp-deep p-6 text-lp-deep-ink shadow-xl sm:p-8">
               <div className="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full bg-lp-accent/30 blur-3xl" />
               <div className="pointer-events-none absolute inset-3 rounded-[1.6rem] border border-lp-gold/25" />

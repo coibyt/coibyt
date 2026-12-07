@@ -13,6 +13,8 @@ export interface SelectableService {
   priceCents: number;
   currency: string;
   videoUrl?: string | null;
+  /** The service's main photo (ServiceImage id), if it has one. */
+  imageId?: string | null;
   groupId?: string | null;
   // Already localized server-side (see categoryNameMap in
   // src/lib/service-groups.ts) — this component never needs to know about
@@ -238,6 +240,10 @@ export function ServiceSelectionList({
             >
               {checked.has(s.id) && <Check className="h-3 w-3" strokeWidth={3} />}
             </span>
+            {s.imageId && (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={`/api/service-image/${s.imageId}`} alt="" loading="lazy" className="h-16 w-16 shrink-0 rounded-xl object-cover sm:h-20 sm:w-20" />
+            )}
             <span className="min-w-0">
               <span className="block font-semibold leading-snug text-ink-900">{s.name}</span>
               {s.description && (

@@ -1,3 +1,4 @@
+import { serviceImageUrl } from "@/lib/service-images";
 import { CalendarCheck, Clock, ShieldCheck } from "lucide-react";
 import { prisma } from "@/lib/prisma";
 import { formatMoney } from "@/lib/money";
@@ -36,7 +37,11 @@ export default async function BusinessServicesPage({
       ...SITE_BUSINESS_SELECT,
       cancellationPolicy: true,
       serviceGroups: { orderBy: [{ sortOrder: "asc" }, { id: "asc" }] },
-      services: { where: { active: true }, orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }] },
+      services: {
+        where: { active: true },
+        orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }],
+        include: { images: { select: { id: true }, orderBy: [{ sortOrder: "asc" }, { id: "asc" }], take: 1 } },
+      },
     },
   });
   const { preview } = await siteAccess(business);
@@ -111,6 +116,15 @@ export default async function BusinessServicesPage({
                       href={bookingHref(sv.id)}
                       className="group flex items-center gap-4 px-5 py-5 transition-colors hover:bg-lp-surface/60 sm:px-7 sm:py-6"
                     >
+                      {sv.images[0] && (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img
+                          src={serviceImageUrl(sv.images[0].id)}
+                          alt=""
+                          loading="lazy"
+                          className="h-20 w-20 shrink-0 rounded-2xl object-cover transition-transform duration-500 group-hover:scale-[1.04] sm:h-24 sm:w-24"
+                        />
+                      )}
                       <div className="min-w-0 flex-1">
                         <p className="font-serif text-lg text-lp-ink sm:text-xl">{sv.name}</p>
                         {sv.description && <p className="mt-1 line-clamp-2 text-sm leading-relaxed text-lp-muted">{sv.description}</p>}

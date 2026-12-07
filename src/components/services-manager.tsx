@@ -39,6 +39,8 @@ import { adjustPrice } from "@/lib/service-price";
 import { ServiceAddOnsModal } from "@/components/service-addons-modal";
 import { SortableSection, type DragHandle } from "@/components/sortable-list";
 import { WithVaraClipLinks } from "@/components/varaclip-link";
+import { ServicePhotosEditor } from "@/components/service-photos-editor";
+import { serviceImageUrl } from "@/lib/service-images";
 
 interface StaffAssignment {
   staffId: string;
@@ -59,6 +61,7 @@ interface ServiceRow {
   groupId: string | null;
   categoryId: string | null;
   videoUrl: string | null;
+  imageIds: string[];
   staffAssignments: StaffAssignment[];
 }
 
@@ -425,9 +428,14 @@ export function ServicesManager({
             <GripVertical className="h-5 w-5" />
           </button>
         )}
-        <span className={`hidden h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br text-lg font-bold text-white sm:flex ${tileFor(s.id)}`}>
-          {s.name.trim()[0]?.toUpperCase()}
-        </span>
+        {s.imageIds[0] ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={serviceImageUrl(s.imageIds[0])} alt="" loading="lazy" className="hidden h-14 w-14 shrink-0 rounded-2xl object-cover sm:block" />
+        ) : (
+          <span className={`hidden h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br text-lg font-bold text-white sm:flex ${tileFor(s.id)}`}>
+            {s.name.trim()[0]?.toUpperCase()}
+          </span>
+        )}
         <div className="min-w-0 flex-1">
           <div className="flex items-start justify-between gap-3">
             <div className="min-w-0">
@@ -1020,6 +1028,14 @@ export function ServicesManager({
 
             <section className="rounded-3xl bg-white p-5 ring-1 ring-ink-100">
               {sectionTitle(<Film className="h-3.5 w-3.5" />, S.secMedia)}
+              <div className="mb-5">
+                <ServicePhotosEditor
+                  serviceId={editingId}
+                  imageIds={services.find((x) => x.id === editingId)?.imageIds ?? []}
+                  locale={locale}
+                  onChange={(ids) => setServices((list) => list.map((x) => (x.id === editingId ? { ...x, imageIds: ids } : x)))}
+                />
+              </div>
               <label className={label}>
                 <WithVaraClipLinks text={tDash("servicesForm.videoLink")} /> ({tDash("servicesForm.optional")})
               </label>
