@@ -8,7 +8,7 @@ const article: WikiArticle = {
   lesson: "spa-massage-body-hieu-dung",
   category: "spa",
   title: "Was ist eine schwedische Massage? Ganzkörpermassage im Spa, wann nicht massiert wird und welche Stellen tabu sind",
-  metaTitle: "Schwedische Massage: was sie ist und wann nicht massiert wird",
+  metaTitle: "Schwedische Massage: was sie ist, wann nicht massiert wird",
   metaDescription:
     "Was ist eine schwedische Massage, welche Griffe sie nutzt, wann nicht massiert wird, Warnzeichen einer Thrombose im Bein, Abdecken, Druck und Tabuzonen.",
   keyword: "schwedische Massage",

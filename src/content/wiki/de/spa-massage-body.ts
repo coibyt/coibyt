@@ -8,7 +8,7 @@ const article: WikiArticle = {
   lesson: "spa-massage-body",
   category: "spa",
   title: "Ganzkörpermassage: Ablauf in 13 Schritten für Rücken, Schultern, Beine und Arme",
-  metaTitle: "Ganzkörpermassage Ablauf: 13 Schritte vom Rücken zu den Beinen",
+  metaTitle: "Ganzkörpermassage Ablauf: 13 Schritte für Rücken und Beine",
   metaDescription:
     "Ganzkörpermassage Ablauf im Spa: Beratung, Abdecken, Rückenstreichungen, Schultern kneten, Schulterblätter, Beine, Umdrehen, Arme und Aufräumen.",
   keyword: "Ganzkörpermassage Ablauf",
