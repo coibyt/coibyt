@@ -239,13 +239,13 @@ export const GUIDES: Guide[] = [
     why: t("Một website đẹp gồm trang chủ, dịch vụ, đặt lịch, giới thiệu, liên hệ — không cần biết thiết kế.", "A beautiful website — home, services, booking, about, contact — no design skills needed."),
     href: "/business/dashboard/landing",
     steps: [
-      t("Vào Trang landing.", "Go to Landing page."),
+      t("Vào Thiết kế website.", "Go to Website design."),
       t("\"Phần đầu trang (Hero)\": viết tiêu đề, tải tối đa 5 ảnh trình chiếu, chọn nút dẫn tới trang đặt lịch.", "\"Hero\": write a headline, upload up to 5 slideshow photos and point the button to your booking page."),
       t("Điền \"Phần giới thiệu\" và \"Điểm nổi bật\" (chọn bố cục ảnh trái/phải).", "Fill in \"About\" and \"Highlights\" (choose image left/right layout)."),
       t("Bấm xuất bản để mọi người xem được, rồi \"Sao chép liên kết\" để chia sẻ.", "Publish so everyone can see it, then \"Copy link\" to share."),
     ],
     screen: {
-      page: t("Trang landing", "Landing page"),
+      page: t("Thiết kế website", "Website design"),
       blocks: [
         { k: "toggle", label: t("Xuất bản trang landing", "Publish landing page"), on: true, m: 4 },
         { k: "field", label: t("Tiêu đề", "Headline"), value: t("Bộ móng đẹp cho mọi dịp", "Beautiful nails for every occasion"), m: 2 },

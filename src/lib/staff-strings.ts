@@ -90,7 +90,7 @@ const STRINGS = {
     scopeAll: "Xem lịch hẹn của tất cả nhân viên",
     scopeOwn: "Chỉ xem lịch hẹn của nhân viên này",
     allPages: "Cho xem tất cả các trang trong trang quản lý (chỉ xem, không được sửa)",
-    allPagesHint: "Áp dụng cho mọi trang trừ Nhân viên và Cài đặt — ví dụ Fanpage, Trang landing, Marketing, Thẻ quà tặng, Thẻ tích điểm.",
+    allPagesHint: "Áp dụng cho mọi trang trừ Nhân viên và Cài đặt — ví dụ Fanpage, Thiết kế website, Marketing, Thẻ quà tặng, Thẻ tích điểm.",
     contactTodayOnly: "Chỉ xem số điện thoại & email trong ngày có lịch hẹn",
     contactTodayOnlyHint: "Nhân viên chỉ thấy liên hệ của khách vào đúng ngày khách có lịch hẹn với họ. Các ngày khác, kể cả lịch cũ và lịch sắp tới, số điện thoại và email đều bị ẩn.",
     leadTime: "Thời gian đặt trước tối thiểu",

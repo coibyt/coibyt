@@ -89,7 +89,7 @@ Thẻ tích điểm và Marketing chỉ mở khi hồ sơ salon (trong Cài đ�
 ### Fanpage — /business/dashboard/fanpage
 Đăng bài (ảnh, link video VaraClip, nhãn, nút Đặt lịch/Xem sản phẩm/Gọi, ghim, hẹn giờ) cho khách đang theo dõi salon; khách xem ở /account/feed, và ai cũng xem được trên trang fanpage công khai /b/<slug>/fanpage.
 
-### Trang landing (website riêng của salon) — /business/dashboard/landing
+### Thiết kế website (trước đây gọi là Trang landing; website riêng của salon) — /business/dashboard/landing
 Website giới thiệu riêng (địa chỉ dạng varaaai.com/site/ten-salon) gồm trang chủ, dịch vụ, đặt lịch, giới thiệu, liên hệ. Chỉnh phần đầu trang (tối đa 5 ảnh trình chiếu), phần giới thiệu, điểm nổi bật, nút bấm; bấm xuất bản để mọi người xem được; "Sao chép liên kết" để chia sẻ.
 
 ### Cài đặt — /business/dashboard/settings

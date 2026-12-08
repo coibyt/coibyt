@@ -1182,10 +1182,10 @@ export const LESSONS: Lesson[] = [
     summary: l3("Chọn bộ màu, sắp xếp các phần trên trang chủ và xuất bản.", "Pick a colour set, arrange the home-page sections and publish.", "Valitse värit, järjestä etusivun osiot ja julkaise."),
     video: video("website-salon", 72, "2026-11-16"),
     href: "/business/dashboard/landing",
-    hrefLabel: l3("Mở Trang landing", "Open the website editor", "Avaa verkkosivujen muokkaus"),
+    hrefLabel: l3("Mở Thiết kế website", "Open the website editor", "Avaa verkkosivujen muokkaus"),
     steps: [
       l3(
-        "Bấm mục “Trang landing”. Ở “Bộ màu của website”, chọn một phong cách (ví dụ “Champagne”) — cả website đổi màu ngay.",
+        "Bấm mục “Thiết kế website”. Ở “Bộ màu của website”, chọn một phong cách (ví dụ “Champagne”) — cả website đổi màu ngay.",
         "Open the website editor. Under the colour sets, pick a style (for example “Champagne”) — the whole site changes colour at once.",
         "Avaa verkkosivujen muokkaus. Valitse värimaailma (esimerkiksi ”Champagne”) — koko sivusto vaihtaa väriä heti."
       ),
@@ -1220,7 +1220,7 @@ export const LESSONS: Lesson[] = [
     quiz: [
       {
         q: l3("Đổi màu cho cả website ở đâu?", "Where do you change the colours of the whole website?", "Missä koko sivuston värit vaihdetaan?"),
-        options: [l3("“Bộ màu của website” trong mục Trang landing", "The colour sets in the website editor", "Verkkosivujen muokkauksen värimaailmoissa"), l3("Trang Giờ mở cửa", "The Opening hours page", "Aukioloajat-sivulla"), l3("Không đổi được", "It can't be changed", "Niitä ei voi vaihtaa")],
+        options: [l3("“Bộ màu của website” trong mục Thiết kế website", "The colour sets in the website editor", "Verkkosivujen muokkauksen värimaailmoissa"), l3("Trang Giờ mở cửa", "The Opening hours page", "Aukioloajat-sivulla"), l3("Không đổi được", "It can't be changed", "Niitä ei voi vaihtaa")],
         answer: 0,
         why: l3("Chọn một phong cách là cả website đổi màu ngay.", "Pick a style and the whole site changes colour at once.", "Kun valitset tyylin, koko sivusto vaihtaa väriä heti."),
       },

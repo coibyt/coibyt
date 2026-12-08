@@ -157,7 +157,7 @@ const article: WikiArticle = {
             ],
           },
         },
-        { p: "Tiệm muốn có thêm một trang giới thiệu đầy đủ, có dịch vụ, đội ngũ và đánh giá, thì xem bài [làm website cho salon](lesson:website-salon). Mục “Trang landing” nằm ngay cạnh mục “Fanpage” trong trang quản trị." },
+        { p: "Tiệm muốn có thêm một trang giới thiệu đầy đủ, có dịch vụ, đội ngũ và đánh giá, thì xem bài [làm website cho salon](lesson:website-salon). Mục “Thiết kế website” nằm ngay cạnh mục “Fanpage” trong trang quản trị." },
       ],
     },
   ],

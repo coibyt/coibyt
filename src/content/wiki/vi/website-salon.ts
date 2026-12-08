@@ -29,7 +29,7 @@ const article: WikiArticle = {
     alt: "Một thợ tóc mặc áo vest trắng đang tạo kiểu cho khách nữ tóc vàng ngồi cạnh cửa sổ cao trong salon có gương mạ vàng và đèn chùm",
   },
   takeaways: [
-    "Website của salon nằm ở mục **“Trang landing”** trong trang quản trị. Bạn tự làm được, không cần thuê người thiết kế.",
+    "Website của salon nằm ở mục **“Thiết kế website”** trong trang quản trị. Bạn tự làm được, không cần thuê người thiết kế.",
     "Chọn một phong cách ở **“Bộ màu của website”** là cả website đổi màu ngay.",
     "Các phần có nhãn **“Tự động”** (dịch vụ, đội ngũ, đánh giá) lấy dữ liệu sẵn có của salon, bạn không phải nhập lại.",
     "Khi còn là **“Bản nháp”**, khách chưa xem được. Chỉ sau khi bật **“Xuất bản”** thì ai cũng mở được.",
@@ -54,7 +54,7 @@ const article: WikiArticle = {
       id: "chuan-bi",
       title: "Chuẩn bị gì trước khi tạo website cho tiệm nail, tóc, spa",
       blocks: [
-        { p: "Phần lớn nội dung website được lấy từ những gì salon đã có. Trước khi mở mục “Trang landing”, hãy kiểm tra ba thứ có sẵn và chuẩn bị ba thứ sẽ tự viết:" },
+        { p: "Phần lớn nội dung website được lấy từ những gì salon đã có. Trước khi mở mục “Thiết kế website”, hãy kiểm tra ba thứ có sẵn và chuẩn bị ba thứ sẽ tự viết:" },
         {
           table: {
             head: ["Thứ cần có", "Lấy từ đâu"],
@@ -160,11 +160,11 @@ const article: WikiArticle = {
     title: "Các bước làm website cho salon trên VaraaAi",
     id: "cac-buoc-lam-website-salon",
     after: "chuan-bi",
-    lead: "Tám bước dưới đây đi từ trên xuống dưới của mục “Trang landing”, đúng thứ tự trong video bài học.",
+    lead: "Tám bước dưới đây đi từ trên xuống dưới của mục “Thiết kế website”, đúng thứ tự trong video bài học.",
     steps: [
       {
-        name: "Mở mục “Trang landing”",
-        text: "Trong trang quản trị, bấm mục “Trang landing”. Thẻ trên cùng ghi “Website của salon” kèm trạng thái “Bản nháp”, nghĩa là khách chưa xem được. Mọi thay đổi từ đây cho đến lúc xuất bản chỉ có bạn nhìn thấy.",
+        name: "Mở mục “Thiết kế website”",
+        text: "Trong trang quản trị, bấm mục “Thiết kế website”. Thẻ trên cùng ghi “Website của salon” kèm trạng thái “Bản nháp”, nghĩa là khách chưa xem được. Mọi thay đổi từ đây cho đến lúc xuất bản chỉ có bạn nhìn thấy.",
       },
       {
         name: "Chọn “Bộ màu của website”",
@@ -206,7 +206,7 @@ const article: WikiArticle = {
   faq: [
     {
       q: "Làm website cho salon trên VaraaAi có cần thuê người thiết kế không?",
-      a: "Không. Bạn tự làm trong mục “Trang landing” của trang quản trị: chọn bộ màu, viết phần đầu trang, bật các phần muốn hiện rồi xuất bản. Dịch vụ, đội ngũ và đánh giá được lấy sẵn từ dữ liệu của salon.",
+      a: "Không. Bạn tự làm trong mục “Thiết kế website” của trang quản trị: chọn bộ màu, viết phần đầu trang, bật các phần muốn hiện rồi xuất bản. Dịch vụ, đội ngũ và đánh giá được lấy sẵn từ dữ liệu của salon.",
     },
     {
       q: "Khách xem được website của salon từ khi nào?",
@@ -218,7 +218,7 @@ const article: WikiArticle = {
     },
     {
       q: "Đổi màu cho cả website salon ở đâu?",
-      a: "Ở “Bộ màu của website” trong mục “Trang landing”. Bạn bấm chọn một phong cách, ví dụ “Champagne”, là cả website đổi màu ngay.",
+      a: "Ở “Bộ màu của website” trong mục “Thiết kế website”. Bạn bấm chọn một phong cách, ví dụ “Champagne”, là cả website đổi màu ngay.",
     },
     {
       q: "Website salon thêm được bao nhiêu ảnh trình chiếu?",
