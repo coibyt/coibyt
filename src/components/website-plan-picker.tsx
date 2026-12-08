@@ -10,6 +10,11 @@ import { fillIn, websitePlanStrings } from "@/lib/website-plan-strings";
 import { TRIAL_DAYS, WEBSITE_PRICE_VND } from "@/lib/website-plan-constants";
 import type { LibraryWebsite } from "@/lib/website-library";
 
+export type Market = "vn" | "eu";
+
+/** Vietnamese demos are priced in đồng; everything else is a European one. */
+export const marketOf = (tpl: { currency: string }): Market => (tpl.currency === "VND" ? "vn" : "eu");
+
 export type PickerViewer = { kind: "guest" } | { kind: "customer" } | { kind: "owner"; salonName: string };
 
 type CodeState = { status: "idle" | "checking" } | { status: "ok"; months: number } | { status: "error"; error: "NOT_FOUND" | "USED_UP" | "EXPIRED" | "ALREADY_USED" };
@@ -45,21 +50,48 @@ export function WebsitePlanPicker({
   locale,
   viewer,
   initialCode,
+  initialMarket,
 }: {
   templates: LibraryWebsite[];
   locale: string;
   viewer: PickerViewer;
   initialCode: string;
+  /** Picked from where the visitor is: Vietnam, or Europe. */
+  initialMarket: Market;
 }) {
   const t = websitePlanStrings(locale);
   const price = formatMoney(WEBSITE_PRICE_VND, "VND", locale);
   const [open, setOpen] = useState<LibraryWebsite | null>(null);
   const [about, setAbout] = useState<LibraryWebsite | null>(null);
+  const [market, setMarket] = useState<Market>(initialMarket);
+  const shown = templates.filter((tpl) => marketOf(tpl) === market);
+  const tabs: [Market, string, string][] = [
+    ["vn", "🇻🇳", t.tabVn],
+    ["eu", "🇪🇺", t.tabEu],
+  ];
 
   return (
     <>
+      <div className="mx-auto mb-8 flex w-fit rounded-full border border-ink-100 bg-white p-1.5 shadow-sm" role="tablist">
+        {tabs.map(([key, flag, label]) => (
+          <button
+            key={key}
+            type="button"
+            role="tab"
+            aria-selected={market === key}
+            onClick={() => setMarket(key)}
+            className={`inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold transition-colors sm:px-7 ${
+              market === key ? "bg-primary-700 text-white shadow" : "text-ink-500 hover:text-ink-900"
+            }`}
+          >
+            <span aria-hidden>{flag}</span>
+            {label}
+            <span className={`text-xs ${market === key ? "text-white/70" : "text-ink-300"}`}>{templates.filter((tpl) => marketOf(tpl) === key).length}</span>
+          </button>
+        ))}
+      </div>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {templates.map((tpl) => (
+        {shown.map((tpl) => (
           <article key={tpl.slug} className="group flex flex-col overflow-hidden rounded-[28px] border border-ink-100 bg-white shadow-[0_24px_60px_-40px_rgba(31,24,45,0.55)]">
             {/* The real home page in a browser frame; on hover it slowly scrolls down. */}
             <a href={`/site/${tpl.slug}?locale=${tpl.locale}`} target="_blank" rel="noopener" onClick={() => track(`view:${tpl.slug}`)} className="block bg-mist-100 p-3 pb-0">

@@ -6,7 +6,14 @@ import { formatMoney } from "@/lib/money";
 import { listLibraryWebsites } from "@/lib/website-library";
 import { checkGiftCode, TRIAL_DAYS, WEBSITE_PRICE_VND } from "@/lib/website-plan";
 import { fillIn, websitePlanStrings } from "@/lib/website-plan-strings";
-import { WebsitePlanPicker, type PickerViewer } from "@/components/website-plan-picker";
+import { WebsitePlanPicker, type Market, type PickerViewer } from "@/components/website-plan-picker";
+import { visitorCountry } from "@/lib/visitor-country";
+import { headers } from "next/headers";
+import { redirect } from "next/navigation";
+
+const EUROPE = new Set(
+  "AD AL AT BA BE BG BY CH CY CZ DE DK EE ES FI FO FR GB GI GR HR HU IE IS IT LI LT LU LV MC MD ME MK MT NL NO PL PT RO RS SE SI SK SM UA VA XK".split(" ")
+);
 
 export const dynamic = "force-dynamic";
 
@@ -31,11 +38,24 @@ export default async function WebsitePlanPage({
   const price = formatMoney(WEBSITE_PRICE_VND, "VND", locale);
 
   const rawCode = (ma ?? codeParam ?? "").slice(0, 40);
-  const [all, session, gift] = await Promise.all([listLibraryWebsites(), auth(), rawCode ? checkGiftCode(rawCode) : Promise.resolve(null)]);
+  const [templates, session, gift, country] = await Promise.all([
+    listLibraryWebsites(),
+    auth(),
+    rawCode ? checkGiftCode(rawCode) : Promise.resolve(null),
+    visitorCountry(),
+  ]);
 
-  // The page's own market first: Vietnamese demos on the Vietnamese page.
-  const home = (tpl: { currency: string }) => (locale === "vi" ? tpl.currency === "VND" : tpl.currency !== "VND");
-  const templates = [...all.filter(home), ...all.filter((tpl) => !home(tpl))];
+  // The Vietnamese page (the default, no prefix) opened from Europe on a
+  // phone that isn't set to Vietnamese: show it in the visitor's language.
+  const acceptsVi = /^vi(-|;|,|$)/i.test((await headers()).get("accept-language") ?? "");
+  if (locale === "vi" && country && country !== "VN" && EUROPE.has(country) && !acceptsVi) {
+    const query = new URLSearchParams(Object.entries({ ma, code: codeParam }).filter((e): e is [string, string] => !!e[1])).toString();
+    redirect(`/${country === "FI" ? "fi" : "en"}/website${query ? `?${query}` : ""}`);
+  }
+
+  // Which tab opens first: where the visitor is (VN or elsewhere, which here
+  // means Europe), or the page language when the country is unknown.
+  const market: Market = country === "VN" ? "vn" : country ? "eu" : locale === "vi" ? "vn" : "eu";
 
   let viewer: PickerViewer = { kind: "guest" };
   if (session?.user) {
@@ -82,7 +102,7 @@ export default async function WebsitePlanPage({
             <h2 className="text-3xl font-extrabold tracking-tight text-ink-900 sm:text-4xl">{t.templates}</h2>
             <p className="mt-3 text-base leading-relaxed text-ink-500">{t.templatesSub}</p>
           </div>
-          <WebsitePlanPicker templates={templates} locale={locale} viewer={viewer} initialCode={gift?.ok ? gift.code : rawCode.toUpperCase()} />
+          <WebsitePlanPicker templates={templates} locale={locale} viewer={viewer} initialMarket={market} initialCode={gift?.ok ? gift.code : rawCode.toUpperCase()} />
         </div>
       </section>
 
