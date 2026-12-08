@@ -1,3 +1,4 @@
+import { WebsiteHeroSlider } from "@/components/website-hero-slider";
 import type { Metadata } from "next";
 import {
   CalendarCheck,
@@ -155,49 +156,16 @@ export default async function WebsitePlanPage({
   return (
     <MarketProvider initial={market}>
       <div className="bg-[#fbf8f3]">
-        {/* Hero */}
-        <section className="relative overflow-hidden bg-gradient-to-br from-primary-800 via-primary-900 to-[#1f182d] text-white">
-          <div className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#e8d3a6]/20 blur-3xl" />
-          <div className="pointer-events-none absolute -bottom-32 -left-20 h-80 w-80 rounded-full bg-coral-400/20 blur-3xl" />
-          <div className="container relative max-w-4xl py-16 text-center sm:py-24">
-            <p className="text-xs font-bold uppercase tracking-[0.28em] text-[#e8d3a6]">
-              {t.eyebrow}
-            </p>
-            <h1 className="mx-auto mt-4 max-w-3xl text-[2.1rem] font-extrabold leading-[1.12] tracking-tight sm:text-5xl">
-              {t.title}
-            </h1>
-            <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg">
-              {t.sub}
-            </p>
-            <div className="mx-auto mt-8 inline-flex flex-col items-center gap-1 rounded-3xl border border-[#e8d3a6]/40 bg-white/10 px-6 py-4 backdrop-blur">
-              <span className="flex items-center gap-2 text-lg font-extrabold text-[#f3e2b8]">
-                <Gift className="h-5 w-5" />
-                {t.freeBadge}
-              </span>
-              {perMarket((p) => (
-                <span className="text-sm text-white/75">
-                  {fillIn(t.thenPrice, p.vars)}
-                </span>
-              ))}
-            </div>
-            {gift?.ok && (
-              <p className="mx-auto mt-4 max-w-md rounded-full bg-emerald-400/20 px-5 py-2 text-sm font-semibold text-emerald-100">
-                ✓{" "}
-                {fillIn(t.codeBanner, { code: gift.code, months: gift.months })}
-              </p>
-            )}
-            <div className="mt-8">
-              <a
-                href="#mau"
-                className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#d9b25c] via-[#c99a3f] to-[#b9852d] px-8 py-4 text-base font-bold text-white shadow-[0_14px_28px_-14px_rgba(185,133,45,0.95)]"
-              >
-                {t.ctaPick}
-              </a>
-            </div>
-          </div>
-        </section>
+        {/* Hero: rotating luxury banners */}
+      <WebsiteHeroSlider
+        locale={locale}
+        freeBadge={t.freeBadge}
+        freeLines={{ vn: fillIn(t.thenPrice, priced("vn").vars), eu: fillIn(t.thenPrice, priced("eu").vars) }}
+        cta={t.ctaPick}
+        codeBanner={gift?.ok ? fillIn(t.codeBanner, { code: gift.code, months: gift.months }) : null}
+      />
 
-        {/* Templates */}
+      {/* Templates */}
         <section id="mau" className="scroll-mt-20 py-14 sm:py-20">
           <div className="container max-w-6xl">
             <div className="mx-auto mb-10 max-w-2xl text-center">
