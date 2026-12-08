@@ -1,5 +1,6 @@
 "use client";
 
+import { useMarket, type Market } from "@/components/website-market";
 import { useEffect, useId, useState } from "react";
 import { signIn } from "next-auth/react";
 import { Check, ExternalLink, Eye, EyeOff, Gift, ListChecks, Loader2, Sparkles, X } from "lucide-react";
@@ -9,7 +10,7 @@ import { fillIn, websitePlanStrings } from "@/lib/website-plan-strings";
 import { TRIAL_DAYS } from "@/lib/website-plan-constants";
 import type { LibraryWebsite } from "@/lib/website-library";
 
-export type Market = "vn" | "eu";
+export type { Market };
 
 /** Vietnamese demos are priced in đồng; everything else is a European one. */
 export const marketOf = (tpl: { currency: string }): Market => (tpl.currency === "VND" ? "vn" : "eu");
@@ -61,7 +62,11 @@ export function WebsitePlanPicker({
   const t = websitePlanStrings(locale);
   const [open, setOpen] = useState<LibraryWebsite | null>(null);
   const [about, setAbout] = useState<LibraryWebsite | null>(null);
-  const [market, setMarket] = useState<Market>(initialMarket);
+  // The page-wide market (prices follow the tab) when there is one.
+  const shared = useMarket();
+  const [ownMarket, setOwnMarket] = useState<Market>(initialMarket);
+  const market = shared?.market ?? ownMarket;
+  const setMarket = shared?.setMarket ?? setOwnMarket;
   const shown = templates.filter((tpl) => marketOf(tpl) === market);
   const tabs: [Market, string, string][] = [
     ["vn", "🇻🇳", t.tabVn],
