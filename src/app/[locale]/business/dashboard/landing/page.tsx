@@ -68,7 +68,7 @@ export default async function LandingDashboardPage({
         landing={{
           id: landing.id,
           theme: isSiteTheme(landing.theme) ? landing.theme : "ROSE",
-          design: landing.design === "SERENE" ? "SERENE" : "CLASSIC",
+          design: landing.design === "SERENE" || landing.design === "ATELIER" ? landing.design : "CLASSIC",
           heroLayout: landing.heroLayout as LandingLayout,
           heroEyebrow: landing.heroEyebrow,
           heroTitle: landing.heroTitle,

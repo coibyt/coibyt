@@ -25,7 +25,7 @@ import { SITE_THEME_KEYS, themeColor, type SiteThemeKey } from "@/lib/site-theme
 export interface LandingData {
   id: string;
   theme: SiteThemeKey;
-  design: "CLASSIC" | "SERENE";
+  design: Design;
   heroLayout: LandingLayout;
   heroEyebrow: string | null;
   heroTitle: string | null;
@@ -55,6 +55,8 @@ export interface LandingData {
   highlights: HighlightRow[];
   counts: { services: number; staff: number; reviews: number };
 }
+
+type Design = "CLASSIC" | "SERENE" | "ATELIER";
 
 type Toggle = "introEnabled" | "highlightsEnabled" | "servicesEnabled" | "teamEnabled" | "reviewsEnabled" | "galleryEnabled";
 
@@ -113,7 +115,7 @@ export function LandingEditor({ landing }: { landing: LandingData }) {
     if (!res?.ok) setTheme(prev);
   }
 
-  async function pickDesign(next: "CLASSIC" | "SERENE") {
+  async function pickDesign(next: Design) {
     if (next === design) return;
     const prev = design;
     setDesign(next);
@@ -168,8 +170,8 @@ export function LandingEditor({ landing }: { landing: LandingData }) {
           <h2 className="text-lg font-bold text-ink-900">{L.designTitle}</h2>
           <p className="mt-1 text-sm text-ink-400">{L.designHint}</p>
         </div>
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {(["CLASSIC", "SERENE"] as const).map((key) => {
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+          {(["CLASSIC", "SERENE", "ATELIER"] as const).map((key) => {
             const on = design === key;
             const [name, mood] = L.designs[key];
             return (
@@ -378,8 +380,24 @@ export function LandingEditor({ landing }: { landing: LandingData }) {
 
 /** A tiny drawing of the public site in one palette. */
 /** A tiny sketch of each home page design in the chosen colours. */
-function DesignMiniature({ design, theme }: { design: "CLASSIC" | "SERENE"; theme: SiteThemeKey }) {
+function DesignMiniature({ design, theme }: { design: Design; theme: SiteThemeKey }) {
   const c = (k: Parameters<typeof themeColor>[1]) => themeColor(theme, k);
+  if (design === "ATELIER")
+    return (
+      <div className="flex h-28 gap-2 px-3 pt-3" style={{ background: c("bg") }}>
+        <span className="flex flex-1 flex-col gap-1 pt-2">
+          <span className="h-[3px] w-6" style={{ background: c("gold") }} />
+          <span className="h-2.5 w-full rounded-[2px]" style={{ background: c("ink") }} />
+          <span className="h-2.5 w-4/5 rounded-[2px]" style={{ background: c("ink") }} />
+          <span className="h-2.5 w-3/5 rounded-[2px]" style={{ background: c("gold"), opacity: 0.8 }} />
+          <span className="mt-1.5 h-3 w-12 rounded-full" style={{ background: c("accent") }} />
+        </span>
+        <span className="relative w-[42%]">
+          <span className="absolute inset-x-0 top-0 h-20 rounded-md" style={{ background: c("surface"), boxShadow: `inset 0 0 0 1px ${c("line")}` }} />
+          <span className="absolute -left-2 top-12 h-9 w-9 rounded-md" style={{ background: c("gold"), opacity: 0.6, border: `2px solid ${c("bg")}` }} />
+        </span>
+      </div>
+    );
   if (design === "SERENE")
     return (
       <div className="flex h-28 flex-col items-center gap-1.5 px-4 pt-3" style={{ background: c("surface") }}>

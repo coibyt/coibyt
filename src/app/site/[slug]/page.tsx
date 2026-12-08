@@ -20,6 +20,7 @@ import { ShopProductCard } from "@/components/shop-product-card";
 import { EmbedProviders } from "@/app/embed/providers";
 import { siteExtraStrings } from "@/lib/site-extra-strings";
 import { SereneHome } from "@/components/site-serene-home";
+import { AtelierHome } from "@/components/site-atelier-home";
 
 const HERO_SLIDE_SLOTS = ["hero-slide-0", "hero-slide-1", "hero-slide-2", "hero-slide-3", "hero-slide-4"];
 const STAT_COLS: Record<number, string> = { 1: "sm:grid-cols-1", 2: "sm:grid-cols-2", 3: "sm:grid-cols-3", 4: "sm:grid-cols-4" };
@@ -192,7 +193,8 @@ export default async function BusinessSitePage({
     </>
   );
 
-  if (landing.design === "SERENE") {
+  if (landing.design === "SERENE" || landing.design === "ATELIER") {
+    const Home = landing.design === "ATELIER" ? AtelierHome : SereneHome;
     const groups = await prisma.serviceGroup.findMany({
       where: { businessId: b.id },
       orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }],
@@ -224,7 +226,7 @@ export default async function BusinessSitePage({
     return (
       <SiteShell locale={locale} business={b} branches={branches} active="home" preview={preview}>
         {structuredData && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(structuredData)} />}
-        <SereneHome
+        <Home
           locale={locale}
           slug={slug}
           name={b.name}

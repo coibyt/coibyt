@@ -19,6 +19,7 @@ const STRINGS = {
     designs: {
       CLASSIC: ["Cổ điển", "Gọn gàng, hợp mọi tiệm: tóc, nail, mi"],
       SERENE: ["Serene", "Mềm mại, chuyển động chậm: spa, da mặt, trang điểm"],
+      ATELIER: ["Atelier", "Phong cách tạp chí, chữ lớn: tóc, nhuộm, mày và mi"],
     },
     themeTitle: "Bộ màu của website",
     themeHint: "Chọn một phong cách — cả website đổi màu ngay lập tức.",
@@ -78,6 +79,7 @@ const STRINGS = {
     designs: {
       CLASSIC: ["Classic", "Clean, fits every salon: hair, nails, lashes"],
       SERENE: ["Serene", "Soft, slow motion: spa, facials, makeup"],
+      ATELIER: ["Atelier", "Editorial, bold type: hair, colour, brows and lashes"],
     },
     themeTitle: "Website colours",
     themeHint: "Pick a style — the whole website changes colour instantly.",
@@ -137,6 +139,7 @@ const STRINGS = {
     designs: {
       CLASSIC: ["Klassinen", "Selkeä, sopii kaikille: hiukset, kynnet, ripset"],
       SERENE: ["Serene", "Pehmeä ja rauhallinen: spa, kasvohoidot, meikki"],
+      ATELIER: ["Atelier", "Lehtimäinen, isot otsikot: hiukset, värit, kulmat ja ripset"],
     },
     themeTitle: "Sivun värit",
     themeHint: "Valitse tyyli — koko sivu vaihtaa värit heti.",
