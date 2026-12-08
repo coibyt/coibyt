@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { SiteChatBubble } from "@/components/site-chat-bubble";
 import { CalendarCheck, Eye, Phone } from "lucide-react";
 import { siteStrings } from "@/lib/site-content";
 import { siteThemeStyle } from "@/lib/site-theme";
@@ -107,6 +108,7 @@ export function SiteShell({
       />
 
       {/* Thumb-reach actions on phones: book, call, WhatsApp. */}
+      <SiteChatBubble slug={business.slug} locale={locale} raised={!hideMobileBar} />
       {!hideMobileBar && (
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-lp-line bg-lp-bg/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur-xl sm:hidden">
         <div className="flex items-center gap-3">
