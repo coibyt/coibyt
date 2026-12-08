@@ -15,7 +15,19 @@ export const LIFE_SECTORS: LifeSectorKey[] = ["dining", "courts", "petHotel", "c
 type LifeStrings = {
   metaTitle: string;
   metaDescription: string;
-  nav: { sectors: string; how: string; business: string; signIn: string };
+  nav: { sectors: string; how: string; business: string; guide: string; signIn: string };
+  ui: {
+    learnMore: string;
+    bookTitle: string;
+    stepsTitle: string;
+    bizTitle: string;
+    faqTitle: string;
+    otherSectors: string;
+    home: string;
+    signUp: string;
+    earlyTitle: string;
+    earlyText: string;
+  };
   hero: { eyebrow: string; title: string; titleAccent: string; text: string; explore: string; forBusiness: string };
   sectorsKicker: string;
   sectorsTitle: string;
@@ -39,7 +51,19 @@ const vi: LifeStrings = {
   metaTitle: "VaraaAi Life · Đặt bàn, đặt sân, gửi thú cưng, lớp học và dịch vụ tại nhà",
   metaDescription:
     "Đặt chỗ online cho nhà hàng, sân thể thao, phòng họp, khách sạn thú cưng, lớp nhóm và dịch vụ tại nhà. Một tài khoản VaraaAi cho mọi lịch hẹn.",
-  nav: { sectors: "Các ngành", how: "Cách đặt", business: "Cho doanh nghiệp", signIn: "Đăng nhập" },
+  nav: { sectors: "Các ngành", how: "Cách đặt", business: "Cho doanh nghiệp", guide: "Hướng dẫn", signIn: "Đăng nhập" },
+  ui: {
+    learnMore: "Xem chi tiết",
+    bookTitle: "Bạn đặt được gì",
+    stepsTitle: "Đặt như thế nào",
+    bizTitle: "Cho chủ doanh nghiệp",
+    faqTitle: "Câu hỏi thường gặp",
+    otherSectors: "Các ngành khác trên Life",
+    home: "Trang chủ Life",
+    signUp: "Tạo tài khoản",
+    earlyTitle: "Ngành này đang mở dần",
+    earlyText: "Bạn có doanh nghiệp trong ngành này? Đăng ký sớm để được lên Life trước.",
+  },
   hero: {
     eyebrow: "VaraaAi Life",
     title: "Đặt chỗ cho mọi việc",
@@ -85,7 +109,19 @@ const en: LifeStrings = {
   metaTitle: "VaraaAi Life · Book tables, courts, pet stays, classes and home services",
   metaDescription:
     "Book restaurants, sports courts, meeting rooms, pet hotels, group classes and at-home services online. One VaraaAi account for every booking.",
-  nav: { sectors: "Categories", how: "How it works", business: "For businesses", signIn: "Sign in" },
+  nav: { sectors: "Categories", how: "How it works", business: "For businesses", guide: "Guide", signIn: "Sign in" },
+  ui: {
+    learnMore: "Learn more",
+    bookTitle: "What you can book",
+    stepsTitle: "How booking works",
+    bizTitle: "For business owners",
+    faqTitle: "Frequently asked questions",
+    otherSectors: "Other categories on Life",
+    home: "Life home",
+    signUp: "Create an account",
+    earlyTitle: "This category is opening step by step",
+    earlyText: "Run a business in this category? Join early to go live on Life first.",
+  },
   hero: {
     eyebrow: "VaraaAi Life",
     title: "Book everything",
@@ -131,7 +167,19 @@ const fi: LifeStrings = {
   metaTitle: "VaraaAi Life · Varaa pöytä, kenttä, lemmikkihoitola, tunnit ja kotipalvelut",
   metaDescription:
     "Varaa ravintolat, urheilukentät, kokoustilat, lemmikkihoitolat, ryhmätunnit ja kotipalvelut netissä. Yksi VaraaAi-tili kaikkiin varauksiin.",
-  nav: { sectors: "Kategoriat", how: "Näin varaat", business: "Yrityksille", signIn: "Kirjaudu" },
+  nav: { sectors: "Kategoriat", how: "Näin varaat", business: "Yrityksille", guide: "Ohjeet", signIn: "Kirjaudu" },
+  ui: {
+    learnMore: "Lue lisää",
+    bookTitle: "Mitä voit varata",
+    stepsTitle: "Näin varaus toimii",
+    bizTitle: "Yrittäjille",
+    faqTitle: "Usein kysyttyä",
+    otherSectors: "Muut kategoriat Lifessa",
+    home: "Life-etusivu",
+    signUp: "Luo tili",
+    earlyTitle: "Kategoria avautuu vähitellen",
+    earlyText: "Onko sinulla tämän alan yritys? Liity ajoissa, niin pääset Lifeen ensimmäisten joukossa.",
+  },
   hero: {
     eyebrow: "VaraaAi Life",
     title: "Varaa kaikki",

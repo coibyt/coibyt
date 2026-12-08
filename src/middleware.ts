@@ -52,6 +52,11 @@ export default async function middleware(req: NextRequest) {
     .toLowerCase()
     .replace(/^www\./, "");
   if (LIFE_HOST.test(host)) {
+    if (pathname === "/robots.txt" || pathname === "/sitemap.xml") {
+      const url = req.nextUrl.clone();
+      url.pathname = `/life${pathname}`;
+      return NextResponse.rewrite(url);
+    }
     if (skipped && !/^\/life(\/|$)/.test(pathname)) return NextResponse.next();
     // Login, account, dashboard and booking stay on varaaai.com (one account for both).
     if (/^\/([a-z]{2,3}\/)?(b|booking|account|auth|business|loyalty)(\/|$)/.test(pathname)) {
