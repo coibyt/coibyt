@@ -48,7 +48,7 @@ function SectionHead({ eyebrow, title, action }: { eyebrow?: string; title: stri
     <Reveal className="mb-12 flex flex-col gap-6 sm:mb-16 lg:flex-row lg:items-end lg:justify-between">
       <div className="max-w-3xl">
         {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
-        <h2 className="mt-5 text-[2.3rem] font-bold uppercase leading-[1.02] tracking-[-0.02em] text-lp-ink sm:text-6xl">
+        <h2 className="mt-5 text-[2.3rem] font-bold uppercase leading-[1.1] tracking-[-0.02em] text-lp-ink sm:text-6xl">
           <EditorialTitle text={title} />
         </h2>
       </div>
@@ -76,7 +76,7 @@ export function AtelierHome(p: AtelierHomeProps) {
         <div className="container relative grid gap-12 pb-16 pt-10 sm:pt-14 lg:grid-cols-12 lg:items-center lg:gap-10 lg:pb-24 lg:pt-16">
           <Reveal className="relative z-10 lg:col-span-6">
             {p.eyebrow && <Eyebrow>{p.eyebrow}</Eyebrow>}
-            <h1 className="mt-6 text-[2.9rem] font-bold uppercase leading-[0.98] tracking-[-0.03em] text-lp-ink sm:text-[4.6rem] xl:text-[5.4rem]">
+            <h1 className="mt-6 text-[2.9rem] font-bold uppercase leading-[1.08] tracking-[-0.03em] text-lp-ink sm:text-[4.6rem] xl:text-[5.4rem]">
               <EditorialTitle text={p.title} />
             </h1>
             {p.text && <p className="mt-7 max-w-xl whitespace-pre-line text-lg leading-relaxed text-lp-muted">{p.text}</p>}
