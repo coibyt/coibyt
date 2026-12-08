@@ -37,6 +37,8 @@ export async function POST(req: Request) {
     throw e;
   }
   await prisma.landingPage.update({ where: { businessId }, data: { published: true } });
+  // The website's chat answers with the AI assistant from day one.
+  await prisma.business.update({ where: { id: businessId }, data: { aiChatEnabled: true } });
   const plan = await startWebsitePlan(businessId, code);
   if (!plan.ok) return NextResponse.json({ error: plan.error }, { status: 400 });
 

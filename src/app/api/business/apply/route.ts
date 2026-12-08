@@ -138,6 +138,9 @@ export async function POST(req: Request) {
     data: {
       ownerId,
       slug,
+      // The AI assistant answers chats from the start (owner, 2026-12-08);
+      // the owner can turn it off under Messages.
+      aiChatEnabled: true,
       name: businessInput.name,
       description: businessInput.description,
       addressLine: businessInput.addressLine,
