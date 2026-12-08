@@ -159,8 +159,6 @@ export default async function WebsitePlanPage({
         {/* Hero: rotating luxury banners */}
       <WebsiteHeroSlider
         locale={locale}
-        freeBadge={t.freeBadge}
-        freeLines={{ vn: fillIn(t.thenPrice, priced("vn").vars), eu: fillIn(t.thenPrice, priced("eu").vars) }}
         cta={t.ctaPick}
         codeBanner={gift?.ok ? fillIn(t.codeBanner, { code: gift.code, months: gift.months }) : null}
       />

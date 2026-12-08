@@ -2,8 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
-import { useMarket, type Market } from "@/components/website-market";
-import { CalendarCheck, ChevronLeft, ChevronRight, Gift, MessageCircle, Sparkles, Star } from "lucide-react";
+import { CalendarCheck, ChevronLeft, ChevronRight, MessageCircle, Sparkles, Star } from "lucide-react";
 
 type Slide = {
   bg: string;
@@ -118,18 +117,13 @@ const CHIP_ICON = { booking: CalendarCheck, ai: MessageCircle, rating: Star };
 
 /** The /website page's hero: three rotating banners, each a dark luxury photo
  * with the pitch on the left and real template screenshots in device frames
- * on the right; the free offer and the call to action stay underneath. */
+ * on the right; the call to action stays underneath. */
 export function WebsiteHeroSlider({
   locale,
-  freeBadge,
-  freeLines,
   cta,
   codeBanner,
 }: {
   locale: string;
-  freeBadge: string;
-  /** The line under the free offer, per market (prices follow the template tab). */
-  freeLines: Record<Market, string>;
   cta: string;
   codeBanner: string | null;
 }) {
@@ -137,7 +131,6 @@ export function WebsiteHeroSlider({
   const chips = CHIPS[locale] ?? CHIPS.en;
   const [i, setI] = useState(0);
   const [paused, setPaused] = useState(false);
-  const market = useMarket();
 
   useEffect(() => {
     if (paused) return;
@@ -229,7 +222,7 @@ export function WebsiteHeroSlider({
           </div>
         </div>
 
-        {/* Offer + CTA, always visible */}
+        {/* CTA, always visible */}
         <div className="mt-10 flex flex-col items-center gap-5 lg:mt-8 lg:flex-row lg:items-center lg:justify-between">
           <div className="flex flex-col items-center gap-4 sm:flex-row">
             <a
@@ -239,13 +232,6 @@ export function WebsiteHeroSlider({
               <Sparkles className="h-5 w-5" />
               {cta}
             </a>
-            <div className="text-center sm:text-left">
-              <p className="flex items-center justify-center gap-2 font-extrabold text-[#f3e2b8] sm:justify-start">
-                <Gift className="h-4 w-4" />
-                {freeBadge}
-              </p>
-              <p className="text-xs text-white/60">{freeLines[market?.market ?? "vn"]}</p>
-            </div>
           </div>
 
           {/* Slide controls */}
