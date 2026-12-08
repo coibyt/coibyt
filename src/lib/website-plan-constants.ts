@@ -26,8 +26,8 @@ export const FOUNDING_CODE_PREFIX = "FOUNDER";
 export const FREE_AI_CUSTOMERS_PER_MONTH = 50;
 export const TRIAL_DAYS = 30;
 
-/** PRO while the plan runs; FREE once it has ended; LEGACY for websites made
- * before the plan existed (no end date), which keep working as they did. */
+/** PRO while the plan runs; FREE once it has ended; LEGACY for salons from
+ * before the plan (no end date): Pro for good, owner's decision 2026-12-08. */
 export type WebsiteTier = "PRO" | "FREE" | "LEGACY";
 
 export function websiteTier(planUntil: Date | string | null | undefined, now = new Date()): WebsiteTier {

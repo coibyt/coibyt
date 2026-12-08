@@ -75,7 +75,7 @@ export function SiteFooter({
   todayWeekday: number | null;
   branches: SiteBranch[];
   hasShop?: boolean;
-  /** Website plan: PRO hides the VaraaAi credit, FREE shows a bigger badge. */
+  /** Website plan: only FREE shows the VaraaAi badge (old salons are Pro for good). */
   tier?: WebsiteTier;
   hasOffers?: boolean;
 }) {
@@ -217,11 +217,6 @@ export function SiteFooter({
             <a href={`${prefix}/terms`} className="hover:text-lp-deep-ink">
               {locale === "vi" ? "Điều khoản sử dụng" : locale === "fi" ? "Käyttöehdot" : "Terms of Use"}
             </a>
-            {tier === "LEGACY" && (
-              <a href={`https://varaaai.com${prefix}`} target="_blank" rel="noopener" className="hover:text-lp-deep-ink">
-                {s.poweredBy} <span className="font-semibold text-lp-deep-ink/70">VaraaAi</span>
-              </a>
-            )}
           </div>
         </div>
         {tier === "FREE" && (
