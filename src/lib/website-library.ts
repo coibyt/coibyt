@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { prisma } from "@/lib/prisma";
 
 /** Complete demo websites (salons flagged isDemo with a published landing
@@ -9,10 +11,22 @@ export type LibraryWebsite = {
   locale: string;
   currency: string;
   heroImage: string | null;
+  /** A screenshot of the demo's home page, in public/website-previews. */
+  preview: string | null;
+  /** The demo's service groups, e.g. "Nối mi", "Nail". */
+  kinds: string[];
   services: number;
   products: number;
   offers: number;
 };
+
+function hasPreview(slug: string) {
+  try {
+    return existsSync(join(process.cwd(), "public", "website-previews", `${slug}.jpg`));
+  } catch {
+    return false;
+  }
+}
 
 export async function listLibraryWebsites(): Promise<LibraryWebsite[]> {
   const demos = await prisma.business.findMany({
@@ -25,6 +39,7 @@ export async function listLibraryWebsites(): Promise<LibraryWebsite[]> {
       defaultLocale: true,
       defaultCurrency: true,
       landingPage: { select: { id: true, images: { select: { slot: true, updatedAt: true } } } },
+      serviceGroups: { where: { services: { some: { active: true } } }, orderBy: { sortOrder: "asc" }, select: { name: true } },
       _count: { select: { services: { where: { active: true } }, products: { where: { active: true } }, offerPages: true } },
     },
   });
@@ -38,6 +53,8 @@ export async function listLibraryWebsites(): Promise<LibraryWebsite[]> {
       locale: d.defaultLocale,
       currency: d.defaultCurrency,
       heroImage: hero && d.landingPage ? `/api/landing-image/${d.landingPage.id}/${hero.slot}?v=${hero.updatedAt.getTime()}` : null,
+      preview: hasPreview(d.slug) ? `/website-previews/${d.slug}.jpg` : null,
+      kinds: d.serviceGroups.map((g) => g.name),
       services: d._count.services,
       products: d._count.products,
       offers: d._count.offerPages,

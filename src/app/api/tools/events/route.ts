@@ -39,7 +39,7 @@ function signupEventOk(event: string) {
 /** /website (self-serve website plan): page view, a template previewed or
  * opened, the sheet submitted, success and failure — ":<template slug>" on some. */
 function websitePlanEventOk(event: string) {
-  return /^(page|view|open|submit|success|fail)(:[a-z0-9-]{2,80})?$/.test(event);
+  return /^(page|view|about|open|submit|success|fail)(:[a-z0-9-]{2,80})?$/.test(event);
 }
 
 /** Public — anonymous usage counters for the free marketing tools. */
