@@ -1,6 +1,7 @@
 "use client";
 
 import { useMarket, type Market } from "@/components/website-market";
+import { SECTORS, sectorOf, sectorStrings, type Sector } from "@/lib/website-sectors";
 import { useEffect, useId, useState } from "react";
 import { signIn } from "next-auth/react";
 import { Check, ExternalLink, Eye, EyeOff, Gift, ListChecks, Loader2, Sparkles, X } from "lucide-react";
@@ -68,6 +69,13 @@ export function WebsitePlanPicker({
   const market = shared?.market ?? ownMarket;
   const setMarket = shared?.setMarket ?? setOwnMarket;
   const shown = templates.filter((tpl) => marketOf(tpl) === market);
+  const st = sectorStrings(locale);
+  const [sector, setSector] = useState<Sector | "all">("all");
+  const count = (sec: Sector) => shown.filter((tpl) => sectorOf(tpl.slug) === sec).length;
+  const sections =
+    sector === "all"
+      ? SECTORS.map((sec) => ({ sec, items: shown.filter((tpl) => sectorOf(tpl.slug) === sec) })).filter((x) => x.items.length > 0)
+      : [{ sec: sector, items: shown.filter((tpl) => sectorOf(tpl.slug) === sector) }];
   const tabs: [Market, string, string][] = [
     ["vn", "🇻🇳", t.tabVn],
     ["eu", "🇪🇺", t.tabEu],
@@ -93,8 +101,52 @@ export function WebsitePlanPicker({
           </button>
         ))}
       </div>
+      {/* Industries: every planned one shows; those without a template yet say so. */}
+      <div className="-mx-4 mb-10 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0">
+        {(["all", ...SECTORS] as const).map((sec) => {
+          const n = sec === "all" ? shown.length : count(sec);
+          const active = sector === sec;
+          return (
+            <button
+              key={sec}
+              type="button"
+              onClick={() => setSector(sec)}
+              className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${
+                active
+                  ? "border-primary-700 bg-primary-700 text-white"
+                  : n > 0
+                    ? "border-ink-100 bg-white text-ink-900 hover:border-primary-300"
+                    : "border-dashed border-ink-200 bg-transparent text-ink-400 hover:text-ink-700"
+              }`}
+            >
+              {sec !== "all" && <span aria-hidden>{st.names[sec][0]}</span>}
+              {sec === "all" ? st.all : st.names[sec][1]}
+              <span className={`text-xs ${active ? "text-white/70" : "text-ink-300"}`}>{n > 0 ? n : st.soon}</span>
+            </button>
+          );
+        })}
+      </div>
+      {sections.map(({ sec, items }) => (
+        <section key={sec} className="mb-14 last:mb-0">
+          {sector === "all" && (
+            <h3 className="mb-6 flex items-center gap-3 text-xl font-extrabold text-ink-900 sm:text-2xl">
+              <span aria-hidden className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-primary-50 text-lg">
+                {st.names[sec][0]}
+              </span>
+              {st.names[sec][1]}
+              <span className="h-px flex-1 bg-ink-100" />
+            </h3>
+          )}
+          {items.length === 0 && (
+            <p className="mx-auto max-w-xl rounded-3xl border border-dashed border-ink-200 bg-white px-6 py-10 text-center text-sm leading-relaxed text-ink-500">
+              <span className="mb-3 block text-3xl" aria-hidden>
+                {st.names[sec][0]}
+              </span>
+              {st.empty}
+            </p>
+          )}
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {shown.map((tpl) => (
+        {items.map((tpl) => (
           <article key={tpl.slug} className="group flex flex-col overflow-hidden rounded-[28px] border border-ink-100 bg-white shadow-[0_24px_60px_-40px_rgba(31,24,45,0.55)]">
             {/* The real home page in a browser frame; on hover it slowly scrolls down. */}
             <a href={`/site/${tpl.slug}?locale=${tpl.locale}`} target="_blank" rel="noopener" onClick={() => track(`view:${tpl.slug}`)} className="block bg-mist-100 p-3 pb-0">
@@ -162,6 +214,8 @@ export function WebsitePlanPicker({
           </article>
         ))}
       </div>
+        </section>
+      ))}
       {about && (
         <AboutSheet
           template={about}
