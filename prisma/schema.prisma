@@ -350,6 +350,9 @@ model Business {
   // A demo salon (website template): hidden from search and maps, takes no
   // real bookings or orders.
   isDemo Boolean @default(false)
+  // VaraaAi Life (docs/LIFE-PLAN.md): the kind of business. Everything that
+  // exists today is BEAUTY; Life pages and maps show only the others.
+  vertical BusinessVertical @default(BEAUTY)
 
   // Set once, at signup, when this salon came in through a platform
   // affiliate's referral link (see PlatformAffiliate and
@@ -412,6 +415,7 @@ model Business {
   telegramGroups          TelegramGroup[]
   waitlist                WaitlistEntry[]
   recurringRules          RecurringRule[]
+  resources               Resource[]
 
   @@index([ownerId])
   @@index([status])
@@ -885,6 +889,16 @@ model Service {
   depositCents Int? // optional required deposit to confirm a booking
   videoUrl     String? // YouTube preview clip shown next to the service
   active       Boolean       @default(true)
+  // VaraaAi Life (docs/LIFE-PLAN.md). STAFF is the beauty flow (service +
+  // staff + time) and the default; the other modes are opt-in and run on
+  // their own code path, never through the beauty availability logic.
+  bookingMode       ServiceBookingMode @default(STAFF)
+  // CLASS: places per session. PARTY: guests per time slot.
+  capacity          Int?
+  // PARTY: the largest party bookable online.
+  maxPartySize      Int?
+  // At-home service: the customer gives an address when booking.
+  atCustomerAddress Boolean            @default(false)
   createdAt    DateTime      @default(now())
   updatedAt    DateTime      @updatedAt
 
@@ -895,6 +909,7 @@ model Service {
   giftCards    GiftCard[]
   waitlist     WaitlistEntry[]
   images       ServiceImage[]
+  resources    ResourceService[]
 
   @@index([businessId])
   @@index([categoryId])
@@ -1016,6 +1031,14 @@ model Booking {
   customerNote String? @db.Text
   cancelReason String? @db.Text
 
+  // VaraaAi Life (docs/LIFE-PLAN.md); null on every beauty booking.
+  // partySize: guests (PARTY) or places taken (CLASS). resourceId: the table,
+  // court, room or kennel. A pet-hotel stay simply ends on a later day.
+  partySize       Int?
+  resourceId      String?
+  resource        Resource? @relation(fields: [resourceId], references: [id], onDelete: SetNull)
+  customerAddress String?   @db.VarChar(300)
+
   // Always true for a customer's own booking (confirmation/reminder emails
   // are the whole point). For a booking the salon adds manually from the
   // calendar, the owner opts in via a checkbox — off by default, since a
@@ -1103,6 +1126,58 @@ model Booking {
   @@index([recurringRuleId])
   @@index([rebookReminderAt])
   @@index([offerPageId])
+  @@index([resourceId, startsAt])
+}
+
+// VaraaAi Life: what a business is.
+enum BusinessVertical {
+  BEAUTY
+  DINING
+  COURTS
+  PET_HOTEL
+  CLASSES
+  AT_HOME
+}
+
+// VaraaAi Life: how a service is booked. STAFF = beauty (unchanged).
+enum ServiceBookingMode {
+  STAFF
+  PARTY
+  RESOURCE
+  STAY
+  CLASS
+}
+
+// VaraaAi Life: a bookable thing that isn't a person, a table, court, room
+// or kennel. capacity = seats or animals it holds.
+model Resource {
+  id         String   @id @default(cuid())
+  businessId String
+  business   Business @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  name       String   @db.VarChar(120)
+  // TABLE, COURT, ROOM, KENNEL or OTHER.
+  kind       String   @default("OTHER") @db.VarChar(16)
+  capacity   Int      @default(1)
+  sortOrder  Int      @default(0)
+  active     Boolean  @default(true)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  services ResourceService[]
+  bookings Booking[]
+
+  @@index([businessId])
+}
+
+// Which resources a service can be booked on (like StaffService for staff).
+model ResourceService {
+  resourceId String
+  resource   Resource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+  serviceId  String
+  service    Service  @relation(fields: [serviceId], references: [id], onDelete: Cascade)
+
+  @@id([resourceId, serviceId])
+  @@index([serviceId])
 }
 
 // A booking the salon repeats every N weeks (weekly colour, monthly nails):

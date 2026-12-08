@@ -42,3 +42,16 @@ The owner chose the full plan on 2026-12-08.
 4. **Dashboard** for life businesses: calendars per resource, class rosters,
    occupancy.
 5. **Templates and demos** per sector, and the template library on life.
+
+## Progress
+
+- 2026-12-08: phase 1 live: host routing (life.varaaai.com is a parked domain
+  of the varaaai.com app), homepage, five sector pages, customer and business
+  guides, robots.txt and sitemap.xml. The Life map waits for the first Life
+  businesses (it needs `Business.vertical`).
+- 2026-12-09: phase 2 data applied to production
+  (`20261209100000_life_booking_data`): `Business.vertical` (default BEAUTY),
+  `Service.bookingMode` (default STAFF), `capacity`, `maxPartySize`,
+  `atCustomerAddress`, `Booking.partySize`, `resourceId`, `customerAddress`,
+  and the `Resource` / `ResourceService` tables. All existing rows kept their
+  defaults (55 businesses BEAUTY, 634 services STAFF). No code reads them yet.
