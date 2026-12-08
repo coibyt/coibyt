@@ -1,16 +1,17 @@
 /** Prices and limits of the self-serve website plan (safe to import in the browser).
  *
  * Owner's choice (2026-12-08), "phương án Trung":
- * - FREE forever: the website, online booking, services and photos; a
- *   "made with VaraaAi" badge on the site; the AI chat answers up to
- *   FREE_AI_REPLIES_PER_MONTH messages a month.
- * - PRO: own domain, no VaraaAi badge, unlimited AI chat, shop, email
- *   marketing, affiliate links. Monthly or yearly.
+ * - FREE forever: everything except the four Pro features below, with a
+ *   "free website by VaraaAi" badge on the site; the AI chat looks after
+ *   FREE_AI_CUSTOMERS_PER_MONTH customers (chats) a month.
+ * - PRO: email marketing, affiliate links, an own domain (connected by the
+ *   admin, by hand, for Pro salons only), unlimited AI chat, no badge.
+ *   Monthly or yearly.
  * - Founding price: the first FOUNDING_SLOTS salons pay PRO_PRICES.founding a
  *   year and keep it for good. A founding salon gets a gift code starting
  *   with FOUNDING_CODE_PREFIX, which is how the seats are counted.
  * A new website gets PRO free for TRIAL_DAYS (or a gift code's months), then
- * falls back to FREE; nothing is ever locked.
+ * falls back to FREE; its data is never deleted.
  *
  * VND amounts are whole đồng, EUR amounts are cents (as formatMoney expects). */
 export type PlanCurrency = "VND" | "EUR";
@@ -22,7 +23,7 @@ export const PRO_PRICES: Record<PlanCurrency, { month: number; year: number; fou
 
 export const FOUNDING_SLOTS = 50;
 export const FOUNDING_CODE_PREFIX = "FOUNDER";
-export const FREE_AI_REPLIES_PER_MONTH = 50;
+export const FREE_AI_CUSTOMERS_PER_MONTH = 50;
 export const TRIAL_DAYS = 30;
 
 /** PRO while the plan runs; FREE once it has ended; LEGACY for websites made

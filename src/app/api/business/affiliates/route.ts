@@ -1,3 +1,4 @@
+import { businessWebsiteTier } from "@/lib/website-plan";
 import { NextResponse } from "next/server";
 import { randomBytes } from "crypto";
 import { requireOwnerOnly, requireOwnerOrReadOnlyViewer } from "@/lib/current-business";
@@ -28,6 +29,7 @@ export async function POST(req: Request) {
   if (!owned) return NextResponse.json({ error: "FORBIDDEN" }, { status: 403 });
   const locked = await profileLockedError(owned.businessId);
   if (locked) return NextResponse.json(locked, { status: 403 });
+  if ((await businessWebsiteTier(owned.businessId)) === "FREE") return NextResponse.json({ error: "PRO_REQUIRED" }, { status: 403 });
 
   const parsed = affiliateSchema.safeParse(await req.json());
   if (!parsed.success) {

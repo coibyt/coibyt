@@ -1,3 +1,5 @@
+import { ProLock } from "@/components/pro-lock";
+import { businessWebsiteTier } from "@/lib/website-plan";
 import { redirect, Link } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
 import { requireOwnerOrReadOnlyViewer } from "@/lib/current-business";
@@ -35,6 +37,7 @@ export default async function MarketingDashboardPage({
   if (!profile.unlocked) {
     return <ProfileLock locale={locale} feature="marketing" isOwner={owned.isOwner} pct={profile.pct} checklist={profile.checklist} />;
   }
+  if ((await businessWebsiteTier(owned.businessId)) === "FREE") return <ProLock locale={locale} feature="email" isOwner={owned.isOwner} />;
 
   // Scheduled campaigns whose time has come, in case the cron isn't set up.
   await sendDueCampaigns(owned.businessId).catch(() => 0);

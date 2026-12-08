@@ -1,3 +1,4 @@
+import { businessWebsiteTier } from "@/lib/website-plan";
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { getBusinessAccess, requireApprovedOwnedBusinessId } from "@/lib/current-business";
@@ -21,6 +22,7 @@ export async function POST(req: Request) {
   // can reach the studio but must never spend them.
   const access = await getBusinessAccess();
   if (!access?.isOwner) return NextResponse.json({ error: "FORBIDDEN" }, { status: 403 });
+  if ((await businessWebsiteTier(access.business.id)) === "FREE") return NextResponse.json({ error: "PRO_REQUIRED" }, { status: 403 });
 
   const result = await requireApprovedOwnedBusinessId();
   if ("error" in result) {

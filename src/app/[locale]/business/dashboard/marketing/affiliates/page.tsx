@@ -1,3 +1,5 @@
+import { ProLock } from "@/components/pro-lock";
+import { businessWebsiteTier } from "@/lib/website-plan";
 import { redirect } from "@/i18n/navigation";
 import { getBusinessAccess } from "@/lib/current-business";
 import { affiliateDashboard } from "@/lib/affiliate-stats";
@@ -23,6 +25,7 @@ export default async function AffiliatesPage({
   if (!profile.unlocked) {
     return <ProfileLock locale={locale} feature="marketing" isOwner={access.isOwner} pct={profile.pct} checklist={profile.checklist} />;
   }
+  if ((await businessWebsiteTier(business.id)) === "FREE") return <ProLock locale={locale} feature="affiliate" isOwner={access.isOwner} />;
   const data = await affiliateDashboard(business.id, "all");
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://varaaai.com";
 

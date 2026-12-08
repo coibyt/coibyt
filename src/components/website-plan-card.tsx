@@ -4,16 +4,16 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Crown, Gift, Loader2 } from "lucide-react";
 import { formatMoney } from "@/lib/money";
-import { FREE_AI_REPLIES_PER_MONTH, PRO_PRICES, type PlanCurrency } from "@/lib/website-plan-constants";
+import { FREE_AI_CUSTOMERS_PER_MONTH, PRO_PRICES, type PlanCurrency } from "@/lib/website-plan-constants";
 
 const T = {
   vi: {
     title: "Gói website",
     pro: "Đang dùng gói Pro đến {date}. Sau đó website vẫn chạy miễn phí mãi mãi.",
     free: "Đang dùng gói Miễn phí (Pro đã hết ngày {date}).",
-    freeLimits: "Gói Miễn phí có dòng “Website tạo bởi VaraaAi” cuối trang, và AI trả lời {ai} tin nhắn mỗi tháng.",
+    freeLimits: "Gói Miễn phí có dòng “Website tạo bởi VaraaAi” cuối trang, và chat AI trả lời {ai} khách mỗi tháng.",
     upgrade: "Nâng cấp Pro",
-    proGets: "Tên miền riêng, bỏ dòng VaraaAi, AI trả lời không giới hạn, cửa hàng, email marketing, tiếp thị liên kết.",
+    proGets: "Email marketing, tiếp thị liên kết, chat AI không giới hạn khách, tên miền riêng, bỏ dòng VaraaAi.",
     founding: "Giá sáng lập",
     foundingNote: "giữ giá mãi mãi · còn {left} suất",
     year: "Theo năm",
@@ -33,9 +33,9 @@ const T = {
     title: "Website plan",
     pro: "You're on Pro until {date}. After that your website stays online for free.",
     free: "You're on the Free plan (Pro ended on {date}).",
-    freeLimits: "The Free plan shows “Free website by VaraaAi” at the bottom, and the AI answers {ai} messages a month.",
+    freeLimits: "The Free plan shows “Free website by VaraaAi” at the bottom, and the AI chat answers {ai} clients a month.",
     upgrade: "Upgrade to Pro",
-    proGets: "Your own domain, no VaraaAi badge, unlimited AI chat, shop, email marketing, affiliate links.",
+    proGets: "Email marketing, affiliate links, AI chat for unlimited clients, your own domain, no VaraaAi badge.",
     founding: "Founding price",
     foundingNote: "yours for good · {left} seats left",
     year: "Yearly",
@@ -55,9 +55,9 @@ const T = {
     title: "Verkkosivupaketti",
     pro: "Pro on käytössä {date} asti. Sen jälkeen sivusi pysyvät verkossa ilmaiseksi.",
     free: "Käytössä on ilmainen paketti (Pro päättyi {date}).",
-    freeLimits: "Ilmaisessa paketissa sivun alalaidassa on “VaraaAi”-merkki, ja AI vastaa {ai} viestiin kuukaudessa.",
+    freeLimits: "Ilmaisessa paketissa sivun alalaidassa on “VaraaAi”-merkki, ja AI-chat vastaa {ai} asiakkaalle kuukaudessa.",
     upgrade: "Päivitä Pro-pakettiin",
-    proGets: "Oma verkkotunnus, ei VaraaAi-merkkiä, rajaton AI-chat, kauppa, sähköpostimarkkinointi, kumppanilinkit.",
+    proGets: "Sähköpostimarkkinointi, kumppanilinkit, AI-chat rajattomalle määrälle asiakkaita, oma verkkotunnus, ei VaraaAi-merkkiä.",
     founding: "Perustajahinta",
     foundingNote: "pysyy aina · {left} paikkaa jäljellä",
     year: "Vuosittain",
@@ -145,7 +145,7 @@ export function WebsitePlanCard({ locale, until, currency, seatsLeft }: { locale
         <span className={`ml-1 rounded-full px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider ${isPro ? "bg-[#b08a3e] text-white" : "bg-ink-100 text-ink-700"}`}>{isPro ? "Pro" : "Free"}</span>
       </h2>
       <p className="mt-1.5 text-sm text-ink-700">{fill(isPro ? t.pro : t.free, { date })}</p>
-      {!isPro && <p className="mt-1 text-xs text-ink-500">{fill(t.freeLimits, { ai: FREE_AI_REPLIES_PER_MONTH })}</p>}
+      {!isPro && <p className="mt-1 text-xs text-ink-500">{fill(t.freeLimits, { ai: FREE_AI_CUSTOMERS_PER_MONTH })}</p>}
 
       <div className="mt-5 rounded-2xl border border-[#efe2c4] bg-white p-4">
         <p className="flex items-center gap-2 text-sm font-extrabold text-ink-900">

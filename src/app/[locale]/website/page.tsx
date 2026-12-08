@@ -4,7 +4,7 @@ import { auth } from "@/auth";
 import { getBusinessAccess } from "@/lib/current-business";
 import { formatMoney } from "@/lib/money";
 import { listLibraryWebsites } from "@/lib/website-library";
-import { checkGiftCode, FOUNDING_SLOTS, foundingSeatsLeft, FREE_AI_REPLIES_PER_MONTH, PRO_PRICES, TRIAL_DAYS } from "@/lib/website-plan";
+import { checkGiftCode, FOUNDING_SLOTS, foundingSeatsLeft, FREE_AI_CUSTOMERS_PER_MONTH, PRO_PRICES, TRIAL_DAYS } from "@/lib/website-plan";
 import { fillIn, websitePlanStrings } from "@/lib/website-plan-strings";
 import { WebsitePlanPicker, type Market, type PickerViewer } from "@/components/website-plan-picker";
 import { visitorCountry } from "@/lib/visitor-country";
@@ -63,7 +63,7 @@ export default async function WebsitePlanPage({
   const prices = PRO_PRICES[currency];
   const money = (n: number) => formatMoney(n, currency, locale);
   const savePct = Math.round((1 - prices.year / (prices.month * 12)) * 100);
-  const vars = { month: money(prices.month), founding: money(prices.founding), days: TRIAL_DAYS, ai: FREE_AI_REPLIES_PER_MONTH, slots: FOUNDING_SLOTS, left: seatsLeft };
+  const vars = { month: money(prices.month), founding: money(prices.founding), days: TRIAL_DAYS, ai: FREE_AI_CUSTOMERS_PER_MONTH, slots: FOUNDING_SLOTS, left: seatsLeft };
 
   let viewer: PickerViewer = { kind: "guest" };
   if (session?.user) {
