@@ -3,6 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { formatMoney } from "@/lib/money";
 import { BookingWidget } from "@/components/booking-widget";
 import { ClassBooking } from "@/components/life/class-booking";
+import { PartyBooking } from "@/components/life/party-booking";
 import { sitePrefix } from "@/lib/site-content";
 import { isValidLocale } from "@/i18n/is-valid-locale";
 import { routing } from "@/i18n/routing";
@@ -113,7 +114,7 @@ export default async function EmbedBookServicePage({
           <p className="mt-0.5 flex items-center gap-2 text-xs text-primary-100">
             <Clock className="h-3.5 w-3.5" /> {service.durationMin} min
             <span aria-hidden>·</span>
-            <span className="font-semibold text-white">{formatMoney(service.priceCents, service.currency, locale)}</span>
+            <span className="font-semibold text-white">{service.priceCents > 0 || service.bookingMode !== "PARTY" ? formatMoney(service.priceCents, service.currency, locale) : null}</span>
           </p>
         </div>
         <a
@@ -129,7 +130,19 @@ export default async function EmbedBookServicePage({
   return (
     <div className="mx-auto max-w-xl px-4 pb-4 pt-4">
       <EmbedProviders requestedLocale={locale}>
-        {service.bookingMode === "CLASS" ? (
+        {service.bookingMode === "PARTY" ? (
+          // VaraaAi Life restaurant table: its own booking path (src/lib/life/party.ts).
+          <PartyBooking
+            serviceId={service.id}
+            priceCents={service.priceCents}
+            currency={service.currency}
+            maxParty={service.maxPartySize ?? service.capacity ?? 8}
+            locale={locale}
+            timezone={business.timezone}
+            signedIn={false}
+            signInHref={`https://varaaai.com${sitePrefix(locale)}/auth/sign-in?callbackUrl=${encodeURIComponent(`/b/${slug}/book/${service.id}`)}`}
+          />
+        ) : service.bookingMode === "CLASS" ? (
           // VaraaAi Life group class: its own booking path (src/lib/life/classes.ts).
           <ClassBooking
             serviceId={service.id}

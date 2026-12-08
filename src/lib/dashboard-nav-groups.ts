@@ -14,7 +14,7 @@ export const OVERVIEW_HREF = `${D}?view=overview`;
 const GROUPS: { key: string; hrefs: string[] }[] = [
   { key: "bookings", hrefs: [`${D}/bookings`] },
   { key: "customers", hrefs: [`${D}/customers`, `${D}/messages`, `${D}/reviews`, `${D}/loyalty`] },
-  { key: "sales", hrefs: [`${D}/services`, `${D}/classes`, `${D}/orders`, `${D}/products`, `${D}/inventory`, `${D}/gift-cards`] },
+  { key: "sales", hrefs: [`${D}/services`, `${D}/tables`, `${D}/classes`, `${D}/orders`, `${D}/products`, `${D}/inventory`, `${D}/gift-cards`] },
   { key: "income", hrefs: [`${D}/income`, OVERVIEW_HREF] },
   { key: "staff", hrefs: [`${D}/staff`, `${D}/utilities`, `${D}/academy`] },
   { key: "web", hrefs: [`${D}/landing`, `${D}/offers`, `${D}/fanpage`, `${D}/marketing`] },

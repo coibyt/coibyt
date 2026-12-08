@@ -70,3 +70,11 @@ The owner chose the full plan on 2026-12-08.
   waiting customer once when their places fit (first to book wins). Booking
   the session or the email's leave link ends the wait. Owners see the
   waitlist under each session. Menu: Services & Sales → Group classes.
+- 2026-12-09: restaurants. A service in PARTY mode is a table: guests pick
+  party size, day and a time (every 30 min in opening hours, last seating an
+  hour or the table time before closing). `capacity` = guests seated at once,
+  `durationMin` = table time, `maxPartySize` = largest party confirmed online;
+  bigger parties are PENDING_APPROVAL requests. `src/lib/life/party.ts` +
+  `/api/life/party/*` (service row lock). Owners: Services & Sales → Table
+  bookings (`/business/dashboard/tables`): settings, the day's reservations,
+  confirm or decline requests. Not yet: table map, table combining.

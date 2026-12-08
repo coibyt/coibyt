@@ -9,6 +9,7 @@ import { BookingWidget } from "@/components/booking-widget";
 import { ServiceGallery } from "@/components/service-gallery";
 import { AffiliateCookieSetter } from "@/components/affiliate-cookie-setter";
 import { ClassBooking } from "@/components/life/class-booking";
+import { PartyBooking } from "@/components/life/party-booking";
 import { auth } from "@/auth";
 import { sitePrefix } from "@/lib/site-content";
 
@@ -105,12 +106,24 @@ export default async function BookServicePage({
             </p>
           </div>
           <span className="shrink-0 text-xl font-extrabold text-peach-200 sm:text-2xl">
-            {formatMoney(service.priceCents, service.currency, locale)}
+            {service.priceCents > 0 || service.bookingMode !== "PARTY" ? formatMoney(service.priceCents, service.currency, locale) : null}
           </span>
         </div>
       </div>
 
-      {service.bookingMode === "CLASS" ? (
+      {service.bookingMode === "PARTY" ? (
+        // VaraaAi Life restaurant table: its own booking path (src/lib/life/party.ts).
+        <PartyBooking
+          serviceId={service.id}
+          priceCents={service.priceCents}
+          currency={service.currency}
+          maxParty={service.maxPartySize ?? service.capacity ?? 8}
+          locale={locale}
+          timezone={business.timezone}
+          signedIn={!!(await auth())?.user}
+          signInHref={`${sitePrefix(locale)}/auth/sign-in?callbackUrl=${encodeURIComponent(`/b/${business.slug}/book/${service.id}`)}`}
+        />
+      ) : service.bookingMode === "CLASS" ? (
         // VaraaAi Life group class: its own booking path (src/lib/life/classes.ts).
         <ClassBooking
           serviceId={service.id}
