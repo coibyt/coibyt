@@ -1,3 +1,4 @@
+import type { WebsiteTier } from "@/lib/website-plan-constants";
 import { Facebook, Globe, Instagram, Mail, MapPin, MessageCircle, Music2, Navigation, Phone, Youtube } from "lucide-react";
 import { siteStrings, sitePrefix } from "@/lib/site-content";
 import { siteNavLinks, SiteLogo } from "@/components/site-brand";
@@ -59,6 +60,7 @@ export function SiteFooter({
   branches,
   hasShop = false,
   hasOffers = false,
+  tier = "LEGACY",
 }: {
   locale: string;
   slug: string;
@@ -73,6 +75,8 @@ export function SiteFooter({
   todayWeekday: number | null;
   branches: SiteBranch[];
   hasShop?: boolean;
+  /** Website plan: PRO hides the VaraaAi credit, FREE shows a bigger badge. */
+  tier?: WebsiteTier;
   hasOffers?: boolean;
 }) {
   const s = siteStrings(locale);
@@ -213,11 +217,24 @@ export function SiteFooter({
             <a href={`${prefix}/terms`} className="hover:text-lp-deep-ink">
               {locale === "vi" ? "Điều khoản sử dụng" : locale === "fi" ? "Käyttöehdot" : "Terms of Use"}
             </a>
-            <a href={`https://varaaai.com${prefix}`} target="_blank" rel="noopener" className="hover:text-lp-deep-ink">
-              {s.poweredBy} <span className="font-semibold text-lp-deep-ink/70">VaraaAi</span>
-            </a>
+            {tier === "LEGACY" && (
+              <a href={`https://varaaai.com${prefix}`} target="_blank" rel="noopener" className="hover:text-lp-deep-ink">
+                {s.poweredBy} <span className="font-semibold text-lp-deep-ink/70">VaraaAi</span>
+              </a>
+            )}
           </div>
         </div>
+        {tier === "FREE" && (
+          <a
+            href={`https://varaaai.com${prefix}/website?ref=${slug}`}
+            target="_blank"
+            rel="noopener"
+            className="mx-auto mt-6 flex w-fit max-w-full items-center gap-2 rounded-full border border-lp-deep-ink/15 bg-lp-deep-ink/5 px-4 py-2 text-xs text-lp-deep-ink/70 transition hover:bg-lp-deep-ink/10"
+          >
+            <span className="font-bold text-lp-deep-ink">✦ {locale === "vi" ? "Website tạo miễn phí bởi VaraaAi" : locale === "fi" ? "Ilmaiset verkkosivut: VaraaAi" : "Free website by VaraaAi"}</span>
+            <span className="hidden sm:inline">· {locale === "vi" ? "Tạo web cho tiệm bạn" : locale === "fi" ? "Tee omasi" : "Make yours"} →</span>
+          </a>
+        )}
       </div>
     </footer>
   );

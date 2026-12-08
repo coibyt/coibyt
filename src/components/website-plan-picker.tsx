@@ -5,9 +5,8 @@ import { signIn } from "next-auth/react";
 import { Check, ExternalLink, Eye, EyeOff, Gift, ListChecks, Loader2, Sparkles, X } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { trackAdsConversion } from "@/lib/ads-conversions";
-import { formatMoney } from "@/lib/money";
 import { fillIn, websitePlanStrings } from "@/lib/website-plan-strings";
-import { TRIAL_DAYS, WEBSITE_PRICE_VND } from "@/lib/website-plan-constants";
+import { TRIAL_DAYS } from "@/lib/website-plan-constants";
 import type { LibraryWebsite } from "@/lib/website-library";
 
 export type Market = "vn" | "eu";
@@ -60,7 +59,6 @@ export function WebsitePlanPicker({
   initialMarket: Market;
 }) {
   const t = websitePlanStrings(locale);
-  const price = formatMoney(WEBSITE_PRICE_VND, "VND", locale);
   const [open, setOpen] = useState<LibraryWebsite | null>(null);
   const [about, setAbout] = useState<LibraryWebsite | null>(null);
   const [market, setMarket] = useState<Market>(initialMarket);
@@ -171,7 +169,7 @@ export function WebsitePlanPicker({
           }}
         />
       )}
-      {open && <StartSheet template={open} locale={locale} viewer={viewer} initialCode={initialCode} price={price} onClose={() => setOpen(null)} />}
+      {open && <StartSheet template={open} locale={locale} viewer={viewer} initialCode={initialCode} onClose={() => setOpen(null)} />}
     </>
   );
 }
@@ -245,14 +243,12 @@ function StartSheet({
   locale,
   viewer,
   initialCode,
-  price,
   onClose,
 }: {
   template: LibraryWebsite;
   locale: string;
   viewer: PickerViewer;
   initialCode: string;
-  price: string;
   onClose: () => void;
 }) {
   const t = websitePlanStrings(locale);
@@ -432,7 +428,7 @@ function StartSheet({
                 {codeState.status === "checking" && <Loader2 className="h-3.5 w-3.5 animate-spin text-ink-400" />}
                 {codeState.status === "ok" && <span className="font-semibold text-emerald-700">✓ {fillIn(t.codeOk, { months: codeState.months })}</span>}
                 {codeState.status === "error" && <span className="text-berry-500">{codeError(codeState.error)}</span>}
-                {codeState.status === "idle" && <span className="text-ink-400">{fillIn(t.noCode, { days: TRIAL_DAYS, price })}</span>}
+                {codeState.status === "idle" && <span className="text-ink-400">{fillIn(t.noCode, { days: TRIAL_DAYS })}</span>}
               </p>
             </div>
 

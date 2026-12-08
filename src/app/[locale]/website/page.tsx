@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { CalendarCheck, Check, Gift, ShoppingBag, Smartphone, Sparkles } from "lucide-react";
+import { CalendarCheck, Check, Crown, Gift, ShoppingBag, Smartphone, Sparkles } from "lucide-react";
 import { auth } from "@/auth";
 import { getBusinessAccess } from "@/lib/current-business";
 import { formatMoney } from "@/lib/money";
 import { listLibraryWebsites } from "@/lib/website-library";
-import { checkGiftCode, TRIAL_DAYS, WEBSITE_PRICE_VND } from "@/lib/website-plan";
+import { checkGiftCode, FOUNDING_SLOTS, foundingSeatsLeft, FREE_AI_REPLIES_PER_MONTH, PRO_PRICES, TRIAL_DAYS } from "@/lib/website-plan";
 import { fillIn, websitePlanStrings } from "@/lib/website-plan-strings";
 import { WebsitePlanPicker, type Market, type PickerViewer } from "@/components/website-plan-picker";
 import { visitorCountry } from "@/lib/visitor-country";
@@ -23,8 +23,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return { title: t.meta, description: t.desc, openGraph: { title: t.meta, description: t.desc } };
 }
 
-/** The self-serve website offer: every template at one price, first year free
- * with a gift code from an ad (?ma=CODE fills it in), 500k VND a year after. */
+/** The self-serve website offer: every template free forever, a Pro plan by
+ * the month or year, a founding price for the first salons, and a Pro trial
+ * (longer with a gift code from an ad: ?ma=CODE fills it in). */
 export default async function WebsitePlanPage({
   params,
   searchParams,
@@ -35,14 +36,14 @@ export default async function WebsitePlanPage({
   const { locale } = await params;
   const { ma, code: codeParam } = await searchParams;
   const t = websitePlanStrings(locale);
-  const price = formatMoney(WEBSITE_PRICE_VND, "VND", locale);
 
   const rawCode = (ma ?? codeParam ?? "").slice(0, 40);
-  const [templates, session, gift, country] = await Promise.all([
+  const [templates, session, gift, country, seatsLeft] = await Promise.all([
     listLibraryWebsites(),
     auth(),
     rawCode ? checkGiftCode(rawCode) : Promise.resolve(null),
     visitorCountry(),
+    foundingSeatsLeft(),
   ]);
 
   // The Vietnamese page (the default, no prefix) opened from Europe on a
@@ -56,6 +57,13 @@ export default async function WebsitePlanPage({
   // Which tab opens first: where the visitor is (VN or elsewhere, which here
   // means Europe), or the page language when the country is unknown.
   const market: Market = country === "VN" ? "vn" : country ? "eu" : locale === "vi" ? "vn" : "eu";
+
+  // Prices in the visitor's market: đồng in Vietnam, euros in Europe.
+  const currency = market === "vn" ? "VND" : "EUR";
+  const prices = PRO_PRICES[currency];
+  const money = (n: number) => formatMoney(n, currency, locale);
+  const savePct = Math.round((1 - prices.year / (prices.month * 12)) * 100);
+  const vars = { month: money(prices.month), founding: money(prices.founding), days: TRIAL_DAYS, ai: FREE_AI_REPLIES_PER_MONTH, slots: FOUNDING_SLOTS, left: seatsLeft };
 
   let viewer: PickerViewer = { kind: "guest" };
   if (session?.user) {
@@ -80,7 +88,7 @@ export default async function WebsitePlanPage({
               <Gift className="h-5 w-5" />
               {t.freeBadge}
             </span>
-            <span className="text-sm text-white/75">{fillIn(t.thenPrice, { price })}</span>
+            <span className="text-sm text-white/75">{fillIn(t.thenPrice, vars)}</span>
           </div>
           {gift?.ok && (
             <p className="mx-auto mt-4 max-w-md rounded-full bg-emerald-400/20 px-5 py-2 text-sm font-semibold text-emerald-100">
@@ -135,25 +143,94 @@ export default async function WebsitePlanPage({
               <li key={title} className="rounded-3xl border border-ink-100 bg-white p-6 shadow-[0_20px_50px_-40px_rgba(31,24,45,0.5)]">
                 <span className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-[#d9b25c] to-[#b9852d] text-lg font-extrabold text-white">{i + 1}</span>
                 <h3 className="mt-4 text-lg font-extrabold text-ink-900">{title}</h3>
-                <p className="mt-1.5 text-sm leading-relaxed text-ink-500">{text}</p>
+                <p className="mt-1.5 text-sm leading-relaxed text-ink-500">{fillIn(text, vars)}</p>
               </li>
             ))}
           </ol>
         </div>
       </section>
 
-      {/* Price */}
-      <section className="bg-white py-14 sm:py-20">
-        <div className="container max-w-xl">
+      {/* Price: Free forever and Pro, plus the founding seats */}
+      <section id="gia" className="scroll-mt-20 bg-white py-14 sm:py-20">
+        <div className="container max-w-5xl">
           <h2 className="text-center text-3xl font-extrabold tracking-tight text-ink-900">{t.price}</h2>
-          <div className="mt-8 overflow-hidden rounded-[28px] border border-[#e8d3a6] bg-gradient-to-b from-[#fdf9f0] to-white">
-            {t.priceRows.map(([label, value], i) => (
-              <div key={label} className={`flex items-center justify-between gap-4 px-6 py-5 ${i > 0 ? "border-t border-[#efe2c4]" : ""}`}>
-                <span className="text-sm font-semibold text-ink-500">{label}</span>
-                <span className={`text-right font-extrabold ${i === 0 ? "text-lg text-emerald-700" : "text-ink-900"}`}>{fillIn(value, { price, days: TRIAL_DAYS })}</span>
+          <p className="mx-auto mt-3 max-w-xl text-center text-sm text-ink-500">{fillIn(t.trialNote, vars)}</p>
+
+          <div className="mx-auto mt-10 grid max-w-4xl grid-cols-1 gap-5 md:grid-cols-2">
+            {/* Free */}
+            <div className="flex min-w-0 flex-col rounded-[28px] border border-ink-100 bg-[#fbf8f3] p-6 sm:p-8">
+              <p className="text-sm font-bold uppercase tracking-[0.2em] text-ink-500">{t.planFree}</p>
+              <p className="mt-3 flex items-baseline gap-1">
+                <span className="text-4xl font-extrabold tracking-tight text-ink-900">{money(0)}</span>
+              </p>
+              <p className="mt-1 text-sm font-semibold text-emerald-700">{t.planFreeSub}</p>
+              <ul className="mt-6 flex-1 space-y-3">
+                {t.planFreeFeatures.map((f) => (
+                  <li key={f} className="flex items-start gap-2.5 text-sm text-ink-700">
+                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
+                    {fillIn(f, vars)}
+                  </li>
+                ))}
+              </ul>
+              <a href="#mau" className="mt-8 inline-flex items-center justify-center rounded-full border-2 border-primary-700 px-6 py-3.5 text-sm font-bold text-primary-700 transition hover:bg-primary-50">
+                {t.startFree}
+              </a>
+            </div>
+
+            {/* Pro */}
+            <div className="relative flex min-w-0 flex-col overflow-hidden rounded-[28px] bg-gradient-to-br from-primary-800 via-primary-900 to-[#1f182d] p-6 text-white shadow-[0_30px_70px_-35px_rgba(31,24,45,0.9)] sm:p-8">
+              <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[#e8d3a6]/20 blur-3xl" />
+              <div className="relative flex items-center justify-between gap-3">
+                <p className="flex items-center gap-2 text-sm font-bold uppercase tracking-[0.2em] text-[#e8d3a6]">
+                  <Crown className="h-4 w-4" />
+                  {t.planPro}
+                </p>
+                <span className="rounded-full bg-[#e8d3a6] px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#3b2a12]">{t.popular}</span>
               </div>
-            ))}
+              <p className="relative mt-3 flex items-baseline gap-1">
+                <span className="text-4xl font-extrabold tracking-tight">{money(prices.month)}</span>
+                <span className="text-sm text-white/70">{t.perMonth}</span>
+              </p>
+              <p className="relative mt-1 text-sm text-[#f3e2b8]">{fillIn(t.orYear, { price: money(prices.year), pct: savePct })}</p>
+              <ul className="relative mt-6 flex-1 space-y-3">
+                {t.planProFeatures.map((f) => (
+                  <li key={f} className="flex items-start gap-2.5 text-sm text-white/90">
+                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#e8d3a6]" />
+                    {fillIn(f, vars)}
+                  </li>
+                ))}
+              </ul>
+              <a href="#mau" className="relative mt-8 inline-flex items-center justify-center rounded-full bg-gradient-to-r from-[#d9b25c] via-[#c99a3f] to-[#b9852d] px-6 py-3.5 text-sm font-bold text-white shadow-[0_14px_28px_-14px_rgba(185,133,45,0.95)]">
+                {fillIn(t.tryPro, vars)}
+              </a>
+            </div>
           </div>
+
+          {/* Founding seats */}
+          <div className="mx-auto mt-6 max-w-4xl overflow-hidden rounded-[28px] border border-[#e8d3a6] bg-gradient-to-r from-[#fdf6e7] via-[#fdf9f0] to-white p-6 sm:p-7">
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+              <div className="min-w-0">
+                <p className="flex items-center gap-2 text-base font-extrabold text-ink-900">
+                  <Sparkles className="h-5 w-5 shrink-0 text-[#b08a3e]" />
+                  {fillIn(t.foundingTitle, vars)}
+                </p>
+                <p className="mt-1 text-sm text-ink-600">{fillIn(t.foundingText, { price: money(prices.founding) })}</p>
+              </div>
+              <div className="shrink-0 text-left sm:text-right">
+                {seatsLeft > 0 ? (
+                  <>
+                    <p className="text-2xl font-extrabold text-[#8a6a2a]">{fillIn(t.foundingLeft, vars)}</p>
+                    <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-[#efe2c4] sm:w-48">
+                      <div className="h-full rounded-full bg-gradient-to-r from-[#d9b25c] to-[#b9852d]" style={{ width: `${Math.max(4, ((FOUNDING_SLOTS - seatsLeft) / FOUNDING_SLOTS) * 100)}%` }} />
+                    </div>
+                  </>
+                ) : (
+                  <p className="text-sm font-bold text-ink-500">{t.foundingGone}</p>
+                )}
+              </div>
+            </div>
+          </div>
+
           <div className="mt-8 text-center">
             <a href="#mau" className="inline-flex items-center gap-2 rounded-full bg-primary-700 px-8 py-4 text-base font-bold text-white shadow-lg shadow-primary-900/20">
               {t.ctaPick}
@@ -175,7 +252,7 @@ export default async function WebsitePlanPage({
                     <span className="text-xl text-ink-300 transition-transform group-open:rotate-45">+</span>
                   </span>
                 </summary>
-                <p className="mt-3 text-sm leading-relaxed text-ink-500">{fillIn(a, { price })}</p>
+                <p className="mt-3 text-sm leading-relaxed text-ink-500">{fillIn(a, vars)}</p>
               </details>
             ))}
           </div>

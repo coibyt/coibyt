@@ -1,3 +1,35 @@
-/** Price and trial of the self-serve website plan (safe to import in the browser). */
-export const WEBSITE_PRICE_VND = 500_000;
+/** Prices and limits of the self-serve website plan (safe to import in the browser).
+ *
+ * Owner's choice (2026-12-08), "phương án Trung":
+ * - FREE forever: the website, online booking, services and photos; a
+ *   "made with VaraaAi" badge on the site; the AI chat answers up to
+ *   FREE_AI_REPLIES_PER_MONTH messages a month.
+ * - PRO: own domain, no VaraaAi badge, unlimited AI chat, shop, email
+ *   marketing, affiliate links. Monthly or yearly.
+ * - Founding price: the first FOUNDING_SLOTS salons pay PRO_PRICES.founding a
+ *   year and keep it for good. A founding salon gets a gift code starting
+ *   with FOUNDING_CODE_PREFIX, which is how the seats are counted.
+ * A new website gets PRO free for TRIAL_DAYS (or a gift code's months), then
+ * falls back to FREE; nothing is ever locked.
+ *
+ * VND amounts are whole đồng, EUR amounts are cents (as formatMoney expects). */
+export type PlanCurrency = "VND" | "EUR";
+
+export const PRO_PRICES: Record<PlanCurrency, { month: number; year: number; founding: number }> = {
+  VND: { month: 99_000, year: 790_000, founding: 500_000 },
+  EUR: { month: 1_500, year: 14_900, founding: 9_900 },
+};
+
+export const FOUNDING_SLOTS = 50;
+export const FOUNDING_CODE_PREFIX = "FOUNDER";
+export const FREE_AI_REPLIES_PER_MONTH = 50;
 export const TRIAL_DAYS = 30;
+
+/** PRO while the plan runs; FREE once it has ended; LEGACY for websites made
+ * before the plan existed (no end date), which keep working as they did. */
+export type WebsiteTier = "PRO" | "FREE" | "LEGACY";
+
+export function websiteTier(planUntil: Date | string | null | undefined, now = new Date()): WebsiteTier {
+  if (!planUntil) return "LEGACY";
+  return new Date(planUntil) > now ? "PRO" : "FREE";
+}

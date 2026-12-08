@@ -6,6 +6,8 @@ import { Link } from "@/i18n/navigation";
 import { ExternalLink, Globe, Loader2, LogIn, LogOut, RefreshCw } from "lucide-react";
 import { PACKAGE_PRICES, packageText, type WebsitePackage } from "@/lib/website-service";
 
+const PLAN_LABELS: Record<string, string> = { PLAN_MONTH: "Pro theo tháng", PLAN_YEAR: "Pro theo năm", PLAN_FOUNDING: "Pro giá sáng lập (năm)" };
+
 type Req = {
   id: string;
   package: string;
@@ -102,9 +104,15 @@ export function WebsiteRequestsAdmin({ requests, domains, actingBusinessId }: { 
                     {r.name} · <a href={`mailto:${r.email}`} className="underline">{r.email}</a>
                     {r.phone && <> · <a href={`tel:${r.phone}`} className="underline">{r.phone}</a></>} · {r.locale.toUpperCase()} · {new Date(r.createdAt).toLocaleString("vi-VN")}
                   </p>
-                  <p className="mt-1 text-sm">
-                    Gói <b>{pt[pkg].name}</b>: {once.toLocaleString("vi-VN")} {cur} + {month.toLocaleString("vi-VN")} {cur}/tháng
-                  </p>
+                  {r.package.startsWith("PLAN_") ? (
+                    <p className="mt-1 text-sm">
+                      Nâng cấp website <b>{PLAN_LABELS[r.package] ?? r.package}</b>. Thu tiền xong, tạo mã quà tặng cho tiệm (giá sáng lập: mã bắt đầu bằng FOUNDER).
+                    </p>
+                  ) : (
+                    <p className="mt-1 text-sm">
+                      Gói <b>{pt[pkg].name}</b>: {once.toLocaleString("vi-VN")} {cur} + {month.toLocaleString("vi-VN")} {cur}/tháng
+                    </p>
+                  )}
                   {r.message && <p className="mt-2 rounded-xl bg-ink-50 p-3 text-sm text-ink-700">{r.message}</p>}
                 </div>
                 <select value={r.status} onChange={(e) => patch({ id: r.id, status: e.target.value })} className="rounded-full border border-ink-200 px-3 py-2 text-sm font-semibold">

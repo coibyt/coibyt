@@ -8,6 +8,7 @@ import { SiteHeader } from "@/components/site-header";
 import type { SiteNavKey } from "@/components/site-brand";
 import { SiteFooter, minutesToTime, type SiteBranch } from "@/components/site-footer";
 import { WhatsAppIcon, whatsAppHref } from "@/components/site-social";
+import { websiteTier } from "@/lib/website-plan-constants";
 import { siteExtraStrings } from "@/lib/site-extra-strings";
 
 export function siteAddress(b: { addressLine: string | null; city: string | null }) {
@@ -105,6 +106,7 @@ export function SiteShell({
         branches={branches}
         hasShop={hasShop}
         hasOffers={hasOffers}
+        tier={websiteTier(business.landingPage?.planUntil)}
       />
 
       {/* Thumb-reach actions on phones: book, call, WhatsApp. */}

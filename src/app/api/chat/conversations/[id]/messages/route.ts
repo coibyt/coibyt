@@ -4,6 +4,7 @@ import { prisma } from "@/lib/prisma";
 import { sendMail, newChatMessageEmail } from "@/lib/mailer";
 import { localeForCountry } from "@/lib/countries";
 import { generateChatReply, getAiAssistantUserId } from "@/lib/chat-ai";
+import { FREE_AI_REPLIES_PER_MONTH, websiteTier } from "@/lib/website-plan-constants";
 
 const MAX_IMAGE_BYTES = 5 * 1024 * 1024; // 5MB
 const ALLOWED_IMAGE_TYPES = new Set(["image/jpeg", "image/png", "image/webp", "image/gif"]);
@@ -177,9 +178,20 @@ export async function POST(
 async function triggerAiReply(params: { conversationId: string; businessId: string; customerMessage: string }) {
   const business = await prisma.business.findUnique({
     where: { id: params.businessId },
-    select: { name: true, aiChatEnabled: true, timezone: true },
+    select: { name: true, aiChatEnabled: true, timezone: true, landingPage: { select: { planUntil: true } } },
   });
   if (!business?.aiChatEnabled) return;
+  // Free website plan: the AI answers a set number of messages a month; after
+  // that the customer's message simply waits for the salon, as with the AI off.
+  if (websiteTier(business.landingPage?.planUntil) === "FREE") {
+    const monthStart = new Date();
+    monthStart.setUTCDate(1);
+    monthStart.setUTCHours(0, 0, 0, 0);
+    const used = await prisma.message.count({
+      where: { senderType: "AI", createdAt: { gte: monthStart }, conversation: { businessId: params.businessId } },
+    });
+    if (used >= FREE_AI_REPLIES_PER_MONTH) return;
+  }
 
   const recent = await prisma.message.findMany({
     where: { conversationId: params.conversationId, content: { not: null } },

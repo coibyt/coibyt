@@ -2,41 +2,74 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Gift, Loader2 } from "lucide-react";
+import { Crown, Gift, Loader2 } from "lucide-react";
 import { formatMoney } from "@/lib/money";
-import { WEBSITE_PRICE_VND } from "@/lib/website-plan-constants";
+import { FREE_AI_REPLIES_PER_MONTH, PRO_PRICES, type PlanCurrency } from "@/lib/website-plan-constants";
 
 const T = {
   vi: {
     title: "Gói website",
-    until: "Website của bạn được dùng đến {date}.",
-    expired: "Gói website đã hết hạn ngày {date}.",
-    renew: "Sau đó gia hạn {price}/năm.",
+    pro: "Đang dùng gói Pro đến {date}. Sau đó website vẫn chạy miễn phí mãi mãi.",
+    free: "Đang dùng gói Miễn phí (Pro đã hết ngày {date}).",
+    freeLimits: "Gói Miễn phí có dòng “Website tạo bởi VaraaAi” cuối trang, và AI trả lời {ai} tin nhắn mỗi tháng.",
+    upgrade: "Nâng cấp Pro",
+    proGets: "Tên miền riêng, bỏ dòng VaraaAi, AI trả lời không giới hạn, cửa hàng, email marketing, tiếp thị liên kết.",
+    founding: "Giá sáng lập",
+    foundingNote: "giữ giá mãi mãi · còn {left} suất",
+    year: "Theo năm",
+    month: "Theo tháng",
+    perYear: "/năm",
+    perMonth: "/tháng",
+    sent: "Đã gửi yêu cầu. VaraaAi sẽ liên hệ với bạn để thanh toán và bật gói Pro trong vòng 24 giờ.",
+    soldOut: "Đã hết suất giá sáng lập.",
+    tooMany: "Bạn đã gửi yêu cầu rồi, VaraaAi sẽ liên hệ sớm.",
     code: "Có mã quà tặng? Nhập vào đây",
     apply: "Dùng mã",
-    ok: "Đã cộng thêm {months} tháng.",
+    ok: "Đã cộng thêm {months} tháng Pro.",
     errors: { NOT_FOUND: "Không tìm thấy mã này.", USED_UP: "Mã này đã hết lượt dùng.", EXPIRED: "Mã này đã hết hạn.", ALREADY_USED: "Tiệm bạn đã dùng mã này rồi." } as Record<string, string>,
     error: "Có lỗi, vui lòng thử lại.",
   },
   en: {
     title: "Website plan",
-    until: "Your website is covered until {date}.",
-    expired: "Your website plan ended on {date}.",
-    renew: "After that it renews at {price} a year.",
+    pro: "You're on Pro until {date}. After that your website stays online for free.",
+    free: "You're on the Free plan (Pro ended on {date}).",
+    freeLimits: "The Free plan shows “Free website by VaraaAi” at the bottom, and the AI answers {ai} messages a month.",
+    upgrade: "Upgrade to Pro",
+    proGets: "Your own domain, no VaraaAi badge, unlimited AI chat, shop, email marketing, affiliate links.",
+    founding: "Founding price",
+    foundingNote: "yours for good · {left} seats left",
+    year: "Yearly",
+    month: "Monthly",
+    perYear: "/year",
+    perMonth: "/month",
+    sent: "Request sent. VaraaAi will contact you about payment and switch on Pro within 24 hours.",
+    soldOut: "The founding seats are gone.",
+    tooMany: "You've already sent a request; we'll be in touch soon.",
     code: "Have a gift code? Enter it here",
     apply: "Apply",
-    ok: "{months} months added.",
+    ok: "{months} months of Pro added.",
     errors: { NOT_FOUND: "We can't find this code.", USED_UP: "This code has been used up.", EXPIRED: "This code has expired.", ALREADY_USED: "Your salon has already used this code." } as Record<string, string>,
     error: "Something went wrong. Please try again.",
   },
   fi: {
     title: "Verkkosivupaketti",
-    until: "Sivusi ovat käytössä {date} asti.",
-    expired: "Verkkosivupaketti päättyi {date}.",
-    renew: "Sen jälkeen jatko maksaa {price} vuodessa.",
+    pro: "Pro on käytössä {date} asti. Sen jälkeen sivusi pysyvät verkossa ilmaiseksi.",
+    free: "Käytössä on ilmainen paketti (Pro päättyi {date}).",
+    freeLimits: "Ilmaisessa paketissa sivun alalaidassa on “VaraaAi”-merkki, ja AI vastaa {ai} viestiin kuukaudessa.",
+    upgrade: "Päivitä Pro-pakettiin",
+    proGets: "Oma verkkotunnus, ei VaraaAi-merkkiä, rajaton AI-chat, kauppa, sähköpostimarkkinointi, kumppanilinkit.",
+    founding: "Perustajahinta",
+    foundingNote: "pysyy aina · {left} paikkaa jäljellä",
+    year: "Vuosittain",
+    month: "Kuukausittain",
+    perYear: "/vuosi",
+    perMonth: "/kk",
+    sent: "Pyyntö lähetetty. VaraaAi ottaa yhteyttä maksusta ja avaa Pro-paketin 24 tunnin sisällä.",
+    soldOut: "Perustajapaikat on jo varattu.",
+    tooMany: "Olet jo lähettänyt pyynnön, otamme pian yhteyttä.",
     code: "Onko sinulla lahjakoodi? Syötä se tähän",
     apply: "Käytä",
-    ok: "{months} kuukautta lisätty.",
+    ok: "{months} kuukautta Pro-pakettia lisätty.",
     errors: { NOT_FOUND: "Koodia ei löydy.", USED_UP: "Koodi on käytetty loppuun.", EXPIRED: "Koodi on vanhentunut.", ALREADY_USED: "Salonkisi on jo käyttänyt tämän koodin." } as Record<string, string>,
     error: "Jokin meni vikaan. Yritä uudelleen.",
   },
@@ -44,17 +77,24 @@ const T = {
 
 const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k: string) => String(v[k] ?? ""));
 
-/** Website editor: until when the self-serve website plan runs, and a field
- * for a gift code. Shown only to salons on the plan. */
-export function WebsitePlanCard({ locale, until }: { locale: string; until: string }) {
+type Period = "founding" | "year" | "month";
+
+/** Website editor: which plan the salon's website is on (Pro until a date, or
+ * Free), a request to upgrade to Pro, and a field for a gift code. Shown only
+ * to salons on the self-serve plan. */
+export function WebsitePlanCard({ locale, until, currency, seatsLeft }: { locale: string; until: string; currency: PlanCurrency; seatsLeft: number }) {
   const t = T[locale as keyof typeof T] ?? T.en;
   const router = useRouter();
   const [code, setCode] = useState("");
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  const [asking, setAsking] = useState<Period | null>(null);
+  const [upMsg, setUpMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const end = new Date(until);
   const date = end.toLocaleDateString(locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-GB");
-  const expired = end < new Date();
+  const isPro = end > new Date();
+  const prices = PRO_PRICES[currency];
+  const money = (n: number) => formatMoney(n, currency, locale);
 
   async function apply(e: React.FormEvent) {
     e.preventDefault();
@@ -77,15 +117,63 @@ export function WebsitePlanCard({ locale, until }: { locale: string; until: stri
     }
   }
 
+  async function upgrade(period: Period) {
+    setAsking(period);
+    setUpMsg(null);
+    const res = await fetch("/api/website/upgrade", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ period, locale }),
+    }).catch(() => null);
+    const data = (await res?.json().catch(() => null)) as { ok?: boolean; error?: string } | null;
+    setAsking(null);
+    if (res?.ok && data?.ok) setUpMsg({ ok: true, text: t.sent });
+    else setUpMsg({ ok: false, text: data?.error === "SOLD_OUT" ? t.soldOut : data?.error === "TOO_MANY" ? t.tooMany : t.error });
+  }
+
+  const options: { period: Period; label: string; price: string; note?: string; best?: boolean }[] = [
+    ...(seatsLeft > 0 ? [{ period: "founding" as const, label: t.founding, price: money(prices.founding) + t.perYear, note: fill(t.foundingNote, { left: seatsLeft }), best: true }] : []),
+    { period: "year", label: t.year, price: money(prices.year) + t.perYear },
+    { period: "month", label: t.month, price: money(prices.month) + t.perMonth },
+  ];
+
   return (
     <section className="rounded-3xl border border-[#e8d3a6] bg-gradient-to-br from-[#fdf9f0] to-white p-5 sm:p-6">
       <h2 className="flex items-center gap-2 text-base font-extrabold text-ink-900">
         <Gift className="h-5 w-5 text-[#b08a3e]" />
         {t.title}
+        <span className={`ml-1 rounded-full px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider ${isPro ? "bg-[#b08a3e] text-white" : "bg-ink-100 text-ink-700"}`}>{isPro ? "Pro" : "Free"}</span>
       </h2>
-      <p className={`mt-1.5 text-sm ${expired ? "font-semibold text-berry-500" : "text-ink-700"}`}>
-        {fill(expired ? t.expired : t.until, { date })} {fill(t.renew, { price: formatMoney(WEBSITE_PRICE_VND, "VND", locale) })}
-      </p>
+      <p className="mt-1.5 text-sm text-ink-700">{fill(isPro ? t.pro : t.free, { date })}</p>
+      {!isPro && <p className="mt-1 text-xs text-ink-500">{fill(t.freeLimits, { ai: FREE_AI_REPLIES_PER_MONTH })}</p>}
+
+      <div className="mt-5 rounded-2xl border border-[#efe2c4] bg-white p-4">
+        <p className="flex items-center gap-2 text-sm font-extrabold text-ink-900">
+          <Crown className="h-4 w-4 text-[#b08a3e]" />
+          {t.upgrade}
+        </p>
+        <p className="mt-1 text-xs leading-relaxed text-ink-500">{t.proGets}</p>
+        <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
+          {options.map((o) => (
+            <button
+              key={o.period}
+              type="button"
+              disabled={asking !== null}
+              onClick={() => upgrade(o.period)}
+              className={`min-w-0 rounded-2xl border px-3 py-3 text-left transition disabled:opacity-60 ${o.best ? "border-[#b08a3e] bg-[#fdf6e7] hover:bg-[#fbefd6]" : "border-ink-100 hover:border-primary-300"}`}
+            >
+              <span className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#8a6a2a]">
+                {asking === o.period && <Loader2 className="h-3 w-3 animate-spin" />}
+                {o.label}
+              </span>
+              <span className="mt-0.5 block text-base font-extrabold text-ink-900">{o.price}</span>
+              {o.note && <span className="mt-0.5 block text-[11px] text-ink-500">{o.note}</span>}
+            </button>
+          ))}
+        </div>
+        {upMsg && <p className={`mt-2 text-xs ${upMsg.ok ? "font-semibold text-emerald-700" : "text-berry-500"}`}>{upMsg.text}</p>}
+      </div>
+
       <form onSubmit={apply} className="mt-4 flex gap-2">
         <input
           value={code}

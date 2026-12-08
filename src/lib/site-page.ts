@@ -27,7 +27,7 @@ export const SITE_BUSINESS_SELECT = Prisma.validator<Prisma.BusinessSelect>()({
   youtubeUrl: true,
   whatsapp: true,
   hours: { select: { weekday: true, openMinute: true, closeMinute: true } },
-  landingPage: { select: { id: true, published: true, theme: true } },
+  landingPage: { select: { id: true, published: true, theme: true, planUntil: true } },
   _count: { select: { products: { where: { active: true, hidden: false } }, offerPages: { where: { published: true } } } },
 });
 
