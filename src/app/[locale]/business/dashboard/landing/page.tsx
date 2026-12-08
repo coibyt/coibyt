@@ -1,3 +1,4 @@
+import { isSiteDesign } from "@/lib/site-designs";
 import { redirect } from "@/i18n/navigation";
 import { requireOwnerOrReadOnlyViewer } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
@@ -76,7 +77,7 @@ export default async function LandingDashboardPage({
         landing={{
           id: landing.id,
           theme: isSiteTheme(landing.theme) ? landing.theme : "ROSE",
-          design: landing.design === "SERENE" || landing.design === "ATELIER" ? landing.design : "CLASSIC",
+          design: isSiteDesign(landing.design) ? landing.design : "CLASSIC",
           heroLayout: landing.heroLayout as LandingLayout,
           heroEyebrow: landing.heroEyebrow,
           heroTitle: landing.heroTitle,

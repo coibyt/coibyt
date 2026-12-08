@@ -1,5 +1,6 @@
 "use client";
 
+import { SITE_DESIGNS, type SiteDesign } from "@/lib/site-designs";
 import { useState, type ReactNode } from "react";
 import { useLocale } from "next-intl";
 import {
@@ -56,7 +57,7 @@ export interface LandingData {
   counts: { services: number; staff: number; reviews: number };
 }
 
-type Design = "CLASSIC" | "SERENE" | "ATELIER";
+type Design = SiteDesign;
 
 type Toggle = "introEnabled" | "highlightsEnabled" | "servicesEnabled" | "teamEnabled" | "reviewsEnabled" | "galleryEnabled";
 
@@ -171,7 +172,7 @@ export function LandingEditor({ landing }: { landing: LandingData }) {
           <p className="mt-1 text-sm text-ink-400">{L.designHint}</p>
         </div>
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
-          {(["CLASSIC", "SERENE", "ATELIER"] as const).map((key) => {
+          {SITE_DESIGNS.map((key) => {
             const on = design === key;
             const [name, mood] = L.designs[key];
             return (
@@ -409,6 +410,76 @@ function DesignMiniature({ design, theme }: { design: Design; theme: SiteThemeKe
           <span className="h-9 w-7 rounded-t-full" style={{ background: c("gold"), opacity: 0.55 }} />
         </span>
         <span className="-mx-4 mt-auto h-2.5 w-[calc(100%+2rem)]" style={{ background: c("accent") }} />
+      </div>
+    );
+  if (design === "GLOSS")
+    return (
+      <div className="flex h-28 items-center justify-center gap-1.5 px-3" style={{ background: c("bg") }}>
+        <span className="h-16 w-8 rounded-full" style={{ background: c("gold"), opacity: 0.6 }} />
+        <span className="h-20 w-10 rounded-full" style={{ background: c("accent") }} />
+        <span className="h-16 w-8 rounded-full" style={{ background: c("surface"), boxShadow: `inset 0 0 0 1px ${c("line")}` }} />
+      </div>
+    );
+  if (design === "BARBER")
+    return (
+      <div className="relative h-28 overflow-hidden" style={{ background: c("deep") }}>
+        <span className="absolute inset-x-0 top-0 h-1.5" style={{ background: `repeating-linear-gradient(45deg, ${c("accent")} 0 5px, #f4efe6 5px 10px, #1e2a44 10px 15px, #f4efe6 15px 20px)` }} />
+        <span className="absolute left-3 top-6 h-3.5 w-24 rounded-[1px]" style={{ background: c("deepInk") }} />
+        <span className="absolute left-3 top-11 h-3.5 w-16 rounded-[1px]" style={{ background: c("deepInk") }} />
+        <span className="absolute left-3 top-[4.25rem] h-4 w-14" style={{ background: c("accent") }} />
+        <span className="absolute right-3 top-7 h-14 w-14 rounded-full border-2" style={{ borderColor: c("gold") }} />
+        <span className="absolute inset-x-0 bottom-0 h-1.5" style={{ background: `repeating-linear-gradient(45deg, ${c("accent")} 0 5px, #f4efe6 5px 10px, #1e2a44 10px 15px, #f4efe6 15px 20px)` }} />
+      </div>
+    );
+  if (design === "ZEN")
+    return (
+      <div className="flex h-28 items-center gap-3 px-4" style={{ background: c("bg") }}>
+        <span className="flex flex-1 flex-col gap-1.5">
+          <span className="h-1.5 w-full rounded-full" style={{ background: c("ink"), opacity: 0.7 }} />
+          <span className="h-1.5 w-3/4 rounded-full" style={{ background: c("ink"), opacity: 0.7 }} />
+          <span className="mt-2 h-3 w-12 rounded-full" style={{ background: c("deep") }} />
+        </span>
+        <span className="h-20 w-14 rounded-t-full" style={{ background: c("accent"), opacity: 0.75, outline: `1px solid ${c("accent")}`, outlineOffset: 3 }} />
+      </div>
+    );
+  if (design === "ORIENT")
+    return (
+      <div className="flex h-28 flex-col items-center px-3 pt-2" style={{ background: c("bg") }}>
+        <span className="flex items-end gap-1.5">
+          <span className="h-10 w-7 rounded-t-full" style={{ background: c("surface"), boxShadow: `inset 0 0 0 1px ${c("line")}` }} />
+          <span className="h-16 w-11 rounded-t-full" style={{ background: c("accent"), border: `2px solid ${c("card")}` }} />
+          <span className="h-10 w-7 rounded-t-full" style={{ background: c("surface"), boxShadow: `inset 0 0 0 1px ${c("line")}` }} />
+        </span>
+        <span className="mt-1.5 h-2.5 w-14 rounded-full" style={{ background: c("accent") }} />
+        <span className="-mx-3 mt-auto h-2 w-[calc(100%+1.5rem)]" style={{ background: c("deep") }} />
+      </div>
+    );
+  if (design === "STUDIO")
+    return (
+      <div
+        className="flex h-28 items-center gap-3 px-3"
+        style={{ background: c("bg"), backgroundImage: `linear-gradient(${c("line")} 1px, transparent 1px), linear-gradient(90deg, ${c("line")} 1px, transparent 1px)`, backgroundSize: "14px 14px" }}
+      >
+        <span className="flex flex-1 flex-col gap-1.5">
+          <span className="h-1 w-8" style={{ background: c("accent") }} />
+          <span className="h-2.5 w-full rounded-[1px]" style={{ background: c("ink") }} />
+          <span className="h-2.5 w-2/3 rounded-[1px]" style={{ background: c("ink") }} />
+          <span className="mt-1 h-3.5 w-12 rounded-[2px]" style={{ background: c("ink") }} />
+        </span>
+        <span className="h-20 w-[42%] rounded-[3px]" style={{ background: c("accent"), opacity: 0.6 }} />
+      </div>
+    );
+  if (design === "PLAYFUL")
+    return (
+      <div className="relative h-28 overflow-hidden" style={{ background: c("bg") }}>
+        <span className="absolute left-3 top-6 h-2.5 w-20 rounded-full" style={{ background: c("ink") }} />
+        <span className="absolute left-3 top-10 h-2.5 w-14 rounded-full" style={{ background: c("ink") }} />
+        <span className="absolute left-3 top-16 h-4 w-14 rounded-full" style={{ background: c("accent") }} />
+        <span className="absolute right-3 top-3 h-20 w-20" style={{ background: c("accent"), opacity: 0.75, borderRadius: "60% 40% 55% 45% / 50% 60% 40% 50%" }} />
+        <span className="absolute right-14 top-14 h-9 w-9" style={{ background: c("gold"), borderRadius: "45% 55% 40% 60% / 55% 45% 60% 40%", border: `2px solid ${c("bg")}` }} />
+        <svg viewBox="0 0 100 10" preserveAspectRatio="none" className="absolute inset-x-0 bottom-0 h-3 w-full" aria-hidden>
+          <path d="M0 5C15 10 30 0 50 4s35 6 50 0v6H0Z" fill={c("surface")} />
+        </svg>
       </div>
     );
   return (

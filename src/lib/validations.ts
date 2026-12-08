@@ -1,3 +1,5 @@
+import { SITE_THEME_KEYS, type SiteThemeKey } from "@/lib/site-theme";
+import { SITE_DESIGNS } from "@/lib/site-designs";
 import { z } from "zod";
 import { SUPPORTED_CURRENCIES } from "@/lib/money";
 
@@ -206,8 +208,8 @@ const buttonTargetSchema = z.enum(["BOOKING", "URL"]);
 const layoutSchema = z.enum(["IMAGE_RIGHT", "IMAGE_LEFT", "TEXT_ONLY"]);
 
 export const landingPageSchema = z.object({
-  theme: z.enum(["ROSE", "CHAMPAGNE", "NOIR", "EMERALD", "LAVENDER"]).optional(),
-  design: z.enum(["CLASSIC", "SERENE", "ATELIER"]).optional(),
+  theme: z.enum(SITE_THEME_KEYS as [SiteThemeKey, ...SiteThemeKey[]]).optional(),
+  design: z.enum(SITE_DESIGNS).optional(),
   heroLayout: z.enum(["FULL", "IMAGE_RIGHT", "IMAGE_LEFT", "TEXT_ONLY"]).optional(),
   heroEyebrow: z.string().max(120).optional(),
   heroTitle: z.string().max(150).optional(),
