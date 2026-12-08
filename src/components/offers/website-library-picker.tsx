@@ -9,7 +9,7 @@ const S = {
   vi: {
     title: "Thư viện website mẫu",
     text: "Website hoàn chỉnh dựng sẵn: giao diện, chữ, ảnh, dịch vụ, sản phẩm và ưu đãi. Chọn một mẫu, tích phần bạn muốn lấy, rồi sửa lại theo tiệm mình. Tên mẫu được thay bằng tên tiệm của bạn.",
-    preview: "Xem thử",
+    preview: "Xem website",
     use: "Dùng mẫu này",
     services: "dịch vụ",
     products: "sản phẩm",
@@ -33,7 +33,7 @@ const S = {
   en: {
     title: "Website template library",
     text: "Complete ready-made websites: design, texts, photos, services, products and offers. Pick one, tick what you want to take, then edit it for your salon. The template's name is replaced with your salon's name.",
-    preview: "Preview",
+    preview: "View website",
     use: "Use this website",
     services: "services",
     products: "products",
@@ -57,7 +57,7 @@ const S = {
   fi: {
     title: "Valmiiden sivustojen kirjasto",
     text: "Valmiit kokonaiset sivustot: ulkoasu, tekstit, kuvat, palvelut, tuotteet ja tarjoukset. Valitse pohja, rastita mitä otat mukaan ja muokkaa omaksesi. Pohjan nimi vaihdetaan liikkeesi nimeksi.",
-    preview: "Esikatsele",
+    preview: "Katso sivusto",
     use: "Käytä tätä sivustoa",
     services: "palvelua",
     products: "tuotetta",
