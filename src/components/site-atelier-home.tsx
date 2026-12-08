@@ -73,8 +73,8 @@ export function AtelierHome(p: AtelierHomeProps) {
       {/* ---------- Hero ---------- */}
       <section className="relative overflow-hidden bg-lp-bg">
         <div className="pointer-events-none absolute -left-32 top-1/3 h-96 w-96 rounded-full bg-lp-gold/10 blur-3xl" />
-        <div className="container relative grid gap-12 pb-16 pt-10 sm:pt-14 lg:grid-cols-12 lg:items-center lg:gap-10 lg:pb-24 lg:pt-16">
-          <Reveal className="relative z-10 lg:col-span-6">
+        <div className="container relative grid grid-cols-1 gap-12 pb-16 pt-10 sm:pt-14 lg:grid-cols-12 lg:items-center lg:gap-10 lg:pb-24 lg:pt-16">
+          <Reveal className="relative z-10 min-w-0 lg:col-span-6">
             {p.eyebrow && <Eyebrow>{p.eyebrow}</Eyebrow>}
             <h1 className="mt-6 text-[2.9rem] font-bold uppercase leading-[1.08] tracking-[-0.03em] text-lp-ink sm:text-[4.6rem] xl:text-[5.4rem]">
               <EditorialTitle text={p.title} />
@@ -170,10 +170,10 @@ export function AtelierHome(p: AtelierHomeProps) {
               {p.services.groups.map((g, gi) => {
                 const cover = g.services.find((sv, k) => k > 0 && sv.image)?.image ?? g.services.find((sv) => sv.image)?.image ?? null;
                 return (
-                  <Reveal key={g.id} className="grid gap-8 border-t border-lp-line py-12 sm:py-16 lg:grid-cols-12 lg:gap-14">
+                  <Reveal key={g.id} className="grid grid-cols-1 gap-8 border-t border-lp-line py-12 sm:py-16 lg:grid-cols-12 lg:gap-14">
                     {cover && (
                       <div className={`relative lg:col-span-5 ${gi % 2 ? "lg:order-2" : ""}`}>
-                        <div className="group relative aspect-[4/5] overflow-hidden rounded-[1.25rem] bg-lp-card">
+                        <div className="group relative aspect-[4/3] overflow-hidden rounded-[1.25rem] bg-lp-card lg:aspect-[4/5]">
                           <Image src={cover} alt="" fill sizes="(min-width: 1024px) 38vw, 90vw" className="object-cover grayscale-[35%] transition-all duration-[1200ms] group-hover:scale-105 group-hover:grayscale-0" />
                           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                           <span className="absolute bottom-4 left-5 font-serif text-7xl italic leading-none text-white/90">{num(gi)}</span>
@@ -219,7 +219,7 @@ export function AtelierHome(p: AtelierHomeProps) {
       {/* ---------- About: photo with an overlapping card ---------- */}
       {p.intro.enabled && (p.intro.title || p.intro.text) && (
         <section className="overflow-hidden bg-lp-bg py-20 sm:py-28">
-          <div className="container grid items-center lg:grid-cols-12">
+          <div className="container grid grid-cols-1 items-center lg:grid-cols-12">
             {p.intro.image && (
               <Reveal className="relative lg:col-span-8 lg:col-start-1 lg:row-start-1">
                 <div className="relative aspect-[4/3] overflow-hidden rounded-[1.25rem] bg-lp-surface sm:aspect-[16/11]">
@@ -273,7 +273,7 @@ export function AtelierHome(p: AtelierHomeProps) {
             <div className="-mx-4 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-2 md:gap-6 md:overflow-visible md:px-0">
               {p.offers.map((o, i) => (
                 <Reveal key={o.slug} delay={(i % 2) * 120} className="w-[85%] shrink-0 snap-center md:w-auto">
-                  <a href={`/site/${p.slug}/o/${o.slug}?locale=${p.locale}`} className="group grid h-full overflow-hidden rounded-[1.25rem] border border-lp-line bg-lp-card sm:grid-cols-[0.9fr_1.1fr]">
+                  <a href={`/site/${p.slug}/o/${o.slug}?locale=${p.locale}`} className="group grid h-full grid-cols-1 overflow-hidden rounded-[1.25rem] border border-lp-line bg-lp-card sm:grid-cols-[0.9fr_1.1fr]">
                     <div className="relative aspect-[4/3] overflow-hidden bg-lp-bg sm:aspect-auto sm:min-h-[16rem]">
                       {o.image && <Image src={o.image} alt="" fill sizes="(min-width: 768px) 22vw, 85vw" className="object-cover transition-transform duration-[1500ms] group-hover:scale-110" />}
                     </div>
