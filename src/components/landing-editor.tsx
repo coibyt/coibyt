@@ -469,6 +469,26 @@ function DesignMiniature({ design, theme }: { design: Design; theme: SiteThemeKe
         <span className="h-20 w-[42%] rounded-[3px]" style={{ background: c("accent"), opacity: 0.6 }} />
       </div>
     );
+  if (design === "SHOP")
+    return (
+      <div className="flex h-28 flex-col" style={{ background: c("bg") }}>
+        <span className="h-2 w-full" style={{ background: c("deep") }} />
+        <span className="flex flex-1 gap-1.5 p-2">
+          <span className="relative flex-[2] rounded-md" style={{ background: c("accent"), opacity: 0.8 }}>
+            <span className="absolute bottom-2 left-2 h-2 w-12 rounded-full" style={{ background: c("card") }} />
+          </span>
+          <span className="flex flex-1 flex-col gap-1.5">
+            <span className="flex-1 rounded-md" style={{ background: c("gold"), opacity: 0.6 }} />
+            <span className="flex-1 rounded-md" style={{ background: c("surface"), boxShadow: `inset 0 0 0 1px ${c("line")}` }} />
+          </span>
+        </span>
+        <span className="flex gap-1.5 px-2 pb-2">
+          {[0, 1, 2, 3].map((i) => (
+            <span key={i} className="h-5 flex-1 rounded-sm" style={{ background: c("card"), boxShadow: `inset 0 0 0 1px ${c("line")}` }} />
+          ))}
+        </span>
+      </div>
+    );
   if (design === "PLAYFUL")
     return (
       <div className="relative h-28 overflow-hidden" style={{ background: c("bg") }}>

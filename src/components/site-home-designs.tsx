@@ -7,6 +7,7 @@ import { ZenHome } from "@/components/site-zen-home";
 import { OrientHome } from "@/components/site-orient-home";
 import { StudioHome } from "@/components/site-studio-home";
 import { PlayfulHome } from "@/components/site-playful-home";
+import { ShopHome } from "@/components/site-shop-home";
 
 /** The home page of each non-classic design. */
 export const HOME_DESIGNS: Record<Exclude<SiteDesign, "CLASSIC">, (p: SereneHomeProps) => React.ReactNode> = {
@@ -18,4 +19,5 @@ export const HOME_DESIGNS: Record<Exclude<SiteDesign, "CLASSIC">, (p: SereneHome
   ORIENT: OrientHome,
   STUDIO: StudioHome,
   PLAYFUL: PlayfulHome,
+  SHOP: ShopHome,
 };

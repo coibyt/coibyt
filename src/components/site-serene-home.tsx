@@ -10,6 +10,7 @@ import { Reveal } from "@/components/site-reveal";
 import { SiteServiceTabs, type ServiceTabGroup } from "@/components/site-service-tabs";
 import { OfferCountdown } from "@/components/offers/offer-countdown";
 import type { SiteOfferCard } from "@/components/offers/site-offer-cards";
+import type { ShopProduct } from "@/components/shop-product-card";
 
 type Contact = Parameters<typeof SiteSocialRow>[0]["contact"];
 
@@ -37,6 +38,8 @@ export type SereneHomeProps = {
   gallery: { enabled: boolean; title: string | null; images: string[] };
   team: { enabled: boolean; members: { id: string; name: string; title: string | null; avatar: string | null }[] };
   reviews: { enabled: boolean; items: { id: string; comment: string | null; rating: number; name: string }[] };
+  /** Products for designs that lead with the shop (only filled for SHOP). */
+  shop?: { products: ShopProduct[]; groups: { id: string; name: string }[]; href: string };
   /** Products, gift cards and the closing call to action, rendered by the page. */
   tail: React.ReactNode;
 };

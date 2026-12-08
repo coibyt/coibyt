@@ -90,12 +90,18 @@ export default async function BusinessSitePage({
   const s = siteStrings(locale);
   const { label: statusLabel, status } = siteStatusLabel(locale, b);
   const x = siteExtraStrings(locale);
-  const [offers, featured] = await Promise.all([
+  const shopFirst = landing.design === "SHOP";
+  const [offers, shopProducts, productGroups] = await Promise.all([
     b._count.offerPages > 0 ? getRunningOffers(b.id, locale, 4) : Promise.resolve([]),
     b._count.products > 0
-      ? getShopProducts(b.id).then((ps) => [...ps.filter((p) => p.featured), ...ps.filter((p) => !p.featured)].slice(0, 4))
+      ? getShopProducts(b.id).then((ps) => [...ps.filter((p) => p.featured), ...ps.filter((p) => !p.featured)])
+      : Promise.resolve([]),
+    shopFirst && b._count.products > 0
+      ? prisma.productGroup.findMany({ where: { businessId: b.id }, orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }], select: { id: true, name: true } })
       : Promise.resolve([]),
   ]);
+  // The Shop design shows its own product grid at the top instead.
+  const featured = shopFirst ? [] : shopProducts.slice(0, 4);
 
   const imageUrl = (slot: string) => {
     const img = landing.images.find((i) => i.slot === slot);
@@ -272,6 +278,7 @@ export default async function BusinessSitePage({
             enabled: landing.reviewsEnabled,
             items: reviews.map((r) => ({ id: r.id, comment: r.comment, rating: r.rating, name: r.customer.name })),
           }}
+          shop={shopFirst ? { products: shopProducts.slice(0, 24), groups: productGroups, href: `/site/${slug}/shop?locale=${locale}` } : undefined}
           tail={tail}
         />
       </SiteShell>
