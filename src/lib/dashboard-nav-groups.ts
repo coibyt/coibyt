@@ -2,7 +2,7 @@
  * 2026-12-08, "phương án Trung"). Staff keep the flat menu.
  *
  * Each group opens on its first page, the one owners use most: the booking
- * calendar, the client search, the sales (orders) table, the income report,
+ * calendar, the client search, the services menu, the income report,
  * the staff table. */
 export type NavLink = { href: string; label: string; badge?: number; locked?: boolean };
 export type NavGroup = { key: string; label: string; links: NavLink[] };
@@ -14,7 +14,7 @@ export const OVERVIEW_HREF = `${D}?view=overview`;
 const GROUPS: { key: string; hrefs: string[] }[] = [
   { key: "bookings", hrefs: [`${D}/bookings`] },
   { key: "customers", hrefs: [`${D}/customers`, `${D}/messages`, `${D}/reviews`, `${D}/loyalty`] },
-  { key: "sales", hrefs: [`${D}/orders`, `${D}/services`, `${D}/products`, `${D}/inventory`, `${D}/gift-cards`] },
+  { key: "sales", hrefs: [`${D}/services`, `${D}/orders`, `${D}/products`, `${D}/inventory`, `${D}/gift-cards`] },
   { key: "income", hrefs: [`${D}/income`, OVERVIEW_HREF] },
   { key: "staff", hrefs: [`${D}/staff`, `${D}/utilities`, `${D}/academy`] },
   { key: "web", hrefs: [`${D}/landing`, `${D}/offers`, `${D}/fanpage`, `${D}/marketing`] },
