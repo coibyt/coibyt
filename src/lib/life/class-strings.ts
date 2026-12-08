@@ -1,6 +1,14 @@
 /** Text of the group-class booking (VaraaAi Life), in vi/en/fi. */
 
 const vi = {
+  waitTitle: "Buổi này đã hết chỗ",
+  waitText: "Vào danh sách chờ. Có người hủy, chúng tôi email cho bạn ngay. Ai đặt trước sẽ được chỗ.",
+  join: "Vào danh sách chờ",
+  joining: "Đang lưu…",
+  waitDoneTitle: "Bạn đã vào danh sách chờ",
+  waitDoneText: "Có chỗ trống, chúng tôi sẽ email cho bạn ngay.",
+  errHasRoom: "Buổi này vừa có chỗ. Bạn có thể giữ chỗ luôn.",
+  fullWait: "Hết chỗ · Chờ",
   pickSession: "Chọn buổi học",
   noSessions: "Lớp chưa có lịch trong 2 tuần tới.",
   loading: "Đang tải lịch lớp…",
@@ -33,6 +41,14 @@ const vi = {
 type ClassStrings = typeof vi;
 
 const en: ClassStrings = {
+  waitTitle: "This session is full",
+  waitText: "Join the waitlist. If someone cancels, we email you right away. The first to book gets the place.",
+  join: "Join the waitlist",
+  joining: "Saving…",
+  waitDoneTitle: "You are on the waitlist",
+  waitDoneText: "We will email you as soon as a place opens up.",
+  errHasRoom: "A place just opened up. You can book it now.",
+  fullWait: "Full · Waitlist",
   pickSession: "Choose a session",
   noSessions: "No sessions in the next two weeks.",
   loading: "Loading the class schedule…",
@@ -63,6 +79,14 @@ const en: ClassStrings = {
 };
 
 const fi: ClassStrings = {
+  waitTitle: "Tunti on täynnä",
+  waitText: "Liity jonoon. Jos joku peruu, saat sähköpostin heti. Paikka menee nopeimmalle varaajalle.",
+  join: "Liity jonoon",
+  joining: "Tallennetaan…",
+  waitDoneTitle: "Olet jonossa",
+  waitDoneText: "Saat sähköpostin heti, kun paikka vapautuu.",
+  errHasRoom: "Paikka vapautui juuri. Voit varata sen nyt.",
+  fullWait: "Täynnä · Jono",
   pickSession: "Valitse tunti",
   noSessions: "Ei tunteja seuraavan kahden viikon aikana.",
   loading: "Ladataan tuntien aikataulua…",

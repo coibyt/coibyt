@@ -417,6 +417,7 @@ model Business {
   recurringRules          RecurringRule[]
   resources               Resource[]
   classSchedules          ClassSchedule[]
+  classWaitlist           ClassWaitlist[]
 
   @@index([ownerId])
   @@index([status])
@@ -913,6 +914,7 @@ model Service {
   images       ServiceImage[]
   resources    ResourceService[]
   classSchedules ClassSchedule[]
+  classWaitlist  ClassWaitlist[]
 
   @@index([businessId])
   @@index([categoryId])
@@ -1191,6 +1193,34 @@ model ClassSchedule {
   @@index([businessId])
   @@index([serviceId])
   @@index([staffId])
+}
+
+// VaraaAi Life group classes: waiting for a place in one full session. The
+// cron emails everyone whose places fit once places free up (first to book
+// wins); booking the session or the leave link in the email ends the wait.
+// Kept apart from WaitlistEntry, which is the beauty waitlist.
+model ClassWaitlist {
+  id         String    @id @default(cuid())
+  businessId String
+  business   Business  @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  serviceId  String
+  service    Service   @relation(fields: [serviceId], references: [id], onDelete: Cascade)
+  startsAt   DateTime
+  userId     String?
+  name       String    @db.VarChar(120)
+  email      String    @db.VarChar(191)
+  phone      String?   @db.VarChar(30)
+  places     Int       @default(1)
+  locale     String    @default("en") @db.VarChar(5)
+  token      String    @unique @db.VarChar(64)
+  createdAt  DateTime  @default(now())
+  notifiedAt DateTime?
+  bookedAt   DateTime?
+  leftAt     DateTime?
+
+  @@index([serviceId, startsAt])
+  @@index([businessId])
+  @@index([email])
 }
 
 // Which resources a service can be booked on (like StaffService for staff).

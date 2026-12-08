@@ -15,6 +15,7 @@ type Upcoming = {
     capacity: number;
     taken: number;
     people: { name: string; phone: string | null; places: number }[];
+    waiting: { name: string; places: number }[];
   }[];
 };
 
@@ -38,6 +39,7 @@ const S = {
     noUpcoming: "Chưa có buổi học nào trong 7 ngày tới.",
     noPeople: "Chưa có ai đặt.",
     places: "chỗ",
+    waiting: "Danh sách chờ",
     days: ["Chủ nhật", "Thứ hai", "Thứ ba", "Thứ tư", "Thứ năm", "Thứ sáu", "Thứ bảy"],
   },
   en: {
@@ -59,6 +61,7 @@ const S = {
     noUpcoming: "No sessions in the next 7 days.",
     noPeople: "No bookings yet.",
     places: "places",
+    waiting: "Waitlist",
     days: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
   },
   fi: {
@@ -80,6 +83,7 @@ const S = {
     noUpcoming: "Ei tunteja seuraavan 7 päivän aikana.",
     noPeople: "Ei vielä varauksia.",
     places: "paikkaa",
+    waiting: "Jonossa",
     days: ["Sunnuntai", "Maanantai", "Tiistai", "Keskiviikko", "Torstai", "Perjantai", "Lauantai"],
   },
 };
@@ -305,6 +309,11 @@ export function ClassesManager({
                           ? t.noPeople
                           : s.people.map((p) => `${p.name}${p.places > 1 ? ` ×${p.places}` : ""}${p.phone ? ` (${p.phone})` : ""}`).join(", ")}
                       </p>
+                      {s.waiting.length > 0 && (
+                        <p className="mt-1 text-sm text-[#8a6a2c]">
+                          {t.waiting} ({s.waiting.length}): {s.waiting.map((w) => `${w.name}${w.places > 1 ? ` ×${w.places}` : ""}`).join(", ")}
+                        </p>
+                      )}
                     </li>
                   ))}
                 </ul>

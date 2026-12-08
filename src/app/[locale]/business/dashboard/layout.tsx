@@ -145,6 +145,10 @@ export default async function BusinessDashboardLayout({
     ...(isOwner || permissions.hours
       ? [{ href: "/business/dashboard/hours", label: t("hours") }]
       : []),
+    // VaraaAi Life group classes (places per session, weekly times).
+    ...(isOwner || permissions.services
+      ? [{ href: "/business/dashboard/classes", label: locale === "vi" ? "Lớp nhóm" : locale === "fi" ? "Ryhmätunnit" : "Group classes" }]
+      : []),
     ...(isOwner || permissions.reviews
       ? [{ href: "/business/dashboard/reviews", label: t("reviews") }]
       : []),

@@ -44,7 +44,7 @@ function hhmm(minute: number) {
 }
 
 /** Places already taken per session start (ms), for one service in a window. */
-async function takenByStart(serviceId: string, from: Date, to: Date, db: Pick<typeof prisma, "booking"> = prisma) {
+export async function takenByStart(serviceId: string, from: Date, to: Date, db: Pick<typeof prisma, "booking"> = prisma) {
   const rows = await db.booking.findMany({
     where: { serviceId, status: { in: [...ACTIVE] }, startsAt: { gte: from, lt: to } },
     select: { startsAt: true, partySize: true },
@@ -119,6 +119,27 @@ async function sessionsFor(service: ClassService, fromDateStr: string, days: num
     }
   }
   return out.sort((a, b) => a.startsAt.getTime() - b.startsAt.getTime());
+}
+
+/** One session of a CLASS service by its start, or null if there is none. */
+export async function findClassSession(serviceId: string, startsAt: Date) {
+  const service = await prisma.service.findUnique({
+    where: { id: serviceId },
+    select: {
+      id: true,
+      name: true,
+      businessId: true,
+      durationMin: true,
+      capacity: true,
+      bookingMode: true,
+      active: true,
+      business: { select: { slug: true, name: true, timezone: true, status: true, isDemo: true } },
+    },
+  });
+  if (!service || !service.active || service.bookingMode !== "CLASS") return null;
+  const day = localDate(startsAt, service.business.timezone);
+  const session = (await sessionsFor(service, day, 1)).find((s) => s.startsAt.getTime() === startsAt.getTime());
+  return session ? { service, session } : null;
 }
 
 /** The salon-local date of an instant, as YYYY-MM-DD. */

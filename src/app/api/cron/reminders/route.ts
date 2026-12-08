@@ -11,6 +11,7 @@ import { autoCancelUnconfirmed, confirmLinks, ensureConfirmToken, pushConfirmReq
 import { bookingProtectStrings } from "@/lib/booking-protect-strings";
 import { sendRebookReminders } from "@/lib/recurring";
 import { sendAcademyUpdates } from "@/lib/academy/notify";
+import { notifyClassWaitlists } from "@/lib/life/class-waitlist";
 
 const HOUR_MS = 60 * 60 * 1000;
 const MIN_MS = 60 * 1000;
@@ -232,5 +233,10 @@ export async function GET(req: Request) {
     return 0;
   });
 
-  return NextResponse.json({ ok: true, reminder24h, autoCancelled, reminder2h, reminder15min, reviewRequests, rebookReminders, campaigns, referrals, incomeReminders, telegramReminders, academyUpdates });
+  // VaraaAi Life group classes: tell waiting customers a place opened up.
+  const classWaitlist = await notifyClassWaitlists(now).catch((err) => {
+    console.error("[cron] notifyClassWaitlists", err);
+    return 0;
+  });
+  return NextResponse.json({ ok: true, classWaitlist, reminder24h, autoCancelled, reminder2h, reminder15min, reviewRequests, rebookReminders, campaigns, referrals, incomeReminders, telegramReminders, academyUpdates });
 }

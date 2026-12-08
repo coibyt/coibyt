@@ -37,7 +37,7 @@ export function ClassBooking({
   const [guest, setGuest] = useState({ name: "", email: "", phone: "", password: "" });
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [done, setDone] = useState(false);
+  const [done, setDone] = useState<false | "booked" | "waiting">(false);
 
   async function load() {
     const today = new Intl.DateTimeFormat("en-CA", { timeZone: timezone }).format(new Date());
@@ -63,10 +63,37 @@ export function ClassBooking({
 
   const time = (iso: string) => new Intl.DateTimeFormat(intl, { timeZone: timezone, hour: "2-digit", minute: "2-digit" }).format(new Date(iso));
   const session = sessions?.find((s) => s.startsAt === picked) ?? null;
-  const maxPlaces = Math.min(MAX_PLACES, session?.left ?? 1);
+  // A full session: the customer can join its waitlist instead.
+  const waiting = !!session && session.left === 0;
+  const maxPlaces = waiting ? MAX_PLACES : Math.min(MAX_PLACES, session?.left ?? 1);
+  const contactOk = guest.name.trim().length >= 2 && /.+@.+\..+/.test(guest.email);
   const guestOk =
-    signedIn ||
-    (guest.name.trim().length >= 2 && /.+@.+\..+/.test(guest.email) && guest.phone.trim().length >= 6 && guest.password.length >= 8);
+    signedIn || (contactOk && guest.phone.trim().length >= 6 && (waiting || guest.password.length >= 8));
+
+  async function joinWaitlist() {
+    if (!session) return;
+    setBusy(true);
+    setError(null);
+    const res = await fetch("/api/life/classes/waitlist", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({
+        serviceId,
+        startsAt: session.startsAt,
+        places,
+        locale,
+        ...(signedIn ? {} : { name: guest.name.trim(), email: guest.email.trim(), phone: guest.phone.trim() }),
+      }),
+    });
+    const data = (await res.json().catch(() => ({}))) as { error?: string };
+    setBusy(false);
+    if (res.ok) return setDone("waiting");
+    if (data.error === "HAS_ROOM") {
+      setError(t.errHasRoom);
+      void load();
+    } else if (data.error === "DEMO_SALON") setError(t.errDemo);
+    else setError(t.errGeneric);
+  }
 
   async function submit() {
     if (!session) return;
@@ -88,7 +115,7 @@ export function ClassBooking({
     const data = (await res.json().catch(() => ({}))) as { error?: string; left?: number };
     setBusy(false);
     if (res.ok) {
-      setDone(true);
+      setDone("booked");
       return;
     }
     if (data.error === "CLASS_FULL") {
@@ -103,11 +130,13 @@ export function ClassBooking({
     return (
       <div className="rounded-[28px] bg-white p-8 text-center shadow-sm">
         <CheckCircle2 className="mx-auto h-12 w-12 text-emerald-500" />
-        <h2 className="mt-4 text-2xl font-extrabold">{t.doneTitle}</h2>
-        <p className="mt-2 text-ink-400">{t.doneText}</p>
+        <h2 className="mt-4 text-2xl font-extrabold">{done === "waiting" ? t.waitDoneTitle : t.doneTitle}</h2>
+        <p className="mt-2 text-ink-400">{done === "waiting" ? t.waitDoneText : t.doneText}</p>
+        {done === "booked" && (
         <Link href="/account/bookings" className="mt-6 inline-flex rounded-full bg-primary-700 px-6 py-3 text-sm font-semibold text-white">
           {t.myBookings}
         </Link>
+        )}
       </div>
     );
   }
@@ -138,7 +167,6 @@ export function ClassBooking({
                       <button
                         key={s.startsAt}
                         type="button"
-                        disabled={full}
                         onClick={() => {
                           setPicked(s.startsAt);
                           setPlaces(1);
@@ -148,7 +176,7 @@ export function ClassBooking({
                           on
                             ? "border-primary-600 bg-primary-50 ring-2 ring-primary-200"
                             : full
-                              ? "cursor-not-allowed border-ink-100 bg-mist-50 opacity-60"
+                              ? "border-ink-100 bg-mist-50 text-ink-400 hover:border-primary-300"
                               : "border-ink-100 hover:border-primary-300"
                         }`}
                       >
@@ -167,7 +195,7 @@ export function ClassBooking({
                             full ? "bg-ink-100 text-ink-400" : s.left <= 3 ? "bg-coral-50 text-coral-600" : "bg-emerald-50 text-emerald-700"
                           }`}
                         >
-                          {full ? t.full : t.left(s.left)}
+                          {full ? t.fullWait : t.left(s.left)}
                         </span>
                       </button>
                     );
@@ -181,6 +209,12 @@ export function ClassBooking({
 
       {session && (
         <section className="space-y-5 rounded-[28px] bg-white p-5 shadow-sm sm:p-7">
+          {waiting && (
+            <div className="rounded-2xl bg-[#f6efe1] p-4">
+              <p className="font-bold">{t.waitTitle}</p>
+              <p className="mt-1 text-sm text-ink-700">{t.waitText}</p>
+            </div>
+          )}
           <div className="flex items-center justify-between gap-4">
             <span className="flex items-center gap-2 font-semibold">
               <Users className="h-5 w-5 text-primary-600" />
@@ -209,7 +243,7 @@ export function ClassBooking({
             </div>
           </div>
 
-          <textarea value={note} onChange={(e) => setNote(e.target.value)} placeholder={t.note} rows={2} maxLength={1000} className={input} />
+          {!waiting && <textarea value={note} onChange={(e) => setNote(e.target.value)} placeholder={t.note} rows={2} maxLength={1000} className={input} />}
 
           {!signedIn && (
             <div className="space-y-3">
@@ -227,25 +261,29 @@ export function ClassBooking({
                 <input className={input} type="email" placeholder={t.email} value={guest.email} onChange={(e) => setGuest({ ...guest, email: e.target.value })} autoComplete="email" />
                 <input className={input} type="tel" placeholder={t.phone} value={guest.phone} onChange={(e) => setGuest({ ...guest, phone: e.target.value })} autoComplete="tel" />
               </div>
-              <input className={input} type="password" placeholder={t.password} value={guest.password} onChange={(e) => setGuest({ ...guest, password: e.target.value })} autoComplete="new-password" />
-              <p className="text-xs text-ink-400">{t.passwordHint}</p>
+              {!waiting && (
+                <>
+                  <input className={input} type="password" placeholder={t.password} value={guest.password} onChange={(e) => setGuest({ ...guest, password: e.target.value })} autoComplete="new-password" />
+                  <p className="text-xs text-ink-400">{t.passwordHint}</p>
+                </>
+              )}
             </div>
           )}
 
-          <div className="flex items-center justify-between border-t border-ink-100 pt-4">
+          {!waiting && <div className="flex items-center justify-between border-t border-ink-100 pt-4">
             <span className="text-sm text-ink-400">
               {t.total} · {t.payAtVenue}
             </span>
             <span className="text-xl font-extrabold">{formatMoney(priceCents * places, currency, locale)}</span>
-          </div>
+          </div>}
           {error && <p className="rounded-2xl bg-coral-50 px-4 py-3 text-sm font-medium text-coral-700">{error}</p>}
           <button
             type="button"
-            onClick={submit}
+            onClick={waiting ? joinWaitlist : submit}
             disabled={busy || !guestOk}
             className="w-full rounded-full bg-primary-700 py-4 text-base font-bold text-white transition hover:bg-primary-800 disabled:opacity-50"
           >
-            {busy ? t.booking : t.book}
+            {waiting ? (busy ? t.joining : t.join) : busy ? t.booking : t.book}
           </button>
         </section>
       )}

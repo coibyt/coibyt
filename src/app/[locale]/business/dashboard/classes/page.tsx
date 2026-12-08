@@ -44,6 +44,11 @@ export default async function ClassesPage({ params }: { params: Promise<{ locale
         select: { startsAt: true, partySize: true, customer: { select: { name: true, phone: true } } },
         orderBy: { createdAt: "asc" },
       });
+      const waits = await prisma.classWaitlist.findMany({
+        where: { serviceId: s.id, startsAt: { in: sessions.map((x) => x.startsAt) }, leftAt: null, bookedAt: null },
+        select: { startsAt: true, name: true, places: true },
+        orderBy: { createdAt: "asc" },
+      });
       return {
         serviceId: s.id,
         name: s.name,
@@ -59,6 +64,9 @@ export default async function ClassesPage({ params }: { params: Promise<{ locale
               phone: access.canViewCustomerContactInfo ? r.customer.phone : null,
               places: r.partySize ?? 1,
             })),
+          waiting: waits
+            .filter((w) => w.startsAt.getTime() === x.startsAt.getTime())
+            .map((w) => ({ name: w.name, places: w.places })),
         })),
       };
     }),

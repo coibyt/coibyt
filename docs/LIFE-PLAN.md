@@ -63,4 +63,10 @@ The owner chose the full plan on 2026-12-08.
   `src/lib/life/classes.ts` + `/api/life/classes/*` (locks the service row,
   so the last place can't be sold twice; tested on a demo, then removed).
   Owners: Settings → Group classes (`/business/dashboard/classes`). Pay at the
-  class. Not yet: waitlist, class passes, online payment.
+  class. Not yet: class passes, online payment.
+- 2026-12-09: class waitlist. `ClassWaitlist` table
+  (`20261209150000_class_waitlist`, applied). A full session offers "Join the
+  waitlist"; `/api/cron/reminders` runs `notifyClassWaitlists`, emailing each
+  waiting customer once when their places fit (first to book wins). Booking
+  the session or the email's leave link ends the wait. Owners see the
+  waitlist under each session. Menu: Services & Sales → Group classes.

@@ -5,6 +5,7 @@ import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { sendBookingConfirmationEmail } from "@/lib/booking-service";
 import { bookClassPlaces, ClassFullError, MAX_PLACES_PER_BOOKING } from "@/lib/life/classes";
+import { markClassWaitlistBooked } from "@/lib/life/class-waitlist";
 
 const schema = z.object({
   serviceId: z.string().cuid(),
@@ -27,8 +28,10 @@ export async function POST(req: Request) {
 
   const session = await auth();
   let customerId: string;
+  let customerEmail: string;
   if (session?.user) {
     customerId = session.user.id;
+    customerEmail = session.user.email ?? "";
   } else {
     if (!data.guestName || !data.guestEmail || !data.guestPhone || !data.guestPassword) {
       return NextResponse.json({ error: "GUEST_INFO_REQUIRED" }, { status: 400 });
@@ -38,6 +41,7 @@ export async function POST(req: Request) {
       const ok = existing.password && (await bcrypt.compare(data.guestPassword, existing.password));
       if (!ok) return NextResponse.json({ error: "EMAIL_IN_USE" }, { status: 409 });
       customerId = existing.id;
+      customerEmail = existing.email;
     } else {
       const created = await prisma.user.create({
         data: {
@@ -48,6 +52,7 @@ export async function POST(req: Request) {
         },
       });
       customerId = created.id;
+      customerEmail = created.email;
     }
   }
 
@@ -59,6 +64,9 @@ export async function POST(req: Request) {
       customerId,
       customerNote: data.customerNote,
     });
+    await markClassWaitlistBooked(data.serviceId, booking.startsAt, customerId, customerEmail).catch((err) =>
+      console.error("[life class waitlist booked]", err),
+    );
     try {
       await sendBookingConfirmationEmail(booking.id);
     } catch (err) {
