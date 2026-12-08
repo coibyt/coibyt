@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { CalendarCheck, MapPin, Menu, Phone, X } from "lucide-react";
+import { CalendarCheck, Globe, MapPin, Menu, Phone, X } from "lucide-react";
 import { siteStrings } from "@/lib/site-content";
 import { siteNavLinks, SiteLogo, type SiteNavKey } from "@/components/site-brand";
 import { LanguageSwitcher } from "@/components/language-switcher";
@@ -133,6 +133,13 @@ export function SiteHeader({
               <CalendarCheck className="h-4 w-4" />
               {s.bookNow}
             </a>
+            {/* On phones the language picker sits in the header, always in view:
+                a globe and the language code, with the real select laid over it. */}
+            <label className="relative flex h-11 items-center gap-1.5 rounded-full border border-lp-line bg-lp-card px-3 text-xs font-semibold uppercase tracking-wide text-lp-ink lg:hidden">
+              <Globe className="h-4 w-4 text-lp-accent" />
+              {locale}
+              <LanguageSwitcher locale={locale} className="absolute inset-0 h-full w-full cursor-pointer opacity-0" />
+            </label>
             <button
               type="button"
               onClick={() => setOpen(true)}
