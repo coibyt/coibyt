@@ -416,6 +416,7 @@ model Business {
   waitlist                WaitlistEntry[]
   recurringRules          RecurringRule[]
   resources               Resource[]
+  classSchedules          ClassSchedule[]
 
   @@index([ownerId])
   @@index([status])
@@ -741,6 +742,7 @@ model Staff {
   avatar               StaffAvatar?
   bookingExtraServices BookingExtraService[]
   waitlist             WaitlistEntry[]
+  classSchedules       ClassSchedule[]
 
   @@index([businessId])
   @@index([branchGroup])
@@ -910,6 +912,7 @@ model Service {
   waitlist     WaitlistEntry[]
   images       ServiceImage[]
   resources    ResourceService[]
+  classSchedules ClassSchedule[]
 
   @@index([businessId])
   @@index([categoryId])
@@ -1167,6 +1170,27 @@ model Resource {
   bookings Booking[]
 
   @@index([businessId])
+}
+
+// VaraaAi Life group classes: a CLASS service runs every week on this day at
+// this time (salon-local), taught by staffId. Each run is a session with
+// Service.capacity places; bookings of it carry partySize = places taken.
+model ClassSchedule {
+  id          String   @id @default(cuid())
+  businessId  String
+  business    Business @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  serviceId   String
+  service     Service  @relation(fields: [serviceId], references: [id], onDelete: Cascade)
+  staffId     String?
+  staff       Staff?   @relation(fields: [staffId], references: [id], onDelete: SetNull)
+  weekday     Int // 0 = Sunday … 6 = Saturday
+  startMinute Int // minutes after midnight, salon-local
+  active      Boolean  @default(true)
+  createdAt   DateTime @default(now())
+
+  @@index([businessId])
+  @@index([serviceId])
+  @@index([staffId])
 }
 
 // Which resources a service can be booked on (like StaffService for staff).

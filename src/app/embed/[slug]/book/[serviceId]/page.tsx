@@ -2,6 +2,8 @@ import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import { formatMoney } from "@/lib/money";
 import { BookingWidget } from "@/components/booking-widget";
+import { ClassBooking } from "@/components/life/class-booking";
+import { sitePrefix } from "@/lib/site-content";
 import { isValidLocale } from "@/i18n/is-valid-locale";
 import { routing } from "@/i18n/routing";
 import { EmbedProviders } from "@/app/embed/providers";
@@ -127,6 +129,18 @@ export default async function EmbedBookServicePage({
   return (
     <div className="mx-auto max-w-xl px-4 pb-4 pt-4">
       <EmbedProviders requestedLocale={locale}>
+        {service.bookingMode === "CLASS" ? (
+          // VaraaAi Life group class: its own booking path (src/lib/life/classes.ts).
+          <ClassBooking
+            serviceId={service.id}
+            priceCents={service.priceCents}
+            currency={service.currency}
+            locale={locale}
+            timezone={business.timezone}
+            signedIn={false}
+            signInHref={`https://varaaai.com${sitePrefix(locale)}/auth/sign-in?callbackUrl=${encodeURIComponent(`/b/${slug}/book/${service.id}`)}`}
+          />
+        ) : (
         <BookingWidget
           businessSlug={business.slug}
           service={{
@@ -172,6 +186,7 @@ export default async function EmbedBookServicePage({
           }}
           embedIntro={intro}
         />
+        )}
       </EmbedProviders>
       <EmbedFooter locale={locale} />
     </div>

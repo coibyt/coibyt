@@ -8,6 +8,9 @@ import { formatMoney } from "@/lib/money";
 import { BookingWidget } from "@/components/booking-widget";
 import { ServiceGallery } from "@/components/service-gallery";
 import { AffiliateCookieSetter } from "@/components/affiliate-cookie-setter";
+import { ClassBooking } from "@/components/life/class-booking";
+import { auth } from "@/auth";
+import { sitePrefix } from "@/lib/site-content";
 
 export default async function BookServicePage({
   params,
@@ -107,6 +110,18 @@ export default async function BookServicePage({
         </div>
       </div>
 
+      {service.bookingMode === "CLASS" ? (
+        // VaraaAi Life group class: its own booking path (src/lib/life/classes.ts).
+        <ClassBooking
+          serviceId={service.id}
+          priceCents={service.priceCents}
+          currency={service.currency}
+          locale={locale}
+          timezone={business.timezone}
+          signedIn={!!(await auth())?.user}
+          signInHref={`${sitePrefix(locale)}/auth/sign-in?callbackUrl=${encodeURIComponent(`/b/${business.slug}/book/${service.id}`)}`}
+        />
+      ) : (
       <BookingWidget
         businessSlug={business.slug}
         service={{
@@ -144,6 +159,7 @@ export default async function BookServicePage({
         initialTime={time}
         initialStaffId={staff}
       />
+      )}
       </div>
     </div>
   );

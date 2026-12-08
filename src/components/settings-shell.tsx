@@ -467,6 +467,7 @@ export function SettingsNav({
             ["/business/dashboard/services", Scissors, S.quick.services],
             ["/business/dashboard/staff", Users, S.quick.staff],
             ["/business/dashboard/landing", LayoutTemplate, S.quick.landing],
+            ["/business/dashboard/classes", CalendarClock, S.quick.classes],
           ] as [string, LucideIcon, string][]
         ).map(([href, Icon, label]) => (
           <li key={href}>

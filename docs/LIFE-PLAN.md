@@ -55,3 +55,12 @@ The owner chose the full plan on 2026-12-08.
   `atCustomerAddress`, `Booking.partySize`, `resourceId`, `customerAddress`,
   and the `Resource` / `ResourceService` tables. All existing rows kept their
   defaults (55 businesses BEAUTY, 634 services STAFF). No code reads them yet.
+- 2026-12-09: phase 3, group classes. `ClassSchedule` table
+  (`20261209120000_class_schedule`, applied). A service in CLASS mode runs on
+  its weekly times with `Service.capacity` places; customers book places on
+  `/b/<slug>/book/<serviceId>` (also the salon website and embed pages), which
+  switch to `ClassBooking` only for CLASS services. Booking:
+  `src/lib/life/classes.ts` + `/api/life/classes/*` (locks the service row,
+  so the last place can't be sold twice; tested on a demo, then removed).
+  Owners: Settings → Group classes (`/business/dashboard/classes`). Pay at the
+  class. Not yet: waitlist, class passes, online payment.

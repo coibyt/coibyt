@@ -9,6 +9,8 @@ import { resolveSiteLocale, siteAccess, SITE_BUSINESS_SELECT } from "@/lib/site-
 import { SiteShell } from "@/components/site-shell";
 import { EmbedProviders } from "@/app/embed/providers";
 import { BookingWidget } from "@/components/booking-widget";
+import { ClassBooking } from "@/components/life/class-booking";
+import { sitePrefix } from "@/lib/site-content";
 import { ServiceGallery } from "@/components/service-gallery";
 import { AffiliateCookieSetter } from "@/components/affiliate-cookie-setter";
 
@@ -114,6 +116,18 @@ export default async function SiteBookServicePage({
               </div>
             </div>
 
+            {service.bookingMode === "CLASS" ? (
+              // VaraaAi Life group class: its own booking path (src/lib/life/classes.ts).
+              <ClassBooking
+                serviceId={service.id}
+                priceCents={service.priceCents}
+                currency={service.currency}
+                locale={locale}
+                timezone={booking.timezone}
+                signedIn={false}
+                signInHref={`https://varaaai.com${sitePrefix(locale)}/auth/sign-in?callbackUrl=${encodeURIComponent(`/b/${b.slug}/book/${service.id}`)}`}
+              />
+            ) : (
             <BookingWidget
               businessSlug={slug}
               service={{
@@ -156,6 +170,7 @@ export default async function SiteBookServicePage({
               initialTime={time}
               initialStaffId={staff}
             />
+            )}
           </div>
         </div>
       </EmbedProviders>
