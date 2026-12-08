@@ -1,0 +1,44 @@
+# VaraaAi Life (life.varaaai.com)
+
+Booking for the business types the beauty flow does not fit: restaurants,
+courts and meeting rooms, pet hotels, group classes and at-home services.
+The owner chose the full plan on 2026-12-08.
+
+## Ground rules
+
+- **Beauty booking must not change.** Many customers book every day. Life code
+  lives apart (`src/app/life/`, `src/lib/life/`, `src/components/life/`).
+  The beauty availability path (service + staff + time) is never edited for
+  life features; new logic runs only for services that opt in.
+- **Same app, separate code.** life.varaaai.com is served by the same Next.js
+  app. `src/middleware.ts` rewrites that host to `/life/...`. Login, accounts,
+  VaraPoints, the dashboard and the booking flow stay on varaaai.com.
+  We chose this because hosting was at 76% resources and a second app would
+  risk slowing the beauty site. If life grows, it can move to its own app or
+  domain.
+- **Database: additive only.** Only new tables and nullable or defaulted
+  columns. Write the SQL in `prisma/migrations/`, as in CLAUDE.md.
+- **Ship small and verify each step.** Before any change that touches booking,
+  compare free slots of real beauty salons before and after. They must be
+  identical. Try new features on demo businesses first.
+- estate.varaaai.com (real estate) is reserved for later.
+
+## Phases
+
+1. **Site shell.** Host routing, life homepage, sector pages, guides for owners
+   and customers (vi/en/fi), and a map with only life businesses pinned.
+2. **Booking data.**
+   - `Business.vertical` (default `BEAUTY`).
+   - Resources (table, court, room, kennel) with capacity.
+   - Per-service capacity per slot.
+   - `Booking.partySize`, `Booking.customerAddress`, and an end date for
+     multi-day stays.
+3. **Booking flows**, each on its own path, off unless the business opts in:
+   - Group classes: seats per slot, "3 places left", waitlist.
+   - Courts and rooms: pick a resource.
+   - Restaurants: party size and seats per slot; table map later.
+   - Pet hotel: check-in and check-out, price per night, kennels.
+   - At-home services: address field, service area, travel time.
+4. **Dashboard** for life businesses: calendars per resource, class rosters,
+   occupancy.
+5. **Templates and demos** per sector, and the template library on life.

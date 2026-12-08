@@ -13,7 +13,12 @@ const PREVIEW_BOTS = /facebookexternalhit|facebot|meta-externalagent|zalo|whatsa
 // chrome-less embed/site pages, the /q/ short links printed in QR posters,
 // the /s/ and /c/ short booking links salons send in messages. Files (a dot
 // in the path) are skipped too.
-const SKIP = /^\/(api|trpc|_next|_vercel|embed|site|q\/|s\/|c\/)/;
+const SKIP = /^\/(api|trpc|_next|_vercel|embed|site|life(\/|$)|q\/|s\/|c\/)/;
+
+// VaraaAi Life (docs/LIFE-PLAN.md): restaurants, courts, pet hotels, classes
+// and at-home services, on their own host. Same app, its own pages under
+// /life; nothing below changes for any other host.
+const LIFE_HOST = /^life\.(varaaai\.com|localhost)$/;
 
 // Our own hosts. Any other host may be a salon's own domain (SiteDomain).
 const OWN_HOST = /(^|\.)varaaai\.com$|^localhost$|^127\.0\.0\.1$|^\[::1\]$|hostingersite\.com$|hstgr\.|^\d+\.\d+\.\d+\.\d+$/;
@@ -46,6 +51,16 @@ export default async function middleware(req: NextRequest) {
     .trim()
     .toLowerCase()
     .replace(/^www\./, "");
+  if (LIFE_HOST.test(host)) {
+    if (skipped && !/^\/life(\/|$)/.test(pathname)) return NextResponse.next();
+    // Login, account, dashboard and booking stay on varaaai.com (one account for both).
+    if (/^\/([a-z]{2,3}\/)?(b|booking|account|auth|business|loyalty)(\/|$)/.test(pathname)) {
+      return NextResponse.redirect(`https://varaaai.com${pathname}${req.nextUrl.search}`);
+    }
+    const url = req.nextUrl.clone();
+    url.pathname = pathname.startsWith("/life") ? pathname : `/life${pathname === "/" ? "" : pathname}`;
+    return NextResponse.rewrite(url);
+  }
   if (host && !OWN_HOST.test(host) && !skipped) {
     const slug = await slugForHost(host);
     if (slug) {
