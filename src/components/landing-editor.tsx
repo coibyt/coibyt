@@ -469,6 +469,48 @@ function DesignMiniature({ design, theme }: { design: Design; theme: SiteThemeKe
         <span className="h-20 w-[42%] rounded-[3px]" style={{ background: c("accent"), opacity: 0.6 }} />
       </div>
     );
+  if (design === "CLINIC")
+    return (
+      <div className="flex h-28 items-center gap-3 px-3" style={{ background: c("bg") }}>
+        <span className="flex flex-1 flex-col gap-1.5">
+          <span className="h-2 w-10 rounded-full" style={{ background: c("accent"), opacity: 0.3 }} />
+          <span className="h-2.5 w-full rounded-sm" style={{ background: c("ink") }} />
+          <span className="h-2.5 w-3/4 rounded-sm" style={{ background: c("ink") }} />
+          <span className="mt-1 h-4 w-14 rounded-md" style={{ background: c("accent") }} />
+        </span>
+        <span className="relative h-20 w-[42%] rounded-xl" style={{ background: c("surface"), boxShadow: `inset 0 0 0 1px ${c("line")}` }}>
+          <span className="absolute -bottom-1 -left-2 h-5 w-12 rounded-md" style={{ background: c("card"), boxShadow: `0 0 0 1px ${c("line")}` }} />
+        </span>
+      </div>
+    );
+  if (design === "PRO")
+    return (
+      <div className="flex h-28 flex-col" style={{ background: c("deep") }}>
+        <span className="flex flex-1 gap-3 px-3 pt-3">
+          <span className="flex flex-1 flex-col gap-1.5">
+            <span className="h-2.5 w-full rounded-sm" style={{ background: c("deepInk") }} />
+            <span className="h-2.5 w-2/3 rounded-sm" style={{ background: c("deepInk") }} />
+            <span className="mt-1 h-3.5 w-12 rounded-sm" style={{ background: c("gold") }} />
+          </span>
+          <span className="flex w-[38%] items-end gap-1.5 pb-2">
+            {[0, 1, 2].map((i) => (
+              <span key={i} className="h-5 flex-1 border-t" style={{ borderColor: c("deepInk") }} />
+            ))}
+          </span>
+        </span>
+        <span className="mx-3 h-8 rounded-t-md" style={{ background: c("accent"), opacity: 0.7 }} />
+      </div>
+    );
+  if (design === "SPORT")
+    return (
+      <div className="relative h-28 overflow-hidden" style={{ background: c("deep") }}>
+        <span className="absolute -right-4 top-0 h-full w-10 -skew-x-12" style={{ background: c("accent") }} />
+        <span className="absolute left-3 top-5 h-4 w-24 -skew-x-12" style={{ background: c("deepInk") }} />
+        <span className="absolute left-3 top-11 h-4 w-16 -skew-x-12" style={{ background: c("deepInk") }} />
+        <span className="absolute left-3 top-[4.4rem] h-3.5 w-12" style={{ background: c("accent") }} />
+        <span className="absolute inset-x-0 bottom-0 h-3" style={{ background: c("accent") }} />
+      </div>
+    );
   if (design === "SHOP")
     return (
       <div className="flex h-28 flex-col" style={{ background: c("bg") }}>
