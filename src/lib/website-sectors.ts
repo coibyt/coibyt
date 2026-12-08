@@ -44,6 +44,22 @@ const DEMO_SECTOR: Record<string, Sector> = {
   "paw-market-ha-noi": "pet",
   "aurum-accessories-lahti": "fashion",
   "aurum-accessories-da-nang": "fashion",
+  "bright-smile-dental-vaasa": "health",
+  "bright-smile-dental-ha-noi": "health",
+  "forge-personal-training-espoo": "fitness",
+  "forge-personal-training-sai-gon": "fitness",
+  "nordic-pathway-helsinki": "consulting",
+  "nordic-pathway-ha-noi": "consulting",
+  "bella-beauty-academy-tampere": "education",
+  "bella-beauty-academy-sai-gon": "education",
+  "gloss-garage-oulu": "auto",
+  "gloss-garage-da-nang": "auto",
+  "sparkle-home-cleaning-vantaa": "home",
+  "sparkle-home-cleaning-sai-gon": "home",
+  "lumen-photo-studio-turku": "creative",
+  "lumen-photo-studio-ha-noi": "creative",
+  "clay-wick-workshop-porvoo": "leisure",
+  "clay-wick-workshop-hoi-an": "leisure",
 };
 
 export function sectorOf(slug: string): Sector {

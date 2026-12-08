@@ -15,7 +15,7 @@ function Title({ kicker, title }: { kicker: string; title: string }) {
       <p className="flex items-center gap-2 text-xs font-black uppercase tracking-[0.3em] text-lp-accent">
         <Zap className="h-3.5 w-3.5 fill-current" /> {kicker}
       </p>
-      <h2 className="mt-3 text-[2.5rem] font-black uppercase italic leading-[0.95] tracking-tight text-lp-ink sm:text-7xl">
+      <h2 className="mt-3 text-[2.5rem] font-black uppercase italic leading-[1.08] tracking-tight text-lp-ink sm:text-7xl">
         {head} <span className="text-lp-accent">{tail}</span>
       </h2>
     </Reveal>
@@ -50,7 +50,7 @@ export function SportHome(p: SereneHomeProps) {
                 <span className="skew-x-12">{p.eyebrow}</span>
               </p>
             )}
-            <h1 className="mt-6 text-[3.2rem] font-black uppercase italic leading-[0.9] tracking-tight sm:text-[6.5rem]">{p.title}</h1>
+            <h1 className="mt-6 text-[3.2rem] font-black uppercase italic leading-[1.05] tracking-tight sm:text-[6.5rem]">{p.title}</h1>
             {p.text && <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/80">{p.text}</p>}
             <div className="mt-9 flex flex-wrap gap-3">
               <a href={p.bookHref} className="inline-flex items-center gap-2 bg-lp-accent px-8 py-4 text-sm font-black uppercase tracking-wider text-lp-accent-ink transition-transform hover:-translate-y-0.5">
@@ -155,7 +155,7 @@ export function SportHome(p: SereneHomeProps) {
             </Reveal>
             <Reveal delay={120}>
               <p className="text-xs font-black uppercase tracking-[0.3em] text-lp-accent">{s.aboutEyebrow}</p>
-              {p.intro.title && <h2 className="mt-3 text-[2.5rem] font-black uppercase italic leading-[0.95] sm:text-6xl">{p.intro.title}</h2>}
+              {p.intro.title && <h2 className="mt-3 text-[2.5rem] font-black uppercase italic leading-[1.08] sm:text-6xl">{p.intro.title}</h2>}
               {p.intro.text && <p className="mt-6 whitespace-pre-line text-lg leading-relaxed text-lp-deep-ink/75">{p.intro.text}</p>}
               {p.intro.buttonLabel && (
                 <a href={p.intro.buttonHref} className="mt-8 inline-flex items-center gap-2 bg-lp-accent px-8 py-4 text-sm font-black uppercase tracking-wider text-lp-accent-ink">
