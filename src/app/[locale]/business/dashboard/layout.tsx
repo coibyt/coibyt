@@ -1,3 +1,4 @@
+import { OVERVIEW_HREF, ownerNavGroups } from "@/lib/dashboard-nav-groups";
 import { auth } from "@/auth";
 import { offersStrings } from "@/lib/offers/dashboard-strings";
 import { prisma } from "@/lib/prisma";
@@ -84,7 +85,7 @@ export default async function BusinessDashboardLayout({
   const locked = !(await profileChecklist(business.id)).unlocked;
 
   const links = [
-    { href: "/business/dashboard", label: t("overview") },
+    { href: OVERVIEW_HREF, label: t("overview") },
     ...(team
       ? [{ href: "/business/dashboard/utilities", label: teamStrings(locale).nav, badge: team.chat + team.announcements + team.training + team.support }]
       : []),
@@ -161,7 +162,7 @@ export default async function BusinessDashboardLayout({
 
   return (
     <DashboardShell>
-      <DashboardSidebar links={links} title={t("dashboardTitle")} />
+      <DashboardSidebar links={links} groups={isOwner ? ownerNavGroups(links, locale) : undefined} title={t("dashboardTitle")} />
       <DashboardBody switcher={switcher} branchColor={branchColor}>
         <div key={business.id} className="contents">
           {session?.user?.role === "ADMIN" && (await cookies()).get(ADMIN_ACT_COOKIE)?.value === business.id && (

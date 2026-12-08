@@ -1,6 +1,6 @@
 import { auth } from "@/auth";
 import { getBusinessAccess } from "@/lib/current-business";
-import { Link } from "@/i18n/navigation";
+import { Link, redirect } from "@/i18n/navigation";
 import { formatInTimeZone } from "date-fns-tz";
 import { loadDashboardOverview } from "@/lib/dashboard-overview";
 import { INTL_LOCALES } from "@/lib/money";
@@ -347,10 +347,24 @@ function Avatar({ name, url, size = "h-9 w-9" }: { name: string; url: string | n
   );
 }
 
-export default async function DashboardOverviewPage({ params }: { params: Promise<{ locale: string }> }) {
+export default async function DashboardOverviewPage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ locale: string }>;
+  searchParams: Promise<{ view?: string }>;
+}) {
   const { locale } = await params;
+  const { view } = await searchParams;
   const access = await getBusinessAccess();
   if (!access) return null;
+  // Opening the dashboard lands on the booking calendar, for the owner and
+  // for staff who work with bookings (owner, 2026-12-08); the overview is
+  // its own menu item at ?view=overview.
+  if (view !== "overview" && (access.isOwner || access.permissions.bookings)) {
+    redirect({ href: "/business/dashboard/bookings", locale });
+    return null;
+  }
   const { business } = access;
   // Staff logins without "view everything" see their day, not the money.
   const full = access.isOwner || access.viewOnlyEverywhere;
