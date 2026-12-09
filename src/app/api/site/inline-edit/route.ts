@@ -4,6 +4,7 @@ import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { landingPageSchema } from "@/lib/validations";
 import { restoreLandingBackup, saveLandingBackup } from "@/lib/landing-backup";
+import { formatMoney } from "@/lib/money";
 
 /**
  * "Edit right on the website": the signed-in owner of a salon taps a text or
@@ -51,12 +52,22 @@ async function ownedLanding(slug: string | null) {
 const noStore = { headers: { "Cache-Control": "private, no-store" } };
 
 export async function GET(req: Request) {
-  const owned = await ownedLanding(new URL(req.url).searchParams.get("slug"));
+  const params = new URL(req.url).searchParams;
+  const owned = await ownedLanding(params.get("slug"));
   if (!owned) return NextResponse.json({ error: "FORBIDDEN" }, { status: 403 });
   const { landing } = owned;
+  const lang = params.get("lang") ?? "en";
+  // Services are edited in the dashboard; the page only links each one there.
+  const services = await prisma.service.findMany({
+    where: { businessId: owned.businessId, active: true },
+    orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }],
+    select: { id: true, name: true, durationMin: true, priceCents: true, currency: true },
+  });
   return NextResponse.json(
     {
+      businessId: owned.businessId,
       landingId: landing.id,
+      services: services.map((s) => ({ id: s.id, name: s.name, durationMin: s.durationMin, price: formatMoney(s.priceCents, s.currency, lang) })),
       fields: Object.fromEntries(TEXT_FIELDS.map((f) => [f, landing[f] ?? ""])),
       highlights: landing.highlights.map((h) => ({ id: h.id, title: h.title, description: h.description ?? "", buttonLabel: h.buttonLabel ?? "" })),
       previousAt: landing.previousAt,

@@ -226,6 +226,20 @@ export function ServicesManager({
     setDrawer(true);
   }
 
+  // "Edit this service" from the salon's own website opens ?edit=<serviceId> here.
+  useEffect(() => {
+    if (!canEdit) return;
+    const url = new URL(window.location.href);
+    const id = url.searchParams.get("edit");
+    const s = id && initialServices.find((x) => x.id === id);
+    if (!s) return;
+    startEdit(s);
+    url.searchParams.delete("edit");
+    window.history.replaceState(null, "", url.toString());
+    // Only on arrival; startEdit is stable enough for this one-off.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   function startCreate() {
     setEditingId(null);
     setFormCurrency(defaultCurrency);
