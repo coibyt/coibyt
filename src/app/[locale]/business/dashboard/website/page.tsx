@@ -10,8 +10,10 @@ import { ReadOnlyBanner } from "@/components/read-only-banner";
 import { WebsiteExtrasCard } from "@/components/offers/website-extras-card";
 import { WebsiteLibraryPicker } from "@/components/offers/website-library-picker";
 import { WebsitePlanCard } from "@/components/website-plan-card";
+import { WebsitePagesCard } from "@/components/website-pages-card";
 import { activatePaidPlan, stripeReady } from "@/lib/website-plan-checkout";
 import { CheckCircle2 } from "lucide-react";
+import { safeBack } from "@/lib/site-page-editors";
 
 // "My website": for a salon that started from a website template (its
 // website plan is on). Only what editing that website needs: status and
@@ -22,10 +24,11 @@ export default async function MyWebsitePage({
   searchParams,
 }: {
   params: Promise<{ locale: string }>;
-  searchParams: Promise<{ paid?: string }>;
+  searchParams: Promise<{ paid?: string; back?: string }>;
 }) {
   const { locale } = await params;
-  const { paid } = await searchParams;
+  const { paid, back: rawBack } = await searchParams;
+  const back = safeBack(rawBack);
   const owned = await requireOwnerOrReadOnlyViewer();
   if (!owned) {
     redirect({ href: "/business/dashboard", locale });
@@ -43,7 +46,7 @@ export default async function MyWebsitePage({
       : null;
   const { landing, data } = await loadLandingEditor(owned.businessId);
   if (!landing.planUntil) {
-    redirect({ href: "/business/dashboard/landing", locale });
+    redirect({ href: back ? `/business/dashboard/landing?back=${encodeURIComponent(back)}` : "/business/dashboard/landing", locale });
     return null;
   }
   const library = owned.isOwner ? await listLibraryWebsites() : [];
@@ -64,6 +67,7 @@ export default async function MyWebsitePage({
         </p>
       )}
       <LandingPublishCard slug={business.slug} initialPublished={landing.published} readOnly={!owned.isOwner} />
+      {owned.isOwner && <WebsitePagesCard businessId={owned.businessId} slug={business.slug} locale={locale} />}
       {owned.isOwner && (
         <WebsitePlanCard
           locale={locale}

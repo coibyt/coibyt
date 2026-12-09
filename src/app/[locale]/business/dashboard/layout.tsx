@@ -26,6 +26,8 @@ import { profileChecklist } from "@/lib/profile-completeness";
 import { newWaitlistCount } from "@/lib/waitlist";
 import { academyStrings } from "@/lib/academy/strings";
 import { ownerBranchColors } from "@/lib/branch-colors-server";
+import { Suspense } from "react";
+import { BackToSite } from "@/components/back-to-site";
 
 export default async function BusinessDashboardLayout({
   children,
@@ -204,6 +206,11 @@ export default async function BusinessDashboardLayout({
             </a>
           )}
           {ownerUnverified && <EmailVerifyBanner locale={locale} email={ownerUnverified} className="mb-4" />}
+          {isOwner && (
+            <Suspense fallback={null}>
+              <BackToSite locale={locale} />
+            </Suspense>
+          )}
           {children}
         </div>
       </DashboardBody>

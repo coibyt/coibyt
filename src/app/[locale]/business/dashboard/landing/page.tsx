@@ -8,6 +8,8 @@ import { LandingEditor } from "@/components/landing-editor";
 import { ReadOnlyBanner } from "@/components/read-only-banner";
 import { LandingTemplatePicker } from "@/components/offers/landing-template-picker";
 import { WebsiteExtrasCard } from "@/components/offers/website-extras-card";
+import { WebsitePagesCard } from "@/components/website-pages-card";
+import { safeBack } from "@/lib/site-page-editors";
 
 const INVITE = {
   vi: ["Muốn một website hoàn chỉnh?", "Chọn một website mẫu: thiết kế, chữ, ảnh và dịch vụ có sẵn, bạn chỉ cần sửa lại cho tiệm.", "Xem website mẫu"],
@@ -17,8 +19,15 @@ const INVITE = {
 
 // The salon's own landing page, built section by section. A salon on a
 // website template edits its site on "My website" (/business/dashboard/website).
-export default async function LandingDashboardPage({ params }: { params: Promise<{ locale: string }> }) {
+export default async function LandingDashboardPage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ locale: string }>;
+  searchParams: Promise<{ back?: string }>;
+}) {
   const { locale } = await params;
+  const back = safeBack((await searchParams).back);
   const owned = await requireOwnerOrReadOnlyViewer();
   if (!owned) {
     redirect({ href: "/business/dashboard", locale });
@@ -27,7 +36,7 @@ export default async function LandingDashboardPage({ params }: { params: Promise
   const business = await prisma.business.findUniqueOrThrow({ where: { id: owned.businessId }, select: { slug: true } });
   const { landing, data } = await loadLandingEditor(owned.businessId);
   if (landing.planUntil) {
-    redirect({ href: "/business/dashboard/website", locale });
+    redirect({ href: back ? `/business/dashboard/website?back=${encodeURIComponent(back)}` : "/business/dashboard/website", locale });
     return null;
   }
   const [inviteTitle, inviteText, inviteButton] = INVITE[locale as keyof typeof INVITE] ?? INVITE.en;
@@ -36,6 +45,7 @@ export default async function LandingDashboardPage({ params }: { params: Promise
     <div className="space-y-6">
       {!owned.isOwner && <ReadOnlyBanner locale={locale} />}
       <LandingPublishCard slug={business.slug} initialPublished={landing.published} readOnly={!owned.isOwner} />
+      {owned.isOwner && <WebsitePagesCard businessId={owned.businessId} slug={business.slug} locale={locale} />}
       {owned.isOwner && (
         <section className="flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-[#e8d3a6] bg-gradient-to-br from-[#fbf6ea] to-white p-5 sm:p-6">
           <div className="max-w-xl">
