@@ -5,6 +5,7 @@ import { prisma } from "@/lib/prisma";
 import { postInclude, toFanPost } from "@/lib/fanpage-data";
 import { MAX_POST_IMAGES } from "@/lib/fanpage-strings";
 import { readPostOptions } from "@/lib/fanpage-post-options";
+import { uniquePostSlug } from "@/lib/site-news";
 
 const MAX_IMAGE_BYTES = 5 * 1024 * 1024; // 5MB
 const ALLOWED_IMAGE_TYPES = new Set(["image/jpeg", "image/png", "image/webp", "image/gif"]);
@@ -70,6 +71,9 @@ export async function POST(req: Request) {
       tag: options.tag ?? null,
       ctaType: options.ctaType ?? null,
       pinned: options.pinned ?? false,
+      title: options.title ?? null,
+      excerpt: options.excerpt ?? null,
+      slug: options.title ? await uniquePostSlug(owned.businessId, options.title) : null,
       publishAt,
       images: { create: imageRows },
     },

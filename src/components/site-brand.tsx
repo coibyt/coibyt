@@ -1,12 +1,13 @@
 import Image from "next/image";
 import { siteStrings } from "@/lib/site-content";
 import { siteExtraStrings } from "@/lib/site-extra-strings";
+import { newsStrings } from "@/lib/site-news";
 
-export type SiteNavKey = "home" | "services" | "offers" | "shop" | "booking" | "about" | "contact";
+export type SiteNavKey = "home" | "services" | "offers" | "shop" | "booking" | "news" | "about" | "contact";
 
 /** `hasShop`: the salon sells products, so the menu links to its shop.
- * `hasOffers`: it has published offer pages. */
-export function siteNavLinks(locale: string, slug: string, hasShop = false, hasOffers = false) {
+ * `hasOffers`: it has published offer pages. `hasNews`: it has posted news. */
+export function siteNavLinks(locale: string, slug: string, hasShop = false, hasOffers = false, hasNews = false) {
   const s = siteStrings(locale);
   const x = siteExtraStrings(locale);
   // These are all /site/* pages themselves — they live outside the
@@ -20,6 +21,7 @@ export function siteNavLinks(locale: string, slug: string, hasShop = false, hasO
     ...(hasOffers ? [{ key: "offers" as const, label: x.navOffers, href: `/site/${slug}/offers?locale=${locale}` }] : []),
     ...(hasShop ? [{ key: "shop" as const, label: s.navShop, href: `/site/${slug}/shop?locale=${locale}` }] : []),
     { key: "booking" as const, label: s.navBooking, href: `/site/${slug}/booking?locale=${locale}` },
+    ...(hasNews ? [{ key: "news" as const, label: newsStrings(locale).nav, href: `/site/${slug}/news?locale=${locale}` }] : []),
     { key: "about" as const, label: s.navAbout, href: `/site/${slug}/about?locale=${locale}` },
     { key: "contact" as const, label: s.navContact, href: `/site/${slug}/contact?locale=${locale}` },
   ];

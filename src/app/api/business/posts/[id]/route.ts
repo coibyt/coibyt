@@ -4,11 +4,12 @@ import { requireOwnerOnly } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
 import { postInclude, toFanPost } from "@/lib/fanpage-data";
 import { readPostOptions } from "@/lib/fanpage-post-options";
+import { uniquePostSlug } from "@/lib/site-news";
 
 async function ownedPost(id: string) {
   const owned = await requireOwnerOnly();
   if (!owned) return { error: NextResponse.json({ error: "FORBIDDEN" }, { status: 403 }) };
-  const post = await prisma.post.findUnique({ where: { id }, select: { businessId: true, content: true, videoUrl: true } });
+  const post = await prisma.post.findUnique({ where: { id }, select: { businessId: true, content: true, videoUrl: true, title: true } });
   if (!post || post.businessId !== owned.businessId) {
     return { error: NextResponse.json({ error: "NOT_FOUND" }, { status: 404 }) };
   }
@@ -38,10 +39,16 @@ export async function PATCH(
     return NextResponse.json({ error: "EMPTY_POST" }, { status: 400 });
   }
 
+  // A new heading gets a matching address; no heading, no article address.
+  const slug =
+    options.title === undefined || options.title === found.post.title
+      ? {}
+      : { slug: options.title ? await uniquePostSlug(found.post.businessId, options.title, id) : null };
+
   const session = await auth();
   const post = await prisma.post.update({
     where: { id },
-    data: { ...options, ...(content !== undefined ? { content } : {}) },
+    data: { ...options, ...slug, ...(content !== undefined ? { content } : {}) },
     include: postInclude(session?.user?.id ?? null),
   });
   return NextResponse.json({ post: toFanPost(post) });

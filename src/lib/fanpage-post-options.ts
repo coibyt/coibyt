@@ -4,7 +4,10 @@ import { toYoutubeEmbedUrl } from "@/lib/youtube";
 /** The optional fields a post can be created or edited with; `error` when
  * one of them is invalid. */
 export function readPostOptions(form: FormData) {
-  const out: { tag?: string | null; ctaType?: string | null; pinned?: boolean; publishAt?: Date; videoUrl?: string | null } = {};
+  const out: { tag?: string | null; ctaType?: string | null; pinned?: boolean; publishAt?: Date; videoUrl?: string | null; title?: string | null; excerpt?: string | null } = {};
+  // An article heading and summary for the website's News page (optional).
+  if (form.has("title")) out.title = String(form.get("title") ?? "").replace(/\s+/g, " ").trim().slice(0, 200) || null;
+  if (form.has("excerpt")) out.excerpt = String(form.get("excerpt") ?? "").replace(/\s+/g, " ").trim().slice(0, 300) || null;
   if (form.has("tag")) {
     const v = form.get("tag");
     if (v && !isPostTag(v)) return { error: "INVALID_TAG" as const };

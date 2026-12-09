@@ -5,6 +5,10 @@ import { prisma } from "@/lib/prisma";
 export interface FanPost {
   id: string;
   content: string | null;
+  /** Article heading and summary for the website's News page. */
+  title: string | null;
+  excerpt: string | null;
+  slug: string | null;
   videoUrl: string | null;
   imageIds: string[];
   tag: string | null;
@@ -46,6 +50,9 @@ export function toFanPost(p: PostWithInclude): FanPost {
   return {
     id: p.id,
     content: p.content,
+    title: p.title,
+    excerpt: p.excerpt,
+    slug: p.slug,
     videoUrl: p.videoUrl,
     imageIds: p.images.map((i) => i.id),
     tag: p.tag,

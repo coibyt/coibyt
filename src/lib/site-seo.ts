@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import { prisma } from "@/lib/prisma";
 import { siteStrings } from "@/lib/site-content";
 import { siteExtraStrings } from "@/lib/site-extra-strings";
+import { newsStrings } from "@/lib/site-news";
 import { resolveSiteLocale } from "@/lib/site-page";
 import { categoryName } from "@/lib/category-names";
 import { SITE, absoluteUrl, metaDescription } from "@/lib/seo";
 
-export type SitePageKey = "home" | "services" | "offers" | "shop" | "booking" | "about" | "contact";
+export type SitePageKey = "home" | "services" | "offers" | "shop" | "booking" | "news" | "about" | "contact";
 
 const PATH: Record<SitePageKey, string> = {
   home: "",
@@ -14,6 +15,7 @@ const PATH: Record<SitePageKey, string> = {
   offers: "/offers",
   shop: "/shop",
   booking: "/booking",
+  news: "/news",
   about: "/about",
   contact: "/contact",
 };
@@ -48,6 +50,7 @@ export async function siteMetadata(slug: string, rawLocale: string | undefined, 
     offers: siteExtraStrings(locale).offersTitle,
     shop: s.navShop,
     booking: s.bookingPageTitle,
+    news: newsStrings(locale).title,
     about: s.aboutPageTitle,
     contact: s.contactPageTitle,
   };
@@ -58,6 +61,7 @@ export async function siteMetadata(slug: string, rawLocale: string | undefined, 
     offers: siteExtraStrings(locale).offersText,
     shop: siteExtraStrings(locale).shopText,
     booking: s.bookingPageSubtitleFallback,
+    news: newsStrings(locale).subtitle,
     about: s.aboutPageSubtitleFallback,
     contact: s.contactPageSubtitleFallback,
   };

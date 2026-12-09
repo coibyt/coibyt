@@ -64,6 +64,7 @@ export function SiteShell({
   const wa = whatsAppHref(business.whatsapp);
   const hasShop = business._count.products > 0;
   const hasOffers = business._count.offerPages > 0;
+  const hasNews = business._count.posts > 0;
   const address = siteAddress(business);
   const { status, label } = siteStatusLabel(locale, business);
   const bookingHref = bookHref ?? `/site/${business.slug}/booking?locale=${locale}`;
@@ -89,6 +90,7 @@ export function SiteShell({
         statusOpen={!!status?.open}
         hasShop={hasShop}
         hasOffers={hasOffers}
+        hasNews={hasNews}
       />
 
       <main>{children}</main>
@@ -108,6 +110,7 @@ export function SiteShell({
         branches={branches}
         hasShop={hasShop}
         hasOffers={hasOffers}
+        hasNews={hasNews}
         tier={websiteTier(business.landingPage?.planUntil)}
       />
 

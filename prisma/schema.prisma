@@ -1684,6 +1684,11 @@ model Post {
   tag        String?  @db.VarChar(20)
   // A button under the post: BOOK, SHOP or CALL. Null = none.
   ctaType    String?  @db.VarChar(16)
+  // Set for a full article on the salon's website (News): its heading, its
+  // address /site/<salon>/news/<slug> and a summary for Google and shares.
+  title      String?  @db.VarChar(200)
+  slug       String?  @db.VarChar(160)
+  excerpt    String?  @db.VarChar(300)
   // When customers start seeing the post — later than createdAt for a
   // scheduled post. Feeds sort by it.
   publishAt  DateTime @default(now())
@@ -1694,6 +1699,7 @@ model Post {
   comments PostComment[]
   likes    PostLike[]
 
+  @@unique([businessId, slug])
   @@index([businessId, createdAt])
   @@index([businessId, publishAt])
 }

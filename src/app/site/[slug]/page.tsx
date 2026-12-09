@@ -21,6 +21,8 @@ import { getShopProducts } from "@/lib/shop-data";
 import { ShopProductCard } from "@/components/shop-product-card";
 import { EmbedProviders } from "@/app/embed/providers";
 import { siteExtraStrings } from "@/lib/site-extra-strings";
+import { getSiteNews } from "@/lib/site-news";
+import { SiteLatestNews } from "@/components/site-latest-news";
 
 const HERO_SLIDE_SLOTS = ["hero-slide-0", "hero-slide-1", "hero-slide-2", "hero-slide-3", "hero-slide-4"];
 const STAT_COLS: Record<number, string> = { 1: "sm:grid-cols-1", 2: "sm:grid-cols-2", 3: "sm:grid-cols-3", 4: "sm:grid-cols-4" };
@@ -102,6 +104,7 @@ export default async function BusinessSitePage({
   ]);
   // The Shop design shows its own product grid at the top instead.
   const featured = shopFirst ? [] : shopProducts.slice(0, 4);
+  const latestNews = await getSiteNews(b.id, 3);
 
   const imageUrl = (slot: string) => {
     const img = landing.images.find((i) => i.slot === slot);
@@ -194,6 +197,8 @@ export default async function BusinessSitePage({
           </div>
         </section>
       )}
+
+      <SiteLatestNews posts={latestNews} slug={slug} locale={locale} />
 
       <SiteCta locale={locale} slug={slug} phone={b.phone} />
     </>

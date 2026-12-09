@@ -312,6 +312,7 @@ export function FanpagePostCard({
         </div>
       )}
 
+      {post.title && <h3 className="px-5 pt-3 text-lg font-bold leading-snug text-lp-ink">{post.title}</h3>}
       {post.content && (
         <div className="px-5 pt-3">
           <p className={`whitespace-pre-line text-[15px] leading-relaxed text-lp-ink ${long && !expanded ? "line-clamp-6" : ""}`}>{post.content}</p>

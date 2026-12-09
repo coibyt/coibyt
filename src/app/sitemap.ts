@@ -68,9 +68,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         },
         posts: {
           where: { publishAt: { lte: now } },
-          select: { publishAt: true, updatedAt: true, images: { select: { id: true }, take: 3 } },
+          select: { id: true, slug: true, publishAt: true, updatedAt: true, images: { select: { id: true }, take: 3 } },
           orderBy: { publishAt: "desc" },
-          take: 10,
+          take: 50,
         },
         services: { where: { active: true }, select: { updatedAt: true }, orderBy: { updatedAt: "desc" }, take: 1 },
         reviews: { where: { status: "APPROVED" }, select: { createdAt: true }, orderBy: { createdAt: "desc" }, take: 1 },
@@ -127,6 +127,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           priority,
           ...(path === "" && b.coverUrl ? { images: [absoluteUrl(b.coverUrl)!] } : {}),
         });
+      }
+      // News: the list and one page per post (the newest ones).
+      if (b.posts.length > 0) {
+        salonEntries.push({ url: `${SITE}/site/${b.slug}/news`, ...(postsAt ? { lastModified: postsAt } : {}), changeFrequency: "daily", priority: 0.6 });
+        for (const p of b.posts) {
+          salonEntries.push({
+            url: `${SITE}/site/${b.slug}/news/${encodeURIComponent(p.slug ?? p.id)}`,
+            lastModified: latest(p.publishAt, p.updatedAt) ?? p.updatedAt,
+            changeFrequency: "monthly",
+            priority: 0.6,
+            ...(p.images[0] ? { images: [absoluteUrl(`/api/posts/images/${p.images[0].id}`)!] } : {}),
+          });
+        }
       }
     }
 

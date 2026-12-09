@@ -60,6 +60,7 @@ export function SiteFooter({
   branches,
   hasShop = false,
   hasOffers = false,
+  hasNews = false,
   tier = "LEGACY",
 }: {
   locale: string;
@@ -78,6 +79,7 @@ export function SiteFooter({
   /** Website plan: only FREE shows the VaraaAi badge (old salons are Pro for good). */
   tier?: WebsiteTier;
   hasOffers?: boolean;
+  hasNews?: boolean;
 }) {
   const s = siteStrings(locale);
   const prefix = sitePrefix(locale);
@@ -117,7 +119,7 @@ export function SiteFooter({
           <div>
             <p className={heading}>{s.quickLinks}</p>
             <ul className="space-y-3 text-sm">
-              {siteNavLinks(locale, slug, hasShop, hasOffers).map((l) => (
+              {siteNavLinks(locale, slug, hasShop, hasOffers, hasNews).map((l) => (
                 <li key={l.key}>
                   <a href={l.href} className="transition-colors hover:text-lp-deep-ink">
                     {l.label}
