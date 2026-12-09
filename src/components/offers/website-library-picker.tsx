@@ -8,7 +8,7 @@ import type { LibraryCategory, LibraryParts, LibraryWebsite } from "@/lib/websit
 const S = {
   vi: {
     regions: { vn: "Việt Nam", eu: "Châu Âu" },
-    categories: { hair: "Tóc & barber", nails: "Nail", beauty: "Da, spa & massage", health: "Sức khỏe & mẹ bé", pets: "Thú cưng", learning: "Học & trải nghiệm", other: "Dịch vụ khác" } as Record<LibraryCategory, string>,
+    categories: { hair: "Tóc & barber", nails: "Nail", beauty: "Da, spa & massage", health: "Sức khỏe & mẹ bé", dining: "Nhà hàng & quán ăn", sports: "Sân thể thao & phòng", home: "Dịch vụ tại nhà", pets: "Thú cưng", learning: "Học & trải nghiệm", other: "Dịch vụ khác" } as Record<LibraryCategory, string>,
     hint: "Bấm vào một nhóm để xem các mẫu.",
     title: "Thư viện website mẫu",
     text: "Website hoàn chỉnh dựng sẵn: giao diện, chữ, ảnh, dịch vụ, sản phẩm và ưu đãi. Chọn một mẫu, tích phần bạn muốn lấy, rồi sửa lại theo tiệm mình. Tên mẫu được thay bằng tên tiệm của bạn.",
@@ -35,7 +35,7 @@ const S = {
   },
   en: {
     regions: { vn: "Vietnam", eu: "Europe" },
-    categories: { hair: "Hair & barbers", nails: "Nails", beauty: "Skin, spa & massage", health: "Health & family", pets: "Pets", learning: "Classes & experiences", other: "Other services" } as Record<LibraryCategory, string>,
+    categories: { hair: "Hair & barbers", nails: "Nails", beauty: "Skin, spa & massage", health: "Health & family", dining: "Restaurants & cafés", sports: "Courts & rooms", home: "At-home services", pets: "Pets", learning: "Classes & experiences", other: "Other services" } as Record<LibraryCategory, string>,
     hint: "Tap a group to see its templates.",
     title: "Website template library",
     text: "Complete ready-made websites: design, texts, photos, services, products and offers. Pick one, tick what you want to take, then edit it for your salon. The template's name is replaced with your salon's name.",
@@ -62,7 +62,7 @@ const S = {
   },
   fi: {
     regions: { vn: "Vietnam", eu: "Eurooppa" },
-    categories: { hair: "Hiukset & parturit", nails: "Kynnet", beauty: "Iho, spa & hieronta", health: "Terveys & perhe", pets: "Lemmikit", learning: "Kurssit & elämykset", other: "Muut palvelut" } as Record<LibraryCategory, string>,
+    categories: { hair: "Hiukset & parturit", nails: "Kynnet", beauty: "Iho, spa & hieronta", health: "Terveys & perhe", dining: "Ravintolat & kahvilat", sports: "Kentät & tilat", home: "Kotipalvelut", pets: "Lemmikit", learning: "Kurssit & elämykset", other: "Muut palvelut" } as Record<LibraryCategory, string>,
     hint: "Napauta ryhmää nähdäksesi sen pohjat.",
     title: "Valmiiden sivustojen kirjasto",
     text: "Valmiit kokonaiset sivustot: ulkoasu, tekstit, kuvat, palvelut, tuotteet ja tarjoukset. Valitse pohja, rastita mitä otat mukaan ja muokkaa omaksesi. Pohjan nimi vaihdetaan liikkeesi nimeksi.",

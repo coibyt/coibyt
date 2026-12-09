@@ -23,7 +23,7 @@ export type LibraryWebsite = {
 };
 
 /** Shelves of the template library, in display order. */
-export const LIBRARY_CATEGORIES = ["hair", "nails", "beauty", "health", "pets", "learning", "other"] as const;
+export const LIBRARY_CATEGORIES = ["hair", "nails", "beauty", "health", "dining", "sports", "home", "pets", "learning", "other"] as const;
 export type LibraryCategory = (typeof LIBRARY_CATEGORIES)[number];
 
 // Demo websites by slug prefix (each has a Finnish-city and a Vietnamese twin).
@@ -45,6 +45,9 @@ const CATEGORY_BY_PREFIX: [string, LibraryCategory][] = [
   ["bella-beauty-academy", "learning"],
   ["nordic-pathway", "learning"],
   ["clay-wick-workshop", "learning"],
+  ["olive-ember-bistro", "dining"],
+  ["smash-point-courts", "sports"],
+  ["sparkle-home-cleaning", "home"],
 ];
 
 export function libraryCategory(slug: string): LibraryCategory {
@@ -256,8 +259,22 @@ export async function applyLibraryWebsite(businessId: string, demoSlug: string, 
     const services = await prisma.service.findMany({
       where: { businessId: demo.id, active: true },
       orderBy: { sortOrder: "asc" },
-      include: { images: { orderBy: { sortOrder: "asc" } } },
+      include: {
+        images: { orderBy: { sortOrder: "asc" } },
+        resources: { select: { resource: { select: { name: true, kind: true, capacity: true } } } },
+        classSchedules: { where: { active: true }, select: { weekday: true, startMinute: true } },
+      },
     });
+    // VaraaAi Life templates (tables, courts, pet hotel, classes, at-home):
+    // the salon gets the same kind of business and the same booking modes,
+    // so the copied services can be booked right away.
+    const lifeDemo = await prisma.business.findUnique({ where: { id: demo.id }, select: { vertical: true } });
+    if (lifeDemo && lifeDemo.vertical !== "BEAUTY") {
+      await prisma.business.updateMany({ where: { id: businessId, vertical: "BEAUTY" }, data: { vertical: lifeDemo.vertical } });
+    }
+    const resourceIdByName = new Map(
+      (await prisma.resource.findMany({ where: { businessId }, select: { id: true, name: true } })).map((r) => [key(r.name), r.id]),
+    );
     for (const s of services) {
       if (serviceIdByName.has(key(s.name))) {
         result.skipped++;
@@ -275,9 +292,24 @@ export async function applyLibraryWebsite(businessId: string, demoSlug: string, 
           priceCents: s.priceCents,
           currency: salon.defaultCurrency,
           sortOrder: order++,
+          bookingMode: s.bookingMode,
+          capacity: s.capacity,
+          maxPartySize: s.maxPartySize,
+          atCustomerAddress: s.atCustomerAddress,
           images: { create: s.images.map((i) => ({ imageData: i.imageData, imageMimeType: i.imageMimeType, sortOrder: i.sortOrder })) },
         },
       });
+      for (const { resource } of s.resources) {
+        let rid = resourceIdByName.get(key(resource.name));
+        if (!rid) {
+          rid = (await prisma.resource.create({ data: { businessId, name: resource.name, kind: resource.kind, capacity: resource.capacity, sortOrder: resourceIdByName.size } })).id;
+          resourceIdByName.set(key(resource.name), rid);
+        }
+        await prisma.resourceService.create({ data: { resourceId: rid, serviceId: ns.id } });
+      }
+      if (s.classSchedules.length) {
+        await prisma.classSchedule.createMany({ data: s.classSchedules.map((c) => ({ businessId, serviceId: ns.id, weekday: c.weekday, startMinute: c.startMinute })) });
+      }
       serviceIdByName.set(key(s.name), ns.id);
       result.services++;
     }

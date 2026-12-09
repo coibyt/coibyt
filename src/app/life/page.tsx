@@ -12,6 +12,9 @@ import {
   mainSite,
   resolveLifeLocale,
 } from "@/components/life/life-chrome";
+import { LifePlaces } from "@/components/life/life-places";
+import { SECTOR_VERTICAL, lifePlaces } from "@/lib/life/places";
+import type { LifeSectorKey } from "@/lib/life/strings";
 
 type Props = { searchParams: Promise<{ locale?: string }> };
 
@@ -29,6 +32,8 @@ export default async function LifeHome({ searchParams }: Props) {
   const locale = await resolveLifeLocale(searchParams);
   const s = lifeStrings(locale);
   const main = mainSite(locale);
+  const places = await lifePlaces(locale, undefined, 9);
+  const sectorOf = (v: string) => (Object.keys(SECTOR_VERTICAL) as LifeSectorKey[]).find((k) => SECTOR_VERTICAL[k] === v);
 
   return (
     <>
@@ -117,6 +122,27 @@ export default async function LifeHome({ searchParams }: Props) {
           </article>
         </div>
       </section>
+
+      {places.length > 0 && (
+        <section id="places" className="container scroll-mt-20 pb-20 md:pb-24">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#b08a3e]">
+            {locale === "vi" ? "Đặt ngay" : locale === "fi" ? "Varaa nyt" : "Book now"}
+          </p>
+          <h2 className="mt-3 font-serif text-3xl font-semibold sm:text-4xl">
+            {locale === "vi" ? "Địa điểm trên VaraaAi Life" : locale === "fi" ? "Paikat VaraaAi Lifessa" : "Places on VaraaAi Life"}
+          </h2>
+          <div className="mt-8">
+            <LifePlaces
+              places={places}
+              locale={locale}
+              sectorName={(p) => {
+                const k = sectorOf(p.vertical);
+                return k ? s.sectors[k].name : "";
+              }}
+            />
+          </div>
+        </section>
+      )}
 
       <section id="how" className="scroll-mt-20 border-y border-ink-100 bg-white py-20 md:py-24">
         <div className="container">

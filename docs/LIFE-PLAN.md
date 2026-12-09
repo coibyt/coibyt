@@ -101,3 +101,16 @@ The owner chose the full plan on 2026-12-08.
   (also at the top of the note so existing views show it). Owners:
   Services & Sales -> At-home services: toggle per service, next 14 days of
   visits with addresses and directions.
+- 2026-12-10: Life demos and templates. Demo businesses per sector, with
+  `vertical` set: Olive & Ember Bistro (DINING, Helsinki / Hà Nội, PARTY
+  tables), Smash Point Courts (COURTS, Espoo / Sài Gòn, 6 courts + party
+  room), Happy Paws (PET_HOTEL, added a STAY service), Clay & Wick
+  (CLASSES, 2 class services with weekly sessions), Sparkle Home Cleaning
+  (AT_HOME, every service at the client's address). Template library has
+  shelves dining / sports / home; copying a Life template now keeps
+  bookingMode, capacity, max party, at-home, resources and class times, and
+  gives a BEAUTY salon the template's vertical.
+- 2026-12-10: Life directory. life.varaaai.com home shows "Places on
+  VaraaAi Life" and each sector page lists its bookable businesses
+  (`src/lib/life/places.ts`), visitor's country first, samples marked; the
+  sector badge now says "Book online now".

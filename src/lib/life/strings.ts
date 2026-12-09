@@ -75,7 +75,7 @@ const vi: LifeStrings = {
   sectorsKicker: "Các ngành",
   sectorsTitle: "Những gì bạn sẽ đặt được trên Life",
   sectorsText: "Chúng tôi đang mở từng ngành, bắt đầu với các doanh nghiệp đăng ký sớm.",
-  soon: "Sắp mở",
+  soon: "Đã mở đặt online",
   sectors: {
     dining: { name: "Nhà hàng & quán cà phê", text: "Chọn số người và giờ, nhà hàng nhận bàn ngay.", examples: "Nhà hàng · Quán cà phê · Quán bar" },
     courts: { name: "Sân thể thao & phòng họp", text: "Xem sân hoặc phòng còn trống và đặt theo giờ.", examples: "Cầu lông · Tennis · Pickleball · Phòng họp" },
@@ -133,7 +133,7 @@ const en: LifeStrings = {
   sectorsKicker: "Categories",
   sectorsTitle: "What you will be able to book on Life",
   sectorsText: "We are opening one category at a time, starting with the businesses that join early.",
-  soon: "Coming soon",
+  soon: "Book online now",
   sectors: {
     dining: { name: "Restaurants & cafés", text: "Pick the party size and time, and your table is confirmed.", examples: "Restaurants · Cafés · Bars" },
     courts: { name: "Courts & meeting rooms", text: "See which court or room is free and book by the hour.", examples: "Badminton · Tennis · Padel · Meeting rooms" },
@@ -191,7 +191,7 @@ const fi: LifeStrings = {
   sectorsKicker: "Kategoriat",
   sectorsTitle: "Mitä Lifessa voi pian varata",
   sectorsText: "Avaamme kategorian kerrallaan, ensin aikaisin liittyneille yrityksille.",
-  soon: "Tulossa",
+  soon: "Varattavissa nyt",
   sectors: {
     dining: { name: "Ravintolat & kahvilat", text: "Valitse henkilömäärä ja aika, pöytä vahvistetaan heti.", examples: "Ravintolat · Kahvilat · Baarit" },
     courts: { name: "Kentät & kokoustilat", text: "Näe vapaat kentät ja tilat ja varaa tunneittain.", examples: "Sulkapallo · Tennis · Padel · Kokoustilat" },

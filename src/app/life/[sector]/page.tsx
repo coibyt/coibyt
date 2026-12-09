@@ -13,6 +13,8 @@ import {
   mainSite,
   resolveLifeLocale,
 } from "@/components/life/life-chrome";
+import { LifePlaces } from "@/components/life/life-places";
+import { SECTOR_VERTICAL, lifePlaces } from "@/lib/life/places";
 
 type Props = { params: Promise<{ sector: string }>; searchParams: Promise<{ locale?: string }> };
 
@@ -36,6 +38,7 @@ export default async function LifeSectorPage({ params, searchParams }: Props) {
   const s = lifeStrings(locale);
   const p = sectorPage(locale, key);
   const Icon = SECTOR_ICON[key];
+  const places = await lifePlaces(locale, SECTOR_VERTICAL[key]);
   const apply = `${mainSite(locale)}/business/apply`;
   const faqLd = {
     "@context": "https://schema.org",
@@ -79,6 +82,18 @@ export default async function LifeSectorPage({ params, searchParams }: Props) {
               </a>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section id="places" className="container scroll-mt-20 pt-16 md:pt-20">
+        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#b08a3e]">
+          {locale === "vi" ? "Đặt ngay" : locale === "fi" ? "Varaa nyt" : "Book now"}
+        </p>
+        <h2 className="mt-3 font-serif text-3xl font-semibold">
+          {locale === "vi" ? `${s.sectors[key].name} trên VaraaAi` : locale === "fi" ? `${s.sectors[key].name} VaraaAi:ssa` : `${s.sectors[key].name} on VaraaAi`}
+        </h2>
+        <div className="mt-8">
+          <LifePlaces places={places} locale={locale} />
         </div>
       </section>
 
