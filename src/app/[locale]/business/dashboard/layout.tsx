@@ -3,6 +3,7 @@ import { EmailVerifyBanner } from "@/components/email-verify-banner";
 import { auth } from "@/auth";
 import { offersStrings } from "@/lib/offers/dashboard-strings";
 import { prisma } from "@/lib/prisma";
+import { FEATURE_HREF, LIFE_FEATURES, visibleLifeFeatures } from "@/lib/life/features";
 import { ADMIN_ACT_COOKIE, getBusinessAccess, listOwnedBusinesses } from "@/lib/current-business";
 import { cookies } from "next/headers";
 import { BranchSwitcher } from "@/components/branch-switcher";
@@ -92,6 +93,9 @@ export default async function BusinessDashboardLayout({
           .findUnique({ where: { id: session.user.id }, select: { email: true, emailVerified: true } })
           .then((u) => (u && !u.emailVerified ? u.email : null))
       : null;
+  // VaraaAi Life pages only for the salon's own sector, the ones it turned
+  // on in Settings and the ones it already uses (src/lib/life/features.ts).
+  const lifeOn = await visibleLifeFeatures(business.id);
   const onWebsitePlan = !!(await prisma.landingPage.findUnique({ where: { businessId: business.id }, select: { planUntil: true } }))?.planUntil;
 
   const links = [
@@ -162,14 +166,16 @@ export default async function BusinessDashboardLayout({
     ...(isOwner || permissions.hours
       ? [{ href: "/business/dashboard/hours", label: t("hours") }]
       : []),
-    // VaraaAi Life: restaurant tables and group classes.
+    // VaraaAi Life pages, filtered by lifeOn above.
     ...(isOwner || permissions.services
       ? [
-          { href: "/business/dashboard/tables", label: locale === "vi" ? "Đặt bàn" : locale === "fi" ? "Pöytävaraukset" : "Table bookings" },
-          { href: "/business/dashboard/courts", label: locale === "vi" ? "Sân & phòng" : locale === "fi" ? "Kentät & tilat" : "Courts & rooms" },
-          { href: "/business/dashboard/stays", label: locale === "vi" ? "Khách sạn thú cưng" : locale === "fi" ? "Lemmikkihoitola" : "Pet hotel" },
-          { href: "/business/dashboard/at-home", label: locale === "vi" ? "Dịch vụ tại nhà" : locale === "fi" ? "Kotikäynnit" : "At-home services" },
-          { href: "/business/dashboard/classes", label: locale === "vi" ? "Lớp nhóm" : locale === "fi" ? "Ryhmätunnit" : "Group classes" },
+          ...[
+            { href: "/business/dashboard/tables", label: locale === "vi" ? "Đặt bàn" : locale === "fi" ? "Pöytävaraukset" : "Table bookings" },
+            { href: "/business/dashboard/courts", label: locale === "vi" ? "Sân & phòng" : locale === "fi" ? "Kentät & tilat" : "Courts & rooms" },
+            { href: "/business/dashboard/stays", label: locale === "vi" ? "Khách sạn thú cưng" : locale === "fi" ? "Lemmikkihoitola" : "Pet hotel" },
+            { href: "/business/dashboard/at-home", label: locale === "vi" ? "Dịch vụ tại nhà" : locale === "fi" ? "Kotikäynnit" : "At-home services" },
+            { href: "/business/dashboard/classes", label: locale === "vi" ? "Lớp nhóm" : locale === "fi" ? "Ryhmätunnit" : "Group classes" },
+          ].filter((l) => LIFE_FEATURES.some((f) => FEATURE_HREF[f] === l.href && lifeOn.has(f))),
         ]
       : []),
     ...(isOwner || permissions.reviews

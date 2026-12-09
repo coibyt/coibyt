@@ -15,6 +15,8 @@ import { BusinessProfileCard } from "@/components/business-profile-card";
 import { AccountSettingsCard } from "@/components/account-settings-card";
 import { AppearanceCard } from "@/components/appearance-card";
 import { BranchColorsCard } from "@/components/branch-colors-card";
+import { LifeFeaturesCard } from "@/components/life/life-features-card";
+import { LIFE_FEATURES, parseLifeFeatures, sectorFeature, visibleLifeFeatures } from "@/lib/life/features";
 import { StaffNotificationsCard } from "@/components/staff-notifications-card";
 import { SettingsHero, SettingsNav, SettingsSection } from "@/components/settings-shell";
 import { siteSerif } from "@/lib/site-fonts";
@@ -34,6 +36,10 @@ export default async function BusinessSettingsPage({
   }
   const S = settingsStrings(locale);
   const business = await prisma.business.findUniqueOrThrow({ where: { id: owned.businessId } });
+  const lifeChosen = parseLifeFeatures(business.lifeFeatures);
+  const lifeSector = sectorFeature(business.vertical);
+  // In use = shown for a reason other than the owner's own choice.
+  const lifeInUse = [...(await visibleLifeFeatures(business.id))].filter((f) => f !== lifeSector && !lifeChosen.includes(f));
 
   const session = await auth();
   const allBranches = session?.user ? await listOwnedBusinesses(session.user.id) : [];
@@ -122,6 +128,7 @@ export default async function BusinessSettingsPage({
                 onTimePoints: business.onTimePoints,
               }}
             />
+            <LifeFeaturesCard locale={locale} all={LIFE_FEATURES} chosen={lifeChosen} sector={lifeSector} inUse={lifeInUse} />
           </SettingsSection>
 
           <SettingsSection id="payments" locale={locale}>

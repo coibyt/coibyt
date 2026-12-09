@@ -353,6 +353,8 @@ model Business {
   // VaraaAi Life (docs/LIFE-PLAN.md): the kind of business. Everything that
   // exists today is BEAUTY; Life pages and maps show only the others.
   vertical BusinessVertical @default(BEAUTY)
+  // Extra Life features turned on in Settings (src/lib/life/features.ts).
+  lifeFeatures String? @db.VarChar(100)
 
   // Set once, at signup, when this salon came in through a platform
   // affiliate's referral link (see PlatformAffiliate and

@@ -114,3 +114,8 @@ The owner chose the full plan on 2026-12-08.
   VaraaAi Life" and each sector page lists its bookable businesses
   (`src/lib/life/places.ts`), visitor's country first, samples marked; the
   sector badge now says "Book online now".
+- 2026-12-10: dashboard menu by sector. The Life pages (tables, courts,
+  pet hotel, at-home, classes) show only for the business's own sector,
+  the extras it turned on in Settings > Booking > "Extra features"
+  (`Business.lifeFeatures`, comma list) and any it already uses. A beauty
+  salon sees none of them by default. `src/lib/life/features.ts`.
