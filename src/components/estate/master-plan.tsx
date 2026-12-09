@@ -157,6 +157,8 @@ export function MasterPlan({
   }, [selectedId]);
 
   const labels = view.w < W * 0.55 || big;
+  // The demo's drawn site plan; real projects show their uploaded plan picture.
+  const decor = !plan.mapImageId && plan.amenities.length > 0;
   const now = Date.now();
 
   return (
@@ -196,6 +198,8 @@ export function MasterPlan({
           </filter>
         </defs>
 
+        {decor ? (
+          <>
         {/* land and roads */}
         <rect x="0" y="0" width={W} height={H} fill="#e9ecdf" />
         <rect x="40" y="40" width={W - 80} height="830" rx="26" fill="#f6f4ee" />
@@ -260,8 +264,16 @@ export function MasterPlan({
           {s.river}
         </text>
 
+          </>
+        ) : (
+          <>
+            <rect x="0" y="0" width={W} height={H} fill="#f6f4ee" />
+            {plan.mapImageId && <image href={`/api/estate/image/${plan.mapImageId}`} x="0" y="0" width={W} height={H} preserveAspectRatio="none" />}
+          </>
+        )}
+
         {/* lots */}
-        {lots.map((l) => {
+        {lots.filter((l) => l.w > 0 && l.h > 0).map((l) => {
           const closed = zoneOpen.get(l.zone) === false;
           const key = closed ? "CLOSED" : l.status;
           const fill = closed && l.status !== "SOLD" ? "url(#hatch)" : STATUS_COLOR[key];
@@ -269,7 +281,7 @@ export function MasterPlan({
           const sel = l.id === selectedId;
           const ticking = l.status === "HOLD" && l.holdUntil && new Date(l.holdUntil).getTime() > now;
           return (
-            <g key={l.id} opacity={dim ? 0.18 : 1}>
+            <g key={l.id} opacity={dim ? 0.18 : 1} transform={l.a ? `rotate(${l.a} ${l.x + l.w / 2} ${l.y + l.h / 2})` : undefined}>
               <rect
                 data-lot={l.id}
                 x={l.x + 0.6}
@@ -335,9 +347,11 @@ export function MasterPlan({
             </text>
           ),
         )}
+        {decor && (
         <text x="300" y="496" fontSize="15" fontWeight="700" fill="#9a917e" letterSpacing="3" pointerEvents="none">
           {s.boulevard.toUpperCase()}
         </text>
+        )}
         {/* compass */}
         <g transform={`translate(${W - 90} 100)`} pointerEvents="none">
           <circle r="30" fill="#fff" opacity="0.85" />

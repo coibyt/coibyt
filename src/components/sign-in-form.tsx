@@ -34,6 +34,8 @@ export function SignInForm() {
       setError(t("invalidCredentials"));
       return;
     }
+    // Pages outside the language routes (/estate, /life) must not get a /en prefix.
+    if (/^\/(estate|life)(\/|\?|$)/.test(callbackUrl)) return void window.location.assign(callbackUrl);
     router.push(callbackUrl);
     router.refresh();
   }

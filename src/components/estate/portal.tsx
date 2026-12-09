@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Activity, BadgeCheck, Building2, Calculator, Filter, Loader2, MonitorPlay, PartyPopper, RotateCcw, ShoppingBag, UserRound, Wallet } from "lucide-react";
+import { Activity, BadgeCheck, Building2, Calculator, Filter, Loader2, LogIn, MonitorPlay, Settings2, PartyPopper, RotateCcw, ShoppingBag, UserRound, Wallet } from "lucide-react";
 import { DEMO_SALES } from "@/lib/estate/marlowe";
 import { shortMoney } from "@/lib/estate/money";
 import { estateStrings } from "@/lib/estate/strings";
@@ -26,7 +26,25 @@ const AREA_BUCKETS = [
 
 /** The live inventory: role switch (demo), filters, master plan, the lot
  * panel and each role's work list. Polls the server every 3 seconds. */
-export function EstatePortal({ slug, plan, initial, locale, isDemo }: { slug: string; plan: ProjectData; initial: State; locale: EstateLocale; isDemo: boolean }) {
+export function EstatePortal({
+  slug,
+  plan,
+  initial,
+  locale,
+  isDemo,
+  pro = true,
+  team,
+}: {
+  slug: string;
+  plan: ProjectData;
+  initial: State;
+  locale: EstateLocale;
+  isDemo: boolean;
+  /** Free projects: no LED screen, VietQR or slip. */
+  pro?: boolean;
+  /** Real projects: where the team signs in and the developer manages. */
+  team?: { signIn: string; manage: string; signInLabel: string; manageLabel: string };
+}) {
   const s = estateStrings(locale);
   const [state, setState] = useState<State>(initial);
   const [selectedId, setSelectedId] = useState<string | null>(null);
@@ -125,6 +143,8 @@ export function EstatePortal({ slug, plan, initial, locale, isDemo }: { slug: st
     return c;
   }, [lots, zoneOf]);
 
+  // Lots not drawn on the plan yet are still sold from a list.
+  const unplaced = lots.filter((l) => !(l.w > 0 && l.h > 0));
   const myDeals = lots.filter((l) => actor.role === "SALES" && l.salesId === actor.id && l.status !== "AVAILABLE");
   const pending = lots.filter((l) => l.status === "PENDING");
 
@@ -172,6 +192,34 @@ export function EstatePortal({ slug, plan, initial, locale, isDemo }: { slug: st
                 </button>
               ))}
             </div>
+          )}
+        </div>
+      )}
+
+      {!isDemo && team && (
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-ink-900 px-4 py-3 text-sm text-white">
+          {actor.role === "CUSTOMER" ? (
+            <>
+              <span className="text-white/70">{s.roleHint.CUSTOMER}</span>
+              <a href={team.signIn} className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1.5 text-xs font-bold">
+                <LogIn className="h-3.5 w-3.5" /> {team.signInLabel}
+              </a>
+            </>
+          ) : (
+            <>
+              <span className="flex items-center gap-2 font-bold">
+                {(() => {
+                  const Icon = ROLE_ICON[actor.role];
+                  return <Icon className="h-4 w-4 text-[#e8d3a6]" />;
+                })()}
+                {actor.name} · {s.roles[actor.role]}
+              </span>
+              {actor.role === "OWNER" && (
+                <a href={team.manage} className="inline-flex items-center gap-1.5 rounded-full bg-[#e8d3a6] px-3 py-1.5 text-xs font-bold text-ink-900">
+                  <Settings2 className="h-3.5 w-3.5" /> {team.manageLabel}
+                </a>
+              )}
+            </>
           )}
         </div>
       )}
@@ -241,13 +289,28 @@ export function EstatePortal({ slug, plan, initial, locale, isDemo }: { slug: st
       <div className="grid gap-4 xl:grid-cols-[minmax(0,1fr)_380px]">
         <div className="min-w-0">
           <MasterPlan plan={plan} lots={lots} zones={zones} match={filtering ? match : undefined} selectedId={selectedId} onSelect={(l) => setSelectedId(l.id)} s={s} />
+          {unplaced.length > 0 && (
+            <div className="mt-3 flex flex-wrap gap-1.5 rounded-3xl bg-white p-3 shadow-sm ring-1 ring-ink-100">
+              {unplaced.map((l) => (
+                <button
+                  key={l.id}
+                  type="button"
+                  onClick={() => setSelectedId(l.id)}
+                  className={`rounded-lg px-2 py-1 text-xs font-bold text-white ${selectedId === l.id ? "ring-2 ring-ink-900 ring-offset-1" : ""}`}
+                  style={{ background: zoneOf.get(l.zone)?.open === false && l.status !== "SOLD" ? "#9a917e" : STATUS_COLOR[l.status], opacity: filtering && !match(l) ? 0.2 : 1 }}
+                >
+                  {l.code}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
 
         <aside className="grid content-start gap-4 md:grid-cols-2 xl:sticky xl:top-4 xl:block xl:max-h-[calc(100vh-2rem)] xl:space-y-4 xl:self-start xl:overflow-y-auto">
           {selected ? (
             <div className="fixed inset-x-0 bottom-0 z-40 mx-auto max-h-[82vh] max-w-xl overflow-y-auto rounded-t-3xl bg-white p-5 shadow-[0_-20px_60px_rgba(0,0,0,.25)] xl:static xl:max-h-none xl:max-w-none xl:rounded-3xl xl:shadow-sm xl:ring-1 xl:ring-ink-100">
               <div className="mx-auto mb-3 h-1.5 w-12 rounded-full bg-ink-200 xl:hidden" />
-              <LotPanel lot={selected} zone={zoneOf.get(selected.zone)} plan={plan} actor={actor} slug={slug} locale={locale} s={s} now={clock} act={act} onClose={() => setSelectedId(null)} />
+              <LotPanel lot={selected} zone={zoneOf.get(selected.zone)} plan={plan} actor={actor} slug={slug} locale={locale} s={s} now={clock} act={act} onClose={() => setSelectedId(null)} pro={pro} />
             </div>
           ) : null}
 
@@ -360,9 +423,11 @@ export function EstatePortal({ slug, plan, initial, locale, isDemo }: { slug: st
                 </li>
               ))}
             </ul>
-            <a href={`/estate/${slug}/live?locale=${locale}`} target="_blank" rel="noopener" className="mt-4 inline-flex items-center gap-2 rounded-full bg-ink-900 px-4 py-2 text-xs font-bold text-white">
-              <MonitorPlay className="h-4 w-4" /> {s.liveScreen}
-            </a>
+            {pro && (
+              <a href={`/estate/${slug}/live?locale=${locale}`} target="_blank" rel="noopener" className="mt-4 inline-flex items-center gap-2 rounded-full bg-ink-900 px-4 py-2 text-xs font-bold text-white">
+                <MonitorPlay className="h-4 w-4" /> {s.liveScreen}
+              </a>
+            )}
           </section>
         </aside>
       </div>

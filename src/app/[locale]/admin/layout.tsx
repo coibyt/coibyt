@@ -45,6 +45,7 @@ export default async function AdminLayout({
       label: locale === "vi" ? "Website & mã quà tặng" : locale === "fi" ? "Sivustot ja lahjakoodit" : "Websites & gift codes",
       badge: (await prisma.websiteRequest.count({ where: { status: "NEW" } })) + (await prisma.siteDomain.count({ where: { status: "PENDING" } })),
     },
+    { href: "/admin/estate", label: "VaraaAi Estate" },
     { href: "/admin/academy", label: locale === "vi" ? "Học viện: người học" : locale === "fi" ? "Akatemian opiskelijat" : "Academy learners" },
     {
       href: "/admin/support",

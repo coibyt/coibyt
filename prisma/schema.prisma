@@ -3189,11 +3189,32 @@ model EstateProject {
   isDemo    Boolean        @default(false)
   data      String         @db.LongText
   resetAt   DateTime?
+  /// Pro until this date (a 14-day trial at creation, longer once paid).
+  planUntil DateTime?
+  /// True once a payment was confirmed (the trial is not paid).
+  planPaid  Boolean        @default(false)
+  published Boolean        @default(true)
   createdAt DateTime       @default(now())
   updatedAt DateTime       @updatedAt
   lots      EstateLot[]
   events    EstateEvent[]
   members   EstateMember[]
+  images    EstateImage[]
+}
+
+model EstateImage {
+  id            String        @id @default(cuid())
+  projectId     String
+  project       EstateProject @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  /// "map" (the master plan picture lots are drawn on) or "hero".
+  kind          String        @db.VarChar(20)
+  imageData     Bytes         @db.LongBlob
+  imageMimeType String        @db.VarChar(40)
+  width         Int           @default(0)
+  height        Int           @default(0)
+  createdAt     DateTime      @default(now())
+
+  @@index([projectId])
 }
 
 model EstateLot {

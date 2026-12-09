@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import QRCode from "qrcode";
-import { BadgeCheck, Clock, FileText, Loader2, Lock, LockOpen, Upload, X } from "lucide-react";
+import { BadgeCheck, Clock, FileText, Loader2, Lock, LockOpen, Phone, Upload, X } from "lucide-react";
 import { fullMoney, quote, shortMoney, vietQrPayload } from "@/lib/estate/money";
 import { shrinkPhoto } from "@/lib/shrink-photo";
 import type { Actor, EstateLocale, LotView, ProjectData, Zone } from "@/lib/estate/types";
@@ -60,6 +60,7 @@ export function LotPanel({
   now,
   act,
   onClose,
+  pro = true,
 }: {
   lot: LotView;
   zone?: Zone;
@@ -71,6 +72,8 @@ export function LotPanel({
   now: number;
   act: Act;
   onClose: () => void;
+  /** Free projects have no VietQR and no reservation slip. */
+  pro?: boolean;
 }) {
   const [fast, setFast] = useState(false);
   const [multi, setMulti] = useState(false);
@@ -85,11 +88,12 @@ export function LotPanel({
   const canHold = (actor.role === "SALES" || actor.role === "OWNER") && lot.status === "AVAILABLE" && !closed;
   const showPay = lot.status === "HOLD" && (mine || actor.role === "OWNER");
 
+  const qrOk = pro && !!plan.bank.bin && !!plan.bank.account;
   useEffect(() => {
-    if (!showPay) return void setQr(null);
+    if (!showPay || !qrOk) return void setQr(null);
     const payload = vietQrPayload(plan.bank.bin, plan.bank.account, plan.deposit[lot.kind], `${lot.code} ${lot.customerPhone ?? ""}`);
     QRCode.toDataURL(payload, { margin: 1, width: 240, color: { dark: "#1d1a24" } }).then(setQr, () => setQr(null));
-  }, [showPay, plan, lot.kind, lot.code, lot.customerPhone]);
+  }, [showPay, qrOk, plan, lot.kind, lot.code, lot.customerPhone]);
 
   async function run(name: string, body: Record<string, unknown> | FormData) {
     setBusy(name);
@@ -264,8 +268,20 @@ export function LotPanel({
           <p className="text-center text-[11px] text-ink-500">{s.holdNote(plan.holdMinutes)}</p>
         </form>
       )}
-      {lot.status === "AVAILABLE" && actor.role === "CUSTOMER" && !closed && (
+      {lot.status === "AVAILABLE" && actor.role === "CUSTOMER" && !closed && !plan.contact?.phone && (
         <p className="rounded-2xl bg-primary-50 p-4 text-center text-sm font-semibold text-primary-800">{s.loginAsSales}</p>
+      )}
+      {lot.status === "AVAILABLE" && actor.role === "CUSTOMER" && !closed && plan.contact?.phone && (
+        <div className="grid gap-2 sm:grid-cols-2">
+          <a href={`tel:${plan.contact.phone.replace(/[^0-9+]/g, "")}`} className={`${btn} bg-emerald-600 text-white`}>
+            <Phone className="h-4 w-4" /> {plan.contact.phone}
+          </a>
+          {plan.contact.zalo && (
+            <a href={plan.contact.zalo.startsWith("http") ? plan.contact.zalo : `https://zalo.me/${plan.contact.zalo.replace(/[^0-9]/g, "")}`} target="_blank" rel="noopener" className={`${btn} bg-[#0068ff] text-white`}>
+              Zalo
+            </a>
+          )}
+        </div>
       )}
 
       {/* pay and upload */}
@@ -273,7 +289,7 @@ export function LotPanel({
         <div className="space-y-3 rounded-2xl border-2 border-amber-200 bg-amber-50/40 p-4">
           <p className="text-sm font-bold text-ink-900">{s.payTitle}</p>
           <div className="flex items-center gap-4">
-            {qr ? (
+            {!qrOk ? null : qr ? (
               <div className="relative shrink-0">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={qr} alt="VietQR" className="h-32 w-32 rounded-xl bg-white p-1 ring-1 ring-ink-100" />
@@ -333,7 +349,7 @@ export function LotPanel({
             {s.release}
           </button>
         )}
-        {(lot.status === "HOLD" || lot.status === "PENDING" || lot.status === "SOLD") && (mine || staff) && (
+        {pro && (lot.status === "HOLD" || lot.status === "PENDING" || lot.status === "SOLD") && (mine || staff) && (
           <a href={`/estate/${slug}/slip/${lot.id}?locale=${locale}`} target="_blank" rel="noopener" className={`${btn} border border-ink-200 bg-white text-ink-800`}>
             <FileText className="h-4 w-4" /> {s.slip}
           </a>

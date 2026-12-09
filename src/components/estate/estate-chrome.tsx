@@ -25,3 +25,16 @@ export function EstateLogo({ dark = false }: { dark?: boolean }) {
     </Link>
   );
 }
+
+/** Plain page frame for the team pages (dashboard, join). */
+export function EstateShell({ locale, children, path = "/estate/dashboard" }: { locale: "vi" | "en" | "fi"; children: React.ReactNode; path?: string }) {
+  return (
+    <main className="min-h-screen">
+      <header className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-4 sm:px-6">
+        <EstateLogo />
+        <LangSwitch locale={locale} path={path} />
+      </header>
+      <div className="mx-auto max-w-6xl px-4 pb-16 pt-4 sm:px-6">{children}</div>
+    </main>
+  );
+}

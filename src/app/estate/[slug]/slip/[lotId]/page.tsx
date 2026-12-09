@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import { currentActor, loadProject } from "@/lib/estate/server";
+import { estatePro } from "@/lib/estate/plan";
 import { fullMoney, quote } from "@/lib/estate/money";
 import { estateLocale, estateStrings } from "@/lib/estate/strings";
 import type { LotKind } from "@/lib/estate/types";
@@ -17,7 +18,7 @@ export default async function EstateSlip({ params, searchParams }: { params: Pro
   const locale = estateLocale((await searchParams).locale);
   const s = estateStrings(locale);
   const project = await loadProject(slug);
-  if (!project) notFound();
+  if (!project || !estatePro(project)) notFound();
   const actor = await currentActor(project);
   const lot = await prisma.estateLot.findFirst({ where: { id: lotId, projectId: project.id } });
   if (!lot || !["HOLD", "PENDING", "SOLD"].includes(lot.status)) notFound();

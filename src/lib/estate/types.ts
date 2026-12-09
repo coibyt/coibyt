@@ -41,6 +41,13 @@ export type ProjectData = {
   /** Plan canvas size; decor is drawn by the project's map component. */
   canvas: { w: number; h: number };
   amenities: Amenity[];
+  /** Uploaded master plan picture (EstateImage) the lots are drawn on. */
+  mapImageId?: string | null;
+  heroImageId?: string | null;
+  /** Join-link tokens per role, made by the developer. */
+  invites?: Partial<Record<"SALES" | "ACCOUNTANT" | "OWNER", string>>;
+  /** Shown to buyers instead of the hold button. */
+  contact?: { phone?: string; zalo?: string };
 };
 
 /** A lot as the browser sees it; private fields are only filled for staff. */
@@ -54,6 +61,8 @@ export type LotView = {
   y: number;
   w: number;
   h: number;
+  /** Rotation in degrees around the lot's centre (slanted rows). */
+  a: number;
   area: number;
   frontage: number;
   depth: number;

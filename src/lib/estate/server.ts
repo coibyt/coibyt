@@ -105,7 +105,7 @@ type LotRow = Awaited<ReturnType<typeof prisma.estateLot.findMany>>[number] & { 
 /** A lot for the browser. Buyers' details are hidden from customers, and a
  * sales person sees only the customers of their own deals. */
 export function lotView(l: LotRow, actor: Actor): LotView {
-  const [x, y, w, h] = l.shape.split(",").map(Number);
+  const [x, y, w, h, a = 0] = l.shape.split(",").map(Number);
   const staff = actor.role === "ACCOUNTANT" || actor.role === "OWNER";
   const mine = actor.role === "SALES" && l.salesId === actor.id;
   const see = staff || mine;
@@ -119,6 +119,7 @@ export function lotView(l: LotRow, actor: Actor): LotView {
     y,
     w,
     h,
+    a: Number.isFinite(a) ? a : 0,
     area: l.area,
     frontage: l.frontage,
     depth: l.depth,
