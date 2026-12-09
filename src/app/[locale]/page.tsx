@@ -13,6 +13,7 @@ import { categoryName } from "@/lib/category-names";
 import { visitorCountry } from "@/lib/visitor-country";
 import { directoryHrefForCategory, langOf } from "@/lib/listings";
 import { HomeMap } from "@/components/listings/home-map";
+import { HomeWebsiteShowcase } from "@/components/home-website-showcase";
 import { MAP_START, mapCountryFor } from "@/lib/listings/map-country";
 import { homeCities } from "@/lib/listings/home-cities";
 import { ArrowRight, CalendarCheck, Check, MessageCircle, ShieldCheck, Sparkles, Store } from "lucide-react";
@@ -116,6 +117,9 @@ export default async function HomePage({
           </div>
         </div>
       </section>
+
+      {/* Free website templates, high on the page so owners see them (owner, 2026-12-09). */}
+      <HomeWebsiteShowcase locale={locale} country={country} />
 
       {/* The Academy, right after the categories so people find it (owner, 2026-11-25). */}
       <AcademyHomeBanner locale={locale} />

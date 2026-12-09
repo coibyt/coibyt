@@ -25,6 +25,9 @@ export async function Navbar() {
         <nav className="flex items-center gap-1 sm:gap-2">
           <LocaleSwitcher />
           <InstallAppButton locale={locale} className="btn-ghost hidden sm:inline-flex" />
+          <Link href="/website" className="btn-ghost hidden font-bold text-primary-700 sm:inline-flex">
+            {locale === "vi" ? "Làm website" : locale === "fi" ? "Kotisivut" : "Websites"}
+          </Link>
           {!session?.user && (
             <>
               <Link href="/business" className="btn-ghost hidden sm:inline-flex">
