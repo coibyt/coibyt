@@ -12,10 +12,11 @@ const T = {
  * View (opens it) and Edit (opens the place where that page's content lives,
  * with a way back to the page). The home page is edited right on the page. */
 export async function WebsitePagesCard({ businessId, slug, locale }: { businessId: string; slug: string; locale: string }) {
-  const [products, posts, offers] = await Promise.all([
+  const [products, articles, offers, posts] = await Promise.all([
     prisma.product.count({ where: { businessId, active: true, hidden: false } }),
-    prisma.post.count({ where: { businessId } }),
+    prisma.article.count({ where: { businessId, status: "PUBLISHED", publishAt: { lte: new Date() } } }),
     prisma.offerPage.count({ where: { businessId, published: true } }),
+    prisma.post.count({ where: { businessId } }),
   ]);
   const lang = (["vi", "en", "fi"].includes(locale) ? locale : "en") as keyof typeof T;
   const [title, hint, view, edit, inline] = T[lang];
@@ -26,7 +27,8 @@ export async function WebsitePagesCard({ businessId, slug, locale }: { businessI
     { key: "services", live: true },
     { key: "shop", live: products > 0 },
     { key: "booking", live: true },
-    { key: "news", live: posts > 0 },
+    { key: "news", live: articles > 0 },
+    { key: "fanpage", live: posts > 0 },
     { key: "offers", live: offers > 0 },
     { key: "about", live: true },
     { key: "contact", live: true },
@@ -41,7 +43,7 @@ export async function WebsitePagesCard({ businessId, slug, locale }: { businessI
       <ul className="mt-4 divide-y divide-ink-100">
         {pages.map(({ key, live }) => {
           const e = SITE_PAGE_EDITORS[key];
-          const site = `/site/${slug}${e.sitePath}`;
+          const site = key === "fanpage" ? `/${lang}/b/${slug}/fanpage` : `/site/${slug}${e.sitePath}`;
           return (
             <li key={key} className="flex items-center gap-3 py-3">
               <div className="min-w-0 flex-1">
@@ -51,11 +53,11 @@ export async function WebsitePagesCard({ businessId, slug, locale }: { businessI
               {live && (
                 <a href={site} className="inline-flex shrink-0 items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold text-ink-600 ring-1 ring-ink-200 hover:bg-mist-50">
                   <ExternalLink className="h-4 w-4" />
-                  <span className="hidden sm:inline">{view}</span>
+                  {view}
                 </a>
               )}
               <a
-                href={key === "home" ? `${site}?edit=1` : editHref(lang, key, live ? site : `/site/${slug}`)}
+                href={key === "home" ? `${site}?edit=1` : editHref(lang, key, live && key !== "fanpage" ? site : `/site/${slug}`)}
                 className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-primary-700 px-4 py-2 text-sm font-semibold text-white hover:bg-primary-800"
               >
                 <PenLine className="h-4 w-4" /> {key === "home" ? inline : edit}

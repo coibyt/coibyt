@@ -2,7 +2,7 @@
  * owner can go from a page straight to its editor ("Edit this page") and
  * back again (?back=<website address>, see BackToSite). */
 
-export type SiteEditPage = "home" | "services" | "shop" | "booking" | "news" | "offers" | "about" | "contact";
+export type SiteEditPage = "home" | "services" | "shop" | "booking" | "news" | "fanpage" | "offers" | "about" | "contact";
 
 export const SITE_PAGE_EDITORS: Record<SiteEditPage, { sitePath: string; editPath: string; name: [string, string, string]; what: [string, string, string] }> = {
   home: {
@@ -34,6 +34,13 @@ export const SITE_PAGE_EDITORS: Record<SiteEditPage, { sitePath: string; editPat
     editPath: "/business/dashboard/news",
     name: ["Tin tức", "News", "Ajankohtaista"],
     what: ["Bài viết, danh mục, thẻ, SEO", "Articles, categories, tags, SEO", "Artikkelit, kategoriat, tunnisteet, SEO"],
+  },
+  // The fanpage lives on varaaai.com (/b/<salon>/fanpage), not under /site.
+  fanpage: {
+    sitePath: "",
+    editPath: "/business/dashboard/fanpage",
+    name: ["Fanpage", "Fanpage", "Fanisivu"],
+    what: ["Bài ngắn, ảnh, khuyến mãi cho khách theo dõi", "Short posts, photos and offers for followers", "Lyhyet julkaisut, kuvat ja tarjoukset seuraajille"],
   },
   offers: {
     sitePath: "/offers",
