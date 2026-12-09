@@ -78,3 +78,11 @@ The owner chose the full plan on 2026-12-08.
   `/api/life/party/*` (service row lock). Owners: Services & Sales → Table
   bookings (`/business/dashboard/tables`): settings, the day's reservations,
   confirm or decline requests. Not yet: table map, table combining.
+- 2026-12-10: courts and rooms. A service in RESOURCE mode is booked on one
+  Resource (court/room) linked by ResourceService. `durationMin` = one slot;
+  customers book 1-4 slots in a row, priced per slot, start every 30 min in
+  opening hours, pick a court or "any free one". One booking per resource at
+  a time (Resource row lock). `src/lib/life/resources.ts` +
+  `/api/life/resource/*`. Owners: Services & Sales -> Courts & rooms
+  (`/business/dashboard/courts`): add/rename/hide courts, link services, the
+  day's schedule per court. Not yet: per-court prices, recurring bookings.

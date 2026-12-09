@@ -4,6 +4,7 @@ import { formatMoney } from "@/lib/money";
 import { BookingWidget } from "@/components/booking-widget";
 import { ClassBooking } from "@/components/life/class-booking";
 import { PartyBooking } from "@/components/life/party-booking";
+import { ResourceBooking } from "@/components/life/resource-booking";
 import { sitePrefix } from "@/lib/site-content";
 import { isValidLocale } from "@/i18n/is-valid-locale";
 import { routing } from "@/i18n/routing";
@@ -130,7 +131,19 @@ export default async function EmbedBookServicePage({
   return (
     <div className="mx-auto max-w-xl px-4 pb-4 pt-4">
       <EmbedProviders requestedLocale={locale}>
-        {service.bookingMode === "PARTY" ? (
+        {service.bookingMode === "RESOURCE" ? (
+          // VaraaAi Life court or room: its own booking path (src/lib/life/resources.ts).
+          <ResourceBooking
+            serviceId={service.id}
+            priceCents={service.priceCents}
+            currency={service.currency}
+            unitMin={service.durationMin}
+            locale={locale}
+            timezone={business.timezone}
+            signedIn={false}
+            signInHref={`https://varaaai.com${sitePrefix(locale)}/auth/sign-in?callbackUrl=${encodeURIComponent(`/b/${slug}/book/${service.id}`)}`}
+          />
+        ) : service.bookingMode === "PARTY" ? (
           // VaraaAi Life restaurant table: its own booking path (src/lib/life/party.ts).
           <PartyBooking
             serviceId={service.id}

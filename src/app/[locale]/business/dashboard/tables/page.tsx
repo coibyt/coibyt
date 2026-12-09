@@ -29,7 +29,7 @@ export default async function TablesPage({
   const dayEnd = fromZonedTime(format(addDays(new Date(`${date}T12:00:00Z`), 1), "yyyy-MM-dd"), business.timezone);
 
   const services = await prisma.service.findMany({
-    where: { businessId: business.id, active: true, bookingMode: { not: "CLASS" } },
+    where: { businessId: business.id, active: true, bookingMode: { in: ["STAFF", "PARTY"] } },
     select: { id: true, name: true, durationMin: true, bookingMode: true, capacity: true, maxPartySize: true },
     orderBy: [{ sortOrder: "asc" }, { name: "asc" }],
   });

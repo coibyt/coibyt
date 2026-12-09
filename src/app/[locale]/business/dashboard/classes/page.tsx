@@ -19,7 +19,7 @@ export default async function ClassesPage({ params }: { params: Promise<{ locale
   const [services, staff, schedules] = await Promise.all([
     prisma.service.findMany({
       // Restaurant tables have their own page (/business/dashboard/tables).
-      where: { businessId: business.id, active: true, bookingMode: { not: "PARTY" } },
+      where: { businessId: business.id, active: true, bookingMode: { in: ["STAFF", "CLASS"] } },
       select: { id: true, name: true, durationMin: true, bookingMode: true, capacity: true },
       orderBy: [{ sortOrder: "asc" }, { name: "asc" }],
     }),

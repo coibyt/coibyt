@@ -10,6 +10,7 @@ import { ServiceGallery } from "@/components/service-gallery";
 import { AffiliateCookieSetter } from "@/components/affiliate-cookie-setter";
 import { ClassBooking } from "@/components/life/class-booking";
 import { PartyBooking } from "@/components/life/party-booking";
+import { ResourceBooking } from "@/components/life/resource-booking";
 import { auth } from "@/auth";
 import { sitePrefix } from "@/lib/site-content";
 
@@ -111,7 +112,19 @@ export default async function BookServicePage({
         </div>
       </div>
 
-      {service.bookingMode === "PARTY" ? (
+      {service.bookingMode === "RESOURCE" ? (
+        // VaraaAi Life court or room: its own booking path (src/lib/life/resources.ts).
+        <ResourceBooking
+          serviceId={service.id}
+          priceCents={service.priceCents}
+          currency={service.currency}
+          unitMin={service.durationMin}
+          locale={locale}
+          timezone={business.timezone}
+          signedIn={!!(await auth())?.user}
+          signInHref={`${sitePrefix(locale)}/auth/sign-in?callbackUrl=${encodeURIComponent(`/b/${business.slug}/book/${service.id}`)}`}
+        />
+      ) : service.bookingMode === "PARTY" ? (
         // VaraaAi Life restaurant table: its own booking path (src/lib/life/party.ts).
         <PartyBooking
           serviceId={service.id}

@@ -149,6 +149,7 @@ export default async function BusinessDashboardLayout({
     ...(isOwner || permissions.services
       ? [
           { href: "/business/dashboard/tables", label: locale === "vi" ? "Đặt bàn" : locale === "fi" ? "Pöytävaraukset" : "Table bookings" },
+          { href: "/business/dashboard/courts", label: locale === "vi" ? "Sân & phòng" : locale === "fi" ? "Kentät & tilat" : "Courts & rooms" },
           { href: "/business/dashboard/classes", label: locale === "vi" ? "Lớp nhóm" : locale === "fi" ? "Ryhmätunnit" : "Group classes" },
         ]
       : []),
