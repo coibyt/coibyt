@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { verifyStripeWebhook } from "@/lib/payments/stripe";
 import { markBookingPaid, sendBookingConfirmationEmail } from "@/lib/booking-service";
+import { activatePaidPlan } from "@/lib/website-plan-checkout";
 import type Stripe from "stripe";
 
 export async function POST(req: Request) {
@@ -24,6 +25,10 @@ export async function POST(req: Request) {
     const bookingId = session.metadata?.bookingId;
     if (bookingId) {
       await confirmAndNotify(bookingId, session);
+    }
+    // Website plan paid by card (src/lib/website-plan-checkout.ts).
+    if (session.metadata?.kind === "website_plan") {
+      await activatePaidPlan(session.id).catch((err) => console.error("[stripe webhook] website plan", err));
     }
   }
 

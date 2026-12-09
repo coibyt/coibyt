@@ -10,13 +10,22 @@ import { ReadOnlyBanner } from "@/components/read-only-banner";
 import { WebsiteExtrasCard } from "@/components/offers/website-extras-card";
 import { WebsiteLibraryPicker } from "@/components/offers/website-library-picker";
 import { WebsitePlanCard } from "@/components/website-plan-card";
+import { activatePaidPlan, stripeReady } from "@/lib/website-plan-checkout";
+import { CheckCircle2 } from "lucide-react";
 
 // "My website": for a salon that started from a website template (its
 // website plan is on). Only what editing that website needs: status and
 // link, the plan, the text and photos of each section, extras, and
 // switching to another template. Other salons use the landing page editor.
-export default async function MyWebsitePage({ params }: { params: Promise<{ locale: string }> }) {
+export default async function MyWebsitePage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ locale: string }>;
+  searchParams: Promise<{ paid?: string }>;
+}) {
   const { locale } = await params;
+  const { paid } = await searchParams;
   const owned = await requireOwnerOrReadOnlyViewer();
   if (!owned) {
     redirect({ href: "/business/dashboard", locale });
@@ -26,6 +35,12 @@ export default async function MyWebsitePage({ params }: { params: Promise<{ loca
     where: { id: owned.businessId },
     select: { slug: true, defaultCurrency: true },
   });
+  // Back from Stripe Checkout: add the paid months now (the webhook does the
+  // same; whichever comes first adds them, once).
+  const payment =
+    paid && /^cs_[A-Za-z0-9_]+$/.test(paid) && stripeReady()
+      ? await activatePaidPlan(paid, owned.businessId).catch(() => "IGNORED" as const)
+      : null;
   const { landing, data } = await loadLandingEditor(owned.businessId);
   if (!landing.planUntil) {
     redirect({ href: "/business/dashboard/landing", locale });
@@ -36,6 +51,12 @@ export default async function MyWebsitePage({ params }: { params: Promise<{ loca
   return (
     <div className="space-y-6">
       {!owned.isOwner && <ReadOnlyBanner locale={locale} />}
+      {(payment === "ACTIVATED" || payment === "ALREADY") && (
+        <p className="flex items-center gap-2 rounded-2xl bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-800">
+          <CheckCircle2 className="h-5 w-5 shrink-0" />
+          {locale === "vi" ? "Đã thanh toán. Gói Pro đã được kích hoạt." : locale === "fi" ? "Maksu vastaanotettu. Pro-paketti on käytössä." : "Payment received. Pro is now active."}
+        </p>
+      )}
       <LandingPublishCard slug={business.slug} initialPublished={landing.published} readOnly={!owned.isOwner} />
       {owned.isOwner && (
         <WebsitePlanCard
@@ -43,6 +64,7 @@ export default async function MyWebsitePage({ params }: { params: Promise<{ loca
           until={landing.planUntil.toISOString()}
           currency={business.defaultCurrency === "VND" ? "VND" : "EUR"}
           seatsLeft={await foundingSeatsLeft()}
+          canPayOnline={stripeReady()}
         />
       )}
       <LandingEditor key={landing.updatedAt.getTime()} landing={data} templateMode />

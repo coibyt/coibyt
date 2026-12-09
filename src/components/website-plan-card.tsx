@@ -28,6 +28,7 @@ const T = {
     proHave: ["Mọi thứ của gói Miễn phí", "Chat AI trả lời khách 24/7", "Email marketing", "Tiếp thị liên kết, tính hoa hồng", "Tên miền riêng (tentiem.com)", "Bỏ dòng VaraaAi"],
     current: "Gói đang dùng",
     pay: "Thanh toán để kích hoạt",
+    payNote: "Thanh toán bằng thẻ qua Stripe, an toàn. Trả xong gói Pro tự bật ngay.",
     sent: "Đã gửi yêu cầu. VaraaAi sẽ gửi cách thanh toán cho bạn và bật gói trong vòng 24 giờ.",
     soldOut: "Đã hết suất giá sáng lập.",
     tooMany: "Bạn đã gửi yêu cầu rồi, VaraaAi sẽ liên hệ sớm.",
@@ -58,6 +59,7 @@ const T = {
     proHave: ["Everything in Free", "AI chat answering clients 24/7", "Email marketing", "Affiliate links with commissions", "Your own domain (yoursalon.com)", "No VaraaAi badge"],
     current: "Your current plan",
     pay: "Pay to activate",
+    payNote: "Secure card payment with Stripe. Pro switches on as soon as you have paid.",
     sent: "Request sent. VaraaAi will send you the payment details and switch on the plan within 24 hours.",
     soldOut: "The founding seats are gone.",
     tooMany: "You've already sent a request; we'll be in touch soon.",
@@ -88,6 +90,7 @@ const T = {
     proHave: ["Kaikki ilmaisen paketin ominaisuudet", "AI-chat vastaa asiakkaille ympäri vuorokauden", "Sähköpostimarkkinointi", "Kumppanilinkit ja provisiot", "Oma verkkotunnus (salonki.fi)", "Ei VaraaAi-merkkiä"],
     current: "Nykyinen paketti",
     pay: "Maksa ja ota käyttöön",
+    payNote: "Turvallinen korttimaksu Stripen kautta. Pro aktivoituu heti maksun jälkeen.",
     sent: "Pyyntö lähetetty. VaraaAi lähettää maksuohjeet ja avaa paketin 24 tunnin sisällä.",
     soldOut: "Perustajapaikat on jo varattu.",
     tooMany: "Olet jo lähettänyt pyynnön, otamme pian yhteyttä.",
@@ -108,7 +111,20 @@ type Tab = "free" | Period;
  * Free). The plans are tabs; tapping one opens what it includes, and a paid
  * one has "pay to activate" (a request the admin turns into a payment and a
  * gift code, see /api/website/upgrade). Plus a gift code field. */
-export function WebsitePlanCard({ locale, until, currency, seatsLeft }: { locale: string; until: string; currency: PlanCurrency; seatsLeft: number }) {
+export function WebsitePlanCard({
+  locale,
+  until,
+  currency,
+  seatsLeft,
+  canPayOnline = false,
+}: {
+  locale: string;
+  until: string;
+  currency: PlanCurrency;
+  seatsLeft: number;
+  /** Stripe is set up: "pay to activate" opens card payment; otherwise it sends a request. */
+  canPayOnline?: boolean;
+}) {
   const t = T[locale as keyof typeof T] ?? T.en;
   const router = useRouter();
   const [code, setCode] = useState("");
@@ -148,6 +164,24 @@ export function WebsitePlanCard({ locale, until, currency, seatsLeft }: { locale
   async function upgrade(period: Period) {
     setAsking(period);
     setUpMsg(null);
+    if (canPayOnline) {
+      const pay = await fetch("/api/website/checkout", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ period, locale }),
+      }).catch(() => null);
+      const out = (await pay?.json().catch(() => null)) as { url?: string; error?: string } | null;
+      if (out?.url) {
+        window.location.href = out.url;
+        return;
+      }
+      if (out?.error === "SOLD_OUT") {
+        setAsking(null);
+        setUpMsg({ ok: false, text: t.soldOut });
+        return;
+      }
+      // Card payment not available right now: fall back to a request.
+    }
     const res = await fetch("/api/website/upgrade", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -235,6 +269,7 @@ export function WebsitePlanCard({ locale, until, currency, seatsLeft }: { locale
               {t.pay}
             </button>
           )}
+          {open.key !== "free" && canPayOnline && <p className="mt-2 text-xs text-ink-400">{t.payNote}</p>}
           {upMsg && <p className={`mt-3 text-xs ${upMsg.ok ? "font-semibold text-emerald-700" : "text-berry-500"}`}>{upMsg.text}</p>}
         </div>
       )}
