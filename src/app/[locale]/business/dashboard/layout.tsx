@@ -1,4 +1,5 @@
 import { OVERVIEW_HREF, ownerNavGroups } from "@/lib/dashboard-nav-groups";
+import { EmailVerifyBanner } from "@/components/email-verify-banner";
 import { auth } from "@/auth";
 import { offersStrings } from "@/lib/offers/dashboard-strings";
 import { prisma } from "@/lib/prisma";
@@ -83,6 +84,14 @@ export default async function BusinessDashboardLayout({
   const team = session?.user ? await teamCounts(session.user.id, business.id, isOwner) : null;
   // Loyalty and marketing open once the salon profile is complete enough.
   const locked = !(await profileChecklist(business.id)).unlocked;
+  // The owner's email is not verified yet (a website-template signup goes
+  // live before that): the red reminder on every dashboard page.
+  const ownerUnverified =
+    isOwner && session?.user
+      ? await prisma.user
+          .findUnique({ where: { id: session.user.id }, select: { email: true, emailVerified: true } })
+          .then((u) => (u && !u.emailVerified ? u.email : null))
+      : null;
   const onWebsitePlan = !!(await prisma.landingPage.findUnique({ where: { businessId: business.id }, select: { planUntil: true } }))?.planUntil;
 
   const links = [
@@ -186,6 +195,7 @@ export default async function BusinessDashboardLayout({
               VaraaAi đang làm website hộ: {business.name}. Bấm để quay lại trang quản trị và thoát.
             </a>
           )}
+          {ownerUnverified && <EmailVerifyBanner locale={locale} email={ownerUnverified} className="mb-4" />}
           {children}
         </div>
       </DashboardBody>

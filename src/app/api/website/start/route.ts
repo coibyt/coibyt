@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { getBusinessAccess } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
 import { applyLibraryWebsite } from "@/lib/website-library";
+import { approveBusiness } from "@/lib/approve-business";
 import { checkGiftCode, startWebsitePlan } from "@/lib/website-plan";
 
 /** The /website page's "Use this template": copies the whole demo website into
@@ -41,11 +42,19 @@ export async function POST(req: Request) {
   await prisma.business.update({ where: { id: businessId }, data: { aiChatEnabled: true } });
   const plan = await startWebsitePlan(businessId, code);
   if (!plan.ok) return NextResponse.json({ error: plan.error }, { status: 400 });
+  // A website-template signup goes live at once, before the email is
+  // verified (owner's decision 2026-12-10): the owner sees a red reminder
+  // on the site and the dashboard until it is.
+  let approved = access.business.status === "APPROVED";
+  if (access.business.status === "PENDING") {
+    await approveBusiness(businessId);
+    approved = true;
+  }
 
   return NextResponse.json({
     ok: true,
     slug: access.business.slug,
-    approved: access.business.status === "APPROVED",
+    approved,
     until: plan.until.toISOString(),
     months: plan.months,
   });

@@ -395,6 +395,12 @@ function StartSheet({
       return;
     }
     track(`success:${template.slug}`);
+    // Live at once: straight to the new website (its owner bar has "Edit
+    // website" and, until the email is verified, the reminder).
+    if (data.approved) {
+      window.location.href = `/site/${data.slug}?locale=${locale}`;
+      return;
+    }
     setDone({ slug: data.slug, approved: !!data.approved, until: data.until });
   }
 

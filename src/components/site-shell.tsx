@@ -9,6 +9,7 @@ import type { SiteNavKey } from "@/components/site-brand";
 import { SiteFooter, minutesToTime, type SiteBranch } from "@/components/site-footer";
 import { WhatsAppIcon, whatsAppHref } from "@/components/site-social";
 import { websiteTier } from "@/lib/website-plan-constants";
+import { SiteOwnerBar } from "@/components/site-owner-bar";
 import { siteExtraStrings } from "@/lib/site-extra-strings";
 
 export function siteAddress(b: { addressLine: string | null; city: string | null }) {
@@ -69,6 +70,7 @@ export function SiteShell({
 
   return (
     <div style={siteThemeStyle(business.landingPage?.theme ?? theme)} className={`min-h-screen bg-lp-bg text-lp-ink antialiased ${hideMobileBar ? "" : "pb-24 sm:pb-0"}`}>
+      <SiteOwnerBar slug={business.slug} locale={locale} />
       {preview && (
         <div className="flex items-center justify-center gap-2 bg-amber-400 px-4 py-2 text-center text-xs font-semibold text-amber-950">
           <Eye className="h-4 w-4 shrink-0" />
