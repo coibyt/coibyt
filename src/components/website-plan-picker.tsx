@@ -1,11 +1,12 @@
 "use client";
 
 import { useMarket, type Market } from "@/components/website-market";
-import { SECTORS, sectorOf, sectorStrings, type Sector } from "@/lib/website-sectors";
-import { useEffect, useId, useState } from "react";
+import { SECTORS, SECTOR_GROUPS, sectorOf, sectorStrings, type Sector, type SectorGroup } from "@/lib/website-sectors";
+import { useEffect, useId, useRef, useState } from "react";
 import { signIn } from "next-auth/react";
-import { Check, ExternalLink, Eye, EyeOff, Gift, ListChecks, Loader2, Sparkles, X } from "lucide-react";
+import { ArrowUpRight, Check, ChevronDown, ExternalLink, Eye, EyeOff, Gift, ListChecks, Loader2, Sparkles, X } from "lucide-react";
 import { Link } from "@/i18n/navigation";
+import NextLink from "next/link";
 import { trackAdsConversion } from "@/lib/ads-conversions";
 import { fillIn, websitePlanStrings } from "@/lib/website-plan-strings";
 import { TRIAL_DAYS } from "@/lib/website-plan-constants";
@@ -71,6 +72,21 @@ export function WebsitePlanPicker({
   const shown = templates.filter((tpl) => marketOf(tpl) === market);
   const st = sectorStrings(locale);
   const [sector, setSector] = useState<Sector | "all">("all");
+  const [menu, setMenu] = useState<SectorGroup | null>(null);
+  const menuRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!menu) return;
+    const close = (e: PointerEvent) => {
+      if (!menuRef.current?.contains(e.target as Node)) setMenu(null);
+    };
+    const esc = (e: KeyboardEvent) => e.key === "Escape" && setMenu(null);
+    document.addEventListener("pointerdown", close);
+    document.addEventListener("keydown", esc);
+    return () => {
+      document.removeEventListener("pointerdown", close);
+      document.removeEventListener("keydown", esc);
+    };
+  }, [menu]);
   const count = (sec: Sector) => shown.filter((tpl) => sectorOf(tpl.slug) === sec).length;
   const sections =
     sector === "all"
@@ -101,30 +117,81 @@ export function WebsitePlanPicker({
           </button>
         ))}
       </div>
-      {/* Industries: every planned one shows; those without a template yet say so. */}
-      <div className="-mx-4 mb-10 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0">
-        {(["all", ...SECTORS] as const).map((sec) => {
-          const n = sec === "all" ? shown.length : count(sec);
-          const active = sector === sec;
-          return (
-            <button
-              key={sec}
-              type="button"
-              onClick={() => setSector(sec)}
-              className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${
-                active
-                  ? "border-primary-700 bg-primary-700 text-white"
-                  : n > 0
-                    ? "border-ink-100 bg-white text-ink-900 hover:border-primary-300"
-                    : "border-dashed border-ink-200 bg-transparent text-ink-400 hover:text-ink-700"
-              }`}
-            >
-              {sec !== "all" && <span aria-hidden>{st.names[sec][0]}</span>}
-              {sec === "all" ? st.all : st.names[sec][1]}
-              <span className={`text-xs ${active ? "text-white/70" : "text-ink-300"}`}>{n > 0 ? n : st.soon}</span>
-            </button>
-          );
-        })}
+      {/* Industries in drop-down groups; every planned one shows, those
+          without a template yet say so. */}
+      <div ref={menuRef} className="relative mx-auto mb-10 max-w-3xl">
+        <div className="flex flex-wrap justify-center gap-2">
+          <button
+            type="button"
+            onClick={() => {
+              setSector("all");
+              setMenu(null);
+            }}
+            className={`inline-flex items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${
+              sector === "all" ? "border-primary-700 bg-primary-700 text-white" : "border-ink-100 bg-white text-ink-900 hover:border-primary-300"
+            }`}
+          >
+            {st.all}
+            <span className={`text-xs ${sector === "all" ? "text-white/70" : "text-ink-300"}`}>{shown.length}</span>
+          </button>
+          {SECTOR_GROUPS.map((g) => {
+            const inGroup = (g.sectors as readonly Sector[]).includes(sector as Sector);
+            const isOpen = menu === g.key;
+            return (
+              <button
+                key={g.key}
+                type="button"
+                aria-expanded={isOpen}
+                onClick={() => setMenu(isOpen ? null : g.key)}
+                className={`inline-flex items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${
+                  inGroup ? "border-primary-700 bg-primary-700 text-white" : isOpen ? "border-primary-300 bg-primary-50 text-primary-800" : "border-ink-100 bg-white text-ink-900 hover:border-primary-300"
+                }`}
+              >
+                {inGroup ? `${st.names[sector as Sector][0]} ${st.names[sector as Sector][1]}` : st.groups[g.key]}
+                <ChevronDown className={`h-4 w-4 transition-transform ${isOpen ? "rotate-180" : ""}`} />
+              </button>
+            );
+          })}
+        </div>
+        {menu && (
+          <div className="absolute inset-x-0 top-full z-30 mt-2 rounded-3xl border border-ink-100 bg-white p-3 shadow-[0_24px_60px_-20px_rgba(31,24,45,0.35)]">
+            <p className="border-b border-ink-100 px-3 pb-2.5 pt-1 text-sm font-bold text-ink-900">{st.groups[menu]}</p>
+            <div className="mt-2 grid gap-1 sm:grid-cols-2">
+              {SECTOR_GROUPS.find((g) => g.key === menu)!.sectors.map((sec) => {
+                const n = count(sec);
+                return (
+                  <button
+                    key={sec}
+                    type="button"
+                    onClick={() => {
+                      setSector(sec);
+                      setMenu(null);
+                    }}
+                    className={`flex items-center gap-3 rounded-2xl px-3 py-2.5 text-left text-sm transition-colors ${sector === sec ? "bg-primary-50 text-primary-800" : "text-ink-800 hover:bg-ink-50"}`}
+                  >
+                    <span aria-hidden className="text-lg">
+                      {st.names[sec][0]}
+                    </span>
+                    <span className="min-w-0 flex-1 font-semibold">{st.names[sec][1]}</span>
+                    <span className={`shrink-0 text-xs ${n > 0 ? "text-ink-400" : "italic text-ink-300"}`}>{n > 0 ? n : st.soon}</span>
+                  </button>
+                );
+              })}
+              {menu === "services" && (
+                <NextLink href={`/estate?locale=${locale === "vi" || locale === "fi" ? locale : "en"}`} className="flex items-center gap-3 rounded-2xl px-3 py-2.5 text-left text-sm text-ink-800 hover:bg-ink-50">
+                  <span aria-hidden className="text-lg">
+                    🏢
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <span className="block font-semibold">{st.estate[0]}</span>
+                    <span className="block text-xs text-ink-400">{st.estate[1]}</span>
+                  </span>
+                  <ArrowUpRight className="h-4 w-4 shrink-0 text-ink-400" />
+                </NextLink>
+              )}
+            </div>
+          </div>
+        )}
       </div>
       {sections.map(({ sec, items }) => (
         <section key={sec} className="mb-14 last:mb-0">

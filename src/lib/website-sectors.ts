@@ -19,6 +19,14 @@ export const SECTORS = [
 ] as const;
 export type Sector = (typeof SECTORS)[number];
 
+/** The industries in three drop-down menus on the template library. */
+export const SECTOR_GROUPS = [
+  { key: "care", sectors: ["beauty", "health", "fitness", "pet"] },
+  { key: "fun", sectors: ["dining", "sports", "leisure", "creative", "fashion"] },
+  { key: "services", sectors: ["consulting", "education", "auto", "home"] },
+] as const satisfies readonly { key: string; sectors: readonly Sector[] }[];
+export type SectorGroup = (typeof SECTOR_GROUPS)[number]["key"];
+
 const DEMO_SECTOR: Record<string, Sector> = {
   "aurelia-beauty-lounge": "beauty",
   "aurelia-beauty-saigon": "beauty",
@@ -104,11 +112,13 @@ export function sectorOf(slug: string): Sector {
   return DEMO_SECTOR[slug] ?? "beauty";
 }
 
-type SectorStrings = { all: string; soon: string; empty: string; names: Record<Sector, [string, string]> };
+type SectorStrings = { all: string; soon: string; empty: string; groups: Record<SectorGroup, string>; estate: [string, string]; names: Record<Sector, [string, string]> };
 
 const vi: SectorStrings = {
   all: "Tất cả",
   soon: "Sắp có",
+  groups: { care: "Làm đẹp & Sức khỏe", fun: "Ăn uống & Giải trí", services: "Dịch vụ & Đào tạo" },
+  estate: ["Bất động sản (dự án)", "Sơ đồ phân lô, giỏ hàng, mở bán"],
   empty: "Mẫu cho ngành này đang được làm. Trong lúc chờ, bạn có thể chọn một mẫu gần giống rồi đổi chữ, ảnh và dịch vụ theo tiệm của mình.",
   names: {
     beauty: ["💅", "Làm đẹp & Chăm sóc cá nhân"],
@@ -130,6 +140,8 @@ const vi: SectorStrings = {
 const en: SectorStrings = {
   all: "All",
   soon: "Coming soon",
+  groups: { care: "Beauty & Health", fun: "Food & Leisure", services: "Services & Education" },
+  estate: ["Real estate (projects)", "Master plan, inventory, launch"],
   empty: "Templates for this industry are on the way. Meanwhile, pick a close one and change the text, photos and services to fit your business.",
   names: {
     beauty: ["💅", "Beauty & Personal Care"],
@@ -151,6 +163,8 @@ const en: SectorStrings = {
 const fi: SectorStrings = {
   all: "Kaikki",
   soon: "Tulossa",
+  groups: { care: "Kauneus & terveys", fun: "Ruoka & vapaa-aika", services: "Palvelut & koulutus" },
+  estate: ["Kiinteistöt (hankkeet)", "Tonttikartta, myynti, julkistus"],
   empty: "Tämän alan pohjat ovat tulossa. Valitse sillä välin lähin pohja ja vaihda tekstit, kuvat ja palvelut omiksesi.",
   names: {
     beauty: ["💅", "Kauneus & hyvinvointi"],
