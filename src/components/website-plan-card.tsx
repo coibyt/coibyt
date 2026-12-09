@@ -2,25 +2,33 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Crown, Gift, Loader2 } from "lucide-react";
+import { Check, Crown, Gift, Loader2, Minus } from "lucide-react";
 import { formatMoney } from "@/lib/money";
-import { FREE_AI_CUSTOMERS_PER_MONTH, PRO_PRICES, type PlanCurrency } from "@/lib/website-plan-constants";
+import { PRO_PRICES, type PlanCurrency } from "@/lib/website-plan-constants";
 
 const T = {
   vi: {
     title: "Gói website",
     pro: "Đang dùng gói Pro đến {date}. Sau đó website vẫn chạy miễn phí mãi mãi.",
     free: "Đang dùng gói Miễn phí (Pro đã hết ngày {date}).",
-    freeLimits: "Gói Miễn phí có dòng “Website tạo bởi VaraaAi” cuối trang, và chat AI trả lời {ai} khách mỗi tháng.",
-    upgrade: "Nâng cấp Pro",
-    proGets: "Email marketing, tiếp thị liên kết, chat AI không giới hạn khách, tên miền riêng, bỏ dòng VaraaAi.",
+    hint: "Bấm vào một gói để xem chi tiết.",
+    tabFree: "Miễn phí",
     founding: "Giá sáng lập",
-    foundingNote: "giữ giá mãi mãi · còn {left} suất",
     year: "Theo năm",
     month: "Theo tháng",
     perYear: "/năm",
     perMonth: "/tháng",
-    sent: "Đã gửi yêu cầu. VaraaAi sẽ liên hệ với bạn để thanh toán và bật gói Pro trong vòng 24 giờ.",
+    forever: "mãi mãi",
+    foundingNote: "Giữ giá này mãi mãi · còn {left} suất",
+    yearNote: "Trả một lần cho 12 tháng, tiết kiệm {pct}% so với trả theo tháng",
+    monthNote: "Trả từng tháng, dừng lúc nào cũng được",
+    freeNote: "Website vẫn chạy mãi mãi, không cần thanh toán",
+    freeHave: ["Website đầy đủ và đặt lịch online", "Dịch vụ, sản phẩm, ưu đãi, thẻ quà tặng", "Quản lý lịch hẹn, khách, nhân viên"],
+    freeNot: ["Không có chat AI", "Có dòng “Website tạo bởi VaraaAi” cuối trang", "Không có email marketing, tiếp thị liên kết, tên miền riêng"],
+    proHave: ["Mọi thứ của gói Miễn phí", "Chat AI trả lời khách 24/7", "Email marketing", "Tiếp thị liên kết, tính hoa hồng", "Tên miền riêng (tentiem.com)", "Bỏ dòng VaraaAi"],
+    current: "Gói đang dùng",
+    pay: "Thanh toán để kích hoạt",
+    sent: "Đã gửi yêu cầu. VaraaAi sẽ gửi cách thanh toán cho bạn và bật gói trong vòng 24 giờ.",
     soldOut: "Đã hết suất giá sáng lập.",
     tooMany: "Bạn đã gửi yêu cầu rồi, VaraaAi sẽ liên hệ sớm.",
     code: "Có mã quà tặng? Nhập vào đây",
@@ -33,16 +41,24 @@ const T = {
     title: "Website plan",
     pro: "You're on Pro until {date}. After that your website stays online for free.",
     free: "You're on the Free plan (Pro ended on {date}).",
-    freeLimits: "The Free plan shows “Free website by VaraaAi” at the bottom, and the AI chat answers {ai} clients a month.",
-    upgrade: "Upgrade to Pro",
-    proGets: "Email marketing, affiliate links, AI chat for unlimited clients, your own domain, no VaraaAi badge.",
+    hint: "Tap a plan to see what's in it.",
+    tabFree: "Free",
     founding: "Founding price",
-    foundingNote: "yours for good · {left} seats left",
     year: "Yearly",
     month: "Monthly",
     perYear: "/year",
     perMonth: "/month",
-    sent: "Request sent. VaraaAi will contact you about payment and switch on Pro within 24 hours.",
+    forever: "forever",
+    foundingNote: "Yours for good · {left} seats left",
+    yearNote: "Pay once for 12 months, {pct}% less than monthly",
+    monthNote: "Pay month by month, stop any time",
+    freeNote: "Your website stays online for good, no payment needed",
+    freeHave: ["A complete website with online booking", "Services, products, offers, gift cards", "Bookings, clients and staff management"],
+    freeNot: ["No AI chat", "“Free website by VaraaAi” at the bottom", "No email marketing, affiliate links or own domain"],
+    proHave: ["Everything in Free", "AI chat answering clients 24/7", "Email marketing", "Affiliate links with commissions", "Your own domain (yoursalon.com)", "No VaraaAi badge"],
+    current: "Your current plan",
+    pay: "Pay to activate",
+    sent: "Request sent. VaraaAi will send you the payment details and switch on the plan within 24 hours.",
     soldOut: "The founding seats are gone.",
     tooMany: "You've already sent a request; we'll be in touch soon.",
     code: "Have a gift code? Enter it here",
@@ -55,16 +71,24 @@ const T = {
     title: "Verkkosivupaketti",
     pro: "Pro on käytössä {date} asti. Sen jälkeen sivusi pysyvät verkossa ilmaiseksi.",
     free: "Käytössä on ilmainen paketti (Pro päättyi {date}).",
-    freeLimits: "Ilmaisessa paketissa sivun alalaidassa on “VaraaAi”-merkki, ja AI-chat vastaa {ai} asiakkaalle kuukaudessa.",
-    upgrade: "Päivitä Pro-pakettiin",
-    proGets: "Sähköpostimarkkinointi, kumppanilinkit, AI-chat rajattomalle määrälle asiakkaita, oma verkkotunnus, ei VaraaAi-merkkiä.",
+    hint: "Napauta pakettia nähdäksesi sen sisällön.",
+    tabFree: "Ilmainen",
     founding: "Perustajahinta",
-    foundingNote: "pysyy aina · {left} paikkaa jäljellä",
     year: "Vuosittain",
     month: "Kuukausittain",
     perYear: "/vuosi",
     perMonth: "/kk",
-    sent: "Pyyntö lähetetty. VaraaAi ottaa yhteyttä maksusta ja avaa Pro-paketin 24 tunnin sisällä.",
+    forever: "aina",
+    foundingNote: "Hinta pysyy aina · {left} paikkaa jäljellä",
+    yearNote: "Maksa kerran 12 kuukaudesta, {pct} % halvempi kuin kuukausittain",
+    monthNote: "Maksa kuukausi kerrallaan, lopeta milloin vain",
+    freeNote: "Sivusi pysyvät verkossa aina, ei maksua",
+    freeHave: ["Täydet verkkosivut ja ajanvaraus", "Palvelut, tuotteet, tarjoukset, lahjakortit", "Varausten, asiakkaiden ja työntekijöiden hallinta"],
+    freeNot: ["Ei AI-chattia", "“VaraaAi”-merkki sivun alalaidassa", "Ei sähköpostimarkkinointia, kumppanilinkkejä eikä omaa verkkotunnusta"],
+    proHave: ["Kaikki ilmaisen paketin ominaisuudet", "AI-chat vastaa asiakkaille ympäri vuorokauden", "Sähköpostimarkkinointi", "Kumppanilinkit ja provisiot", "Oma verkkotunnus (salonki.fi)", "Ei VaraaAi-merkkiä"],
+    current: "Nykyinen paketti",
+    pay: "Maksa ja ota käyttöön",
+    sent: "Pyyntö lähetetty. VaraaAi lähettää maksuohjeet ja avaa paketin 24 tunnin sisällä.",
     soldOut: "Perustajapaikat on jo varattu.",
     tooMany: "Olet jo lähettänyt pyynnön, otamme pian yhteyttä.",
     code: "Onko sinulla lahjakoodi? Syötä se tähän",
@@ -78,16 +102,19 @@ const T = {
 const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k: string) => String(v[k] ?? ""));
 
 type Period = "founding" | "year" | "month";
+type Tab = "free" | Period;
 
 /** Website editor: which plan the salon's website is on (Pro until a date, or
- * Free), a request to upgrade to Pro, and a field for a gift code. Shown only
- * to salons on the self-serve plan. */
+ * Free). The plans are tabs; tapping one opens what it includes, and a paid
+ * one has "pay to activate" (a request the admin turns into a payment and a
+ * gift code, see /api/website/upgrade). Plus a gift code field. */
 export function WebsitePlanCard({ locale, until, currency, seatsLeft }: { locale: string; until: string; currency: PlanCurrency; seatsLeft: number }) {
   const t = T[locale as keyof typeof T] ?? T.en;
   const router = useRouter();
   const [code, setCode] = useState("");
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  const [tab, setTab] = useState<Tab | null>(null);
   const [asking, setAsking] = useState<Period | null>(null);
   const [upMsg, setUpMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const end = new Date(until);
@@ -95,6 +122,7 @@ export function WebsitePlanCard({ locale, until, currency, seatsLeft }: { locale
   const isPro = end > new Date();
   const prices = PRO_PRICES[currency];
   const money = (n: number) => formatMoney(n, currency, locale);
+  const savePct = Math.round((1 - prices.year / (prices.month * 12)) * 100);
 
   async function apply(e: React.FormEvent) {
     e.preventDefault();
@@ -131,11 +159,14 @@ export function WebsitePlanCard({ locale, until, currency, seatsLeft }: { locale
     else setUpMsg({ ok: false, text: data?.error === "SOLD_OUT" ? t.soldOut : data?.error === "TOO_MANY" ? t.tooMany : t.error });
   }
 
-  const options: { period: Period; label: string; price: string; note?: string; best?: boolean }[] = [
-    ...(seatsLeft > 0 ? [{ period: "founding" as const, label: t.founding, price: money(prices.founding) + t.perYear, note: fill(t.foundingNote, { left: seatsLeft }), best: true }] : []),
-    { period: "year", label: t.year, price: money(prices.year) + t.perYear },
-    { period: "month", label: t.month, price: money(prices.month) + t.perMonth },
+  const tabs: { key: Tab; label: string; price: string; note: string; best?: boolean }[] = [
+    { key: "free", label: t.tabFree, price: `${money(0)} ${t.forever}`, note: t.freeNote },
+    ...(seatsLeft > 0 ? [{ key: "founding" as const, label: t.founding, price: money(prices.founding) + t.perYear, note: fill(t.foundingNote, { left: seatsLeft }), best: true }] : []),
+    { key: "year", label: t.year, price: money(prices.year) + t.perYear, note: fill(t.yearNote, { pct: savePct }) },
+    { key: "month", label: t.month, price: money(prices.month) + t.perMonth, note: t.monthNote },
   ];
+  const open = tabs.find((x) => x.key === tab) ?? null;
+  const isCurrent = (k: Tab) => (k === "free" ? !isPro : false);
 
   return (
     <section className="rounded-3xl border border-[#e8d3a6] bg-gradient-to-br from-[#fdf9f0] to-white p-5 sm:p-6">
@@ -145,34 +176,68 @@ export function WebsitePlanCard({ locale, until, currency, seatsLeft }: { locale
         <span className={`ml-1 rounded-full px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider ${isPro ? "bg-[#b08a3e] text-white" : "bg-ink-100 text-ink-700"}`}>{isPro ? "Pro" : "Free"}</span>
       </h2>
       <p className="mt-1.5 text-sm text-ink-700">{fill(isPro ? t.pro : t.free, { date })}</p>
-      {!isPro && <p className="mt-1 text-xs text-ink-500">{fill(t.freeLimits, { ai: FREE_AI_CUSTOMERS_PER_MONTH })}</p>}
 
-      <div className="mt-5 rounded-2xl border border-[#efe2c4] bg-white p-4">
-        <p className="flex items-center gap-2 text-sm font-extrabold text-ink-900">
-          <Crown className="h-4 w-4 text-[#b08a3e]" />
-          {t.upgrade}
-        </p>
-        <p className="mt-1 text-xs leading-relaxed text-ink-500">{t.proGets}</p>
-        <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
-          {options.map((o) => (
+      <p className="mt-4 text-xs text-ink-400">{t.hint}</p>
+      <div className="mt-2 flex flex-wrap gap-2" role="tablist">
+        {tabs.map((x) => {
+          const on = tab === x.key;
+          return (
             <button
-              key={o.period}
+              key={x.key}
+              type="button"
+              role="tab"
+              aria-selected={on}
+              onClick={() => {
+                setTab(on ? null : x.key);
+                setUpMsg(null);
+              }}
+              className={`inline-flex items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-semibold transition ${
+                on ? "border-primary-700 bg-primary-700 text-white" : x.best ? "border-[#b08a3e] bg-[#fdf6e7] text-[#8a6a2a] hover:bg-[#fbefd6]" : "border-ink-100 bg-white text-ink-700 hover:border-primary-300"
+              }`}
+            >
+              {x.key !== "free" && <Crown className="h-3.5 w-3.5" />}
+              {x.label}
+            </button>
+          );
+        })}
+      </div>
+
+      {open && (
+        <div className={`mt-3 rounded-2xl border bg-white p-4 sm:p-5 ${open.best ? "border-[#b08a3e]" : "border-[#efe2c4]"}`}>
+          <p className="text-[11px] font-bold uppercase tracking-wider text-[#8a6a2a]">{open.key === "free" ? t.tabFree : `Pro · ${open.label}`}</p>
+          <p className="mt-0.5 text-2xl font-extrabold text-ink-900">{open.price}</p>
+          <p className="mt-0.5 text-xs text-ink-500">{open.note}</p>
+          <ul className="mt-4 space-y-2 text-sm">
+            {(open.key === "free" ? t.freeHave : t.proHave).map((f) => (
+              <li key={f} className="flex items-start gap-2 text-ink-700">
+                <Check className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
+                {f}
+              </li>
+            ))}
+            {open.key === "free" &&
+              t.freeNot.map((f) => (
+                <li key={f} className="flex items-start gap-2 text-ink-400">
+                  <Minus className="mt-0.5 h-4 w-4 shrink-0" />
+                  {f}
+                </li>
+              ))}
+          </ul>
+          {open.key === "free" ? (
+            isCurrent("free") && <p className="mt-4 inline-flex rounded-full bg-ink-50 px-3 py-1.5 text-xs font-semibold text-ink-700">{t.current}</p>
+          ) : (
+            <button
               type="button"
               disabled={asking !== null}
-              onClick={() => upgrade(o.period)}
-              className={`min-w-0 rounded-2xl border px-3 py-3 text-left transition disabled:opacity-60 ${o.best ? "border-[#b08a3e] bg-[#fdf6e7] hover:bg-[#fbefd6]" : "border-ink-100 hover:border-primary-300"}`}
+              onClick={() => upgrade(open.key as Period)}
+              className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary-700 px-5 py-3 text-sm font-bold text-white hover:bg-primary-800 disabled:opacity-60 sm:w-auto"
             >
-              <span className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#8a6a2a]">
-                {asking === o.period && <Loader2 className="h-3 w-3 animate-spin" />}
-                {o.label}
-              </span>
-              <span className="mt-0.5 block text-base font-extrabold text-ink-900">{o.price}</span>
-              {o.note && <span className="mt-0.5 block text-[11px] text-ink-500">{o.note}</span>}
+              {asking === open.key && <Loader2 className="h-4 w-4 animate-spin" />}
+              {t.pay}
             </button>
-          ))}
+          )}
+          {upMsg && <p className={`mt-3 text-xs ${upMsg.ok ? "font-semibold text-emerald-700" : "text-berry-500"}`}>{upMsg.text}</p>}
         </div>
-        {upMsg && <p className={`mt-2 text-xs ${upMsg.ok ? "font-semibold text-emerald-700" : "text-berry-500"}`}>{upMsg.text}</p>}
-      </div>
+      )}
 
       <form onSubmit={apply} className="mt-4 flex gap-2">
         <input

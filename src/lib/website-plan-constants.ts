@@ -2,10 +2,10 @@
  *
  * Owner's choice (2026-12-08), "phương án Trung":
  * - FREE forever: everything except the four Pro features below, with a
- *   "free website by VaraaAi" badge on the site; the AI chat looks after
- *   FREE_AI_CUSTOMERS_PER_MONTH customers (chats) a month.
+ *   "free website by VaraaAi" badge on the site and no AI chat (owner's
+ *   decision 2026-12-10; it used to answer FREE_AI_CUSTOMERS_PER_MONTH).
  * - PRO: email marketing, affiliate links, an own domain (connected by the
- *   admin, by hand, for Pro salons only), unlimited AI chat, no badge.
+ *   admin, by hand, for Pro salons only), the AI chat, no badge.
  *   Monthly or yearly.
  * - Founding price: the first FOUNDING_SLOTS salons pay PRO_PRICES.founding a
  *   year and keep it for good. A founding salon gets a gift code starting
