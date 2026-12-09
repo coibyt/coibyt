@@ -2,7 +2,7 @@ import { redirect } from "@/i18n/navigation";
 import { requireOwnerOrReadOnlyViewer } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
 import { loadLandingEditor } from "@/lib/landing-editor-data";
-import { listLibraryWebsites } from "@/lib/website-library";
+import { listLibraryWebsites, salonLibraryGroup } from "@/lib/website-library";
 import { foundingSeatsLeft } from "@/lib/website-plan";
 import { LandingPublishCard } from "@/components/landing-publish-card";
 import { LandingEditor } from "@/components/landing-editor";
@@ -82,6 +82,7 @@ export default async function MyWebsitePage({
           salonCurrency={business.defaultCurrency}
           hasOwnContent={undo.hasContent}
           undoAt={undo.at}
+          ownGroup={await salonLibraryGroup(owned.businessId, library)}
         />
       )}
     </div>

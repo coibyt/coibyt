@@ -1,6 +1,7 @@
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { prisma } from "@/lib/prisma";
+import { LIBRARY_GROUP } from "@/lib/website-library-groups";
 
 /** Complete demo websites (salons flagged isDemo with a published landing
  * page) that a salon can copy as a starting point. */
@@ -56,6 +57,35 @@ const CATEGORY_BY_PREFIX: [string, LibraryCategory][] = [
 
 export function libraryCategory(slug: string): LibraryCategory {
   return CATEGORY_BY_PREFIX.find(([prefix]) => slug.startsWith(prefix))?.[1] ?? "other";
+}
+
+const VERTICAL_GROUP: Record<string, string> = { DINING: "dining", COURTS: "sports", PET_HOTEL: "pets", CLASSES: "learning", AT_HOME: "home" };
+
+/**
+ * The salon's broad industry for the template library (LIBRARY_GROUP), or
+ * null when unknown: its VaraaAi Life sector, else the template its
+ * services came from (matched by service names), else beauty when it has
+ * a beauty category.
+ */
+export async function salonLibraryGroup(businessId: string, library: LibraryWebsite[]): Promise<string | null> {
+  const b = await prisma.business.findUnique({
+    where: { id: businessId },
+    select: { vertical: true, services: { where: { active: true }, select: { name: true } }, _count: { select: { categories: true } } },
+  });
+  if (!b) return null;
+  if (VERTICAL_GROUP[b.vertical]) return VERTICAL_GROUP[b.vertical];
+  const own = new Set(b.services.map((s) => s.name.trim().toLowerCase()));
+  if (own.size) {
+    const demos = await prisma.service.findMany({
+      where: { business: { isDemo: true, slug: { in: library.map((w) => w.slug) } }, active: true },
+      select: { name: true, business: { select: { slug: true } } },
+    });
+    const hits = new Map<string, number>();
+    for (const d of demos) if (own.has(d.name.trim().toLowerCase())) hits.set(d.business.slug, (hits.get(d.business.slug) ?? 0) + 1);
+    const best = [...hits.entries()].sort((x, y) => y[1] - x[1])[0];
+    if (best && best[1] >= 2) return LIBRARY_GROUP[libraryCategory(best[0])] ?? null;
+  }
+  return b._count.categories > 0 ? "beauty" : null;
 }
 
 function hasPreview(slug: string) {

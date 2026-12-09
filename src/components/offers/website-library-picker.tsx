@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { AlertTriangle, Check, ChevronDown, ExternalLink, Library, Loader2, RotateCcw, Sparkles } from "lucide-react";
 import type { LibraryCategory, LibraryParts, LibraryWebsite } from "@/lib/website-library";
+import { LIBRARY_GROUP } from "@/lib/website-library-groups";
 
 const S = {
   vi: {
@@ -32,6 +33,10 @@ const S = {
     cancel: "Đóng",
     done: (r: Result) => `Xong: ${r.photos} ảnh, ${r.services} dịch vụ, ${r.products} sản phẩm, ${r.offers} ưu đãi nháp${r.skipped ? `, bỏ qua ${r.skipped} mục trùng tên` : ""}.`,
     error: "Chưa áp dụng được, thử lại sau.",
+    ownShelf: "Ngành của bạn",
+    yourIndustry: "Hợp với ngành của bạn",
+    otherIndustry: "Mẫu của ngành khác: nên chỉ lấy giao diện. Nếu bạn mở thêm một ngành kinh doanh mới, hãy tạo doanh nghiệp mới để không lẫn dịch vụ và khách hàng.",
+    newBusiness: "Tạo doanh nghiệp mới",
     keepNote: "Website của bạn đã có nội dung, nên mặc định chỉ đổi màu sắc và bố cục. Chữ và ảnh của bạn giữ nguyên.",
     overwrite: "Chữ bạn đã viết (đầu trang, giới thiệu, điểm nổi bật) sẽ được thay bằng chữ của mẫu.",
     overwritePhotos: "Ảnh bạn đã tải lên sẽ được thay bằng ảnh của mẫu.",
@@ -67,6 +72,10 @@ const S = {
     cancel: "Close",
     done: (r: Result) => `Done: ${r.photos} photos, ${r.services} services, ${r.products} products, ${r.offers} draft offers${r.skipped ? `, ${r.skipped} items with the same name skipped` : ""}.`,
     error: "Could not apply it. Try again later.",
+    ownShelf: "Your industry",
+    yourIndustry: "Fits your industry",
+    otherIndustry: "A template from another industry: best to take only its design. Opening a new kind of business? Create a new business so services and clients don't get mixed up.",
+    newBusiness: "Create a new business",
     keepNote: "Your website already has content, so by default only colours and layout change. Your texts and photos stay.",
     overwrite: "The texts you wrote (top, intro, highlights) will be replaced with the template's.",
     overwritePhotos: "Photos you uploaded will be replaced with the template's.",
@@ -102,6 +111,10 @@ const S = {
     cancel: "Sulje",
     done: (r: Result) => `Valmis: ${r.photos} kuvaa, ${r.services} palvelua, ${r.products} tuotetta, ${r.offers} tarjousluonnosta${r.skipped ? `, ${r.skipped} samannimistä ohitettiin` : ""}.`,
     error: "Ei onnistunut. Yritä myöhemmin uudelleen.",
+    ownShelf: "Oma alasi",
+    yourIndustry: "Sopii alallesi",
+    otherIndustry: "Toisen alan malli: ota siitä mieluiten vain ulkoasu. Avaatko uudenlaisen yrityksen? Luo uusi yritys, ettei palvelut ja asiakkaat sekoitu.",
+    newBusiness: "Luo uusi yritys",
     keepNote: "Sivustollasi on jo sisältöä, joten oletuksena vain värit ja asettelu vaihtuvat. Tekstisi ja kuvasi säilyvät.",
     overwrite: "Kirjoittamasi tekstit (yläosa, esittely, nostot) korvataan mallin teksteillä.",
     overwritePhotos: "Lataamasi kuvat korvataan mallin kuvilla.",
@@ -131,6 +144,7 @@ export function WebsiteLibraryPicker({
   salonCurrency,
   hasOwnContent = false,
   undoAt = null,
+  ownGroup = null,
 }: {
   locale: string;
   websites: LibraryWebsite[];
@@ -140,6 +154,8 @@ export function WebsiteLibraryPicker({
   hasOwnContent?: boolean;
   /** When the last template was applied, if it can still be undone. */
   undoAt?: string | null;
+  /** The salon's broad industry (LIBRARY_GROUP), if known. */
+  ownGroup?: string | null;
 }) {
   const s = S[locale as keyof typeof S] ?? S.en;
   const router = useRouter();
@@ -147,11 +163,14 @@ export function WebsiteLibraryPicker({
   const [shelf, setShelf] = useState<LibraryCategory | null>(null);
   // The salon's own region opens first; the other is one tap away.
   const [region, setRegion] = useState<Region>(salonCurrency === "VND" ? "vn" : "eu");
-  const [parts, setParts] = useState<LibraryParts>(
-    hasOwnContent
+  const sameIndustry = (w: LibraryWebsite) => !ownGroup || LIBRARY_GROUP[w.category] === ownGroup;
+  // Design only when the website already has content, or when the template
+  // is from another industry (its services would mix with the salon's).
+  const defaults = (w?: LibraryWebsite): LibraryParts =>
+    hasOwnContent || (w && !sameIndustry(w))
       ? { design: true, texts: false, photos: false, replacePhotos: false, services: false, products: false, offers: false }
-      : { design: true, texts: true, photos: true, replacePhotos: false, services: true, products: true, offers: true },
-  );
+      : { design: true, texts: true, photos: true, replacePhotos: false, services: true, products: true, offers: true };
+  const [parts, setParts] = useState<LibraryParts>(defaults());
   const [undoing, setUndoing] = useState(false);
   const [undoMsg, setUndoMsg] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -247,7 +266,7 @@ export function WebsiteLibraryPicker({
       </div>
       <p className="mt-3 text-xs text-ink-400">{s.hint}</p>
       <div className="mt-4 space-y-2.5">
-        {CATEGORY_ORDER.map((cat) => {
+        {[...CATEGORY_ORDER].sort((a, b) => Number(LIBRARY_GROUP[b] === ownGroup) - Number(LIBRARY_GROUP[a] === ownGroup)).map((cat) => {
           const items = sorted.filter((w) => w.category === cat && regionOf(w) === region);
           if (items.length === 0) return null;
           const isOpen = shelf === cat;
@@ -259,7 +278,12 @@ export function WebsiteLibraryPicker({
                 onClick={() => setShelf(isOpen ? null : cat)}
                 className="flex w-full items-center gap-3 px-4 py-3.5 text-left hover:bg-[#fffaf0]"
               >
-                <span className="flex-1 font-semibold text-ink-900">{s.categories[cat]}</span>
+                <span className="flex-1 font-semibold text-ink-900">
+                  {s.categories[cat]}
+                  {ownGroup && LIBRARY_GROUP[cat] === ownGroup && (
+                    <span className="ml-2 rounded-full bg-primary-50 px-2 py-0.5 align-middle text-[11px] font-semibold text-primary-700">{s.ownShelf}</span>
+                  )}
+                </span>
                 <span className="rounded-full bg-[#f6efe1] px-2.5 py-0.5 text-xs font-semibold text-[#8a6a2a]">{items.length}</span>
                 <ChevronDown className={`h-5 w-5 text-ink-400 transition-transform ${isOpen ? "rotate-180" : ""}`} />
               </button>
@@ -275,9 +299,9 @@ export function WebsiteLibraryPicker({
                   <img src={w.heroImage} alt="" className="h-full w-full object-cover" />
                 )}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
-                {same && (
+                {same && sameIndustry(w) && (
                   <span className="absolute left-3 top-3 inline-flex items-center gap-1 rounded-full bg-white/90 px-2.5 py-1 text-xs font-semibold text-[#8a6a2a]">
-                    <Sparkles className="h-3.5 w-3.5" /> {s.match}
+                    <Sparkles className="h-3.5 w-3.5" /> {ownGroup ? s.yourIndustry : s.match}
                   </span>
                 )}
                 <div className="absolute inset-x-0 bottom-0 p-4 text-white">
@@ -298,7 +322,10 @@ export function WebsiteLibraryPicker({
                 </a>
                 <button
                   type="button"
-                  onClick={() => setOpen(open === w.slug ? null : w.slug)}
+                  onClick={() => {
+                    if (open !== w.slug) setParts(defaults(w));
+                    setOpen(open === w.slug ? null : w.slug);
+                  }}
                   className="inline-flex items-center gap-1.5 rounded-full bg-primary-600 px-4 py-2 text-sm font-semibold text-white hover:bg-primary-700"
                 >
                   {s.use}
@@ -331,6 +358,14 @@ export function WebsiteLibraryPicker({
                         {parts.photos && parts.replacePhotos && <span className="block font-semibold">{s.overwritePhotos}</span>}
                         {s.backupNote}
                       </span>
+                    </div>
+                  )}
+                  {!sameIndustry(w) && (
+                    <div className="mt-3 rounded-xl bg-amber-50 p-3 text-xs leading-relaxed text-amber-800">
+                      {s.otherIndustry}
+                      <a href="/business/apply?branch=1" className="mt-2 block font-semibold text-primary-700 underline">
+                        {s.newBusiness} →
+                      </a>
                     </div>
                   )}
                   <p className="mt-3 text-xs leading-relaxed text-ink-500">{s.note}</p>
