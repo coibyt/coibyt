@@ -429,7 +429,7 @@ function StartSheet({
                   {t.openSite}
                 </a>
               )}
-              <Link href={done.approved ? "/business/dashboard/landing" : "/business/apply"} className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-primary-700 px-5 py-3 text-sm font-bold text-white">
+              <Link href={done.approved ? "/business/dashboard/website" : "/business/apply"} className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-primary-700 px-5 py-3 text-sm font-bold text-white">
                 {t.edit}
               </Link>
             </div>

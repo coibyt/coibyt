@@ -83,6 +83,7 @@ export default async function BusinessDashboardLayout({
   const team = session?.user ? await teamCounts(session.user.id, business.id, isOwner) : null;
   // Loyalty and marketing open once the salon profile is complete enough.
   const locked = !(await profileChecklist(business.id)).unlocked;
+  const onWebsitePlan = !!(await prisma.landingPage.findUnique({ where: { businessId: business.id }, select: { planUntil: true } }))?.planUntil;
 
   const links = [
     { href: OVERVIEW_HREF, label: t("overview") },
@@ -103,7 +104,14 @@ export default async function BusinessDashboardLayout({
       : []),
     ...(isOwner ? [{ href: "/business/dashboard/staff", label: t("staff") }] : []),
     ...(canViewReadOnlyPages ? [{ href: "/business/dashboard/fanpage", label: t("fanpage") }] : []),
-    ...(canViewReadOnlyPages ? [{ href: "/business/dashboard/landing", label: tDash("landing.nav") }] : []),
+    // A salon on a website template edits it on "My website"; others build a landing page.
+    ...(canViewReadOnlyPages
+      ? [
+          onWebsitePlan
+            ? { href: "/business/dashboard/website", label: locale === "vi" ? "Website của tôi" : locale === "fi" ? "Oma verkkosivu" : "My website" }
+            : { href: "/business/dashboard/landing", label: tDash("landing.nav") },
+        ]
+      : []),
     ...(canViewReadOnlyPages ? [{ href: "/business/dashboard/offers", label: offersStrings(locale).nav }] : []),
     ...(canViewReadOnlyPages ? [{ href: "/business/dashboard/marketing", label: tDash("marketing.nav"), locked }] : []),
     ...(canViewReadOnlyPages ? [{ href: "/business/dashboard/gift-cards", label: tDash("giftCards.nav") }] : []),

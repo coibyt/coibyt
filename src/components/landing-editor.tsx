@@ -69,7 +69,9 @@ async function putLanding(body: Record<string, unknown>) {
   });
 }
 
-export function LandingEditor({ landing }: { landing: LandingData }) {
+/** `templateMode`: the salon's website came from a website template
+ * (/business/dashboard/website), so the design style picker is hidden. */
+export function LandingEditor({ landing, templateMode = false }: { landing: LandingData; templateMode?: boolean }) {
   const L = landingEditorStrings(useLocale());
   const router = useRouter();
 
@@ -166,7 +168,7 @@ export function LandingEditor({ landing }: { landing: LandingData }) {
   return (
     <div className="space-y-8">
       {/* ---------- Design ---------- */}
-      <section className="card space-y-5 p-5 sm:p-6">
+      {!templateMode && (<section className="card space-y-5 p-5 sm:p-6">
         <div>
           <h2 className="text-lg font-bold text-ink-900">{L.designTitle}</h2>
           <p className="mt-1 text-sm text-ink-400">{L.designHint}</p>
@@ -202,7 +204,7 @@ export function LandingEditor({ landing }: { landing: LandingData }) {
             );
           })}
         </div>
-      </section>
+      </section>)}
 
       {/* ---------- Theme ---------- */}
       <section className="card space-y-5 p-5 sm:p-6">

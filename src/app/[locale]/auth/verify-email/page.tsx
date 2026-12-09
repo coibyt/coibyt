@@ -59,7 +59,7 @@ export default async function VerifyEmailPage({
         </p>
         {siteSlug ? (
           <div className="flex w-full flex-col items-center gap-3">
-            <Link href="/business/dashboard/landing" className="btn-primary">
+            <Link href="/business/dashboard/website" className="btn-primary">
               {isVi ? "Thiết kế website" : isFi ? "Suunnittele verkkosivu" : "Design your website"}
             </Link>
             <a href={`/site/${siteSlug}`} target="_blank" rel="noopener" className="text-sm font-semibold text-primary-700 hover:underline">
