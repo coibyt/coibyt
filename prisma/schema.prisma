@@ -1838,6 +1838,11 @@ model LandingPage {
   // The last gift code used, as typed (upper case).
   planCode  String?   @db.VarChar(40)
 
+  // The website before the last library template was applied (JSON; its
+  // photos are LandingImage rows with a "prev-" slot), for Undo.
+  previousVersion String?   @db.LongText
+  previousAt      DateTime?
+
   // Hero — the top section. Layout: "FULL" (photos behind the text) |
   // "IMAGE_RIGHT" | "IMAGE_LEFT" | "TEXT_ONLY".
   heroLayout       String  @default("IMAGE_RIGHT")

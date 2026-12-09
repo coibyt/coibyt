@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Check, ChevronDown, ExternalLink, Library, Loader2, Sparkles } from "lucide-react";
+import { AlertTriangle, Check, ChevronDown, ExternalLink, Library, Loader2, RotateCcw, Sparkles } from "lucide-react";
 import type { LibraryCategory, LibraryParts, LibraryWebsite } from "@/lib/website-library";
 
 const S = {
@@ -32,6 +32,14 @@ const S = {
     cancel: "Đóng",
     done: (r: Result) => `Xong: ${r.photos} ảnh, ${r.services} dịch vụ, ${r.products} sản phẩm, ${r.offers} ưu đãi nháp${r.skipped ? `, bỏ qua ${r.skipped} mục trùng tên` : ""}.`,
     error: "Chưa áp dụng được, thử lại sau.",
+    keepNote: "Website của bạn đã có nội dung, nên mặc định chỉ đổi màu sắc và bố cục. Chữ và ảnh của bạn giữ nguyên.",
+    overwrite: "Chữ bạn đã viết (đầu trang, giới thiệu, điểm nổi bật) sẽ được thay bằng chữ của mẫu.",
+    overwritePhotos: "Ảnh bạn đã tải lên sẽ được thay bằng ảnh của mẫu.",
+    backupNote: "Bản hiện tại được tự lưu lại, bạn có thể quay lại bất cứ lúc nào.",
+    undoText: (d: string) => `Bạn đã đổi mẫu lúc ${d}. Không ưng ý?`,
+    undo: "Quay lại bản trước",
+    undoConfirm: "Đưa website về như trước khi đổi mẫu? Dịch vụ và sản phẩm đã thêm vẫn được giữ.",
+    undone: "Đã đưa website về bản trước.",
   },
   en: {
     regions: { vn: "Vietnam", eu: "Europe" },
@@ -59,6 +67,14 @@ const S = {
     cancel: "Close",
     done: (r: Result) => `Done: ${r.photos} photos, ${r.services} services, ${r.products} products, ${r.offers} draft offers${r.skipped ? `, ${r.skipped} items with the same name skipped` : ""}.`,
     error: "Could not apply it. Try again later.",
+    keepNote: "Your website already has content, so by default only colours and layout change. Your texts and photos stay.",
+    overwrite: "The texts you wrote (top, intro, highlights) will be replaced with the template's.",
+    overwritePhotos: "Photos you uploaded will be replaced with the template's.",
+    backupNote: "Your current version is saved automatically, so you can go back any time.",
+    undoText: (d: string) => `You changed template on ${d}. Not happy with it?`,
+    undo: "Go back to the previous version",
+    undoConfirm: "Put your website back the way it was before the template? Services and products that were added stay.",
+    undone: "Your website is back to the previous version.",
   },
   fi: {
     regions: { vn: "Vietnam", eu: "Eurooppa" },
@@ -86,6 +102,14 @@ const S = {
     cancel: "Sulje",
     done: (r: Result) => `Valmis: ${r.photos} kuvaa, ${r.services} palvelua, ${r.products} tuotetta, ${r.offers} tarjousluonnosta${r.skipped ? `, ${r.skipped} samannimistä ohitettiin` : ""}.`,
     error: "Ei onnistunut. Yritä myöhemmin uudelleen.",
+    keepNote: "Sivustollasi on jo sisältöä, joten oletuksena vain värit ja asettelu vaihtuvat. Tekstisi ja kuvasi säilyvät.",
+    overwrite: "Kirjoittamasi tekstit (yläosa, esittely, nostot) korvataan mallin teksteillä.",
+    overwritePhotos: "Lataamasi kuvat korvataan mallin kuvilla.",
+    backupNote: "Nykyinen versio tallennetaan automaattisesti, joten voit palata siihen milloin vain.",
+    undoText: (d: string) => `Vaihdoit mallin ${d}. Etkö ole tyytyväinen?`,
+    undo: "Palaa edelliseen versioon",
+    undoConfirm: "Palautetaanko sivusto sellaiseksi kuin se oli ennen mallia? Lisätyt palvelut ja tuotteet säilyvät.",
+    undone: "Sivusto on palautettu edelliseen versioon.",
   },
 };
 
@@ -96,21 +120,57 @@ type Region = "vn" | "eu";
 // Vietnamese demo websites for salons in Vietnam, the others for Europe.
 const regionOf = (w: LibraryWebsite): Region => (w.locale === "vi" || w.currency === "VND" ? "vn" : "eu");
 
-const CATEGORY_ORDER: LibraryCategory[] = ["hair", "nails", "beauty", "health", "pets", "learning", "other"];
+// Same order as LIBRARY_CATEGORIES (that file is server-only).
+const CATEGORY_ORDER: LibraryCategory[] = ["hair", "nails", "beauty", "health", "dining", "sports", "home", "pets", "learning", "other"];
 
 const LOCALE_LABEL: Record<string, string> = { vi: "Tiếng Việt", en: "English", fi: "Suomi", de: "Deutsch", sv: "Svenska" };
 
-export function WebsiteLibraryPicker({ locale, websites, salonCurrency }: { locale: string; websites: LibraryWebsite[]; salonCurrency: string }) {
+export function WebsiteLibraryPicker({
+  locale,
+  websites,
+  salonCurrency,
+  hasOwnContent = false,
+  undoAt = null,
+}: {
+  locale: string;
+  websites: LibraryWebsite[];
+  salonCurrency: string;
+  /** The website already has words or photos: a new template then only
+   * changes the design unless the owner ticks more. */
+  hasOwnContent?: boolean;
+  /** When the last template was applied, if it can still be undone. */
+  undoAt?: string | null;
+}) {
   const s = S[locale as keyof typeof S] ?? S.en;
   const router = useRouter();
   const [open, setOpen] = useState<string | null>(null);
   const [shelf, setShelf] = useState<LibraryCategory | null>(null);
   // The salon's own region opens first; the other is one tap away.
   const [region, setRegion] = useState<Region>(salonCurrency === "VND" ? "vn" : "eu");
-  const [parts, setParts] = useState<LibraryParts>({ design: true, texts: true, photos: true, replacePhotos: false, services: true, products: true, offers: true });
+  const [parts, setParts] = useState<LibraryParts>(
+    hasOwnContent
+      ? { design: true, texts: false, photos: false, replacePhotos: false, services: false, products: false, offers: false }
+      : { design: true, texts: true, photos: true, replacePhotos: false, services: true, products: true, offers: true },
+  );
+  const [undoing, setUndoing] = useState(false);
+  const [undoMsg, setUndoMsg] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<{ slug: string; text: string } | null>(null);
   if (websites.length === 0) return null;
+
+  async function undo() {
+    if (!window.confirm(s.undoConfirm)) return;
+    setUndoing(true);
+    const res = await fetch("/api/business/landing/library", { method: "DELETE" }).catch(() => null);
+    setUndoing(false);
+    if (res?.ok) {
+      setUndoMsg(s.undone);
+      router.refresh();
+    } else setUndoMsg(s.error);
+  }
+  const undoDate = undoAt
+    ? new Intl.DateTimeFormat(locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-GB", { day: "numeric", month: "numeric", hour: "2-digit", minute: "2-digit" }).format(new Date(undoAt))
+    : null;
 
   const sorted = [...websites].sort((a, b) => Number(b.currency === salonCurrency) - Number(a.currency === salonCurrency));
 
@@ -152,6 +212,21 @@ export function WebsiteLibraryPicker({ locale, websites, salonCurrency }: { loca
         <Library className="h-5 w-5 text-[#b08a3e]" /> {s.title}
       </h2>
       <p className="mt-1.5 max-w-3xl text-sm text-ink-500">{s.text}</p>
+      {undoDate && (
+        <div className="mt-4 flex flex-wrap items-center gap-3 rounded-2xl border border-primary-100 bg-white p-4">
+          <p className="flex-1 text-sm text-ink-700">{s.undoText(undoDate)}</p>
+          <button
+            type="button"
+            onClick={undo}
+            disabled={undoing}
+            className="inline-flex items-center gap-1.5 rounded-full border border-primary-200 px-4 py-2 text-sm font-semibold text-primary-700 hover:bg-primary-50 disabled:opacity-60"
+          >
+            {undoing ? <Loader2 className="h-4 w-4 animate-spin" /> : <RotateCcw className="h-4 w-4" />}
+            {s.undo}
+          </button>
+        </div>
+      )}
+      {undoMsg && <p className="mt-3 rounded-xl bg-emerald-50 p-3 text-sm text-emerald-800">{undoMsg}</p>}
       <div className="mt-4 inline-flex rounded-full bg-ink-50 p-1" role="tablist">
         {(["vn", "eu"] as const).map((r) => (
           <button
@@ -237,6 +312,7 @@ export function WebsiteLibraryPicker({ locale, websites, salonCurrency }: { loca
               {open === w.slug && (
                 <div className="border-t border-ink-100 bg-ink-50/50 p-4">
                   <p className="text-sm font-semibold text-ink-900">{s.pick}</p>
+                  {hasOwnContent && <p className="mt-1 text-xs leading-relaxed text-ink-500">{s.keepNote}</p>}
                   <div className="mt-3 space-y-2.5">
                     {box("design", s.design)}
                     {box("texts", s.texts)}
@@ -247,6 +323,16 @@ export function WebsiteLibraryPicker({ locale, websites, salonCurrency }: { loca
                     {box("offers", s.copyOffers, !same)}
                     {!same && <p className="text-xs text-amber-700">{s.otherCurrency}</p>}
                   </div>
+                  {hasOwnContent && (parts.texts || (parts.photos && parts.replacePhotos)) && (
+                    <div className="mt-3 flex items-start gap-2 rounded-xl bg-coral-50 p-3 text-xs leading-relaxed text-coral-700">
+                      <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" />
+                      <span>
+                        {parts.texts && <span className="block font-semibold">{s.overwrite}</span>}
+                        {parts.photos && parts.replacePhotos && <span className="block font-semibold">{s.overwritePhotos}</span>}
+                        {s.backupNote}
+                      </span>
+                    </div>
+                  )}
                   <p className="mt-3 text-xs leading-relaxed text-ink-500">{s.note}</p>
                   <div className="mt-4 flex gap-2">
                     <button

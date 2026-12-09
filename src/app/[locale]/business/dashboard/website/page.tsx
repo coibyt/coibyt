@@ -48,6 +48,12 @@ export default async function MyWebsitePage({
   }
   const library = owned.isOwner ? await listLibraryWebsites() : [];
 
+  // For the template library: does the website already have words or
+  // photos (then a new template only changes the design unless the owner
+  // ticks more), and can the last template be undone?
+  const undo = await prisma.landingPage
+    .findUnique({ where: { businessId: owned.businessId }, select: { heroTitle: true, introText: true, previousAt: true, _count: { select: { images: true } } } })
+    .then((l) => ({ hasContent: !!(l?.heroTitle || l?.introText || l?._count.images), at: l?.previousAt?.toISOString() ?? null }));
   return (
     <div className="space-y-6">
       {!owned.isOwner && <ReadOnlyBanner locale={locale} />}
@@ -70,7 +76,13 @@ export default async function MyWebsitePage({
       <LandingEditor key={landing.updatedAt.getTime()} landing={data} templateMode />
       {owned.isOwner && <WebsiteExtrasCard locale={locale} slug={business.slug} />}
       {owned.isOwner && (
-        <WebsiteLibraryPicker locale={locale} websites={library.filter((w) => w.slug !== business.slug)} salonCurrency={business.defaultCurrency} />
+        <WebsiteLibraryPicker
+          locale={locale}
+          websites={library.filter((w) => w.slug !== business.slug)}
+          salonCurrency={business.defaultCurrency}
+          hasOwnContent={undo.hasContent}
+          undoAt={undo.at}
+        />
       )}
     </div>
   );
