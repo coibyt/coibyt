@@ -7,6 +7,7 @@ import type { LibraryCategory, LibraryParts, LibraryWebsite } from "@/lib/websit
 
 const S = {
   vi: {
+    regions: { vn: "Việt Nam", eu: "Châu Âu" },
     categories: { hair: "Tóc & barber", nails: "Nail", beauty: "Da, spa & massage", health: "Sức khỏe & mẹ bé", pets: "Thú cưng", learning: "Học & trải nghiệm", other: "Dịch vụ khác" } as Record<LibraryCategory, string>,
     hint: "Bấm vào một nhóm để xem các mẫu.",
     title: "Thư viện website mẫu",
@@ -33,6 +34,7 @@ const S = {
     error: "Chưa áp dụng được, thử lại sau.",
   },
   en: {
+    regions: { vn: "Vietnam", eu: "Europe" },
     categories: { hair: "Hair & barbers", nails: "Nails", beauty: "Skin, spa & massage", health: "Health & family", pets: "Pets", learning: "Classes & experiences", other: "Other services" } as Record<LibraryCategory, string>,
     hint: "Tap a group to see its templates.",
     title: "Website template library",
@@ -59,6 +61,7 @@ const S = {
     error: "Could not apply it. Try again later.",
   },
   fi: {
+    regions: { vn: "Vietnam", eu: "Eurooppa" },
     categories: { hair: "Hiukset & parturit", nails: "Kynnet", beauty: "Iho, spa & hieronta", health: "Terveys & perhe", pets: "Lemmikit", learning: "Kurssit & elämykset", other: "Muut palvelut" } as Record<LibraryCategory, string>,
     hint: "Napauta ryhmää nähdäksesi sen pohjat.",
     title: "Valmiiden sivustojen kirjasto",
@@ -89,6 +92,10 @@ const S = {
 type Result = { photos: number; services: number; products: number; offers: number; skipped: number };
 type PartKey = keyof LibraryParts;
 
+type Region = "vn" | "eu";
+// Vietnamese demo websites for salons in Vietnam, the others for Europe.
+const regionOf = (w: LibraryWebsite): Region => (w.locale === "vi" || w.currency === "VND" ? "vn" : "eu");
+
 const CATEGORY_ORDER: LibraryCategory[] = ["hair", "nails", "beauty", "health", "pets", "learning", "other"];
 
 const LOCALE_LABEL: Record<string, string> = { vi: "Tiếng Việt", en: "English", fi: "Suomi", de: "Deutsch", sv: "Svenska" };
@@ -98,6 +105,8 @@ export function WebsiteLibraryPicker({ locale, websites, salonCurrency }: { loca
   const router = useRouter();
   const [open, setOpen] = useState<string | null>(null);
   const [shelf, setShelf] = useState<LibraryCategory | null>(null);
+  // The salon's own region opens first; the other is one tap away.
+  const [region, setRegion] = useState<Region>(salonCurrency === "VND" ? "vn" : "eu");
   const [parts, setParts] = useState<LibraryParts>({ design: true, texts: true, photos: true, replacePhotos: false, services: true, products: true, offers: true });
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<{ slug: string; text: string } | null>(null);
@@ -143,10 +152,28 @@ export function WebsiteLibraryPicker({ locale, websites, salonCurrency }: { loca
         <Library className="h-5 w-5 text-[#b08a3e]" /> {s.title}
       </h2>
       <p className="mt-1.5 max-w-3xl text-sm text-ink-500">{s.text}</p>
-      <p className="mt-1 text-xs text-ink-400">{s.hint}</p>
+      <div className="mt-4 inline-flex rounded-full bg-ink-50 p-1" role="tablist">
+        {(["vn", "eu"] as const).map((r) => (
+          <button
+            key={r}
+            type="button"
+            role="tab"
+            aria-selected={region === r}
+            onClick={() => {
+              setRegion(r);
+              setShelf(null);
+              setOpen(null);
+            }}
+            className={`rounded-full px-5 py-2 text-sm font-semibold transition ${region === r ? "bg-white text-ink-900 shadow-sm" : "text-ink-500 hover:text-ink-700"}`}
+          >
+            {s.regions[r]}
+          </button>
+        ))}
+      </div>
+      <p className="mt-3 text-xs text-ink-400">{s.hint}</p>
       <div className="mt-4 space-y-2.5">
         {CATEGORY_ORDER.map((cat) => {
-          const items = sorted.filter((w) => w.category === cat);
+          const items = sorted.filter((w) => w.category === cat && regionOf(w) === region);
           if (items.length === 0) return null;
           const isOpen = shelf === cat;
           return (
