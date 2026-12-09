@@ -5,6 +5,7 @@ import { BookingWidget } from "@/components/booking-widget";
 import { ClassBooking } from "@/components/life/class-booking";
 import { PartyBooking } from "@/components/life/party-booking";
 import { ResourceBooking } from "@/components/life/resource-booking";
+import { StayBooking } from "@/components/life/stay-booking";
 import { sitePrefix } from "@/lib/site-content";
 import { isValidLocale } from "@/i18n/is-valid-locale";
 import { routing } from "@/i18n/routing";
@@ -113,7 +114,7 @@ export default async function EmbedBookServicePage({
             {extraServices.length > 0 && <span className="font-medium text-primary-100"> +{extraServices.length}</span>}
           </p>
           <p className="mt-0.5 flex items-center gap-2 text-xs text-primary-100">
-            <Clock className="h-3.5 w-3.5" /> {service.durationMin} min
+            <Clock className="h-3.5 w-3.5" /> {service.bookingMode === "STAY" ? (locale === "vi" ? "/ bé / đêm" : locale === "fi" ? "/ lemmikki / yö" : "/ pet / night") : `${service.durationMin} min`}
             <span aria-hidden>·</span>
             <span className="font-semibold text-white">{service.priceCents > 0 || service.bookingMode !== "PARTY" ? formatMoney(service.priceCents, service.currency, locale) : null}</span>
           </p>
@@ -131,7 +132,17 @@ export default async function EmbedBookServicePage({
   return (
     <div className="mx-auto max-w-xl px-4 pb-4 pt-4">
       <EmbedProviders requestedLocale={locale}>
-        {service.bookingMode === "RESOURCE" ? (
+        {service.bookingMode === "STAY" ? (
+          // VaraaAi Life pet hotel stay: its own booking path (src/lib/life/stays.ts).
+          <StayBooking
+            serviceId={service.id}
+            priceCents={service.priceCents}
+            currency={service.currency}
+            locale={locale}
+            signedIn={false}
+            signInHref={`https://varaaai.com${sitePrefix(locale)}/auth/sign-in?callbackUrl=${encodeURIComponent(`/b/${slug}/book/${service.id}`)}`}
+          />
+        ) : service.bookingMode === "RESOURCE" ? (
           // VaraaAi Life court or room: its own booking path (src/lib/life/resources.ts).
           <ResourceBooking
             serviceId={service.id}

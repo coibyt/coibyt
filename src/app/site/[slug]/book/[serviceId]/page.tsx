@@ -12,6 +12,7 @@ import { BookingWidget } from "@/components/booking-widget";
 import { ClassBooking } from "@/components/life/class-booking";
 import { PartyBooking } from "@/components/life/party-booking";
 import { ResourceBooking } from "@/components/life/resource-booking";
+import { StayBooking } from "@/components/life/stay-booking";
 import { sitePrefix } from "@/lib/site-content";
 import { ServiceGallery } from "@/components/service-gallery";
 import { AffiliateCookieSetter } from "@/components/affiliate-cookie-setter";
@@ -109,7 +110,7 @@ export default async function SiteBookServicePage({
                   <h1 className="mt-2 font-serif text-2xl font-medium leading-tight sm:text-3xl">{service.name}</h1>
                   <p className="mt-2 inline-flex items-center gap-1 text-sm opacity-80">
                     <Clock className="h-3.5 w-3.5" />
-                    {service.durationMin} min
+                    {service.bookingMode === "STAY" ? (locale === "vi" ? "/ bé / đêm" : locale === "fi" ? "/ lemmikki / yö" : "/ pet / night") : `${service.durationMin} min`}
                   </p>
                 </div>
                 <span className="shrink-0 font-serif text-2xl text-lp-gold sm:text-3xl">
@@ -118,7 +119,17 @@ export default async function SiteBookServicePage({
               </div>
             </div>
 
-            {service.bookingMode === "RESOURCE" ? (
+            {service.bookingMode === "STAY" ? (
+              // VaraaAi Life pet hotel stay: its own booking path (src/lib/life/stays.ts).
+              <StayBooking
+                serviceId={service.id}
+                priceCents={service.priceCents}
+                currency={service.currency}
+                locale={locale}
+                signedIn={false}
+                signInHref={`https://varaaai.com${sitePrefix(locale)}/auth/sign-in?callbackUrl=${encodeURIComponent(`/b/${b.slug}/book/${service.id}`)}`}
+              />
+            ) : service.bookingMode === "RESOURCE" ? (
               // VaraaAi Life court or room: its own booking path (src/lib/life/resources.ts).
               <ResourceBooking
                 serviceId={service.id}

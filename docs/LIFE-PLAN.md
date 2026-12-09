@@ -86,3 +86,10 @@ The owner chose the full plan on 2026-12-08.
   `/api/life/resource/*`. Owners: Services & Sales -> Courts & rooms
   (`/business/dashboard/courts`): add/rename/hide courts, link services, the
   day's schedule per court. Not yet: per-court prices, recurring bookings.
+- 2026-12-10: pet hotel. A service in STAY mode is an overnight stay:
+  `capacity` = pets per night, price = per pet per night. Clients pick 1-3
+  pets, drop-off and pick-up days (next 60 days, up to 30 nights); a stay
+  runs 12:00 to 12:00 salon time, `partySize` = pets, every night checked
+  against capacity under a service row lock. `src/lib/life/stays.ts` +
+  `/api/life/stay/*`. Owners: Services & Sales -> Pet hotel
+  (`/business/dashboard/stays`): settings, arriving / staying / going home.
