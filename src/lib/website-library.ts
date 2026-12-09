@@ -23,31 +23,35 @@ export type LibraryWebsite = {
 };
 
 /** Shelves of the template library, in display order. */
-export const LIBRARY_CATEGORIES = ["hair", "nails", "beauty", "health", "dining", "sports", "home", "pets", "learning", "other"] as const;
+export const LIBRARY_CATEGORIES = ["hair", "nails", "beauty", "spa", "health", "fitness", "sports", "dining", "pets", "home", "education", "consulting", "workshop", "auto", "creative", "fashion", "other"] as const;
 export type LibraryCategory = (typeof LIBRARY_CATEGORIES)[number];
 
 // Demo websites by slug prefix (each has a Finnish-city and a Vietnamese twin).
 const CATEGORY_BY_PREFIX: [string, LibraryCategory][] = [
   ["velvet-hair-atelier", "hair"],
   ["iron-oak-barbers", "hair"],
-  ["kumo-head-spa", "hair"],
   ["pearl-nail-studio", "nails"],
   ["lily-nails", "nails"],
   ["aurelia-beauty", "beauty"],
-  ["glow-lab-beauty", "beauty"],
-  ["sen-vang-massage", "beauty"],
   ["lumi-brow-lip-studio", "beauty"],
+  ["glow-lab-beauty", "beauty"],
+  ["kumo-head-spa", "spa"],
+  ["sen-vang-massage", "spa"],
+  ["lumiere-spa", "spa"],
   ["bright-smile-dental", "health"],
   ["little-bloom", "health"],
-  ["forge-personal-training", "health"],
+  ["forge-personal-training", "fitness"],
+  ["smash-point-courts", "sports"],
+  ["olive-ember-bistro", "dining"],
   ["happy-paws-pet-spa", "pets"],
   ["paw-market", "pets"],
-  ["bella-beauty-academy", "learning"],
-  ["nordic-pathway", "learning"],
-  ["clay-wick-workshop", "learning"],
-  ["olive-ember-bistro", "dining"],
-  ["smash-point-courts", "sports"],
   ["sparkle-home-cleaning", "home"],
+  ["bella-beauty-academy", "education"],
+  ["nordic-pathway", "consulting"],
+  ["clay-wick-workshop", "workshop"],
+  ["gloss-garage", "auto"],
+  ["lumen-photo-studio", "creative"],
+  ["aurum-accessories", "fashion"],
 ];
 
 export function libraryCategory(slug: string): LibraryCategory {

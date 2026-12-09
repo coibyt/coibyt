@@ -6,6 +6,8 @@ export const SECTORS = [
   "beauty",
   "health",
   "fitness",
+  "sports",
+  "dining",
   "pet",
   "consulting",
   "education",
@@ -60,6 +62,10 @@ const DEMO_SECTOR: Record<string, Sector> = {
   "lumen-photo-studio-ha-noi": "creative",
   "clay-wick-workshop-porvoo": "leisure",
   "clay-wick-workshop-hoi-an": "leisure",
+  "olive-ember-bistro-helsinki": "dining",
+  "olive-ember-bistro-ha-noi": "dining",
+  "smash-point-courts-espoo": "sports",
+  "smash-point-courts-sai-gon": "sports",
 };
 
 export function sectorOf(slug: string): Sector {
@@ -75,15 +81,17 @@ const vi: SectorStrings = {
   names: {
     beauty: ["💅", "Làm đẹp & Chăm sóc cá nhân"],
     health: ["🩺", "Y tế, Sức khỏe & Trị liệu"],
-    fitness: ["🏋️", "Thể hình, Thể thao & Vận động"],
+    fitness: ["🏋️", "Gym, PT & Huấn luyện"],
+    sports: ["🏸", "Sân thể thao & Cho thuê phòng"],
+    dining: ["🍽️", "Nhà hàng, Quán ăn & Cà phê"],
     pet: ["🐾", "Chăm sóc thú cưng"],
-    consulting: ["💼", "Tư vấn & Dịch vụ doanh nghiệp"],
-    education: ["🎓", "Giáo dục, Đào tạo & Năng khiếu"],
+    consulting: ["💼", "Du học, Tư vấn & Dịch vụ doanh nghiệp"],
+    education: ["🎓", "Học viện, Đào tạo & Năng khiếu"],
     auto: ["🚗", "Ô tô, Xe máy & Sửa chữa"],
     home: ["🏠", "Dịch vụ gia đình & Vệ sinh"],
     creative: ["📸", "Nhiếp ảnh, Sáng tạo & Cho thuê không gian"],
     fashion: ["👗", "Thời trang, Cưới hỏi & Sự kiện"],
-    leisure: ["🍽️", "Ẩm thực, Giải trí & Trải nghiệm"],
+    leisure: ["🎨", "Workshop, Giải trí & Trải nghiệm"],
   },
 };
 
@@ -94,15 +102,17 @@ const en: SectorStrings = {
   names: {
     beauty: ["💅", "Beauty & Personal Care"],
     health: ["🩺", "Healthcare & Wellness"],
-    fitness: ["🏋️", "Fitness & Sports"],
+    fitness: ["🏋️", "Gym, PT & Coaching"],
+    sports: ["🏸", "Courts & Room Rental"],
+    dining: ["🍽️", "Restaurants & Cafés"],
     pet: ["🐾", "Pet Care"],
-    consulting: ["💼", "Consulting & B2B"],
+    consulting: ["💼", "Study Abroad, Consulting & B2B"],
     education: ["🎓", "Education & Coaching"],
     auto: ["🚗", "Automotive & Repair"],
     home: ["🏠", "Home Services"],
     creative: ["📸", "Creative & Space Rental"],
     fashion: ["👗", "Fashion, Bridal & Events"],
-    leisure: ["🍽️", "Dining, Leisure & Workshops"],
+    leisure: ["🎨", "Workshops, Leisure & Experiences"],
   },
 };
 
@@ -113,15 +123,17 @@ const fi: SectorStrings = {
   names: {
     beauty: ["💅", "Kauneus & hyvinvointi"],
     health: ["🩺", "Terveys & terapia"],
-    fitness: ["🏋️", "Liikunta & urheilu"],
+    fitness: ["🏋️", "Kuntosali & valmennus"],
+    sports: ["🏸", "Kentät & tilavuokraus"],
+    dining: ["🍽️", "Ravintolat & kahvilat"],
     pet: ["🐾", "Lemmikit"],
-    consulting: ["💼", "Neuvonta & yrityspalvelut"],
+    consulting: ["💼", "Opiskelu ulkomailla, neuvonta & yrityspalvelut"],
     education: ["🎓", "Koulutus & valmennus"],
     auto: ["🚗", "Autot & korjaamot"],
     home: ["🏠", "Kotipalvelut"],
     creative: ["📸", "Kuvaus, luova työ & tilavuokraus"],
     fashion: ["👗", "Muoti, häät & juhlat"],
-    leisure: ["🍽️", "Ravintolat, vapaa-aika & työpajat"],
+    leisure: ["🎨", "Työpajat, vapaa-aika & elämykset"],
   },
 };
 

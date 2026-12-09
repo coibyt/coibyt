@@ -8,7 +8,7 @@ import type { LibraryCategory, LibraryParts, LibraryWebsite } from "@/lib/websit
 const S = {
   vi: {
     regions: { vn: "Việt Nam", eu: "Châu Âu" },
-    categories: { hair: "Tóc & barber", nails: "Nail", beauty: "Da, spa & massage", health: "Sức khỏe & mẹ bé", dining: "Nhà hàng & quán ăn", sports: "Sân thể thao & phòng", home: "Dịch vụ tại nhà", pets: "Thú cưng", learning: "Học & trải nghiệm", other: "Dịch vụ khác" } as Record<LibraryCategory, string>,
+    categories: { hair: "Tóc & barber", nails: "Nail", beauty: "Mi, mày & chăm sóc da", spa: "Spa, massage & gội đầu", health: "Nha khoa, y tế & mẹ bé", fitness: "Gym & huấn luyện viên", sports: "Sân thể thao & cho thuê phòng", dining: "Nhà hàng & quán ăn", pets: "Thú cưng", home: "Dịch vụ tại nhà", education: "Học viện & đào tạo nghề", consulting: "Du học & tư vấn", workshop: "Workshop & trải nghiệm", auto: "Ô tô & rửa xe", creative: "Chụp ảnh & studio", fashion: "Trang sức & phụ kiện", other: "Dịch vụ khác" } as Record<LibraryCategory, string>,
     hint: "Bấm vào một nhóm để xem các mẫu.",
     title: "Thư viện website mẫu",
     text: "Website hoàn chỉnh dựng sẵn: giao diện, chữ, ảnh, dịch vụ, sản phẩm và ưu đãi. Chọn một mẫu, tích phần bạn muốn lấy, rồi sửa lại theo tiệm mình. Tên mẫu được thay bằng tên tiệm của bạn.",
@@ -43,7 +43,7 @@ const S = {
   },
   en: {
     regions: { vn: "Vietnam", eu: "Europe" },
-    categories: { hair: "Hair & barbers", nails: "Nails", beauty: "Skin, spa & massage", health: "Health & family", dining: "Restaurants & cafés", sports: "Courts & rooms", home: "At-home services", pets: "Pets", learning: "Classes & experiences", other: "Other services" } as Record<LibraryCategory, string>,
+    categories: { hair: "Hair & barbers", nails: "Nails", beauty: "Lashes, brows & skin", spa: "Spa, massage & head spa", health: "Dental, health & family", fitness: "Gym & personal training", sports: "Courts & room rental", dining: "Restaurants & cafés", pets: "Pets", home: "At-home services", education: "Academies & training", consulting: "Study abroad & consulting", workshop: "Workshops & experiences", auto: "Cars & car wash", creative: "Photo & studio", fashion: "Jewellery & accessories", other: "Other services" } as Record<LibraryCategory, string>,
     hint: "Tap a group to see its templates.",
     title: "Website template library",
     text: "Complete ready-made websites: design, texts, photos, services, products and offers. Pick one, tick what you want to take, then edit it for your salon. The template's name is replaced with your salon's name.",
@@ -78,7 +78,7 @@ const S = {
   },
   fi: {
     regions: { vn: "Vietnam", eu: "Eurooppa" },
-    categories: { hair: "Hiukset & parturit", nails: "Kynnet", beauty: "Iho, spa & hieronta", health: "Terveys & perhe", dining: "Ravintolat & kahvilat", sports: "Kentät & tilat", home: "Kotipalvelut", pets: "Lemmikit", learning: "Kurssit & elämykset", other: "Muut palvelut" } as Record<LibraryCategory, string>,
+    categories: { hair: "Hiukset & parturit", nails: "Kynnet", beauty: "Ripset, kulmat & iho", spa: "Spa, hieronta & päähoidot", health: "Hammashoito, terveys & perhe", fitness: "Kuntosali & personal training", sports: "Kentät & tilavuokraus", dining: "Ravintolat & kahvilat", pets: "Lemmikit", home: "Kotipalvelut", education: "Akatemiat & koulutus", consulting: "Opiskelu ulkomailla & neuvonta", workshop: "Työpajat & elämykset", auto: "Autot & autopesu", creative: "Kuvaus & studio", fashion: "Korut & asusteet", other: "Muut palvelut" } as Record<LibraryCategory, string>,
     hint: "Napauta ryhmää nähdäksesi sen pohjat.",
     title: "Valmiiden sivustojen kirjasto",
     text: "Valmiit kokonaiset sivustot: ulkoasu, tekstit, kuvat, palvelut, tuotteet ja tarjoukset. Valitse pohja, rastita mitä otat mukaan ja muokkaa omaksesi. Pohjan nimi vaihdetaan liikkeesi nimeksi.",
@@ -121,7 +121,7 @@ type Region = "vn" | "eu";
 const regionOf = (w: LibraryWebsite): Region => (w.locale === "vi" || w.currency === "VND" ? "vn" : "eu");
 
 // Same order as LIBRARY_CATEGORIES (that file is server-only).
-const CATEGORY_ORDER: LibraryCategory[] = ["hair", "nails", "beauty", "health", "dining", "sports", "home", "pets", "learning", "other"];
+const CATEGORY_ORDER: LibraryCategory[] = ["hair", "nails", "beauty", "spa", "health", "fitness", "sports", "dining", "pets", "home", "education", "consulting", "workshop", "auto", "creative", "fashion", "other"];
 
 const LOCALE_LABEL: Record<string, string> = { vi: "Tiếng Việt", en: "English", fi: "Suomi", de: "Deutsch", sv: "Svenska" };
 
