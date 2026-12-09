@@ -164,15 +164,22 @@ export function LandingEditor({ landing, templateMode = false }: { landing: Land
   }
 
   const layoutLabels = { FULL: L.layoutFull };
+  // The design and colour pickers stay folded until the owner opens them.
+  const [designOpen, setDesignOpen] = useState(false);
+  const [themeOpen, setThemeOpen] = useState(false);
 
   return (
     <div className="space-y-8">
       {/* ---------- Design ---------- */}
       {!templateMode && (<section className="card space-y-5 p-5 sm:p-6">
-        <div>
-          <h2 className="text-lg font-bold text-ink-900">{L.designTitle}</h2>
-          <p className="mt-1 text-sm text-ink-400">{L.designHint}</p>
-        </div>
+        <button type="button" onClick={() => setDesignOpen((v) => !v)} aria-expanded={designOpen} className="flex w-full items-start justify-between gap-3 text-left">
+          <span className="min-w-0">
+            <span className="block text-lg font-bold text-ink-900">{L.designTitle}</span>
+            <span className="mt-1 block text-sm text-ink-400">{designOpen ? L.designHint : `${L.current}: ${L.designs[design]?.[0] ?? design} · ${L.tapToChange}`}</span>
+          </span>
+          <ChevronDown className={`mt-1 h-5 w-5 shrink-0 text-ink-400 transition-transform ${designOpen ? "rotate-180" : ""}`} />
+        </button>
+        {designOpen && (
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
           {SITE_DESIGNS.map((key) => {
             const on = design === key;
@@ -204,14 +211,19 @@ export function LandingEditor({ landing, templateMode = false }: { landing: Land
             );
           })}
         </div>
+        )}
       </section>)}
 
       {/* ---------- Theme ---------- */}
       <section className="card space-y-5 p-5 sm:p-6">
-        <div>
-          <h2 className="text-lg font-bold text-ink-900">{L.themeTitle}</h2>
-          <p className="mt-1 text-sm text-ink-400">{L.themeHint}</p>
-        </div>
+        <button type="button" onClick={() => setThemeOpen((v) => !v)} aria-expanded={themeOpen} className="flex w-full items-start justify-between gap-3 text-left">
+          <span className="min-w-0">
+            <span className="block text-lg font-bold text-ink-900">{L.themeTitle}</span>
+            <span className="mt-1 block text-sm text-ink-400">{themeOpen ? L.themeHint : `${L.current}: ${L.themes[theme]?.[0] ?? theme} · ${L.tapToChange}`}</span>
+          </span>
+          <ChevronDown className={`mt-1 h-5 w-5 shrink-0 text-ink-400 transition-transform ${themeOpen ? "rotate-180" : ""}`} />
+        </button>
+        {themeOpen && (
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
           {SITE_THEME_KEYS.map((key) => {
             const on = theme === key;
@@ -243,6 +255,7 @@ export function LandingEditor({ landing, templateMode = false }: { landing: Land
             );
           })}
         </div>
+        )}
       </section>
 
       {/* ---------- Sections ---------- */}

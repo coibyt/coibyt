@@ -15,6 +15,8 @@ const STRINGS = {
     copy: "Sao chép link",
     copied: "Đã sao chép",
     designTitle: "Kiểu thiết kế",
+    current: "Đang dùng",
+    tapToChange: "Bấm để đổi",
     designHint: "Bố cục và chuyển động của trang chủ. Đổi kiểu không mất chữ hay ảnh.",
     designs: {
       CLASSIC: ["Cổ điển", "Gọn gàng, hợp mọi tiệm: tóc, nail, mi"],
@@ -109,6 +111,8 @@ const STRINGS = {
     copy: "Copy link",
     copied: "Copied",
     designTitle: "Design",
+    current: "Current",
+    tapToChange: "Tap to change",
     designHint: "Layout and motion of the home page. Switching keeps your texts and photos.",
     designs: {
       CLASSIC: ["Classic", "Clean, fits every salon: hair, nails, lashes"],
@@ -203,6 +207,8 @@ const STRINGS = {
     copy: "Kopioi linkki",
     copied: "Kopioitu",
     designTitle: "Ulkoasu",
+    current: "Käytössä",
+    tapToChange: "Napauta vaihtaaksesi",
     designHint: "Etusivun asettelu ja liike. Tekstit ja kuvat säilyvät.",
     designs: {
       CLASSIC: ["Klassinen", "Selkeä, sopii kaikille: hiukset, kynnet, ripset"],
