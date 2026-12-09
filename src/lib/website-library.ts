@@ -69,6 +69,16 @@ const CATEGORY_BY_PREFIX: [string, LibraryCategory][] = [
   ["gloss-garage", "auto"],
   ["lumen-photo-studio", "creative"],
   ["aurum-accessories", "fashion"],
+  ["flutter-lash-studio", "beauty"],
+  ["clarity-skin-clinic", "beauty"],
+  ["cozy-tails-pet-hotel", "pets"],
+  ["torque-auto-service", "auto"],
+  ["fixpoint-repair", "auto"],
+  ["coolfix-home", "home"],
+  ["maison-blanche-bridal", "fashion"],
+  ["thread-needle-tailor", "fashion"],
+  ["lingo-bridge", "education"],
+  ["echo-lounge-karaoke", "dining"],
 ];
 
 export function libraryCategory(slug: string): LibraryCategory {
