@@ -15,10 +15,41 @@ export type LibraryWebsite = {
   preview: string | null;
   /** The demo's service groups, e.g. "Nối mi", "Nail". */
   kinds: string[];
+  /** Library shelf it is shown on (LIBRARY_CATEGORIES). */
+  category: LibraryCategory;
   services: number;
   products: number;
   offers: number;
 };
+
+/** Shelves of the template library, in display order. */
+export const LIBRARY_CATEGORIES = ["hair", "nails", "beauty", "health", "pets", "learning", "other"] as const;
+export type LibraryCategory = (typeof LIBRARY_CATEGORIES)[number];
+
+// Demo websites by slug prefix (each has a Finnish-city and a Vietnamese twin).
+const CATEGORY_BY_PREFIX: [string, LibraryCategory][] = [
+  ["velvet-hair-atelier", "hair"],
+  ["iron-oak-barbers", "hair"],
+  ["kumo-head-spa", "hair"],
+  ["pearl-nail-studio", "nails"],
+  ["lily-nails", "nails"],
+  ["aurelia-beauty", "beauty"],
+  ["glow-lab-beauty", "beauty"],
+  ["sen-vang-massage", "beauty"],
+  ["lumi-brow-lip-studio", "beauty"],
+  ["bright-smile-dental", "health"],
+  ["little-bloom", "health"],
+  ["forge-personal-training", "health"],
+  ["happy-paws-pet-spa", "pets"],
+  ["paw-market", "pets"],
+  ["bella-beauty-academy", "learning"],
+  ["nordic-pathway", "learning"],
+  ["clay-wick-workshop", "learning"],
+];
+
+export function libraryCategory(slug: string): LibraryCategory {
+  return CATEGORY_BY_PREFIX.find(([prefix]) => slug.startsWith(prefix))?.[1] ?? "other";
+}
 
 function hasPreview(slug: string) {
   try {
@@ -55,6 +86,7 @@ export async function listLibraryWebsites(): Promise<LibraryWebsite[]> {
       heroImage: hero && d.landingPage ? `/api/landing-image/${d.landingPage.id}/${hero.slot}?v=${hero.updatedAt.getTime()}` : null,
       preview: hasPreview(d.slug) ? `/website-previews/${d.slug}.jpg` : null,
       kinds: d.serviceGroups.map((g) => g.name),
+      category: libraryCategory(d.slug),
       services: d._count.services,
       products: d._count.products,
       offers: d._count.offerPages,

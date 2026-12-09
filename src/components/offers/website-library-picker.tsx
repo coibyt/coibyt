@@ -2,11 +2,13 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Check, ExternalLink, Library, Loader2, Sparkles } from "lucide-react";
-import type { LibraryParts, LibraryWebsite } from "@/lib/website-library";
+import { Check, ChevronDown, ExternalLink, Library, Loader2, Sparkles } from "lucide-react";
+import type { LibraryCategory, LibraryParts, LibraryWebsite } from "@/lib/website-library";
 
 const S = {
   vi: {
+    categories: { hair: "Tóc & barber", nails: "Nail", beauty: "Da, spa & massage", health: "Sức khỏe & mẹ bé", pets: "Thú cưng", learning: "Học & trải nghiệm", other: "Dịch vụ khác" } as Record<LibraryCategory, string>,
+    hint: "Bấm vào một nhóm để xem các mẫu.",
     title: "Thư viện website mẫu",
     text: "Website hoàn chỉnh dựng sẵn: giao diện, chữ, ảnh, dịch vụ, sản phẩm và ưu đãi. Chọn một mẫu, tích phần bạn muốn lấy, rồi sửa lại theo tiệm mình. Tên mẫu được thay bằng tên tiệm của bạn.",
     preview: "Xem website",
@@ -31,6 +33,8 @@ const S = {
     error: "Chưa áp dụng được, thử lại sau.",
   },
   en: {
+    categories: { hair: "Hair & barbers", nails: "Nails", beauty: "Skin, spa & massage", health: "Health & family", pets: "Pets", learning: "Classes & experiences", other: "Other services" } as Record<LibraryCategory, string>,
+    hint: "Tap a group to see its templates.",
     title: "Website template library",
     text: "Complete ready-made websites: design, texts, photos, services, products and offers. Pick one, tick what you want to take, then edit it for your salon. The template's name is replaced with your salon's name.",
     preview: "View website",
@@ -55,6 +59,8 @@ const S = {
     error: "Could not apply it. Try again later.",
   },
   fi: {
+    categories: { hair: "Hiukset & parturit", nails: "Kynnet", beauty: "Iho, spa & hieronta", health: "Terveys & perhe", pets: "Lemmikit", learning: "Kurssit & elämykset", other: "Muut palvelut" } as Record<LibraryCategory, string>,
+    hint: "Napauta ryhmää nähdäksesi sen pohjat.",
     title: "Valmiiden sivustojen kirjasto",
     text: "Valmiit kokonaiset sivustot: ulkoasu, tekstit, kuvat, palvelut, tuotteet ja tarjoukset. Valitse pohja, rastita mitä otat mukaan ja muokkaa omaksesi. Pohjan nimi vaihdetaan liikkeesi nimeksi.",
     preview: "Katso sivusto",
@@ -83,12 +89,15 @@ const S = {
 type Result = { photos: number; services: number; products: number; offers: number; skipped: number };
 type PartKey = keyof LibraryParts;
 
+const CATEGORY_ORDER: LibraryCategory[] = ["hair", "nails", "beauty", "health", "pets", "learning", "other"];
+
 const LOCALE_LABEL: Record<string, string> = { vi: "Tiếng Việt", en: "English", fi: "Suomi", de: "Deutsch", sv: "Svenska" };
 
 export function WebsiteLibraryPicker({ locale, websites, salonCurrency }: { locale: string; websites: LibraryWebsite[]; salonCurrency: string }) {
   const s = S[locale as keyof typeof S] ?? S.en;
   const router = useRouter();
   const [open, setOpen] = useState<string | null>(null);
+  const [shelf, setShelf] = useState<LibraryCategory | null>(null);
   const [parts, setParts] = useState<LibraryParts>({ design: true, texts: true, photos: true, replacePhotos: false, services: true, products: true, offers: true });
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<{ slug: string; text: string } | null>(null);
@@ -134,8 +143,27 @@ export function WebsiteLibraryPicker({ locale, websites, salonCurrency }: { loca
         <Library className="h-5 w-5 text-[#b08a3e]" /> {s.title}
       </h2>
       <p className="mt-1.5 max-w-3xl text-sm text-ink-500">{s.text}</p>
-      <div className="mt-4 grid gap-4 sm:grid-cols-2">
-        {sorted.map((w) => {
+      <p className="mt-1 text-xs text-ink-400">{s.hint}</p>
+      <div className="mt-4 space-y-2.5">
+        {CATEGORY_ORDER.map((cat) => {
+          const items = sorted.filter((w) => w.category === cat);
+          if (items.length === 0) return null;
+          const isOpen = shelf === cat;
+          return (
+            <div key={cat} className={`overflow-hidden rounded-2xl bg-white ring-1 ${isOpen ? "ring-[#e8d3a6]" : "ring-ink-100"}`}>
+              <button
+                type="button"
+                aria-expanded={isOpen}
+                onClick={() => setShelf(isOpen ? null : cat)}
+                className="flex w-full items-center gap-3 px-4 py-3.5 text-left hover:bg-[#fffaf0]"
+              >
+                <span className="flex-1 font-semibold text-ink-900">{s.categories[cat]}</span>
+                <span className="rounded-full bg-[#f6efe1] px-2.5 py-0.5 text-xs font-semibold text-[#8a6a2a]">{items.length}</span>
+                <ChevronDown className={`h-5 w-5 text-ink-400 transition-transform ${isOpen ? "rotate-180" : ""}`} />
+              </button>
+              {isOpen && (
+                <div className="grid gap-4 border-t border-ink-100 p-3 sm:grid-cols-2 sm:p-4">
+                  {items.map((w) => {
           const same = w.currency === salonCurrency;
           return (
             <div key={w.slug} className="overflow-hidden rounded-2xl bg-white ring-1 ring-ink-100 shadow-sm">
@@ -206,6 +234,11 @@ export function WebsiteLibraryPicker({ locale, websites, salonCurrency }: { loca
                       {s.cancel}
                     </button>
                   </div>
+                </div>
+              )}
+            </div>
+          );
+        })}
                 </div>
               )}
             </div>
