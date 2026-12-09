@@ -53,17 +53,19 @@ export function WebsitePlanPicker({
   viewer,
   initialCode,
   initialMarket,
+  initialTemplate,
 }: {
   templates: LibraryWebsite[];
   locale: string;
   viewer: PickerViewer;
   initialCode: string;
+  /** ?mau=<slug> from a template's own page: its sheet opens at once. */
+  initialTemplate?: string;
   /** Picked from where the visitor is: Vietnam, or Europe. */
   initialMarket: Market;
 }) {
   const t = websitePlanStrings(locale);
-  const [open, setOpen] = useState<LibraryWebsite | null>(null);
-  const [about, setAbout] = useState<LibraryWebsite | null>(null);
+  const [open, setOpen] = useState<LibraryWebsite | null>(() => templates.find((x) => x.slug === initialTemplate) ?? null);
   // The page-wide market (prices follow the tab) when there is one.
   const shared = useMarket();
   const [ownMarket, setOwnMarket] = useState<Market>(initialMarket);
@@ -254,17 +256,14 @@ export function WebsitePlanPicker({
                   <ExternalLink className="h-4 w-4" />
                   {t.view}
                 </a>
-                <button
-                  type="button"
-                  onClick={() => {
-                    track(`about:${tpl.slug}`);
-                    setAbout(tpl);
-                  }}
+                <Link
+                  href={`/website/mau/${tpl.slug}`}
+                  onClick={() => track(`about:${tpl.slug}`)}
                   className="inline-flex items-center justify-center gap-1.5 rounded-full border border-ink-200 px-3 py-2.5 text-sm font-bold text-ink-900 hover:border-primary-300"
                 >
                   <ListChecks className="h-4 w-4" />
                   {t.describe}
-                </button>
+                </Link>
                 <button
                   type="button"
                   onClick={() => {
@@ -283,18 +282,6 @@ export function WebsitePlanPicker({
       </div>
         </section>
       ))}
-      {about && (
-        <AboutSheet
-          template={about}
-          locale={locale}
-          onClose={() => setAbout(null)}
-          onUse={() => {
-            track(`open:${about.slug}`);
-            setAbout(null);
-            setOpen(about);
-          }}
-        />
-      )}
       {open && <StartSheet template={open} locale={locale} viewer={viewer} initialCode={initialCode} onClose={() => setOpen(null)} />}
     </>
   );
@@ -302,68 +289,6 @@ export function WebsitePlanPicker({
 
 /** Everything a VaraaAi website does, so the visitor sees what they get
  * before picking a template. */
-function AboutSheet({ template, locale, onClose, onUse }: { template: LibraryWebsite; locale: string; onClose: () => void; onUse: () => void }) {
-  const t = websitePlanStrings(locale);
-  return (
-    <div className="fixed inset-0 z-[80] flex items-end justify-center bg-ink-900/50 backdrop-blur-sm sm:items-center sm:p-4" onClick={onClose}>
-      <div
-        role="dialog"
-        aria-modal="true"
-        onClick={(e) => e.stopPropagation()}
-        className="flex max-h-[92vh] w-full max-w-lg flex-col overflow-hidden rounded-t-[28px] bg-white shadow-2xl animate-slide-up sm:rounded-[28px]"
-      >
-        <div className="flex items-start justify-between gap-3 border-b border-ink-100 px-5 pb-4 pt-5 sm:px-7">
-          <div>
-            <h2 className="text-xl font-extrabold leading-tight text-ink-900">{template.name}</h2>
-            {template.kinds.length > 0 && <p className="mt-1 text-sm font-semibold text-[#b08a3e]">{template.kinds.join(" · ")}</p>}
-          </div>
-          <button type="button" onClick={onClose} aria-label={t.close} className="-mr-1 -mt-1 rounded-full p-2 text-ink-400 hover:bg-ink-50">
-            <X className="h-5 w-5" />
-          </button>
-        </div>
-        <div className="overflow-y-auto px-5 py-5 sm:px-7">
-          <h3 className="text-lg font-extrabold text-ink-900">{t.featuresTitle}</h3>
-          <p className="mt-1 text-sm leading-relaxed text-ink-500">{t.featuresSub}</p>
-          <p className="mt-3 inline-flex rounded-full bg-primary-50 px-3 py-1 text-xs font-bold text-primary-700">
-            {template.services} {t.services} · {template.products} {t.products} · {template.offers} {t.offers}
-          </p>
-          <div className="mt-5 space-y-5">
-            {t.featureGroups.map(([title, items]) => (
-              <section key={title}>
-                <h4 className="text-xs font-bold uppercase tracking-[0.18em] text-[#b08a3e]">{title}</h4>
-                <ul className="mt-2 space-y-2">
-                  {items.map((item) => (
-                    <li key={item} className="flex gap-2.5 text-sm leading-relaxed text-ink-700">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            ))}
-          </div>
-        </div>
-        <div className="grid grid-cols-2 gap-2 border-t border-ink-100 px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4 sm:px-7">
-          <a
-            href={`/site/${template.slug}?locale=${template.locale}`}
-            target="_blank"
-            rel="noopener"
-            onClick={() => track(`view:${template.slug}`)}
-            className="inline-flex items-center justify-center gap-1.5 rounded-full border border-ink-200 px-3 py-3 text-sm font-bold text-ink-900"
-          >
-            <ExternalLink className="h-4 w-4" />
-            {t.view}
-          </a>
-          <button type="button" onClick={onUse} className="inline-flex items-center justify-center gap-1.5 rounded-full bg-primary-700 px-3 py-3 text-sm font-bold text-white shadow-lg shadow-primary-900/20">
-            <Sparkles className="h-4 w-4" />
-            {t.use}
-          </button>
-        </div>
-      </div>
-    </div>
-  );
-}
-
 function StartSheet({
   template,
   locale,

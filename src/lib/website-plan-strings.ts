@@ -28,7 +28,7 @@ const vi = {
   services: "dịch vụ",
   products: "sản phẩm",
   offers: "ưu đãi",
-  describe: "Xem mô tả",
+  describe: "Xem chi tiết",
   featuresTitle: "Website có những gì",
   featuresSub: "Mẫu nào cũng có đủ các chức năng dưới đây. Bạn chỉ cần đổi chữ, ảnh và giá cho tiệm mình.",
   featureGroups: [
@@ -184,7 +184,7 @@ const en: Strings = {
   services: "services",
   products: "products",
   offers: "offers",
-  describe: "Description",
+  describe: "See details",
   featuresTitle: "What the website includes",
   featuresSub: "Every template has all of this. You only change the words, photos and prices to your own.",
   featureGroups: [
@@ -337,7 +337,7 @@ const fi: Strings = {
   services: "palvelua",
   products: "tuotetta",
   offers: "tarjousta",
-  describe: "Kuvaus",
+  describe: "Katso tiedot",
   featuresTitle: "Mitä sivustolla on",
   featuresSub: "Kaikissa pohjissa on kaikki tämä. Vaihdat vain tekstit, kuvat ja hinnat omiksesi.",
   featureGroups: [

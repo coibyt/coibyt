@@ -32,6 +32,8 @@ import {
   type Market,
 } from "@/components/website-market";
 import { visitorCountry } from "@/lib/visitor-country";
+import { IndustryChips } from "@/components/template-pages";
+import { templatePageStrings } from "@/lib/template-page-strings";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 
@@ -65,10 +67,10 @@ export default async function WebsitePlanPage({
   searchParams,
 }: {
   params: Promise<{ locale: string }>;
-  searchParams: Promise<{ ma?: string; code?: string }>;
+  searchParams: Promise<{ ma?: string; code?: string; mau?: string }>;
 }) {
   const { locale } = await params;
-  const { ma, code: codeParam } = await searchParams;
+  const { ma, code: codeParam, mau } = await searchParams;
   const t = websitePlanStrings(locale);
 
   const rawCode = (ma ?? codeParam ?? "").slice(0, 40);
@@ -104,8 +106,13 @@ export default async function WebsitePlanPage({
 
   // Which tab opens first: where the visitor is (VN or elsewhere, which here
   // means Europe), or the page language when the country is unknown.
-  const market: Market =
-    country === "VN" ? "vn" : country ? "eu" : locale === "vi" ? "vn" : "eu";
+  // A template picked on its own page (?mau=) opens on its own tab.
+  const picked = mau ? templates.find((x) => x.slug === mau) : undefined;
+  const market: Market = picked
+    ? picked.currency === "VND"
+      ? "vn"
+      : "eu"
+    : country === "VN" ? "vn" : country ? "eu" : locale === "vi" ? "vn" : "eu";
 
   // Prices follow the template tab: đồng on the Vietnam tab, euros on the
   // Europe one (both rendered; ForMarket shows the open tab's).
@@ -180,7 +187,11 @@ export default async function WebsitePlanPage({
               viewer={viewer}
               initialMarket={market}
               initialCode={gift?.ok ? gift.code : rawCode.toUpperCase()}
+              initialTemplate={picked?.slug}
             />
+            <div className="mt-12">
+              <IndustryChips locale={locale} s={templatePageStrings(locale)} counts={templates.reduce<Record<string, number>>((c, x) => ({ ...c, [x.category]: (c[x.category] ?? 0) + 1 }), {})} />
+            </div>
           </div>
         </section>
 

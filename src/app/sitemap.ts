@@ -4,6 +4,8 @@ import { SEO_LOCALES, SITE, absoluteUrl, localizedUrl } from "@/lib/seo";
 import { coursePageSlugs, liveLessons } from "@/lib/academy";
 import { courseImage } from "@/lib/academy/course-media";
 import { wikiAreaSitemap, wikiSitemap } from "@/lib/wiki/sitemap";
+import { listLibraryWebsites } from "@/lib/website-library";
+import { INDUSTRIES } from "@/lib/template-seo";
 import { MARKETS, countryOf, listingsFor, pagePath, places, profilePath, serviceSlugs, varaaaiSlugsFor, type Market } from "@/lib/listings";
 
 // Built from the database on every request, so a new salon, product or
@@ -45,6 +47,30 @@ function entry(path: string, priority: number, changeFrequency: Freq, lastModifi
 function directoryEntry(m: Market, path: string, priority: number, freq: Freq, at?: Date): Entry {
   const e = entry(path, priority, freq, at);
   return countryOf(m) === "DE" ? { ...e, alternates: { languages: { ...e.alternates?.languages, de: localizedUrl("de", path) } } } : e;
+}
+
+/** Template detail pages, each in the language its demo is written in, and
+ * the industry pages in every language. */
+async function templateEntries(): Promise<Entry[]> {
+  const all = await listLibraryWebsites().catch(() => []);
+  const out: Entry[] = [];
+  for (const cat of new Set(all.map((t) => t.category))) {
+    const slug = INDUSTRIES[cat]?.slug;
+    if (slug) out.push(entry(`/website/mau/${slug}`, 0.7, "weekly", undefined, all.filter((t) => t.category === cat).map((t) => t.preview)));
+  }
+  for (const t of all) {
+    const path = `/website/mau/${t.slug}`;
+    const vi = t.currency === "VND";
+    const langs = vi ? { vi: localizedUrl("vi", path) } : { en: localizedUrl("en", path), fi: localizedUrl("fi", path) };
+    out.push({
+      url: vi ? langs.vi! : langs.en!,
+      changeFrequency: "monthly",
+      priority: 0.6,
+      alternates: { languages: langs },
+      ...(t.preview ? { images: [absoluteUrl(t.preview)!] } : {}),
+    });
+  }
+  return out;
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -168,6 +194,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     entry("", 1, "daily", newest),
     entry("/business", 0.8, "weekly"),
     entry("/website", 0.8, "weekly"),
+    ...(await templateEntries()),
     entry("/app", 0.6, "monthly"),
     entry("/loyalty-lite", 0.7, "monthly"),
     entry("/salon-check", 0.6, "monthly"),
