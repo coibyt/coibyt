@@ -164,16 +164,24 @@ function Entry({ post: p, posts, depth, listingId, lang, reload }: { post: Post;
   );
 }
 
-/** Reviews of a directory salon. Loaded in the browser, so the page itself stays cached. */
+/** What changes when the reviews are of a website template ("tpl:<slug>"). */
+const TEMPLATE_TEXT = {
+  vi: { first: "Hãy là người đầu tiên đánh giá mẫu website này.", source: "Đánh giá do khách truy cập gửi. Bạn thấy nội dung sai hoặc xấu thì bấm Báo xấu." },
+  en: { first: "Be the first to review this website template.", source: "Reviews are sent by visitors. If something is false or offensive, press Report." },
+  fi: { first: "Ole ensimmäinen, joka arvostelee tämän kotisivupohjan.", source: "Arvostelut ovat kävijöiden lähettämiä. Jos sisältö on virheellistä tai asiatonta, paina Ilmoita." },
+  de: { first: "Bewerten Sie diese Website-Vorlage als Erste oder Erster.", source: "Die Bewertungen stammen von Besuchern. Ist etwas falsch oder beleidigend, tippen Sie auf Melden." },
+} as const;
+
+/** Reviews of a directory salon or a website template. Loaded in the browser, so the page itself stays cached. */
 export function SalonReviews({ id, name, lang }: { id: string; name: string; lang: Lang }) {
-  const t = TEXT[lang];
+  const t = id.startsWith("tpl:") ? { ...TEXT[lang], ...TEMPLATE_TEXT[lang] } : TEXT[lang];
   const dialog = useRef<HTMLDialogElement>(null);
   const [posts, setPosts] = useState<Post[]>([]);
   const [writing, setWriting] = useState(false);
   const [sent, setSent] = useState(false);
 
   const load = useCallback(async () => {
-    const data = await fetch(`/api/listing-reviews?id=${id}`).then((r) => (r.ok ? r.json() : null), () => null);
+    const data = await fetch(`/api/listing-reviews?id=${encodeURIComponent(id)}`).then((r) => (r.ok ? r.json() : null), () => null);
     if (data) setPosts(data.posts);
   }, [id]);
   useEffect(() => void load(), [load]);

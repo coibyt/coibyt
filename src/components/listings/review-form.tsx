@@ -205,9 +205,19 @@ export function Sticker({ id, lang, small = false }: { id: string; lang: Lang; s
   );
 }
 
-/** A new review of a salon or, with parentId, a comment under a review or another comment. */
+/** What changes when the review is of a website template, not a salon. */
+const TEMPLATE_TEXT = {
+  vi: { rating: "Bạn chấm mẫu này mấy sao?", MONTH: "Email này đã đánh giá mẫu này trong tháng này. Tháng sau bạn đánh giá tiếp được nhé." },
+  en: { rating: "How many stars for this template?", MONTH: "This email has already reviewed this template this month. You can review it again next month." },
+  fi: { rating: "Montako tähteä annat pohjalle?", MONTH: "Tällä sähköpostilla on jo arvosteltu tämä pohja tässä kuussa. Voit arvostella sen uudelleen ensi kuussa." },
+  de: { rating: "Wie viele Sterne für diese Vorlage?", MONTH: "Mit dieser E-Mail wurde die Vorlage diesen Monat schon bewertet. Nächsten Monat können Sie sie wieder bewerten." },
+} as const;
+
+/** A new review of a salon (or a website template) or, with parentId, a comment under a review or another comment. */
 export function ReviewForm({ listingId, parentId, lang, onSent }: { listingId: string; parentId?: string; lang: Lang; onSent: () => void }) {
-  const t = TEXT[lang];
+  const base = TEXT[lang];
+  const tpl = listingId.startsWith("tpl:") ? TEMPLATE_TEXT[lang] : null;
+  const t = tpl ? { ...base, rating: tpl.rating, errors: { ...base.errors, MONTH: tpl.MONTH } } : base;
   const text = useRef<HTMLTextAreaElement>(null);
   const form = useRef<HTMLFormElement>(null);
   const [rating, setRating] = useState(0);

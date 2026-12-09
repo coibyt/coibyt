@@ -10,6 +10,7 @@ import { fillIn, websitePlanStrings } from "@/lib/website-plan-strings";
 import { FOUNDING_SLOTS, FREE_AI_CUSTOMERS_PER_MONTH, PRO_PRICES, TRIAL_DAYS } from "@/lib/website-plan-constants";
 import { foundingSeatsLeft } from "@/lib/website-plan";
 import { formatMoney } from "@/lib/money";
+import { SalonReviews } from "@/components/listings/salon-reviews";
 import { SEO_LOCALES, absoluteUrl, faqJsonLd, jsonLd, localizedUrl, metaDescription } from "@/lib/seo";
 import {
   AdminShots,
@@ -196,6 +197,10 @@ export default async function TemplatePage({ params }: Props) {
         <div className="mt-14">
           <FaqSection title={s.faq} pairs={faqs} />
           <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqJsonLd(faqs))} />
+        </div>
+
+        <div className="mt-14">
+          <SalonReviews id={`tpl:${t.slug}`} name={t.name} lang={locale === "en" || locale === "fi" ? locale : "vi"} />
         </div>
 
         {similar.length > 0 && (

@@ -4,13 +4,22 @@ import { z } from "zod";
 import { prisma } from "@/lib/prisma";
 import { clientIp, rateLimit } from "@/lib/rate-limit";
 import { LISTING_IDS } from "@/lib/listings";
+import { listLibraryWebsites } from "@/lib/website-library";
 import { MAX_REVIEW_PHOTOS, REVIEW_STICKERS } from "@/lib/listings/review-stickers";
 import { MAX_PHOTO, uploadedJpeg } from "@/lib/listings/uploaded-jpeg";
 
 const LINK = /https?:|www\.|\w\.(com|net|org|info|xyz|top|shop|vn|fi|ru|io)\b/i;
 
+/** A directory salon, or a website template ("tpl:<slug>", its page under /website/mau). */
+async function reviewable(id: string) {
+  if (LISTING_IDS.has(id)) return true;
+  if (!id.startsWith("tpl:")) return false;
+  const slug = id.slice(4);
+  return (await listLibraryWebsites().catch(() => [])).some((t) => t.slug === slug);
+}
+
 const schema = z.object({
-  id: z.string().refine((v) => LISTING_IDS.has(v)),
+  id: z.string().max(100),
   parentId: z.string().max(40).optional(),
   nickname: z.string().trim().min(2).max(60),
   email: z.string().trim().toLowerCase().email().max(191),
@@ -28,7 +37,7 @@ const schema = z.object({
  * first, as one flat list (parentId). Emails only when their writer chose so. */
 export async function GET(req: Request) {
   const id = new URL(req.url).searchParams.get("id") ?? "";
-  if (!LISTING_IDS.has(id)) return NextResponse.json({ error: "NOT_FOUND" }, { status: 404 });
+  if (!(await reviewable(id))) return NextResponse.json({ error: "NOT_FOUND" }, { status: 404 });
   const rows = await prisma.listingReview.findMany({
     where: { listingId: id, status: "VISIBLE" },
     select: {
@@ -59,6 +68,7 @@ export async function POST(req: Request) {
   const parsed = schema.safeParse(Object.fromEntries([...form].filter(([, v]) => typeof v === "string")));
   if (!parsed.success) return NextResponse.json({ error: "INVALID" }, { status: 400 });
   const { id: listingId, parentId, nickname, email, emailPublic, rating, comment, sticker, videoId } = parsed.data;
+  if (!(await reviewable(listingId))) return NextResponse.json({ error: "INVALID" }, { status: 400 });
   if (LINK.test(nickname) || LINK.test(comment)) return NextResponse.json({ error: "LINK" }, { status: 400 });
 
   const files = form.getAll("photo").filter((f): f is File => f instanceof Blob);
