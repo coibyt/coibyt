@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import { Link } from "@/i18n/navigation";
 import { AlertTriangle, Check, ChevronDown, ExternalLink, Library, Loader2, RotateCcw, Sparkles } from "lucide-react";
 import type { LibraryCategory, LibraryParts, LibraryWebsite } from "@/lib/website-library";
 import { LIBRARY_GROUP } from "@/lib/website-library-groups";
@@ -363,9 +364,9 @@ export function WebsiteLibraryPicker({
                   {!sameIndustry(w) && (
                     <div className="mt-3 rounded-xl bg-amber-50 p-3 text-xs leading-relaxed text-amber-800">
                       {s.otherIndustry}
-                      <a href="/business/apply?branch=1" className="mt-2 block font-semibold text-primary-700 underline">
+                      <Link href="/business/apply?branch=1" className="mt-2 block font-semibold text-primary-700 underline">
                         {s.newBusiness} →
-                      </a>
+                      </Link>
                     </div>
                   )}
                   <p className="mt-3 text-xs leading-relaxed text-ink-500">{s.note}</p>
