@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ExternalLink, MapPin, Sparkles } from "lucide-react";
+import { ExternalLink, MapPin, Monitor, Sparkles } from "lucide-react";
+import { TemplateGallery, type GalleryShot } from "@/components/template-gallery";
 import { Link } from "@/i18n/navigation";
 import { listLibraryWebsites, type LibraryWebsite } from "@/lib/website-library";
 import { adminShots, industryBySlug, industryCopy } from "@/lib/template-seo";
@@ -15,7 +16,6 @@ import { SEO_LOCALES, absoluteUrl, faqJsonLd, jsonLd, localizedUrl, metaDescript
 import {
   AdminShots,
   Breadcrumbs,
-  BrowserShot,
   CtaBand,
   FaqSection,
   FeatureGroups,
@@ -96,6 +96,9 @@ export default async function TemplatePage({ params }: Props) {
   const vars = { month: money(prices.month), founding: money(prices.founding), days: TRIAL_DAYS, ai: FREE_AI_CUSTOMERS_PER_MONTH, slots: FOUNDING_SLOTS, left: await foundingSeatsLeft() };
   const faqs: [string, string][] = [...s.faqTpl(t.name), ...w.faqs.map(([q, a]) => [fillIn(q, vars), fillIn(a, vars)] as [string, string])];
   const kinds = t.kinds.slice(0, 4).join(", ").toLowerCase();
+  // Screenshots of the demo's pages (public/website-shots, taken from the live demo).
+  const pages: (keyof typeof s.shots)[] = ["home", "services", "booking", ...(t.products ? (["shop"] as const) : []), ...(t.offers ? (["offers"] as const) : []), "phone"];
+  const shots: GalleryShot[] = pages.map((k) => ({ src: `/website-shots/${t.slug}/${k}.webp`, caption: s.shots[k], phone: k === "phone" }));
 
   return (
     <main className="bg-[#faf8f4] pb-28 sm:pb-16">
@@ -110,8 +113,29 @@ export default async function TemplatePage({ params }: Props) {
           ]}
         />
 
-        {/* hero */}
-        <section className="mt-6 grid items-center gap-8 lg:grid-cols-[1fr_1.1fr]">
+        {/* hero: pictures and the demo button first, like a product page */}
+        <section className="mt-6 grid items-start gap-8 lg:grid-cols-[1.15fr_1fr]">
+          <div className="min-w-0">
+            <TemplateGallery name={t.name} tagline={`${cap(kw)} ${s.titleSuffix}`} shots={shots} coverLabel={s.shots.cover} />
+            <p className="mt-2 text-center text-sm font-bold text-[#8a6a2b]">{s.photos(shots.length + 1)}</p>
+            <a
+              href={siteHref(t)}
+              target="_blank"
+              rel="noopener"
+              className="group relative mx-auto mt-4 flex w-full max-w-md items-center justify-center gap-3 overflow-hidden rounded-2xl bg-gradient-to-r from-primary-700 via-primary-600 to-[#b08a3e] px-6 py-4 text-white shadow-xl shadow-primary-900/25 transition hover:-translate-y-0.5"
+            >
+              <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/25 to-transparent transition duration-700 group-hover:translate-x-full" />
+              <span className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/15">
+                <span className="absolute inset-0 animate-ping rounded-xl bg-white/20" />
+                <Monitor className="relative h-5 w-5" />
+              </span>
+              <span className="relative text-left">
+                <span className="block text-lg font-extrabold uppercase tracking-wide">{s.demo}</span>
+                <span className="block text-xs font-medium text-white/80">{s.demoSub}</span>
+              </span>
+              <ExternalLink className="relative ml-auto h-5 w-5 shrink-0 opacity-80" />
+            </a>
+          </div>
           <div>
             {c && (
               <Link href={path(c.slug)} className="inline-flex items-center gap-1.5 rounded-full bg-[#fbf6ea] px-3 py-1 text-xs font-bold text-[#8a6a2b] ring-1 ring-[#e8d3a6]">
@@ -143,17 +167,11 @@ export default async function TemplatePage({ params }: Props) {
               )}
             </div>
             <div className="mt-6 hidden gap-3 sm:flex">
-              <Link href={startHref(t.slug)} className="inline-flex items-center gap-2 rounded-full bg-primary-700 px-6 py-3.5 font-bold text-white shadow-lg shadow-primary-900/20">
+              <Link href={startHref(t.slug)} className="inline-flex items-center gap-2 rounded-full bg-ink-900 px-6 py-3.5 font-bold text-white shadow-lg">
                 <Sparkles className="h-4 w-4" /> {s.use}
               </Link>
-              <a href={siteHref(t)} target="_blank" rel="noopener" className="inline-flex items-center gap-2 rounded-full border border-ink-200 bg-white px-6 py-3.5 font-bold text-ink-900">
-                <ExternalLink className="h-4 w-4" /> {s.view}
-              </a>
             </div>
           </div>
-          <a href={siteHref(t)} target="_blank" rel="noopener" className="block">
-            <BrowserShot t={t} alt={s.previewAlt(t.name, kw)} eager />
-          </a>
         </section>
 
         {/* about */}
@@ -222,11 +240,11 @@ export default async function TemplatePage({ params }: Props) {
       </div>
 
       {/* phone: the main button stays in reach */}
-      <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-[auto_1fr] gap-2 border-t border-ink-100 bg-white/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur sm:hidden">
-        <a href={siteHref(t)} target="_blank" rel="noopener" aria-label={s.view} className="inline-flex items-center justify-center rounded-full border border-ink-200 px-4">
-          <ExternalLink className="h-5 w-5 text-ink-800" />
+      <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 gap-2 border-t border-ink-100 bg-white/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur sm:hidden">
+        <a href={siteHref(t)} target="_blank" rel="noopener" className="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-primary-700 to-[#b08a3e] py-3.5 text-sm font-extrabold text-white">
+          <Monitor className="h-4 w-4" /> {s.demo}
         </a>
-        <Link href={startHref(t.slug)} className="inline-flex items-center justify-center gap-2 rounded-full bg-primary-700 py-3.5 font-bold text-white">
+        <Link href={startHref(t.slug)} className="inline-flex items-center justify-center gap-2 rounded-full bg-ink-900 py-3.5 text-sm font-bold text-white">
           <Sparkles className="h-4 w-4" /> {s.use}
         </Link>
       </div>
