@@ -86,3 +86,24 @@
 .article-editor .selectedCell { background: rgb(var(--ab-accent) / 0.12); }
 .article-editor img.ProseMirror-selectednode { outline: 3px solid rgb(var(--ab-accent)); }
 .article-editor p.is-editor-empty:first-child::before { content: attr(data-placeholder); color: rgb(var(--ab-muted) / 0.6); float: left; height: 0; pointer-events: none; }
+
+/* Estate master plan: a lot on hold breathes while its countdown runs. */
+@keyframes estate-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+.estate-pulse { animation: estate-pulse 1.6s ease-in-out infinite; }
+@keyframes estate-pop {
+  0% { transform: scale(0.6); opacity: 0; }
+  60% { transform: scale(1.06); opacity: 1; }
+  100% { transform: scale(1); }
+}
+.estate-pop { animation: estate-pop 0.7s cubic-bezier(.2,.9,.3,1.2) both; }
+@keyframes estate-confetti {
+  0% { transform: translateY(-10vh) rotate(0); opacity: 1; }
+  100% { transform: translateY(110vh) rotate(720deg); opacity: 0.9; }
+}
+.estate-confetti { position: absolute; top: 0; width: 10px; height: 16px; border-radius: 2px; animation: estate-confetti 3.6s linear forwards; }
+@media print {
+  .estate-noprint { display: none !important; }
+}

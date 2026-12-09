@@ -3178,3 +3178,86 @@ model ArticleTagLink {
   @@id([articleId, tagId])
   @@index([tagId])
 }
+
+// Estate (estate.varaaai.com): real-estate inventory and launch portal.
+// A project's plan (zones, roads, amenities, prices, payment schedule) is JSON
+// in `data`; each lot is a row so a hold can be won by exactly one person.
+model EstateProject {
+  id        String         @id @default(cuid())
+  slug      String         @unique @db.VarChar(100)
+  name      String         @db.VarChar(160)
+  isDemo    Boolean        @default(false)
+  data      String         @db.LongText
+  resetAt   DateTime?
+  createdAt DateTime       @default(now())
+  updatedAt DateTime       @updatedAt
+  lots      EstateLot[]
+  events    EstateEvent[]
+  members   EstateMember[]
+}
+
+model EstateLot {
+  id              String          @id @default(cuid())
+  projectId       String
+  project         EstateProject   @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  code            String          @db.VarChar(20)
+  zone            String          @db.VarChar(20)
+  block           String          @db.VarChar(20)
+  kind            String          @db.VarChar(20)
+  shape           String          @db.VarChar(200)
+  area            Float
+  frontage        Float
+  depth           Float
+  facing          String          @db.VarChar(4)
+  corner          Boolean         @default(false)
+  price           BigInt
+  status          String          @default("AVAILABLE") @db.VarChar(12)
+  holdUntil       DateTime?
+  salesId         String?         @db.VarChar(60)
+  salesName       String?         @db.VarChar(80)
+  customerName    String?         @db.VarChar(120)
+  customerPhone   String?         @db.VarChar(20)
+  customerIdNo    String?         @db.VarChar(20)
+  customerAddress String?         @db.VarChar(200)
+  soldAt          DateTime?
+  updatedAt       DateTime        @updatedAt
+  receipts        EstateReceipt[]
+
+  @@unique([projectId, code])
+  @@index([projectId, status])
+}
+
+model EstateReceipt {
+  id            String    @id @default(cuid())
+  lotId         String
+  lot           EstateLot @relation(fields: [lotId], references: [id], onDelete: Cascade)
+  imageData     Bytes     @db.LongBlob
+  imageMimeType String    @db.VarChar(40)
+  createdAt     DateTime  @default(now())
+
+  @@index([lotId])
+}
+
+model EstateEvent {
+  id        String        @id @default(cuid())
+  projectId String
+  project   EstateProject @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  lotCode   String?       @db.VarChar(20)
+  type      String        @db.VarChar(20)
+  actor     String        @db.VarChar(80)
+  detail    String?       @db.VarChar(200)
+  createdAt DateTime      @default(now())
+
+  @@index([projectId, createdAt])
+}
+
+model EstateMember {
+  id        String        @id @default(cuid())
+  projectId String
+  project   EstateProject @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  userId    String
+  role      String        @db.VarChar(12)
+  createdAt DateTime      @default(now())
+
+  @@unique([projectId, userId])
+}

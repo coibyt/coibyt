@@ -13,12 +13,14 @@ const PREVIEW_BOTS = /facebookexternalhit|facebot|meta-externalagent|zalo|whatsa
 // chrome-less embed/site pages, the /q/ short links printed in QR posters,
 // the /s/ and /c/ short booking links salons send in messages. Files (a dot
 // in the path) are skipped too.
-const SKIP = /^\/(api|trpc|_next|_vercel|embed|site|life(\/|$)|q\/|s\/|c\/)/;
+const SKIP = /^\/(api|trpc|_next|_vercel|embed|site|life(\/|$)|estate(\/|$)|q\/|s\/|c\/)/;
 
 // VaraaAi Life (docs/LIFE-PLAN.md): restaurants, courts, pet hotels, classes
 // and at-home services, on their own host. Same app, its own pages under
 // /life; nothing below changes for any other host.
 const LIFE_HOST = /^life\.(varaaai\.com|localhost)$/;
+// VaraaAi Estate: the real-estate inventory and launch portal, pages under /estate.
+const ESTATE_HOST = /^estate\.(varaaai\.com|localhost)$/;
 
 // Our own hosts. Any other host may be a salon's own domain (SiteDomain).
 const OWN_HOST = /(^|\.)varaaai\.com$|^localhost$|^127\.0\.0\.1$|^\[::1\]$|hostingersite\.com$|hstgr\.|^\d+\.\d+\.\d+\.\d+$/;
@@ -55,6 +57,12 @@ export default async function middleware(req: NextRequest) {
     .trim()
     .toLowerCase()
     .replace(/^www\./, "");
+  if (ESTATE_HOST.test(host)) {
+    if (skipped && !/^\/estate(\/|$)/.test(pathname)) return NextResponse.next();
+    const url = req.nextUrl.clone();
+    url.pathname = pathname.startsWith("/estate") ? pathname : `/estate${pathname === "/" ? "" : pathname}`;
+    return NextResponse.rewrite(url);
+  }
   if (LIFE_HOST.test(host)) {
     if (pathname === "/robots.txt" || pathname === "/sitemap.xml") {
       const url = req.nextUrl.clone();
