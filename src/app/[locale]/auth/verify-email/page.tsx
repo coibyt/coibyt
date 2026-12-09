@@ -2,6 +2,7 @@ import { CheckCircle2, XCircle } from "lucide-react";
 import { AuthCard } from "@/components/auth-card";
 import { Link } from "@/i18n/navigation";
 import { getBusinessAccess } from "@/lib/current-business";
+import { prisma } from "@/lib/prisma";
 
 export default async function VerifyEmailPage({
   params,
@@ -16,9 +17,14 @@ export default async function VerifyEmailPage({
   const isFi = locale === "fi";
   const success = status === "success";
   const isEmailChange = reason === "email_change";
-  // A newly activated salon goes on to its website (design it, or see it).
+  // A salon that signed up by picking a website template (/website: its
+  // website plan has started) goes on to that website, to design or see it.
+  // A normal business signup keeps the dashboard button.
   const access = success && !isEmailChange ? await getBusinessAccess().catch(() => null) : null;
-  const siteSlug = access?.isOwner ? access.business.slug : null;
+  const fromTemplate = access?.isOwner
+    ? !!(await prisma.landingPage.findUnique({ where: { businessId: access.business.id }, select: { planUntil: true } }))?.planUntil
+    : false;
+  const siteSlug = fromTemplate ? access!.business.slug : null;
 
   return (
     <AuthCard
@@ -45,8 +51,8 @@ export default async function VerifyEmailPage({
                 ? "Email đăng nhập của bạn đã được cập nhật."
                 : isFi ? "Kirjautumissähköpostisi on päivitetty." : "Your login email has been updated."
               : isVi
-                ? "Salon của bạn đã được kích hoạt. Bước tiếp theo: thiết kế website của bạn."
-                : isFi ? "Salonkisi on nyt aktivoitu. Seuraava vaihe: suunnittele verkkosivusi." : "Your salon is now activated. Next step: design your website."
+                ? siteSlug ? "Salon của bạn đã được kích hoạt. Website của bạn đã sẵn sàng để thiết kế." : "Salon của bạn đã được kích hoạt. Bạn có thể bắt đầu đăng dịch vụ ngay bây giờ."
+                : isFi ? siteSlug ? "Salonkisi on nyt aktivoitu. Verkkosivusi on valmis muokattavaksi." : "Salonkisi on nyt aktivoitu. Voit aloittaa palveluiden lisäämisen heti." : siteSlug ? "Your salon is now activated. Your website is ready to design." : "Your salon is now activated. You can start adding services right away."
             : isVi
               ? "Liên kết xác minh này đã hết hạn hoặc không còn hợp lệ. Vui lòng yêu cầu gửi lại email xác minh từ trang quản trị."
               : isFi ? "Tämä vahvistuslinkki on vanhentunut tai ei ole enää voimassa. Pyydä uusi linkki hallintapaneelista." : "This verification link has expired or is no longer valid. Please request a new one from your dashboard."}
