@@ -155,10 +155,6 @@ export function FanpageManager({
   const [cta, setCta] = useState("");
   const [schedule, setSchedule] = useState<string | null>(null);
   const [pinned, setPinned] = useState(false);
-  // A long article for the website's News page: a title and a summary.
-  const [article, setArticle] = useState(false);
-  const [title, setTitle] = useState("");
-  const [excerpt, setExcerpt] = useState("");
   const [posting, setPosting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [dragOver, setDragOver] = useState(false);
@@ -206,10 +202,6 @@ export function FanpageManager({
   }
 
   async function submit() {
-    if (article && !title.trim()) {
-      setError(S.errTitle);
-      return;
-    }
     if (!content.trim() && !videoUrl.trim() && images.length === 0) {
       setError(S.errEmpty);
       return;
@@ -226,8 +218,6 @@ export function FanpageManager({
     form.set("tag", tag);
     form.set("ctaType", cta);
     form.set("pinned", String(pinned));
-    form.set("title", article ? title.trim() : "");
-    form.set("excerpt", article ? excerpt.trim() : "");
     if (schedule) form.set("publishAt", new Date(schedule).toISOString());
     images.forEach((i) => form.append("images", i.file));
     const res = await fetch("/api/business/posts", { method: "POST", body: form }).catch(() => null);
@@ -252,9 +242,6 @@ export function FanpageManager({
     setCta("");
     setSchedule(null);
     setPinned(false);
-    setArticle(false);
-    setTitle("");
-    setExcerpt("");
     router.refresh();
   }
 
@@ -417,18 +404,6 @@ export function FanpageManager({
               addFiles(e.dataTransfer.files);
             }}
           >
-            {article && (
-              <div className="mb-4 space-y-3 rounded-2xl bg-primary-50/60 p-4 ring-1 ring-primary-100">
-                <p className="flex items-center gap-2 text-sm font-bold text-ink-900">
-                  <Newspaper className="h-4 w-4 text-primary-600" /> {S.articleTitle}
-                </p>
-                <input value={title} onChange={(e) => setTitle(e.target.value)} maxLength={200} placeholder={S.titlePh} className="input !text-lg !font-bold" />
-                <input value={excerpt} onChange={(e) => setExcerpt(e.target.value)} maxLength={300} placeholder={S.excerptPh} className="input" />
-                <p className="text-xs leading-relaxed text-ink-500">
-                  {S.articleHelp}
-                </p>
-              </div>
-            )}
             <div className="flex gap-3">
               <span className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-full bg-primary-500 text-lg font-bold text-white">
                 {business.logoUrl ? (
@@ -440,7 +415,7 @@ export function FanpageManager({
               </span>
               <textarea
                 ref={textarea}
-                rows={article ? 12 : 3}
+                rows={3}
                 value={content}
                 maxLength={5000}
                 onChange={(e) => setContent(e.target.value)}
@@ -507,15 +482,14 @@ export function FanpageManager({
                   {S.addPhotos}
                   {images.length > 0 && <span className="text-xs text-ink-400">{images.length}/{MAX_POST_IMAGES}</span>}
                 </button>
-                <button
-                  type="button"
-                  onClick={() => setArticle((v) => !v)}
-                  aria-pressed={article}
-                  className={`flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold hover:bg-mist-100 ${article ? "bg-primary-50 text-primary-700" : "text-ink-700"}`}
+                <a
+                  href={`/${locale}/business/dashboard/news/new`}
+                  title={S.articleHelp}
+                  className="flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold text-ink-700 hover:bg-mist-100"
                 >
                   <Newspaper className="h-4 w-4 text-primary-500" />
                   {S.articleBtn}
-                </button>
+                </a>
                 <button
                   type="button"
                   onClick={() => setShowVideo((v) => !v)}
@@ -650,8 +624,6 @@ function EditPostDialog({
   onSave: (fields: Record<string, string>) => Promise<true | string>;
 }) {
   const [content, setContent] = useState(post.content ?? "");
-  const [title, setTitle] = useState(post.title ?? "");
-  const [excerpt, setExcerpt] = useState(post.excerpt ?? "");
   const [videoUrl, setVideoUrl] = useState(post.videoUrl ?? "");
   const [tag, setTag] = useState(post.tag ?? "");
   const [cta, setCta] = useState(post.ctaType ?? "");
@@ -676,7 +648,7 @@ function EditPostDialog({
     }
     setSaving(true);
     setError(null);
-    const fields: Record<string, string> = { content, title, excerpt, videoUrl, tag, ctaType: cta };
+    const fields: Record<string, string> = { content, videoUrl, tag, ctaType: cta };
     if (schedule) fields.publishAt = new Date(schedule).toISOString();
     const res = await onSave(fields);
     setSaving(false);
@@ -696,17 +668,7 @@ function EditPostDialog({
           </button>
         </div>
         <div className="flex-1 space-y-5 overflow-y-auto px-6 py-5">
-          <label className="block">
-            <span className="mb-1 block text-sm font-semibold text-ink-700">{S.titleLabel}</span>
-            <input value={title} onChange={(e) => setTitle(e.target.value)} maxLength={200} placeholder={S.titlePh} className="input" />
-          </label>
-          {title.trim() && (
-            <label className="block">
-              <span className="mb-1 block text-sm font-semibold text-ink-700">{S.excerptLabel}</span>
-              <input value={excerpt} onChange={(e) => setExcerpt(e.target.value)} maxLength={300} placeholder={S.excerptPh} className="input" />
-            </label>
-          )}
-          <textarea rows={title.trim() ? 12 : 6} value={content} maxLength={5000} onChange={(e) => setContent(e.target.value)} className="input" placeholder={S.composerPh} />
+          <textarea rows={6} value={content} maxLength={5000} onChange={(e) => setContent(e.target.value)} className="input" placeholder={S.composerPh} />
           <div>
             <div className="flex items-center gap-2">
               <Video className="h-4 w-4 shrink-0 text-red-500" />

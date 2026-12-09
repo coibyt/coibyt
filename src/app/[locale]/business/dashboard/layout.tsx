@@ -28,6 +28,7 @@ import { academyStrings } from "@/lib/academy/strings";
 import { ownerBranchColors } from "@/lib/branch-colors-server";
 import { Suspense } from "react";
 import { BackToSite } from "@/components/back-to-site";
+import { articleStrings } from "@/lib/article-strings";
 
 export default async function BusinessDashboardLayout({
   children,
@@ -119,6 +120,7 @@ export default async function BusinessDashboardLayout({
       : []),
     ...(isOwner ? [{ href: "/business/dashboard/staff", label: t("staff") }] : []),
     ...(canViewReadOnlyPages ? [{ href: "/business/dashboard/fanpage", label: t("fanpage") }] : []),
+    ...(canViewReadOnlyPages ? [{ href: "/business/dashboard/news", label: articleStrings(locale).title }] : []),
     // A salon on a website template edits it on "My website"; others build a landing page.
     ...(canViewReadOnlyPages
       ? [

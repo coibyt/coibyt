@@ -31,9 +31,9 @@ export const SITE_PAGE_EDITORS: Record<SiteEditPage, { sitePath: string; editPat
   },
   news: {
     sitePath: "/news",
-    editPath: "/business/dashboard/fanpage",
+    editPath: "/business/dashboard/news",
     name: ["Tin tức", "News", "Ajankohtaista"],
-    what: ["Đăng bài, bài viết SEO, AI viết giúp", "Posts, SEO articles, AI writing", "Julkaisut, SEO-artikkelit, tekoäly"],
+    what: ["Bài viết, danh mục, thẻ, SEO", "Articles, categories, tags, SEO", "Artikkelit, kategoriat, tunnisteet, SEO"],
   },
   offers: {
     sitePath: "/offers",

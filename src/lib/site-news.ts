@@ -1,9 +1,8 @@
 import { prisma } from "@/lib/prisma";
 import { slugify } from "@/lib/slugify";
-import { livePosts } from "@/lib/fanpage-data";
 
-/** The salon website's News pages (/site/<salon>/news): every live Fanpage
- * post, and posts with a title read as full articles with their own address. */
+/** Words of the salon website's News (blog) pages, /site/<salon>/news. The
+ * articles themselves are in src/lib/articles.ts. */
 
 const NEWS_STRINGS = {
   vi: {
@@ -21,6 +20,21 @@ const NEWS_STRINGS = {
     minRead: "phút đọc",
     more: "Bài viết khác",
     fallbackTitle: "Tin mới",
+    home: "Trang chủ",
+    categories: "Danh mục",
+    tags: "Thẻ",
+    all: "Tất cả",
+    featured: "Nổi bật",
+    toc: "Nội dung bài viết",
+    share: "Chia sẻ bài viết",
+    copyLink: "Sao chép link",
+    copied: "Đã sao chép",
+    related: "Bài viết liên quan",
+    tagged: "Bài viết với thẻ",
+    newer: "Mới hơn",
+    older: "Cũ hơn",
+    page: "Trang",
+    updated: "Cập nhật",
   },
   en: {
     nav: "News",
@@ -37,6 +51,21 @@ const NEWS_STRINGS = {
     minRead: "min read",
     more: "More posts",
     fallbackTitle: "News",
+    home: "Home",
+    categories: "Categories",
+    tags: "Tags",
+    all: "All",
+    featured: "Featured",
+    toc: "In this article",
+    share: "Share this article",
+    copyLink: "Copy link",
+    copied: "Copied",
+    related: "Related articles",
+    tagged: "Articles tagged",
+    newer: "Newer",
+    older: "Older",
+    page: "Page",
+    updated: "Updated",
   },
   fi: {
     nav: "Ajankohtaista",
@@ -53,6 +82,21 @@ const NEWS_STRINGS = {
     minRead: "min lukuaika",
     more: "Muita julkaisuja",
     fallbackTitle: "Uutinen",
+    home: "Etusivu",
+    categories: "Kategoriat",
+    tags: "Tunnisteet",
+    all: "Kaikki",
+    featured: "Nosto",
+    toc: "Artikkelin sisältö",
+    share: "Jaa artikkeli",
+    copyLink: "Kopioi linkki",
+    copied: "Kopioitu",
+    related: "Aiheeseen liittyvää",
+    tagged: "Artikkelit tunnisteella",
+    newer: "Uudemmat",
+    older: "Vanhemmat",
+    page: "Sivu",
+    updated: "Päivitetty",
   },
 };
 export type NewsStrings = (typeof NEWS_STRINGS)["en"];
@@ -61,96 +105,6 @@ export function newsStrings(locale: string): NewsStrings {
   return NEWS_STRINGS[locale as keyof typeof NEWS_STRINGS] ?? NEWS_STRINGS.en;
 }
 
-export const NEWS_SELECT = {
-  id: true,
-  title: true,
-  slug: true,
-  excerpt: true,
-  content: true,
-  videoUrl: true,
-  tag: true,
-  ctaType: true,
-  publishAt: true,
-  updatedAt: true,
-  images: { select: { id: true }, orderBy: { id: "asc" as const } },
-};
-
-export type NewsPost = {
-  id: string;
-  title: string | null;
-  slug: string | null;
-  excerpt: string | null;
-  content: string | null;
-  videoUrl: string | null;
-  tag: string | null;
-  ctaType: string | null;
-  publishAt: Date;
-  updatedAt: Date;
-  images: { id: string }[];
-};
-
-/** A salon's live posts, newest first (pinned ones are a Fanpage thing). */
-export async function getSiteNews(businessId: string, take = 30): Promise<NewsPost[]> {
-  return prisma.post.findMany({
-    where: { businessId, ...livePosts() },
-    select: NEWS_SELECT,
-    orderBy: { publishAt: "desc" },
-    take,
-  });
-}
-
-/** One live post by its readable address or, for posts without a title, its id. */
-export async function getSiteNewsPost(businessId: string, key: string): Promise<NewsPost | null> {
-  return prisma.post.findFirst({
-    where: { businessId, ...livePosts(), OR: [{ slug: key }, { id: key }] },
-    select: NEWS_SELECT,
-  });
-}
-
-export function newsHref(salonSlug: string, post: { id: string; slug: string | null }, locale: string) {
-  return `/site/${salonSlug}/news/${post.slug ?? post.id}?locale=${locale}`;
-}
-
-export function newsImage(post: { images: { id: string }[] }) {
-  return post.images[0] ? `/api/posts/images/${post.images[0].id}` : null;
-}
-
-/** The post's text without the article markup (## headings, - lists). */
-export function plainText(content: string | null) {
-  return (content ?? "")
-    .replace(/^#{1,3}\s+/gm, "")
-    .replace(/^[-*]\s+/gm, "")
-    .replace(/\*\*(.+?)\*\*/g, "$1")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-/** The heading a post shows: its title, or the first words of its text. */
-export function newsTitle(post: { title: string | null; content: string | null }, s: NewsStrings) {
-  if (post.title) return post.title;
-  const text = plainText(post.content);
-  if (!text) return s.fallbackTitle;
-  const first = text.split(/(?<=[.!?])\s/)[0];
-  return first.length <= 90 ? first : `${text.slice(0, 80).replace(/\s+\S*$/, "")}…`;
-}
-
-export function newsExcerpt(post: { excerpt: string | null; content: string | null; title: string | null }, max = 180) {
-  if (post.excerpt) return post.excerpt;
-  let text = plainText(post.content);
-  // A post without a title shows its first sentence as the heading already.
-  if (!post.title) {
-    const first = text.split(/(?<=[.!?])\s/)[0];
-    if (first.length <= 90) text = text.slice(first.length).trim();
-  }
-  return text.length <= max ? text : `${text.slice(0, max - 10).replace(/\s+\S*$/, "")}…`;
-}
-
-export function readingMinutes(content: string | null) {
-  const words = plainText(content).split(" ").filter(Boolean).length;
-  return Math.max(1, Math.round(words / 200));
-}
-
-/** A readable address for an article, unique within the salon. */
 export async function uniquePostSlug(businessId: string, title: string, exceptPostId?: string) {
   const base = slugify(title).slice(0, 120).replace(/-+$/, "") || "bai-viet";
   for (let i = 1; i < 50; i++) {

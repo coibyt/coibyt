@@ -391,6 +391,10 @@ model Business {
   conversations           Conversation[]
   followers               BusinessFollow[]
   posts                   Post[]
+  articles                Article[]
+  articleImages           ArticleImage[]
+  articleCategories       ArticleCategory[]
+  articleTags             ArticleTag[]
   emailCampaigns          EmailCampaign[]
   inventoryLocations      InventoryLocation[]
   inventoryStock          InventoryStock[]
@@ -3088,4 +3092,89 @@ model WebsiteGiftCode {
   active    Boolean   @default(true)
   note      String?
   createdAt DateTime  @default(now())
+}
+
+// The salon website's News (blog): long articles for Google, separate from
+// the short Fanpage posts. `content` is the editor's document (TipTap JSON),
+// rendered to HTML on the site by src/lib/article-render.ts.
+model Article {
+  id             String           @id @default(cuid())
+  businessId     String
+  business       Business         @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  title          String           @db.VarChar(200)
+  slug           String           @db.VarChar(160)
+  excerpt        String?          @db.VarChar(300)
+  content        String           @db.LongText
+  wordCount      Int              @default(0)
+  coverImageId   String?
+  coverAlt       String?          @db.VarChar(200)
+  categoryId     String?
+  category       ArticleCategory? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  // DRAFT or PUBLISHED; a PUBLISHED article with publishAt in the future is scheduled.
+  status         String           @default("DRAFT") @db.VarChar(12)
+  featured       Boolean          @default(false)
+  publishAt      DateTime?
+  seoTitle       String?          @db.VarChar(200)
+  seoDescription String?          @db.VarChar(320)
+  focusKeyword   String?          @db.VarChar(100)
+  createdAt      DateTime         @default(now())
+  updatedAt      DateTime         @updatedAt
+  tags           ArticleTagLink[]
+
+  @@unique([businessId, slug])
+  @@index([businessId, status, publishAt])
+  @@index([categoryId])
+}
+
+// Cover photos and photos inside articles. Bytes on the row (Hostinger's
+// deploy wipes public/uploads), like PostImage.
+model ArticleImage {
+  id            String   @id @default(cuid())
+  businessId    String
+  business      Business @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  imageData     Bytes    @db.LongBlob
+  imageMimeType String   @db.VarChar(40)
+  createdAt     DateTime @default(now())
+
+  @@index([businessId])
+}
+
+// Main categories (parentId null) and sub-categories.
+model ArticleCategory {
+  id          String            @id @default(cuid())
+  businessId  String
+  business    Business          @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  parentId    String?
+  parent      ArticleCategory?  @relation("ArticleCategoryTree", fields: [parentId], references: [id], onDelete: SetNull)
+  children    ArticleCategory[] @relation("ArticleCategoryTree")
+  name        String            @db.VarChar(80)
+  slug        String            @db.VarChar(100)
+  description String?           @db.VarChar(300)
+  sort        Int               @default(0)
+  createdAt   DateTime          @default(now())
+  articles    Article[]
+
+  @@unique([businessId, slug])
+  @@index([parentId])
+}
+
+model ArticleTag {
+  id         String           @id @default(cuid())
+  businessId String
+  business   Business         @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  name       String           @db.VarChar(60)
+  slug       String           @db.VarChar(80)
+  articles   ArticleTagLink[]
+
+  @@unique([businessId, slug])
+}
+
+model ArticleTagLink {
+  articleId String
+  article   Article    @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  tagId     String
+  tag       ArticleTag @relation(fields: [tagId], references: [id], onDelete: Cascade)
+
+  @@id([articleId, tagId])
+  @@index([tagId])
 }

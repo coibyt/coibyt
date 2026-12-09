@@ -72,6 +72,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           orderBy: { publishAt: "desc" },
           take: 50,
         },
+        articles: {
+          where: { status: "PUBLISHED", publishAt: { lte: now } },
+          select: { slug: true, publishAt: true, updatedAt: true, coverImageId: true },
+          orderBy: { publishAt: "desc" },
+          take: 500,
+        },
+        articleCategories: { where: { articles: { some: { status: "PUBLISHED", publishAt: { lte: now } } } }, select: { slug: true } },
         services: { where: { active: true }, select: { updatedAt: true }, orderBy: { updatedAt: "desc" }, take: 1 },
         reviews: { where: { status: "APPROVED" }, select: { createdAt: true }, orderBy: { createdAt: "desc" }, take: 1 },
       },
@@ -128,16 +135,20 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           ...(path === "" && b.coverUrl ? { images: [absoluteUrl(b.coverUrl)!] } : {}),
         });
       }
-      // News: the list and one page per post (the newest ones).
-      if (b.posts.length > 0) {
-        salonEntries.push({ url: `${SITE}/site/${b.slug}/news`, ...(postsAt ? { lastModified: postsAt } : {}), changeFrequency: "daily", priority: 0.6 });
-        for (const p of b.posts) {
+      // News (blog): the list, each category with articles, and each article.
+      if (b.articles.length > 0) {
+        const newsAt = latest(...b.articles.map((a) => latest(a.publishAt, a.updatedAt)));
+        salonEntries.push({ url: `${SITE}/site/${b.slug}/news`, ...(newsAt ? { lastModified: newsAt } : {}), changeFrequency: "daily", priority: 0.6 });
+        for (const c of b.articleCategories) {
+          salonEntries.push({ url: `${SITE}/site/${b.slug}/news/c/${encodeURIComponent(c.slug)}`, ...(newsAt ? { lastModified: newsAt } : {}), changeFrequency: "weekly", priority: 0.5 });
+        }
+        for (const a of b.articles) {
           salonEntries.push({
-            url: `${SITE}/site/${b.slug}/news/${encodeURIComponent(p.slug ?? p.id)}`,
-            lastModified: latest(p.publishAt, p.updatedAt) ?? p.updatedAt,
+            url: `${SITE}/site/${b.slug}/news/${encodeURIComponent(a.slug)}`,
+            lastModified: latest(a.publishAt, a.updatedAt) ?? a.updatedAt,
             changeFrequency: "monthly",
             priority: 0.6,
-            ...(p.images[0] ? { images: [absoluteUrl(`/api/posts/images/${p.images[0].id}`)!] } : {}),
+            ...(a.coverImageId ? { images: [absoluteUrl(`/api/articles/images/${a.coverImageId}`)!] } : {}),
           });
         }
       }
