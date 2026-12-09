@@ -24,6 +24,12 @@ const S = {
     dnsBad: "DNS chưa trỏ về VaraaAi. Hiện đang trỏ tới:",
     invalid: "Tên miền không hợp lệ.",
     taken: "Tên miền này đã được dùng.",
+    proNote: "Tên miền riêng thuộc gói Pro trả phí. Bạn có thể nhập tên miền và trỏ DNS ngay; VaraaAi kích hoạt sau khi bạn thanh toán.",
+    proCta: "Xem gói Pro",
+    awaiting: "Chờ thanh toán",
+    paused: "Tạm ngừng",
+    dnsOkUnpaid: "DNS đã trỏ đúng. Tên miền sẽ được kích hoạt sau khi bạn thanh toán gói Pro.",
+    pausedNote: "Gói Pro đã hết hạn nên tên miền tạm ngừng; khách vào sẽ thấy địa chỉ varaaai.com của tiệm. Gia hạn để bật lại.",
     helpTitle: "Nhờ VaraaAi làm website hộ",
     helpText: "Bận quá? Đội VaraaAi dựng website, viết nội dung nhiều thứ tiếng, gắn tên miền và trang ưu đãi chạy quảng cáo cho bạn.",
     helpCta: "Xem các gói",
@@ -44,6 +50,12 @@ const S = {
     dnsBad: "DNS doesn't point to VaraaAi yet. It now points to:",
     invalid: "Not a valid domain.",
     taken: "This domain is already in use.",
+    proNote: "An own domain is part of the paid Pro plan. You can add it and set up DNS now; VaraaAi connects it once you've paid.",
+    proCta: "See Pro",
+    awaiting: "Awaiting payment",
+    paused: "Paused",
+    dnsOkUnpaid: "DNS points to us. The domain is connected once you pay for Pro.",
+    pausedNote: "Your Pro plan has ended, so the domain is paused; visitors see your varaaai.com address. Renew to switch it back on.",
     helpTitle: "Let VaraaAi build it for you",
     helpText: "Too busy? The VaraaAi team builds your website, writes it in several languages, connects your domain and sets up ad landing pages.",
     helpCta: "See packages",
@@ -64,6 +76,12 @@ const S = {
     dnsBad: "DNS ei vielä osoita VaraaAi:hin. Nyt se osoittaa:",
     invalid: "Verkkotunnus ei kelpaa.",
     taken: "Verkkotunnus on jo käytössä.",
+    proNote: "Oma verkkotunnus kuuluu maksulliseen Pro-pakettiin. Voit lisätä sen ja tehdä DNS-asetukset jo nyt; VaraaAi ottaa sen käyttöön maksun jälkeen.",
+    proCta: "Katso Pro",
+    awaiting: "Odottaa maksua",
+    paused: "Tauolla",
+    dnsOkUnpaid: "DNS osoittaa meille. Verkkotunnus otetaan käyttöön, kun Pro on maksettu.",
+    pausedNote: "Pro-paketti on päättynyt, joten verkkotunnus on tauolla; kävijät näkevät varaaai.com-osoitteesi. Uusi paketti ottaaksesi sen taas käyttöön.",
     helpTitle: "Anna VaraaAi:n tehdä se",
     helpText: "Liian kiire? VaraaAi-tiimi rakentaa sivustosi, kirjoittaa sen usealla kielellä, liittää verkkotunnuksen ja tekee tarjoussivut mainoksille.",
     helpCta: "Katso paketit",
@@ -73,6 +91,7 @@ const S = {
 export function WebsiteExtrasCard({ locale, slug }: { locale: string; slug: string }) {
   const s = S[locale as keyof typeof S] ?? S.en;
   const [domains, setDomains] = useState<Domain[]>([]);
+  const [paid, setPaid] = useState(true);
   const [value, setValue] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -82,7 +101,10 @@ export function WebsiteExtrasCard({ locale, slug }: { locale: string; slug: stri
   useEffect(() => {
     fetch("/api/business/domains")
       .then((r) => r.json())
-      .then((d) => setDomains(d.domains ?? []))
+      .then((d) => {
+        setDomains(d.domains ?? []);
+        setPaid(d.paid !== false);
+      })
       .catch(() => {});
   }, []);
 
@@ -132,16 +154,25 @@ export function WebsiteExtrasCard({ locale, slug }: { locale: string; slug: stri
           <Globe className="h-5 w-5 text-primary-600" /> {s.domainTitle}
         </h2>
         <p className="mt-1.5 text-sm text-ink-500">{s.domainText}</p>
+        {!paid && (
+          <div className="mt-3 flex flex-wrap items-center gap-3 rounded-2xl border border-[#e8d3a6] bg-[#fbf6ea] px-4 py-3 text-sm text-[#6b5320]">
+            <span className="min-w-0 flex-1">{s.proNote}</span>
+            <a href="#website-plan" className="shrink-0 rounded-full bg-[#b08a3e] px-4 py-1.5 text-xs font-bold text-white">
+              {s.proCta}
+            </a>
+          </div>
+        )}
 
         {domains.map((d) => {
           const c = checks[d.id];
+          const label = d.status === "ACTIVE" ? (paid ? s.active : s.paused) : paid ? s.pending : s.awaiting;
           return (
             <div key={d.id} className="mt-4 rounded-2xl border border-ink-100 p-4">
               <div className="flex flex-wrap items-center gap-2">
                 <span className="font-semibold text-ink-900">{d.hostname}</span>
-                <span className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold ${d.status === "ACTIVE" ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800"}`}>
-                  {d.status === "ACTIVE" ? <CheckCircle2 className="h-3.5 w-3.5" /> : <Clock className="h-3.5 w-3.5" />}
-                  {d.status === "ACTIVE" ? s.active : s.pending}
+                <span className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold ${d.status === "ACTIVE" && paid ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800"}`}>
+                  {d.status === "ACTIVE" && paid ? <CheckCircle2 className="h-3.5 w-3.5" /> : <Clock className="h-3.5 w-3.5" />}
+                  {label}
                 </span>
                 <span className="ml-auto flex gap-1">
                   <button type="button" onClick={() => check(d.id)} className="inline-flex items-center gap-1 rounded-full border border-ink-200 px-3 py-1 text-xs font-semibold text-ink-700">
@@ -162,12 +193,13 @@ export function WebsiteExtrasCard({ locale, slug }: { locale: string; slug: stri
                   <p className="pt-1 text-xs text-ink-500">{s.stepAfter}</p>
                   {c && c !== "loading" && (
                     <p className={`pt-1 text-xs font-semibold ${c.dnsOk ? "text-emerald-700" : "text-berry-600"}`}>
-                      {c.dnsOk ? s.dnsOk : `${s.dnsBad} ${c.found.join(", ") || "—"}`}
+                      {c.dnsOk ? (paid ? s.dnsOk : s.dnsOkUnpaid) : `${s.dnsBad} ${c.found.join(", ") || "—"}`}
                     </p>
                   )}
                 </div>
               )}
-              {d.status === "ACTIVE" && (
+              {d.status === "ACTIVE" && !paid && <p className="mt-2 text-xs font-semibold text-amber-800">{s.pausedNote}</p>}
+              {d.status === "ACTIVE" && paid && (
                 <a href={`https://${d.hostname}`} target="_blank" rel="noopener" className="mt-2 inline-block text-sm font-semibold text-primary-700 hover:underline">
                   https://{d.hostname}
                 </a>

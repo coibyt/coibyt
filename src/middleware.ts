@@ -22,21 +22,25 @@ const LIFE_HOST = /^life\.(varaaai\.com|localhost)$/;
 
 // Our own hosts. Any other host may be a salon's own domain (SiteDomain).
 const OWN_HOST = /(^|\.)varaaai\.com$|^localhost$|^127\.0\.0\.1$|^\[::1\]$|hostingersite\.com$|hstgr\.|^\d+\.\d+\.\d+\.\d+$/;
-const hostCache = new Map<string, { slug: string | null; at: number }>();
+const hostCache = new Map<string, { slug: string | null; paused: string | null; at: number }>();
 
-/** The salon slug a custom domain shows, cached for 5 minutes per host. */
-async function slugForHost(host: string): Promise<string | null> {
+/** The salon slug a custom domain shows (or, when its paid plan has ended,
+ * the salon whose "paused" notice it shows), cached for 5 minutes per host. */
+async function slugForHost(host: string): Promise<{ slug: string | null; paused: string | null }> {
   const hit = hostCache.get(host);
-  if (hit && Date.now() - hit.at < 5 * 60 * 1000) return hit.slug;
-  let slug: string | null = hit?.slug ?? null;
+  if (hit && Date.now() - hit.at < 5 * 60 * 1000) return hit;
+  let found = { slug: hit?.slug ?? null, paused: hit?.paused ?? null };
   try {
     const res = await fetch(`https://varaaai.com/api/site-domain?host=${encodeURIComponent(host)}`, { cache: "no-store" });
-    if (res.ok) slug = ((await res.json()) as { slug: string | null }).slug;
+    if (res.ok) {
+      const j = (await res.json()) as { slug: string | null; paused?: string | null };
+      found = { slug: j.slug, paused: j.paused ?? null };
+    }
   } catch {
     // Keep the last answer if the lookup fails.
   }
-  hostCache.set(host, { slug, at: Date.now() });
-  return slug;
+  hostCache.set(host, { ...found, at: Date.now() });
+  return found;
 }
 
 export default async function middleware(req: NextRequest) {
@@ -67,7 +71,12 @@ export default async function middleware(req: NextRequest) {
     return NextResponse.rewrite(url);
   }
   if (host && !OWN_HOST.test(host) && !skipped) {
-    const slug = await slugForHost(host);
+    const { slug, paused } = await slugForHost(host);
+    if (!slug && paused) {
+      const url = req.nextUrl.clone();
+      url.pathname = `/site/${paused}/domain-paused`;
+      return NextResponse.rewrite(url);
+    }
     if (slug) {
       // Booking, account and dashboard pages live on varaaai.com itself.
       if (/^\/([a-z]{2,3}\/)?(b|booking|account|auth|business|loyalty)(\/|$)/.test(pathname)) {

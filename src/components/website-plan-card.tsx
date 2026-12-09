@@ -203,7 +203,7 @@ export function WebsitePlanCard({
   const isCurrent = (k: Tab) => (k === "free" ? !isPro : false);
 
   return (
-    <section className="rounded-3xl border border-[#e8d3a6] bg-gradient-to-br from-[#fdf9f0] to-white p-5 sm:p-6">
+    <section id="website-plan" className="scroll-mt-24 rounded-3xl border border-[#e8d3a6] bg-gradient-to-br from-[#fdf9f0] to-white p-5 sm:p-6">
       <h2 className="flex items-center gap-2 text-base font-extrabold text-ink-900">
         <Gift className="h-5 w-5 text-[#b08a3e]" />
         {t.title}

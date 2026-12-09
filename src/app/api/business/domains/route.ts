@@ -2,17 +2,20 @@ import { NextResponse } from "next/server";
 import { requireOwnerOnly } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
 import { normalizeHostname } from "@/lib/site-domains";
-import { sendMail } from "@/lib/mailer";
-import { esc } from "@/lib/email/ui";
+import { businessDomainPlanOk, notifyAdminsOfDomains } from "@/lib/site-domain-plan";
 
 export async function GET() {
   const owned = await requireOwnerOnly();
   if (!owned) return NextResponse.json({ error: "FORBIDDEN" }, { status: 403 });
-  const domains = await prisma.siteDomain.findMany({ where: { businessId: owned.businessId }, orderBy: { createdAt: "asc" } });
-  return NextResponse.json({ domains });
+  const [domains, paid] = await Promise.all([
+    prisma.siteDomain.findMany({ where: { businessId: owned.businessId }, orderBy: { createdAt: "asc" } }),
+    businessDomainPlanOk(owned.businessId),
+  ]);
+  return NextResponse.json({ domains, paid });
 }
 
-/** Adds a domain (PENDING until the check finds it served by us). One per salon. */
+/** Adds a domain (PENDING until the check finds it served by us). Up to two
+ * per salon. It can be added during the trial; it is connected once paid. */
 export async function POST(req: Request) {
   const owned = await requireOwnerOnly();
   if (!owned) return NextResponse.json({ error: "FORBIDDEN" }, { status: 403 });
@@ -25,19 +28,11 @@ export async function POST(req: Request) {
   if (taken) return NextResponse.json({ error: "TAKEN" }, { status: 409 });
   const domain = await prisma.siteDomain.create({ data: { businessId: owned.businessId, hostname } });
 
-  // The domain also has to be added on the hosting by a VaraaAi admin.
-  const [business, admins] = await Promise.all([
-    prisma.business.findUnique({ where: { id: owned.businessId }, select: { name: true } }),
-    prisma.user.findMany({ where: { role: "ADMIN" }, select: { email: true } }),
-  ]);
-  for (const a of admins) {
-    await sendMail({
-      to: a.email,
-      subject: `Tên miền mới cần thêm vào Hostinger: ${hostname}`,
-      html: `<p>${esc(business?.name ?? "Một tiệm")} vừa thêm tên miền <b>${hostname}</b> (và www.${hostname}).</p><p>Vào hPanel → Websites → varaaai.com → Domains → thêm làm tên miền phụ (parked/alias), rồi bấm "Kiểm tra" ở trang Admin → Website hộ.</p>`,
-    }).catch(() => {});
-  }
-  return NextResponse.json({ domain });
+  // The domain also has to be added on the hosting by a VaraaAi admin, which
+  // only happens for a paid plan; during the trial it waits for the payment.
+  const paid = await businessDomainPlanOk(owned.businessId);
+  if (paid) await notifyAdminsOfDomains(owned.businessId);
+  return NextResponse.json({ domain, paid });
 }
 
 export async function DELETE(req: Request) {

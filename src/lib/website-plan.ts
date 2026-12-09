@@ -1,4 +1,5 @@
 import { prisma } from "@/lib/prisma";
+import { notifyAdminsOfDomains } from "@/lib/site-domain-plan";
 
 /** The self-serve website plan sold on /website: free forever, PRO for a
  * price (see website-plan-constants.ts). A gift code adds PRO months; with
@@ -51,6 +52,8 @@ export async function startWebsitePlan(businessId: string, rawCode: string | nul
       prisma.websiteGiftCode.update({ where: { code: check.code }, data: { uses: { increment: 1 } } }),
       prisma.landingPage.update({ where: { id: landing.id }, data: { planUntil: until, planCode: check.code } }),
     ]);
+    // Paid now: an own domain added during the trial can be connected.
+    await notifyAdminsOfDomains(businessId).catch(() => {});
     return { ok: true, until, months: check.months };
   }
 

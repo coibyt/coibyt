@@ -23,7 +23,7 @@ type Req = {
   createdAt: string;
   business: { id: string; slug: string; name: string } | null;
 };
-type Dom = { id: string; hostname: string; status: string; createdAt: string; business: { slug: string; name: string } };
+type Dom = { id: string; hostname: string; status: string; createdAt: string; paid: boolean; business: { slug: string; name: string } };
 
 const STATUS: Record<string, string> = { NEW: "Mới", IN_PROGRESS: "Đang làm", DONE: "Xong", CANCELLED: "Hủy" };
 
@@ -182,8 +182,8 @@ export function WebsiteRequestsAdmin({ requests, domains, actingBusinessId }: { 
                 {d.hostname}
               </a>
               <span className="text-sm text-ink-500">{d.business.name}</span>
-              <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${d.status === "ACTIVE" ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800"}`}>
-                {d.status === "ACTIVE" ? "Đang chạy" : "Chờ thêm vào Hostinger"}
+              <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${d.status === "ACTIVE" && d.paid ? "bg-emerald-100 text-emerald-800" : d.paid ? "bg-amber-100 text-amber-800" : "bg-ink-100 text-ink-600"}`}>
+                {d.status === "ACTIVE" ? (d.paid ? "Đang chạy" : "Tạm ngừng (hết hạn Pro)") : d.paid ? "Đã thanh toán · cần thêm vào Hostinger" : "Đang dùng thử · chưa cần thêm"}
               </span>
               <button type="button" onClick={() => check(d.id)} className="ml-auto inline-flex items-center gap-1 rounded-full border border-ink-200 px-3 py-1.5 text-xs font-semibold">
                 {busy === d.id ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <RefreshCw className="h-3.5 w-3.5" />} Kiểm tra
