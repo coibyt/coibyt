@@ -503,6 +503,97 @@ function DesignMiniature({ design, theme }: { design: Design; theme: SiteThemeKe
         <span className="mx-3 h-8 rounded-t-md" style={{ background: c("accent"), opacity: 0.7 }} />
       </div>
     );
+  if (design === "MAGAZINE")
+    return (
+      <div className="relative h-28 overflow-hidden p-1.5" style={{ background: c("bg") }}>
+        <span className="relative block h-full overflow-hidden" style={{ background: c("deep") }}>
+          <span className="absolute inset-x-2 top-2 h-5" style={{ background: c("deepInk"), opacity: 0.9 }} />
+          <span className="absolute left-2 top-9 h-px w-[calc(100%-1rem)]" style={{ background: c("deepInk"), opacity: 0.5 }} />
+          <span className="absolute bottom-3 left-2 h-2 w-16" style={{ background: c("deepInk") }} />
+          <span className="absolute bottom-6 left-2 h-2 w-20" style={{ background: c("deepInk") }} />
+          <span className="absolute bottom-3 right-2 flex w-8 flex-col gap-1">
+            {[0, 1, 2].map((i) => (
+              <span key={i} className="h-1 w-full" style={{ background: c("accent") }} />
+            ))}
+          </span>
+        </span>
+      </div>
+    );
+  if (design === "BRUTAL")
+    return (
+      <div className="relative h-28 overflow-hidden" style={{ background: c("bg") }}>
+        <span className="absolute left-2 top-4 h-4 w-24" style={{ background: c("ink") }} />
+        <span className="absolute left-2 top-10 h-4 w-16" style={{ background: c("accent"), border: `2px solid ${c("ink")}` }} />
+        <span className="absolute left-2 top-[4.4rem] h-5 w-14" style={{ background: c("ink"), boxShadow: `3px 3px 0 ${c("accent")}` }} />
+        <span className="absolute right-3 top-3 h-20 w-16 rotate-3" style={{ background: c("surface"), border: `3px solid ${c("ink")}`, boxShadow: `5px 5px 0 ${c("ink")}` }} />
+        <span className="absolute right-14 top-1 h-8 w-8 rounded-full" style={{ background: c("accent"), border: `2px solid ${c("ink")}` }} />
+      </div>
+    );
+  if (design === "NEON")
+    return (
+      <div className="relative h-28 overflow-hidden" style={{ background: c("bg") }}>
+        <span className="absolute -left-4 -top-4 h-20 w-20 rounded-full blur-xl" style={{ background: c("accent"), opacity: 0.6 }} />
+        <span className="absolute -bottom-6 right-6 h-20 w-20 rounded-full blur-xl" style={{ background: c("gold"), opacity: 0.5 }} />
+        <span className="absolute left-3 top-6 h-3 w-24 rounded-sm" style={{ background: c("ink"), boxShadow: `0 0 10px ${c("accent")}` }} />
+        <span className="absolute left-3 top-11 h-3 w-16 rounded-sm" style={{ background: c("ink"), boxShadow: `0 0 10px ${c("accent")}` }} />
+        <span className="absolute left-3 top-[4.3rem] h-4 w-14 rounded-full" style={{ background: c("accent"), boxShadow: `0 0 12px ${c("accent")}` }} />
+        <span className="absolute right-3 top-3 h-20 w-14 rounded-xl" style={{ border: `2px solid ${c("accent")}`, boxShadow: `0 0 12px ${c("accent")}` }} />
+      </div>
+    );
+  if (design === "BENTO")
+    return (
+      <div className="grid h-28 grid-cols-4 grid-rows-3 gap-1 p-1.5" style={{ background: c("bg") }}>
+        <span className="col-span-2 row-span-2 rounded-lg" style={{ background: c("card"), boxShadow: `inset 0 0 0 1px ${c("line")}` }} />
+        <span className="col-span-2 row-span-2 rounded-lg" style={{ background: c("surface") }} />
+        <span className="rounded-lg" style={{ background: c("accent") }} />
+        <span className="rounded-lg" style={{ background: c("deep") }} />
+        <span className="rounded-lg" style={{ background: c("card"), boxShadow: `inset 0 0 0 1px ${c("line")}` }} />
+        <span className="rounded-lg" style={{ background: c("gold"), opacity: 0.6 }} />
+      </div>
+    );
+  if (design === "WAVE")
+    return (
+      <div className="relative h-28 overflow-hidden" style={{ background: `linear-gradient(${c("deep")}, ${c("accent")})` }}>
+        <span className="absolute left-1/2 top-6 h-2.5 w-24 -translate-x-1/2 rounded-full" style={{ background: c("deepInk") }} />
+        <span className="absolute left-1/2 top-10 h-2.5 w-16 -translate-x-1/2 rounded-full" style={{ background: c("deepInk") }} />
+        <span className="absolute left-1/2 top-[3.8rem] h-4 w-14 -translate-x-1/2 rounded-full" style={{ background: c("gold") }} />
+        {[12, 30, 78].map((l, i) => (
+          <span key={l} className="absolute h-2 w-2 rounded-full border" style={{ left: `${l}%`, top: `${30 + i * 18}%`, borderColor: c("deepInk") }} />
+        ))}
+        <svg viewBox="0 0 100 10" preserveAspectRatio="none" className="absolute inset-x-0 bottom-0 h-4 w-full" aria-hidden>
+          <path d="M0 5C15 0 35 0 50 5s35 5 50 0v5H0Z" fill={c("bg")} />
+        </svg>
+      </div>
+    );
+  if (design === "SPLIT")
+    return (
+      <div className="flex h-28" style={{ background: c("bg") }}>
+        <span className="w-[45%]" style={{ background: c("accent"), opacity: 0.75 }} />
+        <span className="flex flex-1 flex-col justify-center gap-1.5 px-3">
+          <span className="h-1.5 w-8 rounded-full" style={{ background: c("accent") }} />
+          <span className="h-2.5 w-full rounded-sm" style={{ background: c("ink") }} />
+          <span className="h-2.5 w-2/3 rounded-sm" style={{ background: c("ink") }} />
+          <span className="mt-1 h-4 w-14 rounded-full" style={{ background: c("accent") }} />
+          <span className="mt-1 h-px w-full" style={{ background: c("line") }} />
+          <span className="h-px w-full" style={{ background: c("line") }} />
+        </span>
+      </div>
+    );
+  if (design === "COLLAGE")
+    return (
+      <div className="relative h-28 overflow-hidden" style={{ background: c("bg"), backgroundImage: `radial-gradient(${c("line")} 1px, transparent 1px)`, backgroundSize: "8px 8px" }}>
+        <span className="absolute left-3 top-6 h-2.5 w-20 rounded-full" style={{ background: c("ink") }} />
+        <span className="absolute left-3 top-10 h-2.5 w-14 rounded-full" style={{ background: c("ink") }} />
+        <span className="absolute left-3 top-16 h-4 w-14 -rotate-2 rounded" style={{ background: c("accent") }} />
+        <span className="absolute right-12 top-3 h-14 w-12 -rotate-6 bg-white p-1 pb-3 shadow">
+          <span className="block h-full w-full" style={{ background: c("surface") }} />
+        </span>
+        <span className="absolute right-2 top-9 h-14 w-12 rotate-6 bg-white p-1 pb-3 shadow">
+          <span className="block h-full w-full" style={{ background: c("accent"), opacity: 0.6 }} />
+        </span>
+        <span className="absolute bottom-2 left-24 h-6 w-7 rotate-3 bg-[#fff3a8] shadow" />
+      </div>
+    );
   if (design === "SPORT")
     return (
       <div className="relative h-28 overflow-hidden" style={{ background: c("deep") }}>
