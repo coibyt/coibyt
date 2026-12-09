@@ -19,7 +19,6 @@ import {
   Pin,
   PinOff,
   ShoppingBag,
-  Sparkles,
   Trash2,
   Users,
   Video,
@@ -156,14 +155,10 @@ export function FanpageManager({
   const [cta, setCta] = useState("");
   const [schedule, setSchedule] = useState<string | null>(null);
   const [pinned, setPinned] = useState(false);
-  // A long article for the website's News page: a title, a summary, and
-  // optionally a first draft written by AI.
+  // A long article for the website's News page: a title and a summary.
   const [article, setArticle] = useState(false);
   const [title, setTitle] = useState("");
   const [excerpt, setExcerpt] = useState("");
-  const [aiTopic, setAiTopic] = useState("");
-  const [aiBusy, setAiBusy] = useState(false);
-  const [aiError, setAiError] = useState<string | null>(null);
   const [posting, setPosting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [dragOver, setDragOver] = useState(false);
@@ -208,22 +203,6 @@ export function FanpageManager({
       if (prev.length + picked.length > MAX_POST_IMAGES) setError(fill(S.errImages, { max: MAX_POST_IMAGES }));
       return [...prev, ...picked].slice(0, MAX_POST_IMAGES);
     });
-  }
-
-  async function aiWrite() {
-    setAiBusy(true);
-    setAiError(null);
-    const res = await fetch("/api/business/posts/ai", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ topic: aiTopic, locale }),
-    }).catch(() => null);
-    const data = res?.ok ? await res.json().catch(() => null) : null;
-    setAiBusy(false);
-    if (!data?.content) return setAiError(S.aiFailed);
-    setTitle(data.title ?? "");
-    setExcerpt(data.excerpt ?? "");
-    setContent(data.content);
   }
 
   async function submit() {
@@ -276,7 +255,6 @@ export function FanpageManager({
     setArticle(false);
     setTitle("");
     setExcerpt("");
-    setAiTopic("");
     router.refresh();
   }
 
@@ -444,18 +422,10 @@ export function FanpageManager({
                 <p className="flex items-center gap-2 text-sm font-bold text-ink-900">
                   <Newspaper className="h-4 w-4 text-primary-600" /> {S.articleTitle}
                 </p>
-                <div className="flex flex-col gap-2 sm:flex-row">
-                  <input value={aiTopic} onChange={(e) => setAiTopic(e.target.value)} maxLength={300} placeholder={S.aiTopicPh} className="input flex-1" />
-                  <button type="button" onClick={aiWrite} disabled={aiBusy} className="btn-primary shrink-0 !bg-gradient-to-r !from-primary-600 !to-fuchsia-600">
-                    {aiBusy ? <Loader2 className="h-4 w-4 animate-spin" /> : <Sparkles className="h-4 w-4" />}
-                    {aiBusy ? S.aiWriting : S.aiWrite}
-                  </button>
-                </div>
-                {aiError && <p className="text-sm font-medium text-red-600">{aiError}</p>}
                 <input value={title} onChange={(e) => setTitle(e.target.value)} maxLength={200} placeholder={S.titlePh} className="input !text-lg !font-bold" />
                 <input value={excerpt} onChange={(e) => setExcerpt(e.target.value)} maxLength={300} placeholder={S.excerptPh} className="input" />
                 <p className="text-xs leading-relaxed text-ink-500">
-                  {S.articleHelp} {S.aiNote}
+                  {S.articleHelp}
                 </p>
               </div>
             )}
