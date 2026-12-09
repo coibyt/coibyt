@@ -12,6 +12,7 @@ import { ClassBooking } from "@/components/life/class-booking";
 import { PartyBooking } from "@/components/life/party-booking";
 import { ResourceBooking } from "@/components/life/resource-booking";
 import { StayBooking } from "@/components/life/stay-booking";
+import { AtHomeBooking } from "@/components/life/at-home-booking";
 import { auth } from "@/auth";
 import { sitePrefix } from "@/lib/site-content";
 
@@ -150,6 +151,18 @@ export default async function BookServicePage({
       ) : service.bookingMode === "CLASS" ? (
         // VaraaAi Life group class: its own booking path (src/lib/life/classes.ts).
         <ClassBooking
+          serviceId={service.id}
+          priceCents={service.priceCents}
+          currency={service.currency}
+          locale={locale}
+          timezone={business.timezone}
+          signedIn={!!(await auth())?.user}
+          signInHref={`${sitePrefix(locale)}/auth/sign-in?callbackUrl=${encodeURIComponent(`/b/${business.slug}/book/${service.id}`)}`}
+        />
+      ) : service.atCustomerAddress ? (
+        // VaraaAi Life at-home service: the customer's address, then the usual times (src/app/api/life/athome).
+        <AtHomeBooking
+          businessSlug={business.slug}
           serviceId={service.id}
           priceCents={service.priceCents}
           currency={service.currency}

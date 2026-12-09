@@ -168,6 +168,7 @@ export default async function BusinessDashboardLayout({
           { href: "/business/dashboard/tables", label: locale === "vi" ? "Đặt bàn" : locale === "fi" ? "Pöytävaraukset" : "Table bookings" },
           { href: "/business/dashboard/courts", label: locale === "vi" ? "Sân & phòng" : locale === "fi" ? "Kentät & tilat" : "Courts & rooms" },
           { href: "/business/dashboard/stays", label: locale === "vi" ? "Khách sạn thú cưng" : locale === "fi" ? "Lemmikkihoitola" : "Pet hotel" },
+          { href: "/business/dashboard/at-home", label: locale === "vi" ? "Dịch vụ tại nhà" : locale === "fi" ? "Kotikäynnit" : "At-home services" },
           { href: "/business/dashboard/classes", label: locale === "vi" ? "Lớp nhóm" : locale === "fi" ? "Ryhmätunnit" : "Group classes" },
         ]
       : []),

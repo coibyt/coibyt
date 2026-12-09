@@ -93,3 +93,11 @@ The owner chose the full plan on 2026-12-08.
   against capacity under a service row lock. `src/lib/life/stays.ts` +
   `/api/life/stay/*`. Owners: Services & Sales -> Pet hotel
   (`/business/dashboard/stays`): settings, arriving / staying / going home.
+- 2026-12-10: at-home services. A normal staff service with
+  `atCustomerAddress` = done at the client's place. AtHomeBooking asks the
+  address, then the usual staff times (public availability API); booking
+  via `/api/life/athome/book`, which reads getAvailableSlots and calls
+  createBookingAndPayment unchanged, then stores Booking.customerAddress
+  (also at the top of the note so existing views show it). Owners:
+  Services & Sales -> At-home services: toggle per service, next 14 days of
+  visits with addresses and directions.
