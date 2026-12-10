@@ -1,0 +1,1 @@
+ALTER TABLE `Staff` ADD COLUMN `canViewCustomerDetails` BOOLEAN NOT NULL DEFAULT true;

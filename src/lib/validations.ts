@@ -112,6 +112,7 @@ export const staffSchema = z.object({
   canViewReviews: z.boolean().optional(),
   canViewCustomerContactInfo: z.boolean().optional(),
   contactTodayOnly: z.boolean().optional(),
+  canViewCustomerDetails: z.boolean().optional(),
   canUseInventory: z.boolean().optional(),
   canViewAllBookings: z.boolean().optional(),
   canViewAllPagesReadOnly: z.boolean().optional(),

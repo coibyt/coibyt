@@ -67,6 +67,7 @@ export default async function StaffPage({
           canViewReviews: s.canViewReviews,
           canViewCustomerContactInfo: s.canViewCustomerContactInfo,
           contactTodayOnly: s.contactTodayOnly,
+          canViewCustomerDetails: s.canViewCustomerDetails,
           canUseInventory: s.canUseInventory,
           canViewAllBookings: s.canViewAllBookings,
           canViewAllPagesReadOnly: s.canViewAllPagesReadOnly,

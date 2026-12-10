@@ -635,6 +635,7 @@ export function BookingCalendar({
   locale,
   isOwner,
   viewerStaffId,
+  canViewCustomerDetails = true,
   headerSlot,
   businessId,
   bookingColors = null,
@@ -648,6 +649,8 @@ export function BookingCalendar({
   locale: string;
   isOwner: boolean;
   viewerStaffId: string | null;
+  /** False hides "Chi tiết khách hàng" (the owner turned it off for this staff member). */
+  canViewCustomerDetails?: boolean;
   // When given, the timezone note + current date/range label are portaled
   // into this element instead of rendered inline — lets the parent put them
   // in the same row as the page title and the Calendar/List toggle, which
@@ -3360,7 +3363,7 @@ export function BookingCalendar({
                       : `${activeBooking.staffName ?? "Another staff member"}'s booking — you can only view it.`}
                 </p>
               )}
-              {canActOn(activeBooking.staffId) && <button
+              {canActOn(activeBooking.staffId) && canViewCustomerDetails && <button
                 type="button"
                 onClick={() => {
                   setLoadingCustomerDetail(true);
@@ -4082,7 +4085,7 @@ export function BookingCalendar({
                   locale={locale}
                 />
               )}
-              {editTimeOff.kind === "WARRANTY" && editTimeOff.customer.customerId && (
+              {editTimeOff.kind === "WARRANTY" && editTimeOff.customer.customerId && canViewCustomerDetails && (
                 <div className="space-y-2 text-sm">
                   <button
                     type="button"

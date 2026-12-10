@@ -116,6 +116,7 @@ export default async function BusinessBookingsPage({
         }))}
         isOwner={access.isOwner}
         viewerStaffId={access.staffId ?? null}
+        canViewCustomerDetails={access.isOwner || access.canViewCustomerDetails}
         businessId={business.id}
         waitlistNew={await newWaitlistCount(business.id, business.waitlistSeenAt)}
         branchName={(await prisma.business.count({ where: { ownerId: business.ownerId } })) > 1 ? business.name : null}

@@ -15,7 +15,7 @@ export async function GET(
 ) {
   const { id } = await params;
   const access = await getBusinessAccess();
-  if (!access || (!access.isOwner && !access.permissions.bookings && !access.permissions.customers)) {
+  if (!access || (!access.isOwner && ((!access.permissions.bookings && !access.permissions.customers) || !access.canViewCustomerDetails))) {
     return NextResponse.json({ error: "FORBIDDEN" }, { status: 403 });
   }
   const currentId = access.business.id;

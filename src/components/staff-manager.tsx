@@ -60,6 +60,7 @@ interface StaffRow {
   canViewReviews: boolean;
   canViewCustomerContactInfo: boolean;
   contactTodayOnly: boolean;
+  canViewCustomerDetails: boolean;
   canUseInventory: boolean;
   canViewAllBookings: boolean;
   canViewAllPagesReadOnly: boolean;
@@ -85,6 +86,7 @@ const emptyForm = {
   canViewReviews: false,
   canViewCustomerContactInfo: false,
   contactTodayOnly: false,
+  canViewCustomerDetails: true,
   canUseInventory: false,
   canViewAllBookings: true,
   canViewAllPagesReadOnly: false,
@@ -97,6 +99,7 @@ const PERMISSIONS: PermissionKey[] = [
   "canViewBookings",
   "canViewCustomers",
   "canViewCustomerContactInfo",
+  "canViewCustomerDetails",
   "canViewServices",
   "canViewProducts",
   "canViewHours",
@@ -229,6 +232,7 @@ export function StaffManager({
       canViewReviews: s.canViewReviews,
       canViewCustomerContactInfo: s.canViewCustomerContactInfo,
       contactTodayOnly: s.contactTodayOnly,
+      canViewCustomerDetails: s.canViewCustomerDetails,
       canUseInventory: s.canUseInventory,
       canViewAllBookings: s.canViewAllBookings,
       canViewAllPagesReadOnly: s.canViewAllPagesReadOnly,

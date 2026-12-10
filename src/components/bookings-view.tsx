@@ -35,6 +35,7 @@ export function BookingsView({
   addOns,
   isOwner,
   viewerStaffId,
+  canViewCustomerDetails = true,
   businessId,
   look,
   waitlistNew = 0,
@@ -63,6 +64,7 @@ export function BookingsView({
   }[];
   isOwner: boolean;
   viewerStaffId: string | null;
+  canViewCustomerDetails?: boolean;
   businessId: string;
   /** Settings › Look: a holiday banner and the booking colours. */
   look?: { theme: SeasonalTheme | null; colors: { bg: string; text: string } | null; onlineColors?: { bg: string; text: string } | null };
@@ -150,6 +152,7 @@ export function BookingsView({
           locale={locale}
           isOwner={isOwner}
           viewerStaffId={viewerStaffId}
+          canViewCustomerDetails={canViewCustomerDetails}
           headerSlot={headerSlot}
           businessId={businessId}
           bookingColors={look?.colors ?? null}
