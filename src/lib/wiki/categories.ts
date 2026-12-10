@@ -284,6 +284,34 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
       metaTitle: "Tipps zu Wimpern, Nägeln und Brauen",
     },
   },
+  {
+    id: "website",
+    slug: l3("huong-dan-website", "website-guide", "verkkosivuopas"),
+    name: l3("Hướng dẫn website", "Website guide", "Verkkosivuopas"),
+    title: l3("Hướng dẫn làm website từ mẫu có sẵn: chọn mẫu, sửa, quản lý", "Website guide: pick a template, make it yours, run it", "Verkkosivuopas: valitse pohja, muokkaa ja käytä"),
+    blurb: l3(
+      "Chọn web mẫu miễn phí, các tính năng có sẵn, web công ty môi giới nhà đất.",
+      "Picking a free template, what every site can do, and the real estate agency site.",
+      "Ilmaisen pohjan valinta, sivujen toiminnot ja kiinteistönvälittäjän sivusto."
+    ),
+    intro: l3(
+      "Chuyên mục hướng dẫn từng bước cho người dùng website mẫu của VaraaAi: cách chọn mẫu hợp với ngành của bạn, tạo website trong vài phút, dùng các tính năng có sẵn như đặt lịch online, cửa hàng và trang ưu đãi, và quản lý web công ty môi giới nhà phố, căn hộ với kho hàng, chia khách và hoa hồng. Mỗi bài có ảnh chụp màn hình thật.",
+      "Step-by-step guides for VaraaAi's website templates: choosing a template for your trade, getting your site live in minutes, using what is built in (online booking, a shop, offer pages), and running a real estate agency site with listings, lead sharing and commission. Every guide uses screenshots of the real screens.",
+      "Vaiheittaiset oppaat VaraaAin verkkosivupohjiin: alallesi sopivan pohjan valinta, sivujen avaaminen muutamassa minuutissa, valmiit toiminnot (ajanvaraus, verkkokauppa, tarjoussivut) sekä kiinteistönvälitystoimiston sivusto kohteineen, liidien jakoineen ja palkkioineen. Jokaisessa oppaassa on kuvat oikeista näkymistä."
+    ),
+    metaTitle: l3("Hướng dẫn làm website từ mẫu có sẵn, miễn phí", "Website template guide: set up and run your site", "Verkkosivuopas: pohjan käyttöönotto ja käyttö"),
+    image: "/wiki/huong-dan-website.jpg",
+    courses: [],
+    coursePages: [],
+    de: {
+      slug: "website-anleitung",
+      name: "Website-Anleitung",
+      title: "Website-Anleitung: Vorlage wählen, anpassen, betreiben",
+      blurb: "Kostenlose Vorlage wählen, eingebaute Funktionen und die Website für Immobilienmakler.",
+      intro: "Schritt-für-Schritt-Anleitungen zu den Website-Vorlagen von VaraaAi: die passende Vorlage wählen, die Website in wenigen Minuten online bringen, die eingebauten Funktionen nutzen und eine Maklerwebsite mit Objekten, Anfragenverteilung und Provision betreiben.",
+      metaTitle: "Website-Anleitung: Vorlage einrichten und nutzen",
+    },
+  },
 ];
 
 export const wikiCategory = (id: WikiCategoryId) => WIKI_CATEGORIES.find((c) => c.id === id)!;

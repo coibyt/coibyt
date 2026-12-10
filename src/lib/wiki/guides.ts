@@ -1,0 +1,22 @@
+/** Wiki articles that are not written from an Academy lesson: the how-to
+ * guides for the website templates (owner, 2026-12-10). Their `lesson` field
+ * is one of these ids. It ties the translations together and names the
+ * picture folder public/wiki/<id>/. A video can be added later as an
+ * Academy lesson with the same slug. */
+export const WEBSITE_GUIDES = ["web-chon-mau", "web-tinh-nang", "web-moi-gioi", "web-moi-gioi-nhap-can", "web-moi-gioi-hoa-hong"] as const;
+
+/** The guide's article slug per language, for links from client components
+ * (importing the articles there would ship the whole wiki to the browser). */
+export const GUIDE_SLUGS: Record<(typeof WEBSITE_GUIDES)[number], Record<"vi" | "en" | "fi", string>> = {
+  "web-chon-mau": { vi: "chon-website-mau-mien-phi", en: "free-website-templates-guide", fi: "ilmainen-verkkosivupohja-opas" },
+  "web-tinh-nang": { vi: "tinh-nang-website-mau-dat-lich-cua-hang", en: "website-template-features-booking-shop-offers", fi: "verkkosivupohjan-ominaisuudet-ajanvaraus-kauppa" },
+  "web-moi-gioi": { vi: "website-cong-ty-moi-gioi-nha-dat", en: "real-estate-agency-website", fi: "kiinteistonvalitystoimiston-verkkosivut" },
+  "web-moi-gioi-nhap-can": { vi: "nhap-can-quan-ly-kho-hang-moi-gioi", en: "real-estate-listing-management-on-your-phone", fi: "myyntikohteiden-hallinta-valittajalle" },
+  "web-moi-gioi-hoa-hong": { vi: "chia-khach-tinh-hoa-hong-moi-gioi", en: "real-estate-commission-split-and-lead-sharing", fi: "liidien-jako-ja-valityspalkkion-laskeminen" },
+};
+
+/** Link to a guide in the visitor's language (vi has no locale prefix). */
+export function guideHref(id: (typeof WEBSITE_GUIDES)[number], locale: string) {
+  const l = locale === "en" || locale === "fi" ? locale : "vi";
+  return `${l === "vi" ? "" : `/${l}`}/wiki/${GUIDE_SLUGS[id][l]}`;
+}

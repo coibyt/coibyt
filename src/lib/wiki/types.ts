@@ -9,7 +9,7 @@
 
 export type WikiLocale = "vi" | "en" | "fi" | "de";
 
-export type WikiCategoryId = "nail" | "lash" | "hair" | "spa" | "safety" | "salon" | "marketing" | "booking" | "tips";
+export type WikiCategoryId = "nail" | "lash" | "hair" | "spa" | "safety" | "salon" | "marketing" | "booking" | "tips" | "website";
 
 export interface WikiImage {
   /** Site-relative path under public/wiki/…, a descriptive file name. */

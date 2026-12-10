@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { AlertTriangle, Banknote, ClipboardCheck, Home, LayoutDashboard, PlusCircle, Settings, Trophy, Users } from "lucide-react";
+import { AlertTriangle, Banknote, BookOpen, ClipboardCheck, Home, LayoutDashboard, PlusCircle, Settings, Trophy, Users } from "lucide-react";
 import { prisma } from "@/lib/prisma";
 import { currentActor, isManager, loadFirm } from "@/lib/agency/server";
 import { agencyLocale, agencyStrings } from "@/lib/agency/strings";
@@ -11,6 +11,7 @@ import { LEAD_STATUSES, type Split } from "@/lib/agency/types";
 import { AgencyHeader, DemoBar, StatusPill } from "@/components/estate/agency/parts";
 import { ActButton, ActForm, CallButton, CopyLink, IntakeForm, JoinButton, LeadTimer, RolePicker, SettingsForm, SignOut, StaffAdd } from "@/components/estate/agency/client";
 import { auth } from "@/auth";
+import { guideHref } from "@/lib/wiki/guides";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { robots: { index: false, follow: false } };
@@ -34,6 +35,8 @@ export default async function TeamPage({ params, searchParams }: Props) {
   const nameOf = new Map(members.map((m) => [m.id, m.name]));
 
   const trialDays = firm.settings.trialUntil ? Math.ceil((new Date(firm.settings.trialUntil).getTime() - Date.now()) / 86400_000) : null;
+  // The wiki guide for the part of the app on screen.
+  const guideFor = ["add", "review", "stock"].includes(q.tab ?? "") ? "web-moi-gioi-nhap-can" : ["leads", "money", "settings"].includes(q.tab ?? "") ? "web-moi-gioi-hoa-hong" : "web-moi-gioi";
   const frame = (children: React.ReactNode) => (
     <div className="min-h-screen bg-[#faf8f4]">
       {firm.isDemo && <DemoBar locale={locale} />}
@@ -42,6 +45,12 @@ export default async function TeamPage({ params, searchParams }: Props) {
       )}
       <AgencyHeader name={firm.name} slug={slug} locale={locale} path={path} hotline="" />
       <main className="mx-auto max-w-3xl px-4 py-5 sm:px-6">{children}</main>
+      <p className="pb-8 text-center">
+        <a href={guideHref(guideFor, locale)} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#8a6a2a] hover:underline">
+          <BookOpen className="h-4 w-4" />
+          {s.guide}
+        </a>
+      </p>
     </div>
   );
 

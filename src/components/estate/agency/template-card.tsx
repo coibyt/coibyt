@@ -1,4 +1,5 @@
-import { ExternalLink, Users } from "lucide-react";
+import { BookOpen, ExternalLink, Users } from "lucide-react";
+import { guideHref } from "@/lib/wiki/guides";
 import { agencyLocale, agencyStrings } from "@/lib/agency/strings";
 import { DEMO_NAME, DEMO_SLUG } from "@/lib/agency/demo";
 import { StartAgency } from "./client";
@@ -43,6 +44,10 @@ export function AgencyTemplateCard({ locale: raw, signedIn }: { locale: string; 
           </a>
           <StartAgency locale={locale} signedIn={signedIn} signInHref={signInHref} />
         </div>
+        <a href={guideHref("web-moi-gioi", raw)} className="mt-3 inline-flex items-center justify-center gap-1.5 text-sm font-semibold text-[#8a6a2a] hover:underline">
+          <BookOpen className="h-4 w-4" />
+          {s.guide}
+        </a>
       </div>
     </article>
   );

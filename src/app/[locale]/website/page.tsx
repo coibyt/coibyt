@@ -1,6 +1,7 @@
 import { WebsiteHeroSlider } from "@/components/website-hero-slider";
 import type { Metadata } from "next";
 import {
+  BookOpen,
   CalendarCheck,
   Check,
   Crown,
@@ -35,6 +36,8 @@ import { visitorCountry } from "@/lib/visitor-country";
 import { IndustryChips } from "@/components/template-pages";
 import { templatePageStrings } from "@/lib/template-page-strings";
 import { headers } from "next/headers";
+import { Link } from "@/i18n/navigation";
+import { categorySlug, wikiCategory } from "@/lib/wiki";
 import { redirect } from "next/navigation";
 
 const EUROPE = new Set(
@@ -180,6 +183,13 @@ export default async function WebsitePlanPage({
               <p className="mt-3 text-base leading-relaxed text-ink-500">
                 {t.templatesSub}
               </p>
+              <Link
+                href={`/wiki/${categorySlug(wikiCategory("website"), locale)}`}
+                className="mt-4 inline-flex items-center gap-2 rounded-full bg-[#fbf6ea] px-4 py-2 text-sm font-bold text-[#8a6a2a] ring-1 ring-[#e8d3a6] transition hover:bg-[#f6ecd5]"
+              >
+                <BookOpen className="h-4 w-4" />
+                {t.guideLink}
+              </Link>
             </div>
             <WebsitePlanPicker
               templates={templates}

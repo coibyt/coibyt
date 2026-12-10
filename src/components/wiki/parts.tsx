@@ -61,8 +61,10 @@ export function rich(text: string, lang = "vi"): ReactNode {
 export const plain = (text: string) => text.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, "$1");
 
 export function Figure({ image, priority, sizes = "(min-width: 1024px) 720px, 100vw" }: { image: WikiImage; priority?: boolean; sizes?: string }) {
+  // Phone screenshots (taller than wide) at phone width, not stretched across the column.
+  const tall = (image.h ?? 675) > (image.w ?? 1200);
   return (
-    <figure className="my-7">
+    <figure className={tall ? "mx-auto my-7 max-w-[340px]" : "my-7"}>
       <Image
         src={image.src}
         alt={image.alt}

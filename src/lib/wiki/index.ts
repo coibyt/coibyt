@@ -10,6 +10,7 @@ import { pick } from "@/lib/academy/types";
 import { localizedUrl } from "@/lib/seo";
 import { WIKI_CATEGORIES, wikiCategory, type WikiCategory, catText } from "@/lib/wiki/categories";
 import type { WikiArticle, WikiCategoryId, WikiLocale } from "@/lib/wiki/types";
+import { WEBSITE_GUIDES } from "@/lib/wiki/guides";
 
 const BY_LOCALE: Record<WikiLocale, WikiArticle[]> = { vi: VI_ARTICLES, en: EN_ARTICLES, fi: FI_ARTICLES, de: DE_ARTICLES };
 
@@ -31,6 +32,8 @@ export function contentLocale(locale: string): WikiLocale {
 /** Position of a lesson in the curriculum, so lists follow the order of the course. */
 const ORDER = new Map<string, number>();
 for (const c of WIKI_CATEGORIES) for (const id of c.courses) for (const l of lessonsOfCourse(id)) ORDER.set(l.slug, ORDER.size);
+// The website guides are not lessons: they follow in the order they are listed.
+for (const g of WEBSITE_GUIDES) ORDER.set(g, ORDER.size);
 const byCourseOrder = (a: WikiArticle, b: WikiArticle) => (ORDER.get(a.lesson) ?? 9999) - (ORDER.get(b.lesson) ?? 9999);
 
 /** Every article of the language, in curriculum order. */

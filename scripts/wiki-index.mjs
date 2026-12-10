@@ -18,7 +18,7 @@ const only = checkOnly ? args.slice(1) : [];
 /** Files without problems, as "<locale>/<file>"; with --only-ok they are written to the path given after it. */
 const ok = [];
 const NAMES = { vi: "VI_ARTICLES", en: "EN_ARTICLES", fi: "FI_ARTICLES", de: "DE_ARTICLES" };
-const CATEGORIES = ["nail", "lash", "hair", "spa", "safety", "salon", "marketing", "booking", "tips"];
+const CATEGORIES = ["nail", "lash", "hair", "spa", "safety", "salon", "marketing", "booking", "tips", "website"];
 const ident = (file) => "a_" + file.replace(/\.ts$/, "").replace(/[^a-zA-Z0-9]/g, "_");
 const read = (p) => readFileSync(join(root, p), "utf8").replace(/\r\n/g, "\n");
 
@@ -33,8 +33,10 @@ for (const f of ["curriculum.ts", "craft.ts", "tositeo.ts", "babelisa.ts", "moja
   // moja.ts builds its lessons with L("slug", …): every one listed in its VIDEOS table has a video.
   if (f === "moja.ts") for (const m of src.matchAll(/^ {2}"([a-z0-9-]+)": \[\d+, "[\d-]+"\],$/gm)) lessons.add(m[1]);
 }
+// Website guides are not lessons, but stand in for one (src/lib/wiki/guides.ts).
+for (const m of read("src/lib/wiki/guides.ts").matchAll(/"(web-[a-z0-9-]+)"/g)) lessons.add(m[1]);
 const chapters = read("src/lib/wiki/categories.ts");
-const sitePaths = /^\/(|business|search|app|academy|academy\/khoa-hoc\/[a-z0-9-]+|loyalty-lite|salon-check|salon-quiz|tools\/price-list|tools\/qr-poster|help\/getting-started(#[a-z0-9-]+)?|support|directory|wiki|b\/moja-beauty)$/;
+const sitePaths = /^\/(|business|search|app|academy|academy\/khoa-hoc\/[a-z0-9-]+|loyalty-lite|salon-check|salon-quiz|tools\/price-list|tools\/qr-poster|help\/getting-started(#[a-z0-9-]+)?|support|directory|wiki|b\/moja-beauty|website|website\/mau\/[a-z0-9-]+|estate|estate\/agency\/[a-z0-9-]+(\/team)?)$/;
 
 let problems = 0;
 const tmp = mkdtempSync(join(tmpdir(), "wiki-index-"));
