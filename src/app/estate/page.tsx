@@ -49,6 +49,9 @@ export default async function EstateHome({ searchParams }: Props) {
             <a href={`/estate/${MARLOWE_SLUG}/live?locale=${locale}`} className="inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3.5 font-bold">
               <MonitorPlay className="h-4 w-4" /> {s.liveScreen}
             </a>
+            <a href={`/estate/agency/an-cu-realty${locale === "vi" ? "" : `?locale=${locale}`}`} className="inline-flex items-center gap-2 rounded-full border border-[#e8d3a6]/60 px-6 py-3.5 font-bold text-[#e8d3a6]">
+              {locale === "vi" ? "Mẫu công ty môi giới" : locale === "fi" ? "Välitystoimiston malli" : "Brokerage sample"}
+            </a>
           </div>
         </div>
       </section>

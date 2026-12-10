@@ -3282,3 +3282,174 @@ model EstateMember {
 
   @@unique([projectId, userId])
 }
+
+// VaraaAi Estate · Agency: a brokerage's own site and back office for
+// townhouses and apartments (listings gathered by staff, leads shared out to
+// sales, commission split by fixed percentages).
+model BrokerFirm {
+  id        String          @id @default(cuid())
+  slug      String          @unique @db.VarChar(100)
+  name      String          @db.VarChar(160)
+  isDemo    Boolean         @default(false)
+  /// JSON settings: commission split, intake bonus, hold months, lead timeout, contacts.
+  settings  String          @db.Text
+  resetAt   DateTime?
+  createdAt DateTime        @default(now())
+  updatedAt DateTime        @updatedAt
+  members   BrokerMember[]
+  listings  BrokerListing[]
+  leads     BrokerLead[]
+  deals     BrokerDeal[]
+  logs      BrokerLog[]
+}
+
+model BrokerMember {
+  id        String     @id @default(cuid())
+  firmId    String
+  firm      BrokerFirm @relation(fields: [firmId], references: [id], onDelete: Cascade)
+  /// The signed-in VaraaAi user (empty for the demo's sample people).
+  userId    String?
+  name      String     @db.VarChar(80)
+  phone     String     @db.VarChar(20)
+  /// DIRECTOR, LEADER or SALE.
+  role      String     @db.VarChar(12)
+  team      String     @default("") @db.VarChar(40)
+  photo     String?    @db.VarChar(200)
+  active    Boolean    @default(true)
+  /// When this person was last given a lead (round robin).
+  lastLeadAt DateTime?
+  createdAt DateTime   @default(now())
+
+  @@index([firmId])
+}
+
+model BrokerListing {
+  id          String        @id @default(cuid())
+  firmId      String
+  firm        BrokerFirm    @relation(fields: [firmId], references: [id], onDelete: Cascade)
+  code        String        @db.VarChar(20)
+  /// PENDING, ACTIVE, DEAL, DEPOSIT, SOLD, PAUSED, REJECTED, STALE
+  status      String        @default("PENDING") @db.VarChar(12)
+  /// SALE or RENT
+  deal        String        @default("SALE") @db.VarChar(6)
+  /// HOUSE or APARTMENT
+  kind        String        @db.VarChar(12)
+  title       String        @db.VarChar(160)
+  description String        @db.Text
+  houseNo     String        @default("") @db.VarChar(60)
+  street      String        @db.VarChar(120)
+  ward        String        @default("") @db.VarChar(80)
+  district    String        @db.VarChar(80)
+  city        String        @db.VarChar(80)
+  lat         Float?
+  lng         Float?
+  area        Float
+  floors      Int           @default(1)
+  bedrooms    Int           @default(0)
+  bathrooms   Int           @default(0)
+  facing      String        @default("") @db.VarChar(4)
+  frontage    Float?
+  alley       Float?
+  /// SO_HONG, SO_CHUNG, HDMB, MORTGAGE, OTHER
+  legal       String        @default("SO_HONG") @db.VarChar(12)
+  bookNo      String        @default("") @db.VarChar(40)
+  price       BigInt
+  minPrice    BigInt?
+  feePct      Float         @default(2)
+  ownerName   String        @db.VarChar(120)
+  ownerPhone  String        @db.VarChar(20)
+  /// The member who brought the listing in.
+  sourceId    String
+  holdUntil   DateTime?
+  approvedAt  DateTime?
+  approvedBy  String?       @db.VarChar(80)
+  rejectNote  String?       @db.VarChar(300)
+  /// Intake bonus earned when approved, and when it was paid.
+  bonus       BigInt        @default(0)
+  bonusPaidAt DateTime?
+  /// Last time someone confirmed with the owner it is still for sale.
+  checkedAt   DateTime      @default(now())
+  dupOf       String?       @db.VarChar(20)
+  featured    Boolean       @default(false)
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+  images      BrokerImage[]
+
+  @@unique([firmId, code])
+  @@index([firmId, status])
+  @@index([firmId, ownerPhone])
+}
+
+model BrokerImage {
+  id            String        @id @default(cuid())
+  listingId     String
+  listing       BrokerListing @relation(fields: [listingId], references: [id], onDelete: Cascade)
+  /// PHOTO, BOOK (land title, never public) or CONSIGN (signed consignment).
+  kind          String        @db.VarChar(10)
+  /// A static file (demo) or the uploaded bytes.
+  url           String?       @db.VarChar(200)
+  imageData     Bytes?        @db.LongBlob
+  imageMimeType String?       @db.VarChar(40)
+  takenLat      Float?
+  takenLng      Float?
+  sortOrder     Int           @default(0)
+  createdAt     DateTime      @default(now())
+
+  @@index([listingId, kind])
+}
+
+model BrokerLead {
+  id         String     @id @default(cuid())
+  firmId     String
+  firm       BrokerFirm @relation(fields: [firmId], references: [id], onDelete: Cascade)
+  name       String     @db.VarChar(120)
+  phone      String     @db.VarChar(20)
+  need       String     @default("") @db.Text
+  listingId  String?
+  /// WEB, FACEBOOK, ZALO, REFERRAL, WALKIN
+  source     String     @default("WEB") @db.VarChar(12)
+  memberId   String?
+  assignedAt DateTime?
+  calledAt   DateTime?
+  /// NEW, CALLED, VIEWING, WON, LOST
+  status     String     @default("NEW") @db.VarChar(10)
+  createdAt  DateTime   @default(now())
+
+  @@index([firmId, status])
+  @@index([firmId, memberId])
+}
+
+model BrokerDeal {
+  id        String     @id @default(cuid())
+  firmId    String
+  firm      BrokerFirm @relation(fields: [firmId], references: [id], onDelete: Cascade)
+  listingId String
+  leadId    String?
+  buyerName String     @default("") @db.VarChar(120)
+  price     BigInt
+  fee       BigInt
+  /// JSON [{memberId, name, role, pct, amount}] fixed at creation.
+  splits    String     @db.Text
+  /// PENDING (deposit), EARNED (notarised and fee received), PAID
+  status    String     @default("PENDING") @db.VarChar(8)
+  createdAt DateTime   @default(now())
+  earnedAt  DateTime?
+  paidAt    DateTime?
+
+  @@index([firmId, status])
+}
+
+model BrokerLog {
+  id        String     @id @default(cuid())
+  firmId    String
+  firm      BrokerFirm @relation(fields: [firmId], references: [id], onDelete: Cascade)
+  listingId String?
+  leadId    String?
+  actor     String     @db.VarChar(80)
+  type      String     @db.VarChar(16)
+  detail    String     @default("") @db.VarChar(500)
+  createdAt DateTime   @default(now())
+
+  @@index([firmId, createdAt])
+  @@index([listingId])
+}
