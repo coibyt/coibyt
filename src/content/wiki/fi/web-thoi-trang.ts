@@ -30,7 +30,7 @@ const article: WikiArticle = {
   takeaways: [
     "Pohjia on **koru- ja asustekaupoille**, **morsiuspukuliikkeille** ja **räätäleille**. Kaikissa on verkkokauppa ja ajanvaraus.",
     "**Kauppa**-valikko näkyy vasta, kun olet lisännyt tuotteita kohdassa **Tuotteet**.",
-    "Asiakas tilaa ja noutaa liikkeestä. Maksutavat ovat **Maksu salongilla**, **Tilisiirto** ja **Sovi salongin kanssa**. Sivusto ei veloita korttimaksuja verkossa.",
+    "Asiakas tilaa ja noutaa liikkeestä. Maksutavat ovat **Maksu paikan päällä**, **Tilisiirto** ja **Sovi kanssamme**. Sivusto ei veloita korttimaksuja verkossa.",
     "Kun täytät kohdan **Normaalihinta (tarjouksen aikana)**, asiakas näkee vanhan hinnan yliviivattuna ja alennusprosentin.",
     "Puvun sovitus ja mittaus ovat tavallisia ajanvarauksia: asiakas valitsee henkilön, päivän ja kellonajan.",
   ],
@@ -88,8 +88,8 @@ const article: WikiArticle = {
           ol: [
             "Asiakas napauttaa **Lisää koriin** tai **Osta nyt** ja avaa ostoskorin.",
             "Korissa lukee, että tilaus noudetaan liikkeestäsi. Asiakas napauttaa **Siirry kassalle**. Jos hän ei ole kirjautunut, hän näkee painikkeen **Kirjaudu tilataksesi**.",
-            "Hän valitsee maksutavan: **Maksu salongilla** (käteisellä tai kortilla noudettaessa), **Tilisiirto** tai **Sovi salongin kanssa** (sovitaan viestillä).",
-            "Hän voi kirjoittaa **Viesti salongille**, esimerkiksi milloin tulee noutamaan, ja napauttaa **Vahvista tilaus**.",
+            "Hän valitsee maksutavan: **Maksu paikan päällä** (käteisellä tai kortilla noudettaessa), **Tilisiirto** tai **Sovi kanssamme** (sovitaan viestillä).",
+            "Hän voi kirjoittaa **Viesti myyjälle**, esimerkiksi milloin tulee noutamaan, ja napauttaa **Vahvista tilaus**.",
           ],
         },
         { img: { ...img("gio-hang-nhan-tai-tiem"), alt: "Ostoskori Aurum Accessories -sivuilla: yksi kaulakoru 750 000 dongia, kassan kolme vaihetta ja painike kirjautumiseen ennen tilausta", caption: "Korissa on kolme vaihetta, ja asiakas kirjautuu ennen tilausta." } },
@@ -101,7 +101,6 @@ const article: WikiArticle = {
             "Tilaukset näkyvät kohdassa **Tuotetilaukset**. Chatissa sovittavat tilaukset menevät välilehdelle **Vahvistettavana**, liikkeessä maksettavat ja tilisiirrot välilehdelle **Vahvistettu**. Merkitse ne **Valmis**, kun ne on noudettu.",
           ],
         },
-        { note: "Osa kassan teksteistä puhuu salongista, kuten Maksu salongilla. Asiakas ymmärtää sen silti maksuksi sinun liikkeessäsi.", kind: "info" },
         { note: "Mallisivut ovat vain katseltavaksi, eivätkä ne ota vastaan oikeita tilauksia. Mallissa tilausyritys näyttää ilmoituksen mallista. Oikeat tilaukset alkavat tulla, kun otat pohjan käyttöön omalle liikkeellesi.", kind: "warn" },
       ],
     },

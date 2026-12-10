@@ -23,7 +23,7 @@ import { SignInForm } from "@/components/guest-booking-auth";
 import { EmbedTopBar } from "@/components/embed-topbar";
 import { notifyHostPageOfBooking } from "@/lib/embed-events";
 import { EmbedBookingProgress } from "@/components/embed-booking-progress";
-import { formatMoney } from "@/lib/money";
+import { formatMoney, formatServicePrice } from "@/lib/money";
 import { BOOKING_DAYS_AHEAD } from "@/lib/booking-window";
 import { useViewerTimezone } from "@/hooks/use-viewer-timezone";
 import { embedFrameClass, toYoutubeEmbedUrl } from "@/lib/youtube";
@@ -608,7 +608,7 @@ export function BookingWidget({
               any
               price={
                 cheapestStaff
-                  ? formatMoney(cheapestStaff.priceCentsOverride ?? service.priceCents, service.currency, locale)
+                  ? formatServicePrice(cheapestStaff.priceCentsOverride ?? service.priceCents, service.currency, locale)
                   : null
               }
             />
@@ -621,7 +621,7 @@ export function BookingWidget({
                 avatarUrl={s.avatarUrl}
                 price={
                   s.priceCentsOverride !== null || s.durationMinOverride !== null
-                    ? formatMoney(s.priceCentsOverride ?? service.priceCents, service.currency, locale)
+                    ? formatServicePrice(s.priceCentsOverride ?? service.priceCents, service.currency, locale)
                     : null
                 }
               />
@@ -629,7 +629,7 @@ export function BookingWidget({
           </div>
           {selectedStaff && (
             <p className="mt-3 text-xs text-ink-400">
-              {formatMoney(selectedStaff.priceCentsOverride ?? service.priceCents, service.currency, locale)}
+              {formatServicePrice(selectedStaff.priceCentsOverride ?? service.priceCents, service.currency, locale)}
               {" · "}
               {selectedStaff.durationMinOverride ?? service.durationMin} {tCommon("min")}
             </p>

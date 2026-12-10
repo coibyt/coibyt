@@ -1,7 +1,7 @@
 import { serviceImageUrl } from "@/lib/service-images";
 import { CalendarCheck, Clock, ShieldCheck } from "lucide-react";
 import { prisma } from "@/lib/prisma";
-import { formatMoney } from "@/lib/money";
+import { formatMoney, formatServicePrice } from "@/lib/money";
 import { siteStrings } from "@/lib/site-content";
 import { getSiteBranches } from "@/lib/site-branches";
 import { resolveSiteLocale, siteAccess, SITE_BUSINESS_SELECT } from "@/lib/site-page";
@@ -134,7 +134,7 @@ export default async function BusinessServicesPage({
                         </p>
                       </div>
                       <div className="flex shrink-0 flex-col items-end gap-2.5">
-                        <span className="font-serif text-xl text-lp-ink sm:text-2xl">{formatMoney(sv.priceCents, sv.currency, locale)}</span>
+                        <span className="font-serif text-xl text-lp-ink sm:text-2xl">{formatServicePrice(sv.priceCents, sv.currency, locale)}</span>
                         <span className="inline-flex items-center gap-1.5 rounded-full bg-lp-accent px-4 py-2 text-xs font-semibold text-lp-accent-ink transition-transform group-hover:-translate-y-0.5">
                           <CalendarCheck className="h-3.5 w-3.5" />
                           {s.bookShort}

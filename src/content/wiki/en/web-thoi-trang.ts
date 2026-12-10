@@ -30,7 +30,7 @@ const article: WikiArticle = {
   takeaways: [
     "There are templates for **jewellery and accessory shops**, **bridal boutiques** and **tailors**. All three have an online shop and booking.",
     "The **Shop** menu only appears once you have added products under **Products**.",
-    "Customers order and collect in store. They choose **Pay at the salon**, **Bank transfer** or **Talk to the salon**. The site does not take card payments online.",
+    "Customers order and collect in store. They choose **Pay in person**, **Bank transfer** or **Talk to us**. The site does not take card payments online.",
     "Fill in **Regular price (when on sale)** and customers see the old price struck through with a percentage badge.",
     "Gown fittings and suit measurements are normal appointments: the customer picks a person, a date and a time.",
   ],
@@ -88,8 +88,8 @@ const article: WikiArticle = {
           ol: [
             "The customer taps **Add to bag** or **Buy now** and opens the bag.",
             "The bag says the order is collected at your shop. The customer taps **Continue to checkout**. If they are not signed in, they see **Sign in to order**.",
-            "They choose how to pay: **Pay at the salon** (cash or card on collection), **Bank transfer**, or **Talk to the salon** (agree over chat).",
-            "They can add a **Note for the salon**, such as when they will come by, and tap **Place order**.",
+            "They choose how to pay: **Pay in person** (cash or card on collection), **Bank transfer**, or **Talk to us** (agree over chat).",
+            "They can add a **Note for the seller**, such as when they will come by, and tap **Place order**.",
           ],
         },
         { img: { ...img("gio-hang-nhan-tai-tiem"), alt: "The shopping bag on the Aurum Accessories site with one necklace at 750,000 dong, three checkout steps and a sign in to order button", caption: "The bag has three steps, and customers sign in before ordering." } },
@@ -101,7 +101,6 @@ const article: WikiArticle = {
             "Orders appear under **Product orders**. Orders where the customer chose to talk land in **To confirm**; pay in store and bank transfer orders land in **Confirmed**. Mark them **Completed** when collected.",
           ],
         },
-        { note: "Some checkout labels say “salon”, as in Pay at the salon. Customers still read it as paying at your shop.", kind: "info" },
         { note: "The demo templates are for looking only and do not take real orders. Ordering on a demo shows a message saying it is a demo. Real orders come in once you use the template for your own shop.", kind: "warn" },
       ],
     },

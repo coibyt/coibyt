@@ -83,7 +83,7 @@ const article: WikiArticle = {
       title: "Sell skincare and home care products",
       blocks: [
         { p: "Clients who have just had a facial often want to buy the products the spa used. The **Shop** page in the Lumiere template already has massage oil, vitamin C serum, lip colour and gift boxes, sorted into groups, with a search, an **On sale** label and a shopping cart." },
-        { img: { ...img("cua-hang-my-pham-spa"), alt: "The Lumiere spa shop page with a Therapist's picks section including massage oil at 420,000 VND and Vitamin C serum at 650,000 VND", caption: "The skincare shop: clients order online and pick up in the spa or get it delivered." } },
+        { img: { ...img("cua-hang-my-pham-spa"), alt: "The Lumiere spa shop page with a Therapist's picks section including massage oil at 420,000 VND and Vitamin C serum at 650,000 VND", caption: "The skincare shop: clients order online and pick it up at the spa." } },
         { p: "Only list products your spa really sells, with real photos and correct prices. The description should say which skin type the product suits and how to use it. New orders show up in your admin page, and how to handle them is in the guide to [products and orders](lesson:san-pham-don-hang)." },
       ],
     },

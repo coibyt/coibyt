@@ -110,7 +110,7 @@ const article: WikiArticle = {
           },
         },
         { img: { ...img("trang-chu-website-tiem-xam"), alt: "Trang chủ website Black Lotus Tattoo nền đen với tiêu đề Tác phẩm theo bạn cả đời và nút Đặt lịch tư vấn", caption: "Black Lotus Tattoo mời khách đặt tư vấn miễn phí trước." } },
-        { p: "Dịch vụ miễn phí hiện giá 0đ, khách vẫn đặt giờ và chọn người như thường. Bạn có lịch rõ ràng, khỏi phải trả lời tin nhắn hỏi giá từng người. Sau buổi tư vấn, bạn hẹn buổi làm chính ngay tại tiệm." },
+        { p: "Dịch vụ giá 0đ hiện chữ “Miễn phí”, khách vẫn đặt giờ và chọn người như thường. Bạn có lịch rõ ràng, khỏi phải trả lời tin nhắn hỏi giá từng người. Sau buổi tư vấn, bạn hẹn buổi làm chính ngay tại tiệm." },
         { img: { ...img("trang-chu-website-wax-triet-long"), alt: "Trang chủ website Silk Wax & Laser nền be với tiêu đề Da mịn màng, thật đơn giản và nút Đặt lịch", caption: "Silk Wax & Laser có buổi bắn thử laser miễn phí." } },
         { p: "Với tiệm xăm, chia dịch vụ theo kích thước và thời gian thay vì theo hình: “Hình xăm nhỏ (dưới 5 cm)” 800.000đ, “Hình xăm vừa – nửa ngày” 3.000.000đ, “Buổi xăm cả ngày” 6.000.000đ. Khách tự ước được giá, phần chi tiết bàn trong buổi tư vấn." },
       ],

@@ -37,3 +37,10 @@ export function toSmallestUnit(amount: number, currency: string) {
 export function fromSmallestUnit(cents: number, currency: string) {
   return currency === "VND" ? cents : cents / 100;
 }
+
+const FREE: Record<string, string> = { vi: "Miễn phí", en: "Free", fi: "Ilmainen", de: "Kostenlos", sv: "Gratis" };
+
+/** A service's list price for customers: "Miễn phí" / "Free" instead of "0 đ". */
+export function formatServicePrice(cents: number, currency: string, locale: string) {
+  return cents === 0 ? FREE[locale] ?? FREE.en : formatMoney(cents, currency, locale);
+}

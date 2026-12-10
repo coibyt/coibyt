@@ -80,7 +80,7 @@ const article: WikiArticle = {
       id: "cua-hang",
       title: "Tuotekauppa: lisämyyntiä ilman erillistä verkkokauppaa",
       blocks: [
-        { p: "**Kauppa**-sivulla näkyvät myymäsi tuotteet: seerumit, hoitoöljyt ja kotihoitopakkaukset. Sivulla on hakukenttä, lajittelu, suodatus ryhmän mukaan ja **”Alennuksessa”**-merkki. Asiakas painaa ostoskorikuvaketta lisätäkseen tuotteen ja tekee tilauksen, ja hän valitsee noudon liikkeestä tai kotiinkuljetuksen." },
+        { p: "**Kauppa**-sivulla näkyvät myymäsi tuotteet: seerumit, hoitoöljyt ja kotihoitopakkaukset. Sivulla on hakukenttä, lajittelu, suodatus ryhmän mukaan ja **”Alennuksessa”**-merkki. Asiakas painaa ostoskorikuvaketta lisätäkseen tuotteen ja tekee tilauksen, ja noutaa sen liikkeestä." },
         { img: { ...img("cua-hang-san-pham-website-mau"), alt: "Mallisivuston kauppasivu, jossa tuotehaku, suodattimet ja kolme ripsienhoitotuotetta hintoineen ja ostoskoripainikkeineen", caption: "Kaupassa on haku, suodattimet ja ostoskori." } },
         { p: "Uusi tilaus näkyy hallintapaneelin kohdassa **Tilaukset**, ja mukana ovat asiakkaan nimi, puhelinnumero ja toimitustapa. Tuotteiden lisääminen ja tilausten käsittely kerrotaan artikkelissa [tuotteet ja tilaukset](lesson:san-pham-don-hang). Myös lahjakortteja voi myydä suoraan sivuilla." },
       ],

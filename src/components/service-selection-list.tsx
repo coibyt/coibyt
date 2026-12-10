@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Check, Clock, PlayCircle, Search, X } from "lucide-react";
-import { formatMoney } from "@/lib/money";
+import { formatMoney, formatServicePrice } from "@/lib/money";
 import { embedFrameClass, toYoutubeEmbedUrl } from "@/lib/youtube";
 
 export interface SelectableService {
@@ -283,7 +283,7 @@ export function ServiceSelectionList({
               list where that bar can be many screens below. */}
           <span className="flex shrink-0 flex-col items-end gap-2">
             <span className="text-base font-bold text-ink-900">
-              {formatMoney(s.priceCents, s.currency, locale)}
+              {formatServicePrice(s.priceCents, s.currency, locale)}
             </span>
             <a
               href={buildHref(s.id, otherCheckedIds)}

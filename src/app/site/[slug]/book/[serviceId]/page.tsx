@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { ChevronLeft, Clock } from "lucide-react";
 import { prisma } from "@/lib/prisma";
-import { formatMoney } from "@/lib/money";
+import { formatMoney, formatServicePrice } from "@/lib/money";
 import { getSiteBranches } from "@/lib/site-branches";
 import { resolveSiteLocale, siteAccess, SITE_BUSINESS_SELECT } from "@/lib/site-page";
 import { SiteShell } from "@/components/site-shell";
@@ -115,7 +115,7 @@ export default async function SiteBookServicePage({
                   </p>
                 </div>
                 <span className="shrink-0 font-serif text-2xl text-lp-gold sm:text-3xl">
-                  {service.priceCents > 0 || service.bookingMode !== "PARTY" ? formatMoney(service.priceCents, service.currency, locale) : null}
+                  {service.priceCents > 0 || service.bookingMode !== "PARTY" ? formatServicePrice(service.priceCents, service.currency, locale) : null}
                 </span>
               </div>
             </div>

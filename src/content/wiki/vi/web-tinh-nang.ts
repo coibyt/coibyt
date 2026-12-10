@@ -80,7 +80,7 @@ const article: WikiArticle = {
       id: "cua-hang",
       title: "Cửa hàng sản phẩm: bán thêm mà không cần mở web bán hàng riêng",
       blocks: [
-        { p: "Trang **Cửa hàng** bày sản phẩm tiệm bán: serum, dầu dưỡng, bộ chăm sóc tại nhà. Có ô tìm kiếm, sắp xếp, lọc theo nhóm và nhãn **“Đang giảm giá”**. Khách bấm biểu tượng giỏ để thêm sản phẩm rồi đặt hàng, chọn nhận tại tiệm hoặc giao tận nơi." },
+        { p: "Trang **Cửa hàng** bày sản phẩm tiệm bán: serum, dầu dưỡng, bộ chăm sóc tại nhà. Có ô tìm kiếm, sắp xếp, lọc theo nhóm và nhãn **“Đang giảm giá”**. Khách bấm biểu tượng giỏ để thêm sản phẩm rồi đặt hàng, nhận hàng tại tiệm." },
         { img: { ...img("cua-hang-san-pham-website-mau"), alt: "Trang cửa hàng website mẫu với ô tìm sản phẩm, bộ lọc và ba sản phẩm chăm sóc mi có giá và nút giỏ hàng", caption: "Cửa hàng có tìm kiếm, bộ lọc và giỏ hàng." } },
         { p: "Đơn hàng mới hiện trong trang quản lý, phần **Đơn hàng**, cùng tên, số điện thoại và cách nhận hàng của khách. Cách thêm sản phẩm và xử lý đơn có trong bài [sản phẩm và đơn hàng](lesson:san-pham-don-hang). Thẻ quà tặng cũng bán được ngay trên website." },
       ],

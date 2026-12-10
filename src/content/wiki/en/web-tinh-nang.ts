@@ -80,7 +80,7 @@ const article: WikiArticle = {
       id: "cua-hang",
       title: "The product shop: sell more without a separate online store",
       blocks: [
-        { p: "The **Shop** page shows the products you sell: serums, oils, home care kits. It has a search box, sorting, filters by group and an **“On sale”** label. Clients tap the cart icon to add a product, then place the order and choose to pick it up at the salon or have it delivered." },
+        { p: "The **Shop** page shows the products you sell: serums, oils, home care kits. It has a search box, sorting, filters by group and an **“On sale”** label. Clients tap the cart icon to add a product, then place the order and pick it up in person." },
         { img: { ...img("cua-hang-san-pham-website-mau"), alt: "The shop page of a website template with a product search box, filters and three lash care products with prices and cart buttons", caption: "The shop has search, filters and a cart." } },
         { p: "New orders appear under **Orders** in your dashboard, with the client's name, phone number and how they want to receive the goods. Adding products and handling orders is covered in the guide to [products and orders](lesson:san-pham-don-hang). Gift cards can be sold on the website too." },
       ],

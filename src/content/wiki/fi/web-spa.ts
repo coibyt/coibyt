@@ -83,7 +83,7 @@ const article: WikiArticle = {
       title: "Myy kosmetiikkaa ja kotihoitotuotteita",
       blocks: [
         { p: "Ihonhoidon juuri saanut asiakas haluaa usein ostaa tuotteita, joita kylpylässä käytettiin. Lumiere-pohjan **Kauppa**-sivulla on valmiina hierontaöljyä, C-vitamiiniseerumia, huulipunaa ja lahjarasioita. Tuotteet on jaettu ryhmiin, ja sivulla on haku, **Tarjouksessa**-merkintä ja ostoskori." },
-        { img: { ...img("cua-hang-my-pham-spa"), alt: "Lumiere-kylpylän kauppasivu: hoitajien suosikit, kuten hierontaöljy 420 000 VND ja C-vitamiiniseerumi 650 000 VND", caption: "Kosmetiikkakauppa: asiakas tilaa verkossa ja noutaa kylpylästä tai saa tuotteen kotiin." } },
+        { img: { ...img("cua-hang-my-pham-spa"), alt: "Lumiere-kylpylän kauppasivu: hoitajien suosikit, kuten hierontaöljy 420 000 VND ja C-vitamiiniseerumi 650 000 VND", caption: "Kosmetiikkakauppa: asiakas tilaa verkossa ja noutaa sen kylpylästä." } },
         { p: "Laita esille vain tuotteet, joita oikeasti myyt, oikeilla kuvilla ja oikeilla hinnoilla. Kuvauksessa kannattaa kertoa, mille ihotyypille tuote sopii ja miten sitä käytetään. Uudet tilaukset näkyvät hallintapaneelissa, ja niiden käsittely neuvotaan artikkelissa [tuotteet ja tilaukset](lesson:san-pham-don-hang)." },
       ],
     },

@@ -4,7 +4,7 @@ import { serviceImageUrl } from "@/lib/service-images";
 import Image from "next/image";
 import { ArrowRight, ArrowUpRight, CalendarCheck, Clock, Quote, Sparkles, Users } from "lucide-react";
 import { prisma } from "@/lib/prisma";
-import { formatMoney } from "@/lib/money";
+import { formatMoney, formatServicePrice } from "@/lib/money";
 import { siteStrings } from "@/lib/site-content";
 import { getSiteBranches } from "@/lib/site-branches";
 import { resolveSiteLocale, siteAccess, SITE_BUSINESS_SELECT } from "@/lib/site-page";
@@ -229,7 +229,7 @@ export default async function BusinessSitePage({
           id: sv.id,
           name: sv.name,
           meta: `${sv.durationMin} ${s.min}${sv.description ? ` · ${sv.description}` : ""}`,
-          price: formatMoney(sv.priceCents, sv.currency, locale),
+          price: formatServicePrice(sv.priceCents, sv.currency, locale),
           href: `/site/${slug}/book/${sv.id}?locale=${locale}`,
           image: sv.images[0] ? serviceImageUrl(sv.images[0].id) : null,
         })),
@@ -526,7 +526,7 @@ export default async function BusinessSitePage({
                   <div className="flex items-baseline gap-3">
                     <span className="font-serif text-xl text-lp-ink">{sv.name}</span>
                     <span className="mb-1 min-w-6 flex-1 border-b border-dotted border-lp-muted/40" />
-                    <span className="font-serif text-xl text-lp-accent">{formatMoney(sv.priceCents, sv.currency, locale)}</span>
+                    <span className="font-serif text-xl text-lp-accent">{formatServicePrice(sv.priceCents, sv.currency, locale)}</span>
                   </div>
                   <div className="mt-1.5 flex items-center justify-between gap-4 text-sm text-lp-muted">
                     <span className="line-clamp-1">

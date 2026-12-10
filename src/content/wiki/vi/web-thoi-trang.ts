@@ -30,7 +30,7 @@ const article: WikiArticle = {
   takeaways: [
     "Có mẫu cho **shop trang sức, phụ kiện**, **tiệm áo cưới** và **tiệm may đo**. Cả ba đều có cửa hàng online và đặt lịch.",
     "Menu **Cửa hàng** chỉ hiện khi bạn đã thêm sản phẩm trong mục **Sản phẩm**.",
-    "Khách đặt hàng rồi **nhận tại tiệm**. Khách chọn **Thanh toán tại salon**, **Chuyển khoản ngân hàng** hoặc **Trao đổi với salon**. Website không thu tiền thẻ online.",
+    "Khách đặt hàng rồi **nhận tại tiệm**. Khách chọn **Thanh toán tại tiệm**, **Chuyển khoản ngân hàng** hoặc **Trao đổi với tiệm**. Website không thu tiền thẻ online.",
     "Điền **Giá gốc (khi đang giảm giá)** để khách thấy giá cũ gạch ngang và nhãn phần trăm giảm.",
     "Hẹn thử váy, hẹn đo veston là dịch vụ đặt lịch bình thường: khách chọn người phục vụ, ngày và giờ.",
   ],
@@ -88,8 +88,8 @@ const article: WikiArticle = {
           ol: [
             "Khách bấm **Thêm vào giỏ** hoặc **Mua ngay**, rồi mở giỏ hàng.",
             "Giỏ hàng ghi **Nhận hàng tại** tên tiệm của bạn. Khách bấm **Tiến hành đặt hàng**. Nếu chưa đăng nhập, khách thấy nút **Đăng nhập để đặt hàng**.",
-            "Khách chọn cách trả tiền: **Thanh toán tại salon** (tiền mặt hoặc thẻ khi nhận hàng), **Chuyển khoản ngân hàng** hoặc **Trao đổi với salon** (nhắn tin để thống nhất).",
-            "Khách có thể viết **Lời nhắn cho salon**, ví dụ giờ muốn ghé lấy, rồi bấm **Xác nhận đặt hàng**.",
+            "Khách chọn cách trả tiền: **Thanh toán tại tiệm** (tiền mặt hoặc thẻ khi nhận hàng), **Chuyển khoản ngân hàng** hoặc **Trao đổi với tiệm** (nhắn tin để thống nhất).",
+            "Khách có thể viết **Lời nhắn cho tiệm**, ví dụ giờ muốn ghé lấy, rồi bấm **Xác nhận đặt hàng**.",
           ],
         },
         { img: { ...img("gio-hang-nhan-tai-tiem"), alt: "Giỏ hàng trên website Aurum Accessories với một dây chuyền 750.000 đồng, ba bước Giỏ hàng, Thanh toán, Hoàn tất và nút Đăng nhập để đặt hàng", caption: "Giỏ hàng có ba bước. Khách cần đăng nhập trước khi đặt." } },
@@ -101,7 +101,6 @@ const article: WikiArticle = {
             "Đơn hiện trong trang **Đơn hàng sản phẩm**. Đơn chọn trao đổi nằm ở tab **Chờ xác nhận**, đơn trả tại tiệm hoặc chuyển khoản vào tab **Đã xác nhận**. Khi khách lấy hàng, chuyển đơn sang **Hoàn thành**.",
           ],
         },
-        { note: "Một số chữ trong giỏ hàng dùng từ “salon”, như Thanh toán tại salon. Khách vẫn hiểu là trả tại cửa hàng của bạn.", kind: "info" },
         { note: "Website mẫu chỉ để xem thử, không nhận đơn thật. Khi bấm đặt trên mẫu, khách sẽ thấy thông báo đây là tiệm mẫu. Đơn thật chỉ đến khi bạn dùng mẫu cho tiệm của mình.", kind: "warn" },
       ],
     },

@@ -83,7 +83,7 @@ const article: WikiArticle = {
       title: "Bán mỹ phẩm và sản phẩm chăm sóc tại nhà",
       blocks: [
         { p: "Khách vừa được chăm sóc da thường muốn mua sản phẩm tiệm dùng. Trang **Cửa hàng** của mẫu Lumière có sẵn dầu massage, serum vitamin C, son, hộp quà, chia nhóm, có tìm kiếm, nhãn **Đang giảm giá** và giỏ hàng." },
-        { img: { ...img("cua-hang-my-pham-spa"), alt: "Trang cửa hàng của spa Lumière với mục Lựa chọn của chuyên viên gồm dầu massage 420.000 đồng và serum Vitamin C 650.000 đồng", caption: "Cửa hàng mỹ phẩm: khách đặt online, nhận tại tiệm hoặc giao tận nơi." } },
+        { img: { ...img("cua-hang-my-pham-spa"), alt: "Trang cửa hàng của spa Lumière với mục Lựa chọn của chuyên viên gồm dầu massage 420.000 đồng và serum Vitamin C 650.000 đồng", caption: "Cửa hàng mỹ phẩm: khách đặt online, nhận hàng tại tiệm." } },
         { p: "Đưa lên những sản phẩm tiệm thật sự bán, có ảnh thật và giá đúng. Mô tả nên nói hợp với loại da nào và dùng thế nào. Đơn hàng mới hiện trong trang quản lý, cách xử lý có trong bài [sản phẩm và đơn hàng](lesson:san-pham-don-hang)." },
       ],
     },

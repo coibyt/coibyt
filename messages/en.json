@@ -152,17 +152,17 @@
     "summary": "Booking summary",
     "deposit": "Deposit",
     "total": "Total",
-    "dueAtSalon": "Due at the salon",
+    "dueAtSalon": "Due on site",
     "confirmAndPay": "Confirm & pay",
     "confirmBooking": "Confirm booking",
-    "note": "Note for the salon (optional)"
+    "note": "Note for us (optional)"
   },
   "payment": {
     "choose": "Choose a payment method",
-    "cash": "Pay at the salon",
+    "cash": "Pay in person",
     "stripe": "International card (Visa/Mastercard)",
     "bankTransfer": "Bank transfer",
-    "chat": "Chat with the salon",
+    "chat": "Chat with us",
     "cashNotice": "You'll pay by cash or card in person when you arrive.",
     "bankTransferNotice": "Please transfer using the details below. The salon will confirm once payment is received.",
     "chatNotice": "Your order has been created — open chat with the salon to arrange payment.",
@@ -443,7 +443,7 @@
       "note": "Note from customer",
       "total": "Total",
       "paymentMethod": {
-        "CASH": "Pay at the salon",
+        "CASH": "Pay in person",
         "BANK_TRANSFER": "Bank transfer",
         "CHAT": "Arranged via chat"
       }

@@ -152,17 +152,17 @@
     "summary": "Varauksen yhteenveto",
     "deposit": "Käsiraha",
     "total": "Yhteensä",
-    "dueAtSalon": "Maksetaan salongissa",
+    "dueAtSalon": "Maksetaan paikan päällä",
     "confirmAndPay": "Vahvista ja maksa",
     "confirmBooking": "Vahvista varaus",
-    "note": "Viesti salongille (valinnainen)"
+    "note": "Viesti meille (valinnainen)"
   },
   "payment": {
     "choose": "Valitse maksutapa",
-    "cash": "Maksa salongissa",
+    "cash": "Maksa paikan päällä",
     "stripe": "Kansainvälinen kortti (Visa/Mastercard)",
     "bankTransfer": "Tilisiirto",
-    "chat": "Keskustele salongin kanssa",
+    "chat": "Keskustele kanssamme",
     "cashNotice": "Maksat käteisellä tai kortilla paikan päällä saapuessasi.",
     "bankTransferNotice": "Maksa alla olevilla tiedoilla. Salonki vahvistaa maksun saapumisen jälkeen.",
     "chatNotice": "Tilauksesi on luotu – avaa keskustelu salongin kanssa ja sovi maksusta.",
@@ -443,7 +443,7 @@
       "note": "Asiakkaan viesti",
       "total": "Yhteensä",
       "paymentMethod": {
-        "CASH": "Maksu salongissa",
+        "CASH": "Maksu paikan päällä",
         "BANK_TRANSFER": "Tilisiirto",
         "CHAT": "Sovittu keskustelussa"
       }
