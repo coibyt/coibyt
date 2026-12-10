@@ -192,7 +192,7 @@ export function StayBooking({
 
   if (done) {
     return (
-      <div className="rounded-[28px] bg-white p-8 text-center shadow-sm">
+      <div className="rounded-[28px] bg-white text-ink-900 p-8 text-center shadow-sm">
         <CheckCircle2 className="mx-auto h-12 w-12 text-emerald-500" />
         <h2 className="mt-4 text-2xl font-extrabold">{t.doneTitle}</h2>
         <p className="mt-2 text-ink-400">{t.doneText}</p>
@@ -205,11 +205,11 @@ export function StayBooking({
 
   const chip = (on: boolean, off = false) =>
     `rounded-2xl border px-3 py-2.5 text-sm font-semibold transition ${off ? "cursor-not-allowed border-ink-100 bg-mist-50 text-ink-300" : on ? "border-primary-600 bg-primary-700 text-white" : "border-ink-100 bg-white hover:border-primary-300"}`;
-  const input = "w-full rounded-2xl border border-ink-100 bg-white px-4 py-3 text-sm outline-none focus:border-primary-400";
+  const input = "w-full rounded-2xl border border-ink-100 bg-white px-4 py-3 text-sm text-ink-900 outline-none focus:border-primary-400";
 
   return (
     <div className="space-y-5">
-      <section className="rounded-[28px] bg-white p-5 shadow-sm sm:p-7">
+      <section className="rounded-[28px] bg-white text-ink-900 p-5 shadow-sm sm:p-7">
         <h2 className="flex items-center gap-2 text-lg font-extrabold">
           <PawPrint className="h-5 w-5 text-primary-600" />
           {t.pets}
@@ -232,7 +232,7 @@ export function StayBooking({
         </div>
       </section>
 
-      <section className="rounded-[28px] bg-white p-5 shadow-sm sm:p-7">
+      <section className="rounded-[28px] bg-white text-ink-900 p-5 shadow-sm sm:p-7">
         <h2 className="flex items-center gap-2 text-lg font-extrabold">
           <LogIn className="h-5 w-5 text-primary-600" />
           {t.checkIn}
@@ -266,7 +266,7 @@ export function StayBooking({
         )}
       </section>
 
-      <section className="rounded-[28px] bg-white p-5 shadow-sm sm:p-7">
+      <section className="rounded-[28px] bg-white text-ink-900 p-5 shadow-sm sm:p-7">
         <h2 className="flex items-center gap-2 text-lg font-extrabold">
           <LogOut className="h-5 w-5 text-primary-600" />
           {t.checkOut}
@@ -286,7 +286,7 @@ export function StayBooking({
       </section>
 
       {checkIn && checkOut && (
-        <section className="space-y-5 rounded-[28px] bg-white p-5 shadow-sm sm:p-7">
+        <section className="space-y-5 rounded-[28px] bg-white text-ink-900 p-5 shadow-sm sm:p-7">
           <p className="flex items-center gap-2 text-sm font-semibold">
             <CalendarDays className="h-4 w-4 text-primary-600" />
             {label(checkIn)} → {label(checkOut)} · {t.nights(count)}

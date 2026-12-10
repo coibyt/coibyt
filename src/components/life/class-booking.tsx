@@ -128,7 +128,7 @@ export function ClassBooking({
 
   if (done) {
     return (
-      <div className="rounded-[28px] bg-white p-8 text-center shadow-sm">
+      <div className="rounded-[28px] bg-white text-ink-900 p-8 text-center shadow-sm">
         <CheckCircle2 className="mx-auto h-12 w-12 text-emerald-500" />
         <h2 className="mt-4 text-2xl font-extrabold">{done === "waiting" ? t.waitDoneTitle : t.doneTitle}</h2>
         <p className="mt-2 text-ink-400">{done === "waiting" ? t.waitDoneText : t.doneText}</p>
@@ -141,11 +141,11 @@ export function ClassBooking({
     );
   }
 
-  const input = "w-full rounded-2xl border border-ink-100 bg-white px-4 py-3 text-sm outline-none focus:border-primary-400";
+  const input = "w-full rounded-2xl border border-ink-100 bg-white px-4 py-3 text-sm text-ink-900 outline-none focus:border-primary-400";
 
   return (
     <div className="space-y-5">
-      <section className="rounded-[28px] bg-white p-5 shadow-sm sm:p-7">
+      <section className="rounded-[28px] bg-white text-ink-900 p-5 shadow-sm sm:p-7">
         <h2 className="flex items-center gap-2 text-lg font-extrabold">
           <CalendarCheck className="h-5 w-5 text-primary-600" />
           {t.pickSession}
@@ -208,7 +208,7 @@ export function ClassBooking({
       </section>
 
       {session && (
-        <section className="space-y-5 rounded-[28px] bg-white p-5 shadow-sm sm:p-7">
+        <section className="space-y-5 rounded-[28px] bg-white text-ink-900 p-5 shadow-sm sm:p-7">
           {waiting && (
             <div className="rounded-2xl bg-[#f6efe1] p-4">
               <p className="font-bold">{t.waitTitle}</p>

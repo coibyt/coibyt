@@ -106,7 +106,7 @@ export function PartyBooking({
 
   if (done) {
     return (
-      <div className="rounded-[28px] bg-white p-8 text-center shadow-sm">
+      <div className="rounded-[28px] bg-white text-ink-900 p-8 text-center shadow-sm">
         {done === "request" ? <Hourglass className="mx-auto h-12 w-12 text-[#b08a3e]" /> : <CheckCircle2 className="mx-auto h-12 w-12 text-emerald-500" />}
         <h2 className="mt-4 text-2xl font-extrabold">{done === "request" ? t.requestTitle : t.doneTitle}</h2>
         <p className="mt-2 text-ink-400">{done === "request" ? t.requestText : t.doneText}</p>
@@ -119,12 +119,12 @@ export function PartyBooking({
 
   const chip = (on: boolean) =>
     `rounded-2xl border px-4 py-2.5 text-sm font-semibold transition ${on ? "border-primary-600 bg-primary-700 text-white" : "border-ink-100 bg-white hover:border-primary-300"}`;
-  const input = "w-full rounded-2xl border border-ink-100 bg-white px-4 py-3 text-sm outline-none focus:border-primary-400";
+  const input = "w-full rounded-2xl border border-ink-100 bg-white px-4 py-3 text-sm text-ink-900 outline-none focus:border-primary-400";
   const quick = Array.from({ length: Math.min(8, maxParty) }, (_, i) => i + 1);
 
   return (
     <div className="space-y-5">
-      <section className="rounded-[28px] bg-white p-5 shadow-sm sm:p-7">
+      <section className="rounded-[28px] bg-white text-ink-900 p-5 shadow-sm sm:p-7">
         <h2 className="flex items-center gap-2 text-lg font-extrabold">
           <Users className="h-5 w-5 text-primary-600" />
           {t.guests}
@@ -169,7 +169,7 @@ export function PartyBooking({
         )}
       </section>
 
-      <section className="rounded-[28px] bg-white p-5 shadow-sm sm:p-7">
+      <section className="rounded-[28px] bg-white text-ink-900 p-5 shadow-sm sm:p-7">
         <h2 className="flex items-center gap-2 text-lg font-extrabold">
           <CalendarDays className="h-5 w-5 text-primary-600" />
           {t.day}
@@ -210,7 +210,7 @@ export function PartyBooking({
       </section>
 
       {picked && (
-        <section className="space-y-5 rounded-[28px] bg-white p-5 shadow-sm sm:p-7">
+        <section className="space-y-5 rounded-[28px] bg-white text-ink-900 p-5 shadow-sm sm:p-7">
           <textarea value={note} onChange={(e) => setNote(e.target.value)} placeholder={t.note} rows={2} maxLength={1000} className={input} />
           {!signedIn && (
             <div className="space-y-3">

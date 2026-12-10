@@ -5,6 +5,7 @@ import { siteStrings } from "@/lib/site-content";
 import { siteThemeStyle } from "@/lib/site-theme";
 import { directionsUrl, openStatus, type SiteBusiness } from "@/lib/site-page";
 import { SiteHeader } from "@/components/site-header";
+import { DemoTemplateBar } from "@/components/demo-template-bar";
 import type { SiteNavKey } from "@/components/site-brand";
 import { SiteFooter, minutesToTime, type SiteBranch } from "@/components/site-footer";
 import { WhatsAppIcon, whatsAppHref } from "@/components/site-social";
@@ -71,6 +72,7 @@ export function SiteShell({
 
   return (
     <div style={siteThemeStyle(business.landingPage?.theme ?? theme)} className={`min-h-screen bg-lp-bg text-lp-ink antialiased ${hideMobileBar ? "" : "pb-24 sm:pb-0"}`}>
+      {business.isDemo && <DemoTemplateBar slug={business.slug} locale={locale} />}
       <SiteOwnerBar slug={business.slug} locale={locale} />
       {preview && (
         <div className="flex items-center justify-center gap-2 bg-amber-400 px-4 py-2 text-center text-xs font-semibold text-amber-950">

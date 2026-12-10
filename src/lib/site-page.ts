@@ -8,6 +8,8 @@ import { routing } from "@/i18n/routing";
 export const SITE_BUSINESS_SELECT = Prisma.validator<Prisma.BusinessSelect>()({
   id: true,
   ownerId: true,
+  // Demo websites show the "Use this template" strip (DemoTemplateBar).
+  isDemo: true,
   slug: true,
   name: true,
   description: true,
