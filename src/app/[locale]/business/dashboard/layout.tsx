@@ -29,6 +29,9 @@ import { ownerBranchColors } from "@/lib/branch-colors-server";
 import { Suspense } from "react";
 import { BackToSite } from "@/components/back-to-site";
 import { articleStrings } from "@/lib/article-strings";
+import { weekScheduleBanner } from "@/lib/week-schedule";
+import { weekScheduleStrings } from "@/lib/week-schedule-strings";
+import { WeekBanner } from "@/components/week-schedule/week-banner";
 
 export default async function BusinessDashboardLayout({
   children,
@@ -99,6 +102,8 @@ export default async function BusinessDashboardLayout({
   // VaraaAi Life pages only for the salon's own sector, the ones it turned
   // on in Settings and the ones it already uses (src/lib/life/features.ts).
   const lifeOn = await visibleLifeFeatures(business.id);
+  // Weekly schedule: what the staff member owes, or what waits for the owner.
+  const weekBanner = session?.user ? await weekScheduleBanner(session.user.id, isOwner, business) : null;
   const onWebsitePlan = !!(await prisma.landingPage.findUnique({ where: { businessId: business.id }, select: { planUntil: true } }))?.planUntil;
 
   const links = [
@@ -119,6 +124,16 @@ export default async function BusinessDashboardLayout({
       ? [{ href: "/business/dashboard/inventory", label: inventoryStrings(locale).nav }]
       : []),
     ...(isOwner ? [{ href: "/business/dashboard/staff", label: t("staff") }] : []),
+    // Weekly schedule: the owner always (the switch lives there), staff once it is on.
+    ...(isOwner || (access.staffId && business.weeklyScheduleOn)
+      ? [
+          {
+            href: "/business/dashboard/schedule",
+            label: weekScheduleStrings(locale).nav,
+            badge: weekBanner?.kind === "owner" ? weekBanner.n : weekBanner?.kind === "ask" ? 1 : 0,
+          },
+        ]
+      : []),
     ...(canViewReadOnlyPages ? [{ href: "/business/dashboard/fanpage", label: t("fanpage") }] : []),
     ...(canViewReadOnlyPages ? [{ href: "/business/dashboard/news", label: articleStrings(locale).title }] : []),
     // A salon on a website template edits it on "My website"; others build a landing page.
@@ -208,6 +223,7 @@ export default async function BusinessDashboardLayout({
             </a>
           )}
           {ownerUnverified && <EmailVerifyBanner locale={locale} email={ownerUnverified} className="mb-4" />}
+          {weekBanner && <WeekBanner key={weekBanner.kind} banner={weekBanner} locale={locale} />}
           {isOwner && (
             <Suspense fallback={null}>
               <BackToSite locale={locale} />

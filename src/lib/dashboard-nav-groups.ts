@@ -16,7 +16,7 @@ const GROUPS: { key: string; hrefs: string[] }[] = [
   { key: "customers", hrefs: [`${D}/customers`, `${D}/messages`, `${D}/reviews`, `${D}/loyalty`] },
   { key: "sales", hrefs: [`${D}/services`, `${D}/tables`, `${D}/courts`, `${D}/stays`, `${D}/at-home`, `${D}/classes`, `${D}/orders`, `${D}/products`, `${D}/inventory`, `${D}/gift-cards`] },
   { key: "income", hrefs: [`${D}/income`, OVERVIEW_HREF] },
-  { key: "staff", hrefs: [`${D}/staff`, `${D}/utilities`, `${D}/academy`] },
+  { key: "staff", hrefs: [`${D}/staff`, `${D}/schedule`, `${D}/utilities`, `${D}/academy`] },
   { key: "web", hrefs: [`${D}/website`, `${D}/landing`, `${D}/offers`, `${D}/fanpage`, `${D}/news`, `${D}/marketing`] },
   { key: "settings", hrefs: [`${D}/settings`, `${D}/hours`, `${D}/support`] },
 ];

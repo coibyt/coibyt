@@ -220,6 +220,10 @@ model Business {
   // The salon-local day from which staff must report every booking's income;
   // earlier bookings never show as unreported. Null = the last 14 days.
   incomeReportsFrom DateTime? @db.Date
+  // Weekly schedule (src/lib/week-schedule.ts): every Monday staff with a
+  // login send next week's working hours, or keep the ones they have; the
+  // owner approves new ones. Set on all of an owner's branches at once.
+  weeklyScheduleOn Boolean @default(false)
   // Telegram bot (src/lib/telegram.ts): reminds staff in the salon's linked
   // groups to report income. The code links a group: /start <code>.
   telegramRemindersOn Boolean   @default(false)
@@ -1642,6 +1646,40 @@ model MessageReaction {
 // dashboard open. A person can have several (phone + laptop); each endpoint
 // is its own row, dropped once that browser/device unsubscribes or the push
 // service reports it gone (see src/lib/push.ts).
+/// One person's answer for one week (src/lib/week-schedule.ts): kept the
+/// schedule they had, or sent a new one for the owner to approve. Keyed on the
+/// person's login row (Staff.userId); an approved one is written to every
+/// branch row of theirs (Staff.branchGroup) from `weekStart` on.
+model StaffWeekSchedule {
+  id          String    @id @default(cuid())
+  ownerId     String
+  businessId  String
+  staffId     String
+  userId      String
+  /// Monday of the week, YYYY-MM-DD in the salon's timezone.
+  weekStart   String    @db.VarChar(10)
+  /// ASKED (reminded, no answer yet) | KEPT | PENDING | APPROVED | REJECTED
+  status      String    @db.VarChar(12)
+  /// The new week: [{ weekday, shifts: [{ businessId, open, close }] }]
+  days        Json?
+  /// The schedule in force when it was sent, same shape, for the comparison.
+  previous    Json?
+  note        String?   @db.VarChar(500)
+  ownerNote   String?   @db.VarChar(500)
+  askedAt     DateTime?
+  remindedAt  DateTime?
+  sentAt      DateTime?
+  decidedAt   DateTime?
+  decidedById String?
+  /// The staff member closed the "approved / not approved" notice.
+  staffSeenAt DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  @@unique([staffId, weekStart])
+  @@index([ownerId, status])
+}
+
 model PushSubscription {
   id        String   @id @default(cuid())
   userId    String
