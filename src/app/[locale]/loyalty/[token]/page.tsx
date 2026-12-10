@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import QRCode from "qrcode";
 import { auth } from "@/auth";
 import { Link } from "@/i18n/navigation";
 import { prisma } from "@/lib/prisma";
 import { getBusinessAccess } from "@/lib/current-business";
 import { ensureReferralCode, inviteUrl, settleReferrals } from "@/lib/loyalty-referral";
+import { loyaltyScanUrl } from "@/lib/loyalty";
 import { loyaltyCardStrings, firstName } from "@/lib/loyalty-card-strings";
 import { siteSerif } from "@/lib/site-fonts";
 import { routing } from "@/i18n/routing";
@@ -79,8 +81,17 @@ export default async function LoyaltyCardPage({ params }: { params: Params }) {
     .sort((a, b) => b.at.localeCompare(a.at))
     .slice(0, 30);
 
+  // The customer shows this on their phone; the salon scans it to add a ticket.
+  const qr = await QRCode.toDataURL(loyaltyScanUrl(card.token), {
+    width: 640,
+    margin: 0,
+    errorCorrectionLevel: "M",
+    color: { dark: "#2a1830", light: "#ffffff" },
+  });
+
   const data: MemberCardData = {
     token: card.token,
+    qr,
     customerName: card.customerName,
     points: card.points,
     rewardReady: card.rewardReady,

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { CalendarCheck, Check, Gift, Heart, Link2, Loader2, Phone, Plus, Share2, Sparkles, Ticket, UserRound } from "lucide-react";
+import { CalendarCheck, Check, Gift, Heart, Link2, Loader2, Maximize2, Phone, Plus, QrCode, Share2, Sparkles, Ticket, UserRound, X } from "lucide-react";
 import { Link, useRouter } from "@/i18n/navigation";
 import { fill } from "@/lib/shop-strings";
 import { loyaltyCardStrings, firstName } from "@/lib/loyalty-card-strings";
@@ -10,6 +10,8 @@ import { LoyaltyOtherEmail } from "@/components/loyalty-other-email";
 
 export interface MemberCardData {
   token: string;
+  /** The card's QR as a PNG data URL (opens this same page). */
+  qr: string;
   customerName: string;
   points: number;
   rewardReady: boolean;
@@ -98,11 +100,14 @@ export function LoyaltyMemberCard({
   const [staffMsg, setStaffMsg] = useState<{ ok: boolean; text: string } | null>(null);
   // The customer booked with another email: the box to link it (staff only).
   const [showOtherEmail, setShowOtherEmail] = useState(false);
+  // The QR full screen, so the salon can scan it from the customer's phone.
+  const [qrOpen, setQrOpen] = useState(false);
 
   const total = data.program?.pointsRequired ?? 10;
   const pctOff = data.program?.discountPercent ?? 0;
   const left = Math.max(0, total - data.points);
   const progress = total > 0 ? Math.round((Math.min(data.points, total) / total) * 100) : 0;
+  const tokenText = data.token.replace(/(.{4})(?=.)/g, "$1 ");
   const dateFmt = new Intl.DateTimeFormat(locale, { day: "numeric", month: "short", year: "numeric" });
 
   function flash(text: string) {
@@ -205,7 +210,81 @@ export function LoyaltyMemberCard({
           {data.rewardsEarned > 0 && (
             <p className="mt-3 text-xs font-medium text-[#8c7896]">{fill(S.rewardsEarned, { n: data.rewardsEarned })}</p>
           )}
+
+          {/* The customer's own QR: the salon scans it to add a ticket */}
+          <button
+            type="button"
+            onClick={() => setQrOpen(true)}
+            className="mt-7 block w-full rounded-3xl bg-gradient-to-b from-white to-[#fbf4fb] px-5 pb-5 pt-5 ring-1 ring-[#ead9f0] transition hover:ring-[#d9b25c]"
+          >
+            <span className="flex items-center justify-center gap-2 text-[11px] font-bold uppercase tracking-[0.28em] text-[#a7792b]">
+              <QrCode className="h-4 w-4" />
+              {S.qrTitle}
+            </span>
+            <span className="mx-auto mt-4 block h-48 w-48 rounded-2xl bg-white p-3 shadow-[0_18px_36px_-20px_rgba(110,40,120,0.6)] ring-1 ring-[#e8d3a6]">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={data.qr} alt={S.qrTitle} className="h-full w-full" />
+            </span>
+            <span className="mt-3 block font-mono text-xs tracking-[0.3em] text-[#8c7896]">{tokenText}</span>
+            <span className="mt-2 block text-sm leading-relaxed text-[#5b4763]">{S.qrHint}</span>
+            <span className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-[#8e2a8a]">
+              <Maximize2 className="h-3.5 w-3.5" />
+              {S.qrZoom}
+            </span>
+          </button>
         </section>
+
+        {/* Staff */}
+        {isStaff ? (
+          <section className="rounded-[2rem] bg-[#2a1830] p-6 text-white shadow-xl">
+            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-amber-200">{S.staffTitle}</p>
+            <button
+              type="button"
+              onClick={addTicket}
+              disabled={adding}
+              className="mt-4 flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#c2378f] to-[#8e2a8a] py-4 text-base font-bold shadow-[0_14px_30px_-12px_rgba(194,55,143,0.9)] transition hover:brightness-110 disabled:opacity-70"
+            >
+              {adding ? <Loader2 className="h-5 w-5 animate-spin" /> : <Plus className="h-5 w-5" />}
+              {S.staffAdd}
+            </button>
+            {staffMsg && (
+              <p className={`mt-3 flex items-start gap-2 text-sm ${staffMsg.ok ? "text-emerald-300" : "text-amber-200"}`}>
+                {staffMsg.ok && <Check className="mt-0.5 h-4 w-4 shrink-0" />}
+                {staffMsg.text}
+              </p>
+            )}
+            {showOtherEmail ? (
+              <LoyaltyOtherEmail
+                token={data.token}
+                locale={locale}
+                S={S}
+                onDone={(result, scan) => {
+                  if (scan.ok) {
+                    const added = scan.rewardReady
+                      ? fill(S.staffReady, { total: scan.pointsRequired ?? total, pct: pctOff })
+                      : fill(S.staffAdded, { n: scan.points ?? 0, total: scan.pointsRequired ?? total });
+                    setStaffMsg({ ok: true, text: `${result.text} ${added}` });
+                    setShowOtherEmail(false);
+                    router.refresh();
+                  } else {
+                    setStaffMsg(result);
+                  }
+                }}
+              />
+            ) : (
+              <button
+                type="button"
+                onClick={() => setShowOtherEmail(true)}
+                className="mt-4 block w-full text-center text-sm font-semibold text-amber-200 underline-offset-4 hover:underline"
+              >
+                {S.otherEmailLink}
+              </button>
+            )}
+            <Link href="/business/dashboard/loyalty" className="mt-3 block text-center text-xs font-semibold text-white/60 underline-offset-4 hover:underline">
+              {S.staffOpen}
+            </Link>
+          </section>
+        ) : null}
 
         {/* Invite a friend */}
         <section className="rounded-[2rem] border-2 border-dashed border-[#e3a9cf] bg-white/70 p-6 backdrop-blur">
@@ -264,58 +343,6 @@ export function LoyaltyMemberCard({
             </div>
           )}
         </section>
-
-        {/* Staff */}
-        {isStaff ? (
-          <section className="rounded-[2rem] bg-[#2a1830] p-6 text-white shadow-xl">
-            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-amber-200">{S.staffTitle}</p>
-            <button
-              type="button"
-              onClick={addTicket}
-              disabled={adding}
-              className="mt-4 flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#c2378f] to-[#8e2a8a] py-4 text-base font-bold shadow-[0_14px_30px_-12px_rgba(194,55,143,0.9)] transition hover:brightness-110 disabled:opacity-70"
-            >
-              {adding ? <Loader2 className="h-5 w-5 animate-spin" /> : <Plus className="h-5 w-5" />}
-              {S.staffAdd}
-            </button>
-            {staffMsg && (
-              <p className={`mt-3 flex items-start gap-2 text-sm ${staffMsg.ok ? "text-emerald-300" : "text-amber-200"}`}>
-                {staffMsg.ok && <Check className="mt-0.5 h-4 w-4 shrink-0" />}
-                {staffMsg.text}
-              </p>
-            )}
-            {showOtherEmail ? (
-              <LoyaltyOtherEmail
-                token={data.token}
-                locale={locale}
-                S={S}
-                onDone={(result, scan) => {
-                  if (scan.ok) {
-                    const added = scan.rewardReady
-                      ? fill(S.staffReady, { total: scan.pointsRequired ?? total, pct: pctOff })
-                      : fill(S.staffAdded, { n: scan.points ?? 0, total: scan.pointsRequired ?? total });
-                    setStaffMsg({ ok: true, text: `${result.text} ${added}` });
-                    setShowOtherEmail(false);
-                    router.refresh();
-                  } else {
-                    setStaffMsg(result);
-                  }
-                }}
-              />
-            ) : (
-              <button
-                type="button"
-                onClick={() => setShowOtherEmail(true)}
-                className="mt-4 block w-full text-center text-sm font-semibold text-amber-200 underline-offset-4 hover:underline"
-              >
-                {S.otherEmailLink}
-              </button>
-            )}
-            <Link href="/business/dashboard/loyalty" className="mt-3 block text-center text-xs font-semibold text-white/60 underline-offset-4 hover:underline">
-              {S.staffOpen}
-            </Link>
-          </section>
-        ) : null}
 
         {/* How it works + history */}
         <section className="rounded-[2rem] bg-white/70 p-6 backdrop-blur">
@@ -401,6 +428,34 @@ export function LoyaltyMemberCard({
           </Link>
         )}
       </div>
+
+      {qrOpen && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={S.qrTitle}
+          onClick={() => setQrOpen(false)}
+          className="fixed inset-0 z-[70] flex flex-col items-center justify-center bg-white px-6 text-center"
+        >
+          <button
+            type="button"
+            aria-label={S.qrClose}
+            title={S.qrClose}
+            className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full bg-[#f6e8f7] text-[#6d2a6f]"
+          >
+            <X className="h-5 w-5" />
+          </button>
+          <p className="font-serif text-2xl italic text-[#6d2a6f]">{data.business.name}</p>
+          <p className="mt-1 text-[11px] font-semibold uppercase tracking-[0.36em] text-[#7c6a85]">{S.memberCard}</p>
+          <div className="mt-6 w-full max-w-[22rem] rounded-3xl bg-white p-4 ring-2 ring-[#e8d3a6]">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={data.qr} alt={S.qrTitle} className="h-auto w-full" />
+          </div>
+          <p className="mt-5 font-serif text-xl text-[#3d2742]">{data.customerName}</p>
+          <p className="mt-1 font-mono text-sm tracking-[0.3em] text-[#8c7896]">{tokenText}</p>
+          <p className="mt-4 max-w-xs text-sm leading-relaxed text-[#5b4763]">{S.qrHint}</p>
+        </div>
+      )}
 
       {toast && (
         <div className="fixed inset-x-4 bottom-6 z-50 mx-auto flex max-w-md items-center justify-center gap-2 rounded-full bg-[#2a1830] px-5 py-4 text-sm font-semibold text-white shadow-2xl animate-slide-up">
