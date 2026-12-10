@@ -558,3 +558,129 @@ export function LeadTimer({ assignedAt, timeoutMin, locale }: { assignedAt: stri
   const left = Math.ceil((new Date(assignedAt).getTime() + timeoutMin * 60_000 - now) / 60_000);
   return <span className={`text-xs font-semibold ${left <= 5 ? "text-rose-600" : "text-amber-700"}`}>{s.minsLeft(left)}</span>;
 }
+
+/** Director's staff list: add a person, copy their join link, let them go. */
+export function StaffAdd({ slug, locale }: { slug: string; locale: AgencyLocale }) {
+  const s = agencyStrings(locale);
+  return (
+    <ActForm
+      slug={slug}
+      locale={locale}
+      label={`+ ${s.addMember}`}
+      tone="dark"
+      base={{ action: "addMember" }}
+      fields={[
+        { name: "name", label: s.memberName, required: true },
+        { name: "phone", label: s.memberPhone, type: "number" },
+        { name: "role", label: s.memberRole, type: "select", value: "SALE", options: (["SALE", "LEADER", "DIRECTOR"] as const).map((r) => ({ value: r, label: s.roles[r] })) },
+        { name: "team", label: s.memberTeam },
+      ]}
+    />
+  );
+}
+
+export function CopyLink({ url, locale }: { url: string; locale: AgencyLocale }) {
+  const s = agencyStrings(locale);
+  const [done, setDone] = useState(false);
+  return (
+    <button
+      type="button"
+      className={btnLight}
+      onClick={async () => {
+        const full = new URL(url, window.location.origin).toString();
+        try {
+          await navigator.clipboard.writeText(full);
+        } catch {
+          window.prompt("", full);
+        }
+        setDone(true);
+      }}
+    >
+      {done ? s.copied : s.copy}
+    </button>
+  );
+}
+
+export function JoinButton({ slug, locale, token, to }: { slug: string; locale: AgencyLocale; token: string; to: string }) {
+  const s = agencyStrings(locale);
+  const [post, busy] = usePost(slug);
+  const [bad, setBad] = useState(false);
+  return (
+    <div>
+      <button
+        disabled={busy}
+        className={`${btnGold} w-full py-3`}
+        onClick={async () => {
+          const r = await post({ action: "join", token });
+          if (r.ok) window.location.href = to;
+          else setBad(true);
+        }}
+      >
+        {busy && <Loader2 className="h-4 w-4 animate-spin" />} {s.joinBtn}
+      </button>
+      {bad && <p className="mt-2 text-sm text-rose-600">{s.joinBad}</p>}
+    </div>
+  );
+}
+
+/** "Use this template" on /website: name the firm, become its director. */
+export function StartAgency({ locale, signedIn, signInHref }: { locale: AgencyLocale; signedIn: boolean; signInHref: string }) {
+  const s = agencyStrings(locale);
+  const [open, setOpen] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  return (
+    <>
+      <button type="button" onClick={() => setOpen(true)} className="col-span-2 inline-flex items-center justify-center gap-2 rounded-full bg-primary-700 px-4 py-3 text-sm font-bold text-white shadow-lg shadow-primary-900/20 hover:bg-primary-800">
+        {s.useTemplate}
+      </button>
+      {open && (
+        <div className="fixed inset-0 z-[80] flex items-end justify-center bg-ink-900/50 backdrop-blur-sm sm:items-center sm:p-4" onClick={() => setOpen(false)}>
+          <div role="dialog" aria-modal="true" onClick={(e) => e.stopPropagation()} className="w-full max-w-md rounded-t-[28px] bg-white p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-2xl sm:rounded-[28px] sm:p-7">
+            <h2 className="text-xl font-extrabold text-ink-900">{s.startTitle}</h2>
+            <p className="mb-4 mt-1 text-sm text-ink-600">{s.startText}</p>
+            {signedIn ? (
+              <form
+                className="space-y-3"
+                onSubmit={async (e) => {
+                  e.preventDefault();
+                  const f = new FormData(e.currentTarget);
+                  setBusy(true);
+                  setError("");
+                  const res = await fetch("/api/estate/agency/start", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ name: f.get("name"), hotline: f.get("hotline"), city: f.get("city") }),
+                  }).catch(() => null);
+                  const data = (await res?.json().catch(() => null)) as { ok?: boolean; slug?: string; error?: string } | null;
+                  if (data?.ok && data.slug) window.location.href = `/estate/agency/${data.slug}/team${locale === "vi" ? "" : `?locale=${locale}`}`;
+                  else {
+                    setBusy(false);
+                    setError(s.errors[data?.error ?? "BAD_INPUT"] ?? s.errors.BAD_INPUT);
+                  }
+                }}
+              >
+                <input name="name" required minLength={2} placeholder={s.firmName} className={input} />
+                <div className="grid grid-cols-2 gap-2">
+                  <input name="hotline" type="tel" placeholder={s.hotline} className={input} />
+                  <input name="city" placeholder={s.cityLabel} className={input} />
+                </div>
+                {error && <p className="text-sm text-rose-600">{error}</p>}
+                <button disabled={busy} className={`${btnGold} w-full py-3`}>
+                  {busy && <Loader2 className="h-4 w-4 animate-spin" />} {s.create}
+                </button>
+              </form>
+            ) : (
+              <>
+                <p className="rounded-2xl bg-ink-50 p-3 text-sm text-ink-700">{s.needSignIn}</p>
+                <a href={signInHref} className={`${btnDark} mt-3 w-full py-3`}>
+                  {s.signIn}
+                </a>
+              </>
+            )}
+          </div>
+        </div>
+      )}
+    </>
+  );
+}

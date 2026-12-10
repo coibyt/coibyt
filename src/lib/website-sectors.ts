@@ -13,6 +13,7 @@ export const SECTORS = [
   "education",
   "auto",
   "home",
+  "realestate",
   "creative",
   "fashion",
   "leisure",
@@ -23,7 +24,7 @@ export type Sector = (typeof SECTORS)[number];
 export const SECTOR_GROUPS = [
   { key: "care", sectors: ["beauty", "health", "fitness", "pet"] },
   { key: "fun", sectors: ["dining", "sports", "leisure", "creative", "fashion"] },
-  { key: "services", sectors: ["consulting", "education", "auto", "home"] },
+  { key: "services", sectors: ["consulting", "education", "auto", "home", "realestate"] },
 ] as const satisfies readonly { key: string; sectors: readonly Sector[] }[];
 export type SectorGroup = (typeof SECTOR_GROUPS)[number]["key"];
 
@@ -151,6 +152,7 @@ const vi: SectorStrings = {
     education: ["🎓", "Học viện, Đào tạo & Năng khiếu"],
     auto: ["🚗", "Ô tô, Xe máy & Sửa chữa"],
     home: ["🏠", "Dịch vụ gia đình & Vệ sinh"],
+    realestate: ["🏘️", "Môi giới nhà đất & Căn hộ"],
     creative: ["📸", "Nhiếp ảnh, Sáng tạo & Cho thuê không gian"],
     fashion: ["👗", "Thời trang, Cưới hỏi & Sự kiện"],
     leisure: ["🎨", "Workshop, Giải trí & Trải nghiệm"],
@@ -174,6 +176,7 @@ const en: SectorStrings = {
     education: ["🎓", "Education & Coaching"],
     auto: ["🚗", "Automotive & Repair"],
     home: ["🏠", "Home Services"],
+    realestate: ["🏘️", "Real Estate Agencies"],
     creative: ["📸", "Creative & Space Rental"],
     fashion: ["👗", "Fashion, Bridal & Events"],
     leisure: ["🎨", "Workshops, Leisure & Experiences"],
@@ -197,6 +200,7 @@ const fi: SectorStrings = {
     education: ["🎓", "Koulutus & valmennus"],
     auto: ["🚗", "Autot & korjaamot"],
     home: ["🏠", "Kotipalvelut"],
+    realestate: ["🏘️", "Kiinteistönvälitys"],
     creative: ["📸", "Kuvaus, luova työ & tilavuokraus"],
     fashion: ["👗", "Muoti, häät & juhlat"],
     leisure: ["🎨", "Työpajat, vapaa-aika & elämykset"],

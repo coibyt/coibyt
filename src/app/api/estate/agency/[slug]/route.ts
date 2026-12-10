@@ -1,5 +1,7 @@
+import { randomBytes } from "node:crypto";
 import { NextResponse } from "next/server";
 import sharp from "sharp";
+import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { clientIp, rateLimit } from "@/lib/rate-limit";
 import {
@@ -68,6 +70,22 @@ export async function POST(req: Request, { params }: { params: Promise<{ slug: s
     const m = await assignLead(firm.id, lead.id);
     await log("LEAD", `${name}${listing ? ` · ${listing.code}` : ""}${m ? ` → ${m.name}` : ""}`, listing?.id ?? null, lead.id);
     return NextResponse.json({ ok: true, agent: m?.name ?? null });
+  }
+
+  if (action === "join") {
+    // A staff member opens their join link while signed in.
+    const userId = (await auth())?.user?.id;
+    if (!userId || firm.isDemo) return err("FORBIDDEN", 403);
+    const token = str(body.token, 60);
+    const memberId = token ? s.invites?.[token] : undefined;
+    if (!memberId) return err("NOT_FOUND", 404);
+    if (await prisma.brokerMember.findFirst({ where: { firmId: firm.id, userId, active: true } })) return NextResponse.json({ ok: true });
+    const done = await prisma.brokerMember.updateMany({ where: { id: memberId, firmId: firm.id, userId: null }, data: { userId } });
+    if (!done.count) return err("NOT_FOUND", 404);
+    const invites = { ...s.invites };
+    delete invites[token];
+    await prisma.brokerFirm.update({ where: { id: firm.id }, data: { settings: JSON.stringify({ ...s, invites }) } });
+    return NextResponse.json({ ok: true });
   }
 
   // ── members only ───────────────────────────────────────
@@ -169,6 +187,30 @@ export async function POST(req: Request, { params }: { params: Promise<{ slug: s
     };
     await prisma.brokerFirm.update({ where: { id: firm.id }, data: { settings: JSON.stringify(next) } });
     await log("SETTINGS", `${split.SOURCE}/${split.CLOSER}/${split.LEADER}/${split.FIRM} · ${next.intakeBonus}`);
+    return NextResponse.json({ ok: true });
+  }
+
+  if (action === "addMember") {
+    if (!director) return err("FORBIDDEN", 403);
+    const name = str(body.name, 80);
+    const role = ["LEADER", "SALE", "DIRECTOR"].includes(str(body.role)) ? str(body.role) : "SALE";
+    if (!name) return err("BAD_INPUT");
+    const m = await prisma.brokerMember.create({ data: { firmId: firm.id, name, phone: normalizePhone(str(body.phone, 30)), role, team: str(body.team, 40) } });
+    if (!firm.isDemo) {
+      const token = randomBytes(12).toString("base64url");
+      await prisma.brokerFirm.update({ where: { id: firm.id }, data: { settings: JSON.stringify({ ...s, invites: { ...s.invites, [token]: m.id } }) } });
+    }
+    await log("MEMBER", `+ ${name} (${role})`);
+    return NextResponse.json({ ok: true });
+  }
+
+  if (action === "memberActive") {
+    if (!director) return err("FORBIDDEN", 403);
+    const id = str(body.memberId, 40);
+    if (id === actor.memberId) return err("FORBIDDEN", 403);
+    const done = await prisma.brokerMember.updateMany({ where: { id, firmId: firm.id }, data: { active: body.active === true || body.active === "true" } });
+    if (!done.count) return err("NOT_FOUND", 404);
+    await log("MEMBER", `${id}: ${String(body.active)}`);
     return NextResponse.json({ ok: true });
   }
 

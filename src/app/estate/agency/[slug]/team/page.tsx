@@ -9,7 +9,8 @@ import { agencyBase, daysSince, imageSrc, maskPhone, priceLabel, withLocale } fr
 import { fullMoney, shortMoney } from "@/lib/estate/money";
 import { LEAD_STATUSES, type Split } from "@/lib/agency/types";
 import { AgencyHeader, DemoBar, StatusPill } from "@/components/estate/agency/parts";
-import { ActButton, ActForm, CallButton, IntakeForm, LeadTimer, RolePicker, SettingsForm, SignOut } from "@/components/estate/agency/client";
+import { ActButton, ActForm, CallButton, CopyLink, IntakeForm, JoinButton, LeadTimer, RolePicker, SettingsForm, SignOut, StaffAdd } from "@/components/estate/agency/client";
+import { auth } from "@/auth";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { robots: { index: false, follow: false } };
@@ -32,24 +33,50 @@ export default async function TeamPage({ params, searchParams }: Props) {
   const members = await prisma.brokerMember.findMany({ where: { firmId: firm.id }, orderBy: { createdAt: "asc" } });
   const nameOf = new Map(members.map((m) => [m.id, m.name]));
 
+  const trialDays = firm.settings.trialUntil ? Math.ceil((new Date(firm.settings.trialUntil).getTime() - Date.now()) / 86400_000) : null;
   const frame = (children: React.ReactNode) => (
     <div className="min-h-screen bg-[#faf8f4]">
       {firm.isDemo && <DemoBar locale={locale} />}
+      {trialDays !== null && actor.role === "DIRECTOR" && (
+        <div className={`px-4 py-2 text-center text-xs font-semibold ${trialDays > 0 ? "bg-[#f4efe3] text-[#6d5323]" : "bg-rose-50 text-rose-700"}`}>{trialDays > 0 ? s.trialLeft(trialDays) : s.trialEnded}</div>
+      )}
       <AgencyHeader name={firm.name} slug={slug} locale={locale} path={path} hotline="" />
       <main className="mx-auto max-w-3xl px-4 py-5 sm:px-6">{children}</main>
     </div>
   );
 
   if (actor.role === "VISITOR") {
-    if (!firm.isDemo)
+    if (!firm.isDemo) {
+      const back = `${path}${q.join ? `?join=${encodeURIComponent(q.join)}` : ""}`;
+      const signIn = `${locale === "vi" ? "" : `/${locale}`}/auth/sign-in?callbackUrl=${encodeURIComponent(back)}`;
+      const signedIn = !!(await auth())?.user?.id;
       return frame(
         <div className="rounded-3xl bg-white p-6 text-center ring-1 ring-ink-100">
-          <p className="text-ink-700">{s.notMember}</p>
-          <Link href={`/fi/login?callbackUrl=${encodeURIComponent(path)}`} className="mt-4 inline-block rounded-xl bg-ink-900 px-4 py-2.5 text-sm font-semibold text-white">
-            Login
-          </Link>
+          {q.join ? (
+            <>
+              <h1 className="font-serif text-2xl font-bold text-ink-900">{s.joinTitle}</h1>
+              <p className="mb-4 mt-1 text-ink-700">{s.joinText(firm.name)}</p>
+              {signedIn ? (
+                <JoinButton slug={slug} locale={locale} token={q.join} to={withLocale(path, locale)} />
+              ) : (
+                <a href={signIn} className="inline-block rounded-xl bg-ink-900 px-4 py-2.5 text-sm font-semibold text-white">
+                  {s.signIn}
+                </a>
+              )}
+            </>
+          ) : (
+            <>
+              <p className="text-ink-700">{s.notMember}</p>
+              {!signedIn && (
+                <a href={signIn} className="mt-4 inline-block rounded-xl bg-ink-900 px-4 py-2.5 text-sm font-semibold text-white">
+                  {s.signIn}
+                </a>
+              )}
+            </>
+          )}
         </div>,
       );
+    }
     const sourceKeys = new Set((await prisma.brokerListing.groupBy({ by: ["sourceId"], where: { firmId: firm.id }, _count: true, orderBy: { _count: { sourceId: "desc" } }, take: 2 })).map((g) => g.sourceId));
     return frame(
       <section>
@@ -512,6 +539,44 @@ export default async function TeamPage({ params, searchParams }: Props) {
         <h2 className="mb-4 font-serif text-xl font-bold text-ink-900">{s.settingsTitle}</h2>
         <SettingsForm slug={slug} locale={locale} initial={{ split: st.split, intakeBonus: st.intakeBonus, holdMonths: st.holdMonths, leadTimeoutMin: st.leadTimeoutMin, staleDays: st.staleDays }} />
       </section>
+    );
+    const tokenOf = new Map(Object.entries(st.invites ?? {}).map(([t, id]) => [id, t]));
+    body = (
+      <div className="space-y-4">
+        {body}
+        <section className={box}>
+          <div className="mb-3 flex items-center justify-between gap-2">
+            <h2 className="font-serif text-xl font-bold text-ink-900">{s.staffTitle}</h2>
+            <StaffAdd slug={slug} locale={locale} />
+          </div>
+          {!firm.isDemo && <p className="mb-3 text-xs text-ink-500">{s.inviteHint}</p>}
+          <ul className="divide-y divide-ink-100">
+            {members.map((m) => {
+              const token = tokenOf.get(m.id);
+              return (
+                <li key={m.id} className="flex flex-wrap items-center justify-between gap-2 py-2.5">
+                  <div className="min-w-0">
+                    <p className={`font-semibold ${m.active ? "text-ink-900" : "text-ink-400 line-through"}`}>{m.name}</p>
+                    <p className="text-xs text-ink-500">
+                      {s.roles[m.role as keyof typeof s.roles]}
+                      {m.team ? ` · ${m.team}` : ""}
+                      {m.phone ? ` · ${m.phone}` : ""}
+                      {!firm.isDemo && ` · ${m.userId ? s.joinedYet : s.notJoined}`}
+                      {!m.active && ` · ${s.inactive}`}
+                    </p>
+                  </div>
+                  {m.id !== actor.memberId && (
+                    <div className="flex gap-2">
+                      {token && !m.userId && <CopyLink url={`${path}?join=${token}`} locale={locale} />}
+                      <ActButton slug={slug} body={{ action: "memberActive", memberId: m.id, active: !m.active }} label={m.active ? s.deactivate : s.activate} />
+                    </div>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      </div>
     );
   }
 

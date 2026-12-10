@@ -34,6 +34,10 @@ export type FirmSettings = {
   address: string;
   city: string;
   tagline: string;
+  /** End of the free trial (ISO date), for firms made from the template. */
+  trialUntil?: string;
+  /** Join links for staff: token → member id. */
+  invites?: Record<string, string>;
 };
 
 export const DEFAULT_SETTINGS: FirmSettings = {

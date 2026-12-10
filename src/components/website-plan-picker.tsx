@@ -11,6 +11,7 @@ import { trackAdsConversion } from "@/lib/ads-conversions";
 import { fillIn, websitePlanStrings } from "@/lib/website-plan-strings";
 import { TRIAL_DAYS } from "@/lib/website-plan-constants";
 import type { LibraryWebsite } from "@/lib/website-library";
+import { AgencyTemplateCard } from "@/components/estate/agency/template-card";
 
 export type { Market };
 
@@ -89,10 +90,12 @@ export function WebsitePlanPicker({
       document.removeEventListener("keydown", esc);
     };
   }, [menu]);
-  const count = (sec: Sector) => shown.filter((tpl) => sectorOf(tpl.slug) === sec).length;
+  // The brokerage template is its own app, not a copied salon: one card,
+  // in both markets.
+  const count = (sec: Sector) => shown.filter((tpl) => sectorOf(tpl.slug) === sec).length + (sec === "realestate" ? 1 : 0);
   const sections =
     sector === "all"
-      ? SECTORS.map((sec) => ({ sec, items: shown.filter((tpl) => sectorOf(tpl.slug) === sec) })).filter((x) => x.items.length > 0)
+      ? SECTORS.map((sec) => ({ sec, items: shown.filter((tpl) => sectorOf(tpl.slug) === sec) })).filter((x) => x.items.length > 0 || x.sec === "realestate")
       : [{ sec: sector, items: shown.filter((tpl) => sectorOf(tpl.slug) === sector) }];
   const tabs: [Market, string, string][] = [
     ["vn", "🇻🇳", t.tabVn],
@@ -134,7 +137,7 @@ export function WebsitePlanPicker({
             }`}
           >
             {st.all}
-            <span className={`text-xs ${sector === "all" ? "text-white/70" : "text-ink-300"}`}>{shown.length}</span>
+            <span className={`text-xs ${sector === "all" ? "text-white/70" : "text-ink-300"}`}>{shown.length + 1}</span>
           </button>
           {SECTOR_GROUPS.map((g) => {
             const inGroup = (g.sectors as readonly Sector[]).includes(sector as Sector);
@@ -206,7 +209,7 @@ export function WebsitePlanPicker({
               <span className="h-px flex-1 bg-ink-100" />
             </h3>
           )}
-          {items.length === 0 && (
+          {items.length === 0 && sec !== "realestate" && (
             <p className="mx-auto max-w-xl rounded-3xl border border-dashed border-ink-200 bg-white px-6 py-10 text-center text-sm leading-relaxed text-ink-500">
               <span className="mb-3 block text-3xl" aria-hidden>
                 {st.names[sec][0]}
@@ -215,6 +218,7 @@ export function WebsitePlanPicker({
             </p>
           )}
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {sec === "realestate" && <AgencyTemplateCard locale={locale} signedIn={viewer.kind !== "guest"} />}
         {items.map((tpl) => (
           <article key={tpl.slug} className="group flex flex-col overflow-hidden rounded-[28px] border border-ink-100 bg-white shadow-[0_24px_60px_-40px_rgba(31,24,45,0.55)]">
             {/* The real home page in a browser frame; on hover it slowly scrolls down. */}
