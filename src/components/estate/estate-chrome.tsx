@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Building2 } from "lucide-react";
+import { BookOpen, Building2 } from "lucide-react";
+import { guideHref } from "@/lib/wiki/guides";
 import type { EstateLocale } from "@/lib/estate/types";
 
 /** Language links that keep the current page. */
@@ -26,6 +27,18 @@ export function EstateLogo({ dark = false }: { dark?: boolean }) {
   );
 }
 
+const GUIDE = { vi: "Hướng dẫn sử dụng từng bước", en: "Step-by-step guide", fi: "Vaiheittainen opas" };
+
+/** Link to the wiki guide for this part of Estate. */
+export function EstateGuideLink({ locale, id }: { locale: EstateLocale; id: "web-du-an" | "web-du-an-quan-ly" }) {
+  return (
+    <a href={guideHref(id, locale)} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#8a6a2a] hover:underline">
+      <BookOpen className="h-4 w-4" />
+      {GUIDE[locale]}
+    </a>
+  );
+}
+
 /** Plain page frame for the team pages (dashboard, join). */
 export function EstateShell({ locale, children, path = "/estate/dashboard" }: { locale: "vi" | "en" | "fi"; children: React.ReactNode; path?: string }) {
   return (
@@ -34,7 +47,12 @@ export function EstateShell({ locale, children, path = "/estate/dashboard" }: { 
         <EstateLogo />
         <LangSwitch locale={locale} path={path} />
       </header>
-      <div className="mx-auto max-w-6xl px-4 pb-16 pt-4 sm:px-6">{children}</div>
+      <div className="mx-auto max-w-6xl px-4 pb-16 pt-4 sm:px-6">
+        {children}
+        <div className="mt-10 flex justify-center">
+          <EstateGuideLink locale={locale} id="web-du-an-quan-ly" />
+        </div>
+      </div>
     </main>
   );
 }

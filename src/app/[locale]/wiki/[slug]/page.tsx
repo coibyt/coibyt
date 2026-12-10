@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { catText } from "@/lib/wiki/categories";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { pick } from "@/lib/academy/types";
 import { SITE, absoluteUrl, faqJsonLd, jsonLd, localizedUrl, metaDescription } from "@/lib/seo";
-import { articleAlternates, articleVideo, categoryArticles, categorySlug, contentLocale, findArticle, findCategory, sectionAlternates, wikiCategory, wikiPath } from "@/lib/wiki";
+import { articleAlternates, articleVideo, categoryArticles, categorySlug, contentLocale, findArticle, findCategory, sectionAlternates, slugInLocale, wikiCategory, wikiPath } from "@/lib/wiki";
 import { wikiStrings } from "@/lib/wiki/strings";
 import { ArticleView } from "@/components/wiki/article-view";
 import { CategoryView } from "@/components/wiki/category-view";
@@ -128,7 +128,11 @@ export default async function WikiSlugPage({ params }: { params: Params }) {
   }
 
   const article = findArticle(locale, slug);
-  if (!article) notFound();
+  if (!article) {
+    const other = slugInLocale(locale, slug);
+    if (other) permanentRedirect(`${lang === "vi" ? "" : `/${lang}`}/wiki/${other}`);
+    notFound();
+  }
   const cat = wikiCategory(article.category);
   const url = localizedUrl(article.locale, wikiPath(article));
   const media = articleVideo(article);

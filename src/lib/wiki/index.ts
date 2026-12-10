@@ -59,6 +59,21 @@ export const wikiPath = (a: Pick<WikiArticle, "slug">) => `/wiki/${a.slug}`;
 /** The wiki article written from an Academy lesson, in the visitor's language. */
 export const articleForLesson = (lessonSlug: string, locale: string) => BY_LOCALE[contentLocale(locale)].find((a) => a.lesson === lessonSlug) ?? null;
 
+/** A slug that belongs to another language (a Vietnamese link opened under /en,
+ * because the visitor's language cookie sent it there): the same article or
+ * category's slug in this language, or null. */
+export function slugInLocale(locale: string, slug: string): string | null {
+  const lang = contentLocale(locale);
+  for (const l of WIKI_LANGS) {
+    if (l === lang) continue;
+    const a = BY_LOCALE[l].find((x) => x.slug === slug);
+    if (a) return BY_LOCALE[lang].find((x) => x.lesson === a.lesson)?.slug ?? null;
+    const c = WIKI_CATEGORIES.find((x) => categorySlug(x, l) === slug);
+    if (c) return categorySlug(c, lang);
+  }
+  return null;
+}
+
 /** The same article in each language that has it. */
 export function translations(article: WikiArticle): Partial<Record<WikiLocale, WikiArticle>> {
   const out: Partial<Record<WikiLocale, WikiArticle>> = {};

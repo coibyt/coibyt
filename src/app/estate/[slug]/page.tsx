@@ -5,6 +5,7 @@ import { currentActor, loadProject, projectState } from "@/lib/estate/server";
 import { shortMoney } from "@/lib/estate/money";
 import { estateLocale, estateStrings } from "@/lib/estate/strings";
 import { EstatePortal } from "@/components/estate/portal";
+import { EstateGuideLink } from "@/components/estate/estate-chrome";
 import { EstateLogo, LangSwitch } from "@/components/estate/estate-chrome";
 import { estatePro, staffUrl } from "@/lib/estate/plan";
 import { manageStrings } from "@/lib/estate/manage-strings";
@@ -190,6 +191,9 @@ export default async function EstateProjectPage({ params, searchParams }: Props)
               manageLabel: m.manage,
             }}
           />
+          <div className="mt-8 flex justify-center">
+            <EstateGuideLink locale={locale} id="web-du-an" />
+          </div>
         </div>
       </section>
 
