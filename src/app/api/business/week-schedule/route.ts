@@ -3,7 +3,7 @@ import { z } from "zod";
 import { auth } from "@/auth";
 import { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
-import { cleanPersonWeek, currentWeek, notifyOwnerNewWeek, personForUser, salonWeeks, scheduleIsOn } from "@/lib/week-schedule";
+import { cleanPersonWeek, clearWeekChanges, currentWeek, notifyOwnerNewWeek, personForUser, salonWeeks, scheduleIsOn } from "@/lib/week-schedule";
 import { sameWeek } from "@/lib/week-schedule-shared";
 
 const bodySchema = z.discriminatedUnion("action", [
@@ -39,6 +39,9 @@ export async function POST(req: Request) {
   if (body.action === "keep") {
     const data = { status: "KEPT", days: Prisma.DbNull, previous: Prisma.DbNull, note: null, ownerNote: null, sentAt: now, decidedAt: null, decidedById: null, staffSeenAt: null };
     await prisma.staffWeekSchedule.upsert({ where: key, create: { ...base, ...data }, update: data });
+    // Next week runs on the weekly schedule: day-by-day changes dragged on
+    // the calendar for that week go.
+    await clearWeekChanges(p, nextWeek);
     return NextResponse.json({ ok: true, status: "KEPT" });
   }
 

@@ -109,6 +109,16 @@ export async function scheduleIsOn(ownerId: string) {
 /** The person's hours as they stand for the week starting `weekStart`, from
  * each branch row's StaffHours (or that salon's opening hours when the row
  * has none for the day). */
+/** A change made for a few days only — dragging hours on the calendar makes a
+ * one-day period. The weekly schedule is what remains without them. */
+function isShortChange(period: { validFrom: string | null; validUntil: string | null }): boolean {
+  if (!period.validFrom || !period.validUntil) return false;
+  return period.validUntil < addDays(period.validFrom, 7);
+}
+
+/** The person's weekly schedule for that week: the one the owner set or
+ * approved, without the day-by-day changes dragged on the calendar. This is
+ * what "Giữ lịch cũ" keeps. */
 export async function currentWeek(p: Person, weekStart: string): Promise<Week> {
   const rows = p.sync ? p.rows.filter((r) => r.id === p.staffId) : p.rows;
   const [hours, salonHours] = await Promise.all([
@@ -117,7 +127,7 @@ export async function currentWeek(p: Person, weekStart: string): Promise<Week> {
   ]);
   const week: Week = WEEK_ORDER.map((weekday) => ({ weekday, shifts: [] }));
   for (const r of rows) {
-    const periods = groupStaffHours(hours.filter((h) => h.staffId === r.id));
+    const periods = groupStaffHours(hours.filter((h) => h.staffId === r.id)).filter((x) => !isShortChange(x));
     week.forEach((day, i) => {
       const date = addDays(weekStart, i);
       const period = activeStaffPeriod(periods, date);
@@ -135,6 +145,17 @@ export async function currentWeek(p: Person, weekStart: string): Promise<Week> {
  * YYYY-MM-DD in that week) on: earlier periods end the day before, and the
  * one-off changes inside that week make way for it. A branch where the person
  * has no shift gets an empty day so nobody can book them there. */
+/** "Giữ lịch cũ": next week runs on the weekly schedule, so the day-by-day
+ * changes dragged on the calendar for that week are removed. */
+export async function clearWeekChanges(p: Person, weekStart: string) {
+  const rows = await prisma.staffHours.findMany({
+    where: { staffId: { in: p.rows.map((r) => r.id) }, validFrom: { gte: weekStart, lte: addDays(weekStart, 6) }, validUntil: { not: null } },
+    select: { id: true, validFrom: true, validUntil: true },
+  });
+  const ids = rows.filter(isShortChange).map((r) => r.id);
+  if (ids.length) await prisma.staffHours.deleteMany({ where: { id: { in: ids } } });
+}
+
 export async function applyWeek(p: Person, week: Week, from: string) {
   const weekEnd = addDays(mondayOf(from), 6);
   const dayBefore = addDays(from, -1);
