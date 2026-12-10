@@ -1,5 +1,6 @@
 import { ExternalLink, FileText, PenLine } from "lucide-react";
 import { prisma } from "@/lib/prisma";
+import { WebsiteSettingsLinks } from "@/components/website-settings-links";
 import { SITE_PAGE_EDITORS, editHref, pageLabel, type SiteEditPage } from "@/lib/site-page-editors";
 
 const T = {
@@ -66,6 +67,7 @@ export async function WebsitePagesCard({ businessId, slug, locale }: { businessI
           );
         })}
       </ul>
+      <WebsiteSettingsLinks locale={lang} />
     </section>
   );
 }

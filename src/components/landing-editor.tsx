@@ -1,7 +1,7 @@
 "use client";
 
 import { SITE_DESIGNS, type SiteDesign } from "@/lib/site-designs";
-import { useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { useLocale } from "next-intl";
 import {
   BookOpen,
@@ -167,6 +167,10 @@ export function LandingEditor({ landing, templateMode = false }: { landing: Land
   // The design and colour pickers stay folded until the owner opens them.
   const [designOpen, setDesignOpen] = useState(false);
   const [themeOpen, setThemeOpen] = useState(false);
+  // Opened from the "Look" link of the related-settings list.
+  useEffect(() => {
+    if (window.location.hash === "#giao-dien") setThemeOpen(true);
+  }, []);
 
   return (
     <div className="space-y-8">
@@ -215,7 +219,7 @@ export function LandingEditor({ landing, templateMode = false }: { landing: Land
       </section>)}
 
       {/* ---------- Theme ---------- */}
-      <section className="card space-y-5 p-5 sm:p-6">
+      <section id="giao-dien" className="card scroll-mt-24 space-y-5 p-5 sm:p-6">
         <button type="button" onClick={() => setThemeOpen((v) => !v)} aria-expanded={themeOpen} className="flex w-full items-start justify-between gap-3 text-left">
           <span className="min-w-0">
             <span className="block text-lg font-bold text-ink-900">{L.themeTitle}</span>

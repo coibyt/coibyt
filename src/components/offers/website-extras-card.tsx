@@ -149,7 +149,7 @@ export function WebsiteExtrasCard({ locale, slug }: { locale: string; slug: stri
 
   return (
     <div className="grid gap-4 lg:grid-cols-[1.4fr_1fr]">
-      <section className="rounded-3xl border border-ink-100 bg-white p-5 shadow-sm sm:p-6">
+      <section id="ten-mien" className="scroll-mt-24 rounded-3xl border border-ink-100 bg-white p-5 shadow-sm sm:p-6">
         <h2 className="flex items-center gap-2 text-lg font-bold text-ink-900">
           <Globe className="h-5 w-5 text-primary-600" /> {s.domainTitle}
         </h2>
