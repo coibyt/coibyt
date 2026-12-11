@@ -1,10 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import { AlertTriangle, CalendarClock, Check, Loader2, PencilLine, Users, X } from "lucide-react";
+import { AlertTriangle, CalendarClock, Check, ChevronDown, Loader2, PencilLine, Send, Users, X } from "lucide-react";
 import { Link, useRouter } from "@/i18n/navigation";
 import { fill } from "@/lib/shop-strings";
-import { uncoveredBookings, weekLabel, type Week, type WeekBooking } from "@/lib/week-schedule-shared";
+import { uncoveredBookings, weekLabel, weekMinutes, type Week, type WeekBooking } from "@/lib/week-schedule-shared";
 import { weekScheduleStrings } from "@/lib/week-schedule-strings";
 import type { WeekRequestView } from "@/lib/week-schedule";
 import { BookingList, StatusChip, WeekEditor, WeekTable, weekProblems, type BranchOption } from "@/components/week-schedule/week-parts";
@@ -12,7 +12,17 @@ import { BookingList, StatusChip, WeekEditor, WeekTable, weekProblems, type Bran
 export interface OwnerWeekData {
   on: boolean;
   pending: (WeekRequestView & { staffId: string; name: string; branches: BranchOption[]; sync: boolean; bookings: WeekBooking[] })[];
-  team: { staffId: string; name: string; branchNames: string[]; weekStart: string; status: WeekRequestView["status"]; requestId: string | null }[];
+  team: {
+    staffId: string;
+    name: string;
+    branchNames: string[];
+    weekStart: string;
+    status: WeekRequestView["status"];
+    requestId: string | null;
+    week: Week;
+    sent: Week | null;
+    branches: BranchOption[];
+  }[];
 }
 
 function initials(name: string) {
@@ -214,6 +224,7 @@ export function OwnerWeekBoard({ data, locale }: { data: OwnerWeekData; locale: 
   }
 
   const nextWeek = data.team[0]?.weekStart;
+  const [openId, setOpenId] = useState<string | null>(null);
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
@@ -262,23 +273,62 @@ export function OwnerWeekBoard({ data, locale }: { data: OwnerWeekData; locale: 
           <Users className="h-4 w-4 text-primary-600" />
           {fill(S.teamTitle, { week: nextWeek ? weekLabel(nextWeek) : "" })}
         </h2>
+        {data.team.length > 0 && <p className="mt-1 text-xs text-ink-500">{S.teamTap}</p>}
         {data.team.length === 0 ? (
           <p className="mt-3 text-sm text-ink-500">{S.teamEmpty}</p>
         ) : (
           <ul className="mt-2 divide-y divide-ink-100">
-            {data.team.map((t) => (
-              <li key={t.staffId} className="flex items-center gap-3 py-3">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary-50 text-xs font-bold text-primary-700">{initials(t.name)}</span>
-                <div className="min-w-0 flex-1">
-                  <p className="truncate text-sm font-semibold text-ink-900">{t.name}</p>
-                  {t.branchNames.length > 1 && <p className="truncate text-xs text-ink-500">{t.branchNames.join(" · ")}</p>}
-                </div>
-                <StatusChip status={t.status} locale={locale} />
-              </li>
-            ))}
+            {data.team.map((t) => {
+              const open = openId === t.staffId;
+              const shown = t.sent ?? t.week;
+              return (
+                <li key={t.staffId} className="py-1">
+                  <button
+                    type="button"
+                    onClick={() => setOpenId(open ? null : t.staffId)}
+                    aria-expanded={open}
+                    className="flex w-full items-center gap-3 rounded-2xl px-1 py-2 text-left transition hover:bg-mist-50"
+                  >
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary-50 text-xs font-bold text-primary-700">{initials(t.name)}</span>
+                    <div className="min-w-0 flex-1">
+                      <p className="truncate text-sm font-semibold text-ink-900">{t.name}</p>
+                      {t.branchNames.length > 1 && <p className="truncate text-xs text-ink-500">{t.branchNames.join(" · ")}</p>}
+                    </div>
+                    <StatusChip status={t.status} locale={locale} />
+                    <ChevronDown className={`h-4 w-4 shrink-0 text-ink-400 transition-transform ${open ? "rotate-180" : ""}`} />
+                  </button>
+                  {open && (
+                    <div className="mb-3 mt-1 space-y-2">
+                      <p className="flex flex-wrap items-center justify-between gap-2 px-1 text-xs text-ink-500">
+                        <span>{t.sent ? S.teamPendingNote : S.teamWeekNote}</span>
+                        <span className="font-semibold text-ink-700">{fill(S.hoursTotal, { h: Math.round((weekMinutes(shown) / 60) * 10) / 10 })}</span>
+                      </p>
+                      {t.sent ? (
+                        <WeekTable week={t.sent} previous={t.week} branches={t.branches} locale={locale} />
+                      ) : (
+                        <WeekTable week={t.week} branches={t.branches} locale={locale} />
+                      )}
+                    </div>
+                  )}
+                </li>
+              );
+            })}
           </ul>
         )}
       </section>
+
+      <Link
+        href="/business/dashboard/income"
+        className="flex items-start gap-3 rounded-3xl bg-gradient-to-br from-[#fffaf0] to-[#f8eedb] p-4 text-sm ring-1 ring-[#e8d3a6] transition hover:ring-[#b08a3e]"
+      >
+        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#229ED9] text-white">
+          <Send className="h-4 w-4" />
+        </span>
+        <span>
+          <span className="block font-bold text-ink-900">{S.tgTitle}</span>
+          <span className="mt-0.5 block text-xs leading-relaxed text-ink-600">{S.tgHint}</span>
+        </span>
+      </Link>
     </div>
   );
 }

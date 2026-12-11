@@ -21,6 +21,7 @@ interface Group {
   notifyIncome: boolean;
   notifyBookings: boolean;
   notifyStock: boolean;
+  notifySchedule: boolean;
   allBranches: boolean;
   staffIds: string[] | null;
   locale: string;
@@ -43,6 +44,7 @@ const T = {
     kindIncome: "Nhắc báo cáo thu nhập",
     kindBookings: "Lịch hẹn mới trong ngày",
     kindStock: "Kho sắp hết hàng",
+    kindSchedule: "Nhắc gửi lịch làm việc tuần",
     scope: "Chi nhánh",
     thisBranch: "Chi nhánh này",
     allBranches: "Tất cả chi nhánh",
@@ -79,6 +81,7 @@ const T = {
     kindIncome: "Income report reminders",
     kindBookings: "New bookings today",
     kindStock: "Stock running low",
+    kindSchedule: "Weekly hours reminder",
     scope: "Branch",
     thisBranch: "This branch",
     allBranches: "All branches",
@@ -115,6 +118,7 @@ const T = {
     kindIncome: "Muistutukset tuloraporteista",
     kindBookings: "Päivän uudet varaukset",
     kindStock: "Varasto vähissä",
+    kindSchedule: "Viikkovuorojen muistutus",
     scope: "Toimipiste",
     thisBranch: "Tämä toimipiste",
     allBranches: "Kaikki toimipisteet",
@@ -332,8 +336,12 @@ export function TelegramRemindersCard({ locale }: { locale: string }) {
                           {g.notifyStock && <Check className="mr-1 inline h-3 w-3" />}
                           {t.kindStock}
                         </button>
+                        <button type="button" onClick={() => saveGroup(g, { notifySchedule: !g.notifySchedule })} className={chip(g.notifySchedule)}>
+                          {g.notifySchedule && <Check className="mr-1 inline h-3 w-3" />}
+                          {t.kindSchedule}
+                        </button>
                       </div>
-                      {!g.notifyIncome && !g.notifyBookings && !g.notifyStock && <p className="mt-1.5 text-[11px] font-semibold text-berry-600">{t.nothing}</p>}
+                      {!g.notifyIncome && !g.notifyBookings && !g.notifyStock && !g.notifySchedule && <p className="mt-1.5 text-[11px] font-semibold text-berry-600">{t.nothing}</p>}
 
                       <p className="mt-3 text-[10px] font-bold uppercase tracking-wider text-ink-400">{t.language}</p>
                       <div className="mt-1.5 flex flex-wrap gap-1.5">

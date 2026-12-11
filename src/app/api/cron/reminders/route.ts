@@ -5,7 +5,7 @@ import { sendMail, appointmentReminderEmail, reviewRequestEmail } from "@/lib/ma
 import { localeForCountry } from "@/lib/countries";
 import { sendDueCampaigns } from "@/lib/marketing-send";
 import { settleReferrals } from "@/lib/loyalty-referral";
-import { sendTelegramIncomeReminders } from "@/lib/telegram";
+import { sendTelegramIncomeReminders, sendTelegramScheduleReminders } from "@/lib/telegram";
 import { sendIncomeReminders } from "@/lib/income-reminders";
 import { sendWeekScheduleAsks } from "@/lib/week-schedule";
 import { autoCancelUnconfirmed, confirmLinks, ensureConfirmToken, pushConfirmRequest } from "@/lib/booking-protect";
@@ -227,6 +227,11 @@ export async function GET(req: Request) {
     return 0;
   });
 
+  // Staff who haven't sent next week's hours, in the groups that want it.
+  const telegramSchedule = await sendTelegramScheduleReminders().catch((err) => {
+    console.error("[cron] sendTelegramScheduleReminders", err);
+    return 0;
+  });
   // The same, in the salon's Telegram staff groups (src/lib/telegram.ts).
   const telegramReminders = await sendTelegramIncomeReminders().catch((err) => {
     console.error("[cron] sendTelegramIncomeReminders", err);
@@ -244,5 +249,5 @@ export async function GET(req: Request) {
     console.error("[cron] notifyClassWaitlists", err);
     return 0;
   });
-  return NextResponse.json({ ok: true, classWaitlist, reminder24h, autoCancelled, reminder2h, reminder15min, reviewRequests, rebookReminders, campaigns, referrals, incomeReminders, weekScheduleAsks, telegramReminders, academyUpdates });
+  return NextResponse.json({ ok: true, classWaitlist, reminder24h, autoCancelled, reminder2h, reminder15min, reviewRequests, rebookReminders, campaigns, referrals, incomeReminders, weekScheduleAsks, telegramReminders, telegramSchedule, academyUpdates });
 }

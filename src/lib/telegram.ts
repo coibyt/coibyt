@@ -4,6 +4,8 @@ import { prisma } from "@/lib/prisma";
 import { SITE_URL } from "@/lib/email/ui";
 import { overdueBookings, type OverdueBooking } from "@/lib/income-reminders";
 import { generateSupportReply } from "@/lib/support-ai/reply";
+import { unansweredForNextWeek, WEEK_SCHEDULE_PATH } from "@/lib/week-schedule";
+import { weekLabel } from "@/lib/week-schedule-shared";
 
 /** The VaraaAi Telegram bot: the admin connects it once (admin › Telegram),
  * salon owners add it to their staff groups, and it reminds staff there to
@@ -158,6 +160,9 @@ const T = {
     testBookings: "✅ Bot đang hoạt động. Nhóm này sẽ nhận thông báo khi có lịch hẹn mới trong ngày ({salon}).",
     lowStock: "⚠️ <b>Sắp hết hàng</b> · {salon}\n\n📦 {item}: còn <b>{qty}</b> (tối thiểu {min})",
     lowStockLink: "Danh sách cần mua:",
+    schedTitle: "📅 <b>Lịch làm việc tuần sau</b> ({week}) · {salon}",
+    schedBody: "Còn {n} bạn chưa gửi lịch:",
+    schedLink: "Bấm vào đây để gửi lịch mới hoặc giữ lịch cũ:",
   },
   en: {
     linked: "✅ Group <b>{group}</b> is now linked to <b>{salon}</b> on VaraaAi.\n\nBy default the bot reminds staff whose bookings ended over 24 hours ago without an income report (once a day). The owner chooses what this group gets — reminders, new bookings today, which staff, which branches — under VaraaAi › Income › Telegram bot.",
@@ -174,6 +179,9 @@ const T = {
     testBookings: "✅ The bot is working. This group gets a message for every new booking made for today ({salon}).",
     lowStock: "⚠️ <b>Running low</b> · {salon}\n\n📦 {item}: <b>{qty}</b> left (minimum {min})",
     lowStockLink: "Shopping list:",
+    schedTitle: "📅 <b>Next week's working hours</b> ({week}) · {salon}",
+    schedBody: "{n} of you haven't sent your hours yet:",
+    schedLink: "Tap here to send new hours or keep your current ones:",
   },
   fi: {
     linked: "✅ Ryhmä <b>{group}</b> on nyt yhdistetty salonkiin <b>{salon}</b> VaraaAi:ssa.\n\nOletuksena botti muistuttaa työntekijöitä, joiden varaus päättyi yli 24 tuntia sitten ilman tuloraporttia (kerran päivässä). Omistaja valitsee ryhmän sisällön — muistutukset, päivän uudet varaukset, työntekijät, toimipisteet — kohdassa VaraaAi › Tulot › Telegram-botti.",
@@ -190,6 +198,9 @@ const T = {
     testBookings: "✅ Botti toimii. Tämä ryhmä saa viestin jokaisesta tälle päivälle tehdystä uudesta varauksesta ({salon}).",
     lowStock: "⚠️ <b>Vähissä</b> · {salon}\n\n📦 {item}: <b>{qty}</b> jäljellä (minimi {min})",
     lowStockLink: "Ostoslista:",
+    schedTitle: "📅 <b>Ensi viikon työvuorot</b> ({week}) · {salon}",
+    schedBody: "{n} ei ole vielä lähettänyt vuorojaan:",
+    schedLink: "Napauta tästä ja lähetä uudet vuorot tai pidä nykyiset:",
   },
 };
 const strings = (locale: string) => (T as Record<string, (typeof T)["vi"]>)[locale] ?? T.en;
@@ -269,6 +280,46 @@ export async function sendTelegramIncomeReminders() {
       await prisma.telegramGroup.update({ where: { id: g.id }, data: { lastRemindedOn: today } });
     } catch (err) {
       console.error("[telegram] remind", g.businessId, g.chatId, err);
+    }
+  }
+  return sent;
+}
+
+/** Called by the reminders cron: once a salon-local day (10:00–20:00), each
+ * group that wants it gets the staff (its staff, its branches) who haven't
+ * sent next week's hours yet — every day until they do. Nothing when everyone
+ * has answered or the owner has the weekly schedule off. */
+export async function sendTelegramScheduleReminders() {
+  if (!(await botConfig())) return 0;
+  const groups = await prisma.telegramGroup.findMany({
+    where: { notifySchedule: true, business: { telegramRemindersOn: true, weeklyScheduleOn: true, status: "APPROVED" } },
+    select: { ...groupSelect, lastScheduleOn: true, business: { select: salonSelect } },
+  });
+  let sent = 0;
+  for (const g of groups) {
+    const tz = g.business.timezone;
+    const today = formatInTimeZone(new Date(), tz, "yyyy-MM-dd");
+    const hour = Number(formatInTimeZone(new Date(), tz, "H"));
+    if (hour < 10 || hour >= 20 || g.lastScheduleOn === today) continue;
+    try {
+      // Claim the day first, so two cron runs at once can't both post.
+      const claimed = await prisma.telegramGroup.updateMany({
+        where: { id: g.id, OR: [{ lastScheduleOn: null }, { lastScheduleOn: { not: today } }] },
+        data: { lastScheduleOn: today },
+      });
+      if (claimed.count === 0) continue;
+      const salons = await groupSalons(g, g.business);
+      const { week, people } = await unansweredForNextWeek(g.business.ownerId, salons.map((s) => s.id), groupStaff(g));
+      if (!week || people.length === 0) continue;
+      const S = strings(groupLocale(g, g.business.defaultLocale));
+      const tags = await prisma.staff.findMany({ where: { id: { in: people.map((p) => p.staffId) } }, select: { id: true, name: true, telegramUsername: true } });
+      const lines = people.map((p) => "• " + tag(tags.find((t) => t.id === p.staffId) ?? { name: p.name, telegramUsername: null }));
+      const label = salons.length > 1 ? S.allBranches : g.business.name;
+      const text = [fill(S.schedTitle, { week: weekLabel(week), salon: esc(label) }), "", fill(S.schedBody, { n: people.length }), ...lines, "", S.schedLink, `${SITE_URL}${WEEK_SCHEDULE_PATH}`].join("\n");
+      await sendTelegram(g.chatId, text);
+      sent++;
+    } catch (err) {
+      console.error("[telegram] schedule", g.businessId, g.chatId, err);
     }
   }
   return sent;

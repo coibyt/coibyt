@@ -431,20 +431,49 @@ export async function ownerWeekBoard(ownerId: string) {
   }
   pending.sort((a, b) => (a.sentAt ?? "").localeCompare(b.sentAt ?? ""));
 
-  const team = people.map((p) => {
-    const { nextWeek } = weeks.get(p.staffId)!;
-    const r = requests.find((x) => x.staffId === p.staffId && x.weekStart === nextWeek);
-    return {
-      staffId: p.staffId,
-      name: p.name,
-      branchNames: p.rows.map((x) => x.businessName),
-      weekStart: nextWeek,
-      status: (r?.status ?? "ASKED") as WeekRequestView["status"],
-      requestId: r?.id ?? null,
-    };
-  });
+  const team = await Promise.all(
+    people.map(async (p) => {
+      const { nextWeek } = weeks.get(p.staffId)!;
+      const r = requests.find((x) => x.staffId === p.staffId && x.weekStart === nextWeek);
+      const status = (r?.status ?? "ASKED") as WeekRequestView["status"];
+      return {
+        staffId: p.staffId,
+        name: p.name,
+        branchNames: p.rows.map((x) => x.businessName),
+        weekStart: nextWeek,
+        status,
+        requestId: r?.id ?? null,
+        // Tapping the name shows the week: the hours in force, and the new
+        // ones next to them while they wait for approval.
+        week: await currentWeek(p, nextWeek),
+        sent: status === "PENDING" ? ((r?.days as unknown as Week | null) ?? null) : null,
+        branches: branchOptions(p),
+      };
+    }),
+  );
 
   return { on: await scheduleIsOn(ownerId), pending, team };
+}
+
+/** For the Telegram reminder: people with a login at these branches (and,
+ * when given, these staff rows) who haven't answered for next week yet. */
+export async function unansweredForNextWeek(ownerId: string, businessIds: string[], only: string[] | null) {
+  const logins = await prisma.staff.findMany({
+    where: { active: true, userId: { not: null }, business: { ownerId } },
+    select: { id: true },
+  });
+  const people = (await Promise.all(logins.map((l) => personForStaff(l.id)))).filter((p): p is Person => !!p);
+  const mine = people.filter(
+    (p) => p.rows.some((r) => businessIds.includes(r.businessId)) && (!only || p.rows.some((r) => only.includes(r.id))),
+  );
+  if (mine.length === 0) return { week: null as string | null, people: [] as Person[] };
+  const week = salonWeeks(mine[0].timezone).nextWeek;
+  const answered = await prisma.staffWeekSchedule.findMany({
+    where: { staffId: { in: mine.map((p) => p.staffId) }, weekStart: week, status: { not: "ASKED" } },
+    select: { staffId: true },
+  });
+  const done = new Set(answered.map((a) => a.staffId));
+  return { week, people: mine.filter((p) => !done.has(p.staffId)).sort((a, b) => a.name.localeCompare(b.name)) };
 }
 
 export type WeekBanner =

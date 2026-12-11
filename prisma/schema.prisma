@@ -831,6 +831,11 @@ model TelegramGroup {
   notifyBookings Boolean   @default(false)
   // Low-stock alerts from the salon's stock (src/lib/inventory.ts).
   notifyStock    Boolean   @default(false)
+  // Weekly schedule (src/lib/week-schedule.ts): once a day, the staff who
+  // haven't sent next week's hours yet.
+  notifySchedule Boolean   @default(false)
+  /// The last salon-local day a schedule reminder went to this group.
+  lastScheduleOn String?   @db.VarChar(10)
   /// Every one of the owner's branches, not only this one.
   allBranches    Boolean   @default(false)
   /// Only these staff rows (any of the owner's branches); null = everyone.
