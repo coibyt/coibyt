@@ -46,6 +46,10 @@ const VIDEOS: Record<string, [number, string]> = {
   "mau-nhuom-may-theo-toc": [45, "2026-12-11"],
   "dau-duong-vien-mong": [56, "2026-12-11"],
   "got-chan-nut-ne": [47, "2026-12-11"],
+  "giai-phau-mong-gel": [50, "2026-12-11"],
+  "den-uv-da-tay": [59, "2026-12-11"],
+  "noi-mi-lan-dau-2-tieng": [53, "2026-12-11"],
+  "mi-cho-nguoi-deo-kinh": [49, "2026-12-11"],
 };
 const v = (slug: string) => (VIDEOS[slug] ? video(slug, ...VIDEOS[slug]) : null);
 
