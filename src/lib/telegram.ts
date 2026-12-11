@@ -163,6 +163,7 @@ const T = {
     schedTitle: "📅 <b>Lịch làm việc tuần sau</b> ({week}) · {salon}",
     schedBody: "Còn {n} bạn chưa gửi lịch:",
     schedLink: "Bấm vào đây để gửi lịch mới hoặc giữ lịch cũ:",
+    schedOne: "📅 Chào {who}, bạn chưa gửi <b>lịch làm việc tuần sau</b> ({week}) cho {salon}.",
   },
   en: {
     linked: "✅ Group <b>{group}</b> is now linked to <b>{salon}</b> on VaraaAi.\n\nBy default the bot reminds staff whose bookings ended over 24 hours ago without an income report (once a day). The owner chooses what this group gets — reminders, new bookings today, which staff, which branches — under VaraaAi › Income › Telegram bot.",
@@ -182,6 +183,7 @@ const T = {
     schedTitle: "📅 <b>Next week's working hours</b> ({week}) · {salon}",
     schedBody: "{n} of you haven't sent your hours yet:",
     schedLink: "Tap here to send new hours or keep your current ones:",
+    schedOne: "📅 Hi {who}, you haven't sent your <b>hours for next week</b> ({week}) to {salon} yet.",
   },
   fi: {
     linked: "✅ Ryhmä <b>{group}</b> on nyt yhdistetty salonkiin <b>{salon}</b> VaraaAi:ssa.\n\nOletuksena botti muistuttaa työntekijöitä, joiden varaus päättyi yli 24 tuntia sitten ilman tuloraporttia (kerran päivässä). Omistaja valitsee ryhmän sisällön — muistutukset, päivän uudet varaukset, työntekijät, toimipisteet — kohdassa VaraaAi › Tulot › Telegram-botti.",
@@ -201,6 +203,7 @@ const T = {
     schedTitle: "📅 <b>Ensi viikon työvuorot</b> ({week}) · {salon}",
     schedBody: "{n} ei ole vielä lähettänyt vuorojaan:",
     schedLink: "Napauta tästä ja lähetä uudet vuorot tai pidä nykyiset:",
+    schedOne: "📅 Hei {who}, et ole vielä lähettänyt <b>ensi viikon vuorojasi</b> ({week}) salongille {salon}.",
   },
 };
 const strings = (locale: string) => (T as Record<string, (typeof T)["vi"]>)[locale] ?? T.en;
@@ -315,7 +318,14 @@ export async function sendTelegramScheduleReminders() {
       const tags = await prisma.staff.findMany({ where: { id: { in: people.map((p) => p.staffId) } }, select: { id: true, name: true, telegramUsername: true } });
       const lines = people.map((p) => "• " + tag(tags.find((t) => t.id === p.staffId) ?? { name: p.name, telegramUsername: null }));
       const label = salons.length > 1 ? S.allBranches : g.business.name;
-      const text = [fill(S.schedTitle, { week: weekLabel(week), salon: esc(label) }), "", fill(S.schedBody, { n: people.length }), ...lines, "", S.schedLink, `${SITE_URL}${WEEK_SCHEDULE_PATH}`].join("\n");
+      const link = `${SITE_URL}${WEEK_SCHEDULE_PATH}`;
+      // A staff member's own group (the owner picked just them): a personal
+      // message. A shared group: one list of everyone who hasn't sent yet.
+      const own = groupStaff(g) !== null && people.length === 1;
+      const who = tags.find((t) => t.id === people[0].staffId) ?? { name: people[0].name, telegramUsername: null };
+      const text = own
+        ? [fill(S.schedOne, { who: tag(who), week: weekLabel(week), salon: esc(label) }), "", S.schedLink, link].join("\n")
+        : [fill(S.schedTitle, { week: weekLabel(week), salon: esc(label) }), "", fill(S.schedBody, { n: people.length }), ...lines, "", S.schedLink, link].join("\n");
       await sendTelegram(g.chatId, text);
       sent++;
     } catch (err) {
