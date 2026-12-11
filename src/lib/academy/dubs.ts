@@ -143,6 +143,20 @@ export const DUBS: Record<string, Record<string, { seconds: number; published: s
     "mong-co-can-tho": { seconds: 71, published: "2026-11-27" },
     "truoc-khi-noi-mi": { seconds: 67, published: "2026-11-27" },
     "dam-mi-mong-dung-hen": { seconds: 69, published: "2026-11-27" },
+    // second Moja Beauty course (2026-12-11)
+    "combo-4-dip": { seconds: 56, published: "2026-12-11" },
+    "dang-mi-dang-mat": { seconds: 57, published: "2026-12-11" },
+    "giai-phau-mong-gel": { seconds: 61, published: "2026-12-11" },
+    "den-uv-da-tay": { seconds: 65, published: "2026-12-11" },
+    "noi-mi-lan-dau-2-tieng": { seconds: 61, published: "2026-12-11" },
+    "russian-vs-classic": { seconds: 58, published: "2026-12-11" },
+    "mau-son-theo-tong-da": { seconds: 52, published: "2026-12-11" },
+    "mi-cho-nguoi-deo-kinh": { seconds: 59, published: "2026-12-11" },
+    "cay-mat-hay-di-ung": { seconds: 65, published: "2026-12-11" },
+    "pedicure-mua-dong": { seconds: 53, published: "2026-12-11" },
+    "mau-nhuom-may-theo-toc": { seconds: 52, published: "2026-12-11" },
+    "dau-duong-vien-mong": { seconds: 58, published: "2026-12-11" },
+    "got-chan-nut-ne": { seconds: 52, published: "2026-12-11" },
   },
   // Craft lessons in Finnish (voice "Sini").
   fi: {
