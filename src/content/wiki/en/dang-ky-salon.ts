@@ -36,7 +36,7 @@ const article: WikiArticle = {
     "Once the salon is active, press “Go to dashboard” and add your services, staff and opening hours.",
   ],
   intro: [
-    "Most owners start looking for free salon booking software on the day the phone rings while their hands are full of gel brushes and the messages asking about free times arrive at midnight. With a booking page of your own, clients choose a service and a free time themselves, day or night, and you pay no monthly fee for it.",
+    "Most owners start looking for free salon booking software on the day the phone rings while their hands are full of gel brushes and the messages asking about free times arrive at midnight. With a booking page of your own, clients choose a service and a free time themselves, day or night, and you pay no monthly fee for it. For what other services charge, see our [comparison of salon booking software in Finland](/ajanvarausjarjestelma-vertailu).",
     "This guide follows the VaraaAi Academy lesson “Register and activate your salon”. By the end you will know what to have ready before you open the form, how to fill in each field, and why a small choice such as “Country” affects every appointment that follows.",
   ],
   sections: [

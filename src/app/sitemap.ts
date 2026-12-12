@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { prisma } from "@/lib/prisma";
 import { SEO_LOCALES, SITE, absoluteUrl, localizedUrl } from "@/lib/seo";
+import { CHECKED_AT, COMPARE_PATH } from "@/lib/compare-strings";
 import { coursePageSlugs, liveLessons } from "@/lib/academy";
 import { courseImage } from "@/lib/academy/course-media";
 import { wikiAreaSitemap, wikiSitemap } from "@/lib/wiki/sitemap";
@@ -208,6 +209,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     ...entry("", 1, "daily", newest),
     ...entry("/business", 0.8, "weekly"),
+    ...entry(COMPARE_PATH, 0.8, "monthly", new Date(CHECKED_AT)),
     ...entry("/website", 0.8, "weekly"),
     ...(await templateEntries()),
     ...entry("/app", 0.6, "monthly"),

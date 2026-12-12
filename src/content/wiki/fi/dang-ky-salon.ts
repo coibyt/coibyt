@@ -36,7 +36,7 @@ const article: WikiArticle = {
     "Aktivoinnin jälkeen paina ”Siirry hallintapaneeliin” ja lisää palvelut, työntekijät ja aukioloajat.",
   ],
   intro: [
-    "Ilmaista ajanvarausjärjestelmää aletaan yleensä etsiä sinä päivänä, kun puhelin soi kesken geelilakkauksen ja kyselyt vapaista ajoista tulevat keskiyöllä. Kun salongilla on oma ajanvaraussivu, asiakas valitsee palvelun ja vapaan ajan itse mihin vuorokaudenaikaan tahansa, eikä siitä mene kuukausimaksua.",
+    "Ilmaista ajanvarausjärjestelmää aletaan yleensä etsiä sinä päivänä, kun puhelin soi kesken geelilakkauksen ja kyselyt vapaista ajoista tulevat keskiyöllä. Kun salongilla on oma ajanvaraussivu, asiakas valitsee palvelun ja vapaan ajan itse mihin vuorokaudenaikaan tahansa, eikä siitä mene kuukausimaksua. Muiden palveluiden hinnat näet [ajanvarausjärjestelmien vertailusta](/ajanvarausjarjestelma-vertailu).",
     "Tämä artikkeli seuraa VaraaAi Academyn oppituntia ”Rekisteröi ja aktivoi salonki”. Luettuasi tiedät, mitä kannattaa pitää valmiina ennen lomakkeen avaamista, osaat täyttää jokaisen kentän ja ymmärrät, miksi pieni valinta kuten ”Maa” vaikuttaa jokaiseen tulevaan varaukseen.",
   ],
   sections: [

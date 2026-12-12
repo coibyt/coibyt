@@ -37,6 +37,7 @@ export async function GET() {
     "## For salon owners",
     `- [VaraaAi for salons](${SITE}/en/business): every feature, how to start, and frequently asked questions`,
     `- [Free loyalty cards](${SITE}/en/loyalty-lite): QR stamp cards for salon customers, ready in 30 seconds`,
+    `- [Salon booking software in Finland compared](${SITE}/en/ajanvarausjarjestelma-vertailu): Timma, Fresha, Vello, Booksalon and VaraaAi: monthly prices, commissions, limits, with sources`,
     `- [Free multilingual price list maker](${SITE}/en/tools/price-list): up to 3 languages side by side, AI translation, booking QR code, printable PDF`,
     `- [Free QR booking poster maker](${SITE}/en/tools/qr-poster)`,
     `- [Free salon check](${SITE}/en/salon-check): scores a salon's website, Google, Facebook and Instagram presence in 60 seconds`,

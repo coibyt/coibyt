@@ -35,6 +35,7 @@ import { PlatformAffiliateCookieSetter } from "@/components/platform-affiliate-c
 import { OfferCountdown } from "@/components/offer-countdown";
 import { OpenSupportButton, SupportLauncher } from "@/components/support-launcher";
 import { businessMetadata } from "@/lib/business-og";
+import { COMPARE_PATH, compareStrings } from "@/lib/compare-strings";
 import { businessLandingStrings } from "@/lib/business-landing/strings";
 import { supportCenterStrings } from "@/lib/support-ai/strings";
 import { liteStrings } from "@/lib/loyalty-lite-strings";
@@ -334,6 +335,12 @@ export default async function BusinessLandingPage({ params }: { params: Params }
             </details>
           ))}
         </div>
+        <p className="mt-5 text-center">
+          <Link href={COMPARE_PATH} className="inline-flex min-h-[44px] items-center gap-1.5 font-semibold text-primary-700 underline-offset-4 hover:underline">
+            {compareStrings(locale).h1}
+            <ArrowRight className="h-4 w-4" aria-hidden />
+          </Link>
+        </p>
         <div className="mx-auto mt-6 flex max-w-3xl flex-col items-center justify-between gap-3 rounded-2xl bg-primary-50 px-5 py-4 text-center sm:flex-row sm:text-left">
           <p className="font-semibold text-ink-900">{t.chat.title}</p>
           <OpenSupportButton className="inline-flex shrink-0 items-center gap-2 rounded-full bg-primary-600 px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-primary-700">

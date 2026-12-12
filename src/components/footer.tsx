@@ -3,6 +3,7 @@ import { Link } from "@/i18n/navigation";
 import { priceListNavLabel } from "@/lib/price-list/i18n/nav-label";
 import { posterNavLabel } from "@/lib/qr-poster/i18n/nav-label";
 import { supportCenterStrings } from "@/lib/support-ai/strings";
+import { COMPARE_PATH, compareStrings } from "@/lib/compare-strings";
 import { liteStrings } from "@/lib/loyalty-lite-strings";
 import { spotlightStrings } from "@/lib/business-landing/spotlight";
 import QRCode from "qrcode";
@@ -131,6 +132,7 @@ export async function Footer() {
           title={t("forBusiness")}
           links={[
             { href: "/business", label: t("forBusiness") },
+            { href: COMPARE_PATH, label: compareStrings(locale).footerLink },
             { href: "/loyalty-lite", label: liteStrings(locale).footerLink },
             { href: "/salon-check", label: locale === "vi" ? "Kiểm tra salon miễn phí" : locale === "fi" ? "Ilmainen salonkitarkistus" : locale === "de" ? "Kostenloser Salon-Check" : locale === "pl" ? "Bezpłatne sprawdzenie salonu" : locale === "cs" ? "Bezplatná kontrola salonu" : "Free salon check" },
             { href: "/tools/price-list", label: priceListNavLabel(locale) },

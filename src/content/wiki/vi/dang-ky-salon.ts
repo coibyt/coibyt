@@ -35,7 +35,7 @@ const article: WikiArticle = {
     "Sau khi kích hoạt, bấm “Vào trang quản trị” để thêm dịch vụ, nhân viên và giờ mở cửa.",
   ],
   intro: [
-    "Chủ tiệm thường đi tìm một phần mềm đặt lịch cho salon miễn phí vào đúng cái ngày điện thoại reo lúc tay đang cầm cọ sơn, còn tin nhắn hỏi giờ thì đến lúc nửa đêm. Khi tiệm có trang đặt lịch riêng, khách tự chọn dịch vụ và giờ còn trống, ngày cũng như đêm, và bạn không tốn phí hằng tháng cho việc đó.",
+    "Chủ tiệm thường đi tìm một phần mềm đặt lịch cho salon miễn phí vào đúng cái ngày điện thoại reo lúc tay đang cầm cọ sơn, còn tin nhắn hỏi giờ thì đến lúc nửa đêm. Khi tiệm có trang đặt lịch riêng, khách tự chọn dịch vụ và giờ còn trống, ngày cũng như đêm, và bạn không tốn phí hằng tháng cho việc đó. Muốn biết giá của các dịch vụ khác, xem bài [so sánh phần mềm đặt lịch cho salon ở Phần Lan](/ajanvarausjarjestelma-vertailu).",
     "Bài viết này đi theo bài học “Đăng ký và kích hoạt salon” của VaraaAi Academy. Đọc xong, bạn biết cần chuẩn bị gì trước khi mở trang đăng ký, tự điền được từng ô, và hiểu vì sao một lựa chọn nhỏ như “Quốc gia” lại ảnh hưởng đến mọi lịch hẹn sau này.",
   ],
   sections: [
