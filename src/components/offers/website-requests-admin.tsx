@@ -101,10 +101,18 @@ export function WebsiteRequestsAdmin({ requests, domains, actingBusinessId }: { 
                     {r.city && <span className="font-normal text-ink-500"> · {r.city}</span>}
                   </p>
                   <p className="text-sm text-ink-600">
-                    {r.name} · <a href={`mailto:${r.email}`} className="underline">{r.email}</a>
-                    {r.phone && <> · <a href={`tel:${r.phone}`} className="underline">{r.phone}</a></>} · {r.locale.toUpperCase()} · {new Date(r.createdAt).toLocaleString("vi-VN")}
+                    {r.email && (
+                      <>
+                        {r.name} · <a href={`mailto:${r.email}`} className="underline">{r.email}</a> ·{" "}
+                      </>
+                    )}
+                    {r.phone && <><a href={`tel:${r.phone}`} className="underline">{r.phone}</a> · </>}{r.locale.toUpperCase()} · {new Date(r.createdAt).toLocaleString("vi-VN")}
                   </p>
-                  {r.package.startsWith("PLAN_") ? (
+                  {r.package === "SETUP" ? (
+                    <p className="mt-1 text-sm">
+                      <b>Nhờ cài giúp VaraaAi (miễn phí).</b> Gọi lại, xin bảng giá; tiệm nhận lịch trong 48 giờ kể từ khi có đủ thông tin.
+                    </p>
+                  ) : r.package.startsWith("PLAN_") ? (
                     <p className="mt-1 text-sm">
                       Nâng cấp website <b>{PLAN_LABELS[r.package] ?? r.package}</b>. Thu tiền xong, tạo mã quà tặng cho tiệm (giá sáng lập: mã bắt đầu bằng FOUNDER).
                     </p>
