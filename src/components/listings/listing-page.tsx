@@ -212,6 +212,15 @@ function Stars({ avg, count, lang }: { avg: number | null; count: number; lang: 
   );
 }
 
+function FromPrice({ l, m, service, lang }: { l: Listing; m: Market; service: string; lang: Lang }) {
+  const b = bannerFor(m, l, lang, service);
+  return b.fromPrice ? (
+    <span className="mt-0.5 block text-xs font-semibold text-[#8a6a2a]">
+      {b.fromLabel} {b.fromPrice}
+    </span>
+  ) : null;
+}
+
 function OtherSalonCard({ l, m, service, lang, rating }: { l: Listing; m: Market; service: string; lang: Lang; rating?: Rating }) {
   const t = LISTING_STRINGS[lang];
   const profile = `${lang === "vi" ? "" : `/${lang}`}${profilePath(m, l.id)}`;
@@ -302,6 +311,9 @@ function OtherSalonCard({ l, m, service, lang, rating }: { l: Listing; m: Market
 const OTHER_AREAS = { fi: "Muut alueet", en: "Other areas", vi: "Khu vực khác", de: "Weitere Stadtteile", pl: "Inne dzielnice", cs: "Další čtvrti" } as const;
 /** Cards shown in full per area; the rest of a long list is name and address only. */
 const FULL_CARDS = 25;
+/** Full cards on one page in all. Google reads only the first 2 MB of a page, and a long page is
+ * slow on a phone, so a city with many areas shows fewer per area (each area has its own page). */
+const PAGE_CARDS = 48;
 
 export async function ListingPage({ marketId, params }: { marketId: MarketId; params: ListingParams }) {
   const m = MARKETS[marketId];
@@ -322,6 +334,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
   const filled = m.areas.filter((a) => listingsFor(m, service, a).length + varaaaiSlugsFor(m, a).length > 0);
   const otherPlaces = isCity ? filled : [m.city, ...filled.filter((a) => a !== place)];
   const groups = isCity ? [...m.areas, m.city].map((a) => ({ area: a, items: others.filter((o) => o.area === a) })) : [{ area: place, items: others }];
+  const fullCards = Math.min(FULL_CARDS, Math.max(3, Math.floor(PAGE_CARDS / Math.max(1, groups.filter((g) => g.items.length > 0).length))));
   const path = (s: string, pl: string) => pagePath(m, s, pl);
   const guides = relatedGuides(kindOf(m, service), p.locale);
 
@@ -465,17 +478,18 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
                   </h3>
                 )}
                 <ul className="grid grid-cols-1 gap-4">
-                  {g.items.slice(0, FULL_CARDS).map((l) => (
+                  {g.items.slice(0, fullCards).map((l) => (
                     <OtherSalonCard key={l.id} l={l} m={m} service={service} lang={lang} rating={ratings.get(l.id)} />
                   ))}
                 </ul>
-                {g.items.length > FULL_CARDS && (
+                {g.items.length > fullCards && (
                   <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-                    {g.items.slice(FULL_CARDS).map((l) => (
+                    {g.items.slice(fullCards).map((l) => (
                       <li key={l.id}>
                         <Link href={profilePath(m, l.id)} className="block rounded-2xl border border-ink-100 bg-white px-4 py-3 hover:border-primary-200">
                           <span className="block truncate font-semibold text-ink-900">{l.name}</span>
                           <span className="block truncate text-xs text-ink-500">{l.address}</span>
+                          <FromPrice l={l} m={m} service={service} lang={lang} />
                           <Stars avg={ratings.get(l.id)?.avg ?? null} count={ratings.get(l.id)?.count ?? 0} lang={lang} />
                         </Link>
                       </li>

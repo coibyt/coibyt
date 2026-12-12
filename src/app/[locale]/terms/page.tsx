@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import { TERMS, TERMS_ENTITY } from "@/lib/terms-content";
+import { alternatesFor } from "@/lib/seo";
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  const title = `${(TERMS[locale] ?? TERMS.en).title} | VaraaAi`;
+  return { title: { absolute: title }, openGraph: { title }, alternates: alternatesFor("/terms", locale) };
+}
 
 export default async function TermsPage({
   params,

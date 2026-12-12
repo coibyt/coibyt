@@ -22,6 +22,27 @@ const nextConfig = {
   // 5-minute clone failed (Nov 2026). They live in the static folder public_html/media on the same Hostinger
   // site (https://varaaai.com/media/…, also media.varaaai.com); the pages link there through src/lib/media.ts.
   // Old links (/academy/….mp4, /social/….mp4: shared posts, social queues) are sent on to the same file.
+  async headers() {
+    const ownHost = [{ type: "host", value: "varaaai.com" }];
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+        ],
+      },
+      // Only our own address: a salon's own domain may still lose its certificate.
+      { source: "/:path*", has: ownHost, headers: [{ key: "Strict-Transport-Security", value: "max-age=31536000" }] },
+      // Pages with an account behind them can't be shown inside another site.
+      ...["", "/:locale([a-z]{2,3})"].flatMap((l) =>
+        ["business/dashboard", "account", "auth", "admin"].map((p) => ({
+          source: `${l}/${p}/:path*`,
+          headers: [{ key: "X-Frame-Options", value: "SAMEORIGIN" }],
+        })),
+      ),
+    ];
+  },
   async redirects() {
     return ["academy", "social"].map((dir) => ({
       source: `/${dir}/:file(.*\\.mp4)`,

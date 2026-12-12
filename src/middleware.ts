@@ -57,6 +57,11 @@ export default async function middleware(req: NextRequest) {
     .trim()
     .toLowerCase()
     .replace(/^www\./, "");
+  // One address for the platform: www.varaaai.com goes to varaaai.com.
+  const asked = (req.headers.get("x-forwarded-host") ?? req.headers.get("host") ?? "").split(",")[0].trim().toLowerCase();
+  if (asked === "www.varaaai.com" && !skipped && (req.method === "GET" || req.method === "HEAD")) {
+    return NextResponse.redirect(`https://varaaai.com${pathname}${req.nextUrl.search}`, 308);
+  }
   if (ESTATE_HOST.test(host)) {
     if (skipped && !/^\/estate(\/|$)/.test(pathname)) return NextResponse.next();
     const url = req.nextUrl.clone();

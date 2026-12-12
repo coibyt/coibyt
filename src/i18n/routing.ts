@@ -16,5 +16,8 @@ export const routing = defineRouting({
     "no", "da", "nl", "it", "es", "he", "hi", "id", "ms", "fil", "ar", "tr", "pt",
   ],
   defaultLocale: "vi",
+  // No automatic hreflang header: it announced all 35 languages for every page, also those a
+  // page doesn't exist in. The pages and the sitemap name their real languages themselves.
+  alternateLinks: false,
   localePrefix: "as-needed", // vi (default) has no prefix, every other locale is /en/, /fi/, etc.
 });

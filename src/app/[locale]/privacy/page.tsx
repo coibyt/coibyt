@@ -1,5 +1,13 @@
+import type { Metadata } from "next";
 import { PRIVACY } from "@/lib/privacy-content";
 import { TERMS_ENTITY } from "@/lib/terms-content";
+import { alternatesFor } from "@/lib/seo";
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  const title = `${(PRIVACY[locale] ?? PRIVACY.en).title} | VaraaAi`;
+  return { title: { absolute: title }, openGraph: { title }, alternates: alternatesFor("/privacy", locale) };
+}
 
 export default async function PrivacyPage({
   params,

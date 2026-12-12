@@ -39,6 +39,7 @@ import { headers } from "next/headers";
 import { Link } from "@/i18n/navigation";
 import { categorySlug, wikiCategory } from "@/lib/wiki";
 import { redirect } from "next/navigation";
+import { SEO_LOCALES, alternatesFor, localizedUrl } from "@/lib/seo";
 
 const EUROPE = new Set(
   "AD AL AT BA BE BG BY CH CY CZ DE DK EE ES FI FO FR GB GI GR HR HU IE IS IT LI LT LU LV MC MD ME MK MT NL NO PL PT RO RS SE SI SK SM UA VA XK".split(
@@ -58,6 +59,8 @@ export async function generateMetadata({
   return {
     title: t.meta,
     description: t.desc,
+    // Other languages show the English text, so they point to the English page.
+    alternates: { ...alternatesFor("/website", locale), canonical: localizedUrl((SEO_LOCALES as readonly string[]).includes(locale) ? locale : "en", "/website") },
     openGraph: { title: t.meta, description: t.desc },
   };
 }

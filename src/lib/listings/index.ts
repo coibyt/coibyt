@@ -851,7 +851,15 @@ export function directorySeo(m: Market, path: string, locale: string, full = tru
   const own = OWN_LANGUAGE[countryOf(m)];
   const alternates = alternatesFor(path, locale);
   return {
-    alternates: own ? { ...alternates, languages: { ...alternates?.languages, [own]: localizedUrl(own, path) } } : alternates,
+    alternates: {
+      ...alternates,
+      languages: {
+        ...alternates?.languages,
+        ...(own ? { [own]: localizedUrl(own, path) } : {}),
+        // Visitors of any other language: English, except for the salons in Vietnam.
+        ...(m.currency === "VND" ? {} : { "x-default": localizedUrl("en", path) }),
+      },
+    },
     robots: { index: full && (locale === own || (locale !== "de" && locale !== "pl" && locale !== "cs")), follow: true },
   };
 }

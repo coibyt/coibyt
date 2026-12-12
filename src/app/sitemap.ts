@@ -27,8 +27,14 @@ function latest(...dates: (Date | null | undefined)[]) {
   return t ? new Date(t) : undefined;
 }
 
-/** A page that exists in every SEO language, with its hreflang alternates. */
-function entry(path: string, priority: number, changeFrequency: Freq, lastModified?: Date, images?: (string | null)[]): Entry {
+/** A page that exists in every SEO language: one entry per language (Google wants each
+ * language version listed as a URL of its own), each with all the hreflang alternates. */
+function entry(path: string, priority: number, changeFrequency: Freq, lastModified?: Date, images?: (string | null)[]): Entry[] {
+  const e = baseEntry(path, priority, changeFrequency, lastModified, images);
+  return SEO_LOCALES.map((l) => ({ ...e, url: localizedUrl(l, path).replace(/&/g, "&amp;") }));
+}
+
+function baseEntry(path: string, priority: number, changeFrequency: Freq, lastModified?: Date, images?: (string | null)[]): Entry {
   // Next writes these into the XML verbatim, so a bare "&" between query
   // params would make the whole sitemap invalid XML.
   const url = (locale: string) => localizedUrl(locale, path).replace(/&/g, "&amp;");
@@ -43,14 +49,17 @@ function entry(path: string, priority: number, changeFrequency: Freq, lastModifi
   };
 }
 
-/** A directory page; Germany's also exist in German, Poland's in Polish and the Czech Republic's in Czech. That version,
- * the one people in the country search for, has an entry of its own: Google wants every language version listed as a URL. */
-function directoryEntries(m: Market, path: string, priority: number, freq: Freq, at?: Date): Entry[] {
-  const e = entry(path, priority, freq, at);
-  const own = OWN_LANGUAGE[countryOf(m)];
-  if (!own) return [e];
-  const all = { ...e, alternates: { languages: { ...e.alternates?.languages, [own]: localizedUrl(own, path) } } };
-  return [{ ...all, url: localizedUrl(own, path) }, all];
+/** A directory page. A city's list is listed in the country's own language, English and Vietnamese. A single salon's page
+ * only in the country's own language: thousands of short translations would crowd out the pages people search for
+ * (the other languages still work and are linked as hreflang alternates). */
+function directoryEntries(m: Market, path: string, priority: number, freq: Freq, at?: Date, ownOnly = false): Entry[] {
+  const e = baseEntry(path, priority, freq, at);
+  const country = countryOf(m);
+  const extra = OWN_LANGUAGE[country];
+  const own = extra ?? (country === "FI" ? "fi" : "vi");
+  const alternates = extra ? { languages: { ...e.alternates?.languages, [extra]: localizedUrl(extra, path) } } : e.alternates;
+  const locales = ownOnly ? [own] : [...new Set([own, "en", "vi"])];
+  return locales.map((l) => ({ ...e, url: localizedUrl(l, path), alternates }));
 }
 
 /** Template detail pages, each in the language its demo is written in, and
@@ -60,19 +69,21 @@ async function templateEntries(): Promise<Entry[]> {
   const out: Entry[] = [];
   for (const cat of new Set(all.map((t) => t.category))) {
     const slug = INDUSTRIES[cat]?.slug;
-    if (slug) out.push(entry(`/website/mau/${slug}`, 0.7, "weekly", undefined, all.filter((t) => t.category === cat).map((t) => t.preview)));
+    if (slug) out.push(...entry(`/website/mau/${slug}`, 0.7, "weekly", undefined, all.filter((t) => t.category === cat).map((t) => t.preview)));
   }
   for (const t of all) {
     const path = `/website/mau/${t.slug}`;
     const vi = t.currency === "VND";
     const langs = vi ? { vi: localizedUrl("vi", path) } : { en: localizedUrl("en", path), fi: localizedUrl("fi", path) };
-    out.push({
-      url: vi ? langs.vi! : langs.en!,
-      changeFrequency: "monthly",
-      priority: 0.6,
-      alternates: { languages: langs },
-      ...(t.preview ? { images: [absoluteUrl(t.preview)!] } : {}),
-    });
+    for (const url of Object.values(langs)) {
+      out.push({
+        url,
+        changeFrequency: "monthly",
+        priority: 0.6,
+        alternates: { languages: langs },
+        ...(t.preview ? { images: [absoluteUrl(t.preview)!] } : {}),
+      });
+    }
   }
   return out;
 }
@@ -136,19 +147,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const salonAt = latest(b.updatedAt, b.services[0]?.updatedAt, b.reviews[0]?.createdAt, postsAt, productsAt);
     newest = latest(newest, salonAt);
 
-    salonEntries.push(entry(`/b/${b.slug}`, 0.9, "daily", salonAt, [b.coverUrl, b.logoUrl]));
+    salonEntries.push(...entry(`/b/${b.slug}`, 0.9, "daily", salonAt, [b.coverUrl, b.logoUrl]));
 
     if (b.products.length > 0) {
       salonEntries.push(
-        entry(`/b/${b.slug}/products`, 0.7, "weekly", productsAt, b.products.flatMap((p) => p.images.slice(0, 1).map((i) => `/api/product-image/${i.id}`)))
+        ...entry(`/b/${b.slug}/products`, 0.7, "weekly", productsAt, b.products.flatMap((p) => p.images.slice(0, 1).map((i) => `/api/product-image/${i.id}`)))
       );
       for (const p of b.products) {
-        salonEntries.push(entry(`/b/${b.slug}/products/${p.id}`, 0.6, "weekly", p.updatedAt, p.images.map((i) => `/api/product-image/${i.id}`)));
+        salonEntries.push(...entry(`/b/${b.slug}/products/${p.id}`, 0.6, "weekly", p.updatedAt, p.images.map((i) => `/api/product-image/${i.id}`)));
       }
     }
     if (b.posts.length > 0) {
       salonEntries.push(
-        entry(`/b/${b.slug}/fanpage`, 0.7, "daily", postsAt, b.posts.flatMap((p) => p.images.map((i) => `/api/posts/images/${i.id}`)))
+        ...entry(`/b/${b.slug}/fanpage`, 0.7, "daily", postsAt, b.posts.flatMap((p) => p.images.map((i) => `/api/posts/images/${i.id}`)))
       );
     }
 
@@ -195,25 +206,25 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
 
   return [
-    entry("", 1, "daily", newest),
-    entry("/business", 0.8, "weekly"),
-    entry("/website", 0.8, "weekly"),
+    ...entry("", 1, "daily", newest),
+    ...entry("/business", 0.8, "weekly"),
+    ...entry("/website", 0.8, "weekly"),
     ...(await templateEntries()),
-    entry("/app", 0.6, "monthly"),
-    entry("/loyalty-lite", 0.7, "monthly"),
-    entry("/salon-check", 0.6, "monthly"),
-    entry("/salon-quiz", 0.7, "monthly"),
-    entry("/tools/price-list", 0.7, "monthly"),
-    entry("/tools/qr-poster", 0.7, "monthly"),
-    entry("/help/getting-started", 0.5, "monthly"),
-    entry("/academy", 0.8, "weekly"),
-    ...coursePageSlugs().map((slug) => entry(`/academy/khoa-hoc/${slug}`, 0.8, "weekly", undefined, [courseImage(slug)])),
-    ...liveLessons().map((l) => entry(`/academy/${l.slug}`, 0.6, "monthly", new Date(l.video!.published), [l.video!.poster])),
+    ...entry("/app", 0.6, "monthly"),
+    ...entry("/loyalty-lite", 0.7, "monthly"),
+    ...entry("/salon-check", 0.6, "monthly"),
+    ...entry("/salon-quiz", 0.7, "monthly"),
+    ...entry("/tools/price-list", 0.7, "monthly"),
+    ...entry("/tools/qr-poster", 0.7, "monthly"),
+    ...entry("/help/getting-started", 0.5, "monthly"),
+    ...entry("/academy", 0.8, "weekly"),
+    ...coursePageSlugs().flatMap((slug) => entry(`/academy/khoa-hoc/${slug}`, 0.8, "weekly", undefined, [courseImage(slug)])),
+    ...liveLessons().flatMap((l) => entry(`/academy/${l.slug}`, 0.6, "monthly", new Date(l.video!.published), [l.video!.poster])),
     // The Wiki: one written article per Academy lesson, only in the languages it is written in.
     ...wikiSitemap().map((e) => ({ ...e, url: e.url.replace(/&/g, "&amp;") })),
     ...(await wikiAreaSitemap()),
-    entry("/support", 0.4, "monthly"),
-    entry("/directory", 0.3, "daily", newest),
+    ...entry("/support", 0.4, "monthly"),
+    ...entry("/directory", 0.3, "daily", newest),
     // Salon directories (/salongit/…, /salon/…): only pages with enough salons to be indexed.
     ...Object.values(MARKETS).flatMap((m) =>
       serviceSlugs(m)
@@ -224,12 +235,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         ),
     ),
     // One page per directory salon (/salonki/…, /tiem/…).
-    ...Object.values(MARKETS).flatMap((m) => m.listings.flatMap((l) => directoryEntries(m, profilePath(m, l.id), 0.5, "monthly", latestCheck([l.checkedAt])))),
-    entry("/privacy", 0.2, "yearly"),
-    entry("/terms", 0.2, "yearly"),
-    ...categories.map((c) => entry(qs(c.slug), 0.8, "daily", byCategory.get(c.slug))),
-    ...[...cities].map(([city, at]) => entry(qs(undefined, city), 0.7, "daily", at)),
-    ...[...pairs].map(([p, at]) => {
+    ...Object.values(MARKETS).flatMap((m) => m.listings.flatMap((l) => directoryEntries(m, profilePath(m, l.id), 0.5, "monthly", latestCheck([l.checkedAt]), true))),
+    ...entry("/privacy", 0.2, "yearly"),
+    ...entry("/terms", 0.2, "yearly"),
+    ...categories.flatMap((c) => entry(qs(c.slug), 0.8, "daily", byCategory.get(c.slug))),
+    ...[...cities].flatMap(([city, at]) => entry(qs(undefined, city), 0.7, "daily", at)),
+    ...[...pairs].flatMap(([p, at]) => {
       const [slug, city] = p.split("|");
       return entry(qs(slug, city), 0.7, "daily", at);
     }),
