@@ -24,12 +24,15 @@ export interface WikiCategory {
   coursePages: string[];
   /** The German texts (the Academy itself has no German, so they are kept apart from the L3 fields). */
   de: Record<CategoryText, string>;
+  /** Polish and Czech, kept apart for the same reason. */
+  pl: Record<CategoryText, string>;
+  cs: Record<CategoryText, string>;
 }
 
 type CategoryText = "slug" | "name" | "title" | "blurb" | "intro" | "metaTitle";
 
-/** A chapter text in the wiki language `lang` (vi, en, fi or de). */
-export const catText = (c: WikiCategory, field: CategoryText, lang: string) => (lang === "de" ? c.de[field] : pick(c[field], lang));
+/** A chapter text in the wiki language `lang` (vi, en, fi, de, pl or cs). */
+export const catText = (c: WikiCategory, field: CategoryText, lang: string) => (lang === "de" || lang === "pl" || lang === "cs" ? c[lang][field] : pick(c[field], lang));
 
 export const WIKI_CATEGORIES: WikiCategory[] = [
   {
@@ -59,6 +62,22 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
       intro: "Diese Artikel entstehen aus den Lektionen des Nagelkurses der VaraaAi Academy. Zu jedem Thema gibt es zwei Artikel: einer erklärt, warum die Arbeit so gemacht wird, der andere führt Schritt für Schritt durch die Ausführung. Lesen, das Video auf der Seite ansehen und an Tips üben, bevor Sie an Kundinnen arbeiten.",
       metaTitle: "Nageldesign-Wissen: Gellack, Acryl, Verlängerungen",
     },
+    pl: {
+      slug: "stylizacja-paznokci",
+      name: "Paznokcie",
+      title: "Wiedza o stylizacji paznokci: hybryda, żel budujący, akryl i przedłużanie",
+      blurb: "Hybryda, zdejmowanie, żel budujący, akryl, przedłużanie, french i pielęgnacja paznokci.",
+      intro: "Artykuły powstały na podstawie lekcji kursu stylizacji paznokci VaraaAi Academy. Każdy temat ma dwie części: jedna wyjaśnia, dlaczego pracuje się właśnie tak, druga prowadzi krok po kroku. Przeczytaj, obejrzyj film na stronie i poćwicz na tipsach, zanim wykonasz zabieg u klientki.",
+      metaTitle: "Stylizacja paznokci: hybryda, akryl, przedłużanie",
+    },
+    cs: {
+      slug: "nehtova-modelaz",
+      name: "Nehty",
+      title: "Znalosti o nehtech: gel lak, stavební gel, akryl a prodlužování",
+      blurb: "Gel lak, odstranění, stavební gel, akryl, prodlužování, francouzská manikúra a péče o nehty.",
+      intro: "Články vycházejí z lekcí kurzu nehtové modeláže VaraaAi Academy. Každé téma má dvě části: jedna vysvětluje, proč se pracuje právě takto, druhá vás provede jednotlivými kroky. Přečtěte si článek, pusťte si video na stránce a postup si vyzkoušejte na tipech, než začnete pracovat na zákaznicích.",
+      metaTitle: "Nehtová modeláž: gel lak, akryl, prodlužování",
+    },
   },
   {
     id: "lash",
@@ -86,6 +105,22 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
       blurb: "Vorbereitung, Classic, Volumen, Hybrid, Lash Mapping, Auffüllen, Entfernen und Lifting.",
       intro: "Wimpernverlängerung findet direkt am Auge der Kundin statt, deshalb kommt das Wissen vor der Hand. Dieses Kapitel schreibt die Lektionen des Wimpernkurses aus: Vorbereitung, Wahl von Länge, Biegung und Stärke, der Umgang mit Kleber und die Fälle, in denen man eine Behandlung ablehnt. Zu jedem Artikel gehört das Lektionsvideo.",
       metaTitle: "Wimpern-Wissen: Classic, Volumen, Hybrid, Lifting",
+    },
+    pl: {
+      slug: "stylizacja-rzes",
+      name: "Rzęsy",
+      title: "Wiedza o rzęsach: klasyczne, objętościowe, hybrydowe i lifting",
+      blurb: "Przygotowanie, rzęsy klasyczne, objętościowe, hybrydowe, mapowanie, uzupełnianie, zdejmowanie i lifting.",
+      intro: "Stylizacja rzęs to praca tuż przy oku, dlatego wiedza musi wyprzedzać rękę. Ten dział rozwija lekcje kursu stylizacji rzęs: przygotowanie, dobór długości, skrętu i grubości, pracę z klejem oraz sytuacje, w których trzeba odmówić zabiegu. W każdym artykule jest film z lekcji.",
+      metaTitle: "Przedłużanie rzęs: klasyczne, objętościowe, hybrydowe",
+    },
+    cs: {
+      slug: "rasy",
+      name: "Řasy",
+      title: "Znalosti o řasách: klasické, objemové, hybridní a lash lifting",
+      blurb: "Příprava, klasické, objemové a hybridní řasy, mapování, doplnění, odstranění a lash lifting.",
+      intro: "S řasami se pracuje těsně u oka, proto musí znalosti předcházet ruce. Tato kapitola rozepisuje lekce kurzu řas: přípravu, volbu délky, zatočení a tloušťky, práci s lepidlem i situace, kdy je třeba ošetření odmítnout. V každém článku najdete video z lekce.",
+      metaTitle: "Prodloužení řas: klasické, objemové a hybridní",
     },
   },
   {
@@ -115,6 +150,22 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
       intro: "Ein guter Haarschnitt beginnt mit der Beratung und dem Abteilen, erst danach mit der Schere. Dieses Kapitel schreibt den Friseurkurs aus: Herrenschnitt, Fade, Bob, Stufenschnitt, Pony und Föhnen, jeweils mit dem Video der Lektion.",
       metaTitle: "Friseur-Wissen: Schnitte, Fade, Stufen, Föhnen",
     },
+    pl: {
+      slug: "fryzjerstwo",
+      name: "Włosy",
+      title: "Wiedza fryzjerska: strzyżenie damskie, męskie i modelowanie",
+      blurb: "Konsultacja, podział na sekcje, bob, cieniowanie, grzywka, fade, strzyżenie męskie i modelowanie.",
+      intro: "Dział na podstawie lekcji fryzjerskich VaraaAi Academy: konsultacja, podział na sekcje, strzyżenie damskie i męskie, fade oraz suszenie na szczotkę. Każdy temat ma część teoretyczną i praktyczną, a film z lekcji obejrzysz od razu na stronie.",
+      metaTitle: "Fryzjerstwo: strzyżenie damskie, męskie, modelowanie",
+    },
+    cs: {
+      slug: "kadernictvi",
+      name: "Vlasy",
+      title: "Kadeřnické znalosti: dámské a pánské střihy, foukání",
+      blurb: "Konzultace, rozdělení na sekce, bob, vrstvy, ofina, fade, pánské střihy a foukání.",
+      intro: "Kapitola vychází z kadeřnických lekcí VaraaAi Academy: konzultace, rozdělení vlasů na sekce, dámské a pánské střihy, fade a foukání na kulatý kartáč. Každé téma má část teoretickou a praktickou a video z lekce si pustíte přímo na stránce.",
+      metaTitle: "Kadeřnictví: dámské a pánské střihy, foukání",
+    },
   },
   {
     id: "spa",
@@ -142,6 +193,22 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
       blurb: "Hautanalyse, Gesichtsbehandlung, Gesichts- und Körpermassage, Waxing, Hand- und Fußpflege.",
       intro: "Spa-Arbeit heißt, sich um die Haut und den Körper eines anderen Menschen zu kümmern, deshalb steht am Anfang immer das Hinsehen und Nachfragen. Dieses Kapitel schreibt den Kurs Spa und Hautpflege aus: Hautanalyse, Gesichtsbehandlung, Gesichts- und Körpermassage, Waxing sowie Hand- und Fußpflege, mit den Fällen, in denen man nicht behandelt.",
       metaTitle: "Spa und Hautpflege: Gesichtsbehandlung, Massage, Waxing",
+    },
+    pl: {
+      slug: "spa-pielegnacja-skory",
+      name: "Spa i pielęgnacja skóry",
+      title: "Wiedza spa: zabiegi na twarz, masaż, depilacja woskiem i spa dłoni i stóp",
+      blurb: "Analiza skóry, zabiegi na twarz, masaż twarzy i ciała, depilacja woskiem oraz spa dłoni i stóp.",
+      intro: "Artykuły o pracy w gabinecie: analiza skóry, zabieg na twarz, masaż twarzy i ciała, depilacja woskiem oraz spa dłoni i stóp. Każdy temat wyjaśnia powody, kolejne kroki i przeciwwskazania, a film z lekcji VaraaAi Academy jest na tej samej stronie.",
+      metaTitle: "Spa: zabiegi na twarz, masaż i depilacja woskiem",
+    },
+    cs: {
+      slug: "spa-pece-o-plet",
+      name: "Spa a péče o pleť",
+      title: "Znalosti spa: ošetření pleti, masáž, depilace voskem a péče o ruce a nohy",
+      blurb: "Analýza pleti, ošetření pleti, masáž obličeje a těla, depilace voskem a spa pro ruce a nohy.",
+      intro: "Články o práci v kabině: analýza pleti, ošetření pleti, masáž obličeje a těla, depilace voskem a spa pro ruce a nohy. Každé téma vysvětluje důvody, jednotlivé kroky i kontraindikace a video z lekce VaraaAi Academy najdete na stejné stránce.",
+      metaTitle: "Spa: ošetření pleti, masáž a depilace voskem",
     },
   },
   {
@@ -171,6 +238,22 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
       intro: "Ein sauberes, sicheres Studio hält Kundinnen länger als jede Aktion. Dieses Kapitel schreibt die Lektionen zu Hygiene und Sicherheit aus: Instrumente nach jeder Kundin, Händewaschen und Handschuhe, Allergien auf Chemikalien, wann man nicht behandelt und was bei einem Zwischenfall zu tun ist. Die Vorschriften unterscheiden sich je nach Land und Stadt, fragen Sie deshalb bei der zuständigen Behörde nach.",
       metaTitle: "Hygiene und Sicherheit im Nagel-, Wimpern- und Kosmetikstudio",
     },
+    pl: {
+      slug: "higiena-bezpieczenstwo",
+      name: "Higiena i bezpieczeństwo",
+      title: "Higiena i bezpieczeństwo w salonie kosmetycznym",
+      blurb: "Mycie rąk, rękawiczki, dezynfekcja narzędzi, sprzątanie, alergie i pierwsza pomoc.",
+      intro: "Higiena to podstawa każdego zabiegu. W tym dziale przeczytasz o myciu rąk i rękawiczkach, dezynfekcji narzędzi, sprzątaniu salonu, reakcjach alergicznych, sytuacjach, w których zabiegu nie wolno wykonać, oraz pierwszej pomocy. Zawsze stosuj się do przepisów obowiązujących w miejscu pracy.",
+      metaTitle: "Higiena i bezpieczeństwo w salonie kosmetycznym",
+    },
+    cs: {
+      slug: "hygiena-bezpecnost",
+      name: "Hygiena a bezpečnost",
+      title: "Hygiena a bezpečnost v kosmetickém salonu",
+      blurb: "Mytí rukou, rukavice, dezinfekce nástrojů, úklid, alergie a první pomoc.",
+      intro: "Hygiena je základem každého ošetření. V této kapitole se dočtete o mytí rukou a rukavicích, dezinfekci nástrojů, úklidu salonu, alergických reakcích, o situacích, kdy se ošetření dělat nesmí, a o první pomoci. Vždy se řiďte předpisy platnými v místě, kde pracujete.",
+      metaTitle: "Hygiena a bezpečnost v kosmetickém salonu",
+    },
   },
   {
     id: "salon",
@@ -198,6 +281,22 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
       blurb: "Salon bei VaraaAi einrichten, Leistungen, Team, Kalender, Kasse, Umsatz und Lager.",
       intro: "Ein Kapitel für Saloninhaber: den Salon online bringen, damit rund um die Uhr gebucht werden kann, Leistungen, Team und Öffnungszeiten einrichten und den Alltag mit Kalender, Kasse, Umsatz und Lager führen. Die Artikel folgen den Lektionen für Inhaber in der VaraaAi Academy und zeigen jeden Schritt in der kostenlosen Software VaraaAi.",
       metaTitle: "Salonmanagement: Termine, Team, Umsatz",
+    },
+    pl: {
+      slug: "zarzadzanie-salonem",
+      name: "Zarządzanie salonem",
+      title: "Zarządzanie salonem: kalendarz, pracownicy, klienci i przychody",
+      blurb: "Rejestracja, usługi, kalendarz wizyt, zespół, klienci, magazyn, rozliczenia i raporty.",
+      intro: "Praktyczne instrukcje prowadzenia salonu w VaraaAi: od rejestracji, usług i godzin otwarcia po kalendarz wizyt, zespół, bazę klientów, magazyn, rozliczenia i raporty. Każdy artykuł pokazuje kolejne kroki na ekranie i zawiera film z lekcji.",
+      metaTitle: "Zarządzanie salonem: kalendarz, klienci, przychody",
+    },
+    cs: {
+      slug: "sprava-salonu",
+      name: "Správa salonu",
+      title: "Správa salonu: kalendář, zaměstnanci, klienti a tržby",
+      blurb: "Registrace, služby, kalendář rezervací, tým, klienti, sklad, platby a přehledy.",
+      intro: "Praktické návody k vedení salonu ve VaraaAi: od registrace, služeb a otevírací doby po kalendář rezervací, tým, databázi klientů, sklad, platby a přehledy. Každý článek ukazuje jednotlivé kroky na obrazovce a obsahuje video z lekce.",
+      metaTitle: "Správa salonu: kalendář, klienti a tržby",
     },
   },
   {
@@ -227,6 +326,22 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
       intro: "Neue Kundinnen kommen über viele Wege: Google, Facebook, das Plakat an der Tür, die Empfehlung einer Stammkundin. Dieses Kapitel zeigt, was ein kleiner Salon selbst tun kann: den Buchungslink teilen, QR-Plakate drucken, eine Preisliste erstellen, eine Website öffnen, Treuekarten ausgeben, Gutscheine verkaufen und Kundinnen per E-Mail erreichen.",
       metaTitle: "Salonmarketing: Neukunden und Kundenbindung",
     },
+    pl: {
+      slug: "marketing-salonu",
+      name: "Marketing i lojalność",
+      title: "Marketing salonu: opinie, karty lojalnościowe, strona i e-maile",
+      blurb: "Link do rezerwacji, cennik, opinie, karty stałego klienta, karty podarunkowe, e-maile i strona.",
+      intro: "Jak zdobywać nowych klientów i sprawić, by wracali: link do rezerwacji, kod QR, cennik, opinie w Google, karty lojalnościowe i podarunkowe, e-maile oraz własna strona salonu. Każdy artykuł opisuje kolejne kroki i zawiera film z lekcji VaraaAi Academy.",
+      metaTitle: "Marketing salonu: opinie, lojalność, strona",
+    },
+    cs: {
+      slug: "marketing-salonu",
+      name: "Marketing a věrnost",
+      title: "Marketing salonu: recenze, věrnostní karty, web a e-maily",
+      blurb: "Odkaz na rezervace, ceník, recenze, věrnostní karty, dárkové poukazy, e-maily a web.",
+      intro: "Jak získat nové klienty a jak zařídit, aby se vraceli: odkaz na rezervace, QR kód, ceník, recenze na Googlu, věrnostní karty a dárkové poukazy, e-maily a vlastní web salonu. Každý článek popisuje jednotlivé kroky a obsahuje video z lekce VaraaAi Academy.",
+      metaTitle: "Marketing salonu: recenze, věrnost a web",
+    },
   },
   {
     id: "booking",
@@ -254,6 +369,22 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
       blurb: "Salon finden, buchen, Termin ändern oder absagen, Nachrichten, Kundenkarten und Gutscheine.",
       intro: "Ein Kapitel für Kundinnen und Kunden: einen Salon in der Nähe finden, Nägel, Haare, Wimpern oder Spa in einer Minute buchen, Termine prüfen und absagen, dem Salon schreiben sowie Kundenkarten und Gutscheine nutzen. Zu jedem Artikel gehört ein Video, aufgenommen auf den echten Bildschirmen.",
       metaTitle: "Beauty-Termine online buchen",
+    },
+    pl: {
+      slug: "jak-rezerwowac",
+      name: "Rezerwacja wizyt",
+      title: "Jak zarezerwować wizytę w salonie online",
+      blurb: "Wyszukiwanie salonu, rezerwacja, odwołanie wizyty, konto, czat, opinie i karty podarunkowe.",
+      intro: "Przewodnik dla klientów salonów: jak znaleźć salon i zarezerwować wizytę, sprawdzić lub odwołać rezerwację, napisać do salonu, wystawić opinię, zbierać punkty i kupić kartę podarunkową. Każdy artykuł prowadzi krok po kroku i zawiera film.",
+      metaTitle: "Rezerwacja wizyty w salonie online: przewodnik",
+    },
+    cs: {
+      slug: "jak-rezervovat",
+      name: "Rezervace termínů",
+      title: "Jak si online rezervovat termín v salonu",
+      blurb: "Hledání salonu, rezervace, zrušení termínu, účet, chat, recenze a dárkové poukazy.",
+      intro: "Průvodce pro zákazníky salonů: jak najít salon a rezervovat si termín, zkontrolovat nebo zrušit rezervaci, napsat salonu, ohodnotit návštěvu, sbírat body a koupit dárkový poukaz. Každý článek vás provede krok za krokem a obsahuje video.",
+      metaTitle: "Online rezervace termínu v salonu: průvodce",
     },
   },
   {
@@ -283,6 +414,22 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
       intro: "Ein Kapitel für alle, die Beauty-Behandlungen buchen: welcher Wimpernstil und welche Biegung zu Ihren Augen passt, wie sich Gel von BIAB unterscheidet, warum Gelnägel sich lösen und wie man Wimpern und Brauen zu Hause pflegt. Die Artikel beruhen auf dem kurzen Kurs des Salons Moja Beauty in Helsinki in der VaraaAi Academy, jeweils mit Video.",
       metaTitle: "Tipps zu Wimpern, Nägeln und Brauen",
     },
+    pl: {
+      slug: "porady-kosmetyczne",
+      name: "Porady kosmetyczne",
+      title: "Porady kosmetyczne: rzęsy, paznokcie i brwi",
+      blurb: "Wybór rzęs i paznokci, pielęgnacja po zabiegu i odpowiedzi na częste pytania.",
+      intro: "Krótkie i konkretne porady dla osób, które chodzą do salonu: jak wybrać rzęsy i kształt paznokci, jak przygotować się do wizyty, jak dbać o efekt w domu i kiedy lepiej zrezygnować z zabiegu. Artykuły powstały na podstawie filmów salonu Moja Beauty w Helsinkach.",
+      metaTitle: "Porady kosmetyczne: rzęsy, paznokcie i brwi",
+    },
+    cs: {
+      slug: "tipy-pro-krasu",
+      name: "Tipy pro krásu",
+      title: "Tipy pro krásu: řasy, nehty a obočí",
+      blurb: "Výběr řas a nehtů, péče po ošetření a odpovědi na časté otázky.",
+      intro: "Krátké a konkrétní rady pro všechny, kdo chodí do salonu: jak vybrat řasy a tvar nehtů, jak se připravit na návštěvu, jak o výsledek pečovat doma a kdy je lepší ošetření vynechat. Články vycházejí z videí salonu Moja Beauty v Helsinkách.",
+      metaTitle: "Tipy pro krásu: řasy, nehty a obočí",
+    },
   },
   {
     id: "website",
@@ -310,6 +457,22 @@ export const WIKI_CATEGORIES: WikiCategory[] = [
       blurb: "Kostenlose Vorlage wählen, eingebaute Funktionen und die Website für Immobilienmakler.",
       intro: "Schritt-für-Schritt-Anleitungen zu den Website-Vorlagen von VaraaAi: die passende Vorlage wählen, die Website in wenigen Minuten online bringen, die eingebauten Funktionen nutzen und eine Maklerwebsite mit Objekten, Anfragenverteilung und Provision betreiben.",
       metaTitle: "Website-Anleitung: Vorlage einrichten und nutzen",
+    },
+    pl: {
+      slug: "strona-internetowa",
+      name: "Strona internetowa",
+      title: "Strona internetowa dla firmy: poradnik krok po kroku",
+      blurb: "Wybór szablonu, rezerwacje online, usługi, sklep i strony dla różnych branż.",
+      intro: "Poradnik tworzenia strony firmowej w VaraaAi: wybór szablonu, rezerwacje online, lista usług, sklep oraz przykłady dla salonów, gabinetów, restauracji i innych branż. Każdy artykuł opisuje kolejne kroki.",
+      metaTitle: "Strona internetowa dla firmy krok po kroku",
+    },
+    cs: {
+      slug: "pruvodce-webem",
+      name: "Průvodce webem",
+      title: "Web pro firmu: průvodce krok za krokem",
+      blurb: "Výběr šablony, online rezervace, služby, obchod a weby pro různé obory.",
+      intro: "Průvodce tvorbou firemního webu ve VaraaAi: výběr šablony, online rezervace, seznam služeb, obchod a příklady pro salony, ordinace, restaurace a další obory. Každý článek popisuje jednotlivé kroky.",
+      metaTitle: "Web pro firmu krok za krokem",
     },
   },
 ];

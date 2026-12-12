@@ -5,7 +5,7 @@ import { ArrowRight, ChevronRight, GraduationCap, Search, Store } from "lucide-r
 import { Link } from "@/i18n/navigation";
 import { pick } from "@/lib/academy/types";
 import { SITE, absoluteUrl, jsonLd, localizedUrl } from "@/lib/seo";
-import { categorySlug, contentLocale, latestArticles, liveCategories, searchArticles, sectionAlternates, wikiArticles, wikiPath } from "@/lib/wiki";
+import { categorySlug, contentLocale, englishChapters, latestArticles, liveCategories, searchArticles, sectionAlternates, wikiArticles, wikiPath } from "@/lib/wiki";
 import { liveAreaPosts } from "@/lib/wiki-areas";
 import { AREA_HUB_SLUG, AREA_STRINGS } from "@/lib/wiki-areas/types";
 import { AreaPostCard } from "@/components/wiki/area-views";
@@ -49,8 +49,9 @@ export default async function WikiHubPage({ params, searchParams }: { params: Pa
   const latest = latestArticles(locale);
   const chapters = liveCategories(locale);
   // The area posts are written in vi, en and fi only.
-  const areaLang = lang === "de" ? null : lang;
+  const areaLang = lang === "vi" || lang === "en" || lang === "fi" ? lang : null;
   const areaPosts = areaLang ? await liveAreaPosts(areaLang, 3) : [];
+  const inEnglish = englishChapters(locale);
   const picked = named(all, FEATURED);
   const featured = [...picked, ...latest.filter((a) => !picked.includes(a))].slice(0, 4);
   const cover = featured[0];
@@ -213,6 +214,20 @@ export default async function WikiHubPage({ params, searchParams }: { params: Pa
                 </li>
               ))}
             </ul>
+            {inEnglish.length > 0 && (
+              <div className="mt-6">
+                <p className="text-[15px] text-ink-400">{s.moreEnglish}</p>
+                <ul className="mt-3 flex flex-wrap gap-2">
+                  {inEnglish.map((c) => (
+                    <li key={c.id}>
+                      <Link href={`/wiki/${categorySlug(c, locale)}`} hrefLang="en" className="inline-flex rounded-full bg-white px-4 py-2 text-sm font-semibold text-ink-700 ring-1 ring-ink-100 hover:ring-primary-200">
+                        {catText(c, "name", "en")}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </section>
 
           {/* newest on the left, where to start on the right */}

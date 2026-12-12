@@ -7,7 +7,7 @@
  * (no database). Text fields accept two inline marks: **bold** and
  * [label](/path or https://…). */
 
-export type WikiLocale = "vi" | "en" | "fi" | "de";
+export type WikiLocale = "vi" | "en" | "fi" | "de" | "pl" | "cs";
 
 export type WikiCategoryId = "nail" | "lash" | "hair" | "spa" | "safety" | "salon" | "marketing" | "booking" | "tips" | "website";
 

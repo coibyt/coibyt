@@ -62,7 +62,7 @@ export function wikiLlmsLines(): string[] {
   if (!locales.length) return [];
   // English first when it exists (llms.txt is written in English), then Vietnamese, where every article starts.
   const order = [...locales].sort((a, b) => (a === "en" ? -1 : b === "en" ? 1 : a === "vi" ? -1 : b === "vi" ? 1 : 0));
-  const names: Record<string, string> = { vi: "Vietnamese", en: "English", fi: "Finnish", de: "German" };
+  const names: Record<string, string> = { vi: "Vietnamese", en: "English", fi: "Finnish", de: "German", pl: "Polish", cs: "Czech" };
   const lines = [
     "## VaraaAi Wiki (knowledge base)",
     "Long-form articles written from the VaraaAi Academy lessons: nail, lash, hair and spa craft, salon hygiene and safety, salon management and marketing, and how customers book. Each article has step-by-step instructions, pictures, an FAQ and the lesson video.",

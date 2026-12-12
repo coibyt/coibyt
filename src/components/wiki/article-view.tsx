@@ -33,8 +33,8 @@ export function ArticleView({ article }: { article: WikiArticle }) {
   const coursePage = lesson ? courseSeoById(lesson.course)?.slug : null;
   const howTo = article.howTo;
   const howToId = howTo?.id ?? "cac-buoc";
-  // The lesson's own safety note exists in vi/en/fi; a German article carries its caveats in its own text.
-  const notice = lesson?.notice && lang !== "de" ? pick(lesson.notice, lang) : null;
+  // The lesson's own safety note exists in vi/en/fi; a German, Polish or Czech article carries its caveats in its own text.
+  const notice = lesson?.notice && !["de", "pl", "cs"].includes(lang) ? pick(lesson.notice, lang) : null;
   const isCraft = ["nail", "lash", "hair", "spa", "safety"].includes(article.category);
 
   // Table of contents in reading order: the sections, with the steps where they sit.

@@ -64,7 +64,7 @@ export function CategoryView({ category, locale }: { category: WikiCategory; loc
               {courses.map((c) => (
                 <li key={c.slug}>
                   <Link href={`/academy/khoa-hoc/${c.slug}`} className="group flex h-full items-center gap-3 rounded-2xl bg-white/[0.07] p-4 ring-1 ring-white/15 transition hover:bg-white/[0.12] hover:ring-[#e8d3a6]/60">
-                    <span className="min-w-0 flex-1 text-[15px] font-bold leading-snug">{pick(c.metaTitle, lang === "de" ? "en" : lang)}</span>
+                    <span className="min-w-0 flex-1 text-[15px] font-bold leading-snug">{pick(c.metaTitle, ["de", "pl", "cs"].includes(lang) ? "en" : lang)}</span>
                     <ArrowRight className="h-4 w-4 shrink-0 text-[#e8d3a6]" aria-hidden />
                   </Link>
                 </li>

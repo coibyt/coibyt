@@ -3,7 +3,7 @@ import { catText } from "@/lib/wiki/categories";
 import { notFound, permanentRedirect } from "next/navigation";
 import { pick } from "@/lib/academy/types";
 import { SITE, absoluteUrl, faqJsonLd, jsonLd, localizedUrl, metaDescription } from "@/lib/seo";
-import { articleAlternates, articleVideo, categoryArticles, categorySlug, contentLocale, findArticle, findCategory, sectionAlternates, slugInLocale, wikiCategory, wikiPath } from "@/lib/wiki";
+import { articleAlternates, articleVideo, categoryArticles, categorySlug, chapterLocale, contentLocale, findArticle, findCategory, sectionAlternates, slugInLocale, wikiCategory, wikiLocales, wikiPath } from "@/lib/wiki";
 import { wikiStrings } from "@/lib/wiki/strings";
 import { ArticleView } from "@/components/wiki/article-view";
 import { CategoryView } from "@/components/wiki/category-view";
@@ -33,13 +33,14 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
 
   const category = findCategory(locale, slug);
   if (category) {
+    const lang = chapterLocale(locale, category.id);
     const title = `${catText(category, "metaTitle", lang)} | VaraaAi Wiki`;
     const description = metaDescription(catText(category, "intro", lang), 158);
     const image = { url: absoluteUrl(category.image)!, width: 1600, height: 900, alt: catText(category, "title", lang) };
     return {
       title: { absolute: title },
       description,
-      alternates: sectionAlternates(locale, (l) => `/wiki/${catText(category, "slug", l)}`),
+      alternates: sectionAlternates(lang, (l) => `/wiki/${catText(category, "slug", l)}`, wikiLocales().filter((l) => chapterLocale(l, category.id) === l)),
       openGraph: { title, description, url: localizedUrl(lang, `/wiki/${categorySlug(category, locale)}`), siteName: "VaraaAi", type: "website", images: [image] },
       twitter: { card: "summary_large_image", title, description, images: [image.url] },
     };
@@ -98,7 +99,9 @@ export default async function WikiSlugPage({ params }: { params: Params }) {
 
   const category = findCategory(locale, slug);
   if (category) {
-    const articles = categoryArticles(locale, category.id);
+    // A chapter not written in the visitor's language yet is shown in English.
+    const lang = chapterLocale(locale, category.id);
+    const articles = categoryArticles(lang, category.id);
     if (!articles.length) notFound();
     const url = localizedUrl(lang, `/wiki/${categorySlug(category, locale)}`);
     const pageLd = {
@@ -122,7 +125,7 @@ export default async function WikiSlugPage({ params }: { params: Params }) {
       <>
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(pageLd)} />
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(crumbs)} />
-        <CategoryView category={category} locale={locale} />
+        <CategoryView category={category} locale={lang} />
       </>
     );
   }

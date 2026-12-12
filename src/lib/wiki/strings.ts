@@ -1,4 +1,4 @@
-/** Interface text of the Wiki pages (vi / en / fi; other languages read English). */
+/** Interface text of the Wiki pages (vi / en / fi / de / pl / cs; other languages read English). */
 
 const vi = {
   nav: "Wiki làm đẹp",
@@ -19,6 +19,7 @@ const vi = {
   featured: "Bài nổi bật",
   chapters: "Chuyên mục",
   chaptersLead: "Chọn nghề hoặc công việc bạn đang quan tâm.",
+  moreEnglish: "Các chuyên mục bằng tiếng Anh:",
   latest: "Bài viết mới nhất",
   startHere: "Nên đọc trước",
   startHereLead: "Những bài nền tảng cho người mới vào nghề, theo thứ tự nên đọc.",
@@ -88,6 +89,7 @@ const en: Strings = {
   featured: "Featured",
   chapters: "Chapters",
   chaptersLead: "Pick the craft or the job you care about.",
+  moreEnglish: "More chapters in English:",
   latest: "Latest articles",
   startHere: "Start here",
   startHereLead: "The foundations for newcomers, in the order to read them.",
@@ -155,6 +157,7 @@ const fi: Strings = {
   featured: "Nostot",
   chapters: "Osiot",
   chaptersLead: "Valitse ala tai työ, joka kiinnostaa.",
+  moreEnglish: "Lisää osioita englanniksi:",
   latest: "Uusimmat artikkelit",
   startHere: "Aloita näistä",
   startHereLead: "Perusasiat alalle tulevalle, lukujärjestyksessä.",
@@ -222,6 +225,7 @@ const de: Strings = {
   featured: "Empfohlen",
   chapters: "Kapitel",
   chaptersLead: "Wählen Sie das Handwerk oder die Aufgabe, die Sie interessiert.",
+  moreEnglish: "Weitere Kapitel auf Englisch:",
   latest: "Neueste Artikel",
   startHere: "Hier anfangen",
   startHereLead: "Die Grundlagen für Neueinsteiger, in der Reihenfolge zum Lesen.",
@@ -270,13 +274,155 @@ const de: Strings = {
   readArticleBody: "Zu dieser Lektion gibt es im Wiki einen ausführlichen Artikel mit Bildern und Antworten auf häufige Fragen.",
 };
 
+/** "1 artykuł / 2 artykuły / 5 artykułów": Polish and Czech count in three forms. */
+const plural = (n: number, one: string, few: string, many: string, lang: "pl" | "cs") => {
+  const form = new Intl.PluralRules(lang).select(n);
+  return `${n} ${form === "one" ? one : form === "few" ? few : many}`;
+};
+
+const pl: Strings = {
+  nav: "Wiki urody",
+  home: "Strona główna",
+  wiki: "Wiki",
+  hubTitle: "Wiki o urodzie i prowadzeniu salonu",
+  hubLead:
+    "Porady o paznokciach, rzęsach i brwiach oraz przewodnik po rezerwacji wizyt online, spisane na podstawie lekcji VaraaAi Academy. W każdym artykule jest film z lekcji.",
+  hubMetaTitle: "VaraaAi Wiki: paznokcie, rzęsy, brwi i rezerwacja wizyt",
+  hubMetaDescription:
+    "Bezpłatne artykuły o paznokciach, przedłużaniu rzęs, brwiach i pielęgnacji po zabiegu oraz poradniki rezerwacji online. W każdym film VaraaAi Academy.",
+  searchLabel: "Szukaj artykułu",
+  searchPlaceholder: "Szukaj, np. hybryda, rzęsy klasyczne…",
+  searchButton: "Szukaj",
+  searchResults: (n, q) => `${plural(n, "artykuł", "artykuły", "artykułów", "pl")} dla „${q}”`,
+  searchNone: (q) => `Nie ma jeszcze artykułu dla „${q}”. Wpisz krótsze słowo albo wybierz dział poniżej.`,
+  searchClear: "Pokaż wszystkie artykuły",
+  featured: "Polecane",
+  chapters: "Działy",
+  chaptersLead: "Wybierz temat, który Cię interesuje.",
+  moreEnglish: "Więcej działów po angielsku:",
+  latest: "Najnowsze artykuły",
+  startHere: "Zacznij tutaj",
+  startHereLead: "Najważniejsze artykuły na początek.",
+  allIn: (name) => `Wszystkie artykuły: ${name}`,
+  seeAll: "Zobacz wszystkie",
+  articles: (n) => plural(n, "artykuł", "artykuły", "artykułów", "pl"),
+  minutes: (n) => `${n} min czytania`,
+  videoMinutes: (t) => `Film ${t}`,
+  updated: "Aktualizacja",
+  theory: "Teoria",
+  practice: "Praktyka",
+  by: "Opracowanie",
+  byName: "Redakcja VaraaAi Academy",
+  takeaways: "Najważniejsze w skrócie",
+  toc: "W tym artykule",
+  videoTitle: "Film z lekcji",
+  videoNote: "To oryginalna lekcja VaraaAi Academy. Naciśnij, aby obejrzeć ją na tej stronie.",
+  videoLang: (lang) => (lang === "vi" ? "Komentarz po wietnamsku" : lang === "fi" ? "Komentarz po fińsku" : "Komentarz po angielsku"),
+  supplies: "Co przygotować",
+  step: "Krok",
+  faq: "Częste pytania",
+  sources: "Źródła",
+  notice: "Uwaga",
+  disclaimer:
+    "Artykuł służy do nauki. Nie zastępuje szkolenia pod okiem instruktora ani uprawnień zawodowych. Stosuj się do zaleceń producenta i przepisów obowiązujących w miejscu pracy.",
+  lessonCtaTitle: "Dokończ tę lekcję w Academy",
+  lessonCtaBody: "Obejrzyj cały film, rozwiąż krótki quiz i zapisz postępy. Bezpłatnie.",
+  lessonCta: "Otwórz lekcję",
+  courseCta: "Zobacz cały kurs",
+  tryTitle: "Prowadź salon z VaraaAi, bezpłatnie",
+  tryBody: "Rezerwacje online całą dobę, automatyczne przypomnienia, karty lojalnościowe i podarunkowe oraz własna strona salonu. Bez karty płatniczej.",
+  tryCta: "Utwórz stronę rezerwacji",
+  bookTitle: "Znajdź salon i zarezerwuj w minutę",
+  bookBody: "Zobacz wolne terminy, zarezerwuj bez dzwonienia i otrzymaj przypomnienie przed wizytą.",
+  bookCta: "Znajdź salon w pobliżu",
+  related: "Podobne artykuły",
+  prev: "Poprzedni",
+  next: "Następny",
+  pairTheory: "Przeczytaj teorię tego tematu",
+  pairPractice: "Przeczytaj praktykę krok po kroku",
+  courseOf: "Kursy w Academy",
+  inChapter: "Artykuły w tym dziale",
+  keywords: "Słowa kluczowe",
+  academyImageAlt: "Narzędzia do paznokci, rzęs, włosów i spa wokół otwartego notesu na marmurowym stole",
+  readArticle: "Przeczytaj cały artykuł",
+  readArticleBody: "Ta lekcja ma w Wiki pełny artykuł ze zdjęciami i odpowiedziami na częste pytania.",
+};
+
+const cs: Strings = {
+  nav: "Wiki o kráse",
+  home: "Úvod",
+  wiki: "Wiki",
+  hubTitle: "Wiki o kráse a vedení salonu",
+  hubLead:
+    "Rady o nehtech, řasách a obočí a průvodce online rezervací, sepsané podle lekcí VaraaAi Academy. V každém článku najdete video z lekce.",
+  hubMetaTitle: "VaraaAi Wiki: nehty, řasy, obočí a rezervace termínů",
+  hubMetaDescription:
+    "Bezplatné články o nehtech, prodloužení řas, obočí a péči po ošetření a návody k online rezervaci termínů. V každém článku je video VaraaAi Academy.",
+  searchLabel: "Hledat článek",
+  searchPlaceholder: "Hledejte, např. gel lak, klasické řasy…",
+  searchButton: "Hledat",
+  searchResults: (n, q) => `${plural(n, "článek", "články", "článků", "cs")} pro „${q}“`,
+  searchNone: (q) => `Pro „${q}“ zatím nemáme žádný článek. Zkuste kratší slovo nebo vyberte kapitolu níže.`,
+  searchClear: "Zobrazit všechny články",
+  featured: "Doporučujeme",
+  chapters: "Kapitoly",
+  chaptersLead: "Vyberte téma, které vás zajímá.",
+  moreEnglish: "Další kapitoly v angličtině:",
+  latest: "Nejnovější články",
+  startHere: "Začněte zde",
+  startHereLead: "Nejdůležitější články pro začátek.",
+  allIn: (name) => `Všechny články: ${name}`,
+  seeAll: "Zobrazit vše",
+  articles: (n) => plural(n, "článek", "články", "článků", "cs"),
+  minutes: (n) => `${n} min čtení`,
+  videoMinutes: (t) => `Video ${t}`,
+  updated: "Aktualizováno",
+  theory: "Teorie",
+  practice: "Praxe",
+  by: "Připravila",
+  byName: "Redakce VaraaAi Academy",
+  takeaways: "To nejdůležitější ve zkratce",
+  toc: "V tomto článku",
+  videoTitle: "Video z lekce",
+  videoNote: "Toto je původní lekce VaraaAi Academy. Klepnutím ji přehrajete přímo na stránce.",
+  videoLang: (lang) => (lang === "vi" ? "Komentář ve vietnamštině" : lang === "fi" ? "Komentář ve finštině" : "Komentář v angličtině"),
+  supplies: "Co si připravit",
+  step: "Krok",
+  faq: "Časté otázky",
+  sources: "Zdroje",
+  notice: "Upozornění",
+  disclaimer:
+    "Článek slouží ke studiu. Nenahrazuje školení pod vedením lektora ani odbornou způsobilost. Řiďte se pokyny výrobce a předpisy platnými v místě, kde pracujete.",
+  lessonCtaTitle: "Pokračujte v lekci v Academy",
+  lessonCtaBody: "Podívejte se na celé video, vyplňte krátký kvíz a uložte si postup. Zdarma.",
+  lessonCta: "Otevřít lekci",
+  courseCta: "Zobrazit celý kurz",
+  tryTitle: "Veďte salon s VaraaAi, zdarma",
+  tryBody: "Online rezervace 24 hodin denně, automatická připomenutí, věrnostní karty, dárkové poukazy a vlastní web salonu. Bez platební karty.",
+  tryCta: "Vytvořit rezervační stránku",
+  bookTitle: "Najděte salon a rezervujte za minutu",
+  bookBody: "Uvidíte skutečně volné termíny, rezervujete bez telefonování a před návštěvou dostanete připomenutí.",
+  bookCta: "Najít salon v okolí",
+  related: "Související články",
+  prev: "Předchozí",
+  next: "Další",
+  pairTheory: "Přečíst teorii k tomuto tématu",
+  pairPractice: "Přečíst praxi krok za krokem",
+  courseOf: "Kurzy v Academy",
+  inChapter: "Články v této kapitole",
+  keywords: "Klíčová slova",
+  academyImageAlt: "Nástroje na nehty, řasy, vlasy a spa kolem otevřeného zápisníku na mramorovém stole",
+  readArticle: "Přečíst celý článek",
+  readArticleBody: "K této lekci je ve Wiki celý článek s obrázky a odpověďmi na časté otázky.",
+};
+
 export type WikiStrings = Strings;
 
-export const wikiStrings = (locale: string): Strings => (locale === "vi" ? vi : locale === "fi" ? fi : locale === "de" ? de : en);
+export const wikiStrings = (locale: string): Strings => (locale === "vi" ? vi : locale === "fi" ? fi : locale === "de" ? de : locale === "pl" ? pl : locale === "cs" ? cs : en);
 
 /** "26 tháng 11, 2026" / "26 November 2026" / "26.11.2026". */
 export function wikiDate(iso: string, locale: string) {
   const d = new Date(`${iso}T12:00:00Z`);
-  const tag = locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : locale === "de" ? "de-DE" : "en-GB";
+  const tag = locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : locale === "de" ? "de-DE" : locale === "pl" ? "pl-PL" : locale === "cs" ? "cs-CZ" : "en-GB";
   return new Intl.DateTimeFormat(tag, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(d);
 }

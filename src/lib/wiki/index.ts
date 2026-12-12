@@ -5,6 +5,8 @@ import { VI_ARTICLES } from "@/content/wiki/vi";
 import { EN_ARTICLES } from "@/content/wiki/en";
 import { FI_ARTICLES } from "@/content/wiki/fi";
 import { DE_ARTICLES } from "@/content/wiki/de";
+import { PL_ARTICLES } from "@/content/wiki/pl";
+import { CS_ARTICLES } from "@/content/wiki/cs";
 import { findLesson, lessonsOfCourse, videoFor } from "@/lib/academy";
 import { pick } from "@/lib/academy/types";
 import { localizedUrl } from "@/lib/seo";
@@ -12,10 +14,10 @@ import { WIKI_CATEGORIES, wikiCategory, type WikiCategory, catText } from "@/lib
 import type { WikiArticle, WikiCategoryId, WikiLocale } from "@/lib/wiki/types";
 import { WEBSITE_GUIDES } from "@/lib/wiki/guides";
 
-const BY_LOCALE: Record<WikiLocale, WikiArticle[]> = { vi: VI_ARTICLES, en: EN_ARTICLES, fi: FI_ARTICLES, de: DE_ARTICLES };
+const BY_LOCALE: Record<WikiLocale, WikiArticle[]> = { vi: VI_ARTICLES, en: EN_ARTICLES, fi: FI_ARTICLES, de: DE_ARTICLES, pl: PL_ARTICLES, cs: CS_ARTICLES };
 
-/** The languages the wiki is written in (German too, although the rest of the site's SEO pages are vi/en/fi). */
-export const WIKI_LANGS: WikiLocale[] = ["vi", "en", "fi", "de"];
+/** The languages the wiki is written in (German, Polish and Czech too, although most of the site's SEO pages are vi/en/fi). */
+export const WIKI_LANGS: WikiLocale[] = ["vi", "en", "fi", "de", "pl", "cs"];
 
 const isWikiLocale = (l: string): l is WikiLocale => (WIKI_LANGS as string[]).includes(l);
 
@@ -42,17 +44,30 @@ export const wikiArticles = (locale: string) => [...BY_LOCALE[contentLocale(loca
 /** Newest first (by the date the article was last revised, then curriculum order). */
 export const latestArticles = (locale: string) => wikiArticles(locale).sort((a, b) => b.updated.localeCompare(a.updated) || b.published.localeCompare(a.published));
 
-export const findArticle = (locale: string, slug: string) => BY_LOCALE[contentLocale(locale)].find((a) => a.slug === slug) ?? null;
+/** The article at this address. One that is not written in the visitor's language yet opens in English (its canonical link names the English page). */
+export const findArticle = (locale: string, slug: string) => {
+  const lang = contentLocale(locale);
+  const own = BY_LOCALE[lang].find((a) => a.slug === slug);
+  if (own) return own;
+  const en = BY_LOCALE.en.find((a) => a.slug === slug);
+  return en && !BY_LOCALE[lang].some((a) => a.lesson === en.lesson) ? en : null;
+};
 
 export const categoryArticles = (locale: string, id: WikiCategoryId) => wikiArticles(locale).filter((a) => a.category === id);
 
-export const categorySlug = (c: WikiCategory, locale: string) => catText(c, "slug", contentLocale(locale));
+/** The language a chapter is shown in: the visitor's when it has articles there, else English. */
+export const chapterLocale = (locale: string, id: WikiCategoryId): WikiLocale => (categoryArticles(locale, id).length ? contentLocale(locale) : "en");
+
+export const categorySlug = (c: WikiCategory, locale: string) => catText(c, "slug", chapterLocale(locale, c.id));
 
 export const findCategory = (locale: string, slug: string) => WIKI_CATEGORIES.find((c) => categorySlug(c, locale) === slug) ?? null;
 
 /** Categories that have at least one article in the language. */
 export const liveCategories = (locale: string) =>
   WIKI_CATEGORIES.map((c) => ({ category: c, articles: categoryArticles(locale, c.id) })).filter((x) => x.articles.length > 0);
+
+/** Chapters not written in the visitor's language yet: offered in English. */
+export const englishChapters = (locale: string) => WIKI_CATEGORIES.filter((c) => chapterLocale(locale, c.id) !== contentLocale(locale));
 
 export const wikiPath = (a: Pick<WikiArticle, "slug">) => `/wiki/${a.slug}`;
 
@@ -67,7 +82,7 @@ export function slugInLocale(locale: string, slug: string): string | null {
   for (const l of WIKI_LANGS) {
     if (l === lang) continue;
     const a = BY_LOCALE[l].find((x) => x.slug === slug);
-    if (a) return BY_LOCALE[lang].find((x) => x.lesson === a.lesson)?.slug ?? null;
+    if (a) return BY_LOCALE[lang].find((x) => x.lesson === a.lesson)?.slug ?? BY_LOCALE.en.find((x) => x.lesson === a.lesson)?.slug ?? null;
     const c = WIKI_CATEGORIES.find((x) => categorySlug(x, l) === slug);
     if (c) return categorySlug(c, lang);
   }
@@ -95,10 +110,10 @@ export function articleAlternates(article: WikiArticle): Metadata["alternates"] 
 }
 
 /** Canonical + hreflang for the hub or a category page. */
-export function sectionAlternates(locale: string, path: (l: WikiLocale) => string): Metadata["alternates"] {
+export function sectionAlternates(locale: string, path: (l: WikiLocale) => string, langs: WikiLocale[] = wikiLocales()): Metadata["alternates"] {
   const own = contentLocale(locale);
   const languages: Record<string, string> = {};
-  for (const l of wikiLocales()) languages[l] = localizedUrl(l, path(l));
+  for (const l of langs) languages[l] = localizedUrl(l, path(l));
   languages["x-default"] = localizedUrl(languages.vi ? "vi" : own, path(languages.vi ? "vi" : own));
   return { canonical: localizedUrl(own, path(own)), languages };
 }
