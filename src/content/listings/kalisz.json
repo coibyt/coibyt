@@ -1,0 +1,351 @@
+[
+  {
+    "id": "bioskin-kalisz",
+    "name": "BioSkin",
+    "area": "kalisz",
+    "address": "ul. Lipowa 6, 62-800 Kalisz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.bioskin-kalisz.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/104151_bioskin-podologia-kosmetologia-fryzjer_salon-kosmetyczny_17173_kalisz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 786 116 116",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bioskin-kalisz.pl/",
+      "https://www.instagram.com/bioskin__kalisz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.756264,
+    "lng": 18.084057,
+    "facebook": "https://www.facebook.com/bioskin.bioskin",
+    "embed": false
+  },
+  {
+    "id": "gabinet-kosmetyczny-podarunek-dla-urody-kalisz",
+    "name": "Gabinet kosmetyczny Podarunek dla urody",
+    "area": "kalisz",
+    "address": "ul. Marii Konopnickiej 3/4, 62-800 Kalisz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "makijaz"
+    ],
+    "website": "http://podarunekdlaurody.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 515 512 141",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://podarunekdlaurody.eu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.748783,
+    "lng": 18.07579,
+    "facebook": "https://www.facebook.com/Gabinet-kosmetyczny-Podarunek-dla-urody-563428713817215"
+  },
+  {
+    "id": "luxury-day-spa-kalisz",
+    "name": "Luxury Day Spa",
+    "area": "kalisz",
+    "address": "ul. Kazimierzowska 6, 62-800 Kalisz",
+    "services": [
+      "fryzjer",
+      "masaz"
+    ],
+    "website": "http://www.luxurydayspa.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 533 844 844",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż całościowy 55min",
+        "amount": 320,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.luxurydayspa.pl/oferta/masaze/swiat-masazy.html",
+    "sourceUrls": [
+      "http://www.luxurydayspa.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.761314,
+    "lng": 18.087801,
+    "facebook": "https://www.facebook.com/luxurydayspakalisz"
+  },
+  {
+    "id": "passion-beauty-kalisz",
+    "name": "Passion & Beauty",
+    "area": "kalisz",
+    "address": "ul. Młynarska 79, 62-800 Kalisz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.passion-beauty.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/337519_passion-beauty_inni_17173_kalisz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 609 800 461",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure biologiczny",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny z pomalowaniem",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://passion-beauty.pl/cennik/",
+    "sourceUrls": [
+      "https://passion-beauty.pl/",
+      "https://www.instagram.com/passion_beautysalon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.751556,
+    "lng": 18.070366,
+    "facebook": "https://www.facebook.com/PassionBeauty-991084637589270",
+    "embed": false
+  },
+  {
+    "id": "gabinet-kosmetyczny-relax-kalisz",
+    "name": "Gabinet Kosmetyczny Relax",
+    "area": "kalisz",
+    "address": "ul. Polna 13, 62-800 Kalisz",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://relax.kalisz.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/354600_relax-gabinet-kosmetyczny_salon-kosmetyczny_17173_kalisz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 605 030 505",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://relax.kalisz.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.753628,
+    "lng": 18.076015,
+    "facebook": "https://www.facebook.com/761006250672143",
+    "embed": false
+  },
+  {
+    "id": "szczesliwa-skora-kalisz",
+    "name": "Szczesliwa Skora",
+    "area": "kalisz",
+    "address": "ul. Graniczna 76K/2a, 62-800 Kalisz",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.szczesliwaskora.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 530 334 339",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Uniwersalny zabieg nawilżający",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg odżywczy anti-aiging truflą i śliwką",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Autorskie wieloetapowe oczyszczanie skóry",
+        "amount": 350,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://szczesliwaskora.pl/oferta/",
+    "sourceUrls": [
+      "https://szczesliwaskora.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.75071,
+    "lng": 18.053583,
+    "facebook": "https://www.facebook.com/szczesliwaskora"
+  },
+  {
+    "id": "rok-men-barber-shop-kalisz",
+    "name": "Rok Men Barber Shop",
+    "area": "kalisz",
+    "address": "ul. Ostrowska 81, 62-800 Kalisz",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.rokmen.kalisz.pl/",
+    "bookingUrl": "http://rokmenkalisz.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 579 055 655",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rokmen.kalisz.pl/",
+      "https://www.instagram.com/rokmenkalisz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.746708,
+    "lng": 18.075342,
+    "facebook": "https://www.facebook.com/151671762307751",
+    "embed": false
+  },
+  {
+    "id": "hovel-barber-shop-kalisz",
+    "name": "Hovel Barber Shop",
+    "area": "kalisz",
+    "address": "ul. 3 Maja 1, 62-800 Kalisz",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://www.hovel.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 789 116 130",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie barber classic",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie barber modern",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie długie włosy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Trwała ondulacja + strzyżenie",
+        "amount": 300,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Pasemka na całość głowy",
+        "amount": 200,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hovel.pl/cennik/",
+    "sourceUrls": [
+      "https://hovel.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.76572,
+    "lng": 18.087793,
+    "facebook": "https://www.facebook.com/hovelbarber"
+  },
+  {
+    "id": "elegant-barbershop-kalisz",
+    "name": "ELEGANT Barbershop",
+    "area": "kalisz",
+    "address": "al. Wojska Polskiego 62c, 62-800 Kalisz",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.fryzjerformen.pl/",
+    "bookingUrl": "https://formenfryzjer.booksy.com/k",
+    "bookingPlatform": "booksy",
+    "phone": "+48 726 505 205",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.fryzjerformen.pl/",
+    "sourceUrls": [
+      "http://www.fryzjerformen.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.749702,
+    "lng": 18.061823,
+    "facebook": "https://www.facebook.com/232736556586355",
+    "embed": false
+  },
+  {
+    "id": "arletka-kalisz",
+    "name": "Arletka",
+    "area": "kalisz",
+    "address": "ul. Górnośląska 51, 62-800 Kalisz",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.studioarletka.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 784 057 980",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.studioarletka.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.751244,
+    "lng": 18.075066,
+    "facebook": "https://www.facebook.com/Studio-Urody-Arletka-Piercing-108445152560939"
+  },
+  {
+    "id": "zdrowie-i-relaks-gabinet-masazu-kalisz",
+    "name": "Zdrowie i Relaks Gabinet Masażu",
+    "area": "kalisz",
+    "address": "ul. Lipowa 8, 62-800 Kalisz",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://zdrowieirelaks.kalisz.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 575 664 030",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż pleców 50 minut",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://zdrowieirelaks.kalisz.pl/oferta/",
+    "sourceUrls": [
+      "https://zdrowieirelaks.kalisz.pl/",
+      "https://www.instagram.com/gabinet.zdrowieirelaks"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.756145,
+    "lng": 18.084038,
+    "facebook": "https://www.facebook.com/gabinet.zdrowieirelaks"
+  }
+]

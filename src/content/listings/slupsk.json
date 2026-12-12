@@ -1,0 +1,372 @@
+[
+  {
+    "id": "vittoria-estetic-slupsk",
+    "name": "Vittoria Estetic",
+    "area": "slupsk",
+    "address": "ul. Stanisława Staszica 8A, 76-200 Słupsk",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://vittoriaestetic.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/111852_vittoria-estetic_medycyna-estetyczna_20103_slupsk",
+    "bookingPlatform": "booksy",
+    "phone": "+48 536 600 333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://vittoriaestetic.pl/",
+      "https://www.instagram.com/vittoriaestetic"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.469574,
+    "lng": 17.026417,
+    "facebook": "https://www.facebook.com/119478786625651",
+    "embed": false
+  },
+  {
+    "id": "beauty-visage-slupsk",
+    "name": "Beauty Visage",
+    "area": "slupsk",
+    "address": "ul. Edwarda Łady-Cybulskiego 4, 76-200 Słupsk",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.beautyvisage.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/117532_beauty-visage_salon-kosmetyczny_20103_slupsk",
+    "bookingPlatform": "booksy",
+    "phone": "+48 603 275 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautyvisage.pl/",
+      "https://www.instagram.com/beautyvisagepl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.453957,
+    "lng": 17.064009,
+    "facebook": "https://www.facebook.com/beautyvisagepl",
+    "embed": false
+  },
+  {
+    "id": "dermestetica-slupsk",
+    "name": "Dermestetica",
+    "area": "slupsk",
+    "address": "ul. Jana Kilińskiego 29, 76-200 Słupsk",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://dermesteticagabinet.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 514 066 696",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dermesteticagabinet.pl/",
+      "https://www.instagram.com/dermesteticagabinet"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.471245,
+    "lng": 17.038422,
+    "facebook": "https://www.facebook.com/1485259861699968"
+  },
+  {
+    "id": "trychoderm-slupsk",
+    "name": "Trychoderm",
+    "area": "slupsk",
+    "address": "ul. Orląt Lwowskich 2, 76-200 Słupsk",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://trychoderm.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 513 590 757",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa Nanofrax",
+        "amount": 400,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling węglowy",
+        "amount": 350,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://trychoderm.pl/kosmetologia",
+    "sourceUrls": [
+      "https://trychoderm.pl/",
+      "https://www.instagram.com/trychoderm.slupsk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.463326,
+    "lng": 16.988577,
+    "facebook": "https://www.facebook.com/trychologiakosmetologiaslupsk"
+  },
+  {
+    "id": "love-yourself-studio-slupsk",
+    "name": "Love Yourself Studio",
+    "area": "slupsk",
+    "address": "ul. Wojska Polskiego 48, 76-200 Słupsk",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://lyourself.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 886 030 967",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lyourself.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.467026,
+    "lng": 17.024445,
+    "facebook": "https://www.facebook.com/115051108341077"
+  },
+  {
+    "id": "revitalis-beauty-and-diet-slupsk",
+    "name": "Revitalis Beauty and Diet",
+    "area": "slupsk",
+    "address": "ul. Jana Kilińskiego 47/4, 76-200 Słupsk",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://revitalis.com.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/dl/show-business/102862",
+    "bookingPlatform": "booksy",
+    "phone": "+48 505 864 647",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://revitalis.com.pl/",
+      "https://www.instagram.com/revitalis_kosmetologia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.470226,
+    "lng": 17.03018,
+    "facebook": "https://www.facebook.com/profile.php?id=100067672993955",
+    "embed": false
+  },
+  {
+    "id": "estetic-concept-slupsk",
+    "name": "Estetic concept",
+    "area": "slupsk",
+    "address": "ul. Dąbrówki 3/c, 76-200 Słupsk",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.esteticconcept.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/213844_estetic-concept_salon-kosmetyczny_20103_slupsk",
+    "bookingPlatform": "booksy",
+    "phone": "+48 698 646 234",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny – Acneout Peel",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny – Liftingujący kwas mlekowy",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny – Revital Deep Peel",
+        "amount": 300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://esteticconcept.pl/kosmetologia/",
+    "sourceUrls": [
+      "https://esteticconcept.pl/",
+      "https://www.instagram.com/estetic.concept"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.466316,
+    "lng": 17.040733,
+    "facebook": "https://www.facebook.com/people/EsteticConcept/61550060494097",
+    "embed": false
+  },
+  {
+    "id": "salon-kosmetologiczny-na-bostwo-slupsk",
+    "name": "Salon Kosmetologiczny Na Bostwo",
+    "area": "slupsk",
+    "address": "ul. Juliana Tuwima 21 c/2, 76-200 Słupsk",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.nabostwo.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 737 485 108",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie – zabieg na twarz",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Autorski – zabieg na twarz",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nabostwo.com/uslugi/",
+    "sourceUrls": [
+      "https://nabostwo.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.464054,
+    "lng": 17.018492,
+    "facebook": "https://www.facebook.com/926704087398761"
+  },
+  {
+    "id": "magier-kosmetologia-i-trychologia-slupsk",
+    "name": "MAGIER kosmetologia I trychologia",
+    "area": "slupsk",
+    "address": "ul. Juliana Tuwima 7A/2, 76-200 Słupsk",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://kosmetolog.slupsk.pl/",
+    "bookingUrl": "http://magier.booksy.com/h",
+    "bookingPlatform": "booksy",
+    "phone": "+48 535 412 877",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa/dermapen",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarzy",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetolog.slupsk.pl/cennik/",
+    "sourceUrls": [
+      "https://kosmetolog.slupsk.pl/",
+      "https://www.instagram.com/magier_kosmetolog_trycholog"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.465187,
+    "lng": 17.02438,
+    "facebook": "https://www.facebook.com/Magier.trycholog.kosmetolog",
+    "embed": false
+  },
+  {
+    "id": "body-art-slupsk",
+    "name": "Body Art",
+    "area": "slupsk",
+    "address": "ul. Hubalczyków 14b lok 80, 76-200 Słupsk",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.salonbodyart.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 519 465 628",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://salonbodyart.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.450771,
+    "lng": 17.058332,
+    "facebook": "https://www.facebook.com/salonbodyart"
+  },
+  {
+    "id": "salon-fryzjerski-meskie-ciecie-slupsk",
+    "name": "Salon Fryzjerski Męskie Cięcie",
+    "area": "slupsk",
+    "address": "ul. Władysława Reymonta 10c, 76-200 Słupsk",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://meskieciecie.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 796 441 085",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://meskieciecie.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.470123,
+    "lng": 17.024286,
+    "facebook": "https://www.facebook.com/profile.php?id=100085762413120"
+  },
+  {
+    "id": "masmed-slupsk",
+    "name": "Masmed",
+    "area": "slupsk",
+    "address": "ul. Modrzewiowa 48, 76-200 Słupsk",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://medycynamanualna.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://medycynamanualna.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.451176,
+    "lng": 17.056801,
+    "facebook": "https://www.facebook.com/1595307340687961"
+  },
+  {
+    "id": "bali-spa-slupsk",
+    "name": "Bali-Spa Słupsk",
+    "area": "slupsk",
+    "address": "ul. Witolda Lutosławskiego 24/1, 76-200 Słupsk",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://bali-spa.slupsk.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 789 700 453",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bali-spa.slupsk.pl/",
+      "https://www.instagram.com/balispaslupsk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.459934,
+    "lng": 17.029642,
+    "facebook": "https://www.facebook.com/profile.php?id=61566873217758"
+  }
+]

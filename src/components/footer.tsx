@@ -132,14 +132,14 @@ export async function Footer() {
           links={[
             { href: "/business", label: t("forBusiness") },
             { href: "/loyalty-lite", label: liteStrings(locale).footerLink },
-            { href: "/salon-check", label: locale === "vi" ? "Kiểm tra salon miễn phí" : locale === "fi" ? "Ilmainen salonkitarkistus" : locale === "de" ? "Kostenloser Salon-Check" : "Free salon check" },
+            { href: "/salon-check", label: locale === "vi" ? "Kiểm tra salon miễn phí" : locale === "fi" ? "Ilmainen salonkitarkistus" : locale === "de" ? "Kostenloser Salon-Check" : locale === "pl" ? "Bezpłatne sprawdzenie salonu" : "Free salon check" },
             { href: "/tools/price-list", label: priceListNavLabel(locale) },
             { href: "/tools/qr-poster", label: posterNavLabel(locale) },
             { href: "/academy#owner", label: academyOwnerNavLabel(locale) },
             // Sister service for receipts and bookkeeping (owner, 2026-11-19).
             {
               href: "https://tositeo.com/",
-              label: locale === "vi" ? "Tositeo: hóa đơn & kế toán" : locale === "fi" ? "Tositeo: kuitit ja kirjanpito" : locale === "de" ? "Tositeo: Belege und Buchhaltung" : "Tositeo: receipts & bookkeeping",
+              label: locale === "vi" ? "Tositeo: hóa đơn & kế toán" : locale === "fi" ? "Tositeo: kuitit ja kirjanpito" : locale === "de" ? "Tositeo: Belege und Buchhaltung" : locale === "pl" ? "Tositeo: paragony i księgowość" : "Tositeo: receipts & bookkeeping",
               external: true,
             },
           ]}
@@ -150,7 +150,7 @@ export async function Footer() {
             { href: "/", label: "VaraaAi.Com" },
             { href: "/support", label: supportCenterStrings(locale).eyebrow },
             { href: "/terms", label: t("terms") },
-            { href: "/privacy", label: locale === "vi" ? "Chính sách bảo mật" : locale === "fi" ? "Tietosuojakäytäntö" : locale === "de" ? "Datenschutz" : "Privacy Policy" },
+            { href: "/privacy", label: locale === "vi" ? "Chính sách bảo mật" : locale === "fi" ? "Tietosuojakäytäntö" : locale === "de" ? "Datenschutz" : locale === "pl" ? "Polityka prywatności" : "Privacy Policy" },
             { href: "/directory", label: locale === "vi" ? "Sơ đồ trang" : locale === "fi" ? "Sivukartta" : "Sitemap" },
           ]}
         />

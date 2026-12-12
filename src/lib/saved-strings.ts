@@ -56,6 +56,20 @@ const STRINGS = {
     find: "Salon suchen",
     remove: "Entfernen",
   },
+  pl: {
+    like: "Lubię to",
+    liked: "Polubione",
+    share: "Udostępnij",
+    copied: "Skopiowano link",
+    save: "Zapisz",
+    saved: "Zapisane",
+    seeSaved: "Zobacz zapisane salony",
+    title: "Zapisane salony",
+    hint: "Ta lista jest przechowywana na urządzeniu, z którego korzystasz.",
+    empty: "Nie masz jeszcze zapisanych salonów. Otwórz stronę salonu i dotknij „Zapisz”.",
+    find: "Znajdź salon",
+    remove: "Usuń",
+  },
 };
 
 /** The directory exists in these languages; the rest of the site's languages read English. */

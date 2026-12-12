@@ -1,0 +1,939 @@
+[
+  {
+    "id": "afrodyta-salon-kosmetyczny-radom",
+    "name": "Afrodyta. Salon kosmetyczny",
+    "area": "radom",
+    "address": "ul. Generała Józefa Hallera 2, 26-617 Radom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "http://www.afrodyta.radom.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 48 360 64 99",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg oczyszczania mechanicznego twarzy z mikronizowaną algą",
+        "amount": 300,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydra 4Ha Hyaluronic acid™ Intensywny zabieg nawilżający",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem paznokci",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż klasyczny całego ciała 1h",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny 1h",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://afrodyta.radom.pl/cennik/",
+    "sourceUrls": [
+      "https://afrodyta.radom.pl/",
+      "https://www.instagram.com/afrodytasalonkosmetyczny"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.417542,
+    "lng": 21.163855,
+    "facebook": "https://www.facebook.com/afrodytasalonkosmetycznyradom"
+  },
+  {
+    "id": "centrum-kosmetyczne-radom",
+    "name": "Centrum Kosmetyczne",
+    "area": "radom",
+    "address": "ul. Witolda 3, 26-610 Radom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "http://www.centrumkosmetyczne.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.centrumkosmetyczne.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.402443,
+    "lng": 21.151199,
+    "facebook": "https://www.facebook.com/centrumkosmetyczne"
+  },
+  {
+    "id": "tkalnia-urody-radom",
+    "name": "Tkalnia Urody Radom",
+    "area": "radom",
+    "address": "ul. Janusza Kusocińskiego 1A/6, 26-600 Radom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "barber-shop",
+      "masaz"
+    ],
+    "website": "http://www.tkalniaurody.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 603 351 777",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż KOBIDO",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 220,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 125,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Stylizacja żelowa z przedłużeniem",
+        "amount": 180,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie włosy krótkie",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie włosy średnie",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie włosy długie",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż pleców gorącymi kamieniami 50min",
+        "amount": 199,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tkalniaurody.eu/cennik",
+    "sourceUrls": [
+      "https://www.tkalniaurody.eu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.41156,
+    "lng": 21.154758,
+    "facebook": "https://www.facebook.com/244289706315655"
+  },
+  {
+    "id": "instytut-zdrowia-i-urody-yasumi-radom",
+    "name": "Instytut Zdrowia i Urody Yasumi",
+    "area": "radom",
+    "address": "ul. Królowej Jadwigi 21/1B2, 26-617 Radom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://radom.yasumi.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 48 362 20 34",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://radom.yasumi.pl/",
+      "https://www.instagram.com/yasumi_polska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.43034,
+    "lng": 21.154181,
+    "facebook": "https://www.facebook.com/YasumiPolska"
+  },
+  {
+    "id": "smart-relax-spa-and-beauty-radom",
+    "name": "Smart Relax SPA and Beauty",
+    "area": "radom",
+    "address": "ul. Jacka Malczewskiego 18, 26-600 Radom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.smartrelaxspa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 510 036 223",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Nawilżający zabieg na twarz",
+        "amount": 149,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny 60 min",
+        "amount": 189,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż gorącą czekoladą 55 min",
+        "amount": 189,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Aromatyczny masaż ciepłymi olejami 60 min",
+        "amount": 189,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://smartrelaxspa.pl/masaze-i-modelowanie-sylwetki/",
+    "sourceUrls": [
+      "https://smartrelaxspa.pl/",
+      "https://www.instagram.com/smartrelaxspa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.404625,
+    "lng": 21.151258,
+    "facebook": "https://www.facebook.com/SmartRelaks"
+  },
+  {
+    "id": "beauty-studio-idalia-radom",
+    "name": "Beauty Studio Idalia",
+    "area": "radom",
+    "address": "ul. Ludwika Waryńskiego 1/3/5, 26-610 Radom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://podologiaidalia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 790 237 790",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne + maska",
+        "amount": 180,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny podstawa",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny podstawa + maska + serum",
+        "amount": 165,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Utwardzanie naturalnej płytki + hybryda",
+        "amount": 140,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://podologiaidalia.pl/cennik/",
+    "sourceUrls": [
+      "https://podologiaidalia.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.39542,
+    "lng": 21.155235,
+    "facebook": "https://www.facebook.com/idalia.radom"
+  },
+  {
+    "id": "expelos-radom",
+    "name": "Expelos Radom",
+    "area": "radom",
+    "address": "ul. Gabriela Narutowicza 1, 26-600 Radom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.expelos.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 665 082 305",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg pielęgnacyjno-nawilżający - warianty",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie + maska kremowa / biocelulozowa",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie + maska algowa",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużenie paznokci żelem",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż klasyczny — 50 min",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny — 50 min",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż wyszczuplający - 50 min",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.expelos.eu/cennik/",
+    "sourceUrls": [
+      "https://www.expelos.eu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.39632,
+    "lng": 21.152189,
+    "facebook": "https://www.facebook.com/507326692666149"
+  },
+  {
+    "id": "studio-urody-eliko-radom",
+    "name": "Studio Urody ELIKO",
+    "area": "radom",
+    "address": "ul. Stefana Żeromskiego 116, 26-600 Radom",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.eliko-uroda.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 727 932 542",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://eliko-uroda.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.398544,
+    "lng": 21.169537,
+    "facebook": "https://www.facebook.com/studiourodyeliko"
+  },
+  {
+    "id": "gabinet-kosmetyczny-sandra-dla-pan-i-panow-radom",
+    "name": "Gabinet Kosmetyczny Sandra dla Pań i Panów",
+    "area": "radom",
+    "address": "ul. Harcmistrza Kapitana Eugeniusza Stasieckiego 14, 26-612 Radom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://www.spasandra.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 48 385 13 83",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny z kwasem salicylowym",
+        "amount": 210,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny Anti-Age",
+        "amount": 210,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia Mikroigłowa",
+        "amount": 370,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.spasandra.pl/uslugi/",
+    "sourceUrls": [
+      "https://www.spasandra.pl/",
+      "https://www.instagram.com/sandrakosmetyka_radom"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.388618,
+    "lng": 21.125246,
+    "facebook": "https://www.facebook.com/1633035840288705"
+  },
+  {
+    "id": "body-slim-neptun-studio-modelowania-sylwetki-radom",
+    "name": "Body Slim Neptun Studio Modelowania Sylwetki",
+    "area": "radom",
+    "address": "ul. Wyścigowa 49, 26-600 Radom",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.bodyslimneptun.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 500 359 402",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bodyslimneptun.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.375984,
+    "lng": 21.171879,
+    "facebook": "https://www.facebook.com/334084650785998"
+  },
+  {
+    "id": "babski-swiat-radom",
+    "name": "Babski Świat",
+    "area": "radom",
+    "address": "Rynek 7, 26-600 Radom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://babski-swiat.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 536 545 585",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.babski-swiat.pl/",
+      "https://www.instagram.com/babskiswiatradom"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.403194,
+    "lng": 21.141764,
+    "facebook": "https://www.facebook.com/BabskiSwiatRadom"
+  },
+  {
+    "id": "salon-piekna-l-aurora-radom",
+    "name": "Salon Piękna L'Aurora",
+    "area": "radom",
+    "address": "ul. Osiedlowa 20A, 26-611 Radom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.laurora.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 693 423 357",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://laurora.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.378967,
+    "lng": 21.164516,
+    "facebook": "https://www.facebook.com/129963370860716"
+  },
+  {
+    "id": "secret-piekna-radom",
+    "name": "Secret Piekna",
+    "area": "radom",
+    "address": "ul. Warsztatowa 9/L11, 26-620 Radom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "makijaz"
+    ],
+    "website": "http://secretpiekna.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 731 178 159",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg z ampułką plus masaż twarzy",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na naturalnej płytce",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż dzienny",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż wieczorowy z kępkami",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://secretpiekna.pl/cennik-uslugi-kosmetyczne-radom/",
+    "sourceUrls": [
+      "https://secretpiekna.pl/",
+      "https://www.instagram.com/secret_piekna_radom"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.363857,
+    "lng": 21.121353,
+    "facebook": "https://www.facebook.com/Sekret.Piekna.Martyna.Jakubowska"
+  },
+  {
+    "id": "instytut-urody-cosmea-radom",
+    "name": "Instytut Urody Cosmea",
+    "area": "radom",
+    "address": "ul. Wierzbicka 26/44/III, 26-600 Radom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.cosmea.radom.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 506 507 236",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe +oczyszczanie manualne + maska LED",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny + nawilżanie sonoforezą",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling Węglowy",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z odżywką",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure kolor",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.cosmea.radom.pl/pl/czytaj/49/0/cennik",
+    "sourceUrls": [
+      "http://www.cosmea.radom.pl/pl/glowna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.383438,
+    "lng": 21.12957,
+    "facebook": "https://www.facebook.com/cosmeabeautyradom"
+  },
+  {
+    "id": "savior-beauty-studio-radom",
+    "name": "SAVIOR beauty studio",
+    "area": "radom",
+    "address": "ul. Radiowa 37/1, 26-600 Radom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer"
+    ],
+    "website": "http://www.savior.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 790 332 883",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://savior.pl/",
+      "https://www.instagram.com/savior_beauty_studio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.411526,
+    "lng": 21.116182,
+    "facebook": "https://www.facebook.com/esthetic.igajasiuk"
+  },
+  {
+    "id": "gabinet-kosmetyczny-k2-radom",
+    "name": "Gabinet kosmetyczny K2",
+    "area": "radom",
+    "address": "ul. 25 Czerwca 5/9, 26-610 Radom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz"
+    ],
+    "website": "http://www.od-nowa.radom.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 797 020 530",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Hybrydowy Monokolor",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Utwardzenie naturalnej płytki żel, akryl +hybryda",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci żel ,akryl ,forma",
+        "amount": 160,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.od-nowa.radom.pl/cennik/",
+    "sourceUrls": [
+      "http://www.od-nowa.radom.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.402184,
+    "lng": 21.146589,
+    "facebook": "https://www.facebook.com/378167835570042"
+  },
+  {
+    "id": "centrum-stylizacji-paznokci-radom",
+    "name": "Centrum Stylizacji Paznokci",
+    "area": "radom",
+    "address": "ul. Jacka Malczewskiego 13, 26-600 Radom",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://tytanowecentrumstylizacji.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/255110_tytanowe-centrum-stylizacji_paznokcie_8569_radom",
+    "bookingPlatform": "booksy",
+    "phone": "+48 797 272 933",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tytanowecentrumstylizacji.pl/",
+      "https://www.instagram.com/tytanowe_centrum_stylizacji"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.404911,
+    "lng": 21.149998,
+    "facebook": "https://www.facebook.com/100485892852574",
+    "embed": false
+  },
+  {
+    "id": "fryzus-radom",
+    "name": "Fryzus",
+    "area": "radom",
+    "address": "ul. Toruńska 1, 26-600 Radom",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.fryzus.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 48 389 51 50",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.fryzus.pl/",
+      "https://www.instagram.com/fryzus_radom"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.378429,
+    "lng": 21.126593,
+    "facebook": "https://www.facebook.com/salonfryzus"
+  },
+  {
+    "id": "afrodyta-salon-fryzjerski-radom",
+    "name": "Afrodyta salon fryzjerski",
+    "area": "radom",
+    "address": "ul. Kierzkowska 1, 26-600 Radom",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://salonafrodyta.com/index.php",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 662 982",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Baleyage",
+        "amount": 340,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.salonafrodyta.com/pl/czytaj/38/0/cennik",
+    "sourceUrls": [
+      "http://www.salonafrodyta.com/pl/glowna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.391449,
+    "lng": 21.099138,
+    "facebook": "https://www.facebook.com/233034966772303"
+  },
+  {
+    "id": "zeus-radom",
+    "name": "Zeus",
+    "area": "radom",
+    "address": "ul. Traugutta 2/4, 26-610 Radom",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://zeus.radom.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 48 363 22 70",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie 0mm do 12mm",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie na mokro",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://zeus.radom.pl/cennik",
+    "sourceUrls": [
+      "https://zeus.radom.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.393063,
+    "lng": 21.154991,
+    "facebook": "https://www.facebook.com/552963061703593"
+  },
+  {
+    "id": "barberiada-barber-shop-radom",
+    "name": "Barberiada Barber Shop",
+    "area": "radom",
+    "address": "ul. Henryka Sienkiewicza 28, 26-610 Radom",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://www.barberiada.pl/szkolenia-i-kursy-barberskie/",
+    "bookingUrl": "http://barberiada.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 570 532 332",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie + masaż",
+        "amount": 110,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.barberiada.pl/cennik/",
+    "sourceUrls": [
+      "https://www.barberiada.pl/szkolenia-i-kursy-barberskie/",
+      "https://www.instagram.com/barberiada.barbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.397156,
+    "lng": 21.15922,
+    "facebook": "https://www.facebook.com/barberiada",
+    "embed": false
+  },
+  {
+    "id": "esencja-relaksu-radom",
+    "name": "Esencja Relaksu",
+    "area": "radom",
+    "address": "ul. Jerzego Radomskiego 7/6, 26-604 Radom",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.esencjarelaksu.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 574 248 888",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż ,,Szyty na miarę'' 60 min",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://esencjarelaksu.pl/",
+    "sourceUrls": [
+      "https://esencjarelaksu.pl/",
+      "https://www.instagram.com/esencjarelaksu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.377125,
+    "lng": 21.171879,
+    "facebook": "https://www.facebook.com/people/Esencja-Relaksu-salon-masa%C5%BCu/61557503352298"
+  },
+  {
+    "id": "amari-senses-radom",
+    "name": "Amari Senses",
+    "area": "radom",
+    "address": "pl. Jagielloński 5, 26-610 Radom",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://amarisenses.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 695 707 008",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://amarisenses.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.403725,
+    "lng": 21.152822,
+    "facebook": "https://www.facebook.com/AmariSenses"
+  }
+]

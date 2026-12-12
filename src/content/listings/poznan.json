@@ -1,0 +1,3291 @@
+[
+  {
+    "id": "siam-relax-thai-massage-and-spa-poznan",
+    "name": "Siam Relax Thai Massage and Spa",
+    "area": "poznan",
+    "address": "ul. Wrocławska 25A, 61-838 Poznań",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.siamrelax.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 796 122 525",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://siamrelax.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.405716,
+    "lng": 16.932905,
+    "facebook": "https://www.facebook.com/111729256896072"
+  },
+  {
+    "id": "salon-masazu-thai-organic-poznan-centrum-poznan",
+    "name": "Salon Masażu Thai Organic Poznań Centrum",
+    "area": "poznan",
+    "address": "ul. Królowej Jadwigi 58, 61-873 Poznań",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://velomassage.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 577 941 241",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.velomassage.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.400085,
+    "lng": 16.928995,
+    "facebook": "https://www.facebook.com/108738668439958"
+  },
+  {
+    "id": "thai-smile-poznan",
+    "name": "Thai Smile",
+    "area": "poznan",
+    "address": "ul. Ogrodowa 17/4, 61-821 Poznań",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://www.thai-smile.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 727 905 296",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thai-smile.pl/",
+      "https://www.instagram.com/thaismilemassage"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.403603,
+    "lng": 16.927736,
+    "facebook": "https://www.facebook.com/164727683710789"
+  },
+  {
+    "id": "ya-spa-poznan",
+    "name": "YA Spa",
+    "area": "poznan",
+    "address": "ul. Feliksa Nowowiejskiego 3, 61-731 Poznań",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://yaspa.pl/sklep/",
+    "bookingUrl": "https://booksy.com/pl-pl/192490_ya-spa-azjatyckie-masaze_masaz_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 789 205 582",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://yaspa.pl/sklep/",
+      "https://www.instagram.com/ya_spa_azjatyckie_masaze"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.408932,
+    "lng": 16.926529,
+    "facebook": "https://www.facebook.com/YASpaAzjatyckieMasaze",
+    "embed": false
+  },
+  {
+    "id": "chill-city-spa-poznan",
+    "name": "Chill City SPA",
+    "area": "poznan",
+    "address": "ul. Święty Marcin 67, 61-806 Poznań",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.chillcity.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/71098_chill-city-spa_masaz_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 530 589 019",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż leczniczy 60 min",
+        "amount": 210,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż sportowy 60 min",
+        "amount": 230,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.chillcity.pl/cennik/",
+    "sourceUrls": [
+      "https://www.chillcity.pl/",
+      "https://www.instagram.com/chillcityspa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.406914,
+    "lng": 16.921068,
+    "facebook": "https://www.facebook.com/chillcityspa",
+    "embed": false
+  },
+  {
+    "id": "salon-masazu-dobre-sobie-poznan",
+    "name": "Salon Masażu Dobre Sobie",
+    "area": "poznan",
+    "address": "os. Powstań Narodowych 35, 61-215 Poznań",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://dobre-sobie.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 607 771 376",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż Balijski 60 minut",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż Bambusami 60 minut",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dobre-sobie.pl/cennik/",
+    "sourceUrls": [
+      "https://dobre-sobie.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.388649,
+    "lng": 16.953823,
+    "facebook": "https://www.facebook.com/100641461512424"
+  },
+  {
+    "id": "dada-poznan",
+    "name": "Dada",
+    "area": "poznan",
+    "address": "ul. Poniecka 8, 60-115 Poznań",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.dada-tajski-masaz.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 729 550 199",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dada-tajski-masaz.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.372616,
+    "lng": 16.883474,
+    "facebook": "https://www.facebook.com/dadathaimassagepoznan"
+  },
+  {
+    "id": "thai-lamai-poznan",
+    "name": "Thai Lamai",
+    "area": "poznan",
+    "address": "ul. Naramowicka 240, 61-601 Poznań",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.thailamai.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 690 003 384",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thailamai.pl/",
+      "https://www.instagram.com/thailamai_masaztajski"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.462692,
+    "lng": 16.948233,
+    "facebook": "https://www.facebook.com/ThaiLamaiPL"
+  },
+  {
+    "id": "dom-masazu-poznan",
+    "name": "Dom Masażu",
+    "area": "poznan",
+    "address": "ul. Feliksa Nowowiejskiego 40, 61-714 Poznań",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://www.dom-masazu.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 513 482 564",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny aromaterapeutyczny 60min lub 90min",
+        "amount": 230,
+        "from": true
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż balijski 60min, 90min lub 120min",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż gorącą świecą aromatyczną 60min lub 90min",
+        "amount": 250,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.dom-masazu.pl/",
+    "sourceUrls": [
+      "https://www.dom-masazu.pl/",
+      "https://www.instagram.com/dom.masazu.poznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.412838,
+    "lng": 16.923189,
+    "facebook": "https://www.facebook.com/dom.masazu.poznan"
+  },
+  {
+    "id": "morning-thai-massage-poznan",
+    "name": "Morning Thai Massage",
+    "area": "poznan",
+    "address": "ul. Piekary 6, 61-823 Poznań",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://morning-thai-massage.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 576 818 532",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://morning-thai-massage.pl/",
+      "https://www.instagram.com/morningthaimassage"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.404968,
+    "lng": 16.927935,
+    "facebook": "https://www.facebook.com/106792007740032"
+  },
+  {
+    "id": "bodhi-studio-pracy-z-cialem-poznan",
+    "name": "Bodhi Studio Pracy z Ciałem",
+    "area": "poznan",
+    "address": "ul. Skarbka 33, 60-348 Poznań",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.bodhi.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 781 056 067",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bodhi.com.pl/",
+      "https://www.instagram.com/bodhi_bodywork.poznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.403553,
+    "lng": 16.879454,
+    "facebook": "https://www.facebook.com/bodhipracazcialem"
+  },
+  {
+    "id": "masaz-wabi-poznan",
+    "name": "Masaż Wabi",
+    "area": "poznan",
+    "address": "ul. Polanka 18, 61-131 Poznań",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://masazwabi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/103715_masaz-wabi_masaz_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 519 800 049",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masazwabi.pl/",
+      "https://www.instagram.com/masazwabi"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.398689,
+    "lng": 16.958569,
+    "facebook": "https://www.facebook.com/masazwabi",
+    "embed": false
+  },
+  {
+    "id": "ivroxe-salon-masazu-poznan",
+    "name": "IvRoxe Salon Masażu Poznań",
+    "area": "poznan",
+    "address": "ul. Głogowska 41, 60-736 Poznań",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://ivroxe.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ivroxe.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.39883,
+    "lng": 16.904303,
+    "facebook": "https://www.facebook.com/237378326128292"
+  },
+  {
+    "id": "simple-barbershop-poznan",
+    "name": "Simple Barbershop",
+    "area": "poznan",
+    "address": "ul. Bukowska 78, 60-396 Poznań",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://simplebarber.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 786 677 659",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie (PREMIUM BARBER)",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie (TOP BARBER)",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://simplebarber.pl/",
+    "sourceUrls": [
+      "https://simplebarber.pl/",
+      "https://www.instagram.com/simple_barbershop_poznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.409592,
+    "lng": 16.887299,
+    "facebook": "https://www.facebook.com/simplebarberpoz"
+  },
+  {
+    "id": "frycek-barber-shop-poznan",
+    "name": "Frycek Barber Shop",
+    "area": "poznan",
+    "address": "ul. Głogowska 273A, 60-104 Poznań",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://www.frycekbarber.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/105865_frycek-barber-shop_barber-shop_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 511 717 177",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://frycekbarber.pl/",
+    "sourceUrls": [
+      "https://frycekbarber.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.373375,
+    "lng": 16.867575,
+    "facebook": "https://www.facebook.com/268397776916227",
+    "embed": false
+  },
+  {
+    "id": "peter-barber-pl-poznan",
+    "name": "Peter Barber PL",
+    "area": "poznan",
+    "address": "ul. Rumcajsa 2a, 60-195 Poznań",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.peterbarber.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 61 661 00 04",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie Mistrza włosy",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie artystyczne",
+        "amount": 150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.peterbarber.pl/",
+    "sourceUrls": [
+      "https://www.peterbarber.pl/",
+      "https://www.instagram.com/peterbarberpl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.410683,
+    "lng": 16.832804,
+    "facebook": "https://www.facebook.com/peterbarberpl"
+  },
+  {
+    "id": "diamond-hair-design-studio-barber-poznan",
+    "name": "Diamond Hair Design Studio & Barber",
+    "area": "poznan",
+    "address": "os. Stefana Batorego 79a, 60-687 Poznań",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://diamondonline.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 514 070 068",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://diamondonline.pl/",
+      "https://www.instagram.com/diamondhairdesignstudiobarber"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.463772,
+    "lng": 16.918324,
+    "facebook": "https://www.facebook.com/DiamondhairdesignstudioBarber"
+  },
+  {
+    "id": "barbershop-net-head-poznan",
+    "name": "Barbershop Net-Head",
+    "area": "poznan",
+    "address": "ul. Garbary 59, 61-758 Poznań",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://www.net-head.pl/",
+    "bookingUrl": "http://netheadpl.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 515 080 555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://net-head.pl/",
+      "https://www.instagram.com/barbershop_netheadpl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.407581,
+    "lng": 16.93779,
+    "facebook": "https://www.facebook.com/profile.php?id=100002441722775",
+    "embed": false
+  },
+  {
+    "id": "pan-broda-fryzjer-meski-golibroda-poznan",
+    "name": "Pan Broda Fryzjer Męski Golibroda",
+    "area": "poznan",
+    "address": "ul. Chojnicka 54, 60-480 Poznań",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.panbroda.eu/",
+    "bookingUrl": "https://panbroda.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 720 733 633",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów 30 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie skin fade 45 min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://panbroda.eu/",
+    "sourceUrls": [
+      "https://panbroda.eu/",
+      "https://www.instagram.com/_panbroda"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.476955,
+    "lng": 16.785376,
+    "facebook": "https://www.facebook.com/PanBrodaKiekrz",
+    "embed": false
+  },
+  {
+    "id": "inspiracja-poznan",
+    "name": "Inspiracja",
+    "area": "poznan",
+    "address": "ul. Kraszewskiego 12, 60-518 Poznań",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://salon-inspiracja.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 503 718 591",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-inspiracja.pl/",
+      "https://www.instagram.com/inspiracja.salonkosmetyczny"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.410591,
+    "lng": 16.903116,
+    "facebook": "https://www.facebook.com/salon.kosmetyczny.inspiracja"
+  },
+  {
+    "id": "black-wing-barber-studio-poznan",
+    "name": "Black Wing Barber Studio",
+    "area": "poznan",
+    "address": "ul. Hetmańska 26, 60-252 Poznań",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://blackwing.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/254980_black-wing-barber-studio_barber-shop_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 792 899 739",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://blackwing.pl/",
+    "sourceUrls": [
+      "https://blackwing.pl/",
+      "https://www.instagram.com/blackwing.barber",
+      "https://www.tiktok.com/@blackwing.barber"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.391346,
+    "lng": 16.890049,
+    "facebook": "https://www.facebook.com/712981875224397",
+    "embed": false
+  },
+  {
+    "id": "galeria-fryzur-da-vinci-beauty-salon-poznan",
+    "name": "Galeria Fryzur Da Vinci & Beauty Salon",
+    "area": "poznan",
+    "address": "ul. Romualda Traugutta 38b, 61-514 Poznań",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "barber-shop",
+      "salon-kosmetyczny",
+      "makijaz"
+    ],
+    "website": "https://galeriadavinci.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 730 800 112",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja blond",
+        "amount": 430,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja balejaż",
+        "amount": 480,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja ombre / sombre",
+        "amount": 400,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Wzmocnienie płytki paznokcia",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydra Moisture Ritual 75 min",
+        "amount": 349,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż okolicznościowy",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://galeriadavinci.pl/cennik/",
+    "sourceUrls": [
+      "https://galeriadavinci.pl/",
+      "https://www.instagram.com/iza_davinci"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.38501,
+    "lng": 16.916796,
+    "facebook": "https://www.facebook.com/GaleriaFryzurDaVinci"
+  },
+  {
+    "id": "furora-pracownia-fryzur-poznan",
+    "name": "Furora Pracownia Fryzur",
+    "area": "poznan",
+    "address": "ul. Kamiennogórska 7A, 60-179 Poznań",
+    "services": [
+      "fryzjer",
+      "barber-shop",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.furorapracowniafryzur.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 660 570 511",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja globalna",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie maszynką",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.furorapracowniafryzur.pl/cennik/",
+    "sourceUrls": [
+      "https://www.furorapracowniafryzur.pl/",
+      "https://www.instagram.com/furora_pracownia_fryzur_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.391994,
+    "lng": 16.845049,
+    "facebook": "https://www.facebook.com/profile.php?id=100036165741550"
+  },
+  {
+    "id": "cutcut-pracownia-fryzjerska-poznan",
+    "name": "CutCut Pracownia Fryzjerska",
+    "area": "poznan",
+    "address": "ul. Janusza Meissnera 2C, 60-408 Poznań",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://www.cutcutpracownia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 535 294 924",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów krótkich 45 min",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów półdługich/długich 60 min",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów krótkich 45 min",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://cutcutpracownia.pl/cennik-meski/",
+    "sourceUrls": [
+      "https://cutcutpracownia.pl/",
+      "https://www.instagram.com/cutcut_pracownia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.419186,
+    "lng": 16.865168,
+    "facebook": "https://www.facebook.com/PracowniaCutCut"
+  },
+  {
+    "id": "bauhaus-hair-salon-poznan",
+    "name": "Bauhaus Hair Salon",
+    "area": "poznan",
+    "address": "ul. Juliusza Słowackiego 20/24, 60-823 Poznań",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.bauhaussalon.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 605 081 104",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://bauhaussalon.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.410324,
+    "lng": 16.909504,
+    "facebook": "https://www.facebook.com/Artur-Raczkiewicz-HAIR-BRAND-120522604712773"
+  },
+  {
+    "id": "salon-fryzjerski-bp-poznan",
+    "name": "Salon Fryzjerski BP",
+    "area": "poznan",
+    "address": "ul. Grochowska 49, 60-332 Poznań",
+    "services": [
+      "fryzjer",
+      "paznokcie"
+    ],
+    "website": "http://www.salonBP.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 870 573",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonbp.pl/",
+      "https://www.instagram.com/salony_bp"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.399986,
+    "lng": 16.875874,
+    "facebook": "https://www.facebook.com/SalonyBp"
+  },
+  {
+    "id": "bea-beleza-hair-studio-poznan",
+    "name": "Bea Beleza Hair Studio",
+    "area": "poznan",
+    "address": "ul. Słoneczna 67, 60-148 Poznań",
+    "services": [
+      "fryzjer",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://beabelezahairstudio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 570 300 070",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja jednolita",
+        "amount": 280,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja kreatywna",
+        "amount": 350,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja Air Touch korona do 40 g",
+        "amount": 800,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beabelezahairstudio.pl/cennik/",
+    "sourceUrls": [
+      "https://beabelezahairstudio.pl/",
+      "https://www.instagram.com/beabeleza_hairstudio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.39143,
+    "lng": 16.871239,
+    "facebook": "https://www.facebook.com/beabeleza.hairstudio"
+  },
+  {
+    "id": "salon-kosmetyczno-fryzjerski-beauty-place-poznan",
+    "name": "Salon Kosmetyczno Fryzjerski Beauty Place",
+    "area": "poznan",
+    "address": "ul. Karpia 19a/2, 61-619 Poznań",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "barber-shop",
+      "salon-kosmetyczny",
+      "makijaz"
+    ],
+    "website": "http://www.beautyplace.com.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/73214_beauty-place_fryzjer_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 48 789 43 10",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z malowaniem",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne z maską kojącą, serum i maską algową",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe (6-etapowy zabieg)",
+        "amount": 270,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż dzienny",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż wieczorowy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyplace.com.pl/uslugi-kosmetyczne/",
+    "sourceUrls": [
+      "https://beautyplace.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.445591,
+    "lng": 16.95388,
+    "facebook": "https://www.facebook.com/BeautyPlaceSalon",
+    "embed": false
+  },
+  {
+    "id": "pracownia-fryzjerska-czesanka-poznan",
+    "name": "Pracownia Fryzjerska Czesanka",
+    "area": "poznan",
+    "address": "ul. Krasińskiego 2/1, 60-830 Poznań",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://czesanka.com/",
+    "bookingUrl": "https://booksy.com/pl-pl/328117_czesanka_fryzjer_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 505 622 638",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://czesanka.com/",
+      "https://www.instagram.com/czesanka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.411789,
+    "lng": 16.913677,
+    "facebook": "https://www.facebook.com/czesanka",
+    "embed": false
+  },
+  {
+    "id": "adore-hair-studio-poznan",
+    "name": "Adore Hair Studio",
+    "area": "poznan",
+    "address": "ul. Romka Strzałkowskiego 11, 60-854 Poznań",
+    "services": [
+      "fryzjer",
+      "przedluzanie-rzes"
+    ],
+    "website": "https://glowpoznan.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 789 822 636",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://glowpoznan.com/",
+      "https://www.instagram.com/glow.poznan",
+      "https://www.tiktok.com/@glowhairatelier"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.41301,
+    "lng": 16.907328,
+    "facebook": "https://www.facebook.com/glow.poznan"
+  },
+  {
+    "id": "local-hair-poznan",
+    "name": "Local Hair",
+    "area": "poznan",
+    "address": "ul. Ogrodowa 14B, 61-821 Poznań",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://localhair.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 572 166 223",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://localhair.pl/",
+      "https://www.instagram.com/local.hair"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.404053,
+    "lng": 16.926739,
+    "facebook": "https://www.facebook.com/p/LOCALhair-100063611407694"
+  },
+  {
+    "id": "caro-fryzjerka-poznan",
+    "name": "Caro Fryzjerka",
+    "area": "poznan",
+    "address": "ul. Spławie 59, 61-312 Poznań",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://www.carofryzjerka.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/328172_pracownia-fryzur-caro-fryzjerka_fryzjer_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 721 846 592",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.carofryzjerka.pl/",
+      "https://www.instagram.com/caro_fryzjerka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.352573,
+    "lng": 17.018852,
+    "facebook": "https://www.facebook.com/CaroFryzjerkabyKarolinaSzewczyk",
+    "embed": false
+  },
+  {
+    "id": "ritual-hair-beauty-poznan",
+    "name": "Ritual Hair & Beauty",
+    "area": "poznan",
+    "address": "ul. Wilczak 20, 61-623 Poznań",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "barber-shop",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "https://ritualspalarnia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 669 766 360",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów kręconych",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie awangardowe",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja jednolita, włosy do ramion",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie awangardowe",
+        "amount": 200,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://ritualspalarnia.pl/cennik-2025/",
+    "sourceUrls": [
+      "https://ritualspalarnia.pl/",
+      "https://www.instagram.com/ritualspalarnia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.430035,
+    "lng": 16.952684,
+    "facebook": "https://www.facebook.com/profile.php?id=61555455034996"
+  },
+  {
+    "id": "proestetik-gabinet-kosmetologii-w-poznaniu-poznan",
+    "name": "ProEstetik Gabinet Kosmetologii w Poznaniu",
+    "area": "poznan",
+    "address": "ul. Górna Wilda 61, 61-563 Poznań",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.ProEstetik.pl/",
+    "bookingUrl": "http://proestetikpoznan.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 690 027 270",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://proestetik.pl/",
+      "https://www.instagram.com/proestetikpoznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.398376,
+    "lng": 16.925915,
+    "facebook": "https://www.facebook.com/ProEstetikPoznan",
+    "embed": false
+  },
+  {
+    "id": "studio-urody-make-a-wish-poznan",
+    "name": "Studio Urody Make a Wish",
+    "area": "poznan",
+    "address": "ul. Karpia 21A, 61-619 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.makeawish.com.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/98945_make-a-wish_salon-kosmetyczny_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 609 994 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://makeawish.com.pl/",
+      "https://www.instagram.com/make.a.wish.poznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.445766,
+    "lng": 16.955084,
+    "facebook": "https://www.facebook.com/make.a.wish.poznan",
+    "embed": false
+  },
+  {
+    "id": "salon-urodu-laserowa-depilcja-poznan",
+    "name": "Salon urodu. Laserowa depilcja",
+    "area": "poznan",
+    "address": "ul. 3 Maja 47, 61-714 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://beverly.poznan.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa dermapenem",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie odrostów",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie maszynką",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://beverly.poznan.pl/",
+    "sourceUrls": [
+      "http://beverly.poznan.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.408779,
+    "lng": 16.92482,
+    "facebook": "https://www.facebook.com/SalonUrodyBeverly"
+  },
+  {
+    "id": "yasumi-spa-poznan",
+    "name": "Yasumi Spa Poznan",
+    "area": "poznan",
+    "address": "ul. Karola Libelta 14, 61-706 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.poznan.yasumi.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 419 660",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://poznan.yasumi.pl/",
+      "https://www.instagram.com/yasumi_spa_poznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.411373,
+    "lng": 16.922211,
+    "facebook": "https://www.facebook.com/YasumiPoznan"
+  },
+  {
+    "id": "solange-beauty-spa-poznan",
+    "name": "Solange Beauty & Spa",
+    "area": "poznan",
+    "address": "ul. Literacka 131, 60-461 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://solangespa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 798 065 065",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 350,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://solangespa.pl/cennik/",
+    "sourceUrls": [
+      "https://solangespa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.450642,
+    "lng": 16.869467,
+    "facebook": "https://www.facebook.com/941790355857665"
+  },
+  {
+    "id": "azyl-salon-kosmetyczny-poznan",
+    "name": "Azyl. Salon kosmetyczny",
+    "area": "poznan",
+    "address": "ul. Grunwaldzka 40, 60-805 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.salonazyl.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonazyl.pl/",
+      "https://www.instagram.com/salon_azyl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.402729,
+    "lng": 16.890545,
+    "facebook": "https://www.facebook.com/salonkosmetycznyazyl"
+  },
+  {
+    "id": "regeneration-urban-spa-poznan",
+    "name": "Regeneration Urban Spa",
+    "area": "poznan",
+    "address": "os. Stefana Batorego 80A/L1, 60-687 Poznań",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://regeneracja-spa.pl/batorego/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 602 745 700",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Rytuał Kobido",
+        "amount": 420,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://regeneracja-spa.pl/zabiegi/",
+    "sourceUrls": [
+      "https://regeneracja-spa.pl/batorego/",
+      "https://www.instagram.com/regeneracja.miejskie.spa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.463966,
+    "lng": 16.919741,
+    "facebook": "https://www.facebook.com/regeneracja.miejskie.spa"
+  },
+  {
+    "id": "studio-urody-ekstraktt-poznan",
+    "name": "Studio Urody Ekstraktt",
+    "area": "poznan",
+    "address": "ul. Mieczysława Niedziałkowskiego 10A/51, 61-578 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "fryzjer"
+    ],
+    "website": "https://ekstraktt.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 61 852 27 14",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ekstraktt.pl/",
+      "https://www.instagram.com/ekstraktt"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.398914,
+    "lng": 16.920298,
+    "facebook": "https://www.facebook.com/StudioUrodyEkstraktt"
+  },
+  {
+    "id": "galeria-da-vinci-poznan",
+    "name": "Galeria Da Vinci",
+    "area": "poznan",
+    "address": "ul. Bruzdowa 8, 61-312 Poznań",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://galeriadavinci.mydurable.com/",
+    "bookingUrl": "https://galeriadavinciart.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja odrostu",
+        "amount": 180,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Baleyage.Ombre.Sombre",
+        "amount": 330,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://galeriadavinci.mydurable.com/",
+    "sourceUrls": [
+      "https://galeriadavinci.mydurable.com/",
+      "https://www.instagram.com/galeriadavinci"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.355553,
+    "lng": 16.99906,
+    "facebook": "https://www.facebook.com/GaleriaDaVinciInstytutUrody",
+    "embed": false
+  },
+  {
+    "id": "spa52-poznan",
+    "name": "SPA52",
+    "area": "poznan",
+    "address": "ul. Grunwaldzka 52, 60-311 Poznań",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://spa52.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/105004_spa52-medical-institute_inni_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 52 641 77 96",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://spa52.pl/",
+      "https://www.instagram.com/spa52.poznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.40078,
+    "lng": 16.884218,
+    "facebook": "https://www.facebook.com/spa52poznan",
+    "embed": false
+  },
+  {
+    "id": "gardens-spa-poznan",
+    "name": "GARDENS spa",
+    "area": "poznan",
+    "address": "ul. Maratońska 3B/1, 61-553 Poznań",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.gardens-spa.com.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/101218_gardens-spa_salon-kosmetyczny_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 782 225 422",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż liftingujący z elementami Kobido",
+        "amount": 350,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://gardens-spa.com.pl/masaze/",
+    "sourceUrls": [
+      "https://gardens-spa.com.pl/",
+      "https://www.instagram.com/gardensspa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.39798,
+    "lng": 16.930122,
+    "facebook": "https://www.facebook.com/spaPoznan",
+    "embed": false
+  },
+  {
+    "id": "aspazja-instytut-zdrowia-i-urody-poznan",
+    "name": "Aspazja Instytut Zdrowia i Urody",
+    "area": "poznan",
+    "address": "ul. Wichrowa 18, 60-449 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://aspazja.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://aspazja.pl/",
+      "https://www.instagram.com/instytut_aspazja",
+      "https://www.tiktok.com/@instytut_aspazja"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.429249,
+    "lng": 16.807438,
+    "facebook": "https://www.facebook.com/InstytutAspazja"
+  },
+  {
+    "id": "strzygga-poznan",
+    "name": "Strzygga",
+    "area": "poznan",
+    "address": "os. Jagiellońskie 121C, 61-222 Poznań",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.strzygga.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 739 909 009",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Pasemka + mycie",
+        "amount": 240,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Pasemka do 20 folii + mycie",
+        "amount": 175,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Farba + refleks + mycie",
+        "amount": 250,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.strzygga.pl/uslugi-fryzjer-poznan-rataje",
+    "sourceUrls": [
+      "https://www.strzygga.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.390965,
+    "lng": 16.952328,
+    "facebook": "https://www.facebook.com/140656626016301"
+  },
+  {
+    "id": "lolo-manolo-poznan",
+    "name": "Lolo Manolo",
+    "area": "poznan",
+    "address": "ul. Sielska 17, 60-129 Poznań",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://www.lolomanolo.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 600 674 652",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 59,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie",
+        "amount": 59,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 67,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lolomanolo.pl/",
+    "sourceUrls": [
+      "https://lolomanolo.pl/",
+      "https://www.instagram.com/lolo.manolo.fryzjer.zabawa",
+      "https://www.tiktok.com/@lolo_manolo_poznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.385151,
+    "lng": 16.885263,
+    "facebook": "https://www.facebook.com/lolomanolopl"
+  },
+  {
+    "id": "mona-centrum-urody-wellness-spa-poznan",
+    "name": "Mona - Centrum Urody Wellness & SPA - Poznań",
+    "area": "poznan",
+    "address": "ul. Umultowska 45, 61-614 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "masaz"
+    ],
+    "website": "http://www.mona.poznan.pl",
+    "bookingUrl": "https://booksy.com/pl-pl/99049_mona-centrum-urody_salon-kosmetyczny_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mona.poznan.pl/",
+      "https://www.instagram.com/mona_centrum_urody_poznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.453789,
+    "lng": 16.927481,
+    "facebook": "https://www.facebook.com/uroda.poznan",
+    "embed": false
+  },
+  {
+    "id": "kacik-piekna-poznan",
+    "name": "Kącik Piękna Poznań",
+    "area": "poznan",
+    "address": "ul. Wrocławska 25 A, 61-838 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://kacikpiekna.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 730 622 969",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure z odżywką",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure kolorem",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kacikpiekna.pl/",
+    "sourceUrls": [
+      "https://kacikpiekna.pl/",
+      "https://www.instagram.com/kacikpiekna_poznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.405689,
+    "lng": 16.933016,
+    "facebook": "https://www.facebook.com/1561516400824031"
+  },
+  {
+    "id": "archipelag-piekna-poznan",
+    "name": "archipelag PIĘKNA",
+    "area": "poznan",
+    "address": "ul. Przygraniczna 4, 60-457 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://archipelagpiekna.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 660 615 020",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Japoński masaż twarzy Kobido",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż całego ciała - 60 min",
+        "amount": 280,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://archipelagpiekna.pl/cennik/",
+    "sourceUrls": [
+      "https://archipelagpiekna.pl/",
+      "https://www.instagram.com/archipelagPIEKNA"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.435192,
+    "lng": 16.800745,
+    "facebook": "https://www.facebook.com/archipelagPI%C4%98KNA-101386268911843"
+  },
+  {
+    "id": "novo-beauty-spa-poznan",
+    "name": "Novo Beauty Spa",
+    "area": "poznan",
+    "address": "pl. Władysława Andersa 3, 61-894 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.novobeautyspa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/34562_novo-beauty-spa_salon-kosmetyczny_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 512 739 938",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://novobeautyspa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.401226,
+    "lng": 16.925325,
+    "facebook": "https://www.facebook.com/2039170819683047",
+    "embed": false
+  },
+  {
+    "id": "beautique-poznan",
+    "name": "Beautique",
+    "area": "poznan",
+    "address": "ul. Jana Henryka Dąbrowskiego 43, 60-842 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.beautique.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/1734_salon-kosmetyczny-beautique_salon-kosmetyczny_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 695 920 025",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia bezigłowa",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny z malowaniem",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure francuski",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautique.pl/cennikpricelist/",
+    "sourceUrls": [
+      "https://www.beautique.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.412312,
+    "lng": 16.905825,
+    "facebook": "https://www.facebook.com/Beautique-128739657192327",
+    "embed": false
+  },
+  {
+    "id": "natigo-studio-poznan",
+    "name": "Natigo Studio",
+    "area": "poznan",
+    "address": "os. Armii Krajowej 52, 61-377 Poznań",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.natigostudio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 666 365 700",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://natigostudio.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.380383,
+    "lng": 16.950493,
+    "facebook": "https://www.facebook.com/414529428729768"
+  },
+  {
+    "id": "sekrety-urody-poznan",
+    "name": "Sekrety Urody",
+    "area": "poznan",
+    "address": "os. Na Murawie 8 lok 2, 61-655 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "barber-shop",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "http://www.sekrety-urody.eu",
+    "bookingUrl": "https://booksy.com/pl-pl/14322_sekrety-urody-poznan_salon-kosmetyczny_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 663 349 430",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg silnie nawilżający i kojący",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg oczyszczająco – nawilżający (kawitacja)",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + malowanie",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż antycellulitowy 30min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż dzienny (naturalny)",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż wieczorowy",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sekrety-urody.eu/cennik-kosmetyka/",
+    "sourceUrls": [
+      "https://sekrety-urody.eu/",
+      "https://www.instagram.com/sekrety_urody.eu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.428196,
+    "lng": 16.935518,
+    "facebook": "https://www.facebook.com/SekretyUrodySU",
+    "embed": false
+  },
+  {
+    "id": "derma-beauty-poznan",
+    "name": "Derma Beauty",
+    "area": "poznan",
+    "address": "ul. Kościelna 30, 60-538 Poznań",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://dermabeauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 606 571 630",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zaawansowany zabieg terapeutyczny multiwitamina (twarz)",
+        "amount": 350,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dermabeauty.pl/cennik/",
+    "sourceUrls": [
+      "https://dermabeauty.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.415028,
+    "lng": 16.90694,
+    "facebook": "https://www.facebook.com/dermabeautypoz"
+  },
+  {
+    "id": "salon-urody-olivia-poznan",
+    "name": "Salon Urody Olivia",
+    "area": "poznan",
+    "address": "ul. Modra 15/1, 60-387 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer"
+    ],
+    "website": "https://salonurodyolivia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 61 868 82 20",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa + kwas",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure classic",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z hybrydą",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Odrost do 5cm",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja globalna",
+        "amount": 360,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja 2w1 / 3d",
+        "amount": 400,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonurodyolivia.pl/Cennik/",
+    "sourceUrls": [
+      "https://salonurodyolivia.pl/",
+      "https://www.instagram.com/izabelasobkowiak"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.409134,
+    "lng": 16.87422,
+    "facebook": "https://www.facebook.com/profile.php?id=100063565361980"
+  },
+  {
+    "id": "pyra-beauty-poznan",
+    "name": "Pyra Beauty",
+    "area": "poznan",
+    "address": "ul. Św. Czesława 4, 61-582 Poznań",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "https://pyrastudio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 510 907 799",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy (paznokcie krótkie)",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Rzęsy 1:1",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "RZĘSY małe objętości 2-4D",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "RZĘSY duże objętości 5-12D",
+        "amount": 170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pyrastudio.pl/cennik/",
+    "sourceUrls": [
+      "https://pyrastudio.pl/",
+      "https://www.instagram.com/pyrastudio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.397041,
+    "lng": 16.920654,
+    "facebook": "https://www.facebook.com/pg/205198989612508/reviews"
+  },
+  {
+    "id": "harmony-kosmetologia-poznan",
+    "name": "Harmony kosmetologia",
+    "area": "poznan",
+    "address": "ul. Naramowicka 240, 61-601 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.harmonykosmetologia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 668 494 955",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "DermaOXY zabieg na twarz",
+        "amount": 350,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://harmonykosmetologia.pl/zabiegi-anti-aging/",
+    "sourceUrls": [
+      "http://harmonykosmetologia.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.462688,
+    "lng": 16.948107,
+    "facebook": "https://www.facebook.com/harmonynaramowice"
+  },
+  {
+    "id": "my-day-relax-beauty-poznan",
+    "name": "My Day Relax & Beauty",
+    "area": "poznan",
+    "address": "ul. Juliusza Słowackiego 33, 60-824 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.thalgo.poznan.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 793 713 007",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Absolute Hydration Ritual Thalgo",
+        "amount": 290,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Beauty Hydration Ritual Thalgo",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydra Oxy Intense A-Peel",
+        "amount": 299,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thalgo.poznan.pl/cennik/",
+    "sourceUrls": [
+      "https://thalgo.poznan.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.411125,
+    "lng": 16.90484,
+    "facebook": "https://www.facebook.com/mydaythalgo"
+  },
+  {
+    "id": "afro-claudine-poznan",
+    "name": "Afro-Claudine",
+    "area": "poznan",
+    "address": "ul. Śniadeckich 6A, 60-774 Poznań",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.afrosalon.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 511 956 980",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://afrosalon.pl/",
+      "https://www.instagram.com/afrosalonclaudine",
+      "https://www.tiktok.com/@afrosalonclaudine"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.399967,
+    "lng": 16.904186,
+    "facebook": "https://www.facebook.com/Afrosalon.Poznan"
+  },
+  {
+    "id": "salon-urody-celebes-poznan",
+    "name": "Salon Urody Celebes",
+    "area": "poznan",
+    "address": "ul. Ściegiennego 55, 60-136 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "przedluzanie-rzes",
+      "fryzjer"
+    ],
+    "website": "https://saloncelebes.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 504 186 924",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie jednolite - włosy krótkie",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie jednolite – włosy średniej długości",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie jednolite – włosy długie",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://saloncelebes.pl/fryzjer/",
+    "sourceUrls": [
+      "https://saloncelebes.pl/",
+      "https://www.instagram.com/salonurodycelebes"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.389462,
+    "lng": 16.875483,
+    "facebook": "https://www.facebook.com/profile.php?id=100063752344219"
+  },
+  {
+    "id": "vital-beauty-poznan",
+    "name": "Vital Beauty",
+    "area": "poznan",
+    "address": "os. Jagiellońskie 121, 61-222 Poznań",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.vital-beauty.pl/",
+    "bookingUrl": "https://vitalbeauty.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 733 881 234",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vital-beauty.pl/",
+      "https://www.instagram.com/vital.beauty.poznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.390713,
+    "lng": 16.953434,
+    "facebook": "https://www.facebook.com/vital.beauty.poznan",
+    "embed": false
+  },
+  {
+    "id": "beauty-spot-poznan",
+    "name": "Beauty Spot",
+    "area": "poznan",
+    "address": "ul. Katowicka 77B, 61-131 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://beauty-spot.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/22000_beauty-spot-salon-urody_salon-kosmetyczny_15608_poznan?_invite=1",
+    "bookingPlatform": "booksy",
+    "phone": "+48 502 214 690",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż KOBIDO",
+        "amount": 290,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.beauty-spot.pl/",
+    "sourceUrls": [
+      "https://www.beauty-spot.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.396011,
+    "lng": 16.964289,
+    "facebook": "https://www.facebook.com/BeautySpotPracowniaUrody",
+    "embed": false
+  },
+  {
+    "id": "body-studio-poznan",
+    "name": "BODY Studio",
+    "area": "poznan",
+    "address": "ul. Dziewińska 24, 60-178 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.bodystudio.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 669 098 028",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja tlenowa twarz (1h 20min)",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido (1,5 h)",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Podstawowe oczyszczanie wodorowe - twarz",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z malowaniem",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż całego ciała klasyczny 1h",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż całego ciała relaksacyjny 1h",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż balijski 1h",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bodystudio.com.pl/cennik/",
+    "sourceUrls": [
+      "https://bodystudio.com.pl/",
+      "https://www.instagram.com/bodystudio_poznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.389427,
+    "lng": 16.844475,
+    "facebook": "https://www.facebook.com/bodystudiopoznan"
+  },
+  {
+    "id": "concept-beauty-poznan",
+    "name": "Concept Beauty",
+    "area": "poznan",
+    "address": "ul. Romana Dmowskiego 111, 60-204 Poznań",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.conceptbeauty.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/310638_concept-beauty_medycyna-estetyczna_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 797 440 016",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://conceptbeauty.pl/",
+      "https://www.instagram.com/conceptbebeauty"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.383324,
+    "lng": 16.893494,
+    "facebook": "https://www.facebook.com/conceptbebeauty",
+    "embed": false
+  },
+  {
+    "id": "la-rouge-clarins-poznan",
+    "name": "La Rouge - Clarins",
+    "area": "poznan",
+    "address": "ul. Macieja Palacza 138, 60-278 Poznań",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://larouge.pl/",
+    "bookingUrl": "https://www.moment.pl/klinika-urody-clarins",
+    "bookingPlatform": "moment",
+    "phone": "+48 61 649 70 00",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Spersonalizowany zabieg na twarz 45min",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.larouge.pl/zabiegi-hightech/icoone",
+    "sourceUrls": [
+      "https://www.larouge.pl/",
+      "https://www.instagram.com/larouge_clarins"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.395386,
+    "lng": 16.869991,
+    "facebook": "https://www.facebook.com/La-Rouge-studio-kosmetyczne-Clarinsa-178358002208974",
+    "embed": false
+  },
+  {
+    "id": "la-beaute-clinique-poznan",
+    "name": "La Beaute Clinique",
+    "area": "poznan",
+    "address": "ul. Kłońska 3, 61-302 Poznań",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.labc.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 690 882 464",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "AquaBooster/ Hydra Royal",
+        "amount": 500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://labc.pl/cennik/",
+    "sourceUrls": [
+      "https://labc.pl/",
+      "https://www.instagram.com/labeauteclinique"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.37904,
+    "lng": 16.989817,
+    "facebook": "https://www.facebook.com/laBeauteClinique"
+  },
+  {
+    "id": "bebeauty-poznan-inflancka-27-salon-kosmetyczny-poznan",
+    "name": "BeBeauty Poznań Inflancka 27 Salon Kosmetyczny",
+    "area": "poznan",
+    "address": "ul. Inflancka 27, 61-132 Poznań",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://bebeauty-poznan-inflancka.localo.site/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 570 710 616",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bebeauty-poznan-inflancka.localo.site/",
+      "https://www.instagram.com/be_beauty_poznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.395073,
+    "lng": 16.97328,
+    "facebook": "https://www.facebook.com/biuroBeBeauty"
+  },
+  {
+    "id": "aura-poznan",
+    "name": "Aura Poznan",
+    "area": "poznan",
+    "address": "ul. Adama Mickiewicza 10/1, 60-834 Poznań",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://aurapoznan.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/124687_aura-poznan_medycyna-estetyczna_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 501 204 569",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://aurapoznan.pl/",
+      "https://www.instagram.com/aura.poznan",
+      "https://www.tiktok.com/@aurapoznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.412693,
+    "lng": 16.912413,
+    "facebook": "https://www.facebook.com/aurapoznan",
+    "embed": false
+  },
+  {
+    "id": "beauty-factory-poznan",
+    "name": "Beauty Factory",
+    "area": "poznan",
+    "address": "ul. Emilii Sczanieckiej 11A, 60-215 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.beauty-factory.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 664 852 791",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beauty-factory.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.395142,
+    "lng": 16.895256,
+    "facebook": "https://www.facebook.com/BeautyFactoryFabrykaUrody"
+  },
+  {
+    "id": "lua-kosmetologia-poznan",
+    "name": "Lua Kosmetologia",
+    "area": "poznan",
+    "address": "ul. Lwowska 2/91, 61-131 Poznań",
+    "services": [
+      "paznokcie",
+      "fryzjer"
+    ],
+    "website": "https://luakosmetologia.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/112878_lua-manicure-pedicure-podologia-henna-laminacja-poznan_paznokcie_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 725 147 247",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.luakosmetologia.pl/",
+      "https://www.instagram.com/lua.kosmetologia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.401146,
+    "lng": 16.962595,
+    "facebook": "https://www.facebook.com/profile.php?id=100074582036239",
+    "embed": false
+  },
+  {
+    "id": "instytut-beauty-line-poznan",
+    "name": "Instytut Beauty Line",
+    "area": "poznan",
+    "address": "ul. Piaskowa 3c/2, 61-753 Poznań",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://instytutbeautyline.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/4510_instytut-beauty-line_medycyna-estetyczna_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 500 064 553",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://instytutbeautyline.pl/",
+      "https://www.instagram.com/instytutbeautyline_poznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.411297,
+    "lng": 16.939228,
+    "facebook": "https://www.facebook.com/instytutbeautyline",
+    "embed": false
+  },
+  {
+    "id": "salon-kosmetyczny-pkbeauty-poznan",
+    "name": "Salon kosmetyczny PKbeauty",
+    "area": "poznan",
+    "address": "ul. Błażeja Winklera 4, 60-246 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://pkbeauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 798 134 381",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pkbeauty.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.389175,
+    "lng": 16.891684,
+    "facebook": "https://www.facebook.com/117978536713170"
+  },
+  {
+    "id": "beauty-prestige-poznan",
+    "name": "Beauty Prestige",
+    "area": "poznan",
+    "address": "os. Stefana Batorego 36, 60-687 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.beautyprestige.pl",
+    "bookingUrl": "https://booksy.com/pl-pl/87437_beauty-prestige_salon-kosmetyczny_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 694 742 182",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg neoderma bio peeling + oczyszczanie",
+        "amount": 380,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg COMODEX z oczyszczaniem manualnym",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg nawilżający",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure OPI + odżywka",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure OPI + malowanie",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Hybryda OPI",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyprestige.pl/oferta.html",
+    "sourceUrls": [
+      "https://beautyprestige.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.460625,
+    "lng": 16.926212,
+    "facebook": "https://www.facebook.com/BeautyPresitge",
+    "embed": false
+  },
+  {
+    "id": "dorothy-poznan",
+    "name": "Dorothy",
+    "area": "poznan",
+    "address": "ul. Księżycowa 3/21, 60-281 Poznań",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://www.salondorothy.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 337 910",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salondorothy.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.397495,
+    "lng": 16.874996,
+    "facebook": "https://www.facebook.com/SalonDorothy"
+  },
+  {
+    "id": "beautyicon-studio-poznan",
+    "name": "Beautyicon Studio",
+    "area": "poznan",
+    "address": "ul. Ostrowska 423, 61-312 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.beauty-icon.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 799 093 109",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 180,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://beauty-icon.pl/cennik/",
+    "sourceUrls": [
+      "http://beauty-icon.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.358513,
+    "lng": 16.999542,
+    "facebook": "https://www.facebook.com/1849598348628588"
+  },
+  {
+    "id": "la-mariposa-poznan",
+    "name": "La Mariposa",
+    "area": "poznan",
+    "address": "ul. Ptasia 16 lok 35, 60-319 Poznań",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.la-mariposa.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 666 656 210",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.la-mariposa.com.pl/",
+      "https://www.instagram.com/lamariposa_poznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.400402,
+    "lng": 16.85895,
+    "facebook": "https://www.facebook.com/lamariposapoznan"
+  },
+  {
+    "id": "salon-mixtura-poznan",
+    "name": "Salon Mixtura",
+    "area": "poznan",
+    "address": "ul. Jana Kochanowskiego 28/101, 60-856 Poznań",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://salonmixtura.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/100655_salon-mixtura-mixtura-barbershop_fryzjer_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 783 414 450",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonmixtura.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.413994,
+    "lng": 16.910204,
+    "facebook": "https://www.facebook.com/salonmixtura",
+    "embed": false
+  },
+  {
+    "id": "projekt-piekno-poznan",
+    "name": "Projekt Piękno",
+    "area": "poznan",
+    "address": "ul. Sokoła 23, 60-644 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "makijaz"
+    ],
+    "website": "https://projektpiekno.pl/",
+    "bookingUrl": "https://projektpiekno1.booksy.com/h",
+    "bookingPlatform": "booksy",
+    "phone": "+48 731 147 309",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe twarzy",
+        "amount": 260,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe twarzy z lampą LED",
+        "amount": 310,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe twarzy z maską autorską",
+        "amount": 290,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://projektpiekno.pl/cennik/",
+    "sourceUrls": [
+      "https://projektpiekno.pl/",
+      "https://www.instagram.com/projekt_piekno_mr"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.425957,
+    "lng": 16.912239,
+    "facebook": "https://www.facebook.com/projektpieknopoznan",
+    "embed": false
+  },
+  {
+    "id": "salon-hamza-poznan",
+    "name": "Salon Hamza",
+    "area": "poznan",
+    "address": "ul. Niecała 14, 60-805 Poznań",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://hamza.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 517 399 885",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://hamza.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.403755,
+    "lng": 16.890812,
+    "facebook": "https://www.facebook.com/SalonFryzjerskiHamza"
+  },
+  {
+    "id": "hannah-salon-zdrowia-i-urody-poznan",
+    "name": "Hannah Salon Zdrowia i Urody",
+    "area": "poznan",
+    "address": "ul. Naramowicka 47/115, 61-622 Poznań",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.salon-hannah.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja tlenowa",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne skóry z nawilżaniem",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa twarzy",
+        "amount": 650,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-hannah.pl/",
+    "sourceUrls": [
+      "https://www.salon-hannah.pl/",
+      "https://www.instagram.com/hannahsalonzdrowiaiurody"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.432045,
+    "lng": 16.943281,
+    "facebook": "https://www.facebook.com/Hannah-Salon-Zdrowia-i-Urody-279569019403432"
+  },
+  {
+    "id": "city-garden-spa-poznan",
+    "name": "City Garden SPA",
+    "area": "poznan",
+    "address": "ul. Stanisława Wyspiańskiego 26B, 60-751 Poznań",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://cityparkhotel.pl/city-garden-spa/",
+    "bookingUrl": "https://booksy.com/pl-pl/15505_spa-city-park_masaz_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 602 155 676",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "RELAKSUJĄCY MASAŻ AROMAKOLOGICZNY 60 minut",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "ENERGETYZUJĄCY MASAŻ AROMAKOLOGICZNY 60 minut",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "MASAŻ BALIJSKI 60 minut",
+        "amount": 300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cityparkhotel.pl/city-garden-spa/",
+    "sourceUrls": [
+      "https://cityparkhotel.pl/city-garden-spa/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.40033,
+    "lng": 16.893869,
+    "facebook": "https://www.facebook.com/246702942672948",
+    "embed": false
+  },
+  {
+    "id": "jasminum-salon-zdrowia-i-urody-poznan",
+    "name": "Jasminum Salon Zdrowia i Urody",
+    "area": "poznan",
+    "address": "ul. Bogusza 5, 61-608 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.jasminum-salon.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 603 704 897",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy z peelingiem kawitacyjnym",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 290,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe kwasowe",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Pomalowanie hybrydowe",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://jasminum-salon.pl/cennik",
+    "sourceUrls": [
+      "https://jasminum-salon.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.455025,
+    "lng": 16.946505,
+    "facebook": "https://www.facebook.com/jasminum.salon"
+  },
+  {
+    "id": "arte-salon-poznan",
+    "name": "Arte Salon",
+    "area": "poznan",
+    "address": "ul. Saperska 30a, 61-493 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.arte-salon.pl/",
+    "bookingUrl": "https://artesalonkosmetykaikosmetologia.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 727 948 096",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Plant plasma + mezoterapia mikroigł owa",
+        "amount": 490,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg bankietowy estgen",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "ONkODOTYK masaż ONKOLOGICZY 30/60 min",
+        "amount": 150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://arte-salon.pl/cennik",
+    "sourceUrls": [
+      "https://arte-salon.pl/",
+      "https://www.instagram.com/arte_salon_beauty"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.380344,
+    "lng": 16.918581,
+    "facebook": "https://www.facebook.com/Arte-Salon-kosmetyka-i-kosmetologia-1776786305740065",
+    "embed": false
+  },
+  {
+    "id": "saphona-poznan",
+    "name": "Saphona",
+    "area": "poznan",
+    "address": "ul. Łaskarza 5, 61-114 Poznań",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://saphona.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 514 027 410",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://saphona.pl/",
+      "https://www.instagram.com/saphona_poznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.411598,
+    "lng": 16.963224,
+    "facebook": "https://www.facebook.com/saphonapoznan"
+  },
+  {
+    "id": "harmonia-studio-urody-poznan",
+    "name": "Harmonia Studio Urody",
+    "area": "poznan",
+    "address": "ul. Winogrady 78A, 61-659 Poznań",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.harmonia-studio.pl/pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 609 124 183",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa",
+        "amount": 99,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.harmonia-studio.pl/pl/",
+    "sourceUrls": [
+      "https://www.harmonia-studio.pl/pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.426304,
+    "lng": 16.933519,
+    "facebook": "https://www.facebook.com/1224757114288717"
+  },
+  {
+    "id": "salon-urody-bello-poznan",
+    "name": "Salon Urody Bello",
+    "area": "poznan",
+    "address": "os. Stefana Batorego 58A/3, 60-687 Poznań",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://salonurodybello.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 790 554 161",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 450,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://salonurodybello.pl/",
+    "sourceUrls": [
+      "https://salonurodybello.pl/",
+      "https://www.instagram.com/salon_urody_bello"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.461952,
+    "lng": 16.922041,
+    "facebook": "https://www.facebook.com/1487427618237737"
+  },
+  {
+    "id": "gabinety-na-murawie-poznan",
+    "name": "Gabinety Na Murawie",
+    "area": "poznan",
+    "address": "os. Na Murawie 9/3, 61-655 Poznań",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://gabinetynamurawie.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 61 821 32 66",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.gabinetynamurawie.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.427944,
+    "lng": 16.934984,
+    "facebook": "https://www.facebook.com/pages/Abramex/306447382704987"
+  },
+  {
+    "id": "omnivia-kosmetologia-estetyczna-poznan",
+    "name": "Omnivia Kosmetologia Estetyczna",
+    "area": "poznan",
+    "address": "ul. Poznańska 34/1, 60-851 Poznań",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.omnivia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 516 318 802",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Terapia Estgen + Kwas + mezoterapia mikroigłowa 1Need",
+        "amount": 400,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://omnivia.pl/cennik/",
+    "sourceUrls": [
+      "https://omnivia.pl/",
+      "https://www.instagram.com/omniviapoznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.414043,
+    "lng": 16.908369,
+    "facebook": "https://www.facebook.com/omniviapoznan"
+  },
+  {
+    "id": "nail-design-studio-poznan",
+    "name": "Nail Design Studio",
+    "area": "poznan",
+    "address": "os. Na Murawie 10/3, 61-655 Poznań",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://studionail.poznan.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 602 571 105",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studionail.poznan.pl/",
+      "https://www.instagram.com/studionaildesign_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.428001,
+    "lng": 16.934464,
+    "facebook": "https://www.facebook.com/StudioNailDesign"
+  },
+  {
+    "id": "coco-beauty-nails-and-more-poznan",
+    "name": "Coco Beauty Nails and More",
+    "area": "poznan",
+    "address": "ul. Marcelińska 100/206, 60-324 Poznań",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://cocobeauty.com.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/225410_coco-beauty-clinic_salon-kosmetyczny_15608_poznan",
+    "bookingPlatform": "booksy",
+    "phone": "+48 574 507 037",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cocobeauty.com.pl/",
+      "https://www.instagram.com/cocobeautypoznan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.404617,
+    "lng": 16.860434,
+    "facebook": "https://www.facebook.com/CocoBeautyPoznan",
+    "embed": false
+  },
+  {
+    "id": "happynails-poznan",
+    "name": "Happynails",
+    "area": "poznan",
+    "address": "ul. Bliźniąt 14c/1, 61-244 Poznań",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.happynails.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 535 915 826",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy ze wzmocnieniem płytki",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużenie paznokci na szablonie (jeden kolor)",
+        "amount": 220,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.happynails.pl/cennik-2/",
+    "sourceUrls": [
+      "https://www.happynails.pl/",
+      "https://www.instagram.com/happynails_eclair_educator"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.392071,
+    "lng": 16.984818,
+    "facebook": "https://www.facebook.com/1510300932559106"
+  },
+  {
+    "id": "pazur-poznan",
+    "name": "Pazur",
+    "area": "poznan",
+    "address": "os. Lecha 43, 61-280 Poznań",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://pazur.art/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 737 996 995",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pazur.art/",
+      "https://www.instagram.com/PazurArt"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.390484,
+    "lng": 16.974953,
+    "facebook": "https://www.facebook.com/PazurArt"
+  },
+  {
+    "id": "m-nails-poznan",
+    "name": "M-Nails",
+    "area": "poznan",
+    "address": "ul. Saperska 36A, 61-493 Poznań",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://sklep.m-nails.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 504 855 937",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sklep.m-nails.pl/",
+      "https://www.instagram.com/mnails_official"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.378963,
+    "lng": 16.917641,
+    "facebook": "https://www.facebook.com/mnailspoznan"
+  },
+  {
+    "id": "pazurownianails-poznan",
+    "name": "PAZUROWNIAnails",
+    "area": "poznan",
+    "address": "ul. Wojskowa 7/107, 60-792 Poznań",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://pazurownianails.weebly.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 500 208 915",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pazurownianails.weebly.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.402061,
+    "lng": 16.892431,
+    "facebook": "https://www.facebook.com/1111666742292684"
+  }
+]

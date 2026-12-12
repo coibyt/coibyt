@@ -1,0 +1,1270 @@
+[
+  {
+    "id": "barber-shop-bydgoszcz",
+    "name": "Barber Shop Bydgoszcz",
+    "area": "bydgoszcz",
+    "address": "ul. Józefa Sułkowskiego 13, 85-634 Bydgoszcz",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://barbershopbydgoszcz.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 516 477 487",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie klasyczne",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów dłuższych (z dłuższych na krótsze)",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie klasyczne",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów dłuższych (z dłuższych na krótsze)",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.barbershopbydgoszcz.pl/cennik/",
+    "sourceUrls": [
+      "http://www.barbershopbydgoszcz.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.140751,
+    "lng": 18.029171,
+    "facebook": "https://www.facebook.com/BarberShopBydgoszcz"
+  },
+  {
+    "id": "studio-stoppel-stary-rynek-bydgoszcz",
+    "name": "Studio Stoppel Stary Rynek",
+    "area": "bydgoszcz",
+    "address": "ul. Stary Rynek 14, 85-105 Bydgoszcz",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.studiostoppel.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 52 345 63 11",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów długich",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.studiostoppel.pl",
+    "sourceUrls": [
+      "http://www.studiostoppel.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.121525,
+    "lng": 17.999928,
+    "facebook": "https://www.facebook.com/pages/STUDIO-STOPPEL/165609786864270"
+  },
+  {
+    "id": "dermomedica-bydgoszcz",
+    "name": "Dermomedica",
+    "area": "bydgoszcz",
+    "address": "ul. Królowej Jadwigi 16, 85-231 Bydgoszcz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.dermo-medica.pl/",
+    "bookingUrl": "https://cdl.booksy.com/fztewdikMjb",
+    "bookingPlatform": "booksy",
+    "phone": "+48 723 099 090",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja tlenowa",
+        "amount": 280,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dermo-medica.pl/oferta/cennik/",
+    "sourceUrls": [
+      "https://dermo-medica.pl/",
+      "https://www.instagram.com/klinika_dermomedica"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.130596,
+    "lng": 17.994144,
+    "facebook": "https://www.facebook.com/dermomedicaklinika",
+    "embed": false
+  },
+  {
+    "id": "barber-shop-canna-barbera-szwederowo-bydgoszcz",
+    "name": "Barber Shop Canna Barbera Szwederowo",
+    "area": "bydgoszcz",
+    "address": "ul. Marii Konopnickiej 50, 85-124 Bydgoszcz",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.cannabarbera.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 576 866 638",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cannabarbera.pl/",
+      "https://www.instagram.com/canna.barbera"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.111034,
+    "lng": 17.995758,
+    "facebook": "https://www.facebook.com/people/CannaBarbera/61554132129428"
+  },
+  {
+    "id": "yasumi-medestetic-bydgoszcz",
+    "name": "Yasumi Medestetic",
+    "area": "bydgoszcz",
+    "address": "ul. Dąbrowa 58, 85-147 Bydgoszcz",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.bydgoszcz.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/100641_instytut-zdrowia-i-urody-yasumi_salon-kosmetyczny_22068_bydgoszcz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 532 551 001",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bydgoszcz.yasumi.pl/",
+      "https://www.instagram.com/yasumi_polska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.097805,
+    "lng": 18.027597,
+    "facebook": "https://www.facebook.com/YasumiPolska",
+    "embed": false
+  },
+  {
+    "id": "gabinet-kosmetyczny-helios-bydgoszcz",
+    "name": "Gabinet Kosmetyczny Helios",
+    "area": "bydgoszcz",
+    "address": "ul. Jana i Jędrzeja Śniadeckich 3, 85-011 Bydgoszcz",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.helios.bydgoszcz.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 502 175 719",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "HydraFace Lift 6 technologji w 1!",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg na twarz z maską 30 min",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://helios.bydgoszcz.pl/",
+    "sourceUrls": [
+      "https://helios.bydgoszcz.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.128601,
+    "lng": 18.005165,
+    "facebook": "https://www.facebook.com/profile.php?id=100063503895589"
+  },
+  {
+    "id": "bajeczny-spa-salon-bydgoszcz",
+    "name": "Bajeczny SPA & Salon",
+    "area": "bydgoszcz",
+    "address": "ul. Pomorska 35, 85-046 Bydgoszcz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz"
+    ],
+    "website": "http://www.bajecznyspa.pl/",
+    "bookingUrl": "https://saloner.pl/salon/bajeczny-natur-spa/",
+    "bookingPlatform": "other",
+    "phone": "+48 881 208 201",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg Nawilżająco-Tonizujący 90min",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg nawilżająco-wygładzający 90 min",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny - twarz 30 min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny 45 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z odżywką 60 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem 90 min",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie i zagęszczanie rzęs metodą 1:1 150 min",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny całego ciała 60 min",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż na gorącej czekoladzie 60 min",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż aromaterapeutyczny 60 min",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bajecznyspa.pl/cennik/",
+    "sourceUrls": [
+      "https://bajecznyspa.pl/",
+      "https://www.instagram.com/bajecznyspa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.130722,
+    "lng": 18.00419,
+    "facebook": "https://www.facebook.com/Bajeczny-Natur-SPA-200469016665152",
+    "embed": true
+  },
+  {
+    "id": "mariposa-institute-spa-bydgoszcz",
+    "name": "Mariposa Institute & Spa",
+    "area": "bydgoszcz",
+    "address": "ul. Sieroca 21, 85-113 Bydgoszcz",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://mariposais.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/1627_mariposa-institute-spa_salon-kosmetyczny_22068_bydgoszcz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 509 336 891",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mariposais.pl/cennik/",
+    "sourceUrls": [
+      "https://mariposais.pl/",
+      "https://www.instagram.com/mariposabydgoszcz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.116306,
+    "lng": 18.00621,
+    "facebook": "https://www.facebook.com/MariposaInstitutespa",
+    "embed": false
+  },
+  {
+    "id": "queenline-salon-kosmetyczny-bydgoszcz",
+    "name": "Queenline Salon Kosmetyczny",
+    "area": "bydgoszcz",
+    "address": "ul. F. Żwirki i S. Wigury 20A, 85-310 Bydgoszcz",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.queenline.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/101773_queenline_paznokcie_22068_bydgoszcz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 696 218 216",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.queenline.pl/",
+      "https://www.instagram.com/queenline_paulina_wolska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.114155,
+    "lng": 17.968403,
+    "facebook": "https://www.facebook.com/salonqueenline",
+    "embed": false
+  },
+  {
+    "id": "instytut-piekna-glow-spa-bydgoszcz",
+    "name": "Instytut Piękna GLOW SPA",
+    "area": "bydgoszcz",
+    "address": "ul. Jagiellońska 111/1, 85-027 Bydgoszcz",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://glowspa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 575 987 119",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny twarz",
+        "amount": 169,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling węglowy z maską i ampułką",
+        "amount": 349,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarz z maską łagodzącą",
+        "amount": 179,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://glowspa.pl/cennik",
+    "sourceUrls": [
+      "https://glowspa.pl/",
+      "https://www.instagram.com/glowspainstytutpiekna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.121349,
+    "lng": 18.031559,
+    "facebook": "https://www.facebook.com/glowspabydgoszcz"
+  },
+  {
+    "id": "skin-spa-bydgoszcz",
+    "name": "Skin Spa",
+    "area": "bydgoszcz",
+    "address": "ul. Jagiellońska 109/15, 85-027 Bydgoszcz",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://skinmed.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 515 515 300",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa DermaPen4",
+        "amount": 550,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://skinmed.com.pl/cennik/",
+    "sourceUrls": [
+      "https://skinmed.com.pl/",
+      "https://www.instagram.com/klinika_skinmed",
+      "https://www.tiktok.com/@klinikaskinmed"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.121658,
+    "lng": 18.03161,
+    "facebook": "https://www.facebook.com/klinikaskinmed"
+  },
+  {
+    "id": "new-derm-bydgoszcz",
+    "name": "New Derm Bydgoszcz",
+    "area": "bydgoszcz",
+    "address": "ul. Józefa Twardzickiego 58, 85-791 Bydgoszcz",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://newderm.com.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/85465_new-derm_medycyna-estetyczna_22068_bydgoszcz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 48 782 15 82",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia bezigłowa",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://newderm.com.pl/cennik-trychologia/",
+    "sourceUrls": [
+      "https://newderm.com.pl/",
+      "https://www.instagram.com/new_derm_bydgoszcz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.15667,
+    "lng": 18.149336,
+    "facebook": "https://www.facebook.com/New-Derm-Bydgoszcz-2195255860796335",
+    "embed": false
+  },
+  {
+    "id": "beauty-house-bydgoszcz",
+    "name": "Beauty House",
+    "area": "bydgoszcz",
+    "address": "ul. Bydgoskich Olimpijczyków 3, 85-796 Bydgoszcz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz"
+    ],
+    "website": "http://www.beautyhouse.bydgoszcz.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 536 846 362",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido 75 min",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido + interdermalne pinezkowanie twarzy 120 min",
+        "amount": 330,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Manualne+mikrodermabrazja",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż klasyczny ciała 60 min",
+        "amount": 225,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż aromaterapeutyczny świecą 60 min",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż aromaterapeutyczny 60 min",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyhouse.bydgoszcz.pl/cennik-natalii/",
+    "sourceUrls": [
+      "https://beautyhouse.bydgoszcz.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.145096,
+    "lng": 18.133537,
+    "facebook": "https://www.facebook.com/337199193632023"
+  },
+  {
+    "id": "calm-bydgoszcz",
+    "name": "Calm",
+    "area": "bydgoszcz",
+    "address": "ul. Jaskółcza 48/4, 85-308 Bydgoszcz",
+    "services": [
+      "przedluzanie-rzes",
+      "paznokcie",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.calm-kosmetyka.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 506 787 796",
+    "prices": [
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Założenie rzęs 1:1",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z malowaniem",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy 1 kolor",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy + baza wzmacniająca",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Japoński Twarzy KOBIDO",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Indywidualny zabieg na twarz",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia bezigłowa",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.calm-kosmetyka.pl/cennik/",
+    "sourceUrls": [
+      "https://www.calm-kosmetyka.pl/",
+      "https://www.instagram.com/monikasulecka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.112846,
+    "lng": 17.975283,
+    "facebook": "https://www.facebook.com/CALM-Gabinet-Kosmetyki-i-Masa%C5%BCu-176863479550781"
+  },
+  {
+    "id": "healthy-skin-bydgoszcz",
+    "name": "Healthy Skin",
+    "area": "bydgoszcz",
+    "address": "ul. Władysława Broniewskiego 4, Bydgoszcz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://healthyskin.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 667 696 741",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg na twarz",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure cążkowe z malowaniem paznokci 45 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z lakierem hybrydowym 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Stylizacja paznokci metodą żelową 120 min",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://healthyskin.pl/services/",
+    "sourceUrls": [
+      "http://healthyskin.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.117699,
+    "lng": 17.966055,
+    "facebook": "https://www.facebook.com/237553973818712"
+  },
+  {
+    "id": "studio-szminka-bydgoszcz",
+    "name": "Studio Szminka Bydgoszcz",
+    "area": "bydgoszcz",
+    "address": "ul. Księdza Augustyna Kordeckiego 12/1, 85-225 Bydgoszcz",
+    "services": [
+      "makijaz"
+    ],
+    "website": "https://szminkabydgoszcz.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 605 265 851",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://szminkabydgoszcz.pl/",
+      "https://www.instagram.com/szminkabydgoszcz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.12495,
+    "lng": 17.990644,
+    "facebook": "https://www.facebook.com/szminkabydgoszcz"
+  },
+  {
+    "id": "studio-uroda-bydgoszcz",
+    "name": "Studio Uroda",
+    "area": "bydgoszcz",
+    "address": "ul. Brzozowa 39a, 85-154 Bydgoszcz",
+    "services": [
+      "salon-kosmetyczny",
+      "fryzjer"
+    ],
+    "website": "http://www.studiouroda.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 52 583 38 65",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiouroda.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.109032,
+    "lng": 17.991827,
+    "facebook": "https://www.facebook.com/1540562189606448"
+  },
+  {
+    "id": "salon-urody-zalotka-bydgoszcz",
+    "name": "Salon Urody Zalotka",
+    "area": "bydgoszcz",
+    "address": "ul. Jaskółcza 42/25 ostatni lokal, 85-308 Bydgoszcz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://salonzalotka.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/76264_salon-zalotka-mikropigmentacja_salon-kosmetyczny_22068_bydgoszcz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 660 940 994",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling węglowy",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy manualne",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe Arkana H+active",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + odżywka",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na naturalnej płytce",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs 1:1",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonzalotka.pl/",
+    "sourceUrls": [
+      "https://salonzalotka.pl/",
+      "https://www.instagram.com/SalonZalotka_Mikropigmentacja"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.113708,
+    "lng": 17.976484,
+    "facebook": "https://www.facebook.com/salonzalotka",
+    "embed": false
+  },
+  {
+    "id": "miasto-kobiet-bydgoszcz",
+    "name": "Miasto Kobiet",
+    "area": "bydgoszcz",
+    "address": "ul. Gawronia 20, 85-430 Bydgoszcz",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.miasto-kobiet.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 609 199 070",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny z malowaniem",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tytanowy",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarzy",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.miasto-kobiet.eu/index.php?pokaz=cennik",
+    "sourceUrls": [
+      "http://www.miasto-kobiet.eu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.150322,
+    "lng": 17.918596,
+    "facebook": "https://www.facebook.com/1520217218212003"
+  },
+  {
+    "id": "podoestetic-bydgoszcz",
+    "name": "Podoestetic",
+    "area": "bydgoszcz",
+    "address": "ul. Stanisława Moniuszki 8, 85-092 Bydgoszcz",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://podoestetic.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/248440_podoestetic-centrum-zdrowych-stop_podologia_22068_bydgoszcz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 796 699 933",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Lakier hybrydowy",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://podoestetic.pl/cennik",
+    "sourceUrls": [
+      "https://podoestetic.pl/",
+      "https://www.instagram.com/podoesteticbydgoszcz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.125347,
+    "lng": 18.022089,
+    "facebook": "https://www.facebook.com/gabinetpielegnacjistop",
+    "embed": false
+  },
+  {
+    "id": "j-s-strefa-twojej-pieknosci-bydgoszcz",
+    "name": "J&S Strefa Twojej Piękności",
+    "area": "bydgoszcz",
+    "address": "ul. F. Żwirki i S. Wigury 54E, 85-310 Bydgoszcz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "https://www.js-salon.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 690 957 054",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z odżywką",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z malowaniem",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs 1:1",
+        "amount": 165,
+        "from": true
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs metodą Kim Kardashian",
+        "amount": 205,
+        "from": true
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużenie rzęs Mega Volume",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja + strzyżenie, 1 kolor – włosy krótkie",
+        "amount": 220,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja + strzyżenie, 1 kolor – długość do ramion",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Taper Fade / Low Fade",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie nożyczkami",
+        "amount": 90,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://js-salon.pl/cennik",
+    "sourceUrls": [
+      "https://js-salon.pl/",
+      "https://www.instagram.com/js_salon.pl",
+      "https://www.tiktok.com/@jssalonpoland"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.108349,
+    "lng": 17.973415,
+    "facebook": "https://www.facebook.com/jssalonfryzjerski"
+  },
+  {
+    "id": "gabinet-kosmetologiczny-kosmotalia-bydgoszcz",
+    "name": "Gabinet Kosmetologiczny Kosmotalia",
+    "area": "bydgoszcz",
+    "address": "ul. Gdańska 27, 85-005 Bydgoszcz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.gabinetkosmotalia.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/148265_gabinet-kosmetologiczny-kosmotalia_salon-kosmetyczny_22068_bydgoszcz?do=invite&_branch_match_id=1506557076121147914&utm_medium=merchant_customer_invite&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXT07J0UvKz88urtRLzs%2FVz87Id8wpKjE3DU6yrytKTUstKsrMS49PKsovL04tsnXOKMrPTQUAdjYK8DwAAAA%3D",
+    "bookingPlatform": "booksy",
+    "phone": "+48 572 651 394",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe standard",
+        "amount": 279,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe premium",
+        "amount": 289,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe + LED",
+        "amount": 319,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 109,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy (do 2 mm)",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy wzmocniony",
+        "amount": 159,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gabinetkosmotalia.pl/cennik",
+    "sourceUrls": [
+      "https://gabinetkosmotalia.pl/",
+      "https://www.instagram.com/gabinet_kosmotalia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.127396,
+    "lng": 18.004742,
+    "facebook": "https://www.facebook.com/Kosmotalia",
+    "embed": false
+  },
+  {
+    "id": "laser-studio-bydgoszcz",
+    "name": "Laser Studio",
+    "area": "bydgoszcz",
+    "address": "ul. Ceramiczna 5/77, 85-085 Bydgoszcz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "http://www.laserstudio4.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 516 751 701",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja tlenowa na twarz z w/w serum",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg exclusive oczyszczanie man, kawitacja, algi",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż wieczorowy",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://laserstudio4.pl/pielegnacja-twarzy/cennik",
+    "sourceUrls": [
+      "http://laserstudio4.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.12434,
+    "lng": 18.04167,
+    "facebook": "https://www.facebook.com/Laser-Studio-4-Bydgoszcz-165192086891017"
+  },
+  {
+    "id": "gigi-institute-and-day-spa-bydgoszcz",
+    "name": "Gigi Institute and Day Spa",
+    "area": "bydgoszcz",
+    "address": "ul. Księdza Augustyna Kordeckiego 23, 85-225 Bydgoszcz",
+    "services": [
+      "przedluzanie-rzes",
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://instytutgigi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/221040_instytut-gigi_salon-kosmetyczny_22068_bydgoszcz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 500 114 830",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne z podstawową pielęgnacją",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny z pielęgnacją",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://instytutgigi.pl/cennik",
+    "sourceUrls": [
+      "https://instytutgigi.pl/",
+      "https://www.instagram.com/gigi.beauty.clinic"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.123497,
+    "lng": 17.989185,
+    "facebook": "https://www.facebook.com/INSTYTUT.GIGI",
+    "embed": false
+  },
+  {
+    "id": "zaremba-salony-fryzjerskie-bydgoszcz",
+    "name": "Zaremba Salony Fryzjerskie",
+    "area": "bydgoszcz",
+    "address": "ul. Jana i Jędrzeja Śniadeckich 4, 85-011 Bydgoszcz",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.zaremba.info.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/17036_zaremba-salon-fryzjerski-ul-sniadeckich-4_fryzjer_22068_bydgoszcz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 663 761 113",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zaremba.info.pl/",
+      "https://www.instagram.com/zarembasalony"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.128704,
+    "lng": 18.00528,
+    "facebook": "https://www.facebook.com/ZarembaSalony",
+    "embed": false
+  },
+  {
+    "id": "robstyle-studio-fryzur-bydgoszcz",
+    "name": "Robstyle Studio Fryzur",
+    "area": "bydgoszcz",
+    "address": "ul. Pomorska 11, 85-050 Bydgoszcz",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://robstyle.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 48 503 19 19",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja kreatywna + strzyżenie",
+        "amount": 300,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://robstyle.pl/cennik-panie/",
+    "sourceUrls": [
+      "https://robstyle.pl/",
+      "https://www.instagram.com/robstylestudiofryzur",
+      "https://www.tiktok.com/@studiofryzurrobstyle"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.129517,
+    "lng": 18.003769,
+    "facebook": "https://www.facebook.com/StudioFryzurRobStyle"
+  },
+  {
+    "id": "nanokeratin-and-hair-therapy-bydgoszcz",
+    "name": "Nanokeratin and Hair Therapy",
+    "area": "bydgoszcz",
+    "address": "ul. Wiatrakowa 17, 85-120 Bydgoszcz",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://nanokeratin.com.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/103883_nanokeratin-hair-therapy-kasja-jarosz_fryzjer_22068_bydgoszcz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 792 612 844",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nanokeratin.com.pl/",
+      "https://www.instagram.com/nanokeratin.kasja.jarosz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.117531,
+    "lng": 18.001814,
+    "facebook": "https://www.facebook.com/KasjaJarosz",
+    "embed": false
+  },
+  {
+    "id": "beauty-nail-bar-bydgoszcz",
+    "name": "Beauty Nail Bar Bydgoszcz",
+    "area": "bydgoszcz",
+    "address": "ul. Augusta Cieszkowskiego 1A, 85-052 Bydgoszcz",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://www.beautynailbar.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 534 911 922",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny 45 min",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny + lakier MANUCRIST 1h",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy BAZA 1h",
+        "amount": 169,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautynailbar.pl/",
+    "sourceUrls": [
+      "https://beautynailbar.pl/",
+      "https://www.instagram.com/beauty.nail.bar"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.130383,
+    "lng": 18.00775,
+    "facebook": "https://www.facebook.com/beautynailbarbydgoszcz"
+  },
+  {
+    "id": "mani-and-lashes-love-bydgoszcz",
+    "name": "Mani and Lashes Love",
+    "area": "bydgoszcz",
+    "address": "ul. Jana Karola Chodkiewicza 19a, 85-001 Bydgoszcz",
+    "services": [
+      "przedluzanie-rzes",
+      "paznokcie"
+    ],
+    "website": "http://www.manilasheslove.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/74718_mani-lashes-love_paznokcie_22068_bydgoszcz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 575 586 222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.manilasheslove.pl/",
+      "https://www.instagram.com/manilasheslove"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.132004,
+    "lng": 18.019827,
+    "facebook": "https://www.facebook.com/manilasheslove",
+    "embed": false
+  },
+  {
+    "id": "savasana-ajurweda-spa-bydgoszcz",
+    "name": "SAVASANA Ajurweda&Spa",
+    "area": "bydgoszcz",
+    "address": "ul. Słoneczna 23, 85-348 Bydgoszcz",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://savasana.com.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/242216_salon-masazu-savasana-strefa-kobiet_masaz_22068_bydgoszcz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 572 338 093",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://savasana.com.pl/",
+      "https://www.instagram.com/savasana.ajurweda"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.124645,
+    "lng": 17.961418,
+    "facebook": "https://www.facebook.com/profile.php?id=61564301548674",
+    "embed": false
+  }
+]

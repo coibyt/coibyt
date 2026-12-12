@@ -1,0 +1,933 @@
+[
+  {
+    "id": "yasumi-beauty-salon-czestochowa",
+    "name": "Yasumi Beauty Salon Czestochowa",
+    "area": "czestochowa",
+    "address": "ul. Wielkopolska 16, 42-221 Częstochowa",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://czestochowa.yasumi.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 506 904 333",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg podstawowy - twarz",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg rozszerzony - twarz",
+        "amount": 420,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://czestochowa.yasumi.pl/cennik",
+    "sourceUrls": [
+      "https://czestochowa.yasumi.pl/",
+      "https://www.instagram.com/yasumi_czestochowa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.827076,
+    "lng": 19.086895,
+    "facebook": "https://www.facebook.com/yasumi.czestochowa"
+  },
+  {
+    "id": "naos-concept-spa-czestochowa",
+    "name": "Naos Concept & Spa Czestochowa",
+    "area": "czestochowa",
+    "address": "ul. Zygmunta Krasińskiego 6, 42-217 Częstochowa",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.naosspa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/122026_naos-concept-spa_salon-kosmetyczny_12416_czestochowa",
+    "bookingPlatform": "booksy",
+    "phone": "+48 511 155 404",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://naosspa.pl/cennik/",
+    "sourceUrls": [
+      "https://naosspa.pl/",
+      "https://www.instagram.com/naos_spa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.80146,
+    "lng": 19.108574,
+    "facebook": "https://www.facebook.com/naos.spa.czestochowa",
+    "embed": false
+  },
+  {
+    "id": "magia-urody-czestochowa",
+    "name": "Magia Urody",
+    "area": "czestochowa",
+    "address": "ul. Stefana Kisielewskiego 19, 42-215 Częstochowa",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.magiaurody.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 500 397 100",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg migdałowy na twarz",
+        "amount": 180,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny + ampułka + maska",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja + ampułka + maska",
+        "amount": 180,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci (tipsy, forma + żel)",
+        "amount": 180,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://magiaurody.eu/cennik-zabiegow/",
+    "sourceUrls": [
+      "https://magiaurody.eu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.835987,
+    "lng": 19.114964,
+    "facebook": "https://www.facebook.com/magiaurody.magiaurody"
+  },
+  {
+    "id": "elegance-beauty-salon-and-spa-relaxation-czestochowa",
+    "name": "Elegance. Beauty salon and spa relaxation",
+    "area": "czestochowa",
+    "address": "ul. Tadeusza Gajcego 10, 42-224 Częstochowa",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://spaelegance.pl/sklep/",
+    "bookingUrl": "http://elegance620.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 34 372 07 11",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido – intensywnie liftingujący masaż twarzy (60 min)",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido + peeling twarzy + maska (90 min)",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure classic",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure Hybrydowy 1 kolor",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Aromamasaż ciała (60 min)",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż czekoladowy (30 / 60 min)",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż Gorącymi Kamieniami (Głęboki Relaks, 60 min)",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://spaelegance.pl/cennik/",
+    "sourceUrls": [
+      "https://spaelegance.pl/sklep/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.835491,
+    "lng": 19.123779,
+    "facebook": "https://www.facebook.com/364337340288328",
+    "embed": false
+  },
+  {
+    "id": "zan-galeria-piekna-czestochowa",
+    "name": "Żan Galeria Piękna",
+    "area": "czestochowa",
+    "address": "ul. Generała Leopolda Okulickiego 54, 42-218 Częstochowa",
+    "services": [
+      "fryzjer",
+      "paznokcie"
+    ],
+    "website": "https://www.galeria-piekna-zan.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 517 795 775",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja odrostu",
+        "amount": 240,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja z refleksami",
+        "amount": 400,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja odrostu + strzyżenie",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci żelem (dł. do1)",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci żelem (dł. 2-3)",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.galeria-piekna-zan.pl/cennik",
+    "sourceUrls": [
+      "https://www.galeria-piekna-zan.pl/",
+      "https://www.instagram.com/zan_galeria_piekna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.825821,
+    "lng": 19.098478,
+    "facebook": "https://www.facebook.com/zangaleriapiekna"
+  },
+  {
+    "id": "pracownia-ma-lowanka-dzienne-spa-czestochowa-oczys-czestochowa",
+    "name": "Pracownia Ma.lowanka & DZIENNE SPA Częstochowa. Oczyszczanie Wodorowe",
+    "area": "czestochowa",
+    "address": "ul. Tomasza Wilsona 30, 42-202 Częstochowa",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://mastore.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/102032_pracownia-ma-lowanka-dzienne-spa_salon-kosmetyczny_12416_czestochowa",
+    "bookingPlatform": "booksy",
+    "phone": "+48 570 669 630",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Klasyczny masaż pleców 40 min",
+        "amount": 109,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mastore.pl/",
+    "sourceUrls": [
+      "https://mastore.pl/",
+      "https://www.instagram.com/ma.lowanka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.8153,
+    "lng": 19.122475,
+    "facebook": "https://www.facebook.com/1285213591608599",
+    "embed": false
+  },
+  {
+    "id": "nefretete-gabinet-kosmetologii-estetycznej-czestochowa",
+    "name": "Nefretete Gabinet Kosmetologii Estetycznej",
+    "area": "czestochowa",
+    "address": "ul. Generała Jana Henryka Dąbrowskiego 8, 42-217 Częstochowa",
+    "services": [
+      "salon-kosmetyczny",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.nefretete.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 600 473 179",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nefretete.net/",
+      "https://www.instagram.com/gabinet_nefretete"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.814045,
+    "lng": 19.112736,
+    "facebook": "https://www.facebook.com/NefreteteStylizacjaRzes"
+  },
+  {
+    "id": "naomi-czestochowa",
+    "name": "NAOMI",
+    "area": "czestochowa",
+    "address": "ul. Ludowa 157, 42-215 Częstochowa",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.centrumnaomi.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 531 722 211",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne + kwas AHA",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe z peelingiem chemicznym (AHA)",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Całościowy 60minut z elementami masażu tkanek głębokich",
+        "amount": 170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://centrumnaomi.pl/cennik/",
+    "sourceUrls": [
+      "https://centrumnaomi.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.851288,
+    "lng": 19.108826,
+    "facebook": "https://www.facebook.com/Centrum-Zdrowia-i-Urody-NAOMI-266561276724959"
+  },
+  {
+    "id": "beauty-club-lemon-czestochowa",
+    "name": "Beauty Club Lemon",
+    "area": "czestochowa",
+    "address": "ul. Okólna 62, 42-218 Częstochowa",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://www.lemone.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/96321_beauty-clinic-lemone_medycyna-estetyczna_12416_czestochowa",
+    "bookingPlatform": "booksy",
+    "phone": "+48 608 052 800",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lemone.pl/",
+      "https://www.instagram.com/lemone_klinika"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.82262,
+    "lng": 19.106649,
+    "facebook": "https://www.facebook.com/beautyclublemone",
+    "embed": false
+  },
+  {
+    "id": "blue-kosmetologia-estetyczna-czestochowa",
+    "name": "Blue Kosmetologia Estetyczna Częstochowa",
+    "area": "czestochowa",
+    "address": "ul. Jana Kilińskiego 72/74, 42-200 Częstochowa",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://blue-estetyka.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/98903_blue-kosmetologia-estetyczna_salon-kosmetyczny_12416_czestochowa",
+    "bookingPlatform": "booksy",
+    "phone": "+48 601 994 099",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż KOBIDO",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż KOBIDO + maska",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg głęboko nawilżający",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://blue-estetyka.pl/oferta/",
+    "sourceUrls": [
+      "https://blue-estetyka.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.819572,
+    "lng": 19.114426,
+    "facebook": "https://www.facebook.com/838307729551055",
+    "embed": false
+  },
+  {
+    "id": "uroda-gwiazd-czestochowa",
+    "name": "Uroda Gwiazd",
+    "area": "czestochowa",
+    "address": "ul. Księżycowa 5, 42-202 Częstochowa",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.urodagwiazd.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 572 507 595",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://urodagwiazd.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.824474,
+    "lng": 19.121553,
+    "facebook": "https://www.facebook.com/urodagwiazd"
+  },
+  {
+    "id": "centrum-urody-beauty-awards-czestochowa",
+    "name": "Centrum Urody Beauty Awards",
+    "area": "czestochowa",
+    "address": "ul. Jana III Sobieskiego 86, 42-217 Częstochowa",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.beautyawards.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 502 792 435",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja + ampułka + maska",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa (cała twarz) z ampułką",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Hybrydowy",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Tipsy żelowe",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.beautyawards.pl/",
+    "sourceUrls": [
+      "http://www.beautyawards.pl/",
+      "https://www.instagram.com/centrumurodybeautyawards",
+      "https://www.tiktok.com/@beauty.awards"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.805454,
+    "lng": 19.104769,
+    "facebook": "https://www.facebook.com/centrumurodybeautyawards"
+  },
+  {
+    "id": "salon-uroda-czestochowa",
+    "name": "Salon Uroda",
+    "area": "czestochowa",
+    "address": "al. Armii Krajowej 66, 42-200 Częstochowa",
+    "services": [
+      "salon-kosmetyczny",
+      "makijaz"
+    ],
+    "website": "https://urodamader.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 608 238 903",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg HYALURONIC THERAPY - wielowarstwowo nawilżający",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg WATER BOX - odmładzająca siła nawilżenia",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg CHARMLADY'S BOX - liftingujący zabieg bankietowy",
+        "amount": 270,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż okolicznościowy",
+        "amount": 160,
+        "from": true
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://urodamader.pl/cennik/",
+    "sourceUrls": [
+      "https://urodamader.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.827847,
+    "lng": 19.117435,
+    "facebook": "https://www.facebook.com/profile.php?id=61585751055823"
+  },
+  {
+    "id": "gabinet-kosmetyczny-czestochowa",
+    "name": "Gabinet Kosmetyczny",
+    "area": "czestochowa",
+    "address": "ul. Dekabrystów 41, 42-202 Częstochowa",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://gabinetkosmetyczny.czest.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 459 417 198",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://gabinetkosmetyczny.czest.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.826553,
+    "lng": 19.117849,
+    "facebook": "https://www.facebook.com/anastazja.drabowicz"
+  },
+  {
+    "id": "naturalne-brwi-czestochowa",
+    "name": "Naturalne Brwi",
+    "area": "czestochowa",
+    "address": "ul. Jana Kilińskiego 72/74, 42-218 Częstochowa",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.naturalnebrwi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/233921_naturalne-brwi_brwi-i-rzesy_12416_czestochowa",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://naturalnebrwi.pl/",
+      "https://www.instagram.com/ekozlova"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.819405,
+    "lng": 19.114449,
+    "facebook": "https://www.facebook.com/ekaterinaPROBROW",
+    "embed": false
+  },
+  {
+    "id": "studio-10-kosmetyka-czestochowa",
+    "name": "Studio 10 Kosmetyka",
+    "area": "czestochowa",
+    "address": "ul. Michała Kleofasa Ogińskiego 10, 42-217 Częstochowa",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://studio10-czestochowa.pl.tl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studio10-czestochowa.pl.tl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.805618,
+    "lng": 19.10775,
+    "facebook": "https://www.facebook.com/1456182281165041"
+  },
+  {
+    "id": "inside-studio-fryzjersko-kosmetyczne-czestochowa",
+    "name": "Inside Studio Fryzjersko-Kosmetyczne",
+    "area": "czestochowa",
+    "address": "ul. Łódzka 4/6/3, 42-202 Częstochowa",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.inside2.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 34 372 62 81",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://inside2.pl/",
+      "https://www.instagram.com/inside_studio__"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.817322,
+    "lng": 19.098473,
+    "facebook": "https://www.facebook.com/p/Inside-studio-fryzjersko-kosmetyczne-100042066445543"
+  },
+  {
+    "id": "fryzjer-stary-rynek-24-w-czestochowie-czestochowa",
+    "name": "Fryzjer Stary Rynek 24 w Częstochowie",
+    "area": "czestochowa",
+    "address": "ul. Stary Rynek 24, 42-202 Częstochowa",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.fryzjerstaryrynek.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 794 444 061",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fryzjerstaryrynek.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.811981,
+    "lng": 19.129852,
+    "facebook": "https://www.facebook.com/FryzjerStaryRynek"
+  },
+  {
+    "id": "ap-hair-beauty-salon-fryzjerski-czestochowa",
+    "name": "Ap Hair Beauty Salon Fryzjerski",
+    "area": "czestochowa",
+    "address": "al. Najświętszej Maryi Panny 12c, 42-200 Częstochowa",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://ap-hair-beauty.pl/sklep/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 727 696 989",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja+strzyżenie",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Sombre",
+        "amount": 400,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie (krótkie włosy)",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://ap-hair-beauty.pl/sklep/",
+    "sourceUrls": [
+      "https://ap-hair-beauty.pl/sklep/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.812096,
+    "lng": 19.122684,
+    "facebook": "https://www.facebook.com/profile.php?id=61562508933525"
+  },
+  {
+    "id": "romic-barber-shop-czestochowa",
+    "name": "Romić Barber Shop Częstochowa",
+    "area": "czestochowa",
+    "address": "ul. Generała Kazimierza Pułaskiego 84/86/12/13, 42-226 Częstochowa",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://romic-barbershop.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/5708_romic-barber-shop-czestochowa_barber-shop_12416_czestochowa",
+    "bookingPlatform": "booksy",
+    "phone": "+48 794 500 005",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.romic-barbershop.pl/",
+    "sourceUrls": [
+      "https://www.romic-barbershop.pl/",
+      "https://www.instagram.com/barber_roman_romic"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.80191,
+    "lng": 19.10169,
+    "facebook": "https://www.facebook.com/barber.czestochowa",
+    "embed": false
+  },
+  {
+    "id": "kameleon-czestochowa",
+    "name": "Kameleon",
+    "area": "czestochowa",
+    "address": "ul. Zapolskiej 5, 42-215 Częstochowa",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://studiofryzur.czest.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 34 372 44 44",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie klasyczne",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosy krótkie",
+        "amount": 90,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://studiofryzur.czest.pl/",
+    "sourceUrls": [
+      "https://studiofryzur.czest.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.830265,
+    "lng": 19.121078,
+    "facebook": "https://www.facebook.com/294747837799751"
+  },
+  {
+    "id": "amari-spa-czestochowa-tajski-masaz-czestochowa",
+    "name": "AMARI SPA Częstochowa - Tajski Masaż",
+    "area": "czestochowa",
+    "address": "ul. Generała Jana Henryka Dąbrowskiego 55, 42-200 Częstochowa",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://czestochowa.amarispa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 516 969 867",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://amarispa.pl/czestochowa/",
+      "https://www.instagram.com/amarispa_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.818981,
+    "lng": 19.11261,
+    "facebook": "https://www.facebook.com/AmariSpaTajskiMasaz"
+  },
+  {
+    "id": "monoi-czestochowa",
+    "name": "Monoi",
+    "area": "czestochowa",
+    "address": "ul. Jana III Sobieskiego 44, 42-217 Częstochowa",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.monoi-masaze.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 790 350 799",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.monoi-masaze.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.805523,
+    "lng": 19.111019,
+    "facebook": "https://www.facebook.com/940200392741835"
+  },
+  {
+    "id": "wylashczona-czestochowa",
+    "name": "wyLASHczona",
+    "area": "czestochowa",
+    "address": "ul. Jasnogórska 38/1, 42-200 Częstochowa",
+    "services": [
+      "przedluzanie-rzes"
+    ],
+    "website": "http://wylashczona.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/94089_wylashczona_brwi-i-rzesy_12416_czestochowa",
+    "bookingPlatform": "booksy",
+    "phone": "+48 690 953 685",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://wylashczona.pl/",
+      "https://www.instagram.com/wylashczona"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.815865,
+    "lng": 19.115122,
+    "facebook": "https://www.facebook.com/wylashczona",
+    "embed": false
+  },
+  {
+    "id": "stylizacja-paznokci-motyl-czestochowa",
+    "name": "Stylizacja paznokci Motyl",
+    "area": "czestochowa",
+    "address": "ul. Chłopska 16, 42-271 Częstochowa",
+    "services": [
+      "paznokcie",
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "https://motyl.halo24.pl/umow-sie",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy wzmoncniony",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci (długie)",
+        "amount": 160,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja air-touch wł. Średnie",
+        "amount": 400,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja duocolor (wł. długie)",
+        "amount": 290,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja duocolor (wł. krótkie)",
+        "amount": 240,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie gorącymi nożyczkami",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://motyl.halo24.pl/nasze-uslugi",
+    "sourceUrls": [
+      "https://motyl.halo24.pl/umow-sie"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.765522,
+    "lng": 19.038427,
+    "facebook": "https://www.facebook.com/239705895902555"
+  }
+]

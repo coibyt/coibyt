@@ -1,0 +1,493 @@
+[
+  {
+    "id": "yasumi-zielona-gora",
+    "name": "Yasumi",
+    "area": "zielona-gora",
+    "address": "ul. Braniborska 15b, 65-273 Zielona Góra",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://zielonagora.yasumi.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 696 430 320",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://zielonagora.yasumi.pl/",
+      "https://www.instagram.com/yasumi_zielonagora"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.936077,
+    "lng": 15.525271,
+    "facebook": "https://www.facebook.com/yasumizielonagora"
+  },
+  {
+    "id": "studio-margaret-zielona-gora",
+    "name": "Studio Margaret",
+    "area": "zielona-gora",
+    "address": "al. Wojska Polskiego 86, 65-011 Zielona Góra",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://studio-margaret.halo24.pl/umow-sie",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 68 323 63 73",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure biologiczny",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybryda krótkie paznokcie",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy- paznokcie średniej długości i długie",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny+maska",
+        "amount": 299,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studio-margaret.halo24.pl/nasze-uslugi",
+    "sourceUrls": [
+      "https://studio-margaret.halo24.pl/umow-sie"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.938049,
+    "lng": 15.484672,
+    "facebook": "https://www.facebook.com/449477341753021"
+  },
+  {
+    "id": "zacisze-piekna-salon-urody-zielona-gora",
+    "name": "Zacisze Piękna Salon Urody",
+    "area": "zielona-gora",
+    "address": "ul. Zacisze 5d/01, 65-775 Zielona Góra",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.zaciszepiekna.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 784 000 610",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zaciszepiekna.eu/",
+      "https://www.instagram.com/zaciszepiekna.eu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.941586,
+    "lng": 15.479294,
+    "facebook": "https://www.facebook.com/search/top"
+  },
+  {
+    "id": "beauty-perm-zielona-gora",
+    "name": "Beauty Perm",
+    "area": "zielona-gora",
+    "address": "ul. Tylna 20, 65-413 Zielona Góra",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "https://beautyperm.pl/kup-voucher/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 533 436 537",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautyperm.pl/kup-voucher/",
+      "https://www.instagram.com/beauty_perm_clinic"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.934441,
+    "lng": 15.505796,
+    "facebook": "https://www.facebook.com/BeautyPerm"
+  },
+  {
+    "id": "medicus-uroda-zielona-gora",
+    "name": "Medicus Uroda",
+    "area": "zielona-gora",
+    "address": "ul. Zamkowa 6/17, 65-086 Zielona Góra",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://medicusuroda.com/medicus-uroda-zielona-gora",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 68 420 26 89",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://medicusuroda.com/nasza-kadra/medicus-uroda-zielona-gora/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.941128,
+    "lng": 15.503163,
+    "facebook": "https://www.facebook.com/2282626425109370"
+  },
+  {
+    "id": "etna-spa-zielona-gora",
+    "name": "Etna Spa",
+    "area": "zielona-gora",
+    "address": "ul. Sulechowska 41, 65-022 Zielona Góra",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.etna-spa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/112355_etna-spa_masaz_17485_zielona-gora",
+    "bookingPlatform": "booksy",
+    "phone": "+48 539 496 069",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://etna-spa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.956139,
+    "lng": 15.524753,
+    "facebook": "https://www.facebook.com/102309945593331",
+    "embed": false
+  },
+  {
+    "id": "newbello-salon-depilacji-i-kosmetologii-laserowej-zielona-gora",
+    "name": "Newbello Salon Depilacji i Kosmetologii Laserowej",
+    "area": "zielona-gora",
+    "address": "ul. Podgórna 43A, 65-213 Zielona Góra",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.newbello.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 48 605 26 33",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Twarz + infuzja tlenowa",
+        "amount": 199,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.newbello.pl/cennik/",
+    "sourceUrls": [
+      "https://www.newbello.pl/",
+      "https://www.instagram.com/salondepilacjinewbello"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.939034,
+    "lng": 15.523252,
+    "facebook": "https://www.facebook.com/depilacjalaserowazielonagora"
+  },
+  {
+    "id": "twoja-uroda-zielona-gora",
+    "name": "Twoja Uroda",
+    "area": "zielona-gora",
+    "address": "ul. Jedności 100, 65-018 Zielona Góra",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz"
+    ],
+    "website": "https://twojauroda.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/dl/show-business/62464",
+    "bookingPlatform": "booksy",
+    "phone": "+48 48 691 10 10",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://twojauroda.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.936405,
+    "lng": 15.495332,
+    "facebook": "https://www.facebook.com/permanentnyzielonagora/reviews",
+    "embed": false
+  },
+  {
+    "id": "skin-art-zielona-gora",
+    "name": "Skin-Art",
+    "area": "zielona-gora",
+    "address": "ul. Łężyca-jagodowa 1, 66-016 Zielona Góra",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://skin-art.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 720 808 025",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling węglowy Black Doll",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://skin-art.pl/cennik-2/",
+    "sourceUrls": [
+      "https://skin-art.pl/",
+      "https://www.instagram.com/skinartwn"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.985699,
+    "lng": 15.482803,
+    "facebook": "https://www.facebook.com/skinartwn"
+  },
+  {
+    "id": "studio-urody-skinlift-zielona-gora",
+    "name": "Studio Urody SkinLift",
+    "area": "zielona-gora",
+    "address": "ul. Stefana Wyszyńskiego 40, 65-536 Zielona Góra",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://skinlift.zgora.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/dl/show-business/229356",
+    "bookingPlatform": "booksy",
+    "phone": "+48 604 081 099",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarzy z peelingiem kawitacyjnym",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarzy z Gen Factor",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe AQUAgen+ Podstawowy T+Sz",
+        "amount": 280,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://skinlift.zgora.pl/cennik.html",
+    "sourceUrls": [
+      "https://skinlift.zgora.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.938869,
+    "lng": 15.479738,
+    "facebook": "https://www.facebook.com/profile.php?id=100051173816232",
+    "embed": false
+  },
+  {
+    "id": "salon-fryzjerski-rerusso-zielona-gora",
+    "name": "Salon Fryzjerski Rerusso",
+    "area": "zielona-gora",
+    "address": "ul. Bolesława Chrobrego 33/3, 65-052 Zielona Góra",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://rerusso.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 505 849 415",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-fryzjerski.zgora.pl/",
+      "https://www.instagram.com/salon.rerusso"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.943001,
+    "lng": 15.513871,
+    "facebook": "https://www.facebook.com/SalonFryzjerskiRerusso"
+  },
+  {
+    "id": "a-la-mode-zielona-gora",
+    "name": "À La Mode",
+    "area": "zielona-gora",
+    "address": "ul. Stefana Batorego 16/18, 65-083 Zielona Góra",
+    "services": [
+      "fryzjer",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.alamode.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/70357_a-la-mode-przedluzanie-wlosow-fryzjer-damski-salon-fryzjerski_fryzjer_17485_zielona-gora",
+    "bookingPlatform": "booksy",
+    "phone": "+48 577 585 882",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 220,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja odrostu",
+        "amount": 370,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://alamode.pl/cennik/",
+    "sourceUrls": [
+      "https://alamode.pl/",
+      "https://www.instagram.com/alamode.przedluzanie.wlosow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.943645,
+    "lng": 15.502592,
+    "facebook": "https://www.facebook.com/ALAMODEORGANIC",
+    "embed": false
+  },
+  {
+    "id": "hairdesign-men-zielona-gora",
+    "name": "hairdesign.men",
+    "area": "zielona-gora",
+    "address": "ul. Anny Jagiellonki 13a, 65-155 Zielona Góra",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://hairdesign.men/",
+    "bookingUrl": "https://booksy.com/pl-pl/101591_hairdesign-men_fryzjer_17485_zielona-gora",
+    "bookingPlatform": "booksy",
+    "phone": "+48 691 265 422",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie klasyczne + masaż",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów długich",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hairdesign.men/",
+    "sourceUrls": [
+      "https://hairdesign.men/",
+      "https://www.instagram.com/hair_design_men"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.940964,
+    "lng": 15.508039,
+    "facebook": "https://www.facebook.com/profile.php?id=100063806461424",
+    "embed": false
+  },
+  {
+    "id": "proper-barbershop-zielona-gora",
+    "name": "Proper Barbershop",
+    "area": "zielona-gora",
+    "address": "ul. Pod Topolami 4, 65-104 Zielona Góra",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://properbarbershop.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 737 328 988",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://properbarbershop.pl/",
+      "https://www.instagram.com/proper_barbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.941502,
+    "lng": 15.506635,
+    "facebook": "https://www.facebook.com/330131826842792"
+  },
+  {
+    "id": "yasumi-westerplatte-salon-masazu-i-spa-zielona-gora",
+    "name": "Yasumi Westerplatte Salon Masażu i Spa",
+    "area": "zielona-gora",
+    "address": "ul. Bohaterów Westerplatte 56/10, 65-078 Zielona Góra",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://zgora.yasumi.pl/",
+    "bookingUrl": "https://yasumi-zielona-gora-westerplatte.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 789 571 277",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://zgora.yasumi.pl/",
+      "https://www.instagram.com/yasumi_zgora_westerplatte"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.945061,
+    "lng": 15.51273,
+    "facebook": "https://www.facebook.com/YasumiZgoraWesterplatte56",
+    "embed": false
+  },
+  {
+    "id": "pracownia-makijazu-czary-mary-zielona-gora",
+    "name": "Pracownia Makijażu Czary Mary",
+    "area": "zielona-gora",
+    "address": "ul. Nowojędrzychowska 30, 65-012 Zielona Góra",
+    "services": [
+      "makijaz"
+    ],
+    "website": "http://figas-wolosewicz.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 665 590 332",
+    "prices": [
+      {
+        "service": "makijaz",
+        "label": "Makijaż okolicznościowy / fotograficzny",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://figas-wolosewicz.pl/oferta/",
+    "sourceUrls": [
+      "https://figas-wolosewicz.pl/",
+      "https://www.instagram.com/pracowniamakijazuczarymary"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.906158,
+    "lng": 15.506685,
+    "facebook": "https://www.facebook.com/profile.php?id=100057427120036"
+  }
+]

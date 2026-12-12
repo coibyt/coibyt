@@ -1,0 +1,513 @@
+[
+  {
+    "id": "beauty-salon-beupoint-tarnow",
+    "name": "Beauty Salon beUpoint",
+    "area": "tarnow",
+    "address": "ul. Mościckiego 23, 33-100 Tarnów",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.salonbeupoint.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 534 533 844",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja z pielęgnacją – twarz",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja + Mandelic arginine peel",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny + pielęgnacja twarz",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonbeupoint.pl/cennik/",
+    "sourceUrls": [
+      "https://www.salonbeupoint.pl/",
+      "https://www.instagram.com/salonurodybeupoint"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.011364,
+    "lng": 20.978121,
+    "facebook": "https://www.facebook.com/salonurodybeupoint"
+  },
+  {
+    "id": "medestetic-yasumi-tarnow",
+    "name": "Medestetic Yasumi",
+    "area": "tarnow",
+    "address": "ul. Władysława S. Reymonta 25, 33-100 Tarnów",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://tarnow.yasumi.pl/",
+    "bookingUrl": "https://78a791eb.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 669 478 080",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg podstawowy - twarz",
+        "amount": 390,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg rozszerzony - twarz",
+        "amount": 490,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido",
+        "amount": 330,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tarnow.yasumi.pl/cennik",
+    "sourceUrls": [
+      "https://tarnow.yasumi.pl/",
+      "https://www.instagram.com/yasumi.tarnow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.009521,
+    "lng": 20.969584,
+    "facebook": "https://www.facebook.com/profile.php?id=100063669906390",
+    "embed": false
+  },
+  {
+    "id": "estetica-tarnow",
+    "name": "Estetica",
+    "area": "tarnow",
+    "address": "ul. Słoneczna 56H, 33-100 Tarnów",
+    "services": [
+      "salon-kosmetyczny",
+      "przedluzanie-rzes",
+      "masaz"
+    ],
+    "website": "http://www.estetica.tarnow.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 14 692 91 97",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://estetica.tarnow.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.017784,
+    "lng": 21.005915,
+    "facebook": "https://www.facebook.com/estetica.tarnow"
+  },
+  {
+    "id": "gabinet-kosmetyczny-sekret-tarnow",
+    "name": "Gabinet Kosmetyczny Sekret",
+    "area": "tarnow",
+    "address": "ul. Krakowska 22, 33-100 Tarnów",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://kosmetyczkatarnow.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 604 632 214",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://kosmetyczkatarnow.eu/",
+      "https://www.instagram.com/gabinet_sekret"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.010368,
+    "lng": 20.981058,
+    "facebook": "https://www.facebook.com/GabinetKosmetycznySekret"
+  },
+  {
+    "id": "salon-kosmetyczny-estetic-tarnow",
+    "name": "Salon Kosmetyczny Estetic",
+    "area": "tarnow",
+    "address": "ul. Targowa 1/3A, 33-100 Tarnów",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "makijaz"
+    ],
+    "website": "http://www.salonestetic.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 608 270 630",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja Twarz",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja+ oczyszczanie twarzy",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure podstawowy",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure francuski",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż dzienny",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż wieczorowy",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonestetic.pl/cennik/",
+    "sourceUrls": [
+      "http://www.salonestetic.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.011902,
+    "lng": 20.985746,
+    "facebook": "https://www.facebook.com/SalonKosmetycznyEstetic"
+  },
+  {
+    "id": "strefa-urody-tarnow",
+    "name": "Strefa Urody",
+    "area": "tarnow",
+    "address": "ul. Garbarska 31a, 33-100 Tarnów",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.strefaurody.co/zakupy-online",
+    "bookingUrl": "https://booksy.com/pl-pl/98912_strefa-urody_inni_10272_tarnow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 530 909 525",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.strefaurody.co/zakupy/",
+      "https://www.instagram.com/strefa.urody"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.017296,
+    "lng": 21.00098,
+    "facebook": "https://www.facebook.com/strefaurody.co",
+    "embed": false
+  },
+  {
+    "id": "choco-style-tarnow",
+    "name": "Choco Style",
+    "area": "tarnow",
+    "address": "ul. Ablewicza 13B, 33-100 Tarnów",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://chocostyle.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 533 956 889",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.chocostyle.pl/",
+      "https://www.instagram.com/chocoostyleee"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.024731,
+    "lng": 21.016281,
+    "facebook": "https://www.facebook.com/ChoocoStylee"
+  },
+  {
+    "id": "78-studio-tarnow",
+    "name": "78 Studio",
+    "area": "tarnow",
+    "address": "ul. Boryczki 6/40, 33-100 Tarnów",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes",
+      "salon-kosmetyczny",
+      "makijaz"
+    ],
+    "website": "http://www.78studio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://78studio.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.03278,
+    "lng": 21.005501,
+    "facebook": "https://www.facebook.com/382422358551006"
+  },
+  {
+    "id": "ania-studio-urody-tarnow",
+    "name": "Ania Studio Urody",
+    "area": "tarnow",
+    "address": "ul. Brodzińskiego 30, 33-100 Tarnów",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://studiourodyania.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie Wodorowe",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie Wodorowe + Maska",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling Kawitacyjny ze Światłoterapią LED",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na formie",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure Hybrydowy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure Hybrydowy z Nadbudową",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiourodyania.pl/cennik",
+    "sourceUrls": [
+      "https://www.studiourodyania.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.018532,
+    "lng": 20.989172,
+    "facebook": "https://www.facebook.com/AniaStudioUrody"
+  },
+  {
+    "id": "vellanova-twoje-centrum-urody-tarnow",
+    "name": "Vellanova Twoje Centrum Urody",
+    "area": "tarnow",
+    "address": "ul. Konarskiego 25, 33-100 Tarnów",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://vellanovatarnow.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 399,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa ze znieczuleniem",
+        "amount": 449,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://vellanovatarnow.pl/cennikmoj3/",
+    "sourceUrls": [
+      "https://vellanovatarnow.pl/",
+      "https://www.instagram.com/vellanovatarnow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.009209,
+    "lng": 20.989042,
+    "facebook": "https://www.facebook.com/531051520314296"
+  },
+  {
+    "id": "apartament-piekna-tarnow",
+    "name": "Apartament Piękna",
+    "area": "tarnow",
+    "address": "ul. Krakowska 30, 33-100 Tarnów",
+    "services": [
+      "salon-kosmetyczny",
+      "przedluzanie-rzes"
+    ],
+    "website": "https://apartamentpiekna.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 504 043 204",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://apartamentpiekna.pl/",
+      "https://www.instagram.com/medclinic_apartament_piekna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.00988,
+    "lng": 20.980068,
+    "facebook": "https://www.facebook.com/medclinic.av"
+  },
+  {
+    "id": "domena-perfekcji-tarnow",
+    "name": "Domena Perfekcji",
+    "area": "tarnow",
+    "address": "ul. Brandstaettera 26/m 19, 33-100 Tarnów",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.domenaperfekcji.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 663 635 858",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne + pielęgnacja",
+        "amount": 180,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny + pielęgnacja twarz",
+        "amount": 150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://domenaperfekcji.pl/cennik/",
+    "sourceUrls": [
+      "https://domenaperfekcji.pl/",
+      "https://www.instagram.com/domena_perfekcji",
+      "https://www.tiktok.com/@domenaperfekcji"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.028454,
+    "lng": 20.973349,
+    "facebook": "https://www.facebook.com/879287792160986"
+  },
+  {
+    "id": "salon-fryzjerski-eto-tarnow",
+    "name": "Salon fryzjerski ETO",
+    "area": "tarnow",
+    "address": "ul. Boryczki 6/u2, 33-110 Tarnów",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.salon-eto.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 14 690 85 05",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja + strzyżenie",
+        "amount": 190,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.salon-eto.pl/",
+    "sourceUrls": [
+      "http://www.salon-eto.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.032734,
+    "lng": 21.005598,
+    "facebook": "https://www.facebook.com/322019917999599"
+  },
+  {
+    "id": "face-me-tarnow",
+    "name": "Face Me",
+    "area": "tarnow",
+    "address": "ul. Długa 23b, 33-100 Tarnów",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://gabinetfaceme.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 797 201 725",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://gabinetfaceme.pl/",
+      "https://www.instagram.com/gabinet.faceme"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.019836,
+    "lng": 21.006269,
+    "facebook": "https://www.facebook.com/gabinet.faceme"
+  }
+]

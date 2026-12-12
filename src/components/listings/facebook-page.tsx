@@ -11,15 +11,17 @@ const S = {
   en: { show: "Show the salon's Facebook page", note: "Loads from Facebook, which may use cookies." },
   fi: { show: "Näytä salongin Facebook-sivu", note: "Sisältö ladataan Facebookista, joka voi käyttää evästeitä." },
   de: { show: "Facebook-Seite des Salons anzeigen", note: "Der Inhalt wird von Facebook geladen, das Cookies verwenden kann." },
+  pl: { show: "Pokaż stronę salonu na Facebooku", note: "Treść wczytuje się z Facebooka, który może używać plików cookie." },
 } as const;
 const SITE = {
   vi: { show: "Xem website của tiệm", note: "Nội dung tải từ website của tiệm và có thể dùng cookie." },
   en: { show: "Show the salon's website", note: "Loads from the salon's website, which may use cookies." },
   fi: { show: "Näytä salongin verkkosivut", note: "Sisältö ladataan salongin verkkosivuilta, jotka voivat käyttää evästeitä." },
   de: { show: "Website des Salons anzeigen", note: "Der Inhalt wird von der Website des Salons geladen, die Cookies verwenden kann." },
+  pl: { show: "Pokaż stronę internetową salonu", note: "Treść wczytuje się ze strony salonu, która może używać plików cookie." },
 } as const;
 
-const LOADING = { vi: "Đang tải trang của tiệm…", en: "Loading the salon's page…", fi: "Ladataan salongin sivua…", de: "Seite des Salons wird geladen…" } as const;
+const LOADING = { vi: "Đang tải trang của tiệm…", en: "Loading the salon's page…", fi: "Ladataan salongin sivua…", de: "Seite des Salons wird geladen…", pl: "Wczytywanie strony salonu…" } as const;
 
 export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang }: { id: string; name: string; href: string; compact?: boolean; headerOnly?: boolean; embed?: { app: "tiktok" | "instagram" | "website"; src: string }; lang: keyof typeof S }) {
   const box = useRef<HTMLDivElement>(null);
@@ -47,7 +49,7 @@ export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang 
     width: String(width),
     height: String(height),
     adapt_container_width: "true",
-    locale: lang === "vi" ? "vi_VN" : lang === "fi" ? "fi_FI" : lang === "de" ? "de_DE" : "en_US",
+    locale: lang === "vi" ? "vi_VN" : lang === "fi" ? "fi_FI" : lang === "de" ? "de_DE" : lang === "pl" ? "pl_PL" : "en_US",
   });
 
   const site = embed?.app === "website";

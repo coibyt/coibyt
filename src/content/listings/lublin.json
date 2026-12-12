@@ -1,0 +1,1686 @@
+[
+  {
+    "id": "hair-and-beauty-salon-fryzjersko-kosmetyczny-lublin",
+    "name": "Hair and Beauty Salon Fryzjersko-Kosmetyczny",
+    "area": "lublin",
+    "address": "ul. Feliksa Nowowiejskiego 6G, 20-880 Lublin",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.hair-beauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 81 442 96 42",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Balayage",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja Airtouch",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja Jednolita",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny (bez malowania)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny (z malowaniem)",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne z kwasem migdałowym",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne z maską algową",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne z maską kremową",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hair-beauty.pl/cennik-uslug/",
+    "sourceUrls": [
+      "https://www.hair-beauty.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.2616,
+    "lng": 22.55407,
+    "facebook": "https://www.facebook.com/115438295203610"
+  },
+  {
+    "id": "salon-syrena-lublin",
+    "name": "Salon Syrena",
+    "area": "lublin",
+    "address": "ul. Kard. Stefana Wyszyńskiego 4, 20-105 Lublin",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://salonsyrena.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 505 142 907",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonsyrena.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.244915,
+    "lng": 22.568817,
+    "facebook": "https://www.facebook.com/salonsyrena"
+  },
+  {
+    "id": "studio-modnej-fryzury-salon-fryzjerski-lublin",
+    "name": "Studio Modnej Fryzury Salon Fryzjerski",
+    "area": "lublin",
+    "address": "ul. Okopowa 3, 20-022 Lublin",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.fryzjer.lublin.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 81 534 20 40",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 440,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.fryzjer.lublin.pl/",
+    "sourceUrls": [
+      "https://www.fryzjer.lublin.pl/",
+      "https://www.instagram.com/studiomodnejfryzury"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.245361,
+    "lng": 22.556963,
+    "facebook": "https://www.facebook.com/fryzjer.lublin"
+  },
+  {
+    "id": "salon-kosmetyczno-fryzjerski-zakatek-radosci-lublin",
+    "name": "Salon Kosmetyczno-Fryzjerski Zakątek Radości",
+    "area": "lublin",
+    "address": "ul. Radości 11, 20-530 Lublin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://zakatek-radosci.com/",
+    "bookingUrl": "http://zakatekradoscirezerwacje.booksy.com/a",
+    "bookingPlatform": "booksy",
+    "phone": "+48 503 554 544",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://zakatek-radosci.com/",
+      "https://www.instagram.com/kosmetologia.depilacja.lublin",
+      "https://www.tiktok.com/@kosmetologia.depilacja"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.228016,
+    "lng": 22.532009,
+    "facebook": "https://www.facebook.com/profile.php?id=61557499374437",
+    "embed": false
+  },
+  {
+    "id": "studio-fryzur-infiniti-lublin",
+    "name": "Studio Fryzur Infiniti",
+    "area": "lublin",
+    "address": "ul. Jantarowa 5/u12, 20-582 Lublin",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://studiofryzurinfiniti.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 503 831 305",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja pełna",
+        "amount": 270,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://studiofryzurinfiniti.pl/uslugi",
+    "sourceUrls": [
+      "https://studiofryzurinfiniti.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.224014,
+    "lng": 22.491446,
+    "facebook": "https://www.facebook.com/p/Studio-Fryzur-Infiniti-100039879686317"
+  },
+  {
+    "id": "oleksy-salon-fryzjerski-lublin",
+    "name": "Oleksy Salon Fryzjerski",
+    "area": "lublin",
+    "address": "ul. Filaretów 27/5, 20-609 Lublin",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://aldonaoleksy.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 697 207 888",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 170,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja odrost",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja odrost + strzyżenie",
+        "amount": 400,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://aldonaoleksy.com/",
+    "sourceUrls": [
+      "https://aldonaoleksy.com/",
+      "https://www.instagram.com/oleksy.team"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.232822,
+    "lng": 22.528873,
+    "facebook": "https://www.facebook.com/oleksy.aldona"
+  },
+  {
+    "id": "salon-fryzjerski-cherry-lublin",
+    "name": "Salon Fryzjerski Cherry Lublin",
+    "area": "lublin",
+    "address": "ul. Operowa 8/3, 20-855 Lublin",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.fryzjerwlublinie.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 512 220 267",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fryzjerwlublinie.pl/",
+      "https://www.instagram.com/saloncherrylublin",
+      "https://www.tiktok.com/@saloncherrylublin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.268738,
+    "lng": 22.542425,
+    "facebook": "https://www.facebook.com/lublin.fryzjer"
+  },
+  {
+    "id": "the-razors-edge-barbershop-lublin",
+    "name": "The Razors Edge Barbershop",
+    "area": "lublin",
+    "address": "ul. Sławin 41, 20-828 Lublin",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.razorsedge.pl/",
+    "bookingUrl": "https://barberlublin.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 666 180 048",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://razorsedge.pl/",
+      "https://www.instagram.com/barberlublin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.257763,
+    "lng": 22.494576,
+    "facebook": "https://www.facebook.com/barberlublin",
+    "embed": false
+  },
+  {
+    "id": "muscle-cuts-barber-shop-lublin",
+    "name": "Muscle Cuts Barber Shop",
+    "area": "lublin",
+    "address": "al. Racławickie 34/U2, 20-043 Lublin",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://musclecuts.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/67717_muscle-cuts-barber-shop-lublin_barber-shop_6832_lublin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 795 900 696",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://musclecuts.pl/",
+      "https://www.instagram.com/muscle_cuts_barber_shop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.250072,
+    "lng": 22.533529,
+    "facebook": "https://www.facebook.com/musclecuts.barbershop.lublin",
+    "embed": false
+  },
+  {
+    "id": "old-craft-barbershop-wrobla-lublin",
+    "name": "Old Craft Barbershop Wróbla",
+    "area": "lublin",
+    "address": "ul. Wróbla 66/U05, 20-719 Lublin",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://oldcraftbarbershop.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 735 428 919",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://oldcraftbarbershop.pl/",
+      "https://www.instagram.com/old.craft.barbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.225548,
+    "lng": 22.479776,
+    "facebook": "https://www.facebook.com/old.craft.barbershop"
+  },
+  {
+    "id": "metamorfoza-lublin",
+    "name": "Metamorfoza",
+    "area": "lublin",
+    "address": "ul. Tomasza Zana 29, 20-601 Lublin",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://www.metamorfozaa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/100635_metamorfozaa-hair-salon-marek-lukasz_fryzjer_6832_lublin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 721 635 008",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja - jeden kolor",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja Intesywne odcienie",
+        "amount": 410,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://metamorfozaa.pl/",
+    "sourceUrls": [
+      "https://metamorfozaa.pl/",
+      "https://www.instagram.com/marek_lukasz_metamorfozaa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.239605,
+    "lng": 22.52248,
+    "facebook": "https://www.facebook.com/Metamorfoza.MarekLukasz",
+    "embed": false
+  },
+  {
+    "id": "vibe-barber-lublin",
+    "name": "Vibe Barber Lublin",
+    "area": "lublin",
+    "address": "ul. Prezydenta Gabriela Narutowicza 14/20, 20-004 Lublin",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://vibebarber.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 604 698 724",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://vibebarber.pl/",
+    "sourceUrls": [
+      "https://vibebarber.pl/",
+      "https://www.instagram.com/vibe_barber_lublin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.245422,
+    "lng": 22.559982,
+    "facebook": "https://www.facebook.com/vibebarberlublin"
+  },
+  {
+    "id": "kiepury-5-barbershop-lublin",
+    "name": "Kiepury 5 Barbershop Lublin",
+    "area": "lublin",
+    "address": "ul. Jana Kiepury 5, 20-851 Lublin",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://kiepury5barber.pl/",
+    "bookingUrl": "https://www.fresha.com/book-now/kiepury-5-barbershop-wc2nsmeg/all-offer?share=true&pId=2507686",
+    "bookingPlatform": "fresha",
+    "phone": "+48 784 050 958",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 90,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kiepury5barber.pl/",
+    "sourceUrls": [
+      "https://kiepury5barber.pl/",
+      "https://www.instagram.com/kiepury5barbershop",
+      "https://www.tiktok.com/@kiepury5barbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.260067,
+    "lng": 22.545549,
+    "facebook": "https://www.facebook.com/profile.php?id=61572009717089",
+    "embed": false
+  },
+  {
+    "id": "venus-lublin",
+    "name": "Venus",
+    "area": "lublin",
+    "address": "ul. Jutrzenki 10/28a, 20-576 Lublin",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://venuslublin.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 81 442 62 04",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie klasyczne",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://venuslublin.pl/cennik/",
+    "sourceUrls": [
+      "http://venuslublin.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.229359,
+    "lng": 22.520691,
+    "facebook": "https://www.facebook.com/VenusLublin"
+  },
+  {
+    "id": "instytut-urody-bonsai-spa-lublin",
+    "name": "Instytut Urody Bonsai Spa",
+    "area": "lublin",
+    "address": "ul. Kazimierza Wielkiego 8, 20-611 Lublin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.bonsaispa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 530 650 888",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia Mikroigłowa Nanofrax",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny, sonoforeza lub oksybrazja, maska kremowa",
+        "amount": 199,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny, fale radiowe, maska liftingująca",
+        "amount": 249,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.bonsaispa.pl/",
+    "sourceUrls": [
+      "http://www.bonsaispa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.239082,
+    "lng": 22.532585,
+    "facebook": "https://www.facebook.com/164137376948041"
+  },
+  {
+    "id": "spa-orkana-lublin",
+    "name": "SPA Orkana",
+    "area": "lublin",
+    "address": "ul. Szaserów 2, 20-553 Lublin",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.spaorkana.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 81 475 48 75",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż tkanek głębokich* 60 min",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż sportowy 60 min",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż Aromaty Świata 60 min",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://spaorkana.pl/cennik/",
+    "sourceUrls": [
+      "https://spaorkana.pl/",
+      "https://www.instagram.com/spaorkana"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.233223,
+    "lng": 22.504597,
+    "facebook": "https://www.facebook.com/orkanaspa"
+  },
+  {
+    "id": "hello-beauty-salon-lublin",
+    "name": "Hello Beauty Salon",
+    "area": "lublin",
+    "address": "ul. Głuska 86, 20-380 Lublin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.hello-beauty.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/104230_hello-beauty-salon-kosmetyczny-malgorzata-rejmak_salon-kosmetyczny_6832_lublin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 511 811 911",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja + maska algowa",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg ujędrniający na twarz",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg odmładzający na twarz",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure biologiczny",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hello-beauty.pl/cennik/",
+    "sourceUrls": [
+      "https://hello-beauty.pl/",
+      "https://www.instagram.com/hellobeautyPL"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.197456,
+    "lng": 22.595493,
+    "facebook": "https://www.facebook.com/HelloBeautyPL",
+    "embed": false
+  },
+  {
+    "id": "olwin-salon-lublin",
+    "name": "Olwin Salon",
+    "area": "lublin",
+    "address": "ul. Fabryczna 2, 20-301 Lublin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://olwin.pl/",
+    "bookingUrl": "https://olwin.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 505 700 577",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://olwin.pl:443/",
+      "https://www.instagram.com/salon_olwin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.238697,
+    "lng": 22.572443,
+    "facebook": "https://www.facebook.com/salonolwin",
+    "embed": false
+  },
+  {
+    "id": "la-belle-gabinet-profesjonalnej-kosmetyki-lublin",
+    "name": "La Belle Gabinet Profesjonalnej Kosmetyki",
+    "area": "lublin",
+    "address": "ul. Obywatelska 10, 20-092 Lublin",
+    "services": [
+      "salon-kosmetyczny",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.labelle.lublin.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 660 941 700",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://labelle.lublin.pl/",
+      "https://www.instagram.com/labelle_lublin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.25845,
+    "lng": 22.57015,
+    "facebook": "https://www.facebook.com/labellelublin"
+  },
+  {
+    "id": "dorimed-lublin",
+    "name": "Dorimed",
+    "area": "lublin",
+    "address": "ul. Władysława Kunickiego 167, 20-451 Lublin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://dorimed.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 606 248 842",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido z maseczką",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + odżywka",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure biologiczny",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dorimed.pl/oferta/cennik/",
+    "sourceUrls": [
+      "https://dorimed.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.212753,
+    "lng": 22.583282,
+    "facebook": "https://www.facebook.com/DORIMEDpl"
+  },
+  {
+    "id": "studio-bednara-lublin",
+    "name": "Studio Bednara",
+    "area": "lublin",
+    "address": "ul. Zemborzycka 26, 20-450 Lublin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.studiobednara.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 516 518 752",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiobednara.pl/",
+      "https://www.instagram.com/bednara_marta_studio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.213238,
+    "lng": 22.577618,
+    "facebook": "https://www.facebook.com/studioBednara"
+  },
+  {
+    "id": "jasmine-lublin",
+    "name": "Jasmine",
+    "area": "lublin",
+    "address": "ul. Nałęczowska 18, 20-701 Lublin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://jasmine-lublin.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/105844_jasmine-magdalena-kozlowska_inni_6832_lublin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 602 374 834",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jasmine-lublin.pl/",
+      "https://www.instagram.com/jasmine.lublin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.249153,
+    "lng": 22.515892,
+    "facebook": "https://www.facebook.com/jasmine.lublin",
+    "embed": false
+  },
+  {
+    "id": "slim-line-centrum-nowoczesnej-kosmetyki-lublin",
+    "name": "SLIM LINE Centrum Nowoczesnej Kosmetyki",
+    "area": "lublin",
+    "address": "ul. Wileńska 2f lok 01, 20-603 Lublin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://slimline.lublin.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 81 442 04 38",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg na twarz",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg bankietowy z masażem LARENS",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure bez malowania",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem zwykłym lakierem",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.slimline.lublin.pl/cennik/",
+    "sourceUrls": [
+      "https://www.slimline.lublin.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.244404,
+    "lng": 22.525845,
+    "facebook": "https://www.facebook.com/slimline.lublin"
+  },
+  {
+    "id": "centrum-kosmetologii-sekrety-piekna-lublin",
+    "name": "Centrum Kosmetologii Sekrety Piekna",
+    "area": "lublin",
+    "address": "ul. Jana Sawy 1b/4, 20-632 Lublin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://sekrety-piekna.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 81 473 52 60",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sekrety-piekna.pl/",
+      "https://www.instagram.com/sekretypieknalublin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.237968,
+    "lng": 22.523792,
+    "facebook": "https://www.facebook.com/SekretyPiekna"
+  },
+  {
+    "id": "instytut-zdrowia-i-urody-pearl-lublin",
+    "name": "Instytut Zdrowia i Urody Pearl",
+    "area": "lublin",
+    "address": "ul. Dzieci Zamojszczyzny 57, 20-811 Lublin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.pearl.lublin.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 534 243 404",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pearl.lublin.pl/",
+      "https://www.instagram.com/instytut_zdrowia_i_urody_pearl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.253967,
+    "lng": 22.51284,
+    "facebook": "https://www.facebook.com/pearl.lublin"
+  },
+  {
+    "id": "salon-kosmetyczny-fancy-lady-studio-lublin",
+    "name": "Salon Kosmetyczny Fancy Lady Studio",
+    "area": "lublin",
+    "address": "ul. Krakowskie Przedmieście 41, 20-076 Lublin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "makijaz"
+    ],
+    "website": "http://www.fancylady.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 518 732 848",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy + peeling migdałowy",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe Plus",
+        "amount": 270,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy ze wzmocnieniem",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż dzienny",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż wieczorowy",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż wieczorowy + kępki rzęs",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fancylady.pl/cennik/",
+    "sourceUrls": [
+      "https://fancylady.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.247971,
+    "lng": 22.556965,
+    "facebook": "https://www.facebook.com/174091896066006"
+  },
+  {
+    "id": "gabinet-kosmetyczny-cosmo-lublin",
+    "name": "Gabinet kosmetyczny COSMO",
+    "area": "lublin",
+    "address": "ul. Strumykowa 38, 20-828 Lublin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://gabinet-cosmo.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 695 783 738",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne + pielęgnacja",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa (twarz)",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny (twarz)",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gabinet-cosmo.pl/cennik",
+    "sourceUrls": [
+      "https://gabinet-cosmo.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.257263,
+    "lng": 22.494402,
+    "facebook": "https://www.facebook.com/p/Gabinet-kosmetyczny-COSMO-100063619360815"
+  },
+  {
+    "id": "strefa-renew-lublin",
+    "name": "Strefa Renew",
+    "area": "lublin",
+    "address": "ul. Herbowa 4, 20-400 Lublin",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://renewlublin.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 733 644 600",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg bankietowy",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.renewlublin.pl/cennik-renew",
+    "sourceUrls": [
+      "https://renewlublin.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.234985,
+    "lng": 22.510221,
+    "facebook": "https://www.facebook.com/101105285780063"
+  },
+  {
+    "id": "beauty-boom-lublin",
+    "name": "Beauty Boom Lublin",
+    "area": "lublin",
+    "address": "ul. Doktora Gustawa Dolińskiego 2/U2, 20-128 Lublin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.beautyboom.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/91870_beauty-boom-salon-kosmetyczny_salon-kosmetyczny_6832_lublin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 579 519 610",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyboom.pl/",
+      "https://www.instagram.com/beautyboom.lublin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.258053,
+    "lng": 22.574554,
+    "facebook": "https://www.facebook.com/beautyboomlublin",
+    "embed": false
+  },
+  {
+    "id": "luxury-space-lublin",
+    "name": "Luxury Space",
+    "area": "lublin",
+    "address": "ul. Szafirowa 7a/U3, 20-573 Lublin",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes",
+      "fryzjer",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://luxury-space.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 575 868 139",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny hybrydowy",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy (ze wzmocnieniem kauczukowym)",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs 1:1",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs 2:1",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużenie rzęs UV 1:1",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja jednolita",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Refleksy/sunlights/babylights/handtouch/shatush",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja tlenowa",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://luxury-space.pl/cennik",
+    "sourceUrls": [
+      "https://luxury-space.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.223259,
+    "lng": 22.508228,
+    "facebook": "https://www.facebook.com/136552746217628"
+  },
+  {
+    "id": "mgk-skinglow-kosmetologia-profesjonalna-lublin",
+    "name": "MGK Skinglow Kosmetologia Profesjonalna",
+    "area": "lublin",
+    "address": "ul. Nałęczowska 18/96/1, 20-701 Lublin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.mgkskinglow.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 530 650 200",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mgkskinglow.pl/",
+      "https://www.instagram.com/mgk_skinglow_lublin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.249134,
+    "lng": 22.516117,
+    "facebook": "https://www.facebook.com/mgkskinglow"
+  },
+  {
+    "id": "sqinic-lublin",
+    "name": "SQINIC",
+    "area": "lublin",
+    "address": "ul. Dolna 3 Maja 8, 20-079 Lublin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.sqinic.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 48 500 05 91",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sqinic.pl/",
+      "https://www.instagram.com/sqinic_by_joanna_karpinska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.252094,
+    "lng": 22.560215,
+    "facebook": "https://www.facebook.com/109063687579403"
+  },
+  {
+    "id": "esthe-lublin",
+    "name": "Esthe",
+    "area": "lublin",
+    "address": "ul. Wigilijna 4, 20-502 Lublin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz"
+    ],
+    "website": "http://www.esthe.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 577 892 777",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż relaksacyjny twarzy + peeling kawitacyjny",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydrofiling zabieg napinająca-nawilżający",
+        "amount": 490,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://esthe.pl/cennik/",
+    "sourceUrls": [
+      "https://esthe.pl/",
+      "https://www.instagram.com/estheinstytut"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.231922,
+    "lng": 22.538977,
+    "facebook": "https://www.facebook.com/EstheInstytut"
+  },
+  {
+    "id": "salon-kosmetyczny-g-spa-lublin",
+    "name": "Salon Kosmetyczny G-spa",
+    "area": "lublin",
+    "address": "ul. Bursztynowa 24/1A, 20-576 Lublin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.g-spa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 722 125 679",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabiegu na twarz",
+        "amount": 600,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg nawilżający",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling Kawitacyjny",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://g-spa.pl/cennik/",
+    "sourceUrls": [
+      "https://g-spa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.22327,
+    "lng": 22.519892,
+    "facebook": "https://www.facebook.com/lublingspa"
+  },
+  {
+    "id": "molequa-lublin",
+    "name": "Molequa",
+    "area": "lublin",
+    "address": "ul. Zamojska 8, 20-105 Lublin",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://www.molequa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/100688_molequa-marlena-blasik_fryzjer_6832_lublin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 503 126 420",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://molequa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.242313,
+    "lng": 22.569004,
+    "facebook": "https://www.facebook.com/molequa.hair",
+    "embed": false
+  },
+  {
+    "id": "sayumi-beauty-spa-lublin",
+    "name": "Sayumi Beauty & Spa",
+    "area": "lublin",
+    "address": "ul. Tomasza Zana 11A, 20-601 Lublin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://sayumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/101484_sayumi-beauty-spa_salon-kosmetyczny_6832_lublin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 733 334 399",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sayumi.pl/",
+      "https://www.instagram.com/sayumi_lublin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.243408,
+    "lng": 22.515949,
+    "facebook": "https://www.facebook.com/profile.php?id=61577308207952",
+    "embed": false
+  },
+  {
+    "id": "basic-beauty-lublin",
+    "name": "Basic Beauty",
+    "area": "lublin",
+    "address": "ul. Głęboka 10/40, 20-612 Lublin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.basicbeauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 665 278 274",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg oczyszczający – twarz",
+        "amount": 260,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg oczyszczający z peelingiem chemicznym – twarz",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "SENSO SUPER HYDRATION sensoryczne super nawilżenie",
+        "amount": 270,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z lakierem klasycznym Kinetics",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.basicbeauty.pl/",
+    "sourceUrls": [
+      "http://www.basicbeauty.pl/",
+      "https://www.instagram.com/embed.js"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.240108,
+    "lng": 22.547991,
+    "facebook": "https://www.facebook.com/basicbeauty.lublin"
+  },
+  {
+    "id": "stylmed-lublin",
+    "name": "Stylmed Lublin",
+    "area": "lublin",
+    "address": "ul. Skrajna 4, 20-802 Lublin",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://szkolenia.magdalenakisiel.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 796 865 855",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://szkolenia.magdalenakisiel.pl/",
+      "https://www.instagram.com/magdalena_kisiel_slowianka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.252964,
+    "lng": 22.520947,
+    "facebook": "https://www.facebook.com/slowiankanailtrendslublin"
+  },
+  {
+    "id": "kk-maison-lublin",
+    "name": "KK Maison",
+    "area": "lublin",
+    "address": "al. Racławickie 24A, 20-037 Lublin",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://kkmaison.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/233886_kk-maison_salon-kosmetyczny_6832_lublin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 516 510 410",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci: długie",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci: średnie",
+        "amount": 210,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci: krótkie",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny",
+        "amount": 350,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 400,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe H₂: twarz",
+        "amount": 280,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kkmaison.pl/cennik/",
+    "sourceUrls": [
+      "https://kkmaison.pl/",
+      "https://www.instagram.com/kk_maison_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.249329,
+    "lng": 22.537642,
+    "facebook": "https://www.facebook.com/profile.php?id=61553330411303",
+    "embed": false
+  },
+  {
+    "id": "manufaktura-paznokci-lublin",
+    "name": "Manufaktura Paznokci Lublin",
+    "area": "lublin",
+    "address": "ul. Puławska 20, 20-046 Lublin",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://manufaktura-paznokci.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 507 862 562",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://manufaktura-paznokci.pl/",
+      "https://www.instagram.com/manufakturapaznokci_lublin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.254623,
+    "lng": 22.530474,
+    "facebook": "https://www.facebook.com/100757372247988"
+  },
+  {
+    "id": "manipedi-by-angie-lublin",
+    "name": "ManiPedi by Angie",
+    "area": "lublin",
+    "address": "ul. Szwoleżerów 4, 20-555 Lublin",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://manipedibyangie.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 060 229",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny (z malowaniem odżywką)",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure winylowy",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://manipedibyangie.pl/",
+    "sourceUrls": [
+      "https://manipedibyangie.pl/",
+      "https://www.instagram.com/manipedibyangie"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.237049,
+    "lng": 22.497326,
+    "facebook": "https://www.facebook.com/manipedibyangie"
+  },
+  {
+    "id": "masumi-masaz-lublin",
+    "name": "Masumi Masaż",
+    "area": "lublin",
+    "address": "ul. Orla 3, 20-022 Lublin",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.masumi.lublin.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 790 889 869",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.masumi.lublin.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.244698,
+    "lng": 22.555552,
+    "facebook": "https://www.facebook.com/pages/Masumi-Gabinet-Masażu/853182934712850"
+  },
+  {
+    "id": "amari-spa-lublin",
+    "name": "AMARI SPA Lublin",
+    "area": "lublin",
+    "address": "ul. Fryderyka Chopina 13, 20-400 Lublin",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://amarispa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 512 294 179",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://amarispa.pl/",
+      "https://www.instagram.com/amarispa_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.245861,
+    "lng": 22.5536,
+    "facebook": "https://www.facebook.com/AmariSpaTajskiMasaz"
+  },
+  {
+    "id": "ozi-spa-and-wellness-lublin",
+    "name": "Ozi Spa and Wellness",
+    "area": "lublin",
+    "address": "ul. Zamojska 30, 20-105 Lublin",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.ozispa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/335892_ozi-spa-massage_masaz_6832_lublin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 661 575 121",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Nawilżający Zabieg na Twarz z Maską Kolagenową",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido by Ozi Spa",
+        "amount": 350,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ozispa.pl/",
+    "sourceUrls": [
+      "https://ozispa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.239685,
+    "lng": 22.571003,
+    "facebook": "https://www.facebook.com/ozispa",
+    "embed": false
+  },
+  {
+    "id": "masaz-leczniczy-terapia-manualna-lublin",
+    "name": "Masaż Leczniczy Terapia Manualna",
+    "area": "lublin",
+    "address": "ul. Józefa Franczaka Lalka 43, 20-325 Lublin",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://dotykrelaksu.pl/",
+    "bookingUrl": "https://dotykrelaksu.calendesk.net/?services=2",
+    "bookingPlatform": "other",
+    "phone": "+48 509 084 103",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż dotyk ukojeniA→ 60 min",
+        "amount": 260,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż terapeutyczny z biernym stretchingiem→ 60 min",
+        "amount": 290,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.dotykrelaksu.pl/cennik/",
+    "sourceUrls": [
+      "https://www.dotykrelaksu.pl/",
+      "https://www.instagram.com/gabinet_masazu_i_redukcji_bolu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.216312,
+    "lng": 22.631502,
+    "facebook": "https://www.facebook.com/DotykRelaksuAgnieszkaStadnik",
+    "embed": true
+  },
+  {
+    "id": "bm-studio-fryzjerstwo-wizaz-lublin",
+    "name": "BM Studio Fryzjerstwo & Wizaz",
+    "area": "lublin",
+    "address": "ul. Szwoleżerów 7, 20-555 Lublin",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://pielegnacja.pl/salony/bm-studio-lublin",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pielegnacja.pl/salony/bm-studio-lublin/",
+      "https://www.instagram.com/bmstudio.lublin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.236965,
+    "lng": 22.497887,
+    "facebook": "https://www.facebook.com/933223973397164"
+  }
+]

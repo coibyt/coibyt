@@ -1,0 +1,1076 @@
+[
+  {
+    "id": "she-he-salon-fryzjerski-kosmetyczny-barber-kielce",
+    "name": "She&He Salon fryzjerski kosmetyczny barber",
+    "area": "kielce",
+    "address": "ul. Jasna 24/U2, 25-523 Kielce",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://www.she-he.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 537 778 017",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://she-he.pl/",
+      "https://www.instagram.com/shehekielce"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.877655,
+    "lng": 20.626728,
+    "facebook": "https://www.facebook.com/shehepl"
+  },
+  {
+    "id": "barber-karo-kielce",
+    "name": "Barber KARO",
+    "area": "kielce",
+    "address": "ul. 1 Maja 115, 25-614 Kielce",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://www.barberkaro.pl/",
+    "bookingUrl": "https://saloner.pl/salon/10179-barber-karo-kielce",
+    "bookingPlatform": "other",
+    "phone": "+48 721 690 390",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie maszynką",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie – krótkie włosy",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie – krótkie włosy",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie – średnie / długie włosy",
+        "amount": 90,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://barberkaro.pl/uslugi/",
+    "sourceUrls": [
+      "https://barberkaro.pl/",
+      "https://www.instagram.com/barber_karo_kielce"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.886982,
+    "lng": 20.613338,
+    "facebook": "https://www.facebook.com/BarberKaroKielce",
+    "embed": true
+  },
+  {
+    "id": "per-lei-kielce",
+    "name": "Per Lei",
+    "area": "kielce",
+    "address": "ul. Seminaryjska 24, 25-372 Kielce",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://salon-perlei.eu/",
+    "bookingUrl": "https://booksy.com/pl-pl/166245_per-lei_fryzjer_7937_kielce",
+    "bookingPlatform": "booksy",
+    "phone": "+48 696 436 997",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 180,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Ombre/Sombre",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja Goldwell Elumen",
+        "amount": 450,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://salon-perlei.eu/cennik-uslug/",
+    "sourceUrls": [
+      "https://salon-perlei.eu/",
+      "https://www.instagram.com/perlei_kielce"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.864193,
+    "lng": 20.637226,
+    "facebook": "https://www.facebook.com/PerLeiFryzjer",
+    "embed": false
+  },
+  {
+    "id": "beauty-salon-la-sante-kielce",
+    "name": "Beauty Salon La Santé",
+    "area": "kielce",
+    "address": "ul. Kasztanowa 12, 25-555 Kielce",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.lasantekielce.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 516 050 994",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lasantekielce.com/",
+      "https://www.instagram.com/lasante_gabinet"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.889133,
+    "lng": 20.640772,
+    "facebook": "https://www.facebook.com/LaSanteKielce"
+  },
+  {
+    "id": "laserclinickielce",
+    "name": "LaserClinicKielce",
+    "area": "kielce",
+    "address": "ul. Jurajska 1/8-9, 25-640 Kielce",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://laserclinickielce.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 788 084 655",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Twarz + peeling chemiczny Nanil",
+        "amount": 229,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Twarz + infuzja tlenowa DermaOXY",
+        "amount": 249,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Twarz + fale radiowe + infuzja tlenowa DermaOXY",
+        "amount": 279,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.laserclinickielce.pl/cennik/",
+    "sourceUrls": [
+      "https://www.laserclinickielce.pl/",
+      "https://www.instagram.com/laserclinickielce"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.886002,
+    "lng": 20.579763,
+    "facebook": "https://www.facebook.com/laserclinickielce"
+  },
+  {
+    "id": "skin-shape-kielce",
+    "name": "Skin&Shape",
+    "area": "kielce",
+    "address": "ul. Planty 16B/7, 25-502 Kielce",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.klinikaendermologii.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 881 555 889",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://klinikaendermologii.pl/",
+      "https://www.instagram.com/klinikaendermologii"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.87281,
+    "lng": 20.625538,
+    "facebook": "https://www.facebook.com/klinikaendermologii"
+  },
+  {
+    "id": "andromeda-kielce",
+    "name": "Andromeda",
+    "area": "kielce",
+    "address": "ul. Leszczyńska 69B/1, 25-326 Kielce",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.andromedastudio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 122 466",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy kolor",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Założenie lakieru hybrydowego z opracowaniem płytki",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.andromedastudio.pl/cennik",
+    "sourceUrls": [
+      "https://www.andromedastudio.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.872833,
+    "lng": 20.654472,
+    "facebook": "https://www.facebook.com/AndromedaKielce"
+  },
+  {
+    "id": "kobieciarnia-instytut-urody-kielce",
+    "name": "Kobieciarnia Instytut Urody",
+    "area": "kielce",
+    "address": "ul. Seminaryjska 24 lok 4u2, 25-372 Kielce",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://kobieciarniakielce.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 795 611 155",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny (peeling kawitacyjny, krem)",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 270,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe + Ceneo lub peelingi chemiczne",
+        "amount": 300,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Opracowanie płytki z malowaniem hybrydą",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z odżywką/lakierem",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.kobieciarniakielce.pl/cennik/",
+    "sourceUrls": [
+      "http://www.kobieciarniakielce.pl/",
+      "https://www.instagram.com/kobieciarniainstytuturody"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.864098,
+    "lng": 20.637424,
+    "facebook": "https://www.facebook.com/kobieciarniainstytuturody"
+  },
+  {
+    "id": "kosmania-kielce",
+    "name": "Kosmania",
+    "area": "kielce",
+    "address": "ul. Ignacego Łukasiewicza 5, 25-663 Kielce",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.kosmania.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 513 178 946",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy sama baza na paznokcie krótkie / średnie",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy + kolor paznokcie krótkie / średnie",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużenie paznokci na formie",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie Barbados Anna Lotan [90 min]",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe [60 min]",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia bezigłowa z indywidualnie dobranym serum",
+        "amount": 300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmania.pl/cennik-2/",
+    "sourceUrls": [
+      "https://kosmania.pl/",
+      "https://www.instagram.com/centrum_kosmania"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.903355,
+    "lng": 20.626423,
+    "facebook": "https://www.facebook.com/1438533716201923"
+  },
+  {
+    "id": "la-madame-kielce",
+    "name": "La Madame",
+    "area": "kielce",
+    "address": "ul. Zagnańska 86a/7, 25-558 Kielce",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.salonlamadame.com.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/133859_la-madame_salon-kosmetyczny_7937_kielce",
+    "bookingPlatform": "booksy",
+    "phone": "+48 669 399 753",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonlamadame.com.pl/",
+      "https://www.instagram.com/salonlamadame"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.884792,
+    "lng": 20.628435,
+    "facebook": "https://www.facebook.com/salonlamadame",
+    "embed": false
+  },
+  {
+    "id": "body-care-kielce",
+    "name": "Body Care",
+    "area": "kielce",
+    "address": "ul. Jurajska 10, 25-640 Kielce",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://bodycarekielce.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 603 631 519",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bodycarekielce.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.887577,
+    "lng": 20.58053,
+    "facebook": "https://www.facebook.com/p/Body-Care-100082884894997"
+  },
+  {
+    "id": "rok-styl-studio-kielce",
+    "name": "Rok Styl Studio",
+    "area": "kielce",
+    "address": "ul. Warszawska 191G/4, 25-551 Kielce",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny",
+      "makijaz"
+    ],
+    "website": "http://rokstylstudio.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/106098_rok-styl-studio_salon-kosmetyczny_7937_kielce",
+    "bookingPlatform": "booksy",
+    "phone": "+48 507 450 974",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://rokstylstudio.pl/",
+      "https://www.instagram.com/rok_styl_studio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.895409,
+    "lng": 20.656631,
+    "facebook": "https://www.facebook.com/RokStylStudio",
+    "embed": false
+  },
+  {
+    "id": "mak-studio-kosmetyczne-kielce",
+    "name": "MAK Studio Kosmetyczne",
+    "area": "kielce",
+    "address": "ul. Bodzentyńska 12B, 25-308 Kielce",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://makstudiokosmetyczne.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 531 514 724",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://makstudiokosmetyczne.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.871891,
+    "lng": 20.633554,
+    "facebook": "https://www.facebook.com/MAK.Studio.Kosmetyczne"
+  },
+  {
+    "id": "yasumi-instytut-zdrowia-i-urody-kielce",
+    "name": "Yasumi Instytut Zdrowia i Urody Kielce",
+    "area": "kielce",
+    "address": "ul. Wapiennikowa 14, 25-150 Kielce",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://kielce.yasumi.pl/",
+    "bookingUrl": "https://yasumi-kielce.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 792 835 140",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kielce.yasumi.pl/",
+      "https://www.instagram.com/yasumi_kielce"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.852184,
+    "lng": 20.631418,
+    "facebook": "https://www.facebook.com/YasumiKielce",
+    "embed": false
+  },
+  {
+    "id": "megi-centrum-kosmetologii-estetycznej-kielce",
+    "name": "MEGI Centrum Kosmetologii Estetycznej",
+    "area": "kielce",
+    "address": "ul. Przecznica 3, 25-512 Kielce",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "http://www.megi.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 504 004 266",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarzy+maska",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydra Hialuronic Acid 4 SOTHYS",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg Bankietowy",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż dzienny",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż wieczorowy",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://megi.com.pl/cennik/",
+    "sourceUrls": [
+      "https://megi.com.pl/",
+      "https://www.instagram.com/megikosmetologia_kielce"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.875858,
+    "lng": 20.633129,
+    "facebook": "https://www.facebook.com/MEGIKosmetologiaKielce"
+  },
+  {
+    "id": "estetyka-kielce",
+    "name": "Estetyka",
+    "area": "kielce",
+    "address": "ul. Warszawska 143A, 25-547 Kielce",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.studiokosmetyki.org/",
+    "bookingUrl": "https://booksy.com/pl-pl/158565_estetyka-kosmetologia-profesjonalna-daria-zareba_medycyna-estetyczna_7937_kielce",
+    "bookingPlatform": "booksy",
+    "phone": "+48 789 035 775",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Ona: masaż twarzy + peeling kawitacyjny + maska",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiokosmetyki.org/cennik",
+    "sourceUrls": [
+      "https://studiokosmetyki.org/",
+      "https://www.instagram.com/studiokosmetyki"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.890694,
+    "lng": 20.647135,
+    "facebook": "https://www.facebook.com/StudioKosmetyki.GabinetMasazu",
+    "embed": false
+  },
+  {
+    "id": "bogini-natura-gabinet-holistyczny-kielce",
+    "name": "Bogini Natura Gabinet holistyczny",
+    "area": "kielce",
+    "address": "ul. Wesoła 37/4, 25-363 Kielce",
+    "services": [
+      "salon-kosmetyczny",
+      "makijaz"
+    ],
+    "website": "http://bogininatura.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 667 111 665",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bogininatura.pl/",
+      "https://www.instagram.com/facemodeling_bogini_natura"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.867653,
+    "lng": 20.631748,
+    "facebook": "https://www.facebook.com/BoginiNatura"
+  },
+  {
+    "id": "manufaktura-piekna-kielce",
+    "name": "Manufaktura Piekna",
+    "area": "kielce",
+    "address": "ul. Romualda 3, 25-322 Kielce",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "makijaz"
+    ],
+    "website": "http://www.studiomanufakturapiekna.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 510 340 731",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż KOBIDO",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarzy",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy + kolor",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żelowanie paznokci + kolor",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż dzienny",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż okolicznościowy",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiomanufakturapiekna.pl/",
+    "sourceUrls": [
+      "https://studiomanufakturapiekna.pl/",
+      "https://www.instagram.com/manufaktura_piekna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.872578,
+    "lng": 20.642824,
+    "facebook": "https://www.facebook.com/studiomanufakturapiekna"
+  },
+  {
+    "id": "operaline-institute-kielce",
+    "name": "OperaLine Institute",
+    "area": "kielce",
+    "address": "al. Solidarności 34, 25-323 Kielce",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://operalineinstitute.pl/",
+    "bookingUrl": "https://www.moment.pl/operaline-institute-art-medical",
+    "bookingPlatform": "moment",
+    "phone": "+48 797 994 632",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "TSUKIKA Hydrating Treatment",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://operalineinstitute.pl/cennik/",
+    "sourceUrls": [
+      "https://operalineinstitute.pl/",
+      "https://www.instagram.com/operalineinstitute.kielce"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.886444,
+    "lng": 20.628778,
+    "facebook": "https://www.facebook.com/operalineinstitutekielce",
+    "embed": false
+  },
+  {
+    "id": "beauty-skin-kielce",
+    "name": "Beauty Skin",
+    "area": "kielce",
+    "address": "ul. Szydłówek Górny 1C, 25-411 Kielce",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://salonbeautyskin.pl/",
+    "bookingUrl": "https://dce649ee.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 693 457 728",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonbeautyskin.pl/",
+      "https://www.instagram.com/beautyskinkielce"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.888817,
+    "lng": 20.646109,
+    "facebook": "https://www.facebook.com/beauty.skin.kielce",
+    "embed": false
+  },
+  {
+    "id": "medica-estetic-kielce",
+    "name": "Medica Estetic",
+    "area": "kielce",
+    "address": "ul. Paderewskiego 26/14, 25-004 Kielce",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.medica-estetic.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/153593_medica-estetic_medycyna-estetyczna_7937_kielce",
+    "bookingPlatform": "booksy",
+    "phone": "+48 533 777 550",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż kobido + maska (70min)",
+        "amount": 249,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://medica-estetic.pl/cennik/",
+    "sourceUrls": [
+      "https://medica-estetic.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.871834,
+    "lng": 20.623655,
+    "facebook": "https://www.facebook.com/100458029177363",
+    "embed": false
+  },
+  {
+    "id": "ekskluzywny-salon-fryzur-sallambier-kielce",
+    "name": "Ekskluzywny Salon Fryzur Sallambier",
+    "area": "kielce",
+    "address": "ul. Sienkiewicza 78, 25-501 Kielce",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.sallambier.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie + mycie damskie",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Balayage platinum (komplet)",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Balayage – 2 kolory (komplet)",
+        "amount": 370,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sallambier.pl/",
+    "sourceUrls": [
+      "https://sallambier.pl/",
+      "https://www.instagram.com/sallambier"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.874641,
+    "lng": 20.62026,
+    "facebook": "https://www.facebook.com/534044173285324"
+  },
+  {
+    "id": "studio-fryzjerskie-awangarda-kielce",
+    "name": "Studio Fryzjerskie Awangarda",
+    "area": "kielce",
+    "address": "ul. Henryka Sienkiewicza 16, 25-333 Kielce",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.studio-awangarda.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 48 797 15 15",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studio-awangarda.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.87001,
+    "lng": 20.632374,
+    "facebook": "https://www.facebook.com/StudioAwangarda"
+  },
+  {
+    "id": "centrum-uslug-fryzjerskich-mexxx-kielce",
+    "name": "Centrum Usług Fryzjerskich MEXXX",
+    "area": "kielce",
+    "address": "ul. Starowapiennikowa 39 C, 25-112 Kielce",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://mexxx.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 725 275 275",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mexxx.pl/",
+      "https://www.instagram.com/m.e.x.x.x_fryzjer_kielce"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.852089,
+    "lng": 20.628582,
+    "facebook": "https://www.facebook.com/Mexxx-Centrum-Us%C5%82ug-Fryzjerskich-485088801549515"
+  },
+  {
+    "id": "salon-fryzjersko-i-kosmetyczny-lady-aga-kielce",
+    "name": "Salon Fryzjersko i Kosmetyczny Lady Aga",
+    "area": "kielce",
+    "address": "ul. Generała Władysława Sikorskiego 30B, 25-434 Kielce",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://fryzjerwkielcach.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Aplikacja hybrydy",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel + hybryda",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja + kwas",
+        "amount": 150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://fryzjerwkielcach.pl/cennik/kosmetyka/",
+    "sourceUrls": [
+      "https://fryzjerwkielcach.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.897163,
+    "lng": 20.669928,
+    "facebook": "https://www.facebook.com/ladyagakielce"
+  },
+  {
+    "id": "hairdresser-henry-kielce",
+    "name": "Hairdresser Henry",
+    "area": "kielce",
+    "address": "ul. Zagórska 12, 25-355 Kielce",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "https://salonfryzjerskihenryk.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 41 368 03 36",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonfryzjerskihenryk.pl/",
+      "https://www.instagram.com/salonfryzjerski_henryk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.867233,
+    "lng": 20.639236,
+    "facebook": "https://www.facebook.com/profile.php?id=61574186828351"
+  },
+  {
+    "id": "hair-therapy-studio-kielce",
+    "name": "Hair Therapy Studio Kielce",
+    "area": "kielce",
+    "address": "ul. Jagiellońska 60B, 25-734 Kielce",
+    "services": [
+      "fryzjer",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.hairtherapy.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/94142_hair-therapy-studio_fryzjer_7937_kielce",
+    "bookingPlatform": "booksy",
+    "phone": "+48 695 822 883",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie, pielęgnacja Davines, peeling, chelatowanie",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hairtherapy.pl/cennik/",
+    "sourceUrls": [
+      "https://hairtherapy.pl/",
+      "https://www.instagram.com/hairtherapy_studio_kielce",
+      "https://www.tiktok.com/@hairtherapystudio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.875,
+    "lng": 20.607519,
+    "facebook": "https://www.facebook.com/HairTherapyStudioKielce",
+    "embed": false
+  },
+  {
+    "id": "salon-elegantly-kielce",
+    "name": "Salon Elegantly",
+    "area": "kielce",
+    "address": "ul. Kryształowa 4A, 25-751 Kielce",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.elegantly.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 608 375 309",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Paznokcie hybrydowe",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci żelem",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na naturalną płytkę",
+        "amount": 140,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.elegantly.pl/cennik/",
+    "sourceUrls": [
+      "https://www.elegantly.pl/",
+      "https://www.instagram.com/salonelegantly"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.859959,
+    "lng": 20.589954,
+    "facebook": "https://www.facebook.com/salonelegantly"
+  },
+  {
+    "id": "massao-gabinet-masazu-kielce",
+    "name": "Massao Gabinet Masażu",
+    "area": "kielce",
+    "address": "ul. 1 Maja 62, 25-511 Kielce",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.massao.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 512 695 186",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://massao.pl/",
+      "https://www.instagram.com/massao_face_body"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.876091,
+    "lng": 20.625214,
+    "facebook": "https://www.facebook.com/gabinetmassao"
+  }
+]

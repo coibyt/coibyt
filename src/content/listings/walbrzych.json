@@ -1,0 +1,303 @@
+[
+  {
+    "id": "salon-masazu-thai-organic-walbrzych",
+    "name": "Salon Masażu Thai Organic Wałbrzych",
+    "area": "walbrzych",
+    "address": "ul. Forteczna 1K, 58-316 Wałbrzych",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://thaiorganic.pl/salony-masazu/salon-masazu-walbrzych.php",
+    "bookingUrl": "https://thaiorganicwalbrzych.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 797 797 820",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thaiorganic.pl/salony-masazu/salon-masazu-walbrzych.php",
+      "https://www.instagram.com/thaiorganic_walbrzych"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.823017,
+    "lng": 16.280455,
+    "facebook": "https://www.facebook.com/ThaiOrganicWalbrzych",
+    "embed": false
+  },
+  {
+    "id": "gabinet-terapii-wellness-walbrzych",
+    "name": "Gabinet Terapii Wellness",
+    "area": "walbrzych",
+    "address": "ul. Władysława Broniewskiego 65b/17, 58-309 Wałbrzych",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.terapie-wellness.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 725 292 789",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.terapie-wellness.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.809212,
+    "lng": 16.281662,
+    "facebook": "https://www.facebook.com/GabinetTerapiiWellness"
+  },
+  {
+    "id": "studio-regeneracji-walbrzych",
+    "name": "Studio Regeneracji",
+    "area": "walbrzych",
+    "address": "ul. Długa 3A, 58-309 Wałbrzych",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.StudioRegeneracji.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 531 495 458",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.StudioRegeneracji.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.812962,
+    "lng": 16.285347,
+    "facebook": "https://www.facebook.com/Studio-Regeneracji-105842692097566"
+  },
+  {
+    "id": "salon-u-rudej-walbrzych",
+    "name": "Salon u Rudej",
+    "area": "walbrzych",
+    "address": "ul. Marii Konopnickiej 5B, 58-300 Wałbrzych",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.salonurudej.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 74 846 10 94",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonurudej.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.770565,
+    "lng": 16.275372,
+    "facebook": "https://www.facebook.com/323191257692287"
+  },
+  {
+    "id": "tabaz-barber-and-salon-fryzjerski-duet-walbrzych",
+    "name": "Tabaz Barber and Salon Fryzjerski Duet",
+    "area": "walbrzych",
+    "address": "Rynek 14, 58-300 Wałbrzych",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://TABAZ.PL/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 74 842 33 66",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tabaz.pl/",
+      "https://www.instagram.com/tabaz_barber"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.765553,
+    "lng": 16.282642,
+    "facebook": "https://www.facebook.com/TabazBarber"
+  },
+  {
+    "id": "lejdis-beauty-salon-walbrzych",
+    "name": "Lejdis Beauty salon",
+    "area": "walbrzych",
+    "address": "ul. Armii Krajowej 73, 58-302 Wałbrzych",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://gabinetkosmetyczny-lejdis.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 535 540 942",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://gabinetkosmetyczny-lejdis.pl/",
+      "https://www.instagram.com/lejdis_walbrzych"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.789948,
+    "lng": 16.28734,
+    "facebook": "https://www.facebook.com/lejdiswalbrzych"
+  },
+  {
+    "id": "avenue-de-la-beaute-walbrzych",
+    "name": "Avenue de la Beaute",
+    "area": "walbrzych",
+    "address": "ul. Jana Pawła II 1A, 58-316 Wałbrzych",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://avenuedelabeaute.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/36882_avenue-de-la-beaute-fitness_trener-personalny_15361_walbrzych",
+    "bookingPlatform": "booksy",
+    "phone": "+48 665 282 595",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling węglowy twarz",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling węglowy twarz + pielęgnacja",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 250,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://avenuedelabeaute.pl/cennik/",
+    "sourceUrls": [
+      "https://avenuedelabeaute.pl/",
+      "https://www.instagram.com/avenue_de_la_beaute"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.822659,
+    "lng": 16.276773,
+    "facebook": "https://www.facebook.com/avenuedelabeautewalbrzych",
+    "embed": false
+  },
+  {
+    "id": "nantes-cosmetics-walbrzych",
+    "name": "NANTES Cosmetics",
+    "area": "walbrzych",
+    "address": "ul. Wrocławska 16, 58-309 Wałbrzych",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://e-nantes.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 881 649 132",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://e-nantes.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.800949,
+    "lng": 16.292446,
+    "facebook": "https://www.facebook.com/pages/Nantes-Cosmetics/136054539910335"
+  },
+  {
+    "id": "am-estemed-walbrzych",
+    "name": "AM EsteMed",
+    "area": "walbrzych",
+    "address": "al. Wyzwolenia 25, 58-300 Wałbrzych",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://amestemed.pl/",
+    "bookingUrl": "http://amestemed.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 666 143 505",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "OXY’HYDRA zabieg silnie nawilżający",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny + maska",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://amestemed.pl/cennik/",
+    "sourceUrls": [
+      "https://amestemed.pl/",
+      "https://www.instagram.com/amestemed"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.770088,
+    "lng": 16.281414,
+    "facebook": "https://www.facebook.com/amestemed",
+    "embed": false
+  },
+  {
+    "id": "salon-kosmetyczny-agness-walbrzych",
+    "name": "Salon kosmetyczny Agness Wałbrzych",
+    "area": "walbrzych",
+    "address": "ul. Piłsudskiego 60, 58-301 Wałbrzych",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.salonagness.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 798 847 881",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg manualne oczyszczanie twarzy",
+        "amount": 190,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg silnie nawilżający SOS, kawiorowy – Lady Esther",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja z pielęgnacją",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na naturalną płytkę paznokcia",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci na tipsie",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicuce HYBRYDOWY",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonagness.pl/cennik/",
+    "sourceUrls": [
+      "https://salonagness.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.771393,
+    "lng": 16.293245,
+    "facebook": "https://www.facebook.com/103227801469599"
+  }
+]

@@ -1,0 +1,1237 @@
+[
+  {
+    "id": "em-studio-bialystok",
+    "name": "eM sTudio",
+    "area": "bialystok",
+    "address": "ul. Młynowa 60/1, 15-404 Białystok",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://www.emstudio.bialystok.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 798 708 833",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie, stylizacja 1 -1,5 godz",
+        "amount": 155,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "ODROST (do 2cm)",
+        "amount": 165,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja globalna",
+        "amount": 180,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://emstudio.bialystok.pl/cennik/",
+    "sourceUrls": [
+      "https://emstudio.bialystok.pl/",
+      "https://www.instagram.com/emstudio8"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.127457,
+    "lng": 23.144161,
+    "facebook": "https://www.facebook.com/emstudio60"
+  },
+  {
+    "id": "salon-urody-capri-bialystok",
+    "name": "Salon Urody Capri",
+    "area": "bialystok",
+    "address": "ul. Owsiana 2B/2, 15-748 Białystok",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.salon-capri.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 660 296 722",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe podstawowe 3 etapy",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe rozszerzone 4 etapy",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe premium 6 etapów",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure winylowy",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-capri.pl/cennik/",
+    "sourceUrls": [
+      "https://www.salon-capri.pl/",
+      "https://www.instagram.com/salonurodycapri",
+      "https://www.tiktok.com/@salonurodycapri"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.140972,
+    "lng": 23.138395,
+    "facebook": "https://www.facebook.com/SalonUrodyCapri"
+  },
+  {
+    "id": "salon-kosmetyczny-joka-bialystok",
+    "name": "Salon Kosmetyczny JOKA",
+    "area": "bialystok",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 2/1 lok 107, 15-888 Białystok",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.salonjoka.pl/",
+    "bookingUrl": "http://joka.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 500 550 037",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonjoka.pl/",
+      "https://www.instagram.com/salonjoka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.131607,
+    "lng": 23.138302,
+    "facebook": "https://www.facebook.com/jokasalon",
+    "embed": false
+  },
+  {
+    "id": "beauty-salon-spa-teresa-bialystok",
+    "name": "Beauty Salon & Spa Teresa",
+    "area": "bialystok",
+    "address": "ul. Upalna 13/V, 15-663 Białystok",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.salonteresa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 85 661 16 36",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonteresa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.127232,
+    "lng": 23.099739,
+    "facebook": "https://www.facebook.com/SalonKosmetycznySPATeresa"
+  },
+  {
+    "id": "shape-room-bialystok",
+    "name": "Shape Room",
+    "area": "bialystok",
+    "address": "ul. Wiejska 65/U9, 15-351 Białystok",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.shaperoom.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 502 674 777",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe - BASIC",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe - PLATINUM",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe - GOLD",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.shaperoom.pl/cennik/",
+    "sourceUrls": [
+      "https://www.shaperoom.pl/",
+      "https://www.instagram.com/studioshaperoom"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.114525,
+    "lng": 23.147303,
+    "facebook": "https://www.facebook.com/ShapeRoomBialystok"
+  },
+  {
+    "id": "evolution-beauty-salon-and-spa-bialystok",
+    "name": "Evolution Beauty Salon and SPA",
+    "area": "bialystok",
+    "address": "ul. Ludwika Zamenhofa 25, 15-435 Białystok",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://evolution.info.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "MASAŻ ODŻYWCZY 1h",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "MASAŻ ABHYANGA-AYURVEDA 60min",
+        "amount": 360,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "MASAŻ MIODOWO-MIGDAŁOWY 1h",
+        "amount": 240,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://evolution.info.pl/masaze-calego-ciala",
+    "sourceUrls": [
+      "https://evolution.info.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.134647,
+    "lng": 23.160637,
+    "facebook": "https://www.facebook.com/evolution.bialystok"
+  },
+  {
+    "id": "house-of-beauty-instytut-urody-bialystok",
+    "name": "House of Beauty Instytut Urody",
+    "area": "bialystok",
+    "address": "ul. Słonimska 24/1, 15-028 Białystok",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.houseofbeauty.bialystok.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/40090_house-of-beauty-instytut-urody_salon-kosmetyczny_5869_bialystok",
+    "bookingPlatform": "booksy",
+    "phone": "+48 721 767 540",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny + maska",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "MEZOTERAPIA mikroigłowa Mesoestetic EYCON",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "PEELING KAWITACYJNY z kwasem migdałowym",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy / z nadbudową",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "MANICURE klasyczny bez malowania",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "MANICURE klasyczny z malowaniem (zwykły lakier)",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://houseofbeauty.bialystok.pl/cennik/",
+    "sourceUrls": [
+      "https://houseofbeauty.bialystok.pl/",
+      "https://www.instagram.com/houseofbeauty_bialystok"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.135231,
+    "lng": 23.178947,
+    "facebook": "https://www.facebook.com/houseofbeautybialystok",
+    "embed": false
+  },
+  {
+    "id": "vena-art-bialystok",
+    "name": "Vena Art",
+    "area": "bialystok",
+    "address": "ul. Krakowska 11, 15-875 Białystok",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.venaart.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://venaart.com/",
+      "https://www.instagram.com/venaart_szkola"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.13253,
+    "lng": 23.147127,
+    "facebook": "https://www.facebook.com/VenaArtSzkola"
+  },
+  {
+    "id": "yasumi-medestetic-spa-bialystok",
+    "name": "Yasumi Medestetic & SPA Białystok",
+    "area": "bialystok",
+    "address": "ul. 42 Pułku Piechoty 35, 15-181 Białystok",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://bialystok-wygoda.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/155055_yasumi-medestetic-spa-bialystok-wygoda_masaz_5869_bialystok",
+    "bookingPlatform": "booksy",
+    "phone": "+48 603 606 490",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bialystok-wygoda.yasumi.pl/",
+      "https://www.instagram.com/bialystok.yasumi.wygoda"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.144573,
+    "lng": 23.192848,
+    "facebook": "https://www.facebook.com/bialystok.yasumi.wygoda",
+    "embed": false
+  },
+  {
+    "id": "plecione-warkocze-bialystok",
+    "name": "Plecione Warkocze",
+    "area": "bialystok",
+    "address": "ul. Baranowicka 109, 15-554 Białystok",
+    "services": [
+      "fryzjer",
+      "paznokcie"
+    ],
+    "website": "http://Plecionewarkocze.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 882 855 998",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://plecionewarkocze.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.122925,
+    "lng": 23.20933,
+    "facebook": "https://www.facebook.com/profile.php?id=100063559303990"
+  },
+  {
+    "id": "aleja-pieknosci-bialystok",
+    "name": "Aleja Piękności",
+    "area": "bialystok",
+    "address": "ul. Kolejowa 12b, 15-701 Białystok",
+    "services": [
+      "salon-kosmetyczny",
+      "fryzjer"
+    ],
+    "website": "https://alejapieknosci.bialystok.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/106106_aleja-pieknosci_fryzjer_5869_bialystok",
+    "bookingPlatform": "booksy",
+    "phone": "+48 792 614 283",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie + loki",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie nożem chińskim",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja (1 kolor) + pielęgnacja",
+        "amount": 210,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://alejapieknosci.bialystok.pl/cennik.html",
+    "sourceUrls": [
+      "https://alejapieknosci.bialystok.pl/",
+      "https://www.instagram.com/alejapieknosci.bialystok"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.136074,
+    "lng": 23.136574,
+    "facebook": "https://www.facebook.com/268064856567866",
+    "embed": false
+  },
+  {
+    "id": "gabinet-kosmetyczny-babskie-fanaberie-bialystok",
+    "name": "Gabinet kosmetyczny Babskie Fanaberie",
+    "area": "bialystok",
+    "address": "ul. Częstochowska 25/1, 15-459 Białystok",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.gabinetbf.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 696 678 900",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie + zabieg pielęgnacyjny",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem (jeden kolor)",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.gabinetbf.pl/",
+    "sourceUrls": [
+      "http://www.gabinetbf.pl/",
+      "https://www.instagram.com/babskie_fanaberie_bialystok"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.137897,
+    "lng": 23.156775,
+    "facebook": "https://www.facebook.com/gabinetbf"
+  },
+  {
+    "id": "ishiki-bialystok",
+    "name": "Ishiki",
+    "area": "bialystok",
+    "address": "al. Jana Pawła II 59/U3, 15-753 Białystok",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.ishiki.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 530 895 095",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ishiki.pl/",
+      "https://www.instagram.com/ishiki_bialystok"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.140282,
+    "lng": 23.102493,
+    "facebook": "https://www.facebook.com/IshikiBialystok"
+  },
+  {
+    "id": "rumi-zatrzymaj-piekno-bialystok",
+    "name": "RUMI Zatrzymaj Piękno",
+    "area": "bialystok",
+    "address": "ul. Pogodna 4C/U6, 15-354 Białystok",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.rumiuroda.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 531 083 420",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rumiuroda.pl/",
+      "https://www.instagram.com/rumi_zatrzymajpiekno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.119152,
+    "lng": 23.141575,
+    "facebook": "https://www.facebook.com/rumi.uroda"
+  },
+  {
+    "id": "dora-gabinet-kosmetyczny-studio-bialystok",
+    "name": "DORA Gabinet Kosmetyczny Studio",
+    "area": "bialystok",
+    "address": "ul. Adama Mickiewicza 32, 15-232 Białystok",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.gabinetdora.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 85 743 21 92",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.gabinetdora.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.124741,
+    "lng": 23.171591,
+    "facebook": "https://www.facebook.com/145251112307025"
+  },
+  {
+    "id": "centrum-modelowania-twarzy-i-ciala-uroda-bialystok",
+    "name": "Centrum modelowania twarzy i ciała URODA",
+    "area": "bialystok",
+    "address": "ul. Skorupska 20/U2, 15-048 Białystok",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://centrum-uroda.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 534 303 233",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydra Booster Power Mezo 1 g 15 min",
+        "amount": 700,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny TCA 45 min",
+        "amount": 300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://centrum-uroda.pl/cennik/",
+    "sourceUrls": [
+      "https://centrum-uroda.pl/",
+      "https://www.instagram.com/centrumuroda_bialystok"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.132027,
+    "lng": 23.18047,
+    "facebook": "https://www.facebook.com/centrumurodabialystok"
+  },
+  {
+    "id": "orchidea-permanent-make-up-bialystok",
+    "name": "Orchidea Permanent Make Up",
+    "area": "bialystok",
+    "address": "ul. Czesława Miłosza 35/11, 15-265 Białystok",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.orchidea-salon.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 510 051 182",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://orchidea-salon.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.120155,
+    "lng": 23.176001,
+    "facebook": "https://www.facebook.com/292279387477543"
+  },
+  {
+    "id": "studio-urody-ewelu-bialystok",
+    "name": "Studio Urody EweLu",
+    "area": "bialystok",
+    "address": "ul. Adama Mickiewicza 48/207, 15-232 Białystok",
+    "services": [
+      "salon-kosmetyczny",
+      "makijaz"
+    ],
+    "website": "http://www.ewelu.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/148858_studio-urody-ewelu_salon-kosmetyczny_5869_bialystok",
+    "bookingPlatform": "booksy",
+    "phone": "+48 600 233 307",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż okolicznościowy",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ewelu.pl/cennik/",
+    "sourceUrls": [
+      "https://ewelu.pl/",
+      "https://www.instagram.com/studio_ewelu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.121822,
+    "lng": 23.17292,
+    "facebook": "https://www.facebook.com/profile.php?id=100056827283967",
+    "embed": false
+  },
+  {
+    "id": "salon-kosmetyczny-natura-bialystok",
+    "name": "Salon Kosmetyczny Natura",
+    "area": "bialystok",
+    "address": "ul. Stanisława Dubois 2/8, 15-349 Białystok",
+    "services": [
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.salon-natura.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 393 053",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-natura.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.109039,
+    "lng": 23.123587,
+    "facebook": "https://www.facebook.com/677655765703139"
+  },
+  {
+    "id": "barberia-for-men-bialystok",
+    "name": "Barberia For Men",
+    "area": "bialystok",
+    "address": "ul. Jurowiecka 11/u2, 15-101 Białystok",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://barberiabialystok.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 664 424 420",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barberiabialystok.pl/",
+      "https://www.instagram.com/barberia_formen"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.137516,
+    "lng": 23.161713,
+    "facebook": "https://www.facebook.com/Barberia.Bialystok"
+  },
+  {
+    "id": "the-barber-bialystok",
+    "name": "The Barber",
+    "area": "bialystok",
+    "address": "Nowy Świat 9a/2, 15-453 Białystok",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.barberbialystok.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/103470_the-barber-bialystok_barber-shop_5869_bialystok",
+    "bookingPlatform": "booksy",
+    "phone": "+48 579 529 053",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.barberbialystok.pl/cennik/",
+    "sourceUrls": [
+      "https://www.barberbialystok.pl/",
+      "https://www.instagram.com/barbershop__bialystok"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.134953,
+    "lng": 23.154947,
+    "facebook": "https://www.facebook.com/105553387879414",
+    "embed": false
+  },
+  {
+    "id": "old-brand-barbershop-bialystok",
+    "name": "Old Brand Barbershop",
+    "area": "bialystok",
+    "address": "ul. Wiejska 67/U6, 15-351 Białystok",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://www.oldbrandbarbershop.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 660 990 534",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Mycie, strzyżenie, stylizacja",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie długiej góry, forma niestandardowa",
+        "amount": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://oldbrandbarbershop.pl/cennik/",
+    "sourceUrls": [
+      "https://oldbrandbarbershop.pl/",
+      "https://www.instagram.com/oldbrand_barbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.114281,
+    "lng": 23.147356,
+    "facebook": "https://www.facebook.com/oldbrandbarbershop"
+  },
+  {
+    "id": "sylvan-barbershop-bialystok",
+    "name": "Sylvan Barbershop",
+    "area": "bialystok",
+    "address": "ul. Oskara Sosnowskiego 9/U1, 15-893 Białystok",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://www.sylvanbarbershop.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 699 841 199",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasyczne strzyżenie włosów",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie „Buzz Cut”",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Klasyczne strzyżenie włosów",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów długich",
+        "amount": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sylvanbarbershop.pl/cennik/",
+    "sourceUrls": [
+      "https://sylvanbarbershop.pl/",
+      "https://www.instagram.com/sylvanbarbershop",
+      "https://www.tiktok.com/@sylvanbarbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.129745,
+    "lng": 23.14555,
+    "facebook": "https://www.facebook.com/109096654796977"
+  },
+  {
+    "id": "gentlemen-barbershop-bialystok-bacieczki-bialystok",
+    "name": "Gentlemen Barbershop Białystok Bacieczki",
+    "area": "bialystok",
+    "address": "ul. Józefa Mackiewicza 1/8, 15-779 Białystok",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://razorflow.pl/gentlemen-bialystok-tbs/",
+    "bookingUrl": "https://booksy.com/pl-pl/305979_gentlemen-barber-bacieczki-tbs_barber-shop_5869_bialystok",
+    "bookingPlatform": "booksy",
+    "phone": "+48 789 266 779",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://razorflow.pl/gentlemen-bialystok-tbs/",
+      "https://www.instagram.com/gentlemen_barber_bacieczki_tbs"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.149563,
+    "lng": 23.090004,
+    "facebook": "https://www.facebook.com/profile.php?id=61577210755122",
+    "embed": false
+  },
+  {
+    "id": "salon-fryzjerski-mantola-bialystok",
+    "name": "Salon Fryzjerski Mantola",
+    "area": "bialystok",
+    "address": "ul. Zachodnia 13/2, 15-345 Białystok",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://mantola.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 505 732 136",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mantola.pl/",
+    "sourceUrls": [
+      "https://mantola.pl/",
+      "https://www.instagram.com/mantola.bialystok",
+      "https://www.tiktok.com/@mantola_salon_fryzjerski"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.113007,
+    "lng": 23.137264,
+    "facebook": "https://www.facebook.com/salonfryzjerskimantola"
+  },
+  {
+    "id": "ellafryz-instytut-kerastase-bialystok",
+    "name": "Ellafryz Instytut Kerastase",
+    "area": "bialystok",
+    "address": "ul. Jerzego Waszyngtona 32, 15-269 Białystok",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.ellafryz.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/98940_ellafryz-instytut-kerastase_fryzjer_5869_bialystok",
+    "bookingPlatform": "booksy",
+    "phone": "+48 85 679 51 44",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ellafryz.pl/",
+      "https://www.instagram.com/ellafryz_instytut_kerastase"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.125134,
+    "lng": 23.152464,
+    "facebook": "https://www.facebook.com/ellafryz_instytut_kerastase",
+    "embed": false
+  },
+  {
+    "id": "a-g-salon-fryzjerski-bialystok",
+    "name": "A&G Salon Fryzjerski",
+    "area": "bialystok",
+    "address": "ul. Wrocławska 49Blok 1, 15-644 Białystok",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.fryzjerzybialystok.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 518 122 948",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fryzjerzybialystok.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.124889,
+    "lng": 23.0951,
+    "facebook": "https://www.facebook.com/pages/AG-SALON-FRYZJERSKI/141138759301519"
+  },
+  {
+    "id": "salon-fryzjerski-renee-bialystok",
+    "name": "Salon Fryzjerski Renee",
+    "area": "bialystok",
+    "address": "ul. Podleśna 12/4, 15-227 Białystok",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.salon-renee.info/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 85 741 03 97",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-renee.eu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.1222,
+    "lng": 23.167374,
+    "facebook": "https://www.facebook.com/Salon-Fryzjerski-Renee-Renata-W%C5%82odarczyk-102676784814404"
+  },
+  {
+    "id": "hair-salon-iwa-bialystok",
+    "name": "Hair Salon Iwa",
+    "area": "bialystok",
+    "address": "ul. Starobojarska 10/43, 15-369 Białystok",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.iwafryz.idl.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 85 732 35 27",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.iwafryz.idl.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.135021,
+    "lng": 23.172394,
+    "facebook": "https://www.facebook.com/401717923279446"
+  },
+  {
+    "id": "salon-fryzjerski-styl-bialystok",
+    "name": "Salon Fryzjerski STYL",
+    "area": "bialystok",
+    "address": "ul. Lipowa 49/2, 15-424 Białystok",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://styl.bialystok.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://styl.bialystok.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.133549,
+    "lng": 23.147413,
+    "facebook": "https://www.facebook.com/316254485160144"
+  },
+  {
+    "id": "impresja-salon-fryzjerski-bialystok",
+    "name": "Impresja salon fryzjerski",
+    "area": "bialystok",
+    "address": "ul. Henryka Sienkiewicza 81/3, 15-003 Białystok",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://impresja.bialystok.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://impresja.bialystok.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.140842,
+    "lng": 23.172712,
+    "facebook": "https://www.facebook.com/impresja.bialystok"
+  },
+  {
+    "id": "bali-orient-massage-bialystok",
+    "name": "Bali Orient Massage",
+    "area": "bialystok",
+    "address": "ul. Henryka Sienkiewicza 5/60, 15-092 Białystok",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://balibialystok.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 795 192 588",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż Balijski 1H",
+        "amount": 199,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż Tajski Klasyczny 1H",
+        "amount": 199,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż Gorącymi Kamieniami 1H",
+        "amount": 219,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://balibialystok.pl/",
+    "sourceUrls": [
+      "https://balibialystok.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.13319,
+    "lng": 23.161011,
+    "facebook": "https://www.facebook.com/323653308105039"
+  },
+  {
+    "id": "bali-organic-spa-bialystok",
+    "name": "Bali Organic Spa",
+    "area": "bialystok",
+    "address": "ul. Pogodna 4C/U8, 15-354 Białystok",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.baliorganicspa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 780 034 769",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "MASAŻ REKOMENDOWANY 60 min",
+        "amount": 360,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż Tajski 60 min",
+        "amount": 370,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż Ajurwedyjski Shirodhara Abhyanga 60 min",
+        "amount": 380,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://baliorganicspa.pl/cennik",
+    "sourceUrls": [
+      "https://baliorganicspa.pl/",
+      "https://www.instagram.com/webwave_polska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.119408,
+    "lng": 23.141256,
+    "facebook": "https://www.facebook.com/WebWavePL"
+  },
+  {
+    "id": "magia-dotyku-gabinet-masazu-i-pielegnacji-ciala-bialystok",
+    "name": "Magia Dotyku Gabinet Masażu i Pielęgnacji Ciała",
+    "area": "bialystok",
+    "address": "ul. Częstochowska 18/U1, 15-459 Białystok",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.magiadotyku.eu/cennik",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 500 006 228",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż antystresowy - klasyczny 60 min",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż pleców. \"Dotyk Ulgi\" 60 min",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż aktywnej regeneracji 60 min",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://magiadotyku.eu/cennik/",
+    "sourceUrls": [
+      "http://magiadotyku.eu/cennik/",
+      "https://www.instagram.com/magiadotyku"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.137619,
+    "lng": 23.156805,
+    "facebook": "https://www.facebook.com/1870319229705651"
+  },
+  {
+    "id": "salon-masazu-slow-flow-bialystok",
+    "name": "Salon Masażu Slow Flow",
+    "area": "bialystok",
+    "address": "ul. Mazowiecka 50, 15-302 Białystok",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://slfl.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/157537_slow-flow-tajski-masaz-i-ajurweda-spa_masaz_5869_bialystok?do=invite&amp;_branch_match_id=1115549519899380205&amp;utm_medium=merchant_customer_invite&amp;_branch_referrer=H4sIAAAAAAAAA8soKSkottLXT07J0UvKz88urtRLzs%2FVzwn0t%2FTJygpJrkwCAJQbLekiAAAA",
+    "bookingPlatform": "booksy",
+    "phone": "+48 797 788 027",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://slfl.pl/",
+      "https://www.instagram.com/slowflowbialystok"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.123245,
+    "lng": 23.149391,
+    "facebook": "https://www.facebook.com/people/Slow-Flow-tajski-masa%C5%BC-i-ajurweda-spa/100087165755423",
+    "embed": false
+  },
+  {
+    "id": "balijski-masaz-bialystok",
+    "name": "Balijski Masaż",
+    "area": "bialystok",
+    "address": "ul. Jerzego Waszyngtona 25, 15-304 Białystok",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://balijskimasaz.pl/",
+    "bookingUrl": "http://balijskimasazbialystok.booksy.com/a/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 533 174 337",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż antycellulitowy - 90 min",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://balijskimasaz.pl/",
+    "sourceUrls": [
+      "https://balijskimasaz.pl/",
+      "https://www.instagram.com/balijskimasaz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.124226,
+    "lng": 23.1523,
+    "facebook": "https://www.facebook.com/balijskimasaz",
+    "embed": false
+  },
+  {
+    "id": "secret-beauty-nails-lashes-make-up-bialystok",
+    "name": "Secret Beauty - Nails Lashes Make up",
+    "area": "bialystok",
+    "address": "ul. Jana III Sobieskiego 24, 15-014 Białystok",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "https://secretbeautybstok.wixsite.com/secretbeauty",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 888 454 777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://secretbeautybstok.wixsite.com/secretbeauty",
+      "https://www.instagram.com/secretbeautybstok"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.138462,
+    "lng": 23.173965,
+    "facebook": "https://www.facebook.com/secretbeautybstok"
+  },
+  {
+    "id": "revonails-bialystok",
+    "name": "Revonails",
+    "area": "bialystok",
+    "address": "ul. Zielonogórska 2/2, 15-674 Białystok",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://revonails.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://revonails.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.123089,
+    "lng": 23.096201,
+    "facebook": "https://www.facebook.com/103685318046435"
+  }
+]

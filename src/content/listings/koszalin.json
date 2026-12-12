@@ -1,0 +1,418 @@
+[
+  {
+    "id": "yasumi-koszalin",
+    "name": "Yasumi Koszalin",
+    "area": "koszalin",
+    "address": "ul. Zwycięstwa 87, 75-005 Koszalin",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.koszalin.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/185679_yasumi-medestetic-koszalin-instytut-zdrowia-i-urody_salon-kosmetyczny_19501_koszalin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 887 758 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://koszalin.yasumi.pl/",
+      "https://www.instagram.com/yasumi_koszalin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.190266,
+    "lng": 16.185358,
+    "facebook": "https://www.facebook.com/YasumiMedesteticKoszalin",
+    "embed": false
+  },
+  {
+    "id": "a-lalique-salon-kosmetologiczny-endermologia-kosme-koszalin",
+    "name": "A'Lalique Salon Kosmetologiczny Endermologia Kosmetolog Koszalin",
+    "area": "koszalin",
+    "address": "ul. Zwycięstwa 186, 75-617 Koszalin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://Www.alalique.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 721 642 519",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://alalique.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.190136,
+    "lng": 16.204922,
+    "facebook": "https://www.facebook.com/alaliquesalon"
+  },
+  {
+    "id": "instytut-pieknego-ciala-koszalin",
+    "name": "Instytut Pięknego Ciała",
+    "area": "koszalin",
+    "address": "ul. Heleny Modrzejewskiej 13, 75-721 Koszalin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://piekne-cialo.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 661 129 992",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Wodorowe oczyszczanie skóry",
+        "amount": 380,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Nowoczesne oczyszczanie skóry",
+        "amount": 390,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabiegi nawilżające dla skóry suchej",
+        "amount": 390,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://piekne-cialo.pl/strefa-twarzy/",
+    "sourceUrls": [
+      "https://piekne-cialo.pl/",
+      "https://www.instagram.com/instytutpieknegocialakoszalin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.186756,
+    "lng": 16.185026,
+    "facebook": "https://www.facebook.com/InstytutPieknegoCiala"
+  },
+  {
+    "id": "gabinet-kosmetyczny-beauty-art-koszalin",
+    "name": "Gabinet Kosmetyczny Beauty Art",
+    "area": "koszalin",
+    "address": "ul. Nowowiejskiego 3 l 3, 75-950 Koszalin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "makijaz"
+    ],
+    "website": "http://www.gabinet-beautyart.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 509 750 518",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.gabinet-beautyart.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.192928,
+    "lng": 16.212305,
+    "facebook": "https://www.facebook.com/gabinet.beautyart"
+  },
+  {
+    "id": "glamour-koszalin",
+    "name": "Glamour",
+    "area": "koszalin",
+    "address": "ul. Nowowiejskiego 4a lok 3, 75-587 Koszalin",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.glamour.koszalin.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 886 162 100",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure BIOLOGICZNY + odżywka",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure CĄŻKOWY + odżywka",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://glamour-koszalin.pl/cennik/",
+    "sourceUrls": [
+      "https://glamour-koszalin.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.192177,
+    "lng": 16.211636,
+    "facebook": "https://www.facebook.com/Natalia-%C5%BBbik-Salon-Glamour-Koszalin-152941964811745"
+  },
+  {
+    "id": "genobeauty-koszalin",
+    "name": "GenoBeauty",
+    "area": "koszalin",
+    "address": "ul. Adama Asnyka 12, 75-003 Koszalin",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://genobeauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 600 200 783",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://genobeauty.pl/",
+      "https://www.instagram.com/genobeauty_aleksandra_sominka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.190922,
+    "lng": 16.184683,
+    "facebook": "https://www.facebook.com/people/Genobeauty-Aleksandra-Sominka/100063038150036"
+  },
+  {
+    "id": "salon-kosmetyczny-beauty-manager-koszalin",
+    "name": "Salon Kosmetyczny Beauty Manager",
+    "area": "koszalin",
+    "address": "ul. 4 Marca 29A, 75-706 Koszalin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://beautymanager.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 883 718 773",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautymanager.pl/",
+      "https://www.instagram.com/salon_beautymanager"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.179237,
+    "lng": 16.198305,
+    "facebook": "https://www.facebook.com/1422074674698911"
+  },
+  {
+    "id": "cosmetika-salon-kosmetyczny-koszalin",
+    "name": "Cosmetika Salon Kosmetyczny",
+    "area": "koszalin",
+    "address": "ul. Wańkowicza 54b, 75-446 Koszalin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.cosmetika.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 880 700 859",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia bezigłowa",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy jeden kolor",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy (wzory francuski, baby boomer, itp.)",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs metodą 1:1",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs metodą 2:1",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs metodą 3:1",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.cosmetika.pl/",
+    "sourceUrls": [
+      "http://www.cosmetika.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.201889,
+    "lng": 16.190701,
+    "facebook": "https://www.facebook.com/cosmetikapl"
+  },
+  {
+    "id": "gabinet-specjalistyczny-koszalin",
+    "name": "Gabinet specjalistyczny",
+    "area": "koszalin",
+    "address": "ul. Wojska Polskiego 23, 75-701 Koszalin",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://volodymyrdidukh.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 788 189 405",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://volodymyrdidukh.pl/",
+      "https://www.instagram.com/didukhvolodymyr",
+      "https://www.tiktok.com/@volodymyrdidukh0"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.187592,
+    "lng": 16.196508,
+    "facebook": "https://www.facebook.com/DiduxKoszalin"
+  },
+  {
+    "id": "odnowa-gabinet-masazu-koszalin",
+    "name": "odNOWA gabinet masażu",
+    "area": "koszalin",
+    "address": "ul. Kazimierza Wyki 1, 75-329 Koszalin",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://odnowamasaz.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 729 888 215",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż klasyczny całego ciała 60 min",
+        "amount": 225,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Relaksacyjny masaż gorącą świecą 60 min",
+        "amount": 225,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://odnowamasaz.com.pl/oferta/",
+    "sourceUrls": [
+      "https://odnowamasaz.com.pl/",
+      "https://www.instagram.com/odnowamasaz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.211056,
+    "lng": 16.186844,
+    "facebook": "https://www.facebook.com/odnowamasazkoszalin"
+  },
+  {
+    "id": "salon-fryzjersko-kosmetyczny-anna-koszalin",
+    "name": "Salon Fryzjersko-Kosmetyczny Anna",
+    "area": "koszalin",
+    "address": "ul. Podgórna 28B, 75-336 Koszalin",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://anna-salon-fryzjersko-kosmetyczny.blogspot.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja Twarzy",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://anna-salon-fryzjersko-kosmetyczny.blogspot.com/p/cennik-zabiegow-kosmetycznych.html",
+    "sourceUrls": [
+      "http://anna-salon-fryzjersko-kosmetyczny.blogspot.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.197407,
+    "lng": 16.183264,
+    "facebook": "https://www.facebook.com/SalonFryzjerskoKosmetycznyAnna"
+  },
+  {
+    "id": "barber-barberian-koszalin",
+    "name": "Barber Barberian Koszalin",
+    "area": "koszalin",
+    "address": "ul. Piastowska 21, 75-400 Koszalin",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://barberianink.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/119126_barberian-ink_barber-shop_19501_koszalin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 690 368 804",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barberianink.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.190887,
+    "lng": 16.189522,
+    "facebook": "https://www.facebook.com/105041288638591",
+    "embed": false
+  }
+]

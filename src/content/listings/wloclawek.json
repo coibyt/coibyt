@@ -1,0 +1,259 @@
+[
+  {
+    "id": "image-wloclawek",
+    "name": "Image",
+    "area": "wloclawek",
+    "address": "ul. Wronia 11, 87-800 Włocławek",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://salonimage.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/291080_studio-fryzur-i-urody-image_fryzjer_23054_wloclawek",
+    "bookingPlatform": "booksy",
+    "phone": "+48 54 412 07 50",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonimage.pl/",
+      "https://www.instagram.com/salon_image"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.648224,
+    "lng": 19.068453,
+    "facebook": "https://www.facebook.com/587525724697017",
+    "embed": false
+  },
+  {
+    "id": "salon-urody-perla-estetica-wloclawek",
+    "name": "Salon Urody Perla Estetica",
+    "area": "wloclawek",
+    "address": "ul. Juliusza Słowackiego 13, 87-800 Włocławek",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://perlaestetica.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 513 859 321",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://perlaestetica.pl/",
+      "https://www.instagram.com/perla_estetica_wloclawek"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.658081,
+    "lng": 19.063288,
+    "facebook": "https://www.facebook.com/perla.estetica.wloclawek"
+  },
+  {
+    "id": "hanami-beauty-room-wloclawek",
+    "name": "Hanami Beauty Room",
+    "area": "wloclawek",
+    "address": "ul. Kaliska 38a, 87-800 Włocławek",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.hanami.wloclawek.pl/",
+    "bookingUrl": "https://hanamiwloclawek.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 516 937 565",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydra Peel",
+        "amount": 220,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "KOBIDO Lift",
+        "amount": 219,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia Mikroigłowa",
+        "amount": 300,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure Hybrydowy",
+        "amount": 130,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://hanami.wloclawek.pl/zabiegi/",
+    "sourceUrls": [
+      "http://hanami.wloclawek.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.645485,
+    "lng": 19.055811,
+    "facebook": "https://www.facebook.com/profile.php?id=100063988066843",
+    "embed": false
+  },
+  {
+    "id": "studio-urody-femme-fatale-wloclawek",
+    "name": "Studio Urody Femme Fatale",
+    "area": "wloclawek",
+    "address": "al. Fryderyka Chopina 52/43, 87-800 Włocławek",
+    "services": [
+      "salon-kosmetyczny",
+      "makijaz"
+    ],
+    "website": "http://www.femme.fatale.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 604 754 079",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://femme.fatale.pl/",
+      "https://www.instagram.com/studio_urody_femme_fatale"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.651981,
+    "lng": 19.068411,
+    "facebook": "https://www.facebook.com/StudioUrodyFemmeFatale"
+  },
+  {
+    "id": "centrum-estetyki-ciala-wloclawek",
+    "name": "Centrum Estetyki Ciała",
+    "area": "wloclawek",
+    "address": "ul. Wojska Polskiego 35, 87-800 Włocławek",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.podokos.eu/",
+    "bookingUrl": "https://podokos.booksy.com/k/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 54 232 36 36",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://podokos.eu/",
+      "https://www.instagram.com/podokos",
+      "https://www.tiktok.com/@podologmalwina"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.657246,
+    "lng": 19.059824,
+    "facebook": "https://www.facebook.com/226777980719031",
+    "embed": false
+  },
+  {
+    "id": "mabo-studio-pieknosci-wloclawek",
+    "name": "Mabo Studio Piekności",
+    "area": "wloclawek",
+    "address": "ul. Hutnicza 40, 87-800 Włocławek",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "https://mabostudio.pl/sklepkp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 663 139 703",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie klasyczne",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia bezigłowa",
+        "amount": 210,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "MASAŻ BAMBUSOWY 60 min",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mabostudio.pl/cennik/",
+    "sourceUrls": [
+      "https://mabostudio.pl/sklepkp/",
+      "https://www.instagram.com/mabo_studio_pieknosci"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.663193,
+    "lng": 19.040951,
+    "facebook": "https://www.facebook.com/MABOGOSIA"
+  },
+  {
+    "id": "et-voila-beauty-bar-wloclawek",
+    "name": "ET VOILÀ. Beauty BAR",
+    "area": "wloclawek",
+    "address": "ul. Okrężna 23B, 87-800 Włocławek",
+    "services": [
+      "przedluzanie-rzes"
+    ],
+    "website": "https://voilabeautybar.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 881 223 455",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://voilabeautybar.pl/",
+      "https://www.instagram.com/etvoila.beautybar"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.64753,
+    "lng": 19.078999,
+    "facebook": "https://www.facebook.com/etvoila.beautybar"
+  },
+  {
+    "id": "realny-fryzjer-wloclawek",
+    "name": "Realny Fryzjer",
+    "area": "wloclawek",
+    "address": "ul. Kaliska 50A, 87-800 Włocławek",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://realny-fryzjer.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 790 800 819",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie na sucho kr",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Sam odrost rozjaśnienie przed farbą",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://realny-fryzjer.pl/upominki/",
+    "sourceUrls": [
+      "https://realny-fryzjer.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.643333,
+    "lng": 19.053772,
+    "facebook": "https://www.facebook.com/izabela.groblewska.7"
+  }
+]

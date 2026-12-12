@@ -1,0 +1,285 @@
+[
+  {
+    "id": "yasumi-spa-gorzow-wyszynskiego-gorzow-wielkopolski",
+    "name": "Yasumi Spa Gorzów Wyszyńskiego",
+    "area": "gorzow-wielkopolski",
+    "address": "ul. Kard. Stefana Wyszyńskiego 106, 66-400 Gorzów Wielkopolski",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://gorzowspa.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/105722_yasumi-gorzow-wyszynskiego_salon-kosmetyczny_17930_gorzow-wielkopolski",
+    "bookingPlatform": "booksy",
+    "phone": "+48 883 905 055",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://gorzowspa.yasumi.pl/",
+      "https://www.instagram.com/yasumispagorzow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.747238,
+    "lng": 15.236468,
+    "facebook": "https://www.facebook.com/miejskiespa",
+    "embed": false
+  },
+  {
+    "id": "gabinet-kosmetyczny-yasumi-gorzow-wielkopolski",
+    "name": "Gabinet kosmetyczny Yasumi",
+    "area": "gorzow-wielkopolski",
+    "address": "ul. Pocztowa 3/2, 66-400 Gorzów Wielkopolski",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz"
+    ],
+    "website": "http://www.gorzow.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/104943_yasumi-gorzow-wlkp-pocztowa_salon-kosmetyczny_17930_gorzow-wielkopolski",
+    "bookingPlatform": "booksy",
+    "phone": "+48 605 995 677",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Meso Resveratrol Peel z mezoterapią mikroigłową - Twarz",
+        "amount": 620,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gorzow.yasumi.pl/cennik",
+    "sourceUrls": [
+      "https://gorzow.yasumi.pl/",
+      "https://www.instagram.com/yasumigorzow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.731544,
+    "lng": 15.237144,
+    "facebook": "https://www.facebook.com/YasumiGorzow",
+    "embed": false
+  },
+  {
+    "id": "spa-beauty-gorzow-wielkopolski",
+    "name": "SPA & Beauty",
+    "area": "gorzow-wielkopolski",
+    "address": "ul. Niwicka 46A, 66-400 Gorzów Wielkopolski",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://spa-and-beauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 793 693 531",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.spa-and-beauty.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.692108,
+    "lng": 15.237633,
+    "facebook": "https://www.facebook.com/Spa.and.Beauty.GW"
+  },
+  {
+    "id": "capri-medical-day-spa-gorzow-wielkopolski",
+    "name": "Capri Medical Day Spa",
+    "area": "gorzow-wielkopolski",
+    "address": "Park 111, 66-400 Gorzów Wielkopolski",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.caprispa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 731 888 138",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.caprispa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.730095,
+    "lng": 15.233854,
+    "facebook": "https://www.facebook.com/223184011106183"
+  },
+  {
+    "id": "capellibelli-instytut-piekna-i-trychologii-gorzow-wielkopolski",
+    "name": "Capellibelli - Instytut Piękna i Trychologii",
+    "area": "gorzow-wielkopolski",
+    "address": "ul. Warszawska 183E, 66-400 Gorzów Wielkopolski",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.capellibelli.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/13283_instytut-piekna-i-trychlogii-capelli-belli_salon-kosmetyczny_17930_gorzow-wielkopolski?do=invite&_branch_match_id=754949926063764609",
+    "bookingPlatform": "booksy",
+    "phone": "+48 787 258 621",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa twarzy (do 60 min)",
+        "amount": 300,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja tlenowa twarzy + maska + kawitacja",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe twarzy + maska ( 1h)",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.capellibelli.pl/cennik/",
+    "sourceUrls": [
+      "https://www.capellibelli.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.760841,
+    "lng": 15.245809,
+    "facebook": "https://www.facebook.com/Capellibelli-717677148253887",
+    "embed": false
+  },
+  {
+    "id": "minobi-gorzow-wielkopolski",
+    "name": "Minobi",
+    "area": "gorzow-wielkopolski",
+    "address": "ul. Niepodległości 24H/22, 66-400 Gorzów Wielkopolski",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.minobi.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 725 000 111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://minobi.eu/",
+      "https://www.instagram.com/minobi.eu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.752022,
+    "lng": 15.247701,
+    "facebook": "https://www.facebook.com/minobi.eu"
+  },
+  {
+    "id": "her-concept-gorzow-wielkopolski",
+    "name": "Her Concept",
+    "area": "gorzow-wielkopolski",
+    "address": "ul. Władysława Łokietka 6/1, 66-400 Gorzów Wielkopolski",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.her-concept.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 082 032",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe Premium Ritual",
+        "amount": 450,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.her-concept.pl/",
+    "sourceUrls": [
+      "https://www.her-concept.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.733517,
+    "lng": 15.233778,
+    "facebook": "https://www.facebook.com/180704948469443"
+  },
+  {
+    "id": "n-esthetics-gorzow-wielkopolski",
+    "name": "N Esthetics",
+    "area": "gorzow-wielkopolski",
+    "address": "ul. Armii Polskiej 25, 66-400 Gorzów Wielkopolski",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.nesthetics.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 518 516 275",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydra Royal Peel",
+        "amount": 350,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nesthetics.pl/",
+    "sourceUrls": [
+      "https://www.nesthetics.pl/",
+      "https://www.instagram.com/n_esthetics_gorzow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.736038,
+    "lng": 15.231825,
+    "facebook": "https://www.facebook.com/N-Esthetics-114499193641286"
+  },
+  {
+    "id": "thai-spa-gorzow-wielkopolski",
+    "name": "Thai & Spa",
+    "area": "gorzow-wielkopolski",
+    "address": "ul. Dekerta 49B, 66-400 Gorzów Wielkopolski",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.thaimasaz.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 883 515 960",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thaimasaz.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.763893,
+    "lng": 15.241323,
+    "facebook": "https://www.facebook.com/491888074156381"
+  },
+  {
+    "id": "gigola-barbershop-gorzow-wielkopolski",
+    "name": "Gigola Barbershop",
+    "area": "gorzow-wielkopolski",
+    "address": "ul. Mostowa 1, 66-400 Gorzów Wielkopolski",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://barbergorzow.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 733 348 660",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie połączone z indywidualnie ustalonym wzorkiem",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://casanova-barbershop.pl/uslugi/",
+    "sourceUrls": [
+      "https://casanova-barbershop.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.730629,
+    "lng": 15.239949,
+    "facebook": "https://www.facebook.com/121065562628043"
+  }
+]

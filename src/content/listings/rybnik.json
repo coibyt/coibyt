@@ -1,0 +1,810 @@
+[
+  {
+    "id": "yasumi-beauty-salon-rybnik",
+    "name": "Yasumi Beauty Salon",
+    "area": "rybnik",
+    "address": "ul. Wodzisławska 109, 44-218 Rybnik",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://rybnik.yasumi.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 534 191",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Japoński rytuał - oryginalny masaż Kobido",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido + Tapes na twarz",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Twarz - mezoterapia mikroigłowa",
+        "amount": 570,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rybnik.yasumi.pl/cennik",
+    "sourceUrls": [
+      "https://rybnik.yasumi.pl/",
+      "https://www.instagram.com/yasumi_polska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.083042,
+    "lng": 18.527798,
+    "facebook": "https://www.facebook.com/YasumiPolska"
+  },
+  {
+    "id": "olimpia-day-spa-rybnik",
+    "name": "Olimpia Day SPA",
+    "area": "rybnik",
+    "address": "ul. Hotelowa 28b, 44-213 Rybnik",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.olimpiadayspa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 534 144 140",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "FACIAL MASSAGE – wygładzający masaż twarzy",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "AQUARELLE TREATMENT – Zabieg nawilżający",
+        "amount": 280,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://olimpiadayspa.pl/cennik/",
+    "sourceUrls": [
+      "https://olimpiadayspa.pl/",
+      "https://www.instagram.com/olimpia_day_spa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.134567,
+    "lng": 18.594069,
+    "facebook": "https://www.facebook.com/sparybnik"
+  },
+  {
+    "id": "elaser-studio-beauty-rybnik",
+    "name": "Elaser-Studio Beauty",
+    "area": "rybnik",
+    "address": "ul. Młyńska 10, 44-200 Rybnik",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.elaser-studio.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/105014_elaser-studio-beauty_inni_12846_rybnik",
+    "bookingPlatform": "booksy",
+    "phone": "+48 609 134 344",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa NANOFRAX Twarz",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa NANOFRAX + Peeling medyczny TCA twarz",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa NANOFRAX + PRX T33",
+        "amount": 400,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://elaser-studio.pl/cennik/",
+    "sourceUrls": [
+      "https://elaser-studio.pl/",
+      "https://www.instagram.com/elaserstudio_beauty"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.091728,
+    "lng": 18.54027,
+    "facebook": "https://www.facebook.com/elaserstudio",
+    "embed": false
+  },
+  {
+    "id": "gabinet-kosmetyki-estetycznej-barbarabeauty-rybnik",
+    "name": "Gabinet Kosmetyki Estetycznej Barbarabeauty",
+    "area": "rybnik",
+    "address": "ul. Tadeusza Kościuszki 24, 44-200 Rybnik",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.barbarabeauty.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/30051_gabinet-kosmetyki-estetycznej-barbara-beauty-kosciuszki_salon-kosmetyczny_12846_rybnik",
+    "bookingPlatform": "booksy",
+    "phone": "+48 797 816 383",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja tlenowa",
+        "amount": 300,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe/ Hydrogen",
+        "amount": 350,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Laserowy peeling węglowy",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://barbarabeauty.pl/zabiegi-i-cennik",
+    "sourceUrls": [
+      "https://barbarabeauty.pl/",
+      "https://www.instagram.com/barbarabeauty.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.094994,
+    "lng": 18.548491,
+    "facebook": "https://www.facebook.com/Gabinet-Kosmetyki-Estetycznej-Barbarabeauty-613215672113250",
+    "embed": false
+  },
+  {
+    "id": "gabinet-profderm-rybnik",
+    "name": "Gabinet Profderm",
+    "area": "rybnik",
+    "address": "ul. Stanisława Małachowskiego 29A, 44-251 Rybnik",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.profderm.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 692 616 354",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Hybryda kolor",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny z maską",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny + sonoforeza z ampułką i maską",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja z maską",
+        "amount": 170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.profderm.pl/",
+    "sourceUrls": [
+      "https://www.profderm.pl/",
+      "https://www.instagram.com/skin_story_rybnik"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.064133,
+    "lng": 18.600515,
+    "facebook": "https://www.facebook.com/786108811510848"
+  },
+  {
+    "id": "house-of-beauty-rybnik",
+    "name": "House of Beauty",
+    "area": "rybnik",
+    "address": "ul. Jana Kilińskiego 17, 44-200 Rybnik",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.houseofbeauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 511 666 660",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.houseofbeauty.pl/",
+      "https://www.instagram.com/houseofbeauty.pl",
+      "https://www.tiktok.com/@houseofbeauty_rybnik"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.088356,
+    "lng": 18.527943,
+    "facebook": "https://www.facebook.com/houseofbeauty.rybnik"
+  },
+  {
+    "id": "gabriel-salon-urody-rybnik",
+    "name": "Gabriel Salon Urody Rybnik",
+    "area": "rybnik",
+    "address": "ul. Stroma 1, 44-200 Rybnik",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "barber-shop",
+      "masaz"
+    ],
+    "website": "http://www.gabrielrybnik.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/dl/show-business/105608",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido (twarz)",
+        "amount": 220,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + lakier klasyczny",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie + stylizacja",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie klasyczne",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gabrielrybnik.pl/cennik/",
+    "sourceUrls": [
+      "https://www.gabrielrybnik.pl/",
+      "https://www.instagram.com/gabrielsalonurodyrybnik",
+      "https://www.tiktok.com/@salon.urody.gabriel"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.09626,
+    "lng": 18.544632,
+    "facebook": "https://www.facebook.com/gabrielrybnik",
+    "embed": false
+  },
+  {
+    "id": "salon-urody-estima-rybnik",
+    "name": "Salon Urody Estima",
+    "area": "rybnik",
+    "address": "ul. Dąbrówki 15d, 44-210 Rybnik",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.estimarybnik.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 733 999 456",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "MEZOTERAPIA MIKROIGŁOWA (twarz)",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe MONDUNIQ",
+        "amount": 230,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny+ odżywka",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny + malowanie vinylux",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.estimarybnik.pl/cennik.php",
+    "sourceUrls": [
+      "http://www.estimarybnik.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.093864,
+    "lng": 18.518044,
+    "facebook": "https://www.facebook.com/pg/estimarybnik/posts"
+  },
+  {
+    "id": "salon-kosmetyczny-moka-rybnik",
+    "name": "Salon Kosmetyczny Moka",
+    "area": "rybnik",
+    "address": "ul. Saint Vallier 1, 44-200 Rybnik",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.salonmonika.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 502 434 298",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonmonika.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.095612,
+    "lng": 18.547226,
+    "facebook": "https://www.facebook.com/people/Salon-Urody-MoKa/100090496255338"
+  },
+  {
+    "id": "dermo-natural-beauty-rybnik",
+    "name": "Dermo Natural Beauty",
+    "area": "rybnik",
+    "address": "ul. Saint Vallier 2, 44-200 Rybnik",
+    "services": [
+      "paznokcie",
+      "fryzjer",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "http://www.naturaldermobeauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 790 790 476",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.naturaldermobeauty.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.095325,
+    "lng": 18.54718,
+    "facebook": "https://www.facebook.com/pages/Natural-Dermo-Beauty-Rybnik/715466398469235"
+  },
+  {
+    "id": "guido-beauty-rybnik",
+    "name": "Guido Beauty",
+    "area": "rybnik",
+    "address": "ul. Józefa Ignacego Kraszewskiego 1A, 44-200 Rybnik",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.guidobeauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 513 315 155",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://guidobeauty.pl/",
+      "https://www.instagram.com/guidobeautyrybnik"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.097267,
+    "lng": 18.545614,
+    "facebook": "https://www.facebook.com/guidobeauty"
+  },
+  {
+    "id": "salon-kosmetyczny-beautiful-rybnik",
+    "name": "Salon Kosmetyczny Beautiful",
+    "area": "rybnik",
+    "address": "os. Południe 55, 44-253 Rybnik",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "http://www.beautiful.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 603 203 229",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg oczyszczania podstawowy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg oczyszczania z maską algową",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia bezigłowa",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na płytce",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż okolicznościowy",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautiful.com.pl/cennik.html",
+    "sourceUrls": [
+      "https://www.beautiful.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.050747,
+    "lng": 18.605801,
+    "facebook": "https://www.facebook.com/311934275518153"
+  },
+  {
+    "id": "okococooli-rybnik",
+    "name": "Okococooli",
+    "area": "rybnik",
+    "address": "ul. Wodzisławska 4, 44-200 Rybnik",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://okococooli.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 609 770 101",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://okococooli.pl/",
+      "https://www.instagram.com/okococooli"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.094959,
+    "lng": 18.536249,
+    "facebook": "https://www.facebook.com/okococooli"
+  },
+  {
+    "id": "yasumi-rybnik",
+    "name": "YASUMI",
+    "area": "rybnik",
+    "address": "ul. 3 Maja 4D, 44-200 Rybnik",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://rybnik.yasumi.pl/kontakt",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 797 302 311",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Japoński rytuał - oryginalny masaż Kobido",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido + Tapes na twarz",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Twarz - mezoterapia mikroigłowa",
+        "amount": 570,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rybnik.yasumi.pl/cennik",
+    "sourceUrls": [
+      "https://rybnik.yasumi.pl/kontakt",
+      "https://www.instagram.com/yasumi_polska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.094543,
+    "lng": 18.54426,
+    "facebook": "https://www.facebook.com/YasumiPolska"
+  },
+  {
+    "id": "barber-shop-rybnik-lacarter-rybnik",
+    "name": "Barber Shop Rybnik - LaCarter",
+    "area": "rybnik",
+    "address": "ul. Wojciecha Korfantego 2, 44-200 Rybnik",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://www.lacarter.pl/",
+    "bookingUrl": "http://lacarterbarbershop.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 533 611 624",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów maszynką",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lacarter.pl/barber-shop-rybnik/",
+    "sourceUrls": [
+      "https://lacarter.pl/",
+      "https://www.instagram.com/lacarter.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.094971,
+    "lng": 18.541473,
+    "facebook": "https://www.facebook.com/LaCarter.beard.and.hair.cosmetics",
+    "embed": false
+  },
+  {
+    "id": "fabryka-wlosa-i-koloru-rybnik",
+    "name": "Fabryka Włosa i Koloru",
+    "area": "rybnik",
+    "address": "ul. Raciborska 54/1A, 44-200 Rybnik",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.fabrykawlosaikoloru.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 575 757 037",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Baleyage jednokolorowy",
+        "amount": 360,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fabrykawlosaikoloru.pl/cennik",
+    "sourceUrls": [
+      "https://www.fabrykawlosaikoloru.pl/",
+      "https://www.instagram.com/fabrykawlosaikoloru"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.095062,
+    "lng": 18.53072,
+    "facebook": "https://www.facebook.com/fabrykawlosaikoloru"
+  },
+  {
+    "id": "jasminnova-rybnik",
+    "name": "Jasminnova",
+    "area": "rybnik",
+    "address": "ul. Jaśminowa 16, 44-203 Rybnik",
+    "services": [
+      "przedluzanie-rzes",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.jasminnova.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 784 934 885",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa z czynnikami wzrostu",
+        "amount": 580,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Trójfazowe oczyszczanie skóry (Medex)",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg bankietowy (maska Karboxy)",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jasminnova.pl/cennik/",
+    "sourceUrls": [
+      "https://www.jasminnova.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.081932,
+    "lng": 18.598248,
+    "facebook": "https://www.facebook.com/jasminnovarybnik"
+  },
+  {
+    "id": "czas-relaksu-masaz-i-kosmetyka-rybnik",
+    "name": "Czas Relaksu Masaż i Kosmetyka",
+    "area": "rybnik",
+    "address": "ul. Bolesława Chrobrego 39, 44-200 Rybnik",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.czasrelaksurybnik.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 514 636 427",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż Relaksacyjny / Klasyczny 30min/55min",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż Ciepłymi Olejkami 30min/55min",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż Świecą (Ciepłym Woskiem) 55min",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://czasrelaksurybnik.pl/cennik/",
+    "sourceUrls": [
+      "https://czasrelaksurybnik.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.092087,
+    "lng": 18.550644,
+    "facebook": "https://www.facebook.com/czasrelaksuu"
+  },
+  {
+    "id": "pracownia-ciala-rybnik-relaks-i-pielegnacja-rybnik",
+    "name": "Pracownia Ciała Rybnik - relaks i pielęgnacja",
+    "area": "rybnik",
+    "address": "ul. Wandy 21, 44-217 Rybnik",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://pracownia-ciala.pl/go/fb",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 693 842 818",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pracownia-ciala.pl/masaz/?utm_source=facebook&utm_medium=social&utm_campaign=profile",
+      "https://www.instagram.com/pracowniacialarybnik"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.104153,
+    "lng": 18.523554,
+    "facebook": "https://www.facebook.com/pracowniacialarybnik"
+  },
+  {
+    "id": "paznokcie-rybnik-zory-rybnik",
+    "name": "Paznokcie Rybnik Żory",
+    "area": "rybnik",
+    "address": "ul. Orzepowicka 20A, 44-217 Rybnik",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://betibellanails.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 451 607 976",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.betibellanails.pl/",
+      "https://www.instagram.com/beti_bella_nails"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.100914,
+    "lng": 18.519379,
+    "facebook": "https://www.facebook.com/stylistkarybnik"
+  }
+]

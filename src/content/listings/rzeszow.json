@@ -1,0 +1,1962 @@
+[
+  {
+    "id": "gabinet-kosmetyczny-yasumi-rzeszow",
+    "name": "Gabinet Kosmetyczny Yasumi",
+    "area": "rzeszow",
+    "address": "al. Powstańców Warszawy 38/U2, 35-329 Rzeszów",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "https://rzeszow.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/97779_gabinet-yasumi-rzeszow_salon-kosmetyczny_10729_rzeszow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 607 333 231",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido Peptide (Kobido+część transbukalna+wtłoczenie peptydu)",
+        "amount": 400,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rzeszow.yasumi.pl/cennik",
+    "sourceUrls": [
+      "https://rzeszow.yasumi.pl/",
+      "https://www.instagram.com/yasumi_rzeszow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.016304,
+    "lng": 22.011684,
+    "facebook": "https://www.facebook.com/people/Gabinet-kosmetyczny-Yasumi-epil/100046406875995",
+    "embed": false
+  },
+  {
+    "id": "instytut-zdrowia-i-urody-twoj-styl-rzeszow",
+    "name": "Instytut Zdrowia i Urody Twoj Styl",
+    "area": "rzeszow",
+    "address": "al. Józefa Piłsudskiego 44, 35-001 Rzeszów",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "barber-shop",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "http://www.instytuttwojstyl.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 17 777 18 55",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "WOLFCUT LONG MULLET Strzyżenie włosy półdługie",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "HAIR CUT Strzyżenie męskie Skinfade Taperfade",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Modern MULLET strzyżenie męskie",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "AFRO CUT Strzyżenie męskie afro",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://instytuttwojstyl.pl/cennik/",
+    "sourceUrls": [
+      "https://instytuttwojstyl.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.041798,
+    "lng": 21.997986,
+    "facebook": "https://www.facebook.com/344074245692751"
+  },
+  {
+    "id": "studio-piekna-gloria-rzeszow",
+    "name": "Studio Piękna Gloria",
+    "area": "rzeszow",
+    "address": "ul. Śniadeckich 20C, 35-006 Rzeszów",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "https://gloriarzeszow.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/188222_studio-piekna-gloria_depilacja_10729_rzeszow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 531 061 031",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg na twarz floral Essence",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg na twarz odświeżająco-stymulujacy Co2 Decaar",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gloriarzeszow.pl/cennik/",
+    "sourceUrls": [
+      "https://gloriarzeszow.pl/",
+      "https://www.tiktok.com/@krystyna.szczech"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.041176,
+    "lng": 22.015882,
+    "facebook": "https://www.facebook.com/551816194921426",
+    "embed": false
+  },
+  {
+    "id": "ludmila-beauty-salon-rzeszow",
+    "name": "Ludmiła - Beauty Salon",
+    "area": "rzeszow",
+    "address": "ul. Stefana Starzyńskiego 2, 35-508 Rzeszów",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://ludmila.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie skóry twarzy",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Ultradźwiękowe oczyszczanie skóry twarzy",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Malowanie lakierem hybrydowym",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://ludmila.pl/cennik/",
+    "sourceUrls": [
+      "http://ludmila.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.05777,
+    "lng": 21.978521,
+    "facebook": "https://www.facebook.com/GabinetKosmetycznyLudmila"
+  },
+  {
+    "id": "awangarda-avena-spa-rzeszow",
+    "name": "Awangarda Avena SPA",
+    "area": "rzeszow",
+    "address": "ul. Podwisłocze 48, 35-309 Rzeszów",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://avenaspa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/102785_awangarda-avena-spa_fryzjer_10729_rzeszow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 17 852 70 98",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://avenaspa.pl/",
+      "https://www.instagram.com/awangarda_avena_spa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.028358,
+    "lng": 22.010824,
+    "facebook": "https://www.facebook.com/avenaspa",
+    "embed": false
+  },
+  {
+    "id": "eko-gabinet-rzeszow",
+    "name": "EKO gabinet",
+    "area": "rzeszow",
+    "address": "ul. Kwiatkowskiego 65c, 35-311 Rzeszów",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.eko-gabinet.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 518 675 549",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaz KOBIDO + maska 1,5h",
+        "amount": 270,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabiegi pielęgnacyjne twarzy dobrane indywidualnie",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny z odżywką",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny z malowaniem – kolor",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://eko-gabinet.pl/cennik/",
+    "sourceUrls": [
+      "https://eko-gabinet.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.006794,
+    "lng": 22.000057,
+    "facebook": "https://www.facebook.com/1397746633888919"
+  },
+  {
+    "id": "dermie-kosmetologia-estetyczna-rzeszow",
+    "name": "DERMIE Kosmetologia Estetyczna",
+    "area": "rzeszow",
+    "address": "ul. Widokowa 1/1l, 35-119 Rzeszów",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://dermie.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 665 716 287",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dermie.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.034531,
+    "lng": 21.972008,
+    "facebook": "https://www.facebook.com/634531873576264"
+  },
+  {
+    "id": "studio-urody-autente-rzeszow",
+    "name": "Studio Urody Autente",
+    "area": "rzeszow",
+    "address": "al. Generała Władysława Sikorskiego 361, 35-304 Rzeszów",
+    "services": [
+      "salon-kosmetyczny",
+      "fryzjer"
+    ],
+    "website": "https://autente.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 661 777 016",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://autente.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.98597,
+    "lng": 22.019854,
+    "facebook": "https://www.facebook.com/108065880727674"
+  },
+  {
+    "id": "annestetic-rzeszow",
+    "name": "AnnEstetic",
+    "area": "rzeszow",
+    "address": "ul. Bernardyńska 11, 35-069 Rzeszów",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.annestetic.pl/",
+    "bookingUrl": "https://www.moment.pl/annestetic",
+    "bookingPlatform": "moment",
+    "phone": "+48 17 850 02 52",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://annestetic.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.039299,
+    "lng": 22.000479,
+    "facebook": "https://www.facebook.com/annestetic",
+    "embed": false
+  },
+  {
+    "id": "elif-gabinet-kosmetologii-estetycznej-rzeszow",
+    "name": "Elif Gabinet Kosmetologii Estetycznej",
+    "area": "rzeszow",
+    "address": "ul. Lwowska 64, 35-301 Rzeszów",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.elif.rzeszow.pl/",
+    "bookingUrl": "https://www.moment.pl/elif-gabinet-kosmetologii-estetycznej?fbclid=IwAR2q2G_rvHWas_RjdXmBD60snK6VTgKxAeQkUVUdCFl4lrwefEzhTff3z9w",
+    "bookingPlatform": "moment",
+    "phone": "+48 533 053 051",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://elif.rzeszow.pl/",
+      "https://www.instagram.com/elif_rzeszow_kosmetologia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.037125,
+    "lng": 22.03578,
+    "facebook": "https://www.facebook.com/elif.rzeszow.katarzyna.kowal",
+    "embed": false
+  },
+  {
+    "id": "be-lac-rzeszow",
+    "name": "be.lac",
+    "area": "rzeszow",
+    "address": "ul. Karola Lewakowskiego 4b, 35-119 Rzeszów",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://belac.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/71062_be-lac_paznokcie_10729_rzeszow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 739 905 037",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure Hybrydowy KOLOR",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure Hybrydowy + Nail Art",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure odżywczy Yokaba Repair System",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://belac.pl/cennik/",
+    "sourceUrls": [
+      "https://belac.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.045448,
+    "lng": 21.980749,
+    "facebook": "https://www.facebook.com/1728842894065234",
+    "embed": false
+  },
+  {
+    "id": "salon-kosmetyczny-m-studio-rzeszow",
+    "name": "Salon Kosmetyczny m studio",
+    "area": "rzeszow",
+    "address": "ul. Wita Stwosza 57, 35-113 Rzeszów",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz"
+    ],
+    "website": "http://www.mstudiorzeszow.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/102809_m-studio_salon-kosmetyczny_10729_rzeszow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 17 856 42 12",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabiegi pielęgnacyjne twarzy klasyczne i laserowe",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny pełny zabieg",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa pełny zabieg",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny bez koloru",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + odżywka",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs VOLUME (2D- 5D)",
+        "amount": 150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://mstudiorzeszow.pl/pl/cennik/",
+    "sourceUrls": [
+      "https://mstudiorzeszow.pl/pl/",
+      "https://www.instagram.com/mstudio_rzeszow",
+      "https://www.tiktok.com/@mstudiorzeszow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.036919,
+    "lng": 21.984632,
+    "facebook": "https://www.facebook.com/salonymstudio",
+    "embed": false
+  },
+  {
+    "id": "salon-chloe-rzeszow",
+    "name": "Salon Chloe",
+    "area": "rzeszow",
+    "address": "ul. Generała Jarosława Dąbrowskiego 17, 35-036 Rzeszów",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny",
+      "makijaz"
+    ],
+    "website": "https://salonchloe.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/104550_salon-chloe_salon-kosmetyczny_10729_rzeszow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 451 541 444",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Paznokcie – manicure hybrydowy",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Paznokcie żelowe i przedłużanie",
+        "amount": 135,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 199,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja tlenowa, BioRePeel i kwasy",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabiegi na twarz",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż okolicznościowy",
+        "amount": 240,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://salonchloe.pl/",
+    "sourceUrls": [
+      "https://salonchloe.pl/",
+      "https://www.instagram.com/salonchloe_rzeszow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.030983,
+    "lng": 21.99575,
+    "facebook": "https://www.facebook.com/salonchloepl",
+    "embed": false
+  },
+  {
+    "id": "centrum-kosmetyczne-elsa-rzeszow",
+    "name": "Centrum Kosmetyczne Elsa",
+    "area": "rzeszow",
+    "address": "al. Gen. Okulickiego 7, 35-222 Rzeszów",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.centrumelsa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 662 555 017",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg na twarz z peelingiem kawitacyjnym, sonoforezą",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "3–10 paznokci",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://centrumelsa.pl/cennik",
+    "sourceUrls": [
+      "https://centrumelsa.pl/",
+      "https://www.instagram.com/centrum_kosmetyczne_elsa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.048538,
+    "lng": 21.986256,
+    "facebook": "https://www.facebook.com/centrumelsa"
+  },
+  {
+    "id": "ismena-rzeszow",
+    "name": "ISMENA",
+    "area": "rzeszow",
+    "address": "ul. Juliusza Słowackiego 26/1, 35-060 Rzeszów",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://ismena.rzeszow.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 17 853 63 60",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ismena.rzeszow.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.034603,
+    "lng": 22.003696,
+    "facebook": "https://www.facebook.com/profile.php?id=100079608660794"
+  },
+  {
+    "id": "gabinet-urody-rzeszow",
+    "name": "Gabinet Urody",
+    "area": "rzeszow",
+    "address": "ul. Dominikańska 3, 35-077 Rzeszów",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.gabineturody.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja tlenowa",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Opracowanie paznokci + hybryda",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy baza",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gabineturody.pl/cennik/",
+    "sourceUrls": [
+      "https://gabineturody.pl/",
+      "https://www.instagram.com/gabinet.urody.rzeszow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.021111,
+    "lng": 21.988079,
+    "facebook": "https://www.facebook.com/gabineturodyedytapiekus"
+  },
+  {
+    "id": "bosko-gabinet-kosmetyczny-rzeszow",
+    "name": "BOSKO Gabinet Kosmetyczny",
+    "area": "rzeszow",
+    "address": "ul. Jana Onufrego Zagłoby 8, 35-304 Rzeszów",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://gabinetbosko.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 17 852 11 12",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://gabinetbosko.pl/",
+      "https://www.instagram.com/boskogabinetkosmetyczny",
+      "https://www.tiktok.com/@gabinet_bosko_rzeszow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.029968,
+    "lng": 22.018604,
+    "facebook": "https://www.facebook.com/BOSKO-Gabinet-Kosmetyczny-101851302561463"
+  },
+  {
+    "id": "dk-estetik-rzeszow",
+    "name": "DK estetik",
+    "area": "rzeszow",
+    "address": "ul. Warszawska 18a, 35-205 Rzeszów",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.dkestetik.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 737 900 866",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydra Royal Booster Advance",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydrabrazja",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling węglowy",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.dkestetik.pl/cennik/",
+    "sourceUrls": [
+      "https://www.dkestetik.pl/",
+      "https://www.instagram.com/dk_estetik"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.050777,
+    "lng": 21.999075,
+    "facebook": "https://www.facebook.com/dkmajka"
+  },
+  {
+    "id": "pracownia-wdzieku-i-urody-rzeszow",
+    "name": "Pracownia Wdzięku i Urody",
+    "area": "rzeszow",
+    "address": "al. Tadeusza Rejtana 20a, 35-310 Rzeszów",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.pracowniawdzieku.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 692 468 296",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Geneo + Mezoterapia bezigłowa",
+        "amount": 650,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Maximus zabieg na twarz",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Endermolift zabieg na twarz",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.pracowniawdzieku.pl/cennik/",
+    "sourceUrls": [
+      "https://www.pracowniawdzieku.pl/",
+      "https://www.instagram.com/pracownia.wdzieku"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.027195,
+    "lng": 22.016155,
+    "facebook": "https://www.facebook.com/PracowniaWdzieku"
+  },
+  {
+    "id": "glow-up-studio-urody-rzeszow",
+    "name": "Glow Up Studio Urody",
+    "area": "rzeszow",
+    "address": "ul. Ignacego Paderewskiego 51, 35-330 Rzeszów",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "fryzjer"
+    ],
+    "website": "https://www.glowupstudio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 781 130 549",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Wodorowe oczyszczanie twarzy",
+        "amount": 270,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido",
+        "amount": 180,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure żelowy",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja globalna",
+        "amount": 280,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://glowupstudio.pl/cennik/",
+    "sourceUrls": [
+      "https://glowupstudio.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.039757,
+    "lng": 22.009197,
+    "facebook": "https://www.facebook.com/101923538289212"
+  },
+  {
+    "id": "skinlab-kosmetologia-rzeszow",
+    "name": "SkinLab Kosmetologia",
+    "area": "rzeszow",
+    "address": "ul. Witolda 8b, 35-302 Rzeszów",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://skinlab.rzeszow.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/101407_skin-lab-kosmetologia-profesjonalna_inni_10729_rzeszow",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe plus kwasy/enzymy",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa z peptydami twarz",
+        "amount": 400,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetologiaprofesjonalna.pl/cennik/",
+    "sourceUrls": [
+      "https://kosmetologiaprofesjonalna.pl/?utm_source=skinlab.rzeszow.pl&utm_medium=referral&utm_campaign=SkinLabRzeszow",
+      "https://www.instagram.com/kosmetologia.profesjonalna.rze"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.028702,
+    "lng": 22.041904,
+    "facebook": "https://www.facebook.com/kosmetologiaprofesjonalna",
+    "embed": false
+  },
+  {
+    "id": "salon-cambella-make-up-rzeszow",
+    "name": "Salon Cambella make up",
+    "area": "rzeszow",
+    "address": "pl. Wolności 15/2, 35-073 Rzeszów",
+    "services": [
+      "makijaz"
+    ],
+    "website": "https://www.cambellamakeup.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 207 321",
+    "prices": [
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż dzienny, wieczorowy",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cambellamakeup.pl/cennik/",
+    "sourceUrls": [
+      "https://cambellamakeup.pl/",
+      "https://www.instagram.com/cambella_makeup"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.040146,
+    "lng": 22.009087,
+    "facebook": "https://www.facebook.com/people/Cambella/100063968414552"
+  },
+  {
+    "id": "salon-kosmetyczny-bio-derma-rzeszow",
+    "name": "Salon Kosmetyczny Bio-Derma",
+    "area": "rzeszow",
+    "address": "ul. Stefana Żeromskiego 3/1A, 35-001 Rzeszów",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://bio-derma.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 692 569 739",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://bio-derma.pl/",
+      "https://www.instagram.com/bio.derma"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.041256,
+    "lng": 22.007318,
+    "facebook": "https://www.facebook.com/biodermarzeszow"
+  },
+  {
+    "id": "gabinet-kosmetologii-estetycznej-claudia-rzeszow",
+    "name": "Gabinet Kosmetologii Estetycznej Claudia",
+    "area": "rzeszow",
+    "address": "ul. Architektów 6/3, 35-082 Rzeszów",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer"
+    ],
+    "website": "http://www.kosmetologiarzeszow.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 600 706 109",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 340,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.kosmetologiarzeszow.pl/",
+    "sourceUrls": [
+      "http://www.kosmetologiarzeszow.pl/",
+      "https://www.instagram.com/gabinetclaudia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.019321,
+    "lng": 21.971596,
+    "facebook": "https://www.facebook.com/GabinetClaudia"
+  },
+  {
+    "id": "bantu-rzeszow",
+    "name": "Bantu",
+    "area": "rzeszow",
+    "address": "ul. Generała Jarosława Dąbrowskiego 25, 35-036 Rzeszów",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.bantu.net.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 575 632 532",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż KOBIDO",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż KOBIDO + MASKA",
+        "amount": 280,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bantu.net.pl/cennik",
+    "sourceUrls": [
+      "https://bantu.net.pl/",
+      "https://www.instagram.com/gabinetbantu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.028713,
+    "lng": 21.993046,
+    "facebook": "https://www.facebook.com/GABINETBANTU"
+  },
+  {
+    "id": "athelas-rzeszow",
+    "name": "Athelas",
+    "area": "rzeszow",
+    "address": "ul. płk. Leopolda Lisa-Kuli 1/3, 35-025 Rzeszów",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://athelas.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/117810_athelas-kosmetyka-i-fryzjerstwo_salon-kosmetyczny_10729_rzeszow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 533 655 052",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure żelowy z przedłużaniem",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel, wzmocnienie naturalnej płytki",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa",
+        "amount": 250,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://athelas.pl/cennik",
+    "sourceUrls": [
+      "https://athelas.pl/",
+      "https://www.instagram.com/athelas_rzeszow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.032639,
+    "lng": 21.998388,
+    "facebook": "https://www.facebook.com/people/Gabinet-kosmetyczny-Athelas/100063630996943",
+    "embed": false
+  },
+  {
+    "id": "boske-barber-rzeszow",
+    "name": "Boske Barber",
+    "area": "rzeszow",
+    "address": "al. Niepodległości 1, 35-303 Rzeszów",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://boskebarber.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/111821_boske-barber-rzeszow_barber-shop_10729_rzeszow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 732 126 896",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://boskebarber.pl/lysy-z-broda-rzeszow",
+    "sourceUrls": [
+      "https://boskebarber.pl/",
+      "https://www.instagram.com/boskebarberrzeszow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.028942,
+    "lng": 22.019636,
+    "facebook": "https://www.facebook.com/BoskeBarberRzeszow",
+    "embed": false
+  },
+  {
+    "id": "gentlemen-barber-shop-marszalkowska-rzeszow",
+    "name": "Gentlemen Barber Shop Marszałkowska",
+    "area": "rzeszow",
+    "address": "ul. Marszałkowska 15, 35-215 Rzeszów",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://razorflow.pl/gentlemen-barber-shop-marszalkowska-rzeszow/",
+    "bookingUrl": "http://gentlemenmarszalkowska.booksy.com/a/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 730 100 471",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://razorflow.pl/gentlemen-barber-shop-marszalkowska-rzeszow/",
+      "https://www.instagram.com/gentlemen_marszalkowska_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.046417,
+    "lng": 21.999214,
+    "facebook": "https://www.facebook.com/106755769006622",
+    "embed": false
+  },
+  {
+    "id": "reset-rzeszow",
+    "name": "Reset",
+    "area": "rzeszow",
+    "address": "ul. Błogosławionej Karoliny 5, 35-119 Rzeszów",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://resetbarber.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/241648_reset-salon-barberski_barber-shop_10729_rzeszow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 789 730 677",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://resetbarber.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.041786,
+    "lng": 21.96727,
+    "facebook": "https://www.facebook.com/reset.barber",
+    "embed": false
+  },
+  {
+    "id": "meski-warsztat-rzeszow",
+    "name": "MĘSki Warsztat",
+    "area": "rzeszow",
+    "address": "ul. Karola Lewakowskiego 5a/c, 35-125 Rzeszów",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://meskiwarsztat.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 788 336 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://meskiwarsztat.pl/",
+      "https://www.instagram.com/meskiwarsztatfryzjerski"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.047161,
+    "lng": 21.97662,
+    "facebook": "https://www.facebook.com/142958412242413"
+  },
+  {
+    "id": "blackbladebarber-rzeszow",
+    "name": "BlackBladeBarber Rzeszów",
+    "area": "rzeszow",
+    "address": "ul. Adama Mickiewicza 19, 35-064 Rzeszów",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://blackbladebarber.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 531 227 144",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://blackbladebarber.pl/",
+      "https://www.instagram.com/blackbladebarber_rzeszow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.037762,
+    "lng": 22.007647,
+    "facebook": "https://www.facebook.com/blackbarbershoprzeszow"
+  },
+  {
+    "id": "gentlemen-barber-shop-rzeszow",
+    "name": "Gentlemen Barber Shop Rzeszów",
+    "area": "rzeszow",
+    "address": "ul. św. Kingi 24, 35-614 Rzeszów",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://gentlemen-swkingi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/156277_gentlemen-barber-shop-sw-kingi_barber-shop_10729_rzeszow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 732 071 773",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów + design",
+        "amount": 130,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://gentlemen-swkingi.pl/tata-i-syn-rzeszow-sw-kingi",
+    "sourceUrls": [
+      "https://gentlemen-swkingi.pl/",
+      "https://www.instagram.com/gentlemen_swkingi"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.035473,
+    "lng": 22.063715,
+    "facebook": "https://www.facebook.com/gentlemen.swkingi",
+    "embed": false
+  },
+  {
+    "id": "kosmetolodzy-rzeszow",
+    "name": "Kosmetolodzy Rzeszow",
+    "area": "rzeszow",
+    "address": "ul. Podwisłocze 2B/6, 35-309 Rzeszów",
+    "services": [
+      "przedluzanie-rzes",
+      "paznokcie",
+      "fryzjer",
+      "salon-kosmetyczny",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "http://kosmetolodzy.rzeszow.pl/",
+    "bookingUrl": "https://480f300c.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 667 602 591",
+    "prices": [
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużenie rzęs metodą 1:1 (pierwsze założenie)",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny (opracowanie skórek + odżywka)",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy (kolor)",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy long (kolor)",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie nożyczkami termicznymi",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Zabieg regeneracji pod sauną + strzyżenie włosy krótkie",
+        "amount": 160,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Zabieg regeneracji pod sauną + strzyżenie włosy średnie",
+        "amount": 180,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Dermation (mezoterapia bezigłowa)",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "BLACK DOLL Laserowy peeling węglowy",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe 5D Hydrogen",
+        "amount": 290,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż okolicznościowy",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetolodzy.rzeszow.pl/cennik/",
+    "sourceUrls": [
+      "https://kosmetolodzy.rzeszow.pl/",
+      "https://www.instagram.com/kosmetolodzy.rzeszow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.02026,
+    "lng": 22.005751,
+    "facebook": "https://www.facebook.com/kosmetolodzy.rzeszow",
+    "embed": false
+  },
+  {
+    "id": "rzeszowski-golibroda-rzeszow",
+    "name": "Rzeszowski Golibroda",
+    "area": "rzeszow",
+    "address": "ul. Jagiellońska 27, 35-025 Rzeszów",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://www.rzeszowskigolibroda.pl/fb",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rzeszowskigolibroda.pl/?mtm_campaign=profil&mtm_source=facebook",
+      "https://www.instagram.com/rzeszowski_golibroda"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.034534,
+    "lng": 21.996685,
+    "facebook": "https://www.facebook.com/RzeszowskiGolibroda"
+  },
+  {
+    "id": "denimal-gabinet-kosmetologii-estetycznej-rzeszow",
+    "name": "DeniMal Gabinet Kosmetologii Estetycznej Rzeszów",
+    "area": "rzeszow",
+    "address": "ul. Generała Jarosława Dąbrowskiego 33A, 35-036 Rzeszów",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.denimal.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/158259_denimal-gabinet-kosmetologii_salon-kosmetyczny_3_rzeszow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 730 728 720",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg podstawowy/nawilżający",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg bankietowy nawilżająco-rozświetlający C-PEEL",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa w połączeniu z kwasem medycznym",
+        "amount": 270,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://denimal.pl/cennik/",
+    "sourceUrls": [
+      "https://denimal.pl/",
+      "https://www.instagram.com/denimal_gabinet_kosmetologii"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.02597,
+    "lng": 21.990555,
+    "facebook": "https://www.facebook.com/profile.php?id=61554036352005",
+    "embed": false
+  },
+  {
+    "id": "day-spa-rzeszow",
+    "name": "Day Spa Rzeszów",
+    "area": "rzeszow",
+    "address": "ul. Krzysztofa Kamila Baczyńskiego 4, 35-210 Rzeszów",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://daysparzeszow.pl/",
+    "bookingUrl": "https://bukka.pl/salon/519-day-spa-rzeszow-ul-zagloby-8-1",
+    "bookingPlatform": "other",
+    "phone": "+48 728 181 557",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://daysparzeszow.pl/",
+      "https://www.instagram.com/daysparzeszow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.046494,
+    "lng": 21.987812,
+    "facebook": "https://www.facebook.com/daysparzeszow",
+    "embed": true
+  },
+  {
+    "id": "instytut-urody-yasumi-rzeszow",
+    "name": "Instytut Urody Yasumi Rzeszów",
+    "area": "rzeszow",
+    "address": "ul. Ignacego Paderewskiego 104, 35-001 Rzeszów",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://rzeszow-instytut.yasumi.pl/",
+    "bookingUrl": "https://rzeszowyasumipaderewskiego.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 665 001 027",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg podstawowy - twarz",
+        "amount": 370,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg rozszerzony - twarz",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rzeszow-instytut.yasumi.pl/cennik",
+    "sourceUrls": [
+      "https://rzeszow-instytut.yasumi.pl/",
+      "https://www.instagram.com/instytut_yasumi.rzeszow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.026543,
+    "lng": 22.036324,
+    "facebook": "https://www.facebook.com/profile.php?id=100094325736452",
+    "embed": false
+  },
+  {
+    "id": "beauty-perfect-rzeszow",
+    "name": "Beauty Perfect",
+    "area": "rzeszow",
+    "address": "ul. Księdza Jana Stączka 18, 35-322 Rzeszów",
+    "services": [
+      "przedluzanie-rzes",
+      "fryzjer",
+      "barber-shop",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.beautyperfect.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 697 418 841",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Odrost",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabiegi nawilżające / pielęgnacyjne",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa DERMAPEN",
+        "amount": 180,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyperfect.pl/cennik",
+    "sourceUrls": [
+      "https://www.beautyperfect.pl/",
+      "https://www.instagram.com/beautyperfectdk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.054749,
+    "lng": 22.041391,
+    "facebook": "https://www.facebook.com/beautyperfectrzeszow"
+  },
+  {
+    "id": "taim-rzeszow",
+    "name": "TAIM",
+    "area": "rzeszow",
+    "address": "ul. Litewska 6, 35-302 Rzeszów",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://taimmasaztajski.pl/",
+    "bookingUrl": "http://taimmasaztajskirzeszow.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 730 755 001",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://taimmasaztajski.pl/",
+      "https://www.instagram.com/taim_masaztajski"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.033421,
+    "lng": 22.036507,
+    "facebook": "https://www.facebook.com/profile.php?id=61579865126637",
+    "embed": false
+  },
+  {
+    "id": "blazkowscy-hair-stylists-rzeszow",
+    "name": "BŁAŻKOWSCY Hair Stylists",
+    "area": "rzeszow",
+    "address": "ul. Kolejowa 10, 35-118 Rzeszów",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.studio-blazkowska.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 17 852 79 81",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studio-blazkowska.pl/",
+      "https://www.instagram.com/blazkowscy_and_barberroom"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.040855,
+    "lng": 22.008266,
+    "facebook": "https://www.facebook.com/studio.blazkowska"
+  },
+  {
+    "id": "hairdresser-fryzjerzy-rzeszow",
+    "name": "Hairdresser Fryzjerzy",
+    "area": "rzeszow",
+    "address": "al. Niepodległości 3/3, 35-303 Rzeszów",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://fryzjerzyrzeszow.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 793 073 773",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie (1 h - 1,5 h*)",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja jednolita (2 h*)",
+        "amount": 400,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja jednolita + strzyżenie (3 h - 3,5 h*)",
+        "amount": 560,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://fryzjerzyrzeszow.com.pl/cennik/",
+    "sourceUrls": [
+      "https://fryzjerzyrzeszow.com.pl/",
+      "https://www.instagram.com/fryzjerzyrzeszow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.029301,
+    "lng": 22.020767,
+    "facebook": "https://www.facebook.com/fryzjerzynaniepodleglosci"
+  },
+  {
+    "id": "salon-fryzjerski-helena-rzeszow",
+    "name": "Salon Fryzjerski Helena",
+    "area": "rzeszow",
+    "address": "ul. Karola Lewakowskiego 4A, 35-119 Rzeszów",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://helena.rzeszow.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/161730_salon-fryzjerski-helena-halina-walas_fryzjer_10729_rzeszow",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://helena.rzeszow.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.04496,
+    "lng": 21.981716,
+    "facebook": "https://www.facebook.com/107619698215371",
+    "embed": false
+  },
+  {
+    "id": "salon-fryzjerski-la-bella-rzeszow",
+    "name": "Salon Fryzjerski La Bella",
+    "area": "rzeszow",
+    "address": "ul. Akademicka 2, 35-082 Rzeszów",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.salon-labella.pl/",
+    "bookingUrl": "https://bukka.pl/salon/20-salon-fryzjerski-la-bella",
+    "bookingPlatform": "other",
+    "phone": "+48 662 278 072",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja kreatywna",
+        "amount": 300,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja globalna (bez rozjaśniania)",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie komplet",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://salon-labella.pl/",
+    "sourceUrls": [
+      "https://salon-labella.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.019463,
+    "lng": 21.982372,
+    "facebook": "https://www.facebook.com/717270305013218",
+    "embed": true
+  },
+  {
+    "id": "ministerstwo-fryzur-i-stylizacji-rzeszow",
+    "name": "Ministerstwo Fryzur i Stylizacji",
+    "area": "rzeszow",
+    "address": "ul. Króla Stanisława Augusta 29, 35-200 Rzeszów",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.ministerstwo.rzeszow.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 664 168 984",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie z myciem głowy",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 180,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.ministerstwo.rzeszow.pl/",
+    "sourceUrls": [
+      "http://www.ministerstwo.rzeszow.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.045269,
+    "lng": 21.985235,
+    "facebook": "https://www.facebook.com/1857601551137386"
+  },
+  {
+    "id": "hair-new-life-rzeszow",
+    "name": "Hair New Life",
+    "area": "rzeszow",
+    "address": "ul. Beskidzka 95, 35-083 Rzeszów",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://hairnewlife.pl/konkurs",
+    "bookingUrl": "https://hairnewlife.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hairnewlife.pl/konkurs/",
+      "https://www.instagram.com/hairnewlife.pl",
+      "https://www.tiktok.com/@hairnewlife"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.008179,
+    "lng": 21.953066,
+    "facebook": "https://www.facebook.com/hairnewlife.rz",
+    "embed": false
+  },
+  {
+    "id": "amari-spa-rzeszow",
+    "name": "Amari Spa",
+    "area": "rzeszow",
+    "address": "ul. Wita Stwosza 52, 35-113 Rzeszów",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://rzeszow.amarispa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 512 739 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://amarispa.pl/rzeszow/",
+      "https://www.instagram.com/amarispa_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.035889,
+    "lng": 21.984289,
+    "facebook": "https://www.facebook.com/AmariSpaTajskiMasaz"
+  },
+  {
+    "id": "a-massage-estetolog-sp-o-o-rzeszow",
+    "name": "A massage ESTETOLOG Sp. o.o",
+    "area": "rzeszow",
+    "address": "ul. Stanisława Staszica 10C, 35-051 Rzeszów",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.estetolog.com.pl/",
+    "bookingUrl": "https://estetolog.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 886 187 621",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż klasyczny — 60 min",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż pleców — 60 min",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż Shiatsu — 60 min",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydra Royal — luksusowy zabieg liftingujący",
+        "amount": 610,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 440,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg regenerująco-nawilżający (bio-interaktywny)",
+        "amount": 240,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://estetolog.com.pl/cennik",
+    "sourceUrls": [
+      "https://estetolog.com.pl/",
+      "https://www.instagram.com/estetolog_rzeszow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.029976,
+    "lng": 21.996073,
+    "facebook": "https://www.facebook.com/estetologrzeszow",
+    "embed": false
+  },
+  {
+    "id": "salon-masazu-healthy-touch-rzeszow",
+    "name": "Salon Masażu Healthy Touch",
+    "area": "rzeszow",
+    "address": "ul. Hetmańska 4/12, 35-045 Rzeszów",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.healthytouch.pl/",
+    "bookingUrl": "https://salonmasazuhealthytouchmassagestudio.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 503 548 575",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Autorski MIX masaż 60 min",
+        "amount": 179,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż klasyczny / relaksacyjny 60 min",
+        "amount": 159,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://healthytouch.pl/",
+    "sourceUrls": [
+      "https://healthytouch.pl/",
+      "https://www.instagram.com/ht_rzeszow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.031445,
+    "lng": 21.998737,
+    "facebook": "https://www.facebook.com/1909214446053158",
+    "embed": false
+  },
+  {
+    "id": "centrum-naturoterapii-rzeszow",
+    "name": "Centrum Naturoterapii",
+    "area": "rzeszow",
+    "address": "ul. płk. Leopolda Lisa-Kuli 9F, 35-001 Rzeszów",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://cnzdrowieznatury.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 794 027 067",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż leczniczy 60min",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cnzdrowieznatury.pl/cennik/",
+    "sourceUrls": [
+      "https://cnzdrowieznatury.pl/",
+      "https://www.instagram.com/zdrowie_z_natury_rzeszow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.033966,
+    "lng": 21.99839,
+    "facebook": "https://www.facebook.com/Zdrowie_z_natury_rzeszow-103628882232446"
+  },
+  {
+    "id": "studio-paznokci-rzeszow",
+    "name": "Studio Paznokci",
+    "area": "rzeszow",
+    "address": "al. Niepodległości 1/9, 35-001 Rzeszów",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.studio-paznokci.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 518 193 113",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Hybryda",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studio-paznokci.com/cennik/",
+    "sourceUrls": [
+      "https://studio-paznokci.com/",
+      "https://www.instagram.com/studio_paznokci_rzeszow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.028847,
+    "lng": 22.019657,
+    "facebook": "https://www.facebook.com/StudioPaznokciRzeszow"
+  },
+  {
+    "id": "donegal-rzeszow",
+    "name": "Donegal",
+    "area": "rzeszow",
+    "address": "ul. Krakowska 154, 35-111 Rzeszów",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.donegal.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://donegal.com.pl/pl/",
+      "https://www.instagram.com/donegal_akcesoria_kosmetyczne",
+      "https://www.tiktok.com/@donegal_akcesoria"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.062302,
+    "lng": 21.95277,
+    "facebook": "https://www.facebook.com/donegal"
+  }
+]

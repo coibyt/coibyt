@@ -1,0 +1,596 @@
+[
+  {
+    "id": "kosmetyczka-bytom",
+    "name": "Kosmetyczka Bytom",
+    "area": "bytom",
+    "address": "ul. Strzelców Bytomskich 340, 41-935 Bytom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.gabinetkamila.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "RETiPeel - ZABIEG BANKIETOWY",
+        "amount": 480,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg nawilżający",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe - podstawowy zabieg",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny bez malowania",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z odżywką",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gabinetkamila.pl/cennik/cennik-uslugi-kosmetyczne",
+    "sourceUrls": [
+      "https://www.gabinetkamila.pl/",
+      "https://www.instagram.com/podologbytom1"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.403229,
+    "lng": 18.872572,
+    "facebook": "https://www.facebook.com/podologkamila"
+  },
+  {
+    "id": "instytut-urody-mmm-bytom",
+    "name": "Instytut Urody MMM",
+    "area": "bytom",
+    "address": "ul. Bartosza Głowackiego 6, 41-902 Bytom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer"
+    ],
+    "website": "http://www.mmm-bytom.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 282 12 93",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling Kawitacyjny",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.mmm-bytom.pl/",
+    "sourceUrls": [
+      "http://www.mmm-bytom.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.339314,
+    "lng": 18.933031,
+    "facebook": "https://www.facebook.com/Instytut.Urody.MMM"
+  },
+  {
+    "id": "salon-urody-looksus-bytom",
+    "name": "Salon Urody Looksus",
+    "area": "bytom",
+    "address": "ul. Piekarska 32/1, 41-902 Bytom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://salonurodylooksus.mozellosite.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 817 445",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure bez malowania",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z odżywka Regeneree Mollon Pro",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 105,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonurodylooksus.mozellosite.com/cennik/manic/",
+    "sourceUrls": [
+      "https://salonurodylooksus.mozellosite.com/",
+      "https://www.instagram.com/salonurodylooksus"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.351021,
+    "lng": 18.919292,
+    "facebook": "https://www.facebook.com/SalonUrodyLooksusBytom"
+  },
+  {
+    "id": "studio-urody-m12-matrix-bytom",
+    "name": "Studio Urody M12 Matrix",
+    "area": "bytom",
+    "address": "ul. Józefa Jainty 12/1, 41-902 Bytom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz"
+    ],
+    "website": "https://m12.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 519 435 001",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja twarzy + maska kremowa",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja twarzy + ampułka + algi",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny twarzy + maska",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na naturalną płytkę",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Hybrydowy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Hybrydowy lub żelowy",
+        "amount": 170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://m12.com.pl/oferta/",
+    "sourceUrls": [
+      "https://m12.com.pl/",
+      "https://www.instagram.com/studiourody.m12"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.347603,
+    "lng": 18.92168,
+    "facebook": "https://www.facebook.com/fryzjer.bytom"
+  },
+  {
+    "id": "gabinet-kosmetyczny-aurora-bytom",
+    "name": "Gabinet Kosmetyczny Aurora",
+    "area": "bytom",
+    "address": "ul. Marszałka Józefa Piłsudskiego 14/1, 41-902 Bytom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.aurora-gabinet.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 796 306 342",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aurora-gabinet.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.350502,
+    "lng": 18.917446,
+    "facebook": "https://www.facebook.com/m.g.k.aurora"
+  },
+  {
+    "id": "lesne-runo-day-spa-bytom",
+    "name": "Leśne RuNo Day Spa",
+    "area": "bytom",
+    "address": "ul. Orląt Lwowskich 7A/12b, 41-902 Bytom",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.lesneruno.com/",
+    "bookingUrl": "https://www.moment.pl/lesneruno",
+    "bookingPlatform": "moment",
+    "phone": "+48 510 191 909",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lesneruno.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.3545,
+    "lng": 18.926867,
+    "facebook": "https://www.facebook.com/lesnerunodayspabytom",
+    "embed": false
+  },
+  {
+    "id": "klimed-atelier-bytom",
+    "name": "Klimed Atelier",
+    "area": "bytom",
+    "address": "ul. Powstańców Warszawskich 6, 41-902 Bytom",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://klimedatelier8.godaddysites.com/",
+    "bookingUrl": "http://klimedatelier.booksy.com/a",
+    "bookingPlatform": "booksy",
+    "phone": "+48 506 362 073",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja tlenowa",
+        "amount": 170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://klimedatelier8.godaddysites.com/",
+    "sourceUrls": [
+      "https://klimedatelier8.godaddysites.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.344467,
+    "lng": 18.914623,
+    "facebook": "https://www.facebook.com/klimedatelier",
+    "embed": false
+  },
+  {
+    "id": "salon-urody-ewa-bytom",
+    "name": "Salon Urody Ewa",
+    "area": "bytom",
+    "address": "ul. Kazimierza Przerwy-Tetmajera 1D/5, 41-933 Bytom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.kosmetyka.bytom.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/8970_salon-urody-ewa_paznokcie_12355_bytom",
+    "bookingPlatform": "booksy",
+    "phone": "+48 32 283 06 36",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kosmetyka.bytom.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.395744,
+    "lng": 18.87606,
+    "facebook": "https://www.facebook.com/bytomkosmetyka",
+    "embed": false
+  },
+  {
+    "id": "andy-salon-kosmetyczny-bytom",
+    "name": "Andy Salon Kosmetyczny",
+    "area": "bytom",
+    "address": "ul. Powstańców Warszawskich 18, 41-902 Bytom",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.andy-paznokcie.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 507 522 444",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe twarzy",
+        "amount": 170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://andy-paznokcie.pl/cennik/",
+    "sourceUrls": [
+      "https://andy-paznokcie.pl/",
+      "https://www.instagram.com/andy_stylizacja_paznokci"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.345478,
+    "lng": 18.914991,
+    "facebook": "https://www.facebook.com/437622743057553"
+  },
+  {
+    "id": "shot-of-beauty-by-mb-bytom",
+    "name": "Shot of Beauty by MB",
+    "area": "bytom",
+    "address": "ul. Strzelców Bytomskich 379/3, 41-935 Bytom",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://shotofbeauty-bytom.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/33348_shot-of-beauty-by-mb_makijaz_12355_bytom",
+    "bookingPlatform": "booksy",
+    "phone": "+48 530 088 289",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://shotofbeauty-bytom.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.404167,
+    "lng": 18.871264,
+    "facebook": "https://www.facebook.com/whitebeauty.bytom",
+    "embed": false
+  },
+  {
+    "id": "dla-ciebie-gabinety-bytom",
+    "name": "Dla Ciebie Gabinety",
+    "area": "bytom",
+    "address": "ul. Stefana Batorego 13a/1, 41-902 Bytom",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://dlaciebiebytom.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 789 221 417",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabiegi na twarz",
+        "amount": 179,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://dlaciebiebytom.pl/",
+    "sourceUrls": [
+      "https://dlaciebiebytom.pl/",
+      "https://www.instagram.com/dlaciebie.gabinety"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.347668,
+    "lng": 18.910826,
+    "facebook": "https://www.facebook.com/dlaciebiebytom"
+  },
+  {
+    "id": "nesea-studio-kosmetyczne-bytom",
+    "name": "NESEA Studio Kosmetyczne",
+    "area": "bytom",
+    "address": "ul. Szkolna 10, 41-902 Bytom",
+    "services": [
+      "przedluzanie-rzes",
+      "paznokcie"
+    ],
+    "website": "https://nesea-instytut.pl/",
+    "bookingUrl": "https://instytutholistycznynesea.booksy.com/a/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 515 566 355",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nesea-instytut.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.347744,
+    "lng": 18.927992,
+    "facebook": "https://www.facebook.com/1245052162319929",
+    "embed": false
+  },
+  {
+    "id": "barber-shop-silesia-bytom",
+    "name": "Barber Shop Silesia",
+    "area": "bytom",
+    "address": "ul. Józefa Kwietniewskiego 5, 41-902 Bytom",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.barbershopsilesia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 780 090 080",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów PREMIUM-SPA",
+        "amount": 135,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://barbershopsilesia.pl/",
+    "sourceUrls": [
+      "https://barbershopsilesia.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.348701,
+    "lng": 18.920191,
+    "facebook": "https://www.facebook.com/1669179263127285"
+  },
+  {
+    "id": "salon-fryzjerski-black-white-bytom",
+    "name": "Salon Fryzjerski Black & White",
+    "area": "bytom",
+    "address": "ul. Stanisława Webera 1A, 41-902 Bytom",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://salon-bw.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 723 588 868",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 320,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja AirTouch",
+        "amount": 600,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie maszynką",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://salon-bw.pl/services",
+    "sourceUrls": [
+      "http://salon-bw.pl/",
+      "https://www.instagram.com/salon_bw"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.348652,
+    "lng": 18.921528,
+    "facebook": "https://www.facebook.com/Salon.Fryzjerski.Black.And.White"
+  },
+  {
+    "id": "salon-fryzjerski-renomme-bytom",
+    "name": "Salon fryzjerski Renomme",
+    "area": "bytom",
+    "address": "pl. Tadeusza Kościuszki 1, 41-902 Bytom",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.renomme.bytom.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 396 25 96",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 240,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://renomme.bytom.pl/",
+    "sourceUrls": [
+      "https://renomme.bytom.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.347336,
+    "lng": 18.919279,
+    "facebook": "https://www.facebook.com/204049306333260"
+  },
+  {
+    "id": "salon-fryzjerski-sowex1-pl-i-fryzjer1-pl-bytom",
+    "name": "Salon fryzjerski SOWEX1.pl i fryzjer1.pl",
+    "area": "bytom",
+    "address": "ul. Webera 4a, 41-900 Bytom",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.sowex1.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 289 17 28",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://fryzjer1.pl/",
+    "sourceUrls": [
+      "https://fryzjer1.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.34861,
+    "lng": 18.921608,
+    "facebook": "https://www.facebook.com/sowex1"
+  }
+]

@@ -6,7 +6,7 @@ import { courseImage } from "@/lib/academy/course-media";
 import { wikiAreaSitemap, wikiSitemap } from "@/lib/wiki/sitemap";
 import { listLibraryWebsites } from "@/lib/website-library";
 import { INDUSTRIES } from "@/lib/template-seo";
-import { MARKETS, countryOf, listingsFor, pagePath, places, profilePath, serviceSlugs, varaaaiSlugsFor, type Market } from "@/lib/listings";
+import { MARKETS, OWN_LANGUAGE, countryOf, listingsFor, pagePath, places, profilePath, serviceSlugs, varaaaiSlugsFor, type Market } from "@/lib/listings";
 
 // Built from the database on every request, so a new salon, product or
 // fanpage post is in the sitemap the moment it goes live — no rebuild.
@@ -43,10 +43,11 @@ function entry(path: string, priority: number, changeFrequency: Freq, lastModifi
   };
 }
 
-/** A directory page; Germany's also exist in German. */
+/** A directory page; Germany's also exist in German and Poland's in Polish. */
 function directoryEntry(m: Market, path: string, priority: number, freq: Freq, at?: Date): Entry {
   const e = entry(path, priority, freq, at);
-  return countryOf(m) === "DE" ? { ...e, alternates: { languages: { ...e.alternates?.languages, de: localizedUrl("de", path) } } } : e;
+  const own = OWN_LANGUAGE[countryOf(m)];
+  return own ? { ...e, alternates: { languages: { ...e.alternates?.languages, [own]: localizedUrl(own, path) } } } : e;
 }
 
 /** Template detail pages, each in the language its demo is written in, and

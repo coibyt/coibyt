@@ -1,0 +1,353 @@
+[
+  {
+    "id": "instytut-zdrowia-i-urody-yasumi-chorzow",
+    "name": "Instytut Zdrowia i Urody Yasumi",
+    "area": "chorzow",
+    "address": "ul. Gwarecka 2, 41-500 Chorzów",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.chorzow.yasumi.pl/",
+    "bookingUrl": "https://yasumi-chorzow.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 880 980 387",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://chorzow.yasumi.pl/",
+      "https://www.instagram.com/yasumi.chorzow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.296024,
+    "lng": 18.931126,
+    "facebook": "https://www.facebook.com/313019215968143",
+    "embed": false
+  },
+  {
+    "id": "active-beauty-chorzow",
+    "name": "Active Beauty",
+    "area": "chorzow",
+    "address": "ul. 3 Maja 1, 41-500 Chorzów",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "http://www.active-beauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 663 032 129",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa + aplikacja serum",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy – zabieg podstawowy",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg oczyszczania wodorowego",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci",
+        "amount": 180,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Nałożenie hybrydy na paznokcie",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż dzienny",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż wieczorowy",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.active-beauty.pl/cennik",
+    "sourceUrls": [
+      "https://www.active-beauty.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.303551,
+    "lng": 18.950666,
+    "facebook": "https://www.facebook.com/Active-Beauty-603817119630364"
+  },
+  {
+    "id": "studio-urody-anna-chorzow",
+    "name": "Studio Urody Anna",
+    "area": "chorzow",
+    "address": "ul. Wschodnia 6, 41-503 Chorzów",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "makijaz"
+    ],
+    "website": "http://studio-anna.warsztatweb.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure zwykły",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tytanowy",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż wieczorowy",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://studio-anna.warsztatweb.pl/cennik/",
+    "sourceUrls": [
+      "http://studio-anna.warsztatweb.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.297974,
+    "lng": 18.991316,
+    "facebook": "https://www.facebook.com/Studio-Urody-Anna-102927561127498"
+  },
+  {
+    "id": "jagodowe-studio-chorzow",
+    "name": "Jagodowe Studio",
+    "area": "chorzow",
+    "address": "ul. Opolska 3/i 3A, 41-500 Chorzów",
+    "services": [
+      "przedluzanie-rzes"
+    ],
+    "website": "https://www.grzesiewiczszkolenia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://domar-szkolenia.pl/",
+      "https://www.instagram.com/grzesiewiczszkolenia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.308922,
+    "lng": 18.937056,
+    "facebook": "https://www.facebook.com/grzesiewiczszkolenia"
+  },
+  {
+    "id": "pieknia-z-nami-chorzow",
+    "name": "Pięknia z Nami",
+    "area": "chorzow",
+    "address": "ul. Jana III Sobieskiego 15, 41-500 Chorzów",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://piekniejznami.pl/",
+    "bookingUrl": "http://piekniejznami.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 534 020 730",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido Basic",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido Premium + Maska dobrana do potrzeb skóry",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido + gua sha",
+        "amount": 240,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://piekniejznami.pl/cennik/",
+    "sourceUrls": [
+      "https://piekniejznami.pl/",
+      "https://www.instagram.com/piekniejznami_chorzow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.294289,
+    "lng": 18.952824,
+    "facebook": "https://www.facebook.com/piekniejznamichorzow",
+    "embed": false
+  },
+  {
+    "id": "janic-chorzow",
+    "name": "Janic",
+    "area": "chorzow",
+    "address": "ul. Karola Miarki 28, 41-500 Chorzów",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://fryzjerjanic.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/103423_janic-fryzjerstwo-damskie-barber-shop_fryzjer_12311_chorzow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 508 999 588",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja globalna jeden kolor",
+        "amount": 185,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://fryzjerjanic.pl/cennik-fryzjerstwo-damskie",
+    "sourceUrls": [
+      "https://fryzjerjanic.pl/",
+      "https://www.instagram.com/fryzjerjanic"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.305378,
+    "lng": 18.942999,
+    "facebook": "https://www.facebook.com/450528165034507",
+    "embed": false
+  },
+  {
+    "id": "noras-salon-fryzjerski-chorzow",
+    "name": "Noras Salon Fryzjerski",
+    "area": "chorzow",
+    "address": "ul. Metalowców 13A2/1, 41-500 Chorzów",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://salonnoras.pl/",
+    "bookingUrl": "http://salonnoras.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 530 563 201",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonnoras.pl/",
+      "https://www.instagram.com/salon.noras"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.303909,
+    "lng": 18.958187,
+    "facebook": "https://www.facebook.com/profile.php?id=100087428914625",
+    "embed": false
+  },
+  {
+    "id": "balans-studio-masazu-ii-chorzow",
+    "name": "Balans Studio Masażu II",
+    "area": "chorzow",
+    "address": "ul. Katowicka 47, 41-500 Chorzów",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://balans.katowice.pl/chorzow/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 691 016 404",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://balans.katowice.pl/chorzow/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.291214,
+    "lng": 18.959534,
+    "facebook": "https://www.facebook.com/358508001352432"
+  },
+  {
+    "id": "gabinet-masazu-sunten-chorzow",
+    "name": "Gabinet masażu SUNTEN",
+    "area": "chorzow",
+    "address": "ul. Księdza Jana Gałeczki 4/4, 41-516 Chorzów",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.sunten.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 502 396 699",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sunten.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.291725,
+    "lng": 18.958637,
+    "facebook": "https://www.facebook.com/Sunten10"
+  }
+]

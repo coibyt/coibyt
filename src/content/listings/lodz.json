@@ -1,0 +1,2309 @@
+[
+  {
+    "id": "instytut-zdrowia-i-urody-yasumi-lodz",
+    "name": "Instytut Zdrowia i Urody Yasumi",
+    "area": "lodz",
+    "address": "ul. Pomorska 602, 92-735 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "https://lodznowosolna.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/103344_yasumi-lodz-nowosolna_salon-kosmetyczny_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 607 626 275",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lodznowosolna.yasumi.pl/",
+      "https://www.instagram.com/yasumi_lodz_nowosolna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.791962,
+    "lng": 19.589306,
+    "facebook": "https://www.facebook.com/profile.php",
+    "embed": false
+  },
+  {
+    "id": "instytut-urody-yasumi-lodz",
+    "name": "Instytut Urody Yasumi",
+    "area": "lodz",
+    "address": "ul. Andrzeja Sacharowa 10/12, 92-541 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://lodzwidzew.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/104753_yasumi-lodz-widzew_inni_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 792 492 192",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lodzwidzew.yasumi.pl/",
+      "https://www.instagram.com/yasumi_lodz_widzew"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.758083,
+    "lng": 19.53775,
+    "facebook": "https://www.facebook.com/Yasumiwidzew",
+    "embed": false
+  },
+  {
+    "id": "spa-bylinowa-lodz",
+    "name": "Spa Bylinowa",
+    "area": "lodz",
+    "address": "ul. Bylinowa 20a, 91-156 Łódź",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.spabylinowa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 502 352 684",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny gorącymi kamieniami 60min/90min",
+        "amount": 230,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Demakijaż, peeling kawitacyjny, ampułka, ultradźwięki, maska",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe + maska",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe + ampułka + maska",
+        "amount": 249,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.spabylinowa.pl/cennik/",
+    "sourceUrls": [
+      "https://www.spabylinowa.pl/",
+      "https://www.instagram.com/spabylinowa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.807384,
+    "lng": 19.344229,
+    "facebook": "https://www.facebook.com/spabylinowa"
+  },
+  {
+    "id": "dobry-kosmetolog-head-spa-lodz",
+    "name": "Dobry Kosmetolog & Head Spa Łódź",
+    "area": "lodz",
+    "address": "ul. Adama Naruszewicza 4, 93-161 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://dobrykosmetolog.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/231121_dobry-kosmetolog_salon-kosmetyczny_23280_lodz?do=invite&_branch_match_id=1342519935996259102&utm_medium=merchant_customer_invite&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXT07J0UvKz88urtRLzs%2FVr8pP98wtKbX09EgCAHasQMQiAAAA",
+    "bookingPlatform": "booksy",
+    "phone": "+48 730 959 051",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dobrykosmetolog.pl/",
+      "https://www.instagram.com/dobrykosmetolog"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.731297,
+    "lng": 19.479507,
+    "facebook": "https://www.facebook.com/dobrykosmetologlodz",
+    "embed": false
+  },
+  {
+    "id": "beautynova-centrum-lodz",
+    "name": "BeautyNova Centrum",
+    "area": "lodz",
+    "address": "al. Tadeusza Kościuszki 74/78, 90-437 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.beautynova.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 500 415 114",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautynova.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.761097,
+    "lng": 19.455992,
+    "facebook": "https://www.facebook.com/beautynova.centrum"
+  },
+  {
+    "id": "aspasja-salon-urody-lodz",
+    "name": "Aspasja Salon Urody",
+    "area": "lodz",
+    "address": "ul. Inflancka 40, 91-857 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer"
+    ],
+    "website": "http://www.aspasja.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/241389_aspasja-barbara-bajerska_fryzjer_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 504 780 980",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido dla niej",
+        "amount": 260,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://aspasja.pl/",
+    "sourceUrls": [
+      "https://aspasja.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.80085,
+    "lng": 19.465315,
+    "facebook": "https://www.facebook.com/aspasja.salonurody",
+    "embed": false
+  },
+  {
+    "id": "studio-urody-monika-lodz",
+    "name": "Studio Urody Monika",
+    "area": "lodz",
+    "address": "ul. Nastrojowa 51, 91-496 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "http://www.studiourodymonika.pl/",
+    "bookingUrl": "http://studiourodymonika7.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 42 658 83 50",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy (manualne)",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja + maska algowa",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs 1:1, 2:1",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs metodą 3-4D, 6-8D",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż dzienny, wieczorowy, okazjonalny",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiourodymonika.pl/cennik/",
+    "sourceUrls": [
+      "https://studiourodymonika.pl/",
+      "https://www.instagram.com/studiourodymonikalodz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.82058,
+    "lng": 19.441851,
+    "facebook": "https://www.facebook.com/264530066954814",
+    "embed": false
+  },
+  {
+    "id": "yasumi-gabinet-kosmetologiczny-lodz",
+    "name": "Yasumi Gabinet Kosmetologiczny",
+    "area": "lodz",
+    "address": "ul. Krzysztofa Cedry 4 lokal, 91-129 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://lodz-teofilow.yasumi.pl/",
+    "bookingUrl": "https://yasumi-lodz-teofilow.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 797 466 677",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lodz-teofilow.yasumi.pl/",
+      "https://www.instagram.com/yasumi_lodz_teofilow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.785149,
+    "lng": 19.389679,
+    "facebook": "https://www.facebook.com/yasumi.lodz.teofilow",
+    "embed": false
+  },
+  {
+    "id": "medical-agnes-lodz",
+    "name": "Medical Agnes",
+    "area": "lodz",
+    "address": "ul. płk. dr. Stanisława Więckowskiego 13, 90-721 Łódź",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.medicalagnes.pl/",
+    "bookingUrl": "https://wpadaj.pl/salon/medical-agnes/oferta",
+    "bookingPlatform": "other",
+    "phone": "+48 669 225 220",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://medicalagnes.pl/",
+      "https://www.instagram.com/medical_agnes"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.77253,
+    "lng": 19.452627,
+    "facebook": "https://www.facebook.com/medicalagnes",
+    "embed": true
+  },
+  {
+    "id": "salon-styl-lodz",
+    "name": "Salon Styl",
+    "area": "lodz",
+    "address": "ul. Pojezierska 32, 91-328 Łódź",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://www.salonstyl.eu/",
+    "bookingUrl": "https://booksy.com/pl-pl/6908_salon-styl-u-brzytwy-pojezierska-32_fryzjer_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 42 612 26 08",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://salonstyl.eu/",
+    "sourceUrls": [
+      "https://salonstyl.eu/",
+      "https://www.instagram.com/stylubrzytwy"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.798073,
+    "lng": 19.433767,
+    "facebook": "https://www.facebook.com/SalonStyl.eu",
+    "embed": false
+  },
+  {
+    "id": "u-brzytwy-lodz",
+    "name": "U Brzytwy",
+    "area": "lodz",
+    "address": "ul. Rzgowska 12, 93-172 Łódź",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.ubrzytwy.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/6911_u-brzytwy-rzgowska-12_barber-shop_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 42 255 77 77",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://ubrzytwy.pl/",
+    "sourceUrls": [
+      "https://ubrzytwy.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.7411,
+    "lng": 19.464581,
+    "facebook": "https://www.facebook.com/ubrzytwy",
+    "embed": false
+  },
+  {
+    "id": "pierwsze-pietro-lodz",
+    "name": "Pierwsze Piętro",
+    "area": "lodz",
+    "address": "ul. Lipowa 15/17, 90-743 Łódź",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.pierwszepietro.com/",
+    "bookingUrl": "https://booksy.com/pl-pl/100749_pierwsze-pietro-kosmetyka-fryzjerstwo_fryzjer_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.pierwszepietro.com/",
+      "https://www.instagram.com/pierwszepietro_pp"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.771019,
+    "lng": 19.443775,
+    "facebook": "https://www.facebook.com/1441296596143814",
+    "embed": false
+  },
+  {
+    "id": "gabinet-le-duo-lodz",
+    "name": "Gabinet Le Duo",
+    "area": "lodz",
+    "address": "pl. Kościelny 6, 91-444 Łódź",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://le-duo.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 42 657 16 13",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy SHELLAC",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "DermaoOXY infuzja tlenowa",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg odżywczo – nawilżający ATACHE",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg nawilżający Laura Beaumont",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://le-duo.pl/",
+    "sourceUrls": [
+      "http://le-duo.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.783646,
+    "lng": 19.453796,
+    "facebook": "https://www.facebook.com/458823201523626"
+  },
+  {
+    "id": "salon-urody-mls-lodz",
+    "name": "Salon Urody MLS",
+    "area": "lodz",
+    "address": "ul. Romanowska 55E/6, 91-174 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.salon-mls.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 665 982 345",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny z zabiegiem pielęgnacyjnym",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa z zabiegiem pielęgnacyjnym",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja korundowa z zabiegiem pielęgnacyjnym",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny bez malowania",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy (paznokcie krótkie, średnie i długie)",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://salon-mls.pl/cennik/",
+    "sourceUrls": [
+      "https://salon-mls.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.806328,
+    "lng": 19.323891,
+    "facebook": "https://www.facebook.com/645026545679073"
+  },
+  {
+    "id": "salon-atelier-lodz",
+    "name": "Salon Atelier",
+    "area": "lodz",
+    "address": "ul. Piotrkowska 88, 90-103 Łódź",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.salonatelier.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/99155_salon-atelier_depilacja_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 42 632 16 61",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonatelier.pl/",
+      "https://www.instagram.com/surf_salonatelier"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.766815,
+    "lng": 19.457188,
+    "facebook": "https://www.facebook.com/salonatelier88",
+    "embed": false
+  },
+  {
+    "id": "wiosna-kosmetologia-lodz",
+    "name": "Wiosna Kosmetologia",
+    "area": "lodz",
+    "address": "ul. Orla 13, 90-317 Łódź",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://wiosnakosmetologia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://wiosnakosmetologia.pl/",
+      "https://www.instagram.com/wiosna_odnowabiologiczna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.757973,
+    "lng": 19.465633,
+    "facebook": "https://www.facebook.com/wiosnaodnowabiologiczna"
+  },
+  {
+    "id": "studio-urody-skarabeusz-lodz",
+    "name": "Studio Urody Skarabeusz",
+    "area": "lodz",
+    "address": "ul. Władysława Broniewskiego 2/18, 93-162 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "makijaz"
+    ],
+    "website": "https://www.studiourody-skarabeusz.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/2247_studio-urody-skarabeusz_salon-kosmetyczny_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 42 642 24 95",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiourody-skarabeusz.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.731895,
+    "lng": 19.477507,
+    "facebook": "https://www.facebook.com/salonskarabeusz",
+    "embed": false
+  },
+  {
+    "id": "duran-beauty-lodz",
+    "name": "DURAN Beauty",
+    "area": "lodz",
+    "address": "ul. Wojska Polskiego 140/ 142/1, 91-711 Łódź",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://duran.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 694 275 731",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://duran.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.790096,
+    "lng": 19.481863,
+    "facebook": "https://www.facebook.com/260668500788566"
+  },
+  {
+    "id": "kcm-beauty-and-medical-spa-lodz",
+    "name": "KCM Beauty and Medical Spa",
+    "area": "lodz",
+    "address": "ul. Piwna 3, 91-003 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.kcmmedicalspa.pl/",
+    "bookingUrl": "https://www.moment.pl/kcm-beauty-medical-spa",
+    "bookingPlatform": "moment",
+    "phone": "+48 882 137 147",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe + infuzja tlenowa",
+        "amount": 420,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z malowaniem",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure biznesowy",
+        "amount": 135,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kcmmedicalspa.pl/cennik/",
+    "sourceUrls": [
+      "http://www.kcmmedicalspa.pl/",
+      "https://www.instagram.com/kcm_beauty_medical_spa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.781921,
+    "lng": 19.44409,
+    "facebook": "https://www.facebook.com/klinicznecentrummedyczne",
+    "embed": false
+  },
+  {
+    "id": "saisei-harmonia-zmyslow-spa-lodz",
+    "name": "Saisei Harmonia Zmysłów SPA",
+    "area": "lodz",
+    "address": "ul. Przędzalniana 99, 93-114 Łódź",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://saisei.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/99411_saisei-harmonia-zmyslow_masaz_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 665 307 006",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż antycellulitowy 60 min.atak w tkankę tłuszczową",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż limfatyczny 60 min.detoksykacja i redukcja obrzęków",
+        "amount": 230,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://saisei.pl/cennik/",
+    "sourceUrls": [
+      "https://saisei.pl/",
+      "https://www.instagram.com/saiseispa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.748447,
+    "lng": 19.486408,
+    "facebook": "https://www.facebook.com/saiseispa",
+    "embed": false
+  },
+  {
+    "id": "beauty-house-lodz",
+    "name": "Beauty House",
+    "area": "lodz",
+    "address": "ul. Gdańska 113, 90-507 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "przedluzanie-rzes",
+      "masaz"
+    ],
+    "website": "http://www.beautyhouse.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 793 672 233",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://beautyhouse.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.762718,
+    "lng": 19.450384,
+    "facebook": "https://www.facebook.com/beautyhouselodz"
+  },
+  {
+    "id": "aesthetic-medicine-cabinet-nefertiti-lodz",
+    "name": "Aesthetic Medicine Cabinet Nefertiti",
+    "area": "lodz",
+    "address": "ul. Prof. Bohdana Stefanowskiego 24A/47, 90-537 Łódź",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.gabinetnefretete.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 602 367 518",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.gabinetnefretete.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.751541,
+    "lng": 19.45323,
+    "facebook": "https://www.facebook.com/Gabinet-Medycyny-Estetycznej-Nefretete-511895618879088"
+  },
+  {
+    "id": "simple-beauty-center-lodz",
+    "name": "Simple Beauty Center",
+    "area": "lodz",
+    "address": "ul. Rzgowska 219, 93-317 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.simplebeautycenter.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/248816_simple-beauty-center_salon-kosmetyczny_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 574 227 080",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe + zaawansowany peeling chemiczny",
+        "amount": 400,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://simplebeautycenter.pl/cennik/",
+    "sourceUrls": [
+      "https://simplebeautycenter.pl/",
+      "https://www.instagram.com/simplebeautycenter",
+      "https://www.tiktok.com/@simplebeautycenter"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.717258,
+    "lng": 19.484922,
+    "facebook": "https://www.facebook.com/Simple.center",
+    "embed": false
+  },
+  {
+    "id": "estilo-gabinet-urody-salon-partnerski-victoria-vyn-lodz",
+    "name": "Estilo Gabinet Urody salon partnerski Victoria VYNN",
+    "area": "lodz",
+    "address": "ul. płk. Jana Kilińskiego 298, 91-362 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.estilogabineturody.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 699 072 807",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg na twarz maximus",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Utwardzanie naturalnej płytki + hybryda",
+        "amount": 170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://estilogabineturody.pl/cennik/",
+    "sourceUrls": [
+      "https://estilogabineturody.pl/",
+      "https://www.instagram.com/estilogabineturody_kopa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.735401,
+    "lng": 19.480051,
+    "facebook": "https://www.facebook.com/estilogabineturody"
+  },
+  {
+    "id": "sun-beauty-factory-lodz",
+    "name": "Sun & Beauty Factory",
+    "area": "lodz",
+    "address": "ul. Legionów 46, 90-702 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.sunfactory.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 533 042 701",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sunfactory.pl/",
+      "https://www.instagram.com/klinika_swiatloterapii"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.775642,
+    "lng": 19.445217,
+    "facebook": "https://www.facebook.com/SunAndBeautyFactory"
+  },
+  {
+    "id": "hey-men-day-spa-lodz",
+    "name": "Hey Men Day Spa",
+    "area": "lodz",
+    "address": "ul. Piwna 3, 91-003 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.heymendayspa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 694 441 614",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe + infuzja tlenowa",
+        "amount": 420,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Manualne oczyszczanie",
+        "amount": 200,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.heymendayspa.pl/cennik/",
+    "sourceUrls": [
+      "https://www.heymendayspa.pl/",
+      "https://www.tiktok.com/@heymendayspa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.781944,
+    "lng": 19.444183,
+    "facebook": "https://www.facebook.com/heymendayspa"
+  },
+  {
+    "id": "satisfaction-salon-lodz",
+    "name": "Satisfaction Salon",
+    "area": "lodz",
+    "address": "ul. Rajdowa 2, 94-003 Łódź",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://satisfaction-salon.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 608 141 250",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://satisfaction-salon.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.748497,
+    "lng": 19.415754,
+    "facebook": "https://www.facebook.com/satisfaction.salon.kosmetyczny"
+  },
+  {
+    "id": "salon-kosmetyczny-milena-lodz",
+    "name": "Salon Kosmetyczny Milena",
+    "area": "lodz",
+    "address": "ul. Rudzka 7, 93-457 Łódź",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.salonmilena.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://salonmilena.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.710064,
+    "lng": 19.429216,
+    "facebook": "https://www.facebook.com/SalonKosmetycznyMilena"
+  },
+  {
+    "id": "crafty-works-lodz",
+    "name": "Crafty Works",
+    "area": "lodz",
+    "address": "ul. Łagiewnicka 118b, 91-471 Łódź",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.craftyworks.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 783 771 983",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure i Stylizacja Paznokci",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.craftyworks.pl/",
+    "sourceUrls": [
+      "https://www.craftyworks.pl/",
+      "https://www.instagram.com/craftyworkslodz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.798908,
+    "lng": 19.455305,
+    "facebook": "https://www.facebook.com/craftyworkslodz"
+  },
+  {
+    "id": "frangipani-studio-urody-lodz",
+    "name": "Frangipani Studio Urody",
+    "area": "lodz",
+    "address": "al. Tadeusza Kościuszki 106/116/3, 90-442 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.frangipanistudiourody.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 794 707 852",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.frangipanistudiourody.com/",
+      "https://www.instagram.com/frangipanistudiourody"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.757236,
+    "lng": 19.456871,
+    "facebook": "https://www.facebook.com/FrangipaniStudioUrody"
+  },
+  {
+    "id": "form-studio-centrum-estetyki-lodz-radogoszcz-wscho-lodz",
+    "name": "Form Studio Centrum Estetyki Lodz Radogoszcz Wschod",
+    "area": "lodz",
+    "address": "ul. Okoniowa 5, 91-498 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.formstudio.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 42 630 39 91",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + malowanie",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + odżywka",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + hybryda",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://formstudio.com.pl/cennik",
+    "sourceUrls": [
+      "https://formstudio.com.pl/",
+      "https://www.instagram.com/formstudiocentrumestetyki"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.820728,
+    "lng": 19.4333,
+    "facebook": "https://www.facebook.com/formstudiocentrumestetyki"
+  },
+  {
+    "id": "la-beaute-clinique-boat-lodz",
+    "name": "La Beaute Clinique boat",
+    "area": "lodz",
+    "address": "al. 1 Maja 87a, 90-755 Łódź",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.labc.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 42 307 27 29",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "AquaBooster/ Hydra Royal",
+        "amount": 500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://labc.pl/cennik/",
+    "sourceUrls": [
+      "https://labc.pl/",
+      "https://www.instagram.com/labeauteclinique"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.769981,
+    "lng": 19.434475,
+    "facebook": "https://www.facebook.com/laBeauteClinique"
+  },
+  {
+    "id": "diament-body-mind-spa-lodz",
+    "name": "Diament Body & Mind Spa",
+    "area": "lodz",
+    "address": "ul. Sobolowa 2, 92-321 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "https://www.diamentspalodz.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 662 437 177",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg na twarz",
+        "amount": 650,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż kobido 60min",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Rytuał kobido z peelingiem, serum i maską 65min",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Lignum Massage masaż biodynamiczny 60 min",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż pleców 60 min",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż klasyczny 60 min",
+        "amount": 320,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://diamentspalodz.pl/cennik/",
+    "sourceUrls": [
+      "https://diamentspalodz.pl/",
+      "https://www.instagram.com/diamentbody"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.763195,
+    "lng": 19.513535,
+    "facebook": "https://www.facebook.com/people/Diament-Body-Mind-Spa-%C5%81%C3%B3d%C5%BA/100086082603200"
+  },
+  {
+    "id": "dybowska-pl-trychologia-i-kosmetologia-lodz",
+    "name": "dybowska.pl - trychologia i kosmetologia",
+    "area": "lodz",
+    "address": "ul. Żytnia 8/1, 91-003 Łódź",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.kosmetolog.lodz.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 885 428 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://kosmetolog.lodz.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.782677,
+    "lng": 19.444588,
+    "facebook": "https://www.facebook.com/anadybowska"
+  },
+  {
+    "id": "twoje-piekno-lodz",
+    "name": "Twoje Piękno",
+    "area": "lodz",
+    "address": "ul. Wólczańska 243A, 93-035 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://twojepieknolodz.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 529 593",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż kobido",
+        "amount": 169,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa dermapen",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://twojepieknolodz.pl/cennik/",
+    "sourceUrls": [
+      "https://twojepieknolodz.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.740646,
+    "lng": 19.457895,
+    "facebook": "https://www.facebook.com/Twoje-Pi%C4%99kno-masa%C5%BC-i-kosmetyka-103119555683012"
+  },
+  {
+    "id": "instytut-pieknego-ciala-lodz",
+    "name": "Instytut Pięknego Ciała",
+    "area": "lodz",
+    "address": "ul. Retkińska 64, 94-004 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.boskiepoprawki.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 613 779",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://boskiepoprawki.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.751312,
+    "lng": 19.410017,
+    "facebook": "https://www.facebook.com/finesse.lodz"
+  },
+  {
+    "id": "nusene-lodz",
+    "name": "Nusene",
+    "area": "lodz",
+    "address": "ul. Piotrkowska 301B Ogrody Geyera, 90-369 Łódź",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://nusene.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/123449_nusene-kilinika-ciala_medycyna-estetyczna_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 512 031 987",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nusene.pl/",
+      "https://www.instagram.com/nusene_klinikaciala_lodz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.743576,
+    "lng": 19.459137,
+    "facebook": "https://www.facebook.com/nusene.klinika.ciala",
+    "embed": false
+  },
+  {
+    "id": "studio-roza-lodz",
+    "name": "Studio RÓŻA",
+    "area": "lodz",
+    "address": "ul. Wacława Kondka 6, 91-177 Łódź",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://studioroza.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studioroza.net/",
+      "https://www.instagram.com/studiorozalodz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.805054,
+    "lng": 19.351608,
+    "facebook": "https://www.facebook.com/Studio-R%C3%93%C5%BBA-1490540051250409"
+  },
+  {
+    "id": "viviean-lodz",
+    "name": "Viviean",
+    "area": "lodz",
+    "address": "al. Marsz. Józefa Piłsudskiego 7, 90-368 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz"
+    ],
+    "website": "http://viviean.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 534 535 535",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido + peeling kawitacyjny +maska nawilżająca",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny twarzy",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja twarzy",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://viviean.pl/cennik-2019/",
+    "sourceUrls": [
+      "http://viviean.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.758488,
+    "lng": 19.455956,
+    "facebook": "https://www.facebook.com/salon.viviean"
+  },
+  {
+    "id": "skin-atelier-lodz",
+    "name": "Skin Atelier",
+    "area": "lodz",
+    "address": "ul. Łąkowa 7a/bud. D, 90-554 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "https://skinatelier.com.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/81877_skin-atelier-lodz_medycyna-estetyczna_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 733 038 038",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://skinatelier.com.pl/",
+      "https://www.instagram.com/skin_atelier",
+      "https://www.tiktok.com/@skinatelierlodz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.76178,
+    "lng": 19.43796,
+    "facebook": "https://www.facebook.com/skinatelierknz",
+    "embed": false
+  },
+  {
+    "id": "nowbrow-professional-lodz",
+    "name": "NowBrow Professional",
+    "area": "lodz",
+    "address": "ul. Drewnowska 58, 91-002 Łódź",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.nowbrow.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 538 391 884",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 149,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + odżywka OPI",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużenie paznokci żelem + kolor jednolity",
+        "amount": 235,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nowbrow.pl/cennik/",
+    "sourceUrls": [
+      "https://nowbrow.pl/",
+      "https://www.instagram.com/nowbrowprofessionaleyestudio",
+      "https://www.tiktok.com/@nowbrowprofessional"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.780708,
+    "lng": 19.447809,
+    "facebook": "https://www.facebook.com/pg/NowBrow-Professional-EYE-Studio-1021819731246222/about"
+  },
+  {
+    "id": "milagro-lodz",
+    "name": "Milagro",
+    "area": "lodz",
+    "address": "ul. Białostocka 7G, 93-355 Łódź",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny",
+      "makijaz"
+    ],
+    "website": "http://studiourodymilagro.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/112057_milagro-salon-odnowy-biologicznej_salon-kosmetyczny_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 539 791 598",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Japoński masaż twarzy Kobido 90 min",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiourodymilagro.pl/cennik-masaz/",
+    "sourceUrls": [
+      "https://studiourodymilagro.pl/",
+      "https://www.instagram.com/milagro.lodz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.720829,
+    "lng": 19.483232,
+    "facebook": "https://www.facebook.com/people/Milagro-Salon-Odnowy-Biologicznej-Katarzyna-Markiewicz/100076323759274",
+    "embed": false
+  },
+  {
+    "id": "salon-urody-novena-lodz",
+    "name": "Salon Urody NOVENA",
+    "area": "lodz",
+    "address": "ul. Władysława Króla 31, 94-039 Łódź",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.salonurodynovena.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie (oczyszczanie manualne +zabieg leczniczy)",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "HydraDerm MINI",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "HydraDerm BASIC",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure bez malowania",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z lakierem",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z lakierem żelowym Gel Color OPI",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonurodynovena.pl/cennik/",
+    "sourceUrls": [
+      "https://salonurodynovena.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.74633,
+    "lng": 19.415808,
+    "facebook": "https://www.facebook.com/Novenastrefa"
+  },
+  {
+    "id": "salon-urody-izabella-lodz",
+    "name": "Salon Urody IzaBella",
+    "area": "lodz",
+    "address": "ul. Józefa Elsnera 11, 92-504 Łódź",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://www.eizabella.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja jednolita / odrost",
+        "amount": 170,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja kreatywna",
+        "amount": 250,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.eizabella.pl/",
+    "sourceUrls": [
+      "https://www.eizabella.pl/",
+      "https://www.instagram.com/gackaiza",
+      "https://www.tiktok.com/@salon.urody.izabel"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.756153,
+    "lng": 19.532328,
+    "facebook": "https://www.facebook.com/SalonUrodyIzabellaLodz"
+  },
+  {
+    "id": "skin-masters-lodz",
+    "name": "Skin Masters",
+    "area": "lodz",
+    "address": "ul. Płk. Jana Kilińskiego 123, 90-049 Łódź",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.skinmasters.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 795 006 748",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://skinmasters.pl/",
+      "https://www.instagram.com/skinmasters.faceclinic"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.761864,
+    "lng": 19.467787,
+    "facebook": "https://www.facebook.com/Skinmasterslodz"
+  },
+  {
+    "id": "hair-coiffure-lodz",
+    "name": "Hair Coiffure",
+    "area": "lodz",
+    "address": "al. Marsz. Józefa Piłsudskiego 94, 92-202 Łódź",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.haircoiffure.pl/index.php",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 42 676 26 64",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 95,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 359,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.haircoiffure.pl/",
+    "sourceUrls": [
+      "https://www.haircoiffure.pl/",
+      "https://www.instagram.com/haircoiffurelodz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.764999,
+    "lng": 19.496279,
+    "facebook": "https://www.facebook.com/haircoiffurelodz"
+  },
+  {
+    "id": "white-hair-studio-lodz",
+    "name": "White Hair Studio",
+    "area": "lodz",
+    "address": "ul. Snycerska 3, 91-302 Łódź",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://whitehairstudio.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/156254_white-hair-studio_fryzjer_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 42 207 87 87",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja włosów z przejaśnieniami",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Sombre / Ombre",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z odżywką",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z kolorem",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny twarz",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://whitehairstudio.pl/",
+    "sourceUrls": [
+      "https://whitehairstudio.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.788536,
+    "lng": 19.448805,
+    "facebook": "https://www.facebook.com/p/WHITE-hair-studio-100048855257656",
+    "embed": false
+  },
+  {
+    "id": "hair-line-lodz",
+    "name": "Hair Line",
+    "area": "lodz",
+    "address": "ul. Henryka Sienkiewicza 48, 90-009 Łódź",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.hair-line.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/101453_hair-line_fryzjer_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 42 630 39 46",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Odrost Express",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Kolor Globalny + pasemka na koronie głowy",
+        "amount": 240,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Kolor Globalny + Baleyage pełny",
+        "amount": 290,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hair-line.pl/cennik/",
+    "sourceUrls": [
+      "https://hair-line.pl/",
+      "https://www.instagram.com/salon_hairline_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.763279,
+    "lng": 19.462292,
+    "facebook": "https://www.facebook.com/p/Hair-Line-100044457435461",
+    "embed": false
+  },
+  {
+    "id": "studio-fryzjerskie-unique-lodz",
+    "name": "Studio Fryzjerskie Unique",
+    "area": "lodz",
+    "address": "ul. 6 Sierpnia 11/13, 90-606 Łódź",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://www.unique.net.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/106376_studio-fryzjerskie-unique_fryzjer_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 42 661 25 86",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://unique.net.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.768414,
+    "lng": 19.451508,
+    "facebook": "https://www.facebook.com/StudioFryzjerskieUnique",
+    "embed": false
+  },
+  {
+    "id": "visage-salon-fryzjersko-kosmetyczny-lodz",
+    "name": "Visage Salon Fryzjersko-Kosmetyczny",
+    "area": "lodz",
+    "address": "al. Kard. Stefana Wyszyńskiego 63, 94-047 Łódź",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.visagelodz.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 694 128 395",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.visagelodz.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.744663,
+    "lng": 19.389677,
+    "facebook": "https://www.facebook.com/visagelodz"
+  },
+  {
+    "id": "fryzjer-studio-hair-max-lodz",
+    "name": "FRYZJER studio HAIR MAX",
+    "area": "lodz",
+    "address": "ul. Mieczysławy Ćwiklińskiej 18, 92-508 Łódź",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://hairmaxlodz.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/313833_hair-max_fryzjer_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hairmaxlodz.pl/",
+      "https://www.instagram.com/hairmaxlodz.pl",
+      "https://www.tiktok.com/@hairmaxlodz.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.755558,
+    "lng": 19.535923,
+    "facebook": "https://www.facebook.com/profile.php?id=61583396572432",
+    "embed": false
+  },
+  {
+    "id": "stylove-wlosy-lodz",
+    "name": "STYLove włosy",
+    "area": "lodz",
+    "address": "ul. Legionów 30, 90-701 Łódź",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.supplynails.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 505 288 323",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://supplynails.pl/",
+      "https://www.instagram.com/supplynails.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.776199,
+    "lng": 19.4484,
+    "facebook": "https://www.facebook.com/834646493307587"
+  },
+  {
+    "id": "granda-barber-shop-lodz",
+    "name": "Granda Barber Shop",
+    "area": "lodz",
+    "address": "ul. Nawrot 13, 90-060 Łódź",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://grandabarbershop.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 514 662 198",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://grandabarbershop.pl/",
+      "https://www.instagram.com/grandabarber"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.762569,
+    "lng": 19.461552,
+    "facebook": "https://www.facebook.com/grandabarber"
+  },
+  {
+    "id": "handsome-barber-shop-lodz",
+    "name": "Handsome Barber Shop",
+    "area": "lodz",
+    "address": "ul. Wojska Polskiego 20, 91-832 Łódź",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://handsomebarber.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/115723_handsome-barber-shop_barber-shop_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 698 609 263",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://handsomebarber.pl/",
+    "sourceUrls": [
+      "https://handsomebarber.pl/",
+      "https://www.instagram.com/handsome_barber_shop_",
+      "https://www.tiktok.com/@handsome_barber_shop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.784267,
+    "lng": 19.457741,
+    "facebook": "https://www.facebook.com/handsomebarbershoplodz",
+    "embed": false
+  },
+  {
+    "id": "delice-lodz",
+    "name": "Delice",
+    "area": "lodz",
+    "address": "ul. Rojna 63/65 lok 5, 91-167 Łódź",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://studiodelice.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 733 166 109",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Baleyage",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie",
+        "amount": 230,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://studiodelice.pl/",
+    "sourceUrls": [
+      "http://studiodelice.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.79594,
+    "lng": 19.364908,
+    "facebook": "https://www.facebook.com/DeliceStudio"
+  },
+  {
+    "id": "nailies-beauty-concept-zlotno-lodz",
+    "name": "Nailies Beauty Concept ZŁOtno",
+    "area": "lodz",
+    "address": "ul. Rąbieńska 47, 94-244 Łódź",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "https://nailies.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 798 406 349",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nailies.pl/",
+    "sourceUrls": [
+      "https://nailies.pl/",
+      "https://www.instagram.com/nailiesbeautyconcept",
+      "https://www.tiktok.com/@nailiesbeautyconcept"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.785378,
+    "lng": 19.381828,
+    "facebook": "https://www.facebook.com/nailiesbeautyconcept"
+  },
+  {
+    "id": "karolla-nails-lodz",
+    "name": "Karolla Nails",
+    "area": "lodz",
+    "address": "al. 1 Maja 8, 91-718 Łódź",
+    "services": [
+      "paznokcie",
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://www.bbspot.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/89264_barber-beauty-spot-karolla_barber-shop_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 792 346 112",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bbspot.pl/",
+      "https://www.instagram.com/karollabarberbeautyspot"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.773003,
+    "lng": 19.447536,
+    "facebook": "https://www.facebook.com/KarollaBarberBeautySpot",
+    "embed": false
+  },
+  {
+    "id": "monails-studio-lodz",
+    "name": "Monails Studio",
+    "area": "lodz",
+    "address": "ul. Legionów 15, 91-069 Łódź",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.monails.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 661 533 013",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://monails.pl/",
+      "https://www.instagram.com/monails_studio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.776546,
+    "lng": 19.451126,
+    "facebook": "https://www.facebook.com/MonailsStudio"
+  },
+  {
+    "id": "avangarda-studio-urody-lodz",
+    "name": "Avangarda Studio Urody",
+    "area": "lodz",
+    "address": "ul. Drewnowska 59, 91-002 Łódź",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes",
+      "makijaz"
+    ],
+    "website": "http://www.avangarda.eu/",
+    "bookingUrl": "https://booksy.com/en-pl/161707_avangarda-studio_brwi-i-rzesy_23280_lodz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 695 359 600",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.avangarda.eu/",
+      "https://www.instagram.com/avangarda_studiourody"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.781696,
+    "lng": 19.444389,
+    "facebook": "https://www.facebook.com/2370561186514532",
+    "embed": false
+  },
+  {
+    "id": "akryl-autorskie-studio-paznokci-lodz",
+    "name": "Akryl Autorskie Studio Paznokci",
+    "area": "lodz",
+    "address": "ul. Płk. Stanisława Więckowskiego 9, 90-411 Łódź",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.a-paznokcie.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 505 370 230",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.a-paznokcie.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.772545,
+    "lng": 19.453634,
+    "facebook": "https://www.facebook.com/pages/Akryl-Autorskie-Studio-Paznokci/510783732266091"
+  },
+  {
+    "id": "spn-nails-lodz",
+    "name": "SPN Nails",
+    "area": "lodz",
+    "address": "ul. Milionowa 25/27, 93-193 Łódź",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "https://spn.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 533 506 053",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://spn.pl/pl/",
+      "https://www.instagram.com/spnnails"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.749996,
+    "lng": 19.47858,
+    "facebook": "https://www.facebook.com/spn.nails.poland"
+  },
+  {
+    "id": "salon-masazu-thai-organic-lodz",
+    "name": "Salon Masażu Thai Organic",
+    "area": "lodz",
+    "address": "ul. Drewnowska 55/LB1, 91-002 Łódź",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.thaiorganic.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 694 680 815",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thaiorganic.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.781895,
+    "lng": 19.445673,
+    "facebook": "https://www.facebook.com/101082292479172"
+  },
+  {
+    "id": "gabinet-kosmetyczny-yasumi-lodz",
+    "name": "Gabinet kosmetyczny YASUMI",
+    "area": "lodz",
+    "address": "ul. Zgierska 31/33 lokal 1, 91-446 Łódź",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://lodz-baluty.yasumi.pl/",
+    "bookingUrl": "https://yasumi-baluty-lodz60.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 888 198 188",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe kwasowa dermabrazja premium",
+        "amount": 290,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kwasowa regeneracja z mezoterapią bezigłową i maską",
+        "amount": 350,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lodz-baluty.yasumi.pl/",
+    "sourceUrls": [
+      "https://lodz-baluty.yasumi.pl/",
+      "https://www.instagram.com/yasumi_polska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.787888,
+    "lng": 19.451859,
+    "facebook": "https://www.facebook.com/YasumiPolska",
+    "embed": false
+  },
+  {
+    "id": "om-thai-spa-lodz",
+    "name": "Om Thai Spa",
+    "area": "lodz",
+    "address": "ul. Henryka Sienkiewicza 56, 90-058 Łódź",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.omthaispa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 538 300 108",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://omthaispa.pl/",
+      "https://www.instagram.com/om_thaispa",
+      "https://www.tiktok.com/@omthaispa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.761684,
+    "lng": 19.462584,
+    "facebook": "https://www.facebook.com/Om-Thai-Spa-108241325027670"
+  },
+  {
+    "id": "thai-concept-lodz",
+    "name": "Thai Concept",
+    "area": "lodz",
+    "address": "ul. Henryka Sienkiewicza 100, 90-301 Łódź",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://thaiconcept.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 533 333 939",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "50min MASAŻ OLEJKAMI",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "50min MASAŻ KLASYCZNY",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "50min MASAŻ PLECÓW",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thaiconcept.pl/pl/i/23-cennik.html",
+    "sourceUrls": [
+      "https://www.thaiconcept.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.754436,
+    "lng": 19.464298,
+    "facebook": "https://www.facebook.com/pages/Thai-Concept-Salon-Masażu-Tajskiego-Kosmetyka/819451358068435"
+  },
+  {
+    "id": "elefant-salon-masazu-tajskiego-i-balijskiego-lodz",
+    "name": "Elefant Salon Masażu Tajskiego i Balijskiego",
+    "area": "lodz",
+    "address": "ul. Gdańska 23, 90-706 Łódź",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.masaze-elefant-lodz.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 534 010 555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masaze-elefant-lodz.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.774605,
+    "lng": 19.447832,
+    "facebook": "https://www.facebook.com/Elefant-Masa%C5%BC-Balijski-I-Tajski-%C5%81%C3%B3d%C5%BA-Balijskie-Spa-%C5%81%C3%B3d%C5%BA-268741083160172"
+  },
+  {
+    "id": "studio-masazu-dar-energii-lodz",
+    "name": "Studio Masażu Dar Energii",
+    "area": "lodz",
+    "address": "ul. Łagiewnicka 118, 91-471 Łódź",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://studiomasazu.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://studiomasazu.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.799355,
+    "lng": 19.454994,
+    "facebook": "https://www.facebook.com/darenergii"
+  },
+  {
+    "id": "gabinet-masazu-leczniczego-kinezyterapii-terapii-m-lodz",
+    "name": "Gabinet Masażu Leczniczego , Kinezyterapii , Terapii Manualnej",
+    "area": "lodz",
+    "address": "ul. Rzgowska 170, 93-364 Łódź",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.dyskopatie.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 486 093",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.dyskopatie.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.720261,
+    "lng": 19.485727,
+    "facebook": "https://www.facebook.com/383076241803180"
+  },
+  {
+    "id": "este-massage-beauty-lodz",
+    "name": "Este Massage & Beauty",
+    "area": "lodz",
+    "address": "ul. Piotrkowska 120/41, 90-006 Łódź",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://este-massage.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 669 000 120",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://este-massage.pl/",
+      "https://www.instagram.com/estemassage"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.763039,
+    "lng": 19.459026,
+    "facebook": "https://www.facebook.com/EsteMassageAndBeauty"
+  }
+]

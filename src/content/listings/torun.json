@@ -1,0 +1,1004 @@
+[
+  {
+    "id": "yasumi-torun",
+    "name": "Yasumi Torun",
+    "area": "torun",
+    "address": "ul. Grudziądzka 74/76, 87-100 Toruń",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.torun.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/102823_yasumi-torun-grudziadzka_inni_22875_torun",
+    "bookingPlatform": "booksy",
+    "phone": "+48 510 200 755",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido Peptide",
+        "amount": 390,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://torun.yasumi.pl/cennik",
+    "sourceUrls": [
+      "https://torun.yasumi.pl/",
+      "https://www.instagram.com/yasumi_torun_grudziadzka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.023781,
+    "lng": 18.61215,
+    "facebook": "https://www.facebook.com/yasumi.torun",
+    "embed": false
+  },
+  {
+    "id": "vanilla-spa-torun",
+    "name": "Vanilla Spa",
+    "area": "torun",
+    "address": "ul. Joachima Lelewela 33, 87-100 Toruń",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.vanilla-spa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 56 610 67 67",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vanilla-spa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.0242,
+    "lng": 18.610161,
+    "facebook": "https://www.facebook.com/vanillaspatorun"
+  },
+  {
+    "id": "lejdis-torun",
+    "name": "Lejdis",
+    "area": "torun",
+    "address": "ul. Zbożowa 7b, 87-100 Toruń",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.lejdis.org.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 576 402 909",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.lejdis.org.pl/",
+      "https://www.tiktok.com/@studio_lejdis"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.049278,
+    "lng": 18.575933,
+    "facebook": "https://www.facebook.com/lejdisstudiomodelowaniasylwetkitorun"
+  },
+  {
+    "id": "rytual-piekna-kosmetologia-torun-lewobrzeze-torun",
+    "name": "Rytuał Piękna Kosmetologia Toruń Lewobrzeże",
+    "area": "torun",
+    "address": "ul. Powstańców Śląskich 73, 87-100 Toruń",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://rytualpiekna-kosmetologia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 534 270 443",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rytualpiekna-kosmetologia.pl/",
+      "https://www.instagram.com/rytualpiekna_kosmetologia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.995281,
+    "lng": 18.623379,
+    "facebook": "https://www.facebook.com/rytualpieknakosmetologia"
+  },
+  {
+    "id": "passione-kosmetologia-torun",
+    "name": "Passione Kosmetologia",
+    "area": "torun",
+    "address": "ul. Henryka Strobanda 13E, 87-100 Toruń",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://passione-kosmetologia.pl/",
+    "bookingUrl": "https://passionekosmetologia.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 609 902 771",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://passione-kosmetologia.pl/",
+      "https://www.instagram.com/passione.kosmetologia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.053829,
+    "lng": 18.606438,
+    "facebook": "https://www.facebook.com/marta.wierzbicka.passione",
+    "embed": false
+  },
+  {
+    "id": "sfera-piekna-torun",
+    "name": "Sfera Piękna",
+    "area": "torun",
+    "address": "ul. Józefa Wybickiego 20A, 87-100 Toruń",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://sferapiekna.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 792 234 418",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja korundowa",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure biologiczny - bez malowania",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny z malowaniem 1 kolor",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy 1 kolor",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż klasyczny 60 min",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sferapiekna.com.pl/5,cennik",
+    "sourceUrls": [
+      "https://sferapiekna.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.025604,
+    "lng": 18.606798,
+    "facebook": "https://www.facebook.com/sferapieknatorun"
+  },
+  {
+    "id": "yasumi-medestetic-torun-podgorz-torun",
+    "name": "Yasumi Medestetic Toruń Podgórz",
+    "area": "torun",
+    "address": "ul. Podgórska 12, 87-100 Toruń",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "https://yasumitorun.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/106448_yasumi-torun-podgorz_salon-kosmetyczny_22875_torun",
+    "bookingPlatform": "booksy",
+    "phone": "+48 532 422 202",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://yasumitorun.yasumi.pl/",
+      "https://www.instagram.com/yasumi_torun_podgorz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.000832,
+    "lng": 18.621794,
+    "facebook": "https://www.facebook.com/yasumi.torun.podgorz",
+    "embed": false
+  },
+  {
+    "id": "salon-urody-glamour-torun",
+    "name": "Salon Urody Glamour",
+    "area": "torun",
+    "address": "ul. Żwirki i Wigury 71/4, 87-100 Toruń",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "fryzjer"
+    ],
+    "website": "http://www.salonurodyglamour.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 509 388 110",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa z kwasem hialuronowym i Peptidermic",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny i mikronizowana alga Thalgo",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem jednym kolorem",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Stylizacja paznokci metodą żelową",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy z bazą budującą",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie i zagęszczanie rzęs 1:1",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://salonurodyglamour.com/cennik/",
+    "sourceUrls": [
+      "http://salonurodyglamour.com/",
+      "https://www.instagram.com/glamour_karolina_byczkowska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.028751,
+    "lng": 18.602175,
+    "facebook": "https://www.facebook.com/Glamourtorun"
+  },
+  {
+    "id": "beauty-essence-torun",
+    "name": "Beauty Essence",
+    "area": "torun",
+    "address": "Most Pauliński 1/3, 87-100 Toruń",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://beauty-essence.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 789 585 586",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido Up",
+        "amount": 299,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido Up + Taping",
+        "amount": 339,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beauty-essence.pl/cennik/",
+    "sourceUrls": [
+      "https://beauty-essence.pl/",
+      "https://www.instagram.com/beautyessence_torun"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.011639,
+    "lng": 18.606567,
+    "facebook": "https://www.facebook.com/BeautyEssenceTorun"
+  },
+  {
+    "id": "salon-urody-allure-torun",
+    "name": "Salon Urody Allure",
+    "area": "torun",
+    "address": "ul. Józefa Mossakowskiego 2e, 87-100 Toruń",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.salon-allure.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 56 651 79 21",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-allure.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.021786,
+    "lng": 18.676317,
+    "facebook": "https://www.facebook.com/SALONALLURETORUN"
+  },
+  {
+    "id": "studio-syrenka-torun",
+    "name": "Studio Syrenka",
+    "area": "torun",
+    "address": "ul. Chełmska 13, 87-100 Toruń",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "https://syrenka-torun.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 796 229 882",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure na hardzie / proteinie / bazie wzmacniającej",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem klasycznym / odżywką",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużenie rzęs 1:1",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż kobido",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż kobido + maska",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://syrenka-torun.pl/cennik-3/",
+    "sourceUrls": [
+      "https://syrenka-torun.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.041386,
+    "lng": 18.699984,
+    "facebook": "https://www.facebook.com/studiosyrenka"
+  },
+  {
+    "id": "miracle-beauty-spa-torun",
+    "name": "Miracle Beauty Spa",
+    "area": "torun",
+    "address": "ul. Broniewskiego 4/101, 87-100 Toruń",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://miracle-beauty.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/106104_miracle-beauty-spa_salon-kosmetyczny_22875_torun",
+    "bookingPlatform": "booksy",
+    "phone": "+48 533 314 994",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://miracle-beauty.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.014061,
+    "lng": 18.577316,
+    "facebook": "https://www.facebook.com/p/Miracle-Beauty-SPA-100042368575940",
+    "embed": false
+  },
+  {
+    "id": "oasis-med-spa-torun",
+    "name": "Oasis Med Spa",
+    "area": "torun",
+    "address": "ul. Łazienna 7, 87-100 Toruń",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://oasismed-spatorun.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 667 294 700",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabiegi na pielęgnację twarzy",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://oasismed-spatorun.pl/cennik",
+    "sourceUrls": [
+      "https://oasismed-spatorun.pl/",
+      "https://www.instagram.com/oasismedtorun"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.008759,
+    "lng": 18.607224,
+    "facebook": "https://www.facebook.com/salonmarakesz"
+  },
+  {
+    "id": "studio-emulsja-modelowanie-sylwetki-torun",
+    "name": "Studio Emulsja Modelowanie Sylwetki",
+    "area": "torun",
+    "address": "ul. Władysława Dziewulskiego 21, 87-100 Toruń",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.studioemulsja.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 733 433 372",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż twarzy kobido",
+        "amount": 260,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studioemulsja.pl/cennik",
+    "sourceUrls": [
+      "https://www.studioemulsja.pl/",
+      "https://www.instagram.com/studioemulsja"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.02914,
+    "lng": 18.674288,
+    "facebook": "https://www.facebook.com/studioemulsja"
+  },
+  {
+    "id": "bosco-projekt-b-torun",
+    "name": "Bosco Projekt B",
+    "area": "torun",
+    "address": "ul. Jagiellońska 16/2, 87-100 Toruń",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://boscoprojektb.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/82385_bosco-projekt-b_salon-kosmetyczny_22875_torun",
+    "bookingPlatform": "booksy",
+    "phone": "+48 796 898 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://boscoprojektb.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.019165,
+    "lng": 18.612871,
+    "facebook": "https://www.facebook.com/194776524029018",
+    "embed": false
+  },
+  {
+    "id": "studio-urody-kashmir-torun",
+    "name": "Studio Urody Kashmir",
+    "area": "torun",
+    "address": "ul. Turystyczna 71, 87-100 Toruń",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.studio-kashmir.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 696 853 585",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studio-kashmir.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.006718,
+    "lng": 18.695583,
+    "facebook": "https://www.facebook.com/profile.php?id=100063563771469"
+  },
+  {
+    "id": "gabinet-kosmetyczny-euforia-torun",
+    "name": "Gabinet Kosmetyczny Euforia",
+    "area": "torun",
+    "address": "ul. Matejki 63 A, 87-100 Toruń",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.gabineteuforia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 783 243 822",
+    "prices": [
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Aplikacja rzęs 1:1",
+        "amount": 240,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gabineteuforia.pl/oprawa-oczu-cennik/",
+    "sourceUrls": [
+      "https://gabineteuforia.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.015141,
+    "lng": 18.591326,
+    "facebook": "https://www.facebook.com/266847750016782"
+  },
+  {
+    "id": "lorenn-torun",
+    "name": "lorenn",
+    "area": "torun",
+    "address": "ul. Ludwika Rydygiera 30/12, 87-100 Toruń",
+    "services": [
+      "przedluzanie-rzes",
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://lorenn.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 791 991 115",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lorenn.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.029682,
+    "lng": 18.651394,
+    "facebook": "https://www.facebook.com/lorenn.torun"
+  },
+  {
+    "id": "lalen-torun",
+    "name": "Lalen",
+    "area": "torun",
+    "address": "ul. Kozacka 17/19 lok.6, 87-100 Toruń",
+    "services": [
+      "przedluzanie-rzes",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.lalen.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/21970_lalen-kosmetologia-i-stylizacja-rzes_salon-kosmetyczny_22875_torun?do=invite&_branch_match_id=1474285038267401637&utm_medium=profile_share_from_profile&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXT07J0UvKz88urtRLzs%2FV96h0M4nyDMitCk6yrytKTUstKsrMS49PKsovL04tsnXLBIrlVwAADRqawz0AAAA%3D",
+    "bookingPlatform": "booksy",
+    "phone": "+48 511 340 111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.lalen.pl/",
+      "https://www.instagram.com/lalen_kosmetologia_rzesy"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.032818,
+    "lng": 18.603779,
+    "facebook": "https://www.facebook.com/LALEN.StylizacjaRzesKosmetyka",
+    "embed": false
+  },
+  {
+    "id": "kleopatra-hair-salon-torun",
+    "name": "Kleopatra Hair Salon",
+    "area": "torun",
+    "address": "ul. Królowej Jadwigi 9, 87-100 Toruń",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://kleopatra.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 604 142 482",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kleopatra.com.pl/",
+      "https://www.instagram.com/kleopatra_hair_salon",
+      "https://www.tiktok.com/@kleopatrahairsalon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.011162,
+    "lng": 18.609657,
+    "facebook": "https://www.facebook.com/125824440812104"
+  },
+  {
+    "id": "fryzjer-anna-torun",
+    "name": "Fryzjer Anna",
+    "area": "torun",
+    "address": "ul. Adama Mickiewicza 91, 87-100 Toruń",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.anna-fryzjer.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie – włosy krótkie (bez mycia)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie – włosy półdługie na krótkie",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.anna-fryzjer.pl/oferta/",
+    "sourceUrls": [
+      "http://www.anna-fryzjer.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.011814,
+    "lng": 18.576063,
+    "facebook": "https://www.facebook.com/709315449434905"
+  },
+  {
+    "id": "charles-co-barbershop-torun",
+    "name": "Charles & co barbershop",
+    "area": "torun",
+    "address": "ul. Żwirki i Wigury 75A, 87-100 Toruń",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://charlesco.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/69654_charles-co-barber-shop_barber-shop_22875_torun",
+    "bookingPlatform": "booksy",
+    "phone": "+48 794 948 752",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów maszynką",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie i cover włosów",
+        "amount": 189,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://charlesco.pl/",
+    "sourceUrls": [
+      "https://charlesco.pl/",
+      "https://www.instagram.com/charlesandco_barbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.028835,
+    "lng": 18.605907,
+    "facebook": "https://www.facebook.com/106583404352311",
+    "embed": false
+  },
+  {
+    "id": "gorny-barber-torun",
+    "name": "Górny Barber",
+    "area": "torun",
+    "address": "ul. Św. Jakuba 10, 87-100 Toruń",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://gornystudio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 795 700 911",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://gornystudio.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.010647,
+    "lng": 18.615757,
+    "facebook": "https://www.facebook.com/1529887570577437"
+  },
+  {
+    "id": "chemical-brothers-barber-shop-torun",
+    "name": "Chemical Brothers Barber Shop - Toruń",
+    "area": "torun",
+    "address": "ul. Adama Mickiewicza 88, 87-100 Toruń",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://www.chemical-brothers.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/dl/show-business/194257",
+    "bookingPlatform": "booksy",
+    "phone": "+48 790 705 355",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów krótkich",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów maszynką",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów krótkich",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów długich",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie i cover włosów",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://chemical-brothers.pl/",
+    "sourceUrls": [
+      "https://chemical-brothers.pl/",
+      "https://www.instagram.com/chemicalbrothers_torun"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.011993,
+    "lng": 18.580914,
+    "facebook": "https://www.facebook.com/profile.php?id=100092174791925",
+    "embed": false
+  },
+  {
+    "id": "feminarium-pcme-torun",
+    "name": "feminarium PCME",
+    "area": "torun",
+    "address": "ul. Szosa Chełmińska 84/86, 87-100 Toruń",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.pcme.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 881 931 685",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pcme.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.02219,
+    "lng": 18.596249,
+    "facebook": "https://www.facebook.com/pcmetorun"
+  },
+  {
+    "id": "fuksja-gabinet-piekna-i-gabinet-masazu-torun",
+    "name": "Fuksja Gabinet Piękna i Gabinet Masażu",
+    "area": "torun",
+    "address": "ul. Kozacka 17, 87-100 Toruń",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.fuksja-gabinety.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/112823_fuksja-gabinet-piekna_salon-kosmetyczny_22875_torun",
+    "bookingPlatform": "booksy",
+    "phone": "+48 786 829 766",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fuksja-gabinety.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.03289,
+    "lng": 18.603952,
+    "facebook": "https://www.facebook.com/fuksja.gabinetpiekna",
+    "embed": false
+  },
+  {
+    "id": "nowa-derm-beauty-health-and-massage-studio-torun",
+    "name": "Nowa Derm Beauty, Health and Massage Studio",
+    "area": "torun",
+    "address": "ul. Grudziądzka 34, 87-100 Toruń",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.nowaderm.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 793 180 398",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Higieniczne i lecznicze oczyszczanie skóry twarzy",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Retibooster + mezoterapia mikroigłowa NanoFrax twarz",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia + peeling chemiczny; twarz",
+        "amount": 420,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny + malowanie jednym kolorem",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy jeden kolor",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Hybryda jeden kolor",
+        "amount": 170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://nowaderm.pl/6/cennik",
+    "sourceUrls": [
+      "http://nowaderm.pl/",
+      "https://www.instagram.com/nowadermtorun"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.018711,
+    "lng": 18.608995,
+    "facebook": "https://www.facebook.com/NowaDerm"
+  },
+  {
+    "id": "gabinet-masazu-zdrowie-torun",
+    "name": "Gabinet Masażu Zdrowie",
+    "area": "torun",
+    "address": "ul. Świętopełka 2, 87-100 Toruń",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.masaz-zdrowie.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 603 208 944",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masaz-zdrowie.com.pl/",
+      "https://www.instagram.com/masaz.zdrowie"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.024509,
+    "lng": 18.617653,
+    "facebook": "https://www.facebook.com/masaz.zdrowie"
+  },
+  {
+    "id": "happy-pain-torun",
+    "name": "Happy Pain",
+    "area": "torun",
+    "address": "ul. Podmurna 70, 87-100 Toruń",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.happypain.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 727 633 505",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.happypain.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.012226,
+    "lng": 18.604448,
+    "facebook": "https://www.facebook.com/happypain.torun"
+  },
+  {
+    "id": "salon-z-pazurem-torun",
+    "name": "Salon z Pazurem",
+    "area": "torun",
+    "address": "ul. Jana Matejki 94/96, 87-100 Toruń",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://salonzpazurem.com/",
+    "bookingUrl": "https://booksy.com/pl-pl/122844_salon-z-pazurem_salon-kosmetyczny_22875_torun",
+    "bookingPlatform": "booksy",
+    "phone": "+48 509 861 570",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z odżywką",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonzpazurem.com/cennik-uslug/",
+    "sourceUrls": [
+      "https://salonzpazurem.com/",
+      "https://www.instagram.com/salonzpazurem_torun"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.017818,
+    "lng": 18.591486,
+    "facebook": "https://www.facebook.com/SalonZPazuremTorun",
+    "embed": false
+  }
+]

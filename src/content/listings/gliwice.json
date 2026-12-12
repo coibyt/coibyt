@@ -1,0 +1,797 @@
+[
+  {
+    "id": "rajska-wyspa-spa-and-wellness-gliwice",
+    "name": "Rajska WySpa Spa and Wellness",
+    "area": "gliwice",
+    "address": "ul. Jana Kilińskiego 10, 44-100 Gliwice",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.3swiaty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 230 45 56",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://3swiaty.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.276421,
+    "lng": 18.670626,
+    "facebook": "https://www.facebook.com/3swiatycom"
+  },
+  {
+    "id": "victoria-day-spa-gliwice",
+    "name": "Victoria Day Spa",
+    "area": "gliwice",
+    "address": "ul. Rynek 3, 44-100 Gliwice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "fryzjer",
+      "masaz"
+    ],
+    "website": "http://www.victoriadayspa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/98824_victoria-day-spa-luxury-na-rynku_inni_12795_gliwice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 884 966 966",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż 60 min (wizyta 75 min)",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://victoriadayspa.pl/masaz-gliwice/",
+    "sourceUrls": [
+      "https://victoriadayspa.pl/",
+      "https://www.instagram.com/victoriadayspaluxury_gliwice"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.293613,
+    "lng": 18.665487,
+    "facebook": "https://www.facebook.com/430346700468315",
+    "embed": false
+  },
+  {
+    "id": "idealnie-kosmetologia-i-zdrowie-gliwice",
+    "name": "Idealnie Kosmetologia i Zdrowie Gliwice",
+    "area": "gliwice",
+    "address": "ul. Górnych Wałów 36/1, 44-100 Gliwice",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.idealnie.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 533 999 389",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż kobido",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż kobido + taping",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż kobido + ampułka + maska",
+        "amount": 290,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż leczniczy 30min/1h",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż sportowy 30min/1h",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny 30min/1h",
+        "amount": 110,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://idealnie.eu/cennik/",
+    "sourceUrls": [
+      "https://idealnie.eu/",
+      "https://www.instagram.com/idealniegabinet"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.294159,
+    "lng": 18.662317,
+    "facebook": "https://www.facebook.com/idealniegabinet"
+  },
+  {
+    "id": "iwona-estetic-day-spa-gliwice",
+    "name": "Iwona Estetic Day Spa",
+    "area": "gliwice",
+    "address": "ul. Łabędzka 8a, 44-102 Gliwice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "http://www.iwonaestetic.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/101404_iwona-estetic-day-spa_salon-kosmetyczny_12795_gliwice",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe Hydro Peel",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja Tlenowa",
+        "amount": 350,
+        "from": true
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż dzienny/wieczorowy",
+        "amount": 170,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://iwonaestetic.pl/cennik/",
+    "sourceUrls": [
+      "https://iwonaestetic.pl/",
+      "https://www.instagram.com/iwonaestetic"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.307716,
+    "lng": 18.630924,
+    "facebook": "https://www.facebook.com/esteticdayspa",
+    "embed": false
+  },
+  {
+    "id": "centrum-kosmetologii-kirey-gliwice",
+    "name": "Centrum Kosmetologii Kirey",
+    "area": "gliwice",
+    "address": "ul. Częstochowska 23, 44-100 Gliwice",
+    "services": [
+      "salon-kosmetyczny",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.kirey.pl/",
+    "bookingUrl": "https://kirey.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 692 136 194",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kirey.pl/",
+      "https://www.instagram.com/centrum.kosmetologii.kirey"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.295311,
+    "lng": 18.677305,
+    "facebook": "https://www.facebook.com/CentrumKosmetologiiKirey",
+    "embed": false
+  },
+  {
+    "id": "caspa-studio-urody-gliwice",
+    "name": "Caspa Studio Urody",
+    "area": "gliwice",
+    "address": "ul. Architektów 288, 44-151 Gliwice",
+    "services": [
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.caspa-studiourody.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 889 963 361",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.caspa-studiourody.pl/",
+      "https://www.instagram.com/caspa_studio_urody"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.279728,
+    "lng": 18.583275,
+    "facebook": "https://www.facebook.com/Caspa-Studio-Urody-Irena-Kasperek-171172012893638"
+  },
+  {
+    "id": "forever-beauty-gliwice",
+    "name": "Forever Beauty",
+    "area": "gliwice",
+    "address": "ul. Gwarków 22, 44-100 Gliwice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://www.eforeverbeauty.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/104675_forever-beauty-instytut-kosmetologii-gliwice_salon-kosmetyczny_12795_gliwice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 32 235 27 43",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja z pełną pielęgnacją",
+        "amount": 210,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kwasem migdałowym",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kwasem mlekowym",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://eforeverbeauty.pl/",
+    "sourceUrls": [
+      "https://eforeverbeauty.pl/",
+      "https://www.instagram.com/foreverbeauty.gliwice"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.284744,
+    "lng": 18.673273,
+    "facebook": "https://www.facebook.com/ForeverBeautyInstytutKosmetologiiGliwice",
+    "embed": false
+  },
+  {
+    "id": "prestige-pmu-and-cosmetology-gliwice",
+    "name": "Prestige PMU and Cosmetology",
+    "area": "gliwice",
+    "address": "ul. Zygmunta Starego 22/41, 44-100 Gliwice",
+    "services": [
+      "salon-kosmetyczny",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.kordasiewicz.pl/",
+    "bookingUrl": "https://kosmetyka-estetyczna-prestige.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kordasiewicz.pl/",
+      "https://www.instagram.com/prestige_agata_kordasiewicz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.289875,
+    "lng": 18.656399,
+    "facebook": "https://www.facebook.com/prestigeagatakordasiewicz",
+    "embed": false
+  },
+  {
+    "id": "day-spa-body-and-slim-gliwice",
+    "name": "Day Spa Body and Slim",
+    "area": "gliwice",
+    "address": "ul. Oriona 120, 44-117 Gliwice",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.dayspagliwice.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 785 354 649",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kwasem migdałowym, mlekowym",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg na całą twarz",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dayspagliwice.pl/cennik/",
+    "sourceUrls": [
+      "https://dayspagliwice.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.327904,
+    "lng": 18.648939,
+    "facebook": "https://www.facebook.com/DaySpa.WomensClub"
+  },
+  {
+    "id": "lecco-spa-gliwice",
+    "name": "Lecco Spa",
+    "area": "gliwice",
+    "address": "ul. Plebańska 16, 44-100 Gliwice",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.leccospa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/225116_lecco-spa_salon-kosmetyczny_12795_gliwice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 534 714 983",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://leccospa.pl/",
+      "https://www.instagram.com/lecco_spa_gliwice"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.295113,
+    "lng": 18.664856,
+    "facebook": "https://www.facebook.com/116870218185657",
+    "embed": false
+  },
+  {
+    "id": "salon-zdrowia-i-urody-diana-gliwice",
+    "name": "Salon Zdrowia i Urody Diana",
+    "area": "gliwice",
+    "address": "ul. Młyńska 8, 44-100 Gliwice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "makijaz"
+    ],
+    "website": "http://dianasalon.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 724 80 10",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja twarz",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabiegi pielęgnujące na twarz",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg Arkana twarz",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure bez malowania",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem jeden kolor",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Paznokcie żelowe bez przedłużania",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dianasalon.pl/cennik.html",
+    "sourceUrls": [
+      "https://dianasalon.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.296856,
+    "lng": 18.663321,
+    "facebook": "https://www.facebook.com/677736982305051"
+  },
+  {
+    "id": "ikona-city-gliwice",
+    "name": "Ikona City",
+    "area": "gliwice",
+    "address": "al. Przyjaźni 7/1, 44-100 Gliwice",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.ikonacity.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 48 502 78 78",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ikonacity.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.295319,
+    "lng": 18.672199,
+    "facebook": "https://www.facebook.com/167022679986519"
+  },
+  {
+    "id": "km-studio-zdrowia-i-urody-gliwice",
+    "name": "KM Studio Zdrowia i Urody Gliwice",
+    "area": "gliwice",
+    "address": "ul. Kosów 15, 44-100 Gliwice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.studiokm.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 106 974",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy – manualne 1 h 15 min",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa – twarz 1 h Zabieg obejmuje",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiokm.pl/cennik",
+    "sourceUrls": [
+      "https://www.studiokm.pl/",
+      "https://www.instagram.com/beautybusiness_malgorzatalasko"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.282703,
+    "lng": 18.659859,
+    "facebook": "https://www.facebook.com/profile.php?id=61596006346549"
+  },
+  {
+    "id": "farma-pieknosci-gliwice",
+    "name": "Farma Piękności",
+    "area": "gliwice",
+    "address": "ul. Zwycięstwa 44/1/I-piętro, 44-100 Gliwice",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.farmapieknosci.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 537 929 079",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://farmapieknosci.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.297581,
+    "lng": 18.672598,
+    "facebook": "https://www.facebook.com/631033930309358"
+  },
+  {
+    "id": "gabinet-kosmetyki-estetycznej-gliwice",
+    "name": "Gabinet Kosmetyki Estetycznej",
+    "area": "gliwice",
+    "address": "ul. Dolnych Wałów 1, 44-100 Gliwice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.kosmetykacentrum.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 604 972 796",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg mikrodemabrazji diamentowej na twarz",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg mikrodermabrazji z kwasem migdałowym",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg z oczyszczaniem manualnym",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny/biologiczny z malowaniem",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetykacentrum.pl/index.php/cennik/",
+    "sourceUrls": [
+      "https://www.kosmetykacentrum.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.293678,
+    "lng": 18.668299,
+    "facebook": "https://www.facebook.com/profile.php?id=100054568113768"
+  },
+  {
+    "id": "amalia-hair-salon-gliwice",
+    "name": "Amalia Hair Salon",
+    "area": "gliwice",
+    "address": "ul. Stanisława Chudoby 5, 44-100 Gliwice",
+    "services": [
+      "fryzjer",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.fryzjeramalia.pl",
+    "bookingUrl": "https://fryzjeramalia.versum.com/account/new",
+    "bookingPlatform": "versum",
+    "phone": "+48 664 064 042",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.fryzjeramalia.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.297924,
+    "lng": 18.671156,
+    "facebook": "https://www.facebook.com/125258367534219",
+    "embed": false
+  },
+  {
+    "id": "salon-fryzjerski-bea-gliwice",
+    "name": "Salon Fryzjerski BEA",
+    "area": "gliwice",
+    "address": "ul. Zygmunta Starego 12, 44-100 Gliwice",
+    "services": [
+      "fryzjer",
+      "barber-shop",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.fryzjer.sgl.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 238 21 93",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://fryzjergliwice.pl/strzyzenie_meskie_gliwice",
+    "sourceUrls": [
+      "https://fryzjergliwice.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.29174,
+    "lng": 18.659714,
+    "facebook": "https://www.facebook.com/Salon-fryzjerski-Bea-190936981285059"
+  },
+  {
+    "id": "lucjan-s-barber-shop-gliwice",
+    "name": "Lucjan's Barber Shop",
+    "area": "gliwice",
+    "address": "ul. Dunikowskiego 4/2, 44-100 Gliwice",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://barberownia.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/98906_lucjan-s-barber-shop_barber-shop_12795_gliwice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 32 494 41 41",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie klasyczne",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie królewskie",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie klasyczne",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie królewskie",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie długich włosów",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://barberownia.pl/",
+    "sourceUrls": [
+      "https://barberownia.pl/",
+      "https://www.instagram.com/lucjansbarbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.292149,
+    "lng": 18.668545,
+    "facebook": "https://www.facebook.com/1540476059521216",
+    "embed": false
+  },
+  {
+    "id": "spa-w-drzewach-gliwice",
+    "name": "SPA w Drzewach",
+    "area": "gliwice",
+    "address": "ul. Jasna 31, 44-100 Gliwice",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.spawdrzewach.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 736 360 366",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż klasyczny 60 min",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż sportowy 60 min",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny (1h)",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "KOBIDO japoński masaż liftingujący (1h)",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "KOBIDO (75 min)",
+        "amount": 270,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Manualne oczyszczanie",
+        "amount": 280,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://spawdrzewach.pl/cennik/",
+    "sourceUrls": [
+      "https://spawdrzewach.pl/",
+      "https://www.instagram.com/spa_w_drzewach"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.282558,
+    "lng": 18.669821,
+    "facebook": "https://www.facebook.com/spawdrzewach"
+  },
+  {
+    "id": "flow-studio-masazu-gliwice",
+    "name": "FLOW Studio Masażu",
+    "area": "gliwice",
+    "address": "ul. Bernardyńska 66B/2, 44-102 Gliwice",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.flowmasaze.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/190915_flow-studio-masazu_masaz_12795_gliwice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 519 875 264",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://flowmasaze.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.313267,
+    "lng": 18.680624,
+    "facebook": "https://www.facebook.com/people/FLOW-Studio-Masa%C5%BCu/100091375454097",
+    "embed": false
+  },
+  {
+    "id": "gabinet-masazu-kobido-i-terapii-holistycznych-gliw-gliwice",
+    "name": "Gabinet Masażu Kobido i Terapii Holistycznych Gliwice",
+    "area": "gliwice",
+    "address": "ul. Kozielska 89, 44-121 Gliwice",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://masazeholistycznie.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 885 700 702",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masazeholistycznie.com.pl/",
+      "https://www.instagram.com/harmonia_piekna_masaze"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.302216,
+    "lng": 18.64109,
+    "facebook": "https://www.facebook.com/Kokoro.to.Karada.Kobido.Masaje"
+  },
+  {
+    "id": "lou-lashes-gliwice",
+    "name": "Lou Lashes",
+    "area": "gliwice",
+    "address": "ul. Mikołowska 19/u2, 44-100 Gliwice",
+    "services": [
+      "przedluzanie-rzes",
+      "fryzjer"
+    ],
+    "website": "http://www.loulashes.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 792 692 546",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://loulashes.pl/",
+      "https://www.instagram.com/loulashespolska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.291222,
+    "lng": 18.668139,
+    "facebook": "https://www.facebook.com/loulashespolska"
+  }
+]

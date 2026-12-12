@@ -2,7 +2,7 @@
 // its own service vocabulary so "nails in Helsinki" and "lashes in Helsinki"
 // read as genuinely different pages to search engines, not one template.
 
-type Lang = "vi" | "en" | "fi" | "de";
+type Lang = "vi" | "en" | "fi" | "de" | "pl";
 
 const HIGHLIGHTS: Record<string, Record<Lang, string>> = {
   nails: {
@@ -10,48 +10,56 @@ const HIGHLIGHTS: Record<string, Record<Lang, string>> = {
     en: "gel polish, nail extensions, nail art, manicures and pedicures",
     fi: "geelilakkaukset, rakennekynnet, kynsitaide, manikyyrit ja pedikyyrit",
     de: "Gellack, Nagelverlängerung, Nail Art, Maniküre und Pediküre",
+    pl: "manicure hybrydowy, przedłużanie paznokci, zdobienia, manicure i pedicure",
   },
   "eyebrows-lashes": {
     vi: "nối mi classic, volume, hybrid, uốn mi, nhuộm và tạo dáng chân mày",
     en: "classic, volume and hybrid lash extensions, lash lifts, brow tinting and shaping",
     fi: "klassiset, volyymi- ja hybridiripsienpidennykset, ripsien kestotaivutus sekä kulmien värjäys ja muotoilu",
     de: "Wimpernverlängerung (klassisch, Volumen und Hybrid), Wimpernlifting, Augenbrauen färben und formen",
+    pl: "przedłużanie rzęs (1:1, objętościowe i hybrydowe), lifting rzęs, henna i regulacja brwi",
   },
   "hair-salon": {
     vi: "cắt tóc, nhuộm, uốn, duỗi, phục hồi tóc và tạo kiểu",
     en: "haircuts, colouring, perms, hair treatments and styling",
     fi: "hiustenleikkaukset, värjäykset, permanentit, hiushoidot ja kampaukset",
     de: "Haarschnitte, Farbe, Dauerwelle, Haarpflege und Styling",
+    pl: "strzyżenie, koloryzacja, trwała, pielęgnacja i stylizacja włosów",
   },
   barber: {
     vi: "cắt tóc nam, fade, cạo râu và tỉa râu",
     en: "men's haircuts, fades, shaves and beard trims",
     fi: "miesten hiustenleikkaukset, häivytykset, parranajot ja partojen muotoilut",
     de: "Herrenhaarschnitte, Fades, Rasuren und Bartpflege",
+    pl: "strzyżenie męskie, fade, golenie i pielęgnacja brody",
   },
   "spa-massage": {
     vi: "massage toàn thân, massage chân, xông hơi và các liệu trình thư giãn",
     en: "full-body massage, foot massage, sauna and relaxing treatments",
     fi: "kokovartalohieronnat, jalkahieronnat, sauna ja rentouttavat hoidot",
     de: "Ganzkörpermassagen, Fußmassagen, Sauna und Entspannung",
+    pl: "masaż całego ciała, masaż stóp, sauna i zabiegi relaksacyjne",
   },
   skincare: {
     vi: "chăm sóc da mặt, trị mụn, peel da và cấp ẩm chuyên sâu",
     en: "facials, acne treatments, peels and deep hydration",
     fi: "kasvohoidot, aknehoidot, kuorinnat ja kosteuttavat hoidot",
     de: "Gesichtsbehandlungen, Aknebehandlungen, Peelings und intensive Feuchtigkeitspflege",
+    pl: "zabiegi na twarz, kuracje przeciwtrądzikowe, peelingi i głębokie nawilżanie",
   },
   makeup: {
     vi: "trang điểm cô dâu, dự tiệc và sự kiện",
     en: "bridal, party and event makeup",
     fi: "hää-, juhla- ja tapahtumameikit",
     de: "Braut-Make-up und Make-up für Feiern und Events",
+    pl: "makijaż ślubny, wieczorowy i okolicznościowy",
   },
   wellness: {
     vi: "các liệu trình chăm sóc sức khoẻ và thư giãn",
     en: "wellness and relaxation treatments",
     fi: "hyvinvointi- ja rentoutushoidot",
     de: "Wellness- und Entspannungsbehandlungen",
+    pl: "zabiegi wellness i relaksacyjne",
   },
 };
 
@@ -60,6 +68,7 @@ const GENERIC: Record<Lang, string> = {
   en: "nails, lashes, hair, spa, massage and skincare",
   fi: "kynnet, ripset, hiukset, spa, hieronta ja ihonhoito",
   de: "Nägel, Wimpern, Haare, Spa, Massage und Hautpflege",
+  pl: "paznokcie, rzęsy, włosy, spa, masaż i pielęgnacja skóry",
 };
 
 export interface SearchSeo {
@@ -82,7 +91,7 @@ export function searchSeo(params: {
   resultCount: number;
   fromPrice: string | null;
 }): SearchSeo {
-  const lang: Lang = params.locale === "vi" || params.locale === "fi" || params.locale === "de" ? params.locale : "en";
+  const lang: Lang = params.locale === "vi" || params.locale === "fi" || params.locale === "de" || params.locale === "pl" ? params.locale : "en";
   const cat = params.categoryName;
   const city = params.city;
   const hl = (params.categorySlug && HIGHLIGHTS[params.categorySlug]?.[lang]) || GENERIC[lang];
@@ -175,6 +184,35 @@ export function searchSeo(params: {
         {
           q: "Muss ich im Voraus bezahlen?",
           a: "In den meisten Salons können Sie vor Ort bezahlen. Die Zahlungsarten des Salons sehen Sie bei der Buchung.",
+        },
+      ],
+    };
+  }
+
+  if (lang === "pl") {
+    // The city stays in its basic form ("Paznokcie: Warszawa"), since every Polish name has its own ending.
+    const where = city ? `: ${city}` : "";
+    const h1 = params.q ? `Wyniki dla „${params.q}”${where}` : cat ? `${cat}${where}` : city ? `Salony i spa: ${city}` : "Znajdź salon lub spa w pobliżu";
+    return {
+      indexable,
+      h1,
+      title: params.q ? `Wyniki dla „${params.q}”${where} | VaraaAi` : `${cat ?? "Salony, spa i uroda"}${where} – porównaj ceny i rezerwuj online | VaraaAi`,
+      description: `Salony i spa${where}. Znajdziesz tu: ${hl}. Sprawdź ceny i opinie prawdziwych klientów i rezerwuj o każdej porze na VaraaAi.`,
+      intro: `Salony i spa na VaraaAi${where}. Znajdziesz tu: ${hl}. Porównaj cenniki, przeczytaj opinie klientów, którzy naprawdę byli na wizycie, i wybierz pracownika oraz wolny termin. Rezerwacja zajmuje kilka kliknięć, także poza godzinami otwarcia.`,
+      faq: [
+        {
+          q: "Jak umówić wizytę na VaraaAi?",
+          a: "Wybierz salon z listy, a potem usługę, pracownika i wolny termin. Wpisz swoje dane i potwierdź. Potwierdzenie przyjdzie od razu e-mailem. Wizytę możesz odwołać na swoim koncie, zgodnie z zasadami salonu.",
+        },
+        {
+          q: "Ile kosztuje wizyta?",
+          a: params.fromPrice
+            ? `Na VaraaAi ceny zaczynają się od około ${params.fromPrice}, zależnie od salonu i zabiegu. Każdy salon pokazuje pełny cennik przed rezerwacją.`
+            : "Ceny zależą od salonu i zabiegu. Każdy salon pokazuje pełny cennik przed rezerwacją.",
+        },
+        {
+          q: "Czy trzeba płacić z góry?",
+          a: "W większości salonów zapłacisz na miejscu. Metody płatności danego salonu zobaczysz podczas rezerwacji.",
         },
       ],
     };

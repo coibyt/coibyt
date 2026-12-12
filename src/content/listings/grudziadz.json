@@ -1,0 +1,233 @@
+[
+  {
+    "id": "instytut-urody-i-zdrowia-dama-med-grudziadz",
+    "name": "Instytut Urody i Zdrowia DAMA-MED",
+    "area": "grudziadz",
+    "address": "ul. Focha 20/2, 86-300 Grudziądz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://www.damamed.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.damamed.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.489632,
+    "lng": 18.748247,
+    "facebook": "https://www.facebook.com/206007842813035"
+  },
+  {
+    "id": "yasumi-grudziadz",
+    "name": "Yasumi",
+    "area": "grudziadz",
+    "address": "ul. Waryńskiego 32-36, 86-300 Grudziądz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://grudziadz.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/100854_yasumi-grudziadz_salon-kosmetyczny_22850_grudziadz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 693 611 802",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg podstawowy - twarz",
+        "amount": 360,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg rozszerzony - twarz",
+        "amount": 460,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Twarz zabieg podstawowy + mikrodermabrazja",
+        "amount": 260,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://grudziadz.yasumi.pl/cennik",
+    "sourceUrls": [
+      "https://grudziadz.yasumi.pl/",
+      "https://www.instagram.com/yasumi_polska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.485432,
+    "lng": 18.774229,
+    "facebook": "https://www.facebook.com/YasumiPolska",
+    "embed": false
+  },
+  {
+    "id": "secret-kosmetyka-laserowa-grudziadz",
+    "name": "Secret Kosmetyka Laserowa",
+    "area": "grudziadz",
+    "address": "al. 23 Stycznia 2, 86-300 Grudziądz",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.secret.net.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 537 241 556",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://secret.net.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.490425,
+    "lng": 18.746378,
+    "facebook": "https://www.facebook.com/Secret-Kosmetyka-Laserowa-1468253713294799"
+  },
+  {
+    "id": "kosmetikus-grudziadz",
+    "name": "Kosmetikus",
+    "area": "grudziadz",
+    "address": "ul. Wiktora Kulerskiego 11, 86-300 Grudziądz",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://podologia-grudziadz.pl/",
+    "bookingUrl": "https://saloner.pl/salon/gabinet-podologiczny-roza-rewienska/",
+    "bookingPlatform": "other",
+    "phone": "+48 720 777 262",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.podologia-grudziadz.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.452084,
+    "lng": 18.727459,
+    "facebook": "https://www.facebook.com/165141326997003",
+    "embed": true
+  },
+  {
+    "id": "dotyk-piekna-grudziadz",
+    "name": "Dotyk Piekna",
+    "area": "grudziadz",
+    "address": "ul. Długa 9, 86-300 Grudziądz",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://dotykpiekna.org/",
+    "bookingUrl": "https://booksy.com/pl-pl/260988_dotyk-piekna-strefa-urody-i-relaksu_masaz_22850_grudziadz?do=invite",
+    "bookingPlatform": "booksy",
+    "phone": "+48 538 101 342",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dotykpiekna.org/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.493092,
+    "lng": 18.749817,
+    "facebook": "https://www.facebook.com/133617059828116",
+    "embed": false
+  },
+  {
+    "id": "barber-grudziadz-pan-z-broda-grudziadz",
+    "name": "Barber Grudziądz - Pan z Brodą",
+    "area": "grudziadz",
+    "address": "ul. Groblowa 4, 86-300 Grudziądz",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.salonfryzurjustyna.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/106398_salon-fryzur-i-pielegnacji-justyna-zieba_fryzjer_22850_grudziadz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 56 642 11 10",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonfryzurjustyna.pl/",
+      "https://www.instagram.com/salon_fryzur_i_pielegnacji",
+      "https://www.tiktok.com/@salon_justyna_zieba"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.493732,
+    "lng": 18.751253,
+    "facebook": "https://www.facebook.com/SalonFryzurJustyna",
+    "embed": false
+  },
+  {
+    "id": "solankispa-geotermia-grudziadz",
+    "name": "SolankiSPA Geotermia Grudziądz",
+    "area": "grudziadz",
+    "address": "ul. Warszawska 36, 86-300 Grudziądz",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.geotermiagrudziadz.pl",
+    "bookingUrl": "https://booksy.com/pl-pl/361143_gabinet-masazu-basen-delfinek-strzemyk_masaz_22850_grudziadz",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż KOBIDO",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://geotermiagrudziadz.pl/fizjoterapia/cennik-fizjoterapii/",
+    "sourceUrls": [
+      "https://geotermiagrudziadz.pl/",
+      "https://www.instagram.com/geotermiagrudziadz",
+      "https://www.tiktok.com/@geotermiagrudziadz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.453228,
+    "lng": 18.791435,
+    "facebook": "https://www.facebook.com/geotermiagrudziadz",
+    "embed": false
+  },
+  {
+    "id": "rytual-grudziadz",
+    "name": "Rytuał Grudziądz",
+    "area": "grudziadz",
+    "address": "ul. Juliusza Słowackiego 2/5, 86-300 Grudziądz",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://rytualgrudziadz.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 795 384 388",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido- japoński lifting twarzy z tapingiem/ z pielęgnacją",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny z maską",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rytualgrudziadz.pl/cennik",
+    "sourceUrls": [
+      "https://www.rytualgrudziadz.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.497845,
+    "lng": 18.762033,
+    "facebook": "https://www.facebook.com/people/Rytuał-Grudziądz/61572080505080"
+  }
+]

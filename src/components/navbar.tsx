@@ -47,7 +47,7 @@ export async function Navbar() {
           ) : (
             <>
               <Link href="/auth/sign-in" className="btn-ghost whitespace-nowrap !px-3 sm:!px-5">
-                {t("signIn")}
+                {locale === "pl" ? <>Zaloguj<span className="hidden sm:inline">&nbsp;się</span></> : t("signIn")}
               </Link>
               <Link href="/auth/sign-up" className="btn-primary whitespace-nowrap !px-4 sm:!px-5">
                 {t("signUp")}

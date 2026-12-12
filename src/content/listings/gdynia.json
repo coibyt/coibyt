@@ -1,0 +1,1183 @@
+[
+  {
+    "id": "luxis-gabinet-kosmetologii-estetycznej-gdynia",
+    "name": "Luxis Gabinet Kosmetologii Estetycznej",
+    "area": "gdynia",
+    "address": "ul. Legionów 119B, 81-472 Gdynia",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.luxis.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/100634_luxis-gabinet-kosmetologii-estetycznej_salon-kosmetyczny_21029_gdynia",
+    "bookingPlatform": "booksy",
+    "phone": "+48 533 909 055",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://luxis.pl/",
+      "https://www.instagram.com/luxis.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.493576,
+    "lng": 18.541872,
+    "facebook": "https://www.facebook.com/LuxisGabinet",
+    "embed": false
+  },
+  {
+    "id": "laser-line-gabinet-kosmetologii-laserowej-gdynia",
+    "name": "Laser Line Gabinet Kosmetologii Laserowej",
+    "area": "gdynia",
+    "address": "ul. Mściwoja 10, 81-361 Gdynia",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://laserline.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 58 620 89 79",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://laserline.pl/",
+      "https://www.instagram.com/laserline.gdynia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.520031,
+    "lng": 18.537285,
+    "facebook": "https://www.facebook.com/laserlinegdynia"
+  },
+  {
+    "id": "kosmetyka-dermona-gdynia",
+    "name": "Kosmetyka DermOna",
+    "area": "gdynia",
+    "address": "ul. Legionów 107i/3U, 81-472 Gdynia",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.kosmetyka-dermona.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 665 267 667",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia igłowa - HYDRA BOOSTER",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetyka-dermona.pl/zabiegi-cennik",
+    "sourceUrls": [
+      "https://www.kosmetyka-dermona.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.496193,
+    "lng": 18.541262,
+    "facebook": "https://www.facebook.com/kosmetykaDermona"
+  },
+  {
+    "id": "vanity-day-spa-gdynia",
+    "name": "Vanity Day Spa",
+    "area": "gdynia",
+    "address": "ul. Żołnierzy I Armii Wojska Polskiego 26/1U, 81-383 Gdynia",
+    "services": [
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://vanityspa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 723 788 469",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vanityspa.pl/",
+      "https://www.instagram.com/vanity_day_spa_gdynia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.511665,
+    "lng": 18.544998,
+    "facebook": "https://www.facebook.com/VanityDaySpaGdynia"
+  },
+  {
+    "id": "yasumi-gdynia-instytut-zdrowia-i-urody-gdynia",
+    "name": "Yasumi Gdynia Instytut Zdrowia i Urody",
+    "area": "gdynia",
+    "address": "ul. Łużycka 1B, 81-537 Gdynia",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "https://gdynia.yasumi.pl/",
+    "bookingUrl": "https://04a1c339.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 510 742 429",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido Peptide",
+        "amount": 390,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gdynia.yasumi.pl/cennik",
+    "sourceUrls": [
+      "https://gdynia.yasumi.pl/",
+      "https://www.instagram.com/yasumi_gdynia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.496128,
+    "lng": 18.535072,
+    "facebook": "https://www.facebook.com/YasumiGdynia",
+    "embed": false
+  },
+  {
+    "id": "le-petit-spa-gdynia",
+    "name": "Le Petit Spa",
+    "area": "gdynia",
+    "address": "ul. Morska 151/1, 81-222 Gdynia",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.lepetitspa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lepetitspa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.531185,
+    "lng": 18.495211,
+    "facebook": "https://www.facebook.com/LePetitSpa"
+  },
+  {
+    "id": "centrum-urody-inaise-gdynia",
+    "name": "Centrum Urody Inaise",
+    "area": "gdynia",
+    "address": "ul. Mikołaja Kopernika 31A, 81-411 Gdynia",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.inaise.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 604 203 246",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling Chemiczny",
+        "amount": 300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://inaise.pl/",
+    "sourceUrls": [
+      "https://inaise.pl/",
+      "https://www.instagram.com/inaisecentrumurody"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.502403,
+    "lng": 18.543949,
+    "facebook": "https://www.facebook.com/centrumurodyinaise"
+  },
+  {
+    "id": "beautiful-skin-gdynia",
+    "name": "Beautiful Skin Gdynia",
+    "area": "gdynia",
+    "address": "ul. Świętojańska 55/10, 81-397 Gdynia",
+    "services": [
+      "salon-kosmetyczny",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.beautifulskin-gdynia.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/104605_instytut-urody-marzena-olszewska_inni_21029_gdynia",
+    "bookingPlatform": "booksy",
+    "phone": "+48 534 577 777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautifulskin-gdynia.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.514946,
+    "lng": 18.540907,
+    "facebook": "https://www.facebook.com/beautifulskinGdynia",
+    "embed": false
+  },
+  {
+    "id": "kosmetyka-bb-gdynia",
+    "name": "Kosmetyka BB",
+    "area": "gdynia",
+    "address": "ul. Sojowa 4 B/1, 81-589 Gdynia",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://kosmetyka-bb.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 519 819 103",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe (+ ampułka i maska)",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg relaksacyjno-odżywczy (+ masaż i algi)",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "CLARENA Zabieg nawilżający Hyaluron 3D",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetyka-bb.pl/",
+    "sourceUrls": [
+      "https://kosmetyka-bb.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.471493,
+    "lng": 18.468451,
+    "facebook": "https://www.facebook.com/663787320388595"
+  },
+  {
+    "id": "mana-day-spa-gdynia",
+    "name": "Mana Day Spa",
+    "area": "gdynia",
+    "address": "ul. Starodworcowa 1c, 81-575 Gdynia",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.manaspa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 48 504 44 40",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.manaspa.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.469059,
+    "lng": 18.501534,
+    "facebook": "https://www.facebook.com/pages/MANA-Day-Spa/167505359984557"
+  },
+  {
+    "id": "beauty-you-salon-kosmetyczny-gdynia",
+    "name": "Beauty You Salon Kosmetyczny",
+    "area": "gdynia",
+    "address": "ul. Admirała Józefa Unruga 74a, 81-001 Gdynia",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://www.beautyyou.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 669 549 049",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa + kw.hialuronowy",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg intensywnie nawilżający",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure żel + hybryda krótkie paznokcie",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie włosy krótkie",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie włosy średnie",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie włosy długie",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie maszynka",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie nożyczki",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Skin fade",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://beautyyou.com.pl/cennik/",
+    "sourceUrls": [
+      "http://beautyyou.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.553139,
+    "lng": 18.504381,
+    "facebook": "https://www.facebook.com/1475414676077065"
+  },
+  {
+    "id": "eco-salon-urody-styl-gdynia",
+    "name": "Eco Salon Urody Styl",
+    "area": "gdynia",
+    "address": "ul. Morska 27/2, 81-323 Gdynia",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://ecosalonurody.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 668 422 531",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ecosalonurody.com/",
+      "https://www.instagram.com/magdaszczudlinska.fryzjer",
+      "https://www.tiktok.com/@magdaszczudlinska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.521225,
+    "lng": 18.526388,
+    "facebook": "https://www.facebook.com/EcoSalonUrodyStyl"
+  },
+  {
+    "id": "salon-lusterko-gdynia",
+    "name": "Salon Lusterko",
+    "area": "gdynia",
+    "address": "ul. Generała Mariusza Zaruskiego 11/3U, 81-577 Gdynia",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.salonlusterko.pl/",
+    "bookingUrl": "https://5206a7ca.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 575 250 980",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonlusterko.pl/",
+      "https://www.instagram.com/salonlusterko"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.493717,
+    "lng": 18.432636,
+    "facebook": "https://www.facebook.com/salonlusterkogdynia",
+    "embed": false
+  },
+  {
+    "id": "yuko-beauty-lab-gdynia",
+    "name": "Yuko Beauty Lab",
+    "area": "gdynia",
+    "address": "ul. Wincentego Pola 27/1, 81-410 Gdynia",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz"
+    ],
+    "website": "http://www.yukobeautylab.pl/",
+    "bookingUrl": "https://yuko.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 509 644 062",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg na twarz",
+        "amount": 180,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "ZABIEG KOLAGENOWY LARENS Regeneracja, nawilżanie, ukojenie",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Medik 8 - zabieg nawilżająco - regenerujący",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure podstawowy bez malowania",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure podstawowy z malowaniem",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://yukobeautylab.pl/cennik/",
+    "sourceUrls": [
+      "https://yukobeautylab.pl/",
+      "https://www.instagram.com/yukobeautylab"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.50531,
+    "lng": 18.551434,
+    "facebook": "https://www.facebook.com/yukogdynia",
+    "embed": false
+  },
+  {
+    "id": "beauty-marine-gdynia",
+    "name": "Beauty Marine",
+    "area": "gdynia",
+    "address": "ul. Pułkownika Stanisława Dąbka 165/3, 81-167 Gdynia",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.beautymarine.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 667 111 668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautymarine.pl/",
+      "https://www.instagram.com/beauty.marine.gdynia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.553421,
+    "lng": 18.528164,
+    "facebook": "https://www.facebook.com/beautymarinegdynia"
+  },
+  {
+    "id": "lab-of-beauty-gdynia",
+    "name": "Lab Of Beauty",
+    "area": "gdynia",
+    "address": "ul. Węglowa 22/3, 81-341 Gdynia",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.labofbeauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 600 577 656",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://labofbeauty.pl/",
+      "https://www.instagram.com/labofbeautysalon",
+      "https://www.tiktok.com/@labofbeautygdynia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.525036,
+    "lng": 18.542801,
+    "facebook": "https://www.facebook.com/labofbeauty"
+  },
+  {
+    "id": "studio-urody-bell-gdynia",
+    "name": "Studio Urody BELL",
+    "area": "gdynia",
+    "address": "ul. Kartuska 5/1, 81-002 Gdynia",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.studiourodybell.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 502 369 043",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.studiourodybell.pl/",
+      "https://www.instagram.com/studiourodybell"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.543877,
+    "lng": 18.462183,
+    "facebook": "https://www.facebook.com/StudioUrBell"
+  },
+  {
+    "id": "beauty-complex-gdynia",
+    "name": "Beauty Complex Gdynia",
+    "area": "gdynia",
+    "address": "ul. Damroki 12, 81-572 Gdynia",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.beautycomplex.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/17077_beauty-complex_salon-kosmetyczny_21029_gdynia",
+    "bookingPlatform": "booksy",
+    "phone": "+48 507 366 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautycomplex.pl/",
+      "https://www.instagram.com/beautycomplex.gdynia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.467628,
+    "lng": 18.48448,
+    "facebook": "https://www.facebook.com/BeautyComplex",
+    "embed": false
+  },
+  {
+    "id": "parikardo-gdynia",
+    "name": "Parikardo",
+    "area": "gdynia",
+    "address": "ul. Ignacego Krasickiego 30, 81-377 Gdynia",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.parikardo.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja wielobarwna + c + m",
+        "amount": 340,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.parikardo.pl/pielegnacja-wlosow/cennik_uslug_fryzjerskich.htm",
+    "sourceUrls": [
+      "https://www.parikardo.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.509663,
+    "lng": 18.546034,
+    "facebook": "https://www.facebook.com/261246967330546"
+  },
+  {
+    "id": "maniabeauty-ambasada-piekna-gdynia",
+    "name": "ManiaBeauty Ambasada Piękna",
+    "area": "gdynia",
+    "address": "ul. Żwirki i Wigury 12, 81-394 Gdynia",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "https://www.maniabeauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.maniabeauty.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.515247,
+    "lng": 18.53775,
+    "facebook": "https://www.facebook.com/410384155501517"
+  },
+  {
+    "id": "barber-lounge-gdynia",
+    "name": "Barber Lounge Gdynia",
+    "area": "gdynia",
+    "address": "ul. Zygmunta Augusta 3a, 81-359 Gdynia",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://barberlounge.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 791 091 062",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barberlounge.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.52063,
+    "lng": 18.5404,
+    "facebook": "https://www.facebook.com/barberloungegdynia"
+  },
+  {
+    "id": "balwierz-barber-gdynia",
+    "name": "Balwierz Barber Gdynia",
+    "area": "gdynia",
+    "address": "ul. Świętojańska 81/2, 81-389 Gdynia",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://balwierzbarber.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/321891_balwierz-barber-gdynia_fryzjer_21029_gdynia",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://balwierzbarber.pl/",
+      "https://www.instagram.com/balwierzbarber_gdynia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.512386,
+    "lng": 18.539658,
+    "facebook": "https://www.facebook.com/profile.php?id=61583298935860",
+    "embed": false
+  },
+  {
+    "id": "hardcut-barber-gdynia",
+    "name": "Hardcut Barber Gdynia",
+    "area": "gdynia",
+    "address": "ul. Bydgoska 5/2 os. Silva Obok żabki, 81-322 Gdynia",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://hardcut.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/89673_hardcut-barber-gdynia_barber-shop_21029_gdynia",
+    "bookingPlatform": "booksy",
+    "phone": "+48 737 330 264",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie długich włosów",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hardcut.pl/",
+    "sourceUrls": [
+      "https://hardcut.pl/",
+      "https://www.instagram.com/hardcutbarbershopgdynia_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.508293,
+    "lng": 18.531536,
+    "facebook": "https://www.facebook.com/hardcutgdynia",
+    "embed": false
+  },
+  {
+    "id": "salon-masazu-gdynia",
+    "name": "Salon Masażu Gdynia",
+    "area": "gdynia",
+    "address": "ul. Władysława IV 51, 81-384 Gdynia",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://www.orientgdynia.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/111486_orient-gdynia_masaz_21029_gdynia",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://orientgdynia.pl/",
+      "https://www.instagram.com/orient.gdynia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.510807,
+    "lng": 18.537785,
+    "facebook": "https://www.facebook.com/orientgdynia",
+    "embed": false
+  },
+  {
+    "id": "manipura-twoje-centrum-masazu-gdynia",
+    "name": "Manipura Twoje Centrum Masażu",
+    "area": "gdynia",
+    "address": "ul. Warszawska 41/2, 81-309 Gdynia",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.manipura.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 505 402 550",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "MASAŻ SPORTOWY 60 min",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "MASAŻ SPORTOWY–POTRENINGOWY 60 min",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://manipura.com.pl/masaz-sportowy/",
+    "sourceUrls": [
+      "https://manipura.com.pl/",
+      "https://www.instagram.com/manipura_twoje_centrum_masazu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.515526,
+    "lng": 18.5313,
+    "facebook": "https://www.facebook.com/manipuraGdynia"
+  },
+  {
+    "id": "salathai-salon-masazu-tajskiego-spa-gdynia",
+    "name": "SalaThai Salon masażu tajskiego &Spa",
+    "area": "gdynia",
+    "address": "ul. Przebendowskich 16, 81-526 Gdynia",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://www.salathai.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/357710_sala-thai_masaz_21029_gdynia",
+    "bookingPlatform": "booksy",
+    "phone": "+48 790 815 566",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Tajski masaż Wojownik 1 h",
+        "amount": 290,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salathai.pl/tajski-masaz-wojownik,17,pl",
+    "sourceUrls": [
+      "https://salathai.pl/",
+      "https://www.instagram.com/salathai_salon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.476784,
+    "lng": 18.557083,
+    "facebook": "https://www.facebook.com/salathaisalon",
+    "embed": false
+  },
+  {
+    "id": "paracelsus-gdynia",
+    "name": "Paracelsus",
+    "area": "gdynia",
+    "address": "ul. Świętego Wojciecha 10, 81-347 Gdynia",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.paracelsus.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 58 621 07 95",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż 60 minut",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.paracelsus.pl/cennik/",
+    "sourceUrls": [
+      "https://www.paracelsus.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.523769,
+    "lng": 18.543947,
+    "facebook": "https://www.facebook.com/pg/GabinetParacelsus"
+  },
+  {
+    "id": "just-massage-salon-masazu-gdynia",
+    "name": "Just Massage Salon Masażu",
+    "area": "gdynia",
+    "address": "ul. Morska 15, 81-323 Gdynia",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://www.justmassage.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 500 329 841",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.justmassage.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.520344,
+    "lng": 18.52825,
+    "facebook": "https://www.facebook.com/180008011861548"
+  },
+  {
+    "id": "oneness-gdynia",
+    "name": "Oneness",
+    "area": "gdynia",
+    "address": "ul. Władysława IV 46, 81-395 Gdynia",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://oneness.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 667 724 777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://oneness.pl/",
+      "https://www.instagram.com/oneness.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.515602,
+    "lng": 18.537989,
+    "facebook": "https://www.facebook.com/onenesspoland"
+  },
+  {
+    "id": "studio-urody-fabryka-rzes-gdynia",
+    "name": "Studio Urody Fabryka Rzęs",
+    "area": "gdynia",
+    "address": "ul. Żołnierzy I Armii Wojska Polskiego 8/5, 81-383 Gdynia",
+    "services": [
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.fabrykarzes.pl/",
+    "bookingUrl": "https://www.moment.pl/fabryka-rzes",
+    "bookingPlatform": "moment",
+    "phone": "+48 508 100 688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.fabrykarzes.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.511059,
+    "lng": 18.540314,
+    "facebook": "https://www.facebook.com/109495970891901",
+    "embed": false
+  },
+  {
+    "id": "salon-fryzjerski-studio-vertigo-gdynia",
+    "name": "Salon fryzjerski Studio Vertigo Gdynia",
+    "area": "gdynia",
+    "address": "ul. Wielkokacka 4B, 81-611 Gdynia",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://www.studiovertigo.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 58 624 51 37",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiovertigo.pl/",
+      "https://www.instagram.com/salon_studio_vertigo_gdynia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.497643,
+    "lng": 18.509212,
+    "facebook": "https://www.facebook.com/studiovertigo.gdynia"
+  },
+  {
+    "id": "wyspa-stylizacji-gdynia",
+    "name": "Wyspa Stylizacji",
+    "area": "gdynia",
+    "address": "ul. Czeremchowa 2a, 81-040 Gdynia",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://wyspastylizacji.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 58 380 18 57",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://wyspastylizacji.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.536556,
+    "lng": 18.485092,
+    "facebook": "https://www.facebook.com/profile.php?id=100070765722615"
+  },
+  {
+    "id": "galeria-fryzur-gdynia",
+    "name": "Galeria Fryzur",
+    "area": "gdynia",
+    "address": "ul. Armii Krajowej 38, 81-001 Gdynia",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://galeriafryzur.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://galeriafryzur.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.517834,
+    "lng": 18.537762,
+    "facebook": "https://www.facebook.com/596360530516498"
+  },
+  {
+    "id": "le-pink-hair-and-beauty-gdynia",
+    "name": "Le Pink Hair and Beauty",
+    "area": "gdynia",
+    "address": "ul. Oliwkowa 29, 81-589 Gdynia",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://lepink.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 808 601",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lepink.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.470379,
+    "lng": 18.468826,
+    "facebook": "https://www.facebook.com/859433374076714"
+  },
+  {
+    "id": "stylizacja-wlosa-gdynia",
+    "name": "Stylizacja Włosa",
+    "area": "gdynia",
+    "address": "ul. Wittekówny 2/6, 81-177 Gdynia",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "barber-shop",
+      "makijaz"
+    ],
+    "website": "http://www.stylizacjawlosa.com.pl/",
+    "bookingUrl": "https://www.moment.pl/2gbgxa",
+    "bookingPlatform": "moment",
+    "phone": "+48 58 620 92 07",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.stylizacjawlosa.com.pl/",
+      "https://www.instagram.com/stylizacjawlosa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.549446,
+    "lng": 18.523338,
+    "facebook": "https://www.facebook.com/stylizacjawlosaagnieszkadziewulska",
+    "embed": false
+  },
+  {
+    "id": "nicola-hair-gdynia",
+    "name": "Nicola Hair",
+    "area": "gdynia",
+    "address": "ul. Podgórska 2, 81-166 Gdynia",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.nicola-hair.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 664 040 449",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie włosów",
+        "amount": 200,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.nicola-hair.pl/cennik/",
+    "sourceUrls": [
+      "https://www.nicola-hair.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.554123,
+    "lng": 18.499939,
+    "facebook": "https://www.facebook.com/Nicola-Hair-259484927886048"
+  },
+  {
+    "id": "stylovewlosy-gdynia",
+    "name": "styLOVEwłosy",
+    "area": "gdynia",
+    "address": "ul. Strzelców 1/U5, 81-586 Gdynia",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.stylovewlosy.pl/",
+    "bookingUrl": "https://www.moment.pl/stylovewlosy",
+    "bookingPlatform": "moment",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://stylovewlosy.pl/",
+      "https://www.instagram.com/stylovewlosygdynia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.475277,
+    "lng": 18.504463,
+    "facebook": "https://www.facebook.com/stylovewlosygdynia",
+    "embed": false
+  },
+  {
+    "id": "pomalowane-gdynia",
+    "name": "Pomalowane",
+    "area": "gdynia",
+    "address": "ul. Stanisława Filipkowskiego 20, 81-578 Gdynia",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.pomalowane.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 500 163 980",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://pomalowane.eu/",
+    "sourceUrls": [
+      "https://pomalowane.eu/",
+      "https://www.instagram.com/pomalowane_com",
+      "https://www.tiktok.com/@pomalowane_com"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.486111,
+    "lng": 18.427526,
+    "facebook": "https://www.facebook.com/profile.php?id=100083015784911"
+  },
+  {
+    "id": "nail-by-inna-gdynia",
+    "name": "Nail by Inna",
+    "area": "gdynia",
+    "address": "ul. Mściwoja 9/32, 81-361 Gdynia",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://nail-by-inna.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/247420_nail-by-inna-paznokcie-gdynia-manicure-pedicure_paznokcie_21029_gdynia",
+    "bookingPlatform": "booksy",
+    "phone": "+48 793 124 599",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Krótkie paznokcie 1 h 40 min",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Hybrydowy 1 h 40 min",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nail-by-inna.pl/",
+    "sourceUrls": [
+      "https://nail-by-inna.pl/",
+      "https://www.instagram.com/nail.by.inna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.520073,
+    "lng": 18.537766,
+    "facebook": "https://www.facebook.com/164426283428149",
+    "embed": false
+  }
+]

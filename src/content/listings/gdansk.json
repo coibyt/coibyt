@@ -1,0 +1,2498 @@
+[
+  {
+    "id": "five-senses-float-spa-garnizon-gdansk",
+    "name": "FIVE SENSES float spa Garnizon",
+    "area": "gdansk",
+    "address": "ul. Norwida 4, 80-280 Gdańsk",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://fivesenses.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 517 406 279",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido z tapingiem",
+        "amount": 370,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido z maską odżywczą",
+        "amount": 370,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fivesenses.pl/oferta/kobido/",
+    "sourceUrls": [
+      "https://fivesenses.pl/",
+      "https://www.instagram.com/fivesensesfloatspa",
+      "https://www.tiktok.com/@fivesensesfloatspa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.383621,
+    "lng": 18.591671,
+    "facebook": "https://www.facebook.com/fivesensesfloatspa"
+  },
+  {
+    "id": "moments-medica-spa-gdansk",
+    "name": "Moments Medica SPA",
+    "area": "gdansk",
+    "address": "ul. Myśliwska 33, 80-283 Gdańsk",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.momentsmedicaspa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 794 401 721",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg z MEZOTERAPIĄ BEZIGŁOWĄ Larens",
+        "amount": 390,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydra royal",
+        "amount": 500,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://momentsmedicaspa.pl/lista-zabiegow/",
+    "sourceUrls": [
+      "https://momentsmedicaspa.pl/",
+      "https://www.instagram.com/momentsmedicaspa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.351936,
+    "lng": 18.572063,
+    "facebook": "https://www.facebook.com/momentsmedicaspa"
+  },
+  {
+    "id": "mandala-float-studio-gdansk",
+    "name": "Mandala Float Studio",
+    "area": "gdansk",
+    "address": "ul. Rzeźnicka 2/69, 80-822 Gdańsk",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://www.mandalafloatstudio.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 784 071 025",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż klasyczny 60'",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny 60'",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mandalafloatstudio.com/oferta",
+    "sourceUrls": [
+      "https://www.mandalafloatstudio.com/",
+      "https://www.instagram.com/mandala_float_studio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.346035,
+    "lng": 18.648018,
+    "facebook": "https://www.facebook.com/mandalafloatstudio"
+  },
+  {
+    "id": "gabinet-kosmetyczny-violastudio-gdansk",
+    "name": "Gabinet kosmetyczny ViolaStudio",
+    "area": "gdansk",
+    "address": "ul. Obrońców Wybrzeża 9/7, 80-398 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.gabinet-violastudio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 664 561 985",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "NOWOŚĆ liftingujący masaż kobido",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg nawilżający z użyciem ultradźwięków",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe AquaSure H2 z substancjami odżywczymi",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gabinet-violastudio.pl/Cennik-pielegnacja-twarzy-gdansk.html",
+    "sourceUrls": [
+      "https://www.gabinet-violastudio.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.40934,
+    "lng": 18.596001,
+    "facebook": "https://www.facebook.com/makijazpermanentnyPaulaGesicka"
+  },
+  {
+    "id": "bliss-gdansk",
+    "name": "Bliss Gdańsk",
+    "area": "gdansk",
+    "address": "ul. Eugeniusza Węgrzyna 4/u3, 80-175 Gdańsk",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://bliss-gdansk.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/107149_bliss_salon-kosmetyczny_20383_gdansk",
+    "bookingPlatform": "booksy",
+    "phone": "+48 600 859 230",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bliss-gdansk.pl/",
+      "https://www.instagram.com/bliss_gdansk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.333214,
+    "lng": 18.567276,
+    "facebook": "https://www.facebook.com/327239604443906",
+    "embed": false
+  },
+  {
+    "id": "studio-urody-monaeliza-gdansk",
+    "name": "Studio Urody MonaEliza",
+    "area": "gdansk",
+    "address": "ul. Wodnika 44, 80-299 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "masaz"
+    ],
+    "website": "http://www.monaeliza.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 609 877 416",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe twarz",
+        "amount": 210,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe twarzy połączone z kwasami",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa twarzy",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure kosmetyczny z malowaniem lakierem klasycznym",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy O.P.I wzmocniony",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Kreatywne strzyżenie damskie",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja plus strzyżenie",
+        "amount": 280,
+        "from": true
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż klasyczny (60 min)",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż antycellulitowy (60 min)",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż sportowy (60 min)",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.monaeliza.pl/",
+    "sourceUrls": [
+      "https://www.monaeliza.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.422409,
+    "lng": 18.478321,
+    "facebook": "https://www.facebook.com/415895705254816"
+  },
+  {
+    "id": "beauty-studio-gdansk",
+    "name": "Beauty Studio",
+    "area": "gdansk",
+    "address": "ul. Zeusa 37 B, 80-299 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.beautystudio.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 602 120 202",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy kolor",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautystudio.com.pl/",
+    "sourceUrls": [
+      "https://beautystudio.com.pl/",
+      "https://www.instagram.com/beauty_studio_osowa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.424744,
+    "lng": 18.465694,
+    "facebook": "https://www.facebook.com/155182267941510"
+  },
+  {
+    "id": "gabinet-kosmetyczny-beata-gdansk",
+    "name": "Gabinet kosmetyczny Beata",
+    "area": "gdansk",
+    "address": "ul. Bolesława Krzywoustego 1B, 80-360 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.gabinetbeata.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 58 558 42 72",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.gabinetbeata.pl/",
+    "sourceUrls": [
+      "https://www.gabinetbeata.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.411751,
+    "lng": 18.572868,
+    "facebook": "https://www.facebook.com/1744322252459676"
+  },
+  {
+    "id": "petite-perle-gdansk",
+    "name": "Petite Perle",
+    "area": "gdansk",
+    "address": "ul. Maurycego Beniowskiego 51, 80-355 Gdańsk",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://petiteperle.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/105849_petite-perle_depilacja_20383_gdansk",
+    "bookingPlatform": "booksy",
+    "phone": "+48 608 030 894",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://petiteperle.pl/",
+      "https://www.instagram.com/petiteperlegdansk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.413975,
+    "lng": 18.575262,
+    "facebook": "https://www.facebook.com/SalonPetitePerle",
+    "embed": false
+  },
+  {
+    "id": "przystanek-relaksu-gdansk",
+    "name": "Przystanek Relaksu",
+    "area": "gdansk",
+    "address": "ul. Radarowa 8B, 80-298 Gdańsk",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.przystanekrelaksu.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/20758_przystanek-relaksu_salon-kosmetyczny_20383_gdansk",
+    "bookingPlatform": "booksy",
+    "phone": "+48 509 959 592",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydrate (nawodnienie)",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż twarzy z elementami Kobido",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://przystanekrelaksu.pl/kosmetologia-estetyczna/",
+    "sourceUrls": [
+      "https://przystanekrelaksu.pl/",
+      "https://www.instagram.com/przystanek_relaksu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.382256,
+    "lng": 18.487679,
+    "facebook": "https://www.facebook.com/192966010734028",
+    "embed": false
+  },
+  {
+    "id": "skinlab-gabinet-kosmetologii-gdansk",
+    "name": "SKINLAB Gabinet Kosmetologii",
+    "area": "gdansk",
+    "address": "ul. Mariana Hemara 2, 80-280 Gdańsk",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://skinlabgabinet.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 697 053 425",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://skinlabgabinet.com/",
+      "https://www.instagram.com/skinlab_joannamalekbaranowska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.383472,
+    "lng": 18.588493,
+    "facebook": "https://www.facebook.com/Skinlabgabinetjoannamalek"
+  },
+  {
+    "id": "abacosun-gdansk-orunia-gdansk",
+    "name": "Abacosun Gdansk Orunia",
+    "area": "gdansk",
+    "address": "ul. Generała Leopolda Okulickiego 2a/13 KOSMETYKA, 80-041 Gdańsk",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.abacosunorunia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 506 495 209",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.abacosunorunia.pl/",
+      "https://www.instagram.com/abacosun_orunia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.32481,
+    "lng": 18.611538,
+    "facebook": "https://www.facebook.com/Abacosun.Gdansk.Orunia"
+  },
+  {
+    "id": "gabinet-kosmetyczny-angel-of-beauty-gdansk",
+    "name": "Gabinet Kosmetyczny Angel of Beauty",
+    "area": "gdansk",
+    "address": "ul. Kołobrzeska 48/D, 80-391 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.angel-of-beauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 606 571 524",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 420,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg Podstawowy (Twarz)",
+        "amount": 275,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg Wzbogacony (Twarz)",
+        "amount": 378,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure zwykły lakier – kolor",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure O.P.I – kolor",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://angel-of-beauty.pl/cennik/",
+    "sourceUrls": [
+      "https://angel-of-beauty.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.405396,
+    "lng": 18.601667,
+    "facebook": "https://www.facebook.com/204313879700795"
+  },
+  {
+    "id": "studio-urody-sunset-gdansk",
+    "name": "Studio Urody Sunset",
+    "area": "gdansk",
+    "address": "ul. Marcowa 2/1a, 80-178 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer"
+    ],
+    "website": "https://www.studiourodysunset.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 729 997 249",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure z odżywką",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem / z hybrydą",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel + hybryda",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja jednolita",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja całościowa z refleksami",
+        "amount": 270,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Baleyage / Pasemka",
+        "amount": 320,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.studiourodysunset.pl/uslugi/",
+    "sourceUrls": [
+      "https://www.studiourodysunset.pl/",
+      "https://www.instagram.com/studiourodysunset"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.342468,
+    "lng": 18.507847,
+    "facebook": "https://www.facebook.com/2176043899289505"
+  },
+  {
+    "id": "gabinet-kosmetologii-ametyst-gdansk",
+    "name": "Gabinet Kosmetologii Ametyst",
+    "area": "gdansk",
+    "address": "ul. Ametystowa 6/1B, 80-180 Gdańsk",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://kosmetolog-gdansk.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 531 731 243",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetolog-gdansk.pl/",
+      "https://www.instagram.com/ametyst_alicjakorzeniecka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.311523,
+    "lng": 18.599438,
+    "facebook": "https://www.facebook.com/ametyst.gda"
+  },
+  {
+    "id": "studio-urody-as-gdansk",
+    "name": "Studio Urody AS",
+    "area": "gdansk",
+    "address": "ul. Ludwika Waryńskiego 13/2, 80-433 Gdańsk",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.as-uroda.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg bankietowy",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydra peel + maska",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://as-uroda.pl/",
+    "sourceUrls": [
+      "https://as-uroda.pl/",
+      "https://www.instagram.com/studiourodyas"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.38039,
+    "lng": 18.613548,
+    "facebook": "https://www.facebook.com/studiourodyasagnieszkaskubiszewska"
+  },
+  {
+    "id": "beauty-inn-gdansk",
+    "name": "Beauty Inn",
+    "area": "gdansk",
+    "address": "ul. Płowce 62, 80-153 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://www.beautyinn.pl/",
+    "bookingUrl": "http://beautyinn.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 792 033 034",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautyinn.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.356129,
+    "lng": 18.631336,
+    "facebook": "https://www.facebook.com/467522279954642",
+    "embed": false
+  },
+  {
+    "id": "margo-gdansk",
+    "name": "Margo",
+    "area": "gdansk",
+    "address": "ul. Asesora 74, 80-119 Gdańsk",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.margogdansk.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 510 582 087",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://margogdansk.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.340446,
+    "lng": 18.606253,
+    "facebook": "https://www.facebook.com/F.H.U.MargoGdansk"
+  },
+  {
+    "id": "holistyczny-salon-kosmetyczny-gracja-gdansk",
+    "name": "Holistyczny salon kosmetyczny Gracja",
+    "area": "gdansk",
+    "address": "ul. Olsztyńska 3B, 80-395 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.salon-gracja.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 304 565",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-gracja.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.405113,
+    "lng": 18.608204,
+    "facebook": "https://www.facebook.com/gracjakamilaklatt"
+  },
+  {
+    "id": "gabinet-kosmetyki-profesjonalnej-gdansk",
+    "name": "Gabinet Kosmetyki Profesjonalnej",
+    "area": "gdansk",
+    "address": "ul. Wojciecha Kętrzyńskiego 24, 80-376 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.gabinetmtusk.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 609 622 851",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Klasyczny zabieg oczyszczania (120 min)",
+        "amount": 270,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure (60 min)",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gabinetmtusk.pl/mtusk/cennik/",
+    "sourceUrls": [
+      "https://www.gabinetmtusk.pl/mtusk/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.4119,
+    "lng": 18.582911,
+    "facebook": "https://www.facebook.com/Gabinet-Kosmetyki-Profesjonalnej-Ma%C5%82gorzata-Tusk-197291476970983"
+  },
+  {
+    "id": "studio-papilio-gdansk",
+    "name": "Studio Papilio",
+    "area": "gdansk",
+    "address": "Targ Rybny 6, 80-838 Gdańsk",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.studiopapilio.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 503 851 187",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://studiopapilio.com/",
+      "https://www.instagram.com/papilionails"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.353062,
+    "lng": 18.657431,
+    "facebook": "https://www.facebook.com/papiliopaznokcie"
+  },
+  {
+    "id": "salon-urody-prestige-gdansk",
+    "name": "Salon Urody Prestige",
+    "area": "gdansk",
+    "address": "ul. Konrada Guderskiego 2C, 80-180 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://www.salonurodyprestige.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 58 322 04 84",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 170,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na naturalną płytkę",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci żelem",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja, 1 kolor",
+        "amount": 230,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Pasemka",
+        "amount": 360,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://salonurodyprestige.pl/cennik/",
+    "sourceUrls": [
+      "https://salonurodyprestige.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.31435,
+    "lng": 18.570219,
+    "facebook": "https://www.facebook.com/salonurodyprestigegdansk"
+  },
+  {
+    "id": "metamorphosis-gdansk",
+    "name": "Metamorphosis",
+    "area": "gdansk",
+    "address": "ul. Ignacego Krasickiego 9/2, 80-515 Gdańsk",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://permanentnygdansk.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 514 777 704",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://permanentnygdansk.pl/",
+      "https://www.instagram.com/metamorphosis_karolina_konkiel"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.406219,
+    "lng": 18.643011,
+    "facebook": "https://www.facebook.com/permanentnygdansk"
+  },
+  {
+    "id": "hathor-gdansk",
+    "name": "Hathor",
+    "area": "gdansk",
+    "address": "ul. Długie Ogrody 11, 80-754 Gdańsk",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.hathorkosmetyka.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/79165_hathor_salon-kosmetyczny_20383_gdansk",
+    "bookingPlatform": "booksy",
+    "phone": "+48 535 100 303",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hathorkosmetyka.pl/",
+      "https://www.instagram.com/hathor_gdansk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.34774,
+    "lng": 18.662394,
+    "facebook": "https://www.facebook.com/456307727906629",
+    "embed": false
+  },
+  {
+    "id": "metamorfozy-morena-gdansk",
+    "name": "Metamorfozy Morena",
+    "area": "gdansk",
+    "address": "ul. Raciborskiego 1A, 80-215 Gdańsk",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.metamorfozymorena.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 696 666 256",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja + sonoforeza + maska",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg nawilżający z kwasem hialuronowym",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg odżywczo-regenerujący",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://metamorfozymorena.pl/cennik",
+    "sourceUrls": [
+      "https://metamorfozymorena.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.362484,
+    "lng": 18.595938,
+    "facebook": "https://www.facebook.com/metamorfozymorena"
+  },
+  {
+    "id": "estetic-body-and-face-gdansk",
+    "name": "Estetic Body and Face",
+    "area": "gdansk",
+    "address": "al. Jana Pawła II 3A, 80-462 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "https://esteticbodyface.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 663 487 517",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://esteticbodyface.pl/",
+      "https://www.instagram.com/esteticbodyface.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.397095,
+    "lng": 18.603853,
+    "facebook": "https://www.facebook.com/esteticbodyfacepl"
+  },
+  {
+    "id": "studio-urody-gdansk",
+    "name": "Studio Urody",
+    "area": "gdansk",
+    "address": "ul. Wegi 22/2, 80-299 Gdańsk",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.galland.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 603 217 604",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.galland.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.426216,
+    "lng": 18.479887,
+    "facebook": "https://www.facebook.com/100348650155131"
+  },
+  {
+    "id": "gabinet-kosmetyczny-magiczny-kacik-gdansk",
+    "name": "Gabinet Kosmetyczny Magiczny Kącik",
+    "area": "gdansk",
+    "address": "ul. Dywizji Wołyńskiej 1 lok 8, 80-041 Gdańsk",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.magicznykacik.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.magicznykacik.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.324017,
+    "lng": 18.619158,
+    "facebook": "https://www.facebook.com/1413748875526665"
+  },
+  {
+    "id": "vanillia-gdansk",
+    "name": "Vanillia",
+    "area": "gdansk",
+    "address": "ul. Obrońców Wybrzeża 17/8, 80-398 Gdańsk",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.vanillia.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/106476_salon-vanillia_salon-kosmetyczny_20383_gdansk",
+    "bookingPlatform": "booksy",
+    "phone": "+48 668 148 168",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie na formie żelem z malowaniem hybrydą",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure żelowy",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy z bazą budującą",
+        "amount": 165,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny kwasem TCA z fenolem",
+        "amount": 700,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Autorski zabieg odżywczo-relaksacyjny",
+        "amount": 380,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "BASIC Mezoterapia mikroigłowa",
+        "amount": 650,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://vanillia.pl/cennik",
+    "sourceUrls": [
+      "https://vanillia.pl/",
+      "https://www.instagram.com/vanillia.gdansk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.410107,
+    "lng": 18.598593,
+    "facebook": "https://www.facebook.com/VanilliaGdansk",
+    "embed": false
+  },
+  {
+    "id": "dermanova-kosmetologia-gdansk",
+    "name": "Dermanova Kosmetologia",
+    "area": "gdansk",
+    "address": "al. Grunwaldzka 99/101, 80-244 Gdańsk",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://dermanowakosmetologia.pl/",
+    "bookingUrl": "http://dermanovakosmetologia.booksy.com/a",
+    "bookingPlatform": "booksy",
+    "phone": "+48 536 228 292",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż kobido + maska liftingujaca",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Liftingujący zabieg na twarz z elementami Kobido",
+        "amount": 230,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dermanowakosmetologia.pl/masaz-kobido/",
+    "sourceUrls": [
+      "https://dermanowakosmetologia.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.378727,
+    "lng": 18.606375,
+    "facebook": "https://www.facebook.com/DermanovaKosmetologia",
+    "embed": false
+  },
+  {
+    "id": "pracownia-izabelli-gdansk",
+    "name": "Pracownia Izabelli",
+    "area": "gdansk",
+    "address": "ul. Jabłoniowa 20, 80-175 Gdańsk",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.pracowniabyizabella.com/",
+    "bookingUrl": "https://www.moment.pl/pracownia-by-izabella",
+    "bookingPlatform": "moment",
+    "phone": "+48 793 682 411",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pracowniabyizabella.com/",
+      "https://www.instagram.com/pracowniabyizabella"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.332432,
+    "lng": 18.564695,
+    "facebook": "https://www.facebook.com/pracowniabyizabella",
+    "embed": false
+  },
+  {
+    "id": "nefer-salon-kosmetyczny-gdansk",
+    "name": "Nefer Salon kosmetyczny",
+    "area": "gdansk",
+    "address": "ul. Subisława 27C, 80-361 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.nefer3.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 746 334",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nefer3.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.420719,
+    "lng": 18.570736,
+    "facebook": "https://www.facebook.com/436098506507706"
+  },
+  {
+    "id": "seaside-beauty-instytut-urody-gdansk",
+    "name": "Seaside Beauty Instytut Urody",
+    "area": "gdansk",
+    "address": "ul. Sosnowa 7, 80-251 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://seasidebeauty.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/12354_seaside-beauty-magdalena-neubauer_salon-kosmetyczny_20383_gdansk",
+    "bookingPlatform": "booksy",
+    "phone": "+48 577 000 367",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling węglowy – Twarz",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Resurfacing + Peeling węglowy – Twarz",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa – Twarz",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.seasidebeauty.pl/cennik",
+    "sourceUrls": [
+      "https://www.seasidebeauty.pl/",
+      "https://www.instagram.com/seasidebeautykosmetologia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.377502,
+    "lng": 18.601027,
+    "facebook": "https://www.facebook.com/profile.php?id=100063765961661",
+    "embed": false
+  },
+  {
+    "id": "lady-beauty-gdansk",
+    "name": "Lady Beauty",
+    "area": "gdansk",
+    "address": "ul. Janusza Meissnera 11, 80-462 Gdańsk",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://lady-beauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 665 411 609",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lady-beauty.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.40168,
+    "lng": 18.605762,
+    "facebook": "https://www.facebook.com/LadyBeautyGdansk"
+  },
+  {
+    "id": "kacik-urody-gdansk",
+    "name": "Kącik Urody",
+    "area": "gdansk",
+    "address": "ul. Hynka 55, 80-465 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.kacikurody.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikro igłowa",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://kacikurody.com.pl/cennik/",
+    "sourceUrls": [
+      "http://kacikurody.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.388721,
+    "lng": 18.594629,
+    "facebook": "https://www.facebook.com/585918888170688"
+  },
+  {
+    "id": "maniabeauty-ambasada-piekna-gdansk",
+    "name": "ManiaBeauty Ambasada Piękna",
+    "area": "gdansk",
+    "address": "ul. Starowiejska 93/5, 80-534 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.maniabeauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.maniabeauty.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.4007,
+    "lng": 18.646828,
+    "facebook": "https://www.facebook.com/102534039574614"
+  },
+  {
+    "id": "sheeyes-gdansk",
+    "name": "SheEyes",
+    "area": "gdansk",
+    "address": "ul. Jasieńska 82, 80-175 Gdańsk",
+    "services": [
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.sheeyes.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 730 684 329",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sheeyes.pl/",
+      "https://www.instagram.com/sheeyes.stylizacja.oka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.346474,
+    "lng": 18.550938,
+    "facebook": "https://www.facebook.com/stylizacjaoka"
+  },
+  {
+    "id": "studio-kosmetyczne-perla-gdansk",
+    "name": "Studio Kosmetyczne Perła",
+    "area": "gdansk",
+    "address": "ul. Strzelców Karpackich 5 lok 21, 80-041 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://perla-studio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 797 144 915",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://perla-studio.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.323345,
+    "lng": 18.617168,
+    "facebook": "https://www.facebook.com/perlakosmetyka"
+  },
+  {
+    "id": "djk-zdrowie-i-uroda-gdansk",
+    "name": "DJK Zdrowie i Uroda",
+    "area": "gdansk",
+    "address": "ul. Kartuska 28/1a, 80-104 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://djkzdrowieiuroda.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 834 299",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia bezigłowa",
+        "amount": 220,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikro-igłowa (przy użyciu mezorollera)",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 170,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://djkzdrowieiuroda.pl/cennik/",
+    "sourceUrls": [
+      "https://djkzdrowieiuroda.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.350216,
+    "lng": 18.631708,
+    "facebook": "https://www.facebook.com/DJKzdrowieiuroda"
+  },
+  {
+    "id": "pani-hybrydowa-gdansk",
+    "name": "Pani Hybrydowa",
+    "area": "gdansk",
+    "address": "ul. Władysława Cieszyńskiego 38/28, 80-809 Gdańsk",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://panihybrydowa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/100360_pani-hybrydowa_paznokcie_20383_gdansk",
+    "bookingPlatform": "booksy",
+    "phone": "+48 691 820 298",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy/żelowy (paznokcie do opuszka)",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z malowaniem",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://panihybrydowa.pl/",
+    "sourceUrls": [
+      "https://panihybrydowa.pl/",
+      "https://www.instagram.com/panihybrydowa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.336941,
+    "lng": 18.612572,
+    "facebook": "https://www.facebook.com/PaniHybrydowaGdansk",
+    "embed": false
+  },
+  {
+    "id": "piekna-i-bestia-twoje-beauty-zone-gdansk",
+    "name": "Piękna i Bestia Twoje Beauty Zone",
+    "area": "gdansk",
+    "address": "ul. Tytusa Chałubińskiego 24, 80-807 Gdańsk",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "barber-shop",
+      "makijaz"
+    ],
+    "website": "https://pieknaibestia.zone/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 606 285 901",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy dla mężczyzn 55 min",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny + maska algowa 45 min",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarzy 1 godz",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy ( podstaw) 1 godz",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure mechaniczny 45 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure biologiczny 40 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja jednolita — włosy krótkie 2 godz",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja jednolita — włosy średnie (do ramion) 2 godz",
+        "amount": 290,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja jednolita — włosy długie 2 godz. 30 min",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie klasyczne męskie — maszynka 30 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż okolicznościowy (ślub, wesele, sesja) 1 godz. 30 min",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pieknaibestia.zone/cennik-uslug/",
+    "sourceUrls": [
+      "https://pieknaibestia.zone/",
+      "https://www.instagram.com/pieknaibestia.zone"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.341465,
+    "lng": 18.619108,
+    "facebook": "https://www.facebook.com/PieknaiBestia.Zone"
+  },
+  {
+    "id": "royal-s-hair-body-gdansk",
+    "name": "Royal's Hair&Body",
+    "area": "gdansk",
+    "address": "al. Grunwaldzka 82, 80-244 Gdańsk",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "barber-shop",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.salonroyals.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/99167_royal-s-hair-body_fryzjer_20383_gdansk?do=invite&utm_medium=merchant_customer_invite",
+    "bookingPlatform": "booksy",
+    "phone": "+48 504 544 855",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Balayage , ombre , sombre",
+        "amount": 399,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Hybrydowy NO GEL",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Tradycyjny + hybryda",
+        "amount": 169,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie FADE",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny + sonoforeza",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonroyals.pl/",
+    "sourceUrls": [
+      "https://salonroyals.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.377579,
+    "lng": 18.607327,
+    "facebook": "https://www.facebook.com/salonroyals",
+    "embed": false
+  },
+  {
+    "id": "prive-beauty-hair-gdansk",
+    "name": "Prive Beauty & Hair",
+    "area": "gdansk",
+    "address": "ul. Rajska 1, 80-850 Gdańsk",
+    "services": [
+      "fryzjer",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://prive-club.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 856 101",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://prive-club.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.356678,
+    "lng": 18.647354,
+    "facebook": "https://www.facebook.com/491503684202607"
+  },
+  {
+    "id": "hair-design-salon-fryzjerski-gdansk",
+    "name": "Hair Design Salon Fryzjerski",
+    "area": "gdansk",
+    "address": "al. Grunwaldzka 43, 80-241 Gdańsk",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.hairdesignsk.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 507 830 228",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Sombre / balayage",
+        "amount": 320,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Air touch odrost",
+        "amount": 560,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hairdesignsk.pl/pricing-list/",
+    "sourceUrls": [
+      "https://hairdesignsk.pl/",
+      "https://www.instagram.com/hairdesigngdansk",
+      "https://www.tiktok.com/@hairdesigngdansk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.376583,
+    "lng": 18.612621,
+    "facebook": "https://www.facebook.com/hairdesignsalonfryzjerski"
+  },
+  {
+    "id": "salon-fryzjerski-gdansk",
+    "name": "Salon fryzjerski",
+    "area": "gdansk",
+    "address": "ul. Konstantego Bergiela 10a/17, 80-180 Gdańsk",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://salonfryzjerskiqueens.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 503 033 654",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonfryzjerskiqueens.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.318413,
+    "lng": 18.582565,
+    "facebook": "https://www.facebook.com/108642065475303"
+  },
+  {
+    "id": "underground-fryzjerstwo-kreatywne-gdansk",
+    "name": "Underground Fryzjerstwo Kreatywne",
+    "area": "gdansk",
+    "address": "ul. Letnia 9, 80-739 Gdańsk",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://jonaszpulchny.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 502 911 788",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie z myciem",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://jonaszpulchny.pl/index.php/oferta/fryzjerstwo-meskie",
+    "sourceUrls": [
+      "https://jonaszpulchny.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.338535,
+    "lng": 18.671329,
+    "facebook": "https://www.facebook.com/UndergroundJonaszPulchny"
+  },
+  {
+    "id": "angee-salon-fryzur-gdansk",
+    "name": "Angee Salon Fryzur",
+    "area": "gdansk",
+    "address": "ul. Marszałka Ferdynanda Focha 7/1, 80-156 Gdańsk",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://angeesalon.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 506 116 120",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Farba + refleksy",
+        "amount": 230,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Balayage",
+        "amount": 240,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://angeesalon.pl/",
+    "sourceUrls": [
+      "http://angeesalon.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.358242,
+    "lng": 18.627398,
+    "facebook": "https://www.facebook.com/angeesalongdansk"
+  },
+  {
+    "id": "hair4you-gdansk",
+    "name": "Hair4You",
+    "area": "gdansk",
+    "address": "ul. Kartuska 320a, 80-125 Gdańsk",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.hair4you.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 516 545 408",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hair4you.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.338223,
+    "lng": 18.575005,
+    "facebook": "https://www.facebook.com/hair4youPL"
+  },
+  {
+    "id": "extra-fryzjer-gdansk",
+    "name": "Extra Fryzjer",
+    "area": "gdansk",
+    "address": "ul. Szeroka 119/120, 80-835 Gdańsk",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.extrafryzjer.pl/",
+    "bookingUrl": "https://extrafryzjer2.booksy.com/a",
+    "bookingPlatform": "booksy",
+    "phone": "+48 600 733 443",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.extrafryzjer.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.351738,
+    "lng": 18.651358,
+    "facebook": "https://www.facebook.com/105988844644162",
+    "embed": false
+  },
+  {
+    "id": "lamerie-salony-fryzjerskie-i-fryzjer-gdansk-letnic-gdansk",
+    "name": "LAMÉRIE Salony Fryzjerskie I Fryzjer Gdańsk Letnica",
+    "area": "gdansk",
+    "address": "ul. Starowiejska 60/111, 80-534 Gdańsk",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://lamerie-salony-fryzjerskie.localo.site/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 538 957 870",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lamerie-salony-fryzjerskie.localo.site/",
+      "https://www.instagram.com/lameriepolska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.395695,
+    "lng": 18.645851
+  },
+  {
+    "id": "mm-salon-fryzjersko-gdansk",
+    "name": "MM Salon fryzjersko",
+    "area": "gdansk",
+    "address": "ul. Śląska 30, 80-389 Gdańsk",
+    "services": [
+      "fryzjer",
+      "barber-shop",
+      "salon-kosmetyczny",
+      "makijaz"
+    ],
+    "website": "http://www.mmsalon.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 58 558 48 37",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie maszynką",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg odżywczy z algami",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż dzienny",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż wieczorowy",
+        "amount": 150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://mmsalon.pl/cennik/",
+    "sourceUrls": [
+      "https://mmsalon.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.407314,
+    "lng": 18.577482,
+    "facebook": "https://www.facebook.com/905120512854334"
+  },
+  {
+    "id": "barbershop-meskie-zaciecie-morena-gdansk",
+    "name": "Barbershop Męskie Zacięcie Morena",
+    "area": "gdansk",
+    "address": "ul. Myśliwska 61/u6, 80-283 Gdańsk",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.barbershopmeskiezaciecie.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 796 665 551",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie Męskie",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://barbershopmeskiezaciecie.pl/cennik",
+    "sourceUrls": [
+      "https://barbershopmeskiezaciecie.pl/",
+      "https://www.instagram.com/barbershop_meskie_zaciecie_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.350147,
+    "lng": 18.558979,
+    "facebook": "https://www.facebook.com/barbershopmeskiezaciecie"
+  },
+  {
+    "id": "love-hair-barber-shop-gdansk",
+    "name": "Love Hair & Barber Shop",
+    "area": "gdansk",
+    "address": "ul. Rakoczego 9/U6, 80-288 Gdańsk",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://lovehairbarbershop.pl/",
+    "bookingUrl": "https://lovehairbarber.booksy.com/k",
+    "bookingPlatform": "booksy",
+    "phone": "+48 730 000 457",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lovehairbarbershop.pl/",
+      "https://www.instagram.com/lovehairbarbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.358238,
+    "lng": 18.580818,
+    "facebook": "https://www.facebook.com/1436855883090448",
+    "embed": false
+  },
+  {
+    "id": "retro-atelier-gdansk",
+    "name": "Retro Atelier",
+    "area": "gdansk",
+    "address": "ul. Stanisława Wyspiańskiego 20, 80-434 Gdańsk",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.retroatelier.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 445 690",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.retroatelier.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.379745,
+    "lng": 18.616463,
+    "facebook": "https://www.facebook.com/pages/Retro-Atelier/187098874646174"
+  },
+  {
+    "id": "dalia-gdansk",
+    "name": "Dalia",
+    "area": "gdansk",
+    "address": "ul. Kartuska 33, 80-103 Gdańsk",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.salonydalia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 58 302 10 92",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie ze stylizacją",
+        "amount": 99,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja 10 minut",
+        "amount": 220,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja, rozjaśnianie",
+        "amount": 220,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 68,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Utwardzenie paznokci żelem",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny z maską łagodzącą",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny z maską łagodzącą + sonoforeza",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 170,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.gdanskfryzjer.pl/kolobrzeska",
+    "sourceUrls": [
+      "https://www.gdanskfryzjer.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.350418,
+    "lng": 18.630465,
+    "facebook": "https://www.facebook.com/1761383607471899"
+  },
+  {
+    "id": "men-ska-sprawa-gdansk",
+    "name": "MEN'Ska Sprawa",
+    "area": "gdansk",
+    "address": "ul. Podchorążych 8, 80-298 Gdańsk",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://www.menskasprawa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 576 119 800",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.menskasprawa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.377762,
+    "lng": 18.505566,
+    "facebook": "https://www.facebook.com/menskasprawa"
+  },
+  {
+    "id": "patriot-barber-gdansk",
+    "name": "Patriot Barber",
+    "area": "gdansk",
+    "address": "ul. Powstańców Warszawskich 23/1, 80-152 Gdańsk",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.PATRIOTBARBER.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/173765_patriot-barber-gdansk_barber-shop_20383_gdansk",
+    "bookingPlatform": "booksy",
+    "phone": "+48 602 507 508",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.PATRIOTBARBER.pl/",
+      "https://www.instagram.com/patriot_barber__"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.354755,
+    "lng": 18.63179,
+    "facebook": "https://www.facebook.com/people/Patriot-Barber/100089376696645",
+    "embed": false
+  },
+  {
+    "id": "lion-s-barber-gdansk",
+    "name": "Lion's Barber",
+    "area": "gdansk",
+    "address": "ul. Płocka 2/3, 80-180 Gdańsk",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://lionsbarber.com.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/281874_lions-barber_barber-shop_20383_gdansk",
+    "bookingPlatform": "booksy",
+    "phone": "+48 537 035 199",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie samymi nożyczkami z myciem głowy i stylizacją",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lionsbarber.com.pl/cennik.html",
+    "sourceUrls": [
+      "https://lionsbarber.com.pl/",
+      "https://www.instagram.com/lion.s.barber"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.328011,
+    "lng": 18.596104,
+    "facebook": "https://www.facebook.com/profile.php?id=61579939254870",
+    "embed": false
+  },
+  {
+    "id": "studio-3-gdansk",
+    "name": "Studio 3",
+    "area": "gdansk",
+    "address": "ul. Bolesława Krzywoustego 1, 80-360 Gdańsk",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://studio-3.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 58 552 04 17",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studio-3.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.411602,
+    "lng": 18.572601,
+    "facebook": "https://www.facebook.com/Studio-3-salon-faryzjerski-101479891810048"
+  },
+  {
+    "id": "mani-more-gdansk",
+    "name": "Mani & More",
+    "area": "gdansk",
+    "address": "ul. Żwirki i Wigury 4/17, 80-463 Gdańsk",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://manimore.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 884 260 280",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy kolor",
+        "amount": 145,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://manimore.pl/uslugi/",
+    "sourceUrls": [
+      "https://manimore.pl/",
+      "https://www.instagram.com/manimore_pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.390835,
+    "lng": 18.609446,
+    "facebook": "https://www.facebook.com/manimorePL"
+  },
+  {
+    "id": "quanti-nails-gdansk",
+    "name": "Quanti Nails",
+    "area": "gdansk",
+    "address": "ul. Letnicka 1D, 80-536 Gdańsk",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.quanti.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 789 759 713",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Wzmocnienie naturalnej płytki paznokci",
+        "amount": 140,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.quanti.pl/",
+    "sourceUrls": [
+      "https://www.quanti.pl/",
+      "https://www.instagram.com/quanti_nails",
+      "https://www.tiktok.com/@quantinails"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.398506,
+    "lng": 18.64609,
+    "facebook": "https://www.facebook.com/QuantiNails"
+  },
+  {
+    "id": "bali-spa-gdansk",
+    "name": "Bali Spa",
+    "area": "gdansk",
+    "address": "ul. Szeroka 42/43, 80-835 Gdańsk",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://balispa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 517 088 808",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.balispa.pl/",
+      "https://www.instagram.com/balispa.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.350979,
+    "lng": 18.654627,
+    "facebook": "https://www.facebook.com/indonesianmassage"
+  },
+  {
+    "id": "przystanek-odnowa-gdansk",
+    "name": "Przystanek Odnowa",
+    "area": "gdansk",
+    "address": "ul. Św. Brata Alberta 28/3u, 80-298 Gdańsk",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.przystanekodnowa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/124998_przystanek-odnowa_salon-kosmetyczny_20383_gdansk",
+    "bookingPlatform": "booksy",
+    "phone": "+48 731 138 586",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż autorski 60 min",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż świecą 60 min",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż masełkiem czekoladowym 60 min",
+        "amount": 210,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido 75 min",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne 105 min",
+        "amount": 260,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Delikatne oczyszczanie, które odświeża i nawilża skórę. 75 min",
+        "amount": 300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://przystanekodnowa.pl/cennik",
+    "sourceUrls": [
+      "https://przystanekodnowa.pl/",
+      "https://www.instagram.com/przystanekodnowa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.354832,
+    "lng": 18.503239,
+    "facebook": "https://www.facebook.com/przystanekodnowa",
+    "embed": false
+  },
+  {
+    "id": "gosia-gabinet-kosmetyki-i-masazu-gdansk",
+    "name": "Gosia. Gabinet kosmetyki i masażu",
+    "area": "gdansk",
+    "address": "ul. Pilotów 3/2, 80-460 Gdańsk",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.salongosia.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Opiłowanie paznokci",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Hybrydowy",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie + mikrodermabrazja",
+        "amount": 270,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie",
+        "amount": 520,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.salongosia.net/nasze-uslugi",
+    "sourceUrls": [
+      "http://www.salongosia.net/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.392197,
+    "lng": 18.596426,
+    "facebook": "https://www.facebook.com/Gabinet-Kosmetyczny-GOSIA-zaspa-106988104661361"
+  },
+  {
+    "id": "zmasowane-dobro-gdansk",
+    "name": "Zmasowane Dobro",
+    "area": "gdansk",
+    "address": "ul. Michała Glinki 19/5, 80-271 Gdańsk",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://masaz-gdansk.pl/",
+    "bookingUrl": "https://zmasowanedobro.booksy.com/h",
+    "bookingPlatform": "booksy",
+    "phone": "+48 514 312 977",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masaz-gdansk.pl/",
+      "https://www.instagram.com/zmasowane.dobro.gdansk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.387245,
+    "lng": 18.57914,
+    "facebook": "https://www.facebook.com/%20zmasowanedobro",
+    "embed": false
+  },
+  {
+    "id": "sayang-massage-day-spa-gdansk",
+    "name": "Sayang Massage & Day Spa",
+    "area": "gdansk",
+    "address": "ul. Prezydenta Lecha Kaczyńskiego 31/U4, 80-365 Gdańsk",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.sayang-massage.pl/",
+    "bookingUrl": "http://sayangmassage.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 880 860 554",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sayang.pl/",
+      "https://www.instagram.com/sayang_massage"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.409935,
+    "lng": 18.605114,
+    "facebook": "https://www.facebook.com/profile.php?id=61569768843148",
+    "embed": false
+  },
+  {
+    "id": "bali-thai-massage-gdansk",
+    "name": "Bali & Thai massage",
+    "area": "gdansk",
+    "address": "ul. Karola Szymanowskiego 12, 80-280 Gdańsk",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://balithaimassage.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 731 987 778",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://balithaimassage.pl",
+      "https://www.instagram.com/bali.thaimassage"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.384186,
+    "lng": 18.589237,
+    "facebook": "https://www.facebook.com/profile.php?id=100092897111691"
+  },
+  {
+    "id": "gabinet-masazu-delena-gdansk",
+    "name": "Gabinet Masażu Delena",
+    "area": "gdansk",
+    "address": "ul. Generała Józefa Fiszera 14, 80-229 Gdańsk",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.masaz-line.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/122919_salon-masazu-i-odnowy-naturalnej-masaz-line-katia-hryhorieva_masaz_20383_gdansk",
+    "bookingPlatform": "booksy",
+    "phone": "+48 509 701 700",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masaz-line.pl/",
+      "https://www.instagram.com/katiahryhorieva_masazline"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.372677,
+    "lng": 18.615128,
+    "facebook": "https://www.facebook.com/katiahryhorievamasazline",
+    "embed": false
+  },
+  {
+    "id": "mr-dlugosz-barbershop-gdansk-wrzeszcz-gdansk",
+    "name": "Mr.Długosz Barbershop - Gdańsk Wrzeszcz",
+    "area": "gdansk",
+    "address": "al. Grunwaldzka 6/2, 80-236 Gdańsk",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://mrdlugoszbarbershop-gdansk.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 737 172 214",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mrdlugoszbarbershop-gdansk.pl/",
+      "https://www.instagram.com/mr.dlugosz_barbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.374676,
+    "lng": 18.619326,
+    "facebook": "https://www.facebook.com/365665913285690"
+  },
+  {
+    "id": "fryzjer-gdansk",
+    "name": "Fryzjer Gdańsk",
+    "area": "gdansk",
+    "address": "ul. Igielnicka 4, 80-884 Gdańsk",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://www.fryzjerkagdansk.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 516 480 484",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fryzjerkagdansk.pl/",
+      "https://www.instagram.com/irenafryzjerka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.353943,
+    "lng": 18.653969,
+    "facebook": "https://www.facebook.com/FryzjerGdanskStudioFryzjerskie"
+  }
+]

@@ -1,0 +1,1943 @@
+[
+  {
+    "id": "strefa-kosmetologii-profesjonalnej-szczecin",
+    "name": "Strefa Kosmetologii Profesjonalnej",
+    "area": "szczecin",
+    "address": "ul. Pomarańczowa 1, 70-781 Szczecin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.strefakosmetologii.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/104549_strefa-kosmetologii-profesjonalnej_inni_18078_szczecin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 669 364 488",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Liftingujący masaż twarzy Kobido – 80 min",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kwasowy BioRePeel – 40 min",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kwasowy Recovery – 60 min",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybdrydowy – 80 min",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Opracowanie paznokci – 30 min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure – 50 min",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Stylizacja rzęs – przedłużanie metodą 1:1 – 120 min",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Stylizacja rzęs – przedłużanie metodą 2:1 – 120 min",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Stylizacja rzęs – przedłużanie metodą 3:1 – 120 min",
+        "amount": 210,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.strefakosmetologii.pl/cennik",
+    "sourceUrls": [
+      "https://www.strefakosmetologii.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.368351,
+    "lng": 14.657243,
+    "facebook": "https://www.facebook.com/Strefa-Kosmetologii-Profesjonalnej-295104764541254",
+    "embed": false
+  },
+  {
+    "id": "yasumi-szczecin",
+    "name": "Yasumi Szczecin",
+    "area": "szczecin",
+    "address": "ul. Staromłyńska 19, 70-561 Szczecin",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://szczecin.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/103704_yasumi-szczecin_salon-kosmetyczny_18078_szczecin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 733 338 675",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://szczecin.yasumi.pl/",
+      "https://www.instagram.com/yasumi_szczecin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.426437,
+    "lng": 14.554735,
+    "facebook": "https://www.facebook.com/YasumiSzczecin",
+    "embed": false
+  },
+  {
+    "id": "aesthetic-ideale-szczecin",
+    "name": "Aesthetic Ideale",
+    "area": "szczecin",
+    "address": "al. Wyzwolenia 119/2, 71-432 Szczecin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.aestheticideale.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 884 666 438",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Egzosomy Exoxe + mezoterapia mikroigłowa medyczna, twarz",
+        "amount": 700,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny bez malowania",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z malowaniem",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy kolor",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://aestheticideale.com/cennik/",
+    "sourceUrls": [
+      "https://aestheticideale.com/",
+      "https://www.instagram.com/aestheticidealeszczecin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.443996,
+    "lng": 14.544593,
+    "facebook": "https://www.facebook.com/people/Aesthetic-Ideale/100063749852169"
+  },
+  {
+    "id": "masi-szczecin",
+    "name": "MASI",
+    "area": "szczecin",
+    "address": "ul. Wielka Odrzańska 30, 70-535 Szczecin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://masi.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 534 224 229",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masi.com.pl/",
+      "https://www.instagram.com/masi_szczecin",
+      "https://www.tiktok.com/@masi_szczecin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.423477,
+    "lng": 14.560041,
+    "facebook": "https://www.facebook.com/MASI-445259808933857"
+  },
+  {
+    "id": "rosso-beauty-szczecin",
+    "name": "Rosso Beauty",
+    "area": "szczecin",
+    "address": "ul. Leopolda Okulickiego 47, 71-030 Szczecin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.rosso-beauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 514 365 113",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe Zemits",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja tlenowa",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż KOBIDO",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na naturalnej płytce",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na formie",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs metodą 1:1",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs metodą Volume 2D/3D",
+        "amount": 170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rosso-beauty.pl/cennik/",
+    "sourceUrls": [
+      "https://rosso-beauty.pl/",
+      "https://www.instagram.com/rossobeautyszczecin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.421516,
+    "lng": 14.492484,
+    "facebook": "https://www.facebook.com/p/Rosso-Beauty-Kosmetyka-Med-Estetyczna-Fryzjerstwo-Opalanie-natryskowe-100045936169680"
+  },
+  {
+    "id": "strefa-skory-szczecin",
+    "name": "Strefa Skory",
+    "area": "szczecin",
+    "address": "ul. Mazurska 44, 70-416 Szczecin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.strefaskory.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 737 888 706",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.strefaskory.com/",
+      "https://www.tiktok.com/@kompascom"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.431423,
+    "lng": 14.551205,
+    "facebook": "https://www.facebook.com/109099004557364"
+  },
+  {
+    "id": "la-fiori-szczecin",
+    "name": "La Fiori",
+    "area": "szczecin",
+    "address": "ul. Eugeniusza Kwiatkowskiego 1A/6, 71-004 Szczecin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://la-fiori.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 695 426 720",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://la-fiori.pl/",
+      "https://www.instagram.com/lafiorigabinet"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.397343,
+    "lng": 14.493831,
+    "facebook": "https://www.facebook.com/lafiorigabinet"
+  },
+  {
+    "id": "viktoria-beauty-studio-urody-szczecin",
+    "name": "Viktoria Beauty Studio Urody",
+    "area": "szczecin",
+    "address": "ul. Południowa 18, 71-001 Szczecin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "fryzjer",
+      "barber-shop",
+      "masaz"
+    ],
+    "website": "http://viktoriabeauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 888 588 599",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling węglowy",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabiegi oczyszczające + Peeling węglowy",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabiegi odżywcze",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny damski",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs MEGA VOLUME",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja jednolita wł. Średnie",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Ombre/sombre/Baleyage + rozjaśnianie wŁ. Średnie",
+        "amount": 700,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Pasemka wł. Średnie",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie EXPRESS 15 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów więcj niż 15cm",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://viktoriabeauty.pl/index.php/oferta-cennik/",
+    "sourceUrls": [
+      "http://viktoriabeauty.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.39365,
+    "lng": 14.501336,
+    "facebook": "https://www.facebook.com/beauty.from.ukraine"
+  },
+  {
+    "id": "la-beauty-szczecin",
+    "name": "LA Beauty",
+    "area": "szczecin",
+    "address": "pl. Brama Portowa 1, 70-225 Szczecin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.klinikala.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 608 628 701",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://klinikala.pl/",
+      "https://www.instagram.com/klinikalabeauty"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.424351,
+    "lng": 14.550467,
+    "facebook": "https://www.facebook.com/klinikalabeauty"
+  },
+  {
+    "id": "e-m-kosmetologia-szczecin",
+    "name": "E.M. Kosmetologia",
+    "area": "szczecin",
+    "address": "ul. Leszczynowa 23, 70-766 Szczecin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.emkosmetologia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 697 580 099",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.emkosmetologia.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.383362,
+    "lng": 14.632921,
+    "facebook": "https://www.facebook.com/514578741991560"
+  },
+  {
+    "id": "enklawa-day-spa-szczecin",
+    "name": "Enklawa Day Spa",
+    "area": "szczecin",
+    "address": "al. Wojska Polskiego 40 lok 2, 70-470 Szczecin",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.enklawa-institute.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 503 139 369",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Geneo Balance z oczyszczaniem manualnym",
+        "amount": 460,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oxybrazja z oczyszczaniem manualnym twarz",
+        "amount": 400,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://enklawa-institute.pl/cennik/",
+    "sourceUrls": [
+      "https://enklawa-institute.pl/",
+      "https://www.instagram.com/enklawa_institute"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.430195,
+    "lng": 14.542114,
+    "facebook": "https://www.facebook.com/dermalogicaszczecin"
+  },
+  {
+    "id": "beauty-salon-spa-cosmetica-rosa-szczecin",
+    "name": "Beauty Salon Spa Cosmetica Rosa",
+    "area": "szczecin",
+    "address": "ul. Wielkopolska 27, 70-451 Szczecin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.spaszczecin.com/",
+    "bookingUrl": "https://booksy.com/pl-pl/12744_cosmetica-rosa_salon-kosmetyczny_18078_szczecin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 510 105 340",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg łączony z mezoterapią mikroigłową",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://spaszczecin.com/cennik/",
+    "sourceUrls": [
+      "https://spaszczecin.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.434776,
+    "lng": 14.542727,
+    "facebook": "https://www.facebook.com/322170227873315",
+    "embed": false
+  },
+  {
+    "id": "studio-urody-ego-szczecin",
+    "name": "Studio Urody Ego Szczecin",
+    "area": "szczecin",
+    "address": "ul. Świętego Wojciecha 2, 70-400 Szczecin",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.studiourodyego.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 91 851 10 12",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie nożyczkami termo cut",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 260,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiourodyego.pl/cennik/",
+    "sourceUrls": [
+      "https://studiourodyego.pl/",
+      "https://www.instagram.com/studio_urody_ego"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.426514,
+    "lng": 14.547903,
+    "facebook": "https://www.facebook.com/StudioEgoSzczecin"
+  },
+  {
+    "id": "salon-urody-o-k-osiedle-reda-gumience-szczecin",
+    "name": "Salon Urody O.K. Osiedle Reda Gumieńce Szczecin",
+    "area": "szczecin",
+    "address": "ul. Antoniego Ledóchowskiego 19, 71-000 Szczecin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://salon-urody-ok.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 531 670 453",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs (metoda 1:1, 2D, 3D)",
+        "amount": 150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://salon-urody-ok.pl/oferta/",
+    "sourceUrls": [
+      "https://salon-urody-ok.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.406013,
+    "lng": 14.499099,
+    "facebook": "https://www.facebook.com/profile.php?id=100070382255150"
+  },
+  {
+    "id": "image-instytut-kosmetologii-szczecin-warszewo-szczecin",
+    "name": "Image Instytut Kosmetologii Szczecin Warszewo",
+    "area": "szczecin",
+    "address": "ul. Maciejkowa 37, 71-784 Szczecin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.imageszczecin.pl/",
+    "bookingUrl": "http://image-instytut-kosmetologii.booksy.com/a/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 530 000 925",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.imageszczecin.pl/",
+      "https://www.instagram.com/imagewarszewo"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.481724,
+    "lng": 14.543007,
+    "facebook": "https://www.facebook.com/imageszczecin",
+    "embed": false
+  },
+  {
+    "id": "centrum-eksperckie-szczecin",
+    "name": "Centrum Eksperckie",
+    "area": "szczecin",
+    "address": "ul. Antoniego Madalińskiego 9/2.1, 70-101 Szczecin",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.centrumeksperckie.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 780 874",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż twarzy Kobido",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż twarzy Kobido + maska",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://centrumeksperckie.pl/masaze/",
+    "sourceUrls": [
+      "https://centrumeksperckie.pl/",
+      "https://www.instagram.com/centrumeksperckie_kosmetologia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.413673,
+    "lng": 14.53668,
+    "facebook": "https://www.facebook.com/centrumeksperckie.kosmetologia"
+  },
+  {
+    "id": "harmonia-szczecin",
+    "name": "Harmonia",
+    "area": "szczecin",
+    "address": "ul. Pocztowa 1/1, 70-356 Szczecin",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.harmonia.szczecin.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 608 507 067",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.harmonia.szczecin.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.434891,
+    "lng": 14.535804,
+    "facebook": "https://www.facebook.com/studioharmonia"
+  },
+  {
+    "id": "rosarium-szczecin",
+    "name": "Rosarium",
+    "area": "szczecin",
+    "address": "ul. Modra 122B/U1A, 71-220 Szczecin",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://rosarium.szczecin.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 536 189 500",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure OPI Infinite Shine",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure semipermanentny Manucurist Green Flash",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "BioRePeel z mezoterapią mikroigłową",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarzy",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe aquasure h2",
+        "amount": 250,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://rosarium.szczecin.pl/cennik/",
+    "sourceUrls": [
+      "https://rosarium.szczecin.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.455227,
+    "lng": 14.471636,
+    "facebook": "https://www.facebook.com/774104655948315"
+  },
+  {
+    "id": "kontrast-cosmetology-kosmetologia-estetyczna-model-szczecin",
+    "name": "Kontrast Cosmetology / Kosmetologia Estetyczna / Modelowanie Sylwetki",
+    "area": "szczecin",
+    "address": "ul. Chorzowska 44, 71-492 Szczecin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://kosmetologszczecin.com/",
+    "bookingUrl": "https://booksy.com/pl-pl/204042_kontrast-studio_salon-kosmetyczny_18078_szczecin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 510 525 590",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling Kawitacyjny",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja Diamentowa",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia Bezigłowa",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetologszczecin.com/cennik",
+    "sourceUrls": [
+      "https://kosmetologszczecin.com/",
+      "https://www.instagram.com/kontrast_studio_szczecin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.479542,
+    "lng": 14.518502,
+    "facebook": "https://www.facebook.com/193480703856037",
+    "embed": false
+  },
+  {
+    "id": "dermedica-by-rupar-szczecin",
+    "name": "Dermedica by Rupar",
+    "area": "szczecin",
+    "address": "ul. Mariana Langiewicza 26/10u, 70-263 Szczecin",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://dermedicabyrupar.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 608 338 833",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://dermedicabyrupar.pl/",
+      "https://www.instagram.com/dermedica_by_rupar"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.422951,
+    "lng": 14.539047,
+    "facebook": "https://www.facebook.com/people/Dermedica-by-Rupar/100089420346095"
+  },
+  {
+    "id": "marosz-offices-of-aesthetic-medicine-and-cosmetolo-szczecin",
+    "name": "Marosz Offices of Aesthetic Medicine and Cosmetology",
+    "area": "szczecin",
+    "address": "ul. Kazimierska 2G/2, 71-043 Szczecin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://drmarosz.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/150454_marosz-gabinety-medycyny-estetycznej-i-kosmetologii_medycyna-estetyczna_18078_szczecin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 691 504 423",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://drmarosz.pl/",
+      "https://www.instagram.com/drmarosz.pl",
+      "https://www.tiktok.com/@drmarosz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.425022,
+    "lng": 14.488657,
+    "facebook": "https://www.facebook.com/MaroszGabinety",
+    "embed": false
+  },
+  {
+    "id": "skinmed-szczecin",
+    "name": "Skinmed Szczecin",
+    "area": "szczecin",
+    "address": "al. Bohaterów Warszawy 91A/V, 70-343 Szczecin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.skinmed-szczecin.pl/",
+    "bookingUrl": "http://Skinmedszczecin.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 508 495 307",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe z peelingiem chemicznych",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.skinmed-szczecin.pl/cennik",
+    "sourceUrls": [
+      "https://www.skinmed-szczecin.pl/",
+      "https://www.instagram.com/skinmed.szczecin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.427071,
+    "lng": 14.532054,
+    "facebook": "https://www.facebook.com/skinmed.szczecin",
+    "embed": false
+  },
+  {
+    "id": "diana-salon-pieknosci-szczecin",
+    "name": "Diana Salon Piękności",
+    "area": "szczecin",
+    "address": "ul. Edmunda Bałuki 4, 70-406 Szczecin",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://www.salon-diana.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/124476_diana-salon-pieknosci_salon-kosmetyczny_18078_szczecin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 537 161 069",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na naturalnej płytce",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-diana.pl/cennik.html",
+    "sourceUrls": [
+      "https://www.salon-diana.pl/",
+      "https://www.instagram.com/dianasalonpieknosci"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.429024,
+    "lng": 14.550565,
+    "facebook": "https://www.facebook.com/salonpieknoscidiana",
+    "embed": false
+  },
+  {
+    "id": "oaza-piekna-szczecin",
+    "name": "Oaza Piekna",
+    "area": "szczecin",
+    "address": "ul. Księdza Jana Krzysztofa Kluka 39, 71-499 Szczecin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.oazapiekna.szczecin.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 666 335 229",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.oazapiekna.szczecin.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.477787,
+    "lng": 14.518566,
+    "facebook": "https://www.facebook.com/162481387167145"
+  },
+  {
+    "id": "golden-sun-szczecin",
+    "name": "Golden Sun",
+    "area": "szczecin",
+    "address": "ul. Korony Północnej 17A, 71-781 Szczecin",
+    "services": [
+      "przedluzanie-rzes"
+    ],
+    "website": "http://goldensun.studio/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 530 000 355",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.goldensun.studio/",
+      "https://www.instagram.com/goldensun_szczecin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.468025,
+    "lng": 14.551472,
+    "facebook": "https://www.facebook.com/goldensunszczecin"
+  },
+  {
+    "id": "annmed-szczecin",
+    "name": "AnnMed",
+    "area": "szczecin",
+    "address": "ul. Eugeniusza Kwiatkowskiego 1, 71-004 Szczecin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.annmed-gabinet.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.annmed-gabinet.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.396824,
+    "lng": 14.494935,
+    "facebook": "https://www.facebook.com/annmedszczecin"
+  },
+  {
+    "id": "rumiankowe-szczecin",
+    "name": "Rumiankowe",
+    "area": "szczecin",
+    "address": "ul. Batalionów Chłopskich 72, 70-770 Szczecin",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.rumiankowe.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 690 178 743",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg z masażem twarzy",
+        "amount": 260,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg z oczyszczaniem wodorowym",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Dostosowana do potrzeb skóry, zabieg na twarz",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://rumiankowe.pl/cennik/",
+    "sourceUrls": [
+      "http://rumiankowe.pl/",
+      "https://www.instagram.com/gabinet_rumiankowe"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.383499,
+    "lng": 14.634767,
+    "facebook": "https://www.facebook.com/rumiankowe"
+  },
+  {
+    "id": "studio-kosmetyki-makijazu-permanentnego-szczecin",
+    "name": "Studio Kosmetyki Makijażu Permanentnego",
+    "area": "szczecin",
+    "address": "ul. Poronińska 10/A, 71-023 Szczecin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.beautician.studio/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 507 683 660",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Pełen zabieg (demakijaż, peeling, masaż, oczyszczanie, maska)",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie cery",
+        "amount": 189,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.beautician.studio/pl/pages/oferta-cennik",
+    "sourceUrls": [
+      "http://www.beautician.studio/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.412273,
+    "lng": 14.498007,
+    "facebook": "https://www.facebook.com/makijaz.permanentny.szczecin"
+  },
+  {
+    "id": "la-grazia-salon-fryzur-szczecin",
+    "name": "La Grazia Salon Fryzur",
+    "area": "szczecin",
+    "address": "pl. Lotników 7, 70-414 Szczecin",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.lagrazia.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/77122_la-grazia-salon-fryzur_fryzjer_18078_szczecin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 515 136 585",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie",
+        "amount": 180,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://lagrazia.pl/",
+    "sourceUrls": [
+      "https://lagrazia.pl/",
+      "https://www.instagram.com/lagraziasalonfryzur"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.427021,
+    "lng": 14.545588,
+    "facebook": "https://www.facebook.com/lagraziasalon",
+    "embed": false
+  },
+  {
+    "id": "studio-fryzjerskie-duo-szczecin",
+    "name": "Studio Fryzjerskie DUO",
+    "area": "szczecin",
+    "address": "al. Wyzwolenia 29, 70-531 Szczecin",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://studiofryzjerskie.szczecin.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 516 405 944",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie ze stylizacją",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 165,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Baleyage",
+        "amount": 210,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://studiofryzjerskie.szczecin.pl/studio-fryzjerskie-uno/",
+    "sourceUrls": [
+      "https://studiofryzjerskie.szczecin.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.432606,
+    "lng": 14.554103,
+    "facebook": "https://www.facebook.com/424208800969389"
+  },
+  {
+    "id": "salon-kosmetyczny-fryzjerski-bea-szczecin",
+    "name": "Salon Kosmetyczny Fryzjerski Bea",
+    "area": "szczecin",
+    "address": "ul. Piechoty 52A, 70-773 Szczecin",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.salon-kosmetyczny-bea.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon-kosmetyczny-bea.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.380325,
+    "lng": 14.637211,
+    "facebook": "https://www.facebook.com/studiokosmetycznebea"
+  },
+  {
+    "id": "salon-fryzjerski-doska-szczecin",
+    "name": "Salon Fryzjerski Dośka",
+    "area": "szczecin",
+    "address": "ul. Bolesława Krzywoustego 28, 70-316 Szczecin",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "https://salonfryzjerskidoska.asysto.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 695 794 531",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonfryzjerskidoska.asysto.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.428009,
+    "lng": 14.532846,
+    "facebook": "https://www.facebook.com/256770981733512"
+  },
+  {
+    "id": "salon-fryzjerski-pasja-szczecin",
+    "name": "Salon Fryzjerski Pasja",
+    "area": "szczecin",
+    "address": "ul. Przyjaciół Żołnierza 4, 71-670 Szczecin",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://pasjaszczecin.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/119793_salon-fryzjerski-pasja-malgorzata-stasinska_fryzjer_18078_szczecin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 726 015 550",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie + prostowanie",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie maszynką",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pasjaszczecin.pl/",
+    "sourceUrls": [
+      "https://pasjaszczecin.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.453793,
+    "lng": 14.562282,
+    "facebook": "https://www.facebook.com/pasjaszczecin",
+    "embed": false
+  },
+  {
+    "id": "atelier-fryzur-szczecin",
+    "name": "Atelier Fryzur",
+    "area": "szczecin",
+    "address": "al. Bohaterów Warszawy 6, 70-340 Szczecin",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://fryzjernia.szczecin.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 503 085 626",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fryzjernia.szczecin.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.435982,
+    "lng": 14.532131,
+    "facebook": "https://www.facebook.com/1765768843641521"
+  },
+  {
+    "id": "marafet-uslugi-fryzjerskie-szczecin",
+    "name": "Marafet Usługi Fryzjerskie",
+    "area": "szczecin",
+    "address": "ul. bł. Królowej Jadwigi 43/1, 70-300 Szczecin",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "https://marafet.asysto.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 572 075 894",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://marafet.asysto.pl/",
+      "https://www.instagram.com/marafet_tatiana_slawinska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.429424,
+    "lng": 14.541207,
+    "facebook": "https://www.facebook.com/103479131276898"
+  },
+  {
+    "id": "chroma-hair-szczecin",
+    "name": "Chroma Hair",
+    "area": "szczecin",
+    "address": "ul. Bolesława Krzywoustego 80, 70-245 Szczecin",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://chromahair.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/80639_chroma-hair_fryzjer_18078_szczecin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 533 074 095",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://chromahair.pl/",
+      "https://www.instagram.com/chroma.hair"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.425816,
+    "lng": 14.545236,
+    "facebook": "https://www.facebook.com/p/Chroma-Hair-100094588292675",
+    "embed": false
+  },
+  {
+    "id": "hair-house-by-lara-szczecin",
+    "name": "Hair House by Lara",
+    "area": "szczecin",
+    "address": "ul. Tkacka 66B, 70-556 Szczecin",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://hairhouse.szczecin.pl/",
+    "bookingUrl": "https://fryzjer1268.booksy.com/a/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 791 281 260",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Odrost (1-3 cm)",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja (cała długość)",
+        "amount": 180,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hairhouse.szczecin.pl/",
+    "sourceUrls": [
+      "https://hairhouse.szczecin.pl/",
+      "https://www.instagram.com/hair_house_by_lara"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.427715,
+    "lng": 14.553499,
+    "facebook": "https://www.facebook.com/Hairhousebylara",
+    "embed": false
+  },
+  {
+    "id": "salon-masazu-orient-massage-studio-szczecin",
+    "name": "Salon Masażu Orient Massage Studio",
+    "area": "szczecin",
+    "address": "ul. Jerzego Janosika 17, 71-424 Szczecin",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://orientmassagestudio.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 506 790 106",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://orientmassagestudio.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.44128,
+    "lng": 14.546092,
+    "facebook": "https://www.facebook.com/101866965667167"
+  },
+  {
+    "id": "gabinet-masazu-szczecin",
+    "name": "Gabinet masażu",
+    "area": "szczecin",
+    "address": "ul. Fryderyka Chopina 22, 71-450 Szczecin",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://www.rehkosmasaz.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 727 929 828",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rehkosmasaz.pl/",
+      "https://www.tiktok.com/@ruch.po.zdrowie"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.455585,
+    "lng": 14.535579,
+    "facebook": "https://www.facebook.com/rehkos.masaz"
+  },
+  {
+    "id": "baliayu-szczecin",
+    "name": "Baliayu",
+    "area": "szczecin",
+    "address": "ul. Wielka Odrzańska 30, 70-001 Szczecin",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.baliayu.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 734 927 927",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.baliayu.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.423492,
+    "lng": 14.560112,
+    "facebook": "https://www.facebook.com/343408933122734"
+  },
+  {
+    "id": "body-studio-szczecin",
+    "name": "Body Studio",
+    "area": "szczecin",
+    "address": "ul. Koralowa 3/2u, 71-220 Szczecin",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.body-studio.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/257397_body-studio-masaz-dietetyka_masaz_18078_szczecin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 505 437 729",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż klasyczny 60min",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż leczniczy 60min",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny 60min",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.body-studio.pl/cennik.html",
+    "sourceUrls": [
+      "https://www.body-studio.pl/",
+      "https://www.instagram.com/agatabodystudio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.45517,
+    "lng": 14.470475,
+    "facebook": "https://www.facebook.com/1620813237943169",
+    "embed": false
+  },
+  {
+    "id": "gabinet-masazu-promocja-zdrowia-szczecin",
+    "name": "Gabinet Masażu Promocja Zdrowia",
+    "area": "szczecin",
+    "address": "al. Bohaterów Warszawy 27, 70-340 Szczecin",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.masaz.fundacjapromocjazdrowia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 91 831 48 00",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.masaz.fundacjapromocjazdrowia.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.431286,
+    "lng": 14.532146,
+    "facebook": "https://www.facebook.com/szczecinmasaz"
+  },
+  {
+    "id": "salon-masazu-sansara-szczecin",
+    "name": "Salon Masażu Sansara",
+    "area": "szczecin",
+    "address": "ul. 5 Lipca 46, 70-340 Szczecin",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://sansara-szczecin.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/70845_gabinet-masazu-sansara-joanna-karolina_masaz_18078_szczecin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 505 072 545",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż pleców 30–45 minod",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sansara-szczecin.pl/karnety-na-masaze/",
+    "sourceUrls": [
+      "https://sansara-szczecin.pl/",
+      "https://www.instagram.com/sansara_masaz_szczecin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.433243,
+    "lng": 14.538668,
+    "facebook": "https://www.facebook.com/SansaraMasazSzczecin",
+    "embed": false
+  },
+  {
+    "id": "gabinet-masazu-paola-szczecin",
+    "name": "Gabinet Masażu PAOLA",
+    "area": "szczecin",
+    "address": "ul. Karola Szymanowskiego 8/2, 71-416 Szczecin",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://paola.szczecin.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 788 174 598",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://paola.szczecin.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.439449,
+    "lng": 14.545582,
+    "facebook": "https://www.facebook.com/200653990065833"
+  },
+  {
+    "id": "mudra-massage-szczecin",
+    "name": "Mudra Massage",
+    "area": "szczecin",
+    "address": "ul. Herbowa 9/2, 71-427 Szczecin",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.masazmudra.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 518 702 022",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masazmudra.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.44109,
+    "lng": 14.542842,
+    "facebook": "https://www.facebook.com/mudramassage"
+  },
+  {
+    "id": "royal-bali-masaz-tajski-i-balijski-szczecin",
+    "name": "Royal Bali. Masaż tajski i balijski",
+    "area": "szczecin",
+    "address": "ul. Tkacka 69, 70-556 Szczecin",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://royalbali.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 690 495 560",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://royalbali.pl/",
+      "https://www.instagram.com/royalbali_szczecin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.427971,
+    "lng": 14.553615,
+    "facebook": "https://www.facebook.com/p/Royal-Bali-Szczecin-61551685404861"
+  },
+  {
+    "id": "gouranga-szczecin",
+    "name": "Gouranga",
+    "area": "szczecin",
+    "address": "ul. Kazimierska 1D/1, 71-043 Szczecin",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://www.gouranga.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż aromaterapeutyczny – 30 / 45 / 60 minut",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż klasyczny – 30 / 45 / 60 minut",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny – 30 / 45 / 60 minut",
+        "amount": 110,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.gouranga.pl/cennik/",
+    "sourceUrls": [
+      "https://www.gouranga.pl/",
+      "https://www.instagram.com/GourangaCentrum"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.424076,
+    "lng": 14.489143,
+    "facebook": "https://www.facebook.com/GourangaCentrum"
+  },
+  {
+    "id": "thai-lanna-salon-masazu-szczecin",
+    "name": "Thai Lanna salon masażu Szczecin",
+    "area": "szczecin",
+    "address": "al. Wojska Polskiego 42, 70-307 Szczecin",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://salon-thailanna.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 608 813 617",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Tradycyjny masaż tajski 60 min",
+        "amount": 175,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Tajski masaż olejkami 60 min",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż olejkami na gorąco 60 min",
+        "amount": 215,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salon-thailanna.pl/masaze/",
+    "sourceUrls": [
+      "https://salon-thailanna.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.430599,
+    "lng": 14.541781,
+    "facebook": "https://www.facebook.com/100129289684073"
+  },
+  {
+    "id": "slow-masaz-szczecin",
+    "name": "Slow-Masaż",
+    "area": "szczecin",
+    "address": "ul. Mazurska 29/U1, 70-443 Szczecin",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.masazwszczecinie.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/120188_masaz-w-szczecinie-slow-aleksandra-skalska_masaz_18078_szczecin",
+    "bookingPlatform": "booksy",
+    "phone": "+48 503 634 785",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masazwszczecinie.pl/",
+      "https://www.instagram.com/slow_masazwszczecinie",
+      "https://www.tiktok.com/@slow.masaz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.434753,
+    "lng": 14.547357,
+    "facebook": "https://www.facebook.com/slow.masazwszczecinie",
+    "embed": false
+  },
+  {
+    "id": "men-factor-szczecin",
+    "name": "Men Factor",
+    "area": "szczecin",
+    "address": "al. Papieża Jana Pawła II 17, 70-445 Szczecin",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://men-factor.pl/",
+    "bookingUrl": "https://menfactor.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 732 636 002",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://men-factor.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.434658,
+    "lng": 14.546624,
+    "facebook": "https://www.facebook.com/menfactor",
+    "embed": false
+  },
+  {
+    "id": "mastercuts-barber-men-szczecin",
+    "name": "MasterCuts Barber Men",
+    "area": "szczecin",
+    "address": "ul. Emilii Gierczak 24/25, 70-819 Szczecin",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.mastercuts.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 91 486 58 82",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie Męskie",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie maszynką całej głowy",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mastercuts.pl/index-2.html",
+    "sourceUrls": [
+      "https://www.mastercuts.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.395992,
+    "lng": 14.667624,
+    "facebook": "https://www.facebook.com/mastercuts.fryzjer.meski"
+  },
+  {
+    "id": "frisor-barbershop-szczecin",
+    "name": "FRISOR Barbershop Szczecin",
+    "area": "szczecin",
+    "address": "al. Piastów 3, 70-325 Szczecin",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://frisor.pl/szczecin/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 570 511 803",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie maszynką",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie nożyczkami",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://frisor.pl/szczecin/",
+    "sourceUrls": [
+      "https://frisor.pl/szczecin/",
+      "https://www.instagram.com/frisor_szczecin",
+      "https://www.tiktok.com/@frisor_szczecin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.43269,
+    "lng": 14.538902,
+    "facebook": "https://www.facebook.com/113313194994637"
+  },
+  {
+    "id": "ojcowizna-barbershop-szczecin",
+    "name": "Ojcowizna Barbershop",
+    "area": "szczecin",
+    "address": "ul. Jana Żupańskiego 1, 71-440 Szczecin",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.ojcowiznabarbershop.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 737 478 000",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów krótkich",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.ojcowiznabarbershop.pl/",
+    "sourceUrls": [
+      "http://www.ojcowiznabarbershop.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.445461,
+    "lng": 14.539335,
+    "facebook": "https://www.facebook.com/776294342389428"
+  },
+  {
+    "id": "mattinails-szczecin",
+    "name": "MattiNails",
+    "area": "szczecin",
+    "address": "ul. Młodzieży Polskiej 26B, 70-774 Szczecin",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.matti-nails.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 512 321 183",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure + powłoka hybrydowa + top",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + żel + powłoka hybrydowa + top",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://matti-nails.pl/",
+    "sourceUrls": [
+      "https://matti-nails.pl/",
+      "https://www.instagram.com/mattinails_by_marta"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.381611,
+    "lng": 14.634742,
+    "facebook": "https://www.facebook.com/111243673722972"
+  },
+  {
+    "id": "zmalowany-pazur-szczecin",
+    "name": "Zmalowany Pazur",
+    "area": "szczecin",
+    "address": "ul. Wacława Felczaka 7, 71-412 Szczecin",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://patrycjaboron.wixsite.com/zmalowanypazur",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 887 887 325",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://patrycjaboron.wixsite.com/zmalowanypazur"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.440163,
+    "lng": 14.54894,
+    "facebook": "https://www.facebook.com/298101843689331"
+  },
+  {
+    "id": "eyebrow-lash-bar-szczecin",
+    "name": "EyeBrow & Lash Bar",
+    "area": "szczecin",
+    "address": "ul. Kwiatowa 3, 71-045 Szczecin",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://eyebrowlashbar.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 576 116 112",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://eyebrowlashbar.com/",
+      "https://www.instagram.com/eyebrowlashbar.szczecin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.423649,
+    "lng": 14.490444,
+    "facebook": "https://www.facebook.com/197756490755260"
+  }
+]

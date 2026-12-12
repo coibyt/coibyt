@@ -1,9 +1,10 @@
 import type { Country, Lang } from "./index";
 
 export const COUNTRY_NAME: Record<Country, Record<Lang, string>> = {
-  FI: { fi: "Suomi", en: "Finland", vi: "Phần Lan", de: "Finnland" },
-  VN: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam", de: "Vietnam" },
-  DE: { fi: "Saksa", en: "Germany", vi: "Đức", de: "Deutschland" },
+  FI: { fi: "Suomi", en: "Finland", vi: "Phần Lan", de: "Finnland", pl: "Finlandia" },
+  VN: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam", de: "Vietnam", pl: "Wietnam" },
+  DE: { fi: "Saksa", en: "Germany", vi: "Đức", de: "Deutschland", pl: "Niemcy" },
+  PL: { fi: "Puola", en: "Poland", vi: "Ba Lan", de: "Polen", pl: "Polska" },
 };
 
 // Which province, region or state each directory city belongs to, for the area
@@ -65,6 +66,23 @@ const CITIES: Record<string, string[]> = {
   Thüringen: ["erfurt"],
   Brandenburg: ["potsdam"],
   "Mecklenburg-Vorpommern": ["rostock"],
+  // Poland
+  Mazowieckie: ["warszawa", "radom", "plock", "siedlce"],
+  Małopolskie: ["krakow", "tarnow", "nowy-sacz"],
+  Dolnośląskie: ["wroclaw", "legnica", "jelenia-gora", "walbrzych"],
+  Wielkopolskie: ["poznan", "kalisz", "leszno", "konin"],
+  Łódzkie: ["lodz"],
+  Pomorskie: ["gdansk", "gdynia", "slupsk"],
+  Zachodniopomorskie: ["szczecin", "koszalin"],
+  Lubelskie: ["lublin"],
+  "Kujawsko-Pomorskie": ["bydgoszcz", "torun", "wloclawek", "grudziadz"],
+  Śląskie: ["katowice", "czestochowa", "bielsko-biala", "gliwice", "sosnowiec", "rybnik", "tychy", "bytom", "zabrze", "dabrowa-gornicza", "ruda-slaska", "chorzow"],
+  Podlaskie: ["bialystok"],
+  Podkarpackie: ["rzeszow"],
+  Świętokrzyskie: ["kielce"],
+  "Warmińsko-Mazurskie": ["olsztyn", "elblag"],
+  Lubuskie: ["zielona-gora", "gorzow-wielkopolski"],
+  Opolskie: ["opole"],
 };
 
 /** City slug → region name. */

@@ -1,0 +1,305 @@
+[
+  {
+    "id": "punkt-urody-ruda-slaska",
+    "name": "Punkt Urody",
+    "area": "ruda-slaska",
+    "address": "ul. Teatralna 2, 41-710 Ruda Śląska",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.punkturody.pl/",
+    "bookingUrl": "http://punkturodyrudaslaska.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 500 567 474",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa twarzy",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny twarzy",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia bezigłowa twarzy",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy kolor",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs metodą 1:1",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs metodą objętościową Light Volume 2/3/4D",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://punkturody.pl/cennik/",
+    "sourceUrls": [
+      "https://punkturody.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.273247,
+    "lng": 18.86676,
+    "facebook": "https://www.facebook.com/PunktUrodyRudaSlaska",
+    "embed": false
+  },
+  {
+    "id": "sinaloa-spa-ruda-slaska",
+    "name": "Sinaloa Spa",
+    "area": "ruda-slaska",
+    "address": "ul. Księdza Norberta Bończyka 20, 41-707 Ruda Śląska",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.sinaloa-spa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 786 101 105",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sinaloa-spa.pl/pl",
+      "https://www.instagram.com/sinaloaspa.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.255814,
+    "lng": 18.914015,
+    "facebook": "https://www.facebook.com/sinaloaspa"
+  },
+  {
+    "id": "bo-studio-ruda-slaska",
+    "name": "Bo-Studio",
+    "area": "ruda-slaska",
+    "address": "ul. Zofii Nałkowskiej 16, 41-700 Ruda Śląska",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.bo-studio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 668 011 972",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Hybryda",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure biologiczny",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg intensywnie nawilżający",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.bo-studio.pl/?a=f60",
+    "sourceUrls": [
+      "http://www.bo-studio.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.309994,
+    "lng": 18.856461,
+    "facebook": "https://www.facebook.com/307151669334180"
+  },
+  {
+    "id": "relax-spa-ruda-slaska",
+    "name": "Relax SPA",
+    "area": "ruda-slaska",
+    "address": "ul. Zabrzańska 70, 41-700 Ruda Śląska",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://relax-spa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 577 209 955",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://relax-spa.pl/",
+      "https://www.instagram.com/relax_spa_slask"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.299763,
+    "lng": 18.846863,
+    "facebook": "https://www.facebook.com/natura.relaxspa"
+  },
+  {
+    "id": "manufaktura-paznokci-pin-up-ruda-slaska",
+    "name": "Manufaktura Paznokci Pin Up",
+    "area": "ruda-slaska",
+    "address": "pl. Jana Pawła II 3A, 41-709 Ruda Śląska",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "https://salonpinup.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 516 470 580",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonpinup.pl/cennik/",
+    "sourceUrls": [
+      "https://salonpinup.pl/",
+      "https://www.instagram.com/pinup_manufakturapaznokci"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.285149,
+    "lng": 18.874678,
+    "facebook": "https://www.facebook.com/pinupgirlstudiostylizacji"
+  },
+  {
+    "id": "zacher-ruda-slaska",
+    "name": "Zacher",
+    "area": "ruda-slaska",
+    "address": "ul. Powstańców Śląskich 6, 41-711 Ruda Śląska",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://zacherstudio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 799 776 877",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żelowanie płytki",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://zacherstudio.pl/",
+    "sourceUrls": [
+      "https://zacherstudio.pl/",
+      "https://www.instagram.com/zacher_studio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.269428,
+    "lng": 18.838682,
+    "facebook": "https://www.facebook.com/zacherstudiostylizacjipaznokci"
+  },
+  {
+    "id": "alice-nail-design-ruda-slaska",
+    "name": "Alice Nail Design",
+    "area": "ruda-slaska",
+    "address": "ul. Kardynała Augusta Hlonda 18, 41-700 Ruda Śląska",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.alicedesign.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 600 070 835",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy (powyżej 4 tygodni)",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żelowanie naturalnej płytki",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.alicedesign.pl/",
+    "sourceUrls": [
+      "http://www.alicedesign.pl/",
+      "https://www.instagram.com/alicenaildesign_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.32029,
+    "lng": 18.874832,
+    "facebook": "https://www.facebook.com/nailartdesignsalice"
+  }
+]

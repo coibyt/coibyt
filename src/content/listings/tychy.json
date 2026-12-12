@@ -1,0 +1,455 @@
+[
+  {
+    "id": "villa-urody-tychy",
+    "name": "Villa Urody Tychy",
+    "area": "tychy",
+    "address": "ul. Stefana Batorego 8, 43-100 Tychy",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz"
+    ],
+    "website": "http://www.villaurody.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/329976_villa-urody_medycyna-estetyczna_12614_tychy",
+    "bookingPlatform": "booksy",
+    "phone": "+48 664 413 777",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie kwasowe",
+        "amount": 270,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie hydrowodorowe",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + Monofaza",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci na formie",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Rzęsy volume russian",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż Lomi Lomi Nui 60 min",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://villaurody.pl/cennik/",
+    "sourceUrls": [
+      "https://villaurody.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.126892,
+    "lng": 18.984663,
+    "facebook": "https://www.facebook.com/villaurodytychy",
+    "embed": false
+  },
+  {
+    "id": "beauty-parlor-froufrou-tychy",
+    "name": "Beauty parlor FrouFrou",
+    "area": "tychy",
+    "address": "al. Bielska 135/A/13, 43-100 Tychy",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://frou-frou.tychy.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 666 201 600",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Dermapen mezoterapia mikroigłowa",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Dermapen mezoterapia mikroigłowa + kwas",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Dermapen mezoterapia mikroigłowa + osocze",
+        "amount": 600,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy paznokcie długie",
+        "amount": 155,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy baza",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://frou-frou.tychy.pl/cennik/",
+    "sourceUrls": [
+      "https://frou-frou.tychy.pl/",
+      "https://www.instagram.com/gabinet_froufrou"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.104996,
+    "lng": 18.973063,
+    "facebook": "https://www.facebook.com/froufrou.gabinet"
+  },
+  {
+    "id": "ogarnij-sie-salon-kosmetyczny-tychy",
+    "name": "Ogarnij Się Salon Kosmetyczny",
+    "area": "tychy",
+    "address": "al. Marsz. Józefa Piłsudskiego 19H, 43-100 Tychy",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "https://www.salonogarnijsie.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 514 706 300",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie Twarzy 4w1",
+        "amount": 149,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie Twarzy Manualne",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja Twarzy",
+        "amount": 129,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonogarnijsie.pl/home,16,kosmetyka_twarzy.html",
+    "sourceUrls": [
+      "https://www.salonogarnijsie.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.108795,
+    "lng": 18.98579,
+    "facebook": "https://www.facebook.com/1178437122289943"
+  },
+  {
+    "id": "salon-kosmetyczny-elixir-tychy",
+    "name": "Salon Kosmetyczny Elixir",
+    "area": "tychy",
+    "address": "ul. Henryka Dąbrowskiego 91, 43-100 Tychy",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz"
+    ],
+    "website": "http://www.olimpiaropiejko.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 509 993 150",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny + ultradźwięki",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa + ultradźwięki na twarz",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny z malowaniem",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.olimpiaropiejko.pl/",
+    "sourceUrls": [
+      "http://www.olimpiaropiejko.pl/",
+      "https://www.instagram.com/olimpia.r_zabiegiestetyczne"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.109741,
+    "lng": 18.999792,
+    "facebook": "https://www.facebook.com/salonkosmetycznytychypl"
+  },
+  {
+    "id": "kashmir-tychy",
+    "name": "Kashmir",
+    "area": "tychy",
+    "address": "ul. Dworska 69, 43-100 Tychy",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.paznokcie.tychy.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 820 834",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy z nadbudową",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs 1:1 – 2D",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg Mikrodermabrazji",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg Peeling Kawitacyjny",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.paznokcie.tychy.pl/?page_id=38",
+    "sourceUrls": [
+      "https://www.paznokcie.tychy.pl/",
+      "https://www.instagram.com/marta.malcharek"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.110886,
+    "lng": 19.06846,
+    "facebook": "https://www.facebook.com/SzkoleniaKosmetykaPaznokcie"
+  },
+  {
+    "id": "yakamoz-gabinet-kosmetyki-profesjonalnej-tychy",
+    "name": "Yakamoz Gabinet Kosmetyki Profesjonalnej",
+    "area": "tychy",
+    "address": "ul. Honoraty 62, 43-100 Tychy",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.yakamoz.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 698 048 190",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.yakamoz.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.114891,
+    "lng": 18.975182,
+    "facebook": "https://www.facebook.com/gabinet.yakamoz"
+  },
+  {
+    "id": "studio-urody-rychtuj-sie-tychy",
+    "name": "Studio Urody Rychtuj Sie",
+    "area": "tychy",
+    "address": "ul. Romana Dmowskiego 6a, 43-100 Tychy",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "makijaz"
+    ],
+    "website": "https://www.rychtujsie.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 463 844",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa (twarz)",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + odżywka",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + malowanie",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rychtujsie.pl/cennik/",
+    "sourceUrls": [
+      "https://www.rychtujsie.pl/",
+      "https://www.instagram.com/rychtujsie.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.113289,
+    "lng": 18.984802,
+    "facebook": "https://www.facebook.com/rychtujsie"
+  },
+  {
+    "id": "salon-fryzjerski-fabryka-urody-tychy",
+    "name": "Salon Fryzjerski Fabryka Urody",
+    "area": "tychy",
+    "address": "al. Niepodległości 77A, 43-100 Tychy",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.fryzjer.w-tychach.pl/#",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie włosy długie",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Pasemka włosy krótkie",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Pasemka włosy średnie",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.fryzjer.w-tychach.pl/",
+    "sourceUrls": [
+      "http://www.fryzjer.w-tychach.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.112206,
+    "lng": 19.001791,
+    "facebook": "https://www.facebook.com/828274597216760"
+  },
+  {
+    "id": "pretty-face-permanent-makeup-tychy",
+    "name": "Pretty Face Permanent Makeup",
+    "area": "tychy",
+    "address": "ul. Konstantego Damrota 63, 43-100 Tychy",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://prettyface.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 692 795 742",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://prettyface.pl/",
+      "https://www.instagram.com/prettyface_permanentmakeup"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.131199,
+    "lng": 18.978088,
+    "facebook": "https://www.facebook.com/prettyfacepermanentmakeup"
+  }
+]

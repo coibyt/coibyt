@@ -1,0 +1,315 @@
+[
+  {
+    "id": "yochi-medestetic-day-spa-konin",
+    "name": "Yochi Medestetic & Day Spa",
+    "area": "konin",
+    "address": "ul. Fryderyka Chopina 17A, 62-510 Konin",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.yochi.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 605 064 747",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://yochi.pl/",
+      "https://www.instagram.com/yochi_medestetic_spa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.232433,
+    "lng": 18.25329,
+    "facebook": "https://www.facebook.com/177957206110709"
+  },
+  {
+    "id": "yasumi-konin-medestetic-konin",
+    "name": "Yasumi Konin Medestetic",
+    "area": "konin",
+    "address": "ul. Fryderyka Chopina 23B, 62-510 Konin",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://konin.yasumi.pl/",
+    "bookingUrl": "https://yasumiinstytutzdrowiaiurodykonin.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 666 650 008",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://konin.yasumi.pl/",
+      "https://www.instagram.com/yasumikonin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.231888,
+    "lng": 18.256914,
+    "facebook": "https://www.facebook.com/koninyasumi",
+    "embed": false
+  },
+  {
+    "id": "salone-di-bellezza-konin",
+    "name": "Salone di bellezza KONIN",
+    "area": "konin",
+    "address": "ul. Bankowa 25, 62-500 Konin",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://salonedibellezza.pl/produkt/voucher-kwotowy/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 603 330",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 69,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie maszynką",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 240,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://salonedibellezza.pl/fryzjerstwo/",
+    "sourceUrls": [
+      "https://salonedibellezza.pl/produkt/voucher-kwotowy/",
+      "https://www.instagram.com/salonedibellezzakonin",
+      "https://www.tiktok.com/@salonedibellezzakonin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.206875,
+    "lng": 18.251158,
+    "facebook": "https://www.facebook.com/salonlorealkonin"
+  },
+  {
+    "id": "prestiz-spa-konin",
+    "name": "Prestiż SPA",
+    "area": "konin",
+    "address": "ul. Leszczynowa 23, 62-500 Konin",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.prestiz-spa.pl/",
+    "bookingUrl": "https://www.moment.pl/prestiz-beauty-salon-day-spa",
+    "bookingPlatform": "moment",
+    "phone": "+48 63 249 38 06",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://prestiz-spa.pl/",
+      "https://www.instagram.com/prestizspa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.198402,
+    "lng": 18.28919,
+    "facebook": "https://www.facebook.com/prestizspa",
+    "embed": false
+  },
+  {
+    "id": "image-group-konin",
+    "name": "Image Group",
+    "area": "konin",
+    "address": "al. 1 Maja 5, 62-510 Konin",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.profesja.imagecentrum.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 690 519 378",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://profesja.imagecentrum.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.228031,
+    "lng": 18.255285,
+    "facebook": "https://www.facebook.com/ImageCentrumpl"
+  },
+  {
+    "id": "medbeauty-dermokosmetyki-konin",
+    "name": "Medbeauty Dermokosmetyki",
+    "area": "konin",
+    "address": "al. 1 Maja 5, 62-510 Konin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://profesja.imagecentrum.pl/13-medbeauty",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 662 497 511",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://profesja.imagecentrum.pl/13-medbeauty"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.228073,
+    "lng": 18.255289,
+    "facebook": "https://www.facebook.com/ImageCentrumpl"
+  },
+  {
+    "id": "instytut-depilacji-konin",
+    "name": "Instytut Depilacji",
+    "area": "konin",
+    "address": "ul. Bankowa 25, 62-500 Konin",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "barber-shop",
+      "masaz"
+    ],
+    "website": "http://salonedibellezza.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie i rewitalizacja twarzy Aqapure",
+        "amount": 180,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja tlenowa – dotlenienie i silna rewitalizacja",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa Nano Frax – terapia anti-aging",
+        "amount": 290,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie standard",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie maszynką",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonedibellezza.pl/strefa-meska/",
+    "sourceUrls": [
+      "https://salonedibellezza.pl/",
+      "https://www.instagram.com/salonedibellezzakonin",
+      "https://www.tiktok.com/@salonedibellezzakonin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.209442,
+    "lng": 18.255768,
+    "facebook": "https://www.facebook.com/salonlorealkonin"
+  },
+  {
+    "id": "salon-duo-konin",
+    "name": "Salon DUO",
+    "area": "konin",
+    "address": "ul. Chopina 16a, 62-510 Konin",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.salonduo.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 530 442 238",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure pielęgnacyjny odżywczy",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonduo.com.pl/kosmetyka",
+    "sourceUrls": [
+      "https://www.salonduo.com.pl/",
+      "https://www.instagram.com/salonduo_podologia_kosmetyka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.232948,
+    "lng": 18.252716,
+    "facebook": "https://www.facebook.com/SalonDuoKonin"
+  },
+  {
+    "id": "ole-barber-shop-konin",
+    "name": "Ole Barber Shop Konin",
+    "area": "konin",
+    "address": "al. 1 Maja 2, 62-510 Konin",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://olebarbershop.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 780 227 999",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie nożyczkami",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie nożyczkami",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://olebarbershop.pl/cennik/",
+    "sourceUrls": [
+      "https://olebarbershop.pl/",
+      "https://www.instagram.com/ole_barbershop_konin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.228321,
+    "lng": 18.258387,
+    "facebook": "https://www.facebook.com/102890246084281"
+  }
+]

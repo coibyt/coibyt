@@ -1,0 +1,384 @@
+[
+  {
+    "id": "point-salony-fryzjerskie-elblag",
+    "name": "Point Salony Fryzjerskie",
+    "area": "elblag",
+    "address": "ul. Wieżowa 18, 82-300 Elbląg",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://salonpoint.pl/info/strona-glowna",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 55 230 40 65",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://salonpoint.pl/info/strona-glowna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.159702,
+    "lng": 19.396646,
+    "facebook": "https://www.facebook.com/pages/Point-Salony-Fryzjerskie/123076541201972"
+  },
+  {
+    "id": "salon-fryzjerski-natalia-elblag",
+    "name": "Salon Fryzjerski Natalia",
+    "area": "elblag",
+    "address": "ul. Szarych Szeregów 3B, 82-300 Elbląg",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://fryzjer-natalia.elblag.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 55 620 90 93",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://fryzjer-natalia.elblag.net/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.187634,
+    "lng": 19.403479,
+    "facebook": "https://www.facebook.com/730140213734477"
+  },
+  {
+    "id": "aesthetica-elblag",
+    "name": "Aesthetica Elblag",
+    "area": "elblag",
+    "address": "ul. 12 Lutego 16 a, 82-300 Elbląg",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.aesthetica.elblag.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 531 937 189",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aesthetica.elblag.pl/",
+      "https://www.instagram.com/aestheticaelblag"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.163265,
+    "lng": 19.405605,
+    "facebook": "https://www.facebook.com/aestheticaelblag"
+  },
+  {
+    "id": "babska-wyspa-elblag",
+    "name": "Babska Wyspa",
+    "area": "elblag",
+    "address": "ul. Płk. Stanisława Dąbka 140/2-3, 82-300 Elbląg",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.babskawyspa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 537 168 313",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny bez malowania",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy kolor",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż twarzy Kobido",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://babskawyspa.pl/cennik/",
+    "sourceUrls": [
+      "https://babskawyspa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.180809,
+    "lng": 19.405235,
+    "facebook": "https://www.facebook.com/babskawyspaelblag"
+  },
+  {
+    "id": "atelier-lanchee-elblag",
+    "name": "Atelier Lanchee",
+    "area": "elblag",
+    "address": "ul. Romualda Traugutta 31c, 82-300 Elbląg",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.lanchee.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 55 618 02 64",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Kolor lub balayage + touch",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + żelowanie naturalnej płytki",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie i zagęszczanie rzęs",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarzy",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg intensywnie nawilżający",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oxybrazja (+infuzja tlenowa)",
+        "amount": 130,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://lanchee.pl/cennik/",
+    "sourceUrls": [
+      "http://lanchee.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.163162,
+    "lng": 19.41371,
+    "facebook": "https://www.facebook.com/pages/Atelier-Lanchee/118856548198590"
+  },
+  {
+    "id": "maniabeauty-ambasada-piekna-elblag",
+    "name": "ManiaBeauty Ambasada Piękna",
+    "area": "elblag",
+    "address": "ul. Artura Grottgera 53, 82-300 Elbląg",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.maniabeauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.maniabeauty.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.149323,
+    "lng": 19.434811,
+    "facebook": "https://www.facebook.com/376077812266522"
+  },
+  {
+    "id": "two-diamonds-nowoczesna-kosmetologia-estetyczna-elblag",
+    "name": "Two Diamonds Nowoczesna Kosmetologia Estetyczna",
+    "area": "elblag",
+    "address": "ul. Królewiecka 88/U7, 82-300 Elbląg",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.twodiamonds.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/272958_two-diamonds_salon-kosmetyczny_21752_elblag",
+    "bookingPlatform": "booksy",
+    "phone": "+48 699 899 892",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "KOBIDO – masaż twarzy",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "KOBIDO + pielęgnacja",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "KLASYCZNY – masaż ciepłym, odżywczym olejem – 50 min",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "RELAKSUJĄCY – masaż ciepłym, odżywczym olejem – 50 min",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "ROZGRZEWAJĄCY – masaż gorącymi kamieniami – 60 min",
+        "amount": 300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://twodiamonds.pl/cennik/",
+    "sourceUrls": [
+      "https://twodiamonds.pl/",
+      "https://www.instagram.com/two_diamonds.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.166698,
+    "lng": 19.408346,
+    "facebook": "https://www.facebook.com/profile.php?id=61564017233432",
+    "embed": false
+  },
+  {
+    "id": "neo-lady-cosmetology-and-aesthetic-medicine-elblag",
+    "name": "Neo Lady Cosmetology and Aesthetic Medicine",
+    "area": "elblag",
+    "address": "ul. Zacisze 4A, 82-300 Elbląg",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.neolady.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 667 938 373",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://neolady.pl/",
+      "https://www.instagram.com/neoladykosmetologia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.162426,
+    "lng": 19.399446,
+    "facebook": "https://www.facebook.com/PermanentnyKosmetologiaEstetyczna"
+  },
+  {
+    "id": "bellamed-spa-elblag",
+    "name": "Bellamed Spa",
+    "area": "elblag",
+    "address": "ul. Studzienna 33/34a, 82-300 Elbląg",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://bella-med.pl/p,1779,bellamed-spa",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 600 511 512",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bella-med.pl/p,1779,spa-masaze-kobido-elblag",
+      "https://www.instagram.com/klinikabellamed",
+      "https://www.tiktok.com/@klinikabellamed"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.160053,
+    "lng": 19.393953,
+    "facebook": "https://www.facebook.com/klinikabellamed"
+  },
+  {
+    "id": "studio-kosmetyki-dermiss-elblag",
+    "name": "Studio kosmetyki Dermiss",
+    "area": "elblag",
+    "address": "ul. Brzozowa 1, 82-300 Elbląg",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.dermiss.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 55 234 45 98",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci metodą żelową na szablonie",
+        "amount": 130,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na naturalnej płytce",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "masaz",
+        "label": "Relaksacyjny masaż całego ciała 60min",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.dermiss.com.pl/cennik.html",
+    "sourceUrls": [
+      "http://www.dermiss.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.170654,
+    "lng": 19.402164,
+    "facebook": "https://www.facebook.com/250002738377787"
+  },
+  {
+    "id": "amari-spa-elblag",
+    "name": "AMARI SPA Elbląg",
+    "area": "elblag",
+    "address": "ul. Przy Bramie Targowej 10, 82-300 Elbląg",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://elblag.amarispa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 509 999 368",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://amarispa.pl/elblag/",
+      "https://www.instagram.com/amarispa_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 54.161049,
+    "lng": 19.396891,
+    "facebook": "https://www.facebook.com/AmariSpaTajskiMasaz"
+  }
+]

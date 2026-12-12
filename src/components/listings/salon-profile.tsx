@@ -60,16 +60,18 @@ const APPROX = {
   en: { street: "Approximate: the pin shows the street. See the address for the number.", area: "This salon isn't on the map yet. See the address." },
   fi: { street: "Likimääräinen sijainti kadulla. Tarkista numero osoitteesta.", area: "Salonki ei ole vielä kartalla. Katso osoite." },
   de: { street: "Ungefähre Lage: Die Nadel zeigt die Straße. Die Hausnummer steht in der Adresse.", area: "Dieser Salon ist noch nicht auf der Karte. Bitte beachten Sie die Adresse." },
+  pl: { street: "Położenie przybliżone: pinezka wskazuje ulicę. Numer znajdziesz w adresie.", area: "Tego salonu nie ma jeszcze na mapie. Sprawdź adres." },
 } as const;
 
 export type ProfileParams = Promise<{ locale: string; id: string }>;
 
-/** Owners in Germany can ask for changes or removal without an account. */
+/** Owners in Germany and Poland can ask for changes or removal without an account. */
 const CHANGE: Record<Lang, string> = {
   vi: "Yêu cầu sửa hoặc xóa thông tin của tiệm",
   en: "Ask us to change or remove this information",
   fi: "Pyydä muuttamaan tai poistamaan nämä tiedot",
   de: "Angaben ändern oder löschen lassen",
+  pl: "Poproś o zmianę lub usunięcie tych danych",
 };
 
 function load(marketId: MarketId, p: { locale: string; id: string }) {
@@ -87,7 +89,7 @@ export async function profileMetadata(marketId: MarketId, params: ProfileParams)
   const title = PROFILE_STRINGS[lang].title(l.name);
   const services = l.services.map((s) => serviceName(m, s, lang)).join(", ");
   const amounts = l.prices.map((x) => x.amount);
-  const from = amounts.length ? ` ${lang === "fi" ? "Alk." : lang === "en" ? "From" : lang === "de" ? "Ab" : "Từ"} ${fmtMoney(Math.min(...amounts), m.currency, lang)}.` : "";
+  const from = amounts.length ? ` ${lang === "fi" ? "Alk." : lang === "en" ? "From" : lang === "de" ? "Ab" : lang === "pl" ? "Od" : "Từ"} ${fmtMoney(Math.min(...amounts), m.currency, lang)}.` : "";
   const description = metaDescription(`${l.name}, ${l.address}. ${services}.${from}`);
   const path = profilePath(m, l.id);
   return {
@@ -103,6 +105,7 @@ const OPEN_DATA = {
   en: "This salon doesn't take bookings through VaraaAi yet. The details come from Overture Maps open data.",
   fi: "Tämä salonki ei vielä ota varauksia VaraaAin kautta. Tiedot ovat avoimesta Overture Maps -aineistosta.",
   de: "Dieser Salon nimmt noch keine Buchungen über VaraaAi an. Die Angaben stammen aus den offenen Daten von Overture Maps.",
+  pl: "Ten salon nie przyjmuje jeszcze rezerwacji przez VaraaAi. Dane pochodzą z otwartego zbioru Overture Maps.",
 } as const;
 
 const PHONE_OR_FACEBOOK = {
@@ -110,6 +113,7 @@ const PHONE_OR_FACEBOOK = {
   en: "The salon has no online booking. Call it or message it on Facebook.",
   fi: "Salongilla ei ole verkkovarausta. Soita tai lähetä viesti Facebookissa.",
   de: "Der Salon hat keine Online-Buchung. Rufen Sie an oder schreiben Sie ihm auf Facebook.",
+  pl: "Salon nie ma rezerwacji online. Zadzwoń lub napisz do niego na Facebooku.",
 } as const;
 
 // For a salon whose only page is on Facebook.
@@ -118,6 +122,7 @@ const FACEBOOK_ONLY = {
   en: "The salon has no online booking. Message it on Facebook.",
   fi: "Salongilla ei ole verkkovarausta. Lähetä salongille viesti Facebookissa.",
   de: "Der Salon hat keine Online-Buchung. Schreiben Sie ihm auf Facebook.",
+  pl: "Salon nie ma rezerwacji online. Napisz do niego na Facebooku.",
 } as const;
 
 const SEE_WEBSITE = {
@@ -125,6 +130,7 @@ const SEE_WEBSITE = {
   en: "See how to book on the salon's website, or contact the salon directly.",
   fi: "Katso varausohjeet salongin verkkosivuilta tai ota yhteyttä suoraan salonkiin.",
   de: "Wie Sie buchen, steht auf der Website des Salons. Oder wenden Sie sich direkt an den Salon.",
+  pl: "Jak umówić wizytę, sprawdzisz na stronie salonu. Możesz też skontaktować się z nim bezpośrednio.",
 } as const;
 
 export async function SalonProfile({ marketId, params }: { marketId: MarketId; params: ProfileParams }) {
@@ -359,7 +365,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
           >
             {s.claimCta} →
           </TrackLink>
-          {countryOf(m) === "DE" && (
+          {(countryOf(m) === "DE" || countryOf(m) === "PL") && (
             <p className="mt-4 text-sm">
               <Link href="/support" className="text-primary-100 underline underline-offset-4 hover:text-white">
                 {CHANGE[lang]}

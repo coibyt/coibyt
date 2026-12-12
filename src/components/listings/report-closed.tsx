@@ -61,11 +61,25 @@ const TEXT = {
     failed: "Die Meldung wurde nicht gesendet. Bitte versuchen Sie es später noch einmal.",
     thanks: "Vielen Dank. Wir prüfen diesen Salon.",
   },
+  pl: {
+    ask: "Ten salon już nie działa? Daj nam znać",
+    title: "Czy ten salon został zamknięty?",
+    body: "Czy możesz potwierdzić, że tego salonu już nie ma? Sprawdzimy to, zanim go usuniemy.",
+    add: "Dodaj zdjęcie (opcjonalnie)",
+    hint: "Na przykład witryna salonu albo kartka na drzwiach",
+    remove: "Usuń zdjęcie",
+    cancel: "Nie, wróć",
+    confirm: "Tak, wyślij zgłoszenie",
+    sending: "Wysyłanie…",
+    badPhoto: "Nie można otworzyć tego zdjęcia. Spróbuj z innym.",
+    failed: "Zgłoszenie nie zostało wysłane. Spróbuj ponownie później.",
+    thanks: "Dziękujemy. Sprawdzimy ten salon.",
+  },
 } as const;
 
 /** Asks the visitor to confirm, with an optional photo. A report hides nothing
  * by itself: it goes to /admin/listing-reports. */
-export function ReportClosed({ id, name, lang }: { id: string; name: string; lang: "vi" | "en" | "fi" | "de" }) {
+export function ReportClosed({ id, name, lang }: { id: string; name: string; lang: "vi" | "en" | "fi" | "de" | "pl" }) {
   const t = TEXT[lang];
   const dialog = useRef<HTMLDialogElement>(null);
   const [photo, setPhoto] = useState<{ blob: Blob; url: string } | null>(null);

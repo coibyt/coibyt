@@ -1,0 +1,416 @@
+[
+  {
+    "id": "netsu-instytut-zdrowia-i-urody-jelenia-gora",
+    "name": "NETSU Instytut Zdrowia i Urody",
+    "area": "jelenia-gora",
+    "address": "ul. Jana Sobieskiego 44, 58-500 Jelenia Góra",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.netsu.jgora.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 696 867 965",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne + peeling chemiczny",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny (30 min)",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://netsu.jgora.pl/cennik",
+    "sourceUrls": [
+      "https://netsu.jgora.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.903172,
+    "lng": 15.730089,
+    "facebook": "https://www.facebook.com/netsu.jgora"
+  },
+  {
+    "id": "yasumi-jelenia-gora",
+    "name": "Yasumi",
+    "area": "jelenia-gora",
+    "address": "ul. Druciana 2, 58-500 Jelenia Góra",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.jeleniagora.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/102417_yasumi-beauty-point-jelenia-gora_salon-kosmetyczny_15403_jelenia-gora",
+    "bookingPlatform": "booksy",
+    "phone": "+48 530 287 049",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jeleniagora.yasumi.pl/",
+      "https://www.instagram.com/yasumi_polska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.90292,
+    "lng": 15.732804,
+    "facebook": "https://www.facebook.com/YasumiPolska",
+    "embed": false
+  },
+  {
+    "id": "centrum-kosmetologii-renii-jelenia-gora",
+    "name": "Centrum Kosmetologii Renii",
+    "area": "jelenia-gora",
+    "address": "ul. 1 Maja 58, 58-500 Jelenia Góra",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.kosmetyka.jgora.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 75 646 68 84",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kosmetyka.jgora.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.903481,
+    "lng": 15.744312,
+    "facebook": "https://www.facebook.com/CentrumKosmetologiiRenii"
+  },
+  {
+    "id": "am-cosmedic-jelenia-gora",
+    "name": "AM Cosmedic",
+    "area": "jelenia-gora",
+    "address": "ul. Wyspiańskiego 1b, 58-500 Jelenia Góra",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.am-cosmedic.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 690 007 170",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://amcosmedic.pl/pl/strona-glowna/",
+      "https://www.instagram.com/amcosmedic"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.895794,
+    "lng": 15.729308,
+    "facebook": "https://www.facebook.com/AMCosmedic"
+  },
+  {
+    "id": "viaspa-jelenia-gora",
+    "name": "Viaspa",
+    "area": "jelenia-gora",
+    "address": "ul. Podwale 25, 58-500 Jelenia Góra",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://viaspa.pl/salon-nowy-rynek",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 570 120 570",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://viaspa.pl/salon-nowy-rynek"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.905285,
+    "lng": 15.732981,
+    "facebook": "https://www.facebook.com/966638240063557"
+  },
+  {
+    "id": "viaspa-zabobrze-jelenia-gora",
+    "name": "Viaspa Zabobrze",
+    "area": "jelenia-gora",
+    "address": "ul. Michała Kleofasa Ogińskiego 2H, 58-506 Jelenia Góra",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.viaspa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 690 003 737",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://viaspa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.908916,
+    "lng": 15.748123,
+    "facebook": "https://www.facebook.com/108403830634255"
+  },
+  {
+    "id": "studio-84-jelenia-gora",
+    "name": "Studio 84",
+    "area": "jelenia-gora",
+    "address": "ul. Artura Grottgera 7, 58-500 Jelenia Góra",
+    "services": [
+      "paznokcie",
+      "fryzjer"
+    ],
+    "website": "https://www.studio84.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 535 045 596",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Mani hybryda",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Mani żel podstaw",
+        "amount": 140,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://studio84.pl/manicure/",
+    "sourceUrls": [
+      "https://studio84.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.897404,
+    "lng": 15.736405,
+    "facebook": "https://www.facebook.com/studio84jgora"
+  },
+  {
+    "id": "holibeauty-jelenia-gora",
+    "name": "Holibeauty",
+    "area": "jelenia-gora",
+    "address": "ul. 1 Maja 78/2U, 58-500 Jelenia Góra",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://holi-beauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 534 539 839",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://holi-beauty.pl/",
+      "https://www.instagram.com/holibeauty.awasniowska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.902973,
+    "lng": 15.749249,
+    "facebook": "https://www.facebook.com/holibeauty.awasniowska"
+  },
+  {
+    "id": "afrodyta-jelenia-gora",
+    "name": "Afrodyta",
+    "area": "jelenia-gora",
+    "address": "ul. Sudecka 5, 58-500 Jelenia Góra",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://kosmetyczka.jgora.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 507 184 177",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Tipsy żel",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Hybryda",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kosmetyczka.jgora.pl/",
+    "sourceUrls": [
+      "https://kosmetyczka.jgora.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.901283,
+    "lng": 15.738111,
+    "facebook": "https://www.facebook.com/salon.kosmetyczny.jelenia.gora"
+  },
+  {
+    "id": "forma-piekna-jelenia-gora",
+    "name": "Forma Piękna",
+    "area": "jelenia-gora",
+    "address": "ul. Artura Grottgera 7, 58-500 Jelenia Góra",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://formapiekna.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 669 699 266",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "OCZYSZCZANIE WODOROWE + biolift prądami",
+        "amount": 360,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "OCZYSZCZANIE WODOROWE + biolift prądami z kwasem PCA",
+        "amount": 420,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://formapiekna.pl/cennik/",
+    "sourceUrls": [
+      "https://formapiekna.pl/",
+      "https://www.instagram.com/formapiekna_gabinet"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.897392,
+    "lng": 15.736387,
+    "facebook": "https://www.facebook.com/formapieknagabinet"
+  },
+  {
+    "id": "salon-metamorfozy-jelenia-gora",
+    "name": "salon metamorfozy",
+    "area": "jelenia-gora",
+    "address": "ul. Kiepury 60/4, 58-508 Jelenia Góra",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.salonmetamorfozy.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 603 163 561",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonmetamorfozy.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.920292,
+    "lng": 15.756155,
+    "facebook": "https://www.facebook.com/1404670116521005"
+  },
+  {
+    "id": "rangkay-jelenia-gora",
+    "name": "Rangkay",
+    "area": "jelenia-gora",
+    "address": "ul. Konopnickiej 1, 58-500 Jelenia Góra",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://akademiarangkay.pl/",
+    "bookingUrl": "https://rangkay.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 534 207 859",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://akademiarangkay.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.903008,
+    "lng": 15.735858,
+    "facebook": "https://www.facebook.com/159854617955610",
+    "embed": false
+  },
+  {
+    "id": "trychoporadnia-jelenia-gora",
+    "name": "Trychoporadnia",
+    "area": "jelenia-gora",
+    "address": "ul. Powstańców Wielkopolskich 26, 58-500 Jelenia Góra",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://trychoporadnia.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/115000_trychoporadnia-trycholog-jelenia-gora_inni_15403_jelenia-gora",
+    "bookingPlatform": "booksy",
+    "phone": "+48 733 615 906",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg oczyszczająco leczniczy z infuzją tlenową",
+        "amount": 270,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 300,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://trychoporadnia.pl/cennik/",
+    "sourceUrls": [
+      "https://trychoporadnia.pl/",
+      "https://www.instagram.com/trychoporadnia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.89679,
+    "lng": 15.721558,
+    "facebook": "https://www.facebook.com/Trychoporadnia",
+    "embed": false
+  },
+  {
+    "id": "atmosfera-barber-jelenia-gora",
+    "name": "Atmosfera Barber Jelenia Góra",
+    "area": "jelenia-gora",
+    "address": "ul. 1 Maja 54, 58-500 Jelenia Góra",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://atmosferabarber.com/",
+    "bookingUrl": "https://booksy.com/pl-pl/153112_atmosfera_barber-shop_15403_jelenia-gora",
+    "bookingPlatform": "booksy",
+    "phone": "+48 513 592 084",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie Skin Fade 40 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie klasyczne 30 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie tylko nożyczkami 50 min",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://atmosferabarber.com/",
+    "sourceUrls": [
+      "https://atmosferabarber.com/",
+      "https://www.instagram.com/marina_barberka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.903313,
+    "lng": 15.74364,
+    "facebook": "https://www.facebook.com/Atmosfera-Salon-Fryzjerski-106840662150189",
+    "embed": false
+  }
+]

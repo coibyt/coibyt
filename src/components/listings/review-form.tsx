@@ -5,7 +5,7 @@ import { ImagePlus, Loader2, Star, X } from "lucide-react";
 import { shrinkPhoto } from "@/lib/shrink-photo";
 import { MAX_REVIEW_PHOTOS, MAX_REVIEW_VIDEO, REVIEW_STICKERS, type ReviewSticker } from "@/lib/listings/review-stickers";
 
-type Lang = "vi" | "en" | "fi" | "de";
+type Lang = "vi" | "en" | "fi" | "de" | "pl";
 
 const TEXT = {
   vi: {
@@ -128,6 +128,36 @@ const TEXT = {
       FAILED: "Das Senden hat nicht geklappt. Bitte versuchen Sie es noch einmal.",
     },
   },
+  pl: {
+    rating: "Ile gwiazdek przyznajesz?",
+    stars: (n: number) => (n === 1 ? "1 gwiazdka" : n < 5 ? `${n} gwiazdki` : `${n} gwiazdek`),
+    nickname: "Pseudonim",
+    email: "E-mail",
+    emailHide: "Ukryj mój e-mail",
+    emailShow: "Pokaż mój e-mail",
+    review: "Twoja opinia (opcjonalnie)",
+    comment: "Twój komentarz",
+    icons: "Dodaj emoji",
+    sticker: "Wybierz naklejkę (opcjonalnie)",
+    media: "Dodaj zdjęcia lub film",
+    mediaHint: "Do 3 zdjęć i jeden film do 50 MB",
+    photos: "Dodaj zdjęcia (do 3)",
+    remove: "Usuń",
+    sendReview: "Opublikuj opinię",
+    sendComment: "Opublikuj komentarz",
+    sending: "Wysyłanie…",
+    errors: {
+      RATING: "Wybierz liczbę gwiazdek.",
+      EMPTY: "Napisz komentarz, wybierz naklejkę lub dodaj zdjęcie.",
+      MONTH: "Z tego adresu e-mail oceniono już ten salon w tym miesiącu. Kolejną opinię można dodać w następnym miesiącu.",
+      LINK: "Pseudonim i tekst nie mogą zawierać linków.",
+      PHOTO: "Nie można użyć tego zdjęcia. Spróbuj z innym.",
+      VIDEO: "Nie można użyć tego filmu. Wymagany format to MP4, MOV lub WebM, do 50 MB.",
+      VIDEO_FULL: "W tej chwili nie możemy przyjąć więcej filmów. Wyślij opinię bez filmu.",
+      LATER: "Wysłano już dużo wpisów. Spróbuj ponownie za godzinę.",
+      FAILED: "Nie udało się wysłać. Spróbuj ponownie.",
+    },
+  },
 } as const;
 type ErrorCode = keyof (typeof TEXT)["vi"]["errors"];
 
@@ -156,6 +186,12 @@ const PHRASES = {
     bad: ["Ergebnis nicht überzeugend", "Lange Wartezeit", "Nicht freundlich", "Nicht sauber genug", "Etwas teuer", "Hielt nicht lange", "Wenig Beratung", "Zu grob"],
     goodTitle: "Was hat Ihnen gefallen?",
     badTitle: "Was könnte besser sein?",
+  },
+  pl: {
+    good: ["Świetny efekt", "Miła obsługa", "Czysto", "Punktualnie", "Uczciwa cena", "Ładne wnętrze", "Dobre doradztwo", "Delikatna praca"],
+    bad: ["Efekt mnie nie przekonał", "Długie czekanie", "Mało uprzejmie", "Nie dość czysto", "Trochę drogo", "Krótko się trzymało", "Mało doradztwa", "Zbyt mocno"],
+    goodTitle: "Co Ci się podobało?",
+    badTitle: "Co mogłoby być lepsze?",
   },
 } as const;
 
@@ -211,6 +247,7 @@ const TEMPLATE_TEXT = {
   en: { rating: "How many stars for this template?", MONTH: "This email has already reviewed this template this month. You can review it again next month." },
   fi: { rating: "Montako tähteä annat pohjalle?", MONTH: "Tällä sähköpostilla on jo arvosteltu tämä pohja tässä kuussa. Voit arvostella sen uudelleen ensi kuussa." },
   de: { rating: "Wie viele Sterne für diese Vorlage?", MONTH: "Mit dieser E-Mail wurde die Vorlage diesen Monat schon bewertet. Nächsten Monat können Sie sie wieder bewerten." },
+  pl: { rating: "Ile gwiazdek dla tego szablonu?", MONTH: "Z tego adresu e-mail oceniono już ten szablon w tym miesiącu. Kolejną ocenę można dodać w następnym miesiącu." },
 } as const;
 
 /** A new review of a salon (or a website template) or, with parentId, a comment under a review or another comment. */

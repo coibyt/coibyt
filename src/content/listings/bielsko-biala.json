@@ -1,0 +1,1174 @@
+[
+  {
+    "id": "bronx-barber-bielsko-biala",
+    "name": "Bronx Barber",
+    "area": "bielsko-biala",
+    "address": "ul. Cyniarska 22a, 43-300 Bielsko-Biała",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://bronxbarber.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 48 785 23 23",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosy długie",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bronxbarber.pl/cennik/",
+    "sourceUrls": [
+      "https://bronxbarber.pl/",
+      "https://www.instagram.com/bronxbarberbielsko"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.825348,
+    "lng": 19.050459,
+    "facebook": "https://www.facebook.com/bronxbarberbielsko"
+  },
+  {
+    "id": "familja-barbershop-bielsko-biala",
+    "name": "Familja Barbershop",
+    "area": "bielsko-biala",
+    "address": "ul. Stefana Batorego 6, 43-300 Bielsko-Biała",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://Familja.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/103502_familja-barbershop_barber-shop_12680_bielsko-biala",
+    "bookingPlatform": "booksy",
+    "phone": "+48 727 708 178",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://familja.pl/",
+      "https://www.instagram.com/familja_barbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.814053,
+    "lng": 19.042845,
+    "facebook": "https://www.facebook.com/Familjabarbershop",
+    "embed": false
+  },
+  {
+    "id": "magellan-barber-shop-bielsko-biala",
+    "name": "Magellan Barber Shop",
+    "area": "bielsko-biala",
+    "address": "pl. Franciszka Smolki 4/2A, 43-303 Bielsko-Biała",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://Magellanbarbershop.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/101870_magellan-barbershop_barber-shop_12680_bielsko-biala",
+    "bookingPlatform": "booksy",
+    "phone": "+48 518 390 025",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.magellanbarbershop.pl/",
+      "https://www.instagram.com/barbershop.magellan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.822624,
+    "lng": 19.046711,
+    "facebook": "https://www.facebook.com/Barbershop.magellan",
+    "embed": false
+  },
+  {
+    "id": "beauty-secret-cosmetology-bielsko-biala",
+    "name": "Beauty Secret Cosmetology",
+    "area": "bielsko-biala",
+    "address": "ul. Krakowska 6, 43-300 Bielsko-Biała",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.beautysecretcosmetology.pl/",
+    "bookingUrl": "https://www.moment.pl/perla-mlodosci",
+    "bookingPlatform": "moment",
+    "phone": "+48 502 361 596",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg manualnego oczyszczania",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Bar tlenowy + oczyszczaniem wodorowym z kamieniem jadeitowy",
+        "amount": 159.99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautysecretcosmetology.pl/cennik/",
+    "sourceUrls": [
+      "https://www.beautysecretcosmetology.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.821968,
+    "lng": 19.059565,
+    "facebook": "https://www.facebook.com/258335171319906",
+    "embed": false
+  },
+  {
+    "id": "gabinet-kamyczek-bielsko-biala",
+    "name": "Gabinet Kamyczek",
+    "area": "bielsko-biala",
+    "address": "ul. Marcina Lutra 14, 43-300 Bielsko-Biała",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.gabinetkamyczek.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 505 590 461",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.gabinetkamyczek.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.82214,
+    "lng": 19.041687,
+    "facebook": "https://www.facebook.com/gabinetkamyczek"
+  },
+  {
+    "id": "synergia-studio-urody-bielsko-biala",
+    "name": "Synergia Studio Urody",
+    "area": "bielsko-biala",
+    "address": "ul. Jana Sobieskiego 185, 43-300 Bielsko-Biała",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.synergiabielsko.pl/",
+    "bookingUrl": "https://synergiabielsko.booksy.com/h",
+    "bookingPlatform": "booksy",
+    "phone": "+48 508 085 819",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://synergiabielsko.pl//",
+      "https://www.instagram.com/synergia_studiourody"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.825081,
+    "lng": 19.01158,
+    "facebook": "https://www.facebook.com/synergiabielsko",
+    "embed": false
+  },
+  {
+    "id": "babski-raj-bielsko-biala",
+    "name": "Babski Raj",
+    "area": "bielsko-biala",
+    "address": "ul. Elizy Orzeszkowej 66, 43-300 Bielsko-Biała",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.babski-raj.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 883 260 882",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://babski-raj.com/",
+      "https://www.instagram.com/babski_raj_bielsko_biala"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.805752,
+    "lng": 19.01696,
+    "facebook": "https://www.facebook.com/Babski-Raj-Klub-Zdrowia-i-Urody-299439480138241"
+  },
+  {
+    "id": "fabryka-urody-bielsko-biala",
+    "name": "Fabryka Urody",
+    "area": "bielsko-biala",
+    "address": "ul. 1 Maja 22, 43-300 Bielsko-Biała",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.fabrykaurodybb.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/88906_fabryka-urody-monika-kania_salon-kosmetyczny_12680_bielsko-biala",
+    "bookingPlatform": "booksy",
+    "phone": "+48 514 230 743",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż Świecą 1 h",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż Gorącymi Kamieniami – 1 h",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż Relaksacyjny całego ciała 1h",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fabrykaurodybb.pl/cialo/masaze-ciala/",
+    "sourceUrls": [
+      "https://fabrykaurodybb.pl/",
+      "https://www.instagram.com/fabryka_urody_monika_kania"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.816975,
+    "lng": 19.046156,
+    "facebook": "https://www.facebook.com/fabrykaurodybb",
+    "embed": false
+  },
+  {
+    "id": "odnowa-bielsko-biala",
+    "name": "Odnowa",
+    "area": "bielsko-biala",
+    "address": "ul. Wyzwolenia 113, 43-300 Bielsko-Biała",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://odnowa.eu/",
+    "bookingUrl": "https://odnowa-bielsko.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 36 817 26 12",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://odnowa.eu/",
+      "https://www.instagram.com/odnowa_kosmetologia_bielsko"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.837112,
+    "lng": 19.073034,
+    "facebook": "https://www.facebook.com/odnowabielsko",
+    "embed": false
+  },
+  {
+    "id": "golden-spa-bielsko-biala",
+    "name": "Golden Spa",
+    "area": "bielsko-biala",
+    "address": "ul. Generała Stanisława Maczka 41/3, 43-300 Bielsko-Biała",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.goldenspa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 33 810 54 87",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Przeciwtrądzikowy peeling kwasowy",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Innowacyjny peeling kwasowy",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg na twarz",
+        "amount": 420,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://goldenspa.pl/cennik-zabiegow/",
+    "sourceUrls": [
+      "https://goldenspa.pl/",
+      "https://www.instagram.com/goldenspa_slowskinspa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.795368,
+    "lng": 19.058159,
+    "facebook": "https://www.facebook.com/GoldenSpa"
+  },
+  {
+    "id": "moc-head-spa-bielsko-biala",
+    "name": "Moc Head Spa",
+    "area": "bielsko-biala",
+    "address": "ul. Wyzwolenia 171, 43-300 Bielsko-Biała",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.mocheadspa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/178586_moc-head-spa_masaz_12680_bielsko-biala",
+    "bookingPlatform": "booksy",
+    "phone": "+48 515 666 251",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mocheadspa.pl/",
+      "https://www.instagram.com/moc_headspa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.840199,
+    "lng": 19.078142,
+    "facebook": "https://www.facebook.com/profile.php?id=100063614436845",
+    "embed": false
+  },
+  {
+    "id": "studio-urody-infinity-bielsko-biala",
+    "name": "Studio Urody Infinity",
+    "area": "bielsko-biala",
+    "address": "ul. Jutrzenki 12, 43-300 Bielsko-Biała",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://kosmetykiinfinity.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetykiinfinity.pl/",
+      "https://www.instagram.com/infinitymedical_byannatrznadel"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.809784,
+    "lng": 19.062063,
+    "facebook": "https://www.facebook.com/InfinityMedicalByAnnaTrznadel"
+  },
+  {
+    "id": "tkalnia-urody-centrum-nowoczesnej-kosmetologii-bielsko-biala",
+    "name": "Tkalnia Urody Centrum Nowoczesnej Kosmetologii",
+    "area": "bielsko-biala",
+    "address": "ul. Legionów 26/28, 43-300 Bielsko-Biała",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.tkalniaurody.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 533 463 443",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Endermologia LPG Integral II – zabieg na twarz",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mesoestetic Mesoeclat zabieg bankietowy premium",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż całego ciała (relaksacyjny, klasyczny) 60min",
+        "amount": 230,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tkalniaurody.pl/cennik/",
+    "sourceUrls": [
+      "https://tkalniaurody.pl/",
+      "https://www.instagram.com/tkalnia_urody_bielsko"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.8269,
+    "lng": 19.056091,
+    "facebook": "https://www.facebook.com/TkalniaUrodyBielskoBiala"
+  },
+  {
+    "id": "beauty-me-studio-bielsko-biala",
+    "name": "Beauty Me Studio",
+    "area": "bielsko-biala",
+    "address": "ul. Jana Matejki 4, 43-300 Bielsko-Biała",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.beautymestudio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 514 514 926",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautymestudio.pl/",
+      "https://www.instagram.com/beauty_me_studio_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.828388,
+    "lng": 19.043959,
+    "facebook": "https://www.facebook.com/bmstudiobielsko"
+  },
+  {
+    "id": "naturalna-centrum-urody-bielsko-biala",
+    "name": "Naturalna Centrum Urody",
+    "area": "bielsko-biala",
+    "address": "ul. Gen. Kustronia 4, 43-316 Bielsko-Biała",
+    "services": [
+      "przedluzanie-rzes"
+    ],
+    "website": "https://naturalna.bielsko.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/103377_naturalna_makijaz_12680_bielsko-biala",
+    "bookingPlatform": "booksy",
+    "phone": "+48 537 337 353",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://naturalna.bielsko.pl/",
+      "https://www.instagram.com/naturalna_centrum_urody"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.803009,
+    "lng": 19.043623,
+    "facebook": "https://www.facebook.com/NaturalnaCentrumUrody",
+    "embed": false
+  },
+  {
+    "id": "hand-park-beauty-bielsko-biala",
+    "name": "Hand Park Beauty",
+    "area": "bielsko-biala",
+    "address": "al. Generała Władysława Andersa 6/1, 43-300 Bielsko-Biała",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.handpark.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 696 094 376",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido + Taping",
+        "amount": 299,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido",
+        "amount": 260,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido Premium + zabieg kosmetologiczny",
+        "amount": 399,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy - baza (bez koloru)",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy ze wzmocnieniem BONDER",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://handpark.pl/",
+    "sourceUrls": [
+      "https://handpark.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.802361,
+    "lng": 19.045303,
+    "facebook": "https://www.facebook.com/490242944339638"
+  },
+  {
+    "id": "etheria-beauty-lab-bielsko-biala",
+    "name": "Etheria Beauty Lab",
+    "area": "bielsko-biala",
+    "address": "ul. Adama Mickiewicza 25, 43-300 Bielsko-Biała",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.etheriabeautylab.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/104998_etheria-beauty-lab_salon-kosmetyczny_12680_bielsko-biala",
+    "bookingPlatform": "booksy",
+    "phone": "+48 600 016 595",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://etheriabeautylab.pl/",
+      "https://www.instagram.com/etheria_beautylab"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.826096,
+    "lng": 19.043749,
+    "facebook": "https://www.facebook.com/199346173442347",
+    "embed": false
+  },
+  {
+    "id": "salon-kosmetyczny-efekt-wow-bielsko-biala",
+    "name": "Salon Kosmetyczny Efekt WOW",
+    "area": "bielsko-biala",
+    "address": "ul. Konstantego Damrota 10, 43-300 Bielsko-Biała",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer"
+    ],
+    "website": "https://efekt-wow.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 609 269 788",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż KOBIDO",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż KOBIDO z maską",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z odżywką",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z lakierem",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy z bazą wzmacniającą",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://efekt-wow.pl/cennik/",
+    "sourceUrls": [
+      "https://efekt-wow.pl/",
+      "https://www.instagram.com/efektwowbielsko"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.818104,
+    "lng": 19.027266,
+    "facebook": "https://www.facebook.com/359950267971469"
+  },
+  {
+    "id": "studio-urody-i-modelowania-sylwetki-castalia-bielsko-biala",
+    "name": "Studio Urody i Modelowania Sylwetki Castalia",
+    "area": "bielsko-biala",
+    "address": "ul. Cieszyńska 179, 43-300 Bielsko-Biała",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.castalia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 531 649 398",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne 90min",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling Kawitacyjny 30min",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Wodorowe Oczyszczanie 45min",
+        "amount": 199,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny 60min",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż olejem kokosowym 60min",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://castalia.pl/index.php/cennik/",
+    "sourceUrls": [
+      "http://castalia.pl/",
+      "https://www.instagram.com/studiourodycastalia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.81329,
+    "lng": 19.014908,
+    "facebook": "https://www.facebook.com/2149827588400675"
+  },
+  {
+    "id": "modern-princess-instytut-kosmetologii-bielsko-biala",
+    "name": "Modern Princess Instytut Kosmetologii",
+    "area": "bielsko-biala",
+    "address": "ul. R. Traugutta 10/10, 43-300 Bielsko-Biała",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://modern-princess.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 608 147 479",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Dermapen mezoterapia mikroigłowa twarz",
+        "amount": 700,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://modern-princess.pl/oferta/",
+    "sourceUrls": [
+      "https://modern-princess.pl/",
+      "https://www.instagram.com/modernprincess10"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.831158,
+    "lng": 19.041849,
+    "facebook": "https://www.facebook.com/Modern-Princess-114178471269819"
+  },
+  {
+    "id": "beauty-inn-kosmetologia-estetyczna-bielsko-biala",
+    "name": "Beauty Inn kosmetologia estetyczna",
+    "area": "bielsko-biala",
+    "address": "ul. Bolesława Prusa 10 A, 43-300 Bielsko-Biała",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.beautyinn.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 511 729 536",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure żelowy z przedłużeniem na formie",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure żelowy na naturalnej płytce",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs 1:1",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużenie rzęs 2:1, 3:1",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyinn.eu/",
+    "sourceUrls": [
+      "https://beautyinn.eu/",
+      "https://www.instagram.com/salon.beautyinn"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.805275,
+    "lng": 19.057159,
+    "facebook": "https://www.facebook.com/pages/category/Skin-Care-Service/Beauty-Inn-107951904260201"
+  },
+  {
+    "id": "kleopatra-bielsko-biala",
+    "name": "Kleopatra",
+    "area": "bielsko-biala",
+    "address": "ul. Powstańców Śląskich 6, 43-300 Bielsko-Biała",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.kleopatrabielsko.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 510 141 097",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kleopatrabielsko.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.817772,
+    "lng": 19.044764,
+    "facebook": "https://www.facebook.com/Salon-kosmetyczny-i-masażu-Kleopatra-240315212659795"
+  },
+  {
+    "id": "gabinet-kosmetyczny-yasumi-bielsko-biala",
+    "name": "Gabinet kosmetyczny YASUMI",
+    "area": "bielsko-biala",
+    "address": "ul. Powstańców Śląskich 3, 43-300 Bielsko-Biała",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://bielskobiala.yasumi.pl/",
+    "bookingUrl": "https://yasumi-bielsko-biala.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 739 926 296",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg na twarz wersja podstawowa",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg na twarz premium",
+        "amount": 360,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bielskobiala.yasumi.pl/",
+    "sourceUrls": [
+      "https://bielskobiala.yasumi.pl/",
+      "https://www.instagram.com/yasumi_bielsko_biala"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.817684,
+    "lng": 19.043736,
+    "facebook": "https://www.facebook.com/yasumi.bielskobiala",
+    "embed": false
+  },
+  {
+    "id": "kawaleczek-raju-masaz-kosmetyka-bielsko-biala",
+    "name": "Kawałeczek Raju Masaż Kosmetyka",
+    "area": "bielsko-biala",
+    "address": "ul. Żywiecka 132, 43-300 Bielsko-Biała",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://kawaleczekraju.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 793 313 413",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kawaleczekraju.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.802395,
+    "lng": 19.058344,
+    "facebook": "https://www.facebook.com/pages/Kawałeczek-Raju/315768121777766"
+  },
+  {
+    "id": "yaowares-masaz-tajski-bielsko-biala",
+    "name": "Yaowares Masaż Tajski Bielsko-Biała",
+    "area": "bielsko-biala",
+    "address": "ul. Klemensa Matusiaka 3, 43-316 Bielsko-Biała",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://masaztajskibielsko.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/309502_tajski-masaz-yaowares_masaz_12680_bielsko-biala",
+    "bookingPlatform": "booksy",
+    "phone": "+48 730 150 150",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masaztajskibielsko.pl/",
+      "https://www.instagram.com/yaowaresmasaztajskibielsko"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.802612,
+    "lng": 19.028622,
+    "facebook": "https://www.facebook.com/people/Yaowares-Masa%C5%BC-Tajski-Bielsko-Bia%C5%82a/61579246360221",
+    "embed": false
+  },
+  {
+    "id": "sekrety-spa-bielsko-biala",
+    "name": "Sekrety Spa",
+    "area": "bielsko-biala",
+    "address": "ul. Piastowska 52/3, 43-300 Bielsko-Biała",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.sekretyspa.pl/",
+    "bookingUrl": "http://sekretyspa.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 690 821 014",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sekretyspa.pl/",
+      "https://www.instagram.com/sekretyspa.bielsko"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.824169,
+    "lng": 19.027399,
+    "facebook": "https://www.facebook.com/masazbielsko",
+    "embed": false
+  },
+  {
+    "id": "image-fryzjerstwo-kosmetyka-bielsko-biala",
+    "name": "Image Fryzjerstwo Kosmetyka",
+    "area": "bielsko-biala",
+    "address": "ul. Władysława Broniewskiego 26, 43-300 Bielsko-Biała",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "salon-kosmetyczny",
+      "makijaz"
+    ],
+    "website": "http://www.image-bielsko.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 33 815 02 37",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy (sama baza)",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy (kolor)",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na naturalnej płytce (kolor)",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 160,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia bezigłowa",
+        "amount": 160,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.image-bielsko.pl/cennik",
+    "sourceUrls": [
+      "https://www.image-bielsko.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.819061,
+    "lng": 19.052179,
+    "facebook": "https://www.facebook.com/1724214667817285"
+  },
+  {
+    "id": "salon-klasyk-bielsko-biala",
+    "name": "Salon Klasyk",
+    "area": "bielsko-biala",
+    "address": "ul. Cieszyńska 35, 43-300 Bielsko-Biała",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://salonklasyk.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 606 112 621",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie włosów",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie na gorąco / thermocut",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://salonklasyk.pl/cennik",
+    "sourceUrls": [
+      "http://salonklasyk.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.818924,
+    "lng": 19.038977,
+    "facebook": "https://www.facebook.com/salonurodyklasyk"
+  },
+  {
+    "id": "rl-hair-beauty-bielsko-biala",
+    "name": "RL Hair & Beauty",
+    "area": "bielsko-biala",
+    "address": "ul. Teodora Sixta 5/1, 43-300 Bielsko-Biała",
+    "services": [
+      "fryzjer",
+      "paznokcie"
+    ],
+    "website": "http://www.rlstudio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 666 376 749",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja włosów krótkich",
+        "amount": 280,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja włosów średnich",
+        "amount": 310,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://rlstudio.pl/?page_id=36",
+    "sourceUrls": [
+      "https://rlstudio.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.827255,
+    "lng": 19.04381,
+    "facebook": "https://www.facebook.com/profile.php?id=100089161010522"
+  },
+  {
+    "id": "studio-fryzjerskie-kapper-bielsko-biala",
+    "name": "Studio Fryzjerskie KAPPER",
+    "area": "bielsko-biala",
+    "address": "ul. Jana III Sobieskiego 185, 43-300 Bielsko-Biała",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.kapper.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 48 533 77 22",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kapper.pl/",
+      "https://www.instagram.com/studiofryzjerskiekapper"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.824966,
+    "lng": 19.011627,
+    "facebook": "https://www.facebook.com/StudioFryzjerskieKapper"
+  },
+  {
+    "id": "studio-fryzjerskie-monokan-bielsko-biala",
+    "name": "Studio Fryzjerskie MONOKAN",
+    "area": "bielsko-biala",
+    "address": "ul. Cyprysowa 10, 43-300 Bielsko-Biała",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.monokan.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/157314_studio-fryzjerskie-monokan_fryzjer_12680_bielsko-biala",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.monokan.pl/",
+      "https://www.instagram.com/studio_fryzjerskie_monokan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.783092,
+    "lng": 19.072418,
+    "facebook": "https://www.facebook.com/monokanstudiofryzjerskie",
+    "embed": false
+  },
+  {
+    "id": "studio-gerso-bielsko-biala",
+    "name": "Studio GERSO",
+    "area": "bielsko-biala",
+    "address": "ul. Żywiecka 287, 43-310 Bielsko-Biała",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://studiogerso.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/105779_studio-gerso_fryzjer_12680_bielsko-biala",
+    "bookingPlatform": "booksy",
+    "phone": "+48 795 940 940",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fryzjerbielskobiala.pl/",
+      "https://www.instagram.com/studio_gerso"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.783627,
+    "lng": 19.076553,
+    "facebook": "https://www.facebook.com/profile.php?id=61574186399515",
+    "embed": false
+  },
+  {
+    "id": "przedluzanie-wlosow-sa-hairlab-bielsko-biala",
+    "name": "Przedłużanie włosów sa.hairlab",
+    "area": "bielsko-biala",
+    "address": "ul. Milusińskich 6, 43-300 Bielsko-Biała",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://sahairlab.com/",
+    "bookingUrl": "https://anastasiiastepanovasahairlab.booksy.com/a/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 791 784 326",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Pasemka",
+        "amount": 250,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://sahairlab.com/",
+    "sourceUrls": [
+      "https://sahairlab.com/",
+      "https://www.instagram.com/sa.hairlab"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.821663,
+    "lng": 19.046329,
+    "facebook": "https://www.facebook.com/sa.hairlabbb",
+    "embed": false
+  },
+  {
+    "id": "la-diva-makijaz-permanentny-kosmetyka-bielsko-biala",
+    "name": "La diva Makijaż Permanentny Kosmetyka",
+    "area": "bielsko-biala",
+    "address": "ul. Międzyrzecka 18/3, 43-300 Bielsko-Biała",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.la-diva.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/dl/show-business/254495",
+    "bookingPlatform": "booksy",
+    "phone": "+48 795 488 173",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "PQAGE EVOLUSION + Mezoterapia mikroigłowa",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "PQAGE EVOLUSION + oczyszczanie manualne",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Geneo, oczyszczanie manualne/darsonval/kwas/maska",
+        "amount": 400,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://la-diva.pl/cennik/",
+    "sourceUrls": [
+      "https://la-diva.pl/",
+      "https://www.instagram.com/la_diva_by_agata_janas"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.864594,
+    "lng": 19.097521,
+    "facebook": "https://www.facebook.com/LaDivaInstytutUrody",
+    "embed": false
+  }
+]

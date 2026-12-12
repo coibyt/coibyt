@@ -1,0 +1,535 @@
+[
+  {
+    "id": "holistic-spa-zabrze",
+    "name": "Holistic Spa",
+    "area": "zabrze",
+    "address": "ul. Wolności 63, 41-800 Zabrze",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "https://holisticspa-zabrze.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 577 620 210",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://holisticspa-zabrze.pl/",
+      "https://www.instagram.com/holistic_spa_zabrze"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.303509,
+    "lng": 18.744104,
+    "facebook": "https://www.facebook.com/2104382309792650"
+  },
+  {
+    "id": "esencja-pieknosci-zabrze",
+    "name": "Esencja Piękności",
+    "area": "zabrze",
+    "address": "ul. Andrzeja Frycza Modrzewskiego 6, 41-808 Zabrze",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://esencja-pieknosci.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/133658_esencja-pieknosci_salon-kosmetyczny_12338_zabrze",
+    "bookingPlatform": "booksy",
+    "phone": "+48 698 682 346",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja tlenowa",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Laser pikosekundowy, peeling węglowy",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia bezigłowa",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://esencja-pieknosci.pl/oferta/",
+    "sourceUrls": [
+      "https://esencja-pieknosci.pl/",
+      "https://www.instagram.com/esencjapieknoscizabrze"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.363838,
+    "lng": 18.800243,
+    "facebook": "https://www.facebook.com/esencjapieknosci",
+    "embed": false
+  },
+  {
+    "id": "janet-beauty-parlor-zabrze",
+    "name": "Janet beauty parlor",
+    "area": "zabrze",
+    "address": "ul. Władysława Reymonta 19, 41-800 Zabrze",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.gabinetjanet.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 505 243 951",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.gabinetjanet.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.29575,
+    "lng": 18.78002,
+    "facebook": "https://www.facebook.com/gabinetjanet"
+  },
+  {
+    "id": "gabinet-kosmetyczny-sensi-zabrze",
+    "name": "Gabinet kosmetyczny Sensi",
+    "area": "zabrze",
+    "address": "ul. Gen. Władysława Sikorskiego 91, 41-809 Zabrze",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "https://kosmetyka-sensi.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 884 773 889",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kompleksowy zabieg oczyszczania manualnego",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe (maska algowa lub bawełniana w płachcie)",
+        "amount": 155,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe (fale radiowe,maska algowa)",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure damski podstawowy + odżywka",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure damski podstawowy + malowanie lakierem",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 110,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kosmetyka-sensi.pl/uslugi/",
+    "sourceUrls": [
+      "https://kosmetyka-sensi.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.280758,
+    "lng": 18.810526,
+    "facebook": "https://www.facebook.com/gabinetkosmetycznysensi"
+  },
+  {
+    "id": "studio-masowania-zabrze",
+    "name": "Studio Masowania",
+    "area": "zabrze",
+    "address": "ul. Wolności 267, 41-800 Zabrze",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.masaze-zabrze.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 793 051 118",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny całego ciała 60 min",
+        "amount": 210,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Aromaterapeutyczny masaż na ciepłych olejkach 60 min",
+        "amount": 260,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż gorącą czekoladą 60 min",
+        "amount": 270,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://masaze-zabrze.pl/oferta-i-cennik/",
+    "sourceUrls": [
+      "https://masaze-zabrze.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.307114,
+    "lng": 18.781847,
+    "facebook": "https://www.facebook.com/masazzabrze"
+  },
+  {
+    "id": "gabinet-kosmetologii-profesjonalnej-wyspa-zabrze",
+    "name": "Gabinet Kosmetologii Profesjonalnej WySpa",
+    "area": "zabrze",
+    "address": "ul. Grunwaldzka 3a, 41-819 Zabrze",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.wyspa-zabrze.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 607 662 324",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Power Hyaluronic – zabieg wygładzający i nawilżający",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Temptation – zabieg liftingujący i nawilżający z jadem węża",
+        "amount": 270,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure biologiczny",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z odżywką",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z malowaniem paznokci",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://wyspa-zabrze.pl/cennik/",
+    "sourceUrls": [
+      "https://wyspa-zabrze.pl/",
+      "https://www.instagram.com/wyspa.zabrze"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.311142,
+    "lng": 18.7705,
+    "facebook": "https://www.facebook.com/888893481180769"
+  },
+  {
+    "id": "staromiejska-spa-zabrze",
+    "name": "Staromiejska SPA",
+    "area": "zabrze",
+    "address": "ul. Staromiejska 35, 41-800 Zabrze",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.staromiejska.spa/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 503 588 322",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://staromiejska.spa/",
+      "https://www.instagram.com/staromiejska_spa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.306953,
+    "lng": 18.770861,
+    "facebook": "https://www.facebook.com/profile.php?id=61554374846237"
+  },
+  {
+    "id": "salon-kosmetyczny-dominika-zabrze",
+    "name": "Salon kosmetyczny Dominika",
+    "area": "zabrze",
+    "address": "ul. Ks. Jerzego Badestinusa 29, 41-807 Zabrze",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://dominika-salon.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 277 33 23",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido (1h, demakijaż + masaż)",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido + pielęgnacja (1,5h - 2h)",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure (opiłowanie paznokci + skórki + odyżwka)",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + malowanie",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dominika-salon.pl/cennik.html",
+    "sourceUrls": [
+      "https://dominika-salon.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.364559,
+    "lng": 18.762077,
+    "facebook": "https://www.facebook.com/182794828252894"
+  },
+  {
+    "id": "strefa-urody-zabrze",
+    "name": "Strefa Urody",
+    "area": "zabrze",
+    "address": "ul. 3 Maja 9, 41-800 Zabrze",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://strefaurodyzabrze.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 665 214 741",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg bankietowy",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe HYDROSKIN+ wraz z infuzją",
+        "amount": 290,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie skóry",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://strefaurodyzabrze.pl/cennik",
+    "sourceUrls": [
+      "https://strefaurodyzabrze.pl/",
+      "https://www.instagram.com/strefa_urody_joanna_rudzka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.303089,
+    "lng": 18.785757,
+    "facebook": "https://www.facebook.com/Strefa-Urody-112548930102874"
+  },
+  {
+    "id": "arkadia-beauty-zabrze",
+    "name": "Arkadia Beauty",
+    "area": "zabrze",
+    "address": "ul. Staromiejska 72, 41-800 Zabrze",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.arkadiabeauty.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/104670_arkadia-beauty_inni_12338_zabrze",
+    "bookingPlatform": "booksy",
+    "phone": "+48 505 841 014",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny z maską algową",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg ADAPTOZEN z elementami masażu KOBIDO",
+        "amount": 235,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Odżywczy zabieg twarzy z masażem kamieniami GUA SHA",
+        "amount": 235,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem paznokci odżywką",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem paznokci lakierem",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z odżywką",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://arkadiabeauty.pl/cennik/",
+    "sourceUrls": [
+      "https://arkadiabeauty.pl/",
+      "https://www.instagram.com/arkadia_beauty"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.307552,
+    "lng": 18.767607,
+    "facebook": "https://www.facebook.com/arkadiabeauty",
+    "embed": false
+  },
+  {
+    "id": "gruba-barber-shop-zabrze",
+    "name": "Gruba Barber Shop",
+    "area": "zabrze",
+    "address": "ul. Marcina Lutra 1, 41-800 Zabrze",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://grubabarbershop.pl/",
+    "bookingUrl": "https://grubabarbershoplutra1.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://grubabarbershop.pl/",
+      "https://www.instagram.com/grubabarbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.302147,
+    "lng": 18.78676,
+    "facebook": "https://www.facebook.com/GrubaBarberShop",
+    "embed": false
+  },
+  {
+    "id": "dermetis-zabrze",
+    "name": "Dermetis",
+    "area": "zabrze",
+    "address": "ul. Miarki 3, 41-800 Zabrze",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.dermetis.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 753 040",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dermetis.pl/",
+      "https://www.instagram.com/dermetis"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.308769,
+    "lng": 18.784828,
+    "facebook": "https://www.facebook.com/Dermetis"
+  },
+  {
+    "id": "nails-company-zabrze",
+    "name": "Nails Company",
+    "area": "zabrze",
+    "address": "ul. Franklina Roosevelta 120A, 41-800 Zabrze",
+    "services": [
+      "paznokcie",
+      "fryzjer"
+    ],
+    "website": "http://www.nailscompany.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 509 778 126",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailscompany.eu/",
+      "https://www.instagram.com/nc_nails_company",
+      "https://www.tiktok.com/@nailscompany"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.293552,
+    "lng": 18.761402,
+    "facebook": "https://www.facebook.com/www.nailscompany"
+  },
+  {
+    "id": "sattwa-studio-masazu-zabrze",
+    "name": "Sattwa Studio Masażu",
+    "area": "zabrze",
+    "address": "ul. Konrada Sitki 65, 41-810 Zabrze",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.sattwa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 503 737 115",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://sattwa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.26902,
+    "lng": 18.791597,
+    "facebook": "https://www.facebook.com/MassageJustyna"
+  }
+]

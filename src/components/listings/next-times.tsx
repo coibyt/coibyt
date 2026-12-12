@@ -12,8 +12,9 @@ const T = {
   en: { today: "Free times today", tomorrow: "Free times tomorrow", on: (d: string) => `Next free times: ${d}`, loading: "Finding free times…" },
   vi: { today: "Giờ trống hôm nay", tomorrow: "Giờ trống ngày mai", on: (d: string) => `Giờ trống gần nhất: ${d}`, loading: "Đang tìm giờ trống…" },
   de: { today: "Freie Termine heute", tomorrow: "Freie Termine morgen", on: (d: string) => `Nächste freie Termine: ${d}`, loading: "Freie Termine werden gesucht…" },
+  pl: { today: "Wolne terminy dzisiaj", tomorrow: "Wolne terminy jutro", on: (d: string) => `Najbliższe wolne terminy: ${d}`, loading: "Szukamy wolnych terminów…" },
 } as const;
-const INTL = { fi: "fi-FI", en: "en-GB", vi: "vi-VN", de: "de-DE" } as const;
+const INTL = { fi: "fi-FI", en: "en-GB", vi: "vi-VN", de: "de-DE", pl: "pl-PL" } as const;
 
 interface Next {
   date: string | null;

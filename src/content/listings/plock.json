@@ -1,0 +1,479 @@
+[
+  {
+    "id": "kameleo-beauty-and-spa-plock",
+    "name": "Kameleo Beauty and Spa",
+    "area": "plock",
+    "address": "ul. Zaścianek 2, 09-410 Płock",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://spaplock.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 606 520 337",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://spaplock.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.542408,
+    "lng": 19.719954,
+    "facebook": "https://www.facebook.com/169947429818361"
+  },
+  {
+    "id": "venus-plock",
+    "name": "Venus",
+    "area": "plock",
+    "address": "ul. Grodzka 14, 09-400 Płock",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "https://venus.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 24 266 89 06",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa całość z serum",
+        "amount": 470,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia bezigłowa twarzy",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg Dottore na twarz",
+        "amount": 265,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny z malowaniem",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny bez malowania",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż okolicznościowy",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż sylwestrowy",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://venus.com.pl/cennik/",
+    "sourceUrls": [
+      "https://venus.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.543571,
+    "lng": 19.687992,
+    "facebook": "https://www.facebook.com/Salon.Kosmetyczny.Venus.Plock"
+  },
+  {
+    "id": "ogrody-urody-plock",
+    "name": "Ogrody Urody",
+    "area": "plock",
+    "address": "ul. Chmielna 15, 09-410 Płock",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.ogrodyurody.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 887 887 865",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż KOBIDO",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.ogrodyurody.eu/cennik/masaze-wellness",
+    "sourceUrls": [
+      "http://www.ogrodyurody.eu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.525772,
+    "lng": 19.769268,
+    "facebook": "https://www.facebook.com/ogrodyurodyplock"
+  },
+  {
+    "id": "city-spa-plock",
+    "name": "City Spa",
+    "area": "plock",
+    "address": "ul. Otolińska 8, 09-400 Płock",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.cityspa.net.pl/promocje",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 698 548 989",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oxybrazja z Infuzją Tlenową + Światłoterapia LED",
+        "amount": 370,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oxybrazja i Infuzja Tlenowa",
+        "amount": 290,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cityspa.net.pl/oferta/mama-w-spa",
+    "sourceUrls": [
+      "https://www.cityspa.net.pl/promocje",
+      "https://www.instagram.com/cityspaplock"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.547844,
+    "lng": 19.717743,
+    "facebook": "https://www.facebook.com/CITYSPAPLOCK"
+  },
+  {
+    "id": "spa-43-plock",
+    "name": "Spa 43",
+    "area": "plock",
+    "address": "al. Jana Kilińskiego 27, 09-402 Płock",
+    "services": [
+      "paznokcie",
+      "fryzjer",
+      "barber-shop",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.spa43.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 690 014 554",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja włosów",
+        "amount": 330,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling węglowy",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny",
+        "amount": 340,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie klasyczne",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://spa43.pl/zabiegi",
+    "sourceUrls": [
+      "https://spa43.pl/",
+      "https://www.instagram.com/spa_43",
+      "https://www.tiktok.com/@spa_43_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.542683,
+    "lng": 19.705561,
+    "facebook": "https://www.facebook.com/Spa43warszawa"
+  },
+  {
+    "id": "derm-glow-plock-gabinet-kosmetyczny-plock",
+    "name": "Derm Glow Płock Gabinet Kosmetyczny",
+    "area": "plock",
+    "address": "ul. Wyszogrodzka 18A/6, 09-402 Płock",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.dermglow.pl/",
+    "bookingUrl": "https://dermglow.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 698 333 886",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dermglow.pl/",
+      "https://www.instagram.com/dermglowplock"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.53912,
+    "lng": 19.709486,
+    "facebook": "https://www.facebook.com/dermglowplock",
+    "embed": false
+  },
+  {
+    "id": "natural-look-beauty-studio-plock",
+    "name": "Natural Look Beauty Studio",
+    "area": "plock",
+    "address": "ul. Kutnowska 28, 09-402 Płock",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "https://natural-look.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/121572_natural-look-beauty-studio_salon-kosmetyczny_4864_plock",
+    "bookingPlatform": "booksy",
+    "phone": "+48 517 579 348",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://natural-look.pl/",
+      "https://www.instagram.com/natural_look_beauty_studio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.499001,
+    "lng": 19.649862,
+    "facebook": "https://www.facebook.com/p/Natural-Look-Beauty-Studio-100027992873519",
+    "embed": false
+  },
+  {
+    "id": "estetyczne-terapie-plock",
+    "name": "Estetyczne Terapie",
+    "area": "plock",
+    "address": "ul. Ignacego Łukasiewicza 14/3 Gabinet 4, 09-400 Płock",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://estetyczneterapie.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 513 387 203",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://estetyczneterapie.pl/",
+      "https://www.instagram.com/estetyczneterapie"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.552048,
+    "lng": 19.683455,
+    "facebook": "https://www.facebook.com/profile.php?id=61556547703781"
+  },
+  {
+    "id": "orga-hair-plock",
+    "name": "Orga Hair",
+    "area": "plock",
+    "address": "al. Armii Krajowej 11, 09-410 Płock",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://orgahair.pl/",
+    "bookingUrl": "https://orgahair.booksy.com/h/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 24 266 64 77",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja włosów",
+        "amount": 390,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Precyzyjne strzyżenie",
+        "amount": 175,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://orgahair.pl/",
+    "sourceUrls": [
+      "https://orgahair.pl/",
+      "https://www.instagram.com/orgahair.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.540733,
+    "lng": 19.762804,
+    "facebook": "https://www.facebook.com/profile.php?id=61560351374209",
+    "embed": false
+  },
+  {
+    "id": "gabinet-kosmetyczny-yasumi-masaze-i-spa-plock",
+    "name": "Gabinet kosmetyczny YASUMI masaże i SPA Płock",
+    "area": "plock",
+    "address": "ul. Wyszogrodzka 36/1, 09-400 Płock",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://plock.yasumi.pl/",
+    "bookingUrl": "https://334824949.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 732 525 455",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg podstawowy Twarz",
+        "amount": 270,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido Classic",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido Tapes/Kobido+maska",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://plock.yasumi.pl/cennik",
+    "sourceUrls": [
+      "https://plock.yasumi.pl/",
+      "https://www.instagram.com/yasumi_polska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.539276,
+    "lng": 19.715084,
+    "facebook": "https://www.facebook.com/people/Instytut-Zdrowia-i-Urody-Yasumi-P%C5%82ock/100090634671196",
+    "embed": false
+  },
+  {
+    "id": "thai-house-salon-spa-plock",
+    "name": "Thai House Salon & Spa",
+    "area": "plock",
+    "address": "ul. mjr. Henryka Sucharskiego 6, 09-410 Płock",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.thaihouse.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 572 285 902",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Klasyczny masaż tajski 1h",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż olejkami aromatycznymi 1h",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż gorącymi olejkami aromatycznymi 1h",
+        "amount": 210,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.thaihouse.pl/14_cennik",
+    "sourceUrls": [
+      "http://www.thaihouse.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.543468,
+    "lng": 19.757053,
+    "facebook": "https://www.facebook.com/thaihouseplock"
+  },
+  {
+    "id": "thai-lotus-massage-plock",
+    "name": "Thai Lotus Massage",
+    "area": "plock",
+    "address": "ul. 3 Maja 17/U5/C2, 09-402 Płock",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://thai-lotus-massage.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/199156_thai-lotus-massage_masaz_4864_plock",
+    "bookingPlatform": "booksy",
+    "phone": "+48 602 190 532",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż tajski klasyczny 60min",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż tajski antycellulitowy 60 min",
+        "amount": 260,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż tajski klasyczny 60 min",
+        "amount": 230,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thai-lotus-massage.pl/",
+    "sourceUrls": [
+      "https://thai-lotus-massage.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.546284,
+    "lng": 19.701761,
+    "facebook": "https://www.facebook.com/102584435820430",
+    "embed": false
+  }
+]

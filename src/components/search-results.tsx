@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { plSalons } from "@/lib/listings/intro";
 import dynamic from "next/dynamic";
 import { useRouter, useSearchParams } from "next/navigation";
 import { List, Map as MapIcon, LocateFixed, Loader2, SearchX, Globe2 } from "lucide-react";
@@ -119,6 +120,22 @@ const TEXT = {
     more: "Weitere Salons in der Umgebung",
     moreHint: "Diese Salons nehmen noch keine Buchungen über VaraaAi an. Tippen Sie, um Preise, die Karte und die eigene Buchungsseite zu sehen.",
     seeAll: "Alle im Verzeichnis ansehen",
+  },
+  pl: {
+    count: (n: number) => `${n} ${plSalons(n)}`,
+    near: "W pobliżu",
+    list: "Lista",
+    map: "Mapa",
+    noGeo: "Twoja przeglądarka nie obsługuje lokalizacji.",
+    geoDenied: "Nie udało się ustalić lokalizacji. Zezwól na dostęp do niej.",
+    empty: "Nie znaleziono pasujących salonów",
+    emptyHint: "Spróbuj krótszego słowa (na przykład „paznokcie”, „rzęsy” lub „strzyżenie”), usuń miasto albo wybierz kategorię powyżej.",
+    sortedByDistance: "Posortowane według odległości",
+    inCountry: "Salony:",
+    changeCountry: "Zmień kraj",
+    more: "Więcej salonów w okolicy",
+    moreHint: "Te salony nie przyjmują jeszcze rezerwacji przez VaraaAi. Dotknij, aby zobaczyć ceny, mapę i stronę rezerwacji salonu.",
+    seeAll: "Zobacz wszystkie w katalogu",
   },
 };
 

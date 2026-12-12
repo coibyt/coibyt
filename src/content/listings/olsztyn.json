@@ -1,0 +1,1068 @@
+[
+  {
+    "id": "yasumi-olsztyn",
+    "name": "Yasumi Olsztyn",
+    "area": "olsztyn",
+    "address": "al. Generała Władysława Sikorskiego 19/usł 16, 10-514 Olsztyn",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://olsztyn.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/156737_yasumi-olsztyn_salon-kosmetyczny_4934_olsztyn",
+    "bookingPlatform": "booksy",
+    "phone": "+48 533 113 377",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://olsztyn.yasumi.pl/",
+      "https://www.instagram.com/yasumi_olsztyn"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.759487,
+    "lng": 20.487236,
+    "facebook": "https://www.facebook.com/yasumiepil.olsztyn",
+    "embed": false
+  },
+  {
+    "id": "salon-kosmetyczny-orchidea-olsztyn",
+    "name": "Salon kosmetyczny Orchidea",
+    "area": "olsztyn",
+    "address": "pl. Pułaskiego 8, 10-515 Olsztyn",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.orchidea-olsztyn.pl/",
+    "bookingUrl": "https://studio-kosmetyczne-orchidea.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 510 871 566",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://orchidea-olsztyn.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.781227,
+    "lng": 20.49004,
+    "facebook": "https://www.facebook.com/OrchideaOlsztyn",
+    "embed": false
+  },
+  {
+    "id": "hedene-studio-kosmetyczne-olsztyn",
+    "name": "Hedene Studio Kosmetyczne",
+    "area": "olsztyn",
+    "address": "ul. Westerplatte 2/1, 10-446 Olsztyn",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.hedene.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 89 541 65 83",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Manualne oczyszczanie podstawowe twarzy (+ ampułka i maska)",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Manualne oczyszczanie twarzy (+kawitacja, ampułka i maska)",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny twarz",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci – żel, akryl",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure (odżywka, vinylux)",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hedene.pl/cennik/",
+    "sourceUrls": [
+      "https://hedene.pl/",
+      "https://www.instagram.com/HedeneStudio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.779114,
+    "lng": 20.496185,
+    "facebook": "https://www.facebook.com/HedeneStudio"
+  },
+  {
+    "id": "la-jeunesse-olsztyn",
+    "name": "La Jeunesse",
+    "area": "olsztyn",
+    "address": "ul. Grunwaldzka 30/3, 10-123 Olsztyn",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.la-jeunesse.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 606 303 609",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure winylowy lub z odżywką kolorową",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + odżywka hybrydowa na naturalną płytkę",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny twarzy",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny + sonoforeza + maska",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa twarzy bez kwasów – cartridg’em",
+        "amount": 170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://la-jeunesse.pl/cennik/",
+    "sourceUrls": [
+      "https://la-jeunesse.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.776825,
+    "lng": 20.46743,
+    "facebook": "https://www.facebook.com/223750131050646"
+  },
+  {
+    "id": "salon-kosmetyczny-karmel-olsztyn",
+    "name": "Salon Kosmetyczny Karmel",
+    "area": "olsztyn",
+    "address": "ul. Bolesława Laszki 7, 10-687 Olsztyn",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.karmel-olsztyn.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/226539_salon-kosmetyczny-karmel_salon-kosmetyczny_4934_olsztyn",
+    "bookingPlatform": "booksy",
+    "phone": "+48 537 086 682",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydra Summum",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Hybrydowy z nadbudową",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://karmel-olsztyn.pl/",
+    "sourceUrls": [
+      "https://karmel-olsztyn.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.733635,
+    "lng": 20.493071,
+    "facebook": "https://www.facebook.com/SalonKosmetycznyKarmel",
+    "embed": false
+  },
+  {
+    "id": "centrum-urody-luiza-olsztyn",
+    "name": "Centrum Urody Luiza",
+    "area": "olsztyn",
+    "address": "ul. Jana Boenigka 27/201, 10-686 Olsztyn",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.centrumluiza.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/38415_centrum-urody-luiza-i-wasilewska_fryzjer_4934_olsztyn",
+    "bookingPlatform": "booksy",
+    "phone": "+48 89 541 21 91",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://centrumluiza.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.742184,
+    "lng": 20.501869,
+    "facebook": "https://www.facebook.com/centrum.luiza",
+    "embed": false
+  },
+  {
+    "id": "bali-orient-spa-olsztyn",
+    "name": "Bali Orient Spa Olsztyn",
+    "area": "olsztyn",
+    "address": "ul. Niepodległości 57/A, 11-041 Olsztyn",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.baliorientspa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/119841_bali-orient-spa_masaz_4934_olsztyn",
+    "bookingPlatform": "booksy",
+    "phone": "+48 602 875 002",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Tradycyjny masaż balijski (60 min)",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż balijski ciepłym olejkiem aromatycznym (60 min)",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż balijski ciepłym, kokosowym masłem shea (60 min)",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido Up (60 min)",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido Up taping (90 min)",
+        "amount": 330,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.baliorientspa.pl/cennik/",
+    "sourceUrls": [
+      "https://www.baliorientspa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.772297,
+    "lng": 20.479805,
+    "facebook": "https://www.facebook.com/105651321964288",
+    "embed": false
+  },
+  {
+    "id": "studio-urody-sensitive-olsztyn",
+    "name": "Studio Urody Sensitive",
+    "area": "olsztyn",
+    "address": "al. Wojska Polskiego 11, 10-290 Olsztyn",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.kosmetyczka.olsztyn.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 89 677 07 17",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż kobido",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "ZABIEG NAWILŻAJĄCY 0d",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 210,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem paznokci",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy shellac",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetyczka.olsztyn.com.pl/cennik/",
+    "sourceUrls": [
+      "https://kosmetyczka.olsztyn.com.pl/",
+      "https://www.instagram.com/studiourodysensitive"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.785656,
+    "lng": 20.482069,
+    "facebook": "https://www.facebook.com/StudioUrodySensitive"
+  },
+  {
+    "id": "pieknosfera-gabinet-kosmetyczny-olsztyn",
+    "name": "PięknoSfera Gabinet Kosmetyczny Olsztyn",
+    "area": "olsztyn",
+    "address": "ul. Wincentego Pstrowskiego 14/B/B, 10-602 Olsztyn",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.pieknosfera.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 795 289 165",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy manualne z kwasem medycznym",
+        "amount": 380,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.pieknosfera.pl/cennik/",
+    "sourceUrls": [
+      "http://www.pieknosfera.pl/",
+      "https://www.instagram.com/pieknosfera"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.762894,
+    "lng": 20.490864,
+    "facebook": "https://www.facebook.com/123822278325120"
+  },
+  {
+    "id": "lady-galaxy-olsztyn",
+    "name": "Lady Galaxy",
+    "area": "olsztyn",
+    "address": "ul. Partyzantów 76/2, 10-525 Olsztyn",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes",
+      "fryzjer",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.ladygalaxy.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/104293_lady-galaxy_salon-kosmetyczny_4934_olsztyn",
+    "bookingPlatform": "booksy",
+    "phone": "+48 884 842 314",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.ladygalaxy.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.782139,
+    "lng": 20.485844,
+    "facebook": "https://www.facebook.com/425069237962385",
+    "embed": false
+  },
+  {
+    "id": "depilacja-pl-olsztyn",
+    "name": "Depilacja.pl",
+    "area": "olsztyn",
+    "address": "ul. Staszica 16 lok.1, 10-025 Olsztyn",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://depilacja.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 22 699 96 00",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://depilacja.pl/salony/depilacja-laserowa/olsztyn-staszica/",
+      "https://www.instagram.com/depilacja_pl",
+      "https://www.tiktok.com/@depilacja_pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.781563,
+    "lng": 20.487646,
+    "facebook": "https://www.facebook.com/depilacjapl"
+  },
+  {
+    "id": "smart-beauty-olsztyn",
+    "name": "Smart Beauty Olsztyn",
+    "area": "olsztyn",
+    "address": "ul. Lubelska 33, 10-408 Olsztyn",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://smartbeauty.olsztyn.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/261745_smart-beauty-olsztyn_salon-kosmetyczny_4934_olsztyn",
+    "bookingPlatform": "booksy",
+    "phone": "+48 663 559 311",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa (twarz)",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Retix.C SMART DNA Therapy (twarz z mezoterapią bezigłową)",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Retix.C SMART DNA Therapy (twarz z mezoterapią mikroigłową)",
+        "amount": 550,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://smartbeauty.olsztyn.pl/cennik",
+    "sourceUrls": [
+      "https://smartbeauty.olsztyn.pl/",
+      "https://www.instagram.com/smart_beauty_olsztyn"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.788158,
+    "lng": 20.519571,
+    "facebook": "https://www.facebook.com/SmartbeautyOlsztyn",
+    "embed": false
+  },
+  {
+    "id": "vanila-spa-olsztyn",
+    "name": "Vanila Spa Olsztyn",
+    "area": "olsztyn",
+    "address": "ul. Bp. T. Wilczyńskiego 25E/130, 10-686 Olsztyn",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://www.vanilaspa.olsztyn.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 503 323 375",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vanilaspa.olsztyn.pl/",
+      "https://www.instagram.com/vanilaspaolsztyn"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.740318,
+    "lng": 20.493282,
+    "facebook": "https://www.facebook.com/vanila.olsztyn"
+  },
+  {
+    "id": "ac-beauty-olsztyn",
+    "name": "AC Beauty",
+    "area": "olsztyn",
+    "address": "ul. Bp. T. Wilczyńskiego 23, 10-686 Olsztyn",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.acbeauty.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/22035_gabinet-kosmetyczny-ac-beauty_paznokcie_4934_olsztyn",
+    "bookingPlatform": "booksy",
+    "phone": "+48 512 459 136",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.acbeauty.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.741447,
+    "lng": 20.500813,
+    "facebook": "https://www.facebook.com/acbeautyolsztyn",
+    "embed": false
+  },
+  {
+    "id": "planeta-urody-olsztyn",
+    "name": "Planeta Urody",
+    "area": "olsztyn",
+    "address": "al. Marsz. Józefa Piłsudskiego 69, 10-449 Olsztyn",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "fryzjer"
+    ],
+    "website": "http://www.planetaformy.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 100 784",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny z masażem i maską",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja twarz",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużenie paznokci na tipsie/formie",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs metodą 1:1",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs metodą 2-6 D",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja jednolita",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Refleksy, Sombre, Money Piece",
+        "amount": 300,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://planetaformy.pl/uroda/fryzjer/",
+    "sourceUrls": [
+      "https://planetaformy.pl/",
+      "https://www.instagram.com/planetaformy"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.77277,
+    "lng": 20.502489,
+    "facebook": "https://www.facebook.com/planetaformyfitness"
+  },
+  {
+    "id": "mikstura-piekna-olsztyn",
+    "name": "Mikstura Piękna",
+    "area": "olsztyn",
+    "address": "ul. Ks. Jerzego Popiełuszki 24, 10-693 Olsztyn",
+    "services": [
+      "makijaz"
+    ],
+    "website": "http://www.centrumestetyczne.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 795 945 005",
+    "prices": [
+      {
+        "service": "makijaz",
+        "label": "Makijaż okolicznościowy",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.centrumestetyczne.com.pl/pl/menu-all.html",
+    "sourceUrls": [
+      "http://www.centrumestetyczne.com.pl/",
+      "https://www.instagram.com/malgorzata.muzinska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.736,
+    "lng": 20.476173,
+    "facebook": "https://www.facebook.com/profile.php?id=61571889786956"
+  },
+  {
+    "id": "amari-spa-olsztyn",
+    "name": "Amari Spa",
+    "area": "olsztyn",
+    "address": "ul. Marka Kotańskiego 6, 11-041 Olsztyn",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://olsztyn.amarispa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 857 328",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://amarispa.pl/olsztyn/",
+      "https://www.instagram.com/amarispa_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.779518,
+    "lng": 20.469349,
+    "facebook": "https://www.facebook.com/AmariSpaTajskiMasaz"
+  },
+  {
+    "id": "wyspa-relaksu-centrum-masazu-olsztyn",
+    "name": "Wyspa Relaksu Centrum Masażu",
+    "area": "olsztyn",
+    "address": "ul. Grunwaldzka 27/1b, 10-123 Olsztyn",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://www.wysparelaksu.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 518 947 361",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wysparelaksu.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.775978,
+    "lng": 20.46936,
+    "facebook": "https://www.facebook.com/224698431600367"
+  },
+  {
+    "id": "vital-point-gabinet-masazu-olsztyn",
+    "name": "Vital Point Gabinet Masażu",
+    "area": "olsztyn",
+    "address": "ul. Bp. Tomasza Wilczyńskiego 23, 10-686 Olsztyn",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.masazeolsztyn.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 503 680 024",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.masazeolsztyn.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.741463,
+    "lng": 20.500839,
+    "facebook": "https://www.facebook.com/726007410753954"
+  },
+  {
+    "id": "salon-fryzjerski-new-hair-new-hair-barber-olsztyn",
+    "name": "Salon Fryzjerski New Hair & New Hair Barber",
+    "area": "olsztyn",
+    "address": "ul. Bp. Tomasza Wilczyńskiego 25, 10-686 Olsztyn",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://www.newhair.com.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/81049_salon-fryzjerski-new-hair-barber-andrzej-i-pawel-drezek_barber-shop_4934_olsztyn",
+    "bookingPlatform": "booksy",
+    "phone": "+48 89 541 17 05",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.newhair.com.pl/",
+      "https://www.instagram.com/newhairolsztyn"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.741474,
+    "lng": 20.500483,
+    "facebook": "https://www.facebook.com/newhairolsztyn",
+    "embed": false
+  },
+  {
+    "id": "barberzynca-barber-shop-olsztyn",
+    "name": "Barberzyńca Barber Shop",
+    "area": "olsztyn",
+    "address": "ul. Bp. T. Wilczyńskiego 25 E, 10-686 Olsztyn",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.barberzynca.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 881 449 339",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.barberzynca.pl/",
+      "https://www.instagram.com/barberzyncabarbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.740761,
+    "lng": 20.493204,
+    "facebook": "https://www.facebook.com/barberzyncabarbershop"
+  },
+  {
+    "id": "panorama-city-olsztyn",
+    "name": "Panorama City Olsztyn",
+    "area": "olsztyn",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 1, 11-041 Olsztyn",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://panoramacity.wixsite.com/panoramacity",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 515 232 599",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://panoramacity.wixsite.com/panoramacity"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.770119,
+    "lng": 20.509554,
+    "facebook": "https://www.facebook.com/Panorama-City-Olsztyn-107065604120116"
+  },
+  {
+    "id": "szumacher-barbershop-olsztyn",
+    "name": "Szumacher Barbershop",
+    "area": "olsztyn",
+    "address": "ul. Bp. T. Wilczyńskiego 11/3a, 10-686 Olsztyn",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://szumacherbarber.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/106668_szumacher-barbershop-jaroty-ul-wilczynskiego-11-3a_barber-shop_4934_olsztyn",
+    "bookingPlatform": "booksy",
+    "phone": "+48 573 368 415",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://szumacherbarber.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.741364,
+    "lng": 20.504787,
+    "facebook": "https://www.facebook.com/532610670489223",
+    "embed": false
+  },
+  {
+    "id": "bold-barber-barbershop-olsztyn",
+    "name": "Bold Barber Barbershop",
+    "area": "olsztyn",
+    "address": "ul. Kapitańska 2, 10-900 Olsztyn",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://boldbarber.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 792 137 200",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://boldbarber.pl/",
+      "https://www.instagram.com/bold_barber_olsztyn"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.778313,
+    "lng": 20.453459,
+    "facebook": "https://www.facebook.com/boldbarberolsztyn"
+  },
+  {
+    "id": "salon-fryzjerski-agata-olsztyn",
+    "name": "Salon Fryzjerski Agata",
+    "area": "olsztyn",
+    "address": "ul. Kazimierza Jaroszyka 8, 10-687 Olsztyn",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://fryzjeragata.olsztyn.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie – klasyczne",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie – maszynką",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie – włosy krótkie",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie – włosy średnie / długie",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Farba + refleksy",
+        "amount": 240,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://fryzjerki.olsztyn.pl/cennik",
+    "sourceUrls": [
+      "https://fryzjerki.olsztyn.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.742508,
+    "lng": 20.49477,
+    "facebook": "https://www.facebook.com/jaroszyka8"
+  },
+  {
+    "id": "freestyle-studio-olsztyn",
+    "name": "Freestyle Studio",
+    "area": "olsztyn",
+    "address": "ul. Jarosława Iwaszkiewicza 36, 10-089 Olsztyn",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://www.salonurszula.olsztyn.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 89 523 61 84",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Odrost",
+        "amount": 115,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Sombre, ombre",
+        "amount": 210,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Baleyage",
+        "amount": 140,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.salonurszula.olsztyn.pl/cennik.html",
+    "sourceUrls": [
+      "http://www.salonurszula.olsztyn.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.762455,
+    "lng": 20.469952,
+    "facebook": "https://www.facebook.com/392490840900554"
+  },
+  {
+    "id": "fryzjernia-olsztyn",
+    "name": "Fryzjernia Olsztyn",
+    "area": "olsztyn",
+    "address": "al. Warszawska 92/94/1, 10-084 Olsztyn",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.fryzjernia.org/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 89 527 55 15",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fryzjernia.org/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.767113,
+    "lng": 20.465324,
+    "facebook": "https://www.facebook.com/people/Fryzjernia-Olsztyn/100063697714350"
+  },
+  {
+    "id": "ewolucja-fryzjerstwa-olsztyn",
+    "name": "Ewolucja Fryzjerstwa Olsztyn",
+    "area": "olsztyn",
+    "address": "ul. Dąbrowszczaków 17, 10-540 Olsztyn",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://salonevolution.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://salonevolution.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.781532,
+    "lng": 20.486816,
+    "facebook": "https://www.facebook.com/174719252543019"
+  },
+  {
+    "id": "salon-fryzur-salsa-olsztyn",
+    "name": "Salon Fryzur Salsa",
+    "area": "olsztyn",
+    "address": "ul. Krzysztofa Mrongowiusza 4, 10-900 Olsztyn",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "https://salsa.olsztyn.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 695 840 803",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie TOP STYLISTA",
+        "amount": 190,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Balayage",
+        "amount": 650,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie barberskie",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salsa.olsztyn.pl/cennik-2/",
+    "sourceUrls": [
+      "https://salsa.olsztyn.pl/",
+      "https://www.instagram.com/salon_fryzur_salsa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.779041,
+    "lng": 20.48218,
+    "facebook": "https://www.facebook.com/Salon.Fryzur.Salsa.Olsztyn"
+  },
+  {
+    "id": "iq-beauty-makeup-studio-olsztyn",
+    "name": "IQ Beauty Makeup Studio",
+    "area": "olsztyn",
+    "address": "ul. Kołobrzeska 13, 11-041 Olsztyn",
+    "services": [
+      "makijaz",
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.iqbeauty.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/97949_iq-beauty-sylwia-kwasnik-wiercinska_makijaz_4934_olsztyn",
+    "bookingPlatform": "booksy",
+    "phone": "+48 510 041 532",
+    "prices": [
+      {
+        "service": "makijaz",
+        "label": "Makijaż dzienny / okolicznościowy",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż wieczorowy / sylwestrowy",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na naturalnej płytce",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://iqbeauty.pl/",
+    "sourceUrls": [
+      "https://iqbeauty.pl/",
+      "https://www.instagram.com/iqbeautyolsztyn"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 53.778618,
+    "lng": 20.496683,
+    "facebook": "https://www.facebook.com/1857536607629965",
+    "embed": false
+  }
+]

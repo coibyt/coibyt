@@ -2,6 +2,7 @@
 // page's description (owner, 2026-12-04: write it for search, like Timma does).
 // It names the service and the place the way people search for them.
 import type { Lang, ServiceSlug } from "./index";
+import { PL_IN } from "./pl-in";
 
 /** "in Helsinki" in Finnish: every place has its own ending. */
 const FI_IN: Record<string, string> = {
@@ -26,6 +27,20 @@ function fiWhere(place: string, city: string, name: string) {
   return place === city || place.startsWith(`${city}-`) || !FI_IN[place] || !FI_IN[city] ? own : `${own}, ${FI_IN[city]}`;
 }
 
+/** "w Warszawie, na Mokotowie" in Polish: every place has its own ending. Places
+ * outside Poland keep their name: "– Berlin". */
+export function plWhere(place: string, city: string, name: string) {
+  const own = PL_IN[place];
+  if (!own) return `– ${name}`;
+  return place === city ? own : `${PL_IN[city]}, ${own}`;
+}
+
+/** 1 salon, 2 salony, 5 salonów, 22 salony. */
+export function plSalons(n: number) {
+  if (n === 1) return "salon";
+  return n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? "salony" : "salonów";
+}
+
 /** [what to book or look for, the variants people search for]. */
 const WORDS: Record<ServiceSlug, Record<Lang, [string, string]>> = {
   ripsienpidennykset: {
@@ -33,42 +48,49 @@ const WORDS: Record<ServiceSlug, Record<Lang, [string, string]>> = {
     en: ["Book eyelash extensions", "Classic, hybrid or volume lashes, or a refill?"],
     vi: ["tiệm nối mi", "Cần nối mi classic, hybrid, volume hay dặm mi?"],
     de: ["Wimpernverlängerung", "1:1-Technik, Hybrid, Volumenwimpern oder Auffüllen?"],
+    pl: ["Przedłużanie rzęs", "Metoda 1:1, rzęsy objętościowe, hybrydowe czy uzupełnienie?"],
   },
   geelikynnet: {
     fi: ["Varaa geelikynnet", "Geelilakkaus, rakennekynnet vai kynsihuolto?"],
     en: ["Book gel nails", "Gel polish, nail extensions or a manicure?"],
     vi: ["tiệm nail", "Cần sơn gel, đắp móng hay chăm sóc móng?"],
     de: ["Nagelstudio", "Maniküre, Shellac, Gelnägel oder Auffüllen?"],
+    pl: ["Paznokcie", "Manicure hybrydowy, przedłużanie żelem, pedicure czy uzupełnienie?"],
   },
   hieronta: {
     fi: ["Varaa hieronta", "Klassinen hieronta, urheiluhieronta vai rentouttava hieronta?"],
     en: ["Book a massage", "Classic, sports or relaxing massage?"],
     vi: ["tiệm massage", "Cần massage thư giãn, massage body hay massage thể thao?"],
     de: ["Massage", "Klassische Massage, Sportmassage oder Entspannungsmassage?"],
+    pl: ["Masaż", "Masaż klasyczny, relaksacyjny, sportowy czy tajski?"],
   },
   kasvohoidot: {
     fi: ["Varaa kasvohoito", "Syväpuhdistus, kosteuttava hoito vai anti-age-hoito?"],
     en: ["Book a facial", "Deep cleansing, a hydrating facial or anti-ageing care?"],
     vi: ["spa chăm sóc da mặt", "Cần làm sạch sâu, cấp ẩm hay chăm sóc da mụn?"],
     de: ["Kosmetikstudio", "Ausreinigung, Feuchtigkeitspflege oder Anti-Aging-Behandlung?"],
+    pl: ["Salon kosmetyczny", "Oczyszczanie twarzy, nawilżanie czy zabieg przeciwstarzeniowy?"],
   },
   kampaamo: {
     fi: ["Varaa aika kampaamoon", "Hiustenleikkuu, hiusten värjäys, raidat vai balayage?"],
     en: ["Book a hair appointment", "Haircut, hair colour, highlights or balayage?"],
     vi: ["salon tóc", "Cần cắt, nhuộm, uốn hay tạo kiểu tóc?"],
     de: ["Friseur", "Haarschnitt, Farbe, Strähnen oder Balayage?"],
+    pl: ["Fryzjer", "Strzyżenie, koloryzacja, pasemka czy balayage?"],
   },
   parturi: {
     fi: ["Varaa aika parturiin", "Miesten hiustenleikkuu, fade vai parran muotoilu?"],
     en: ["Book a barber appointment", "Men's haircut, fade or beard trim?"],
     vi: ["tiệm cắt tóc nam", "Cần cắt tóc nam, fade hay tỉa râu?"],
     de: ["Barbershop", "Herrenhaarschnitt, Fade oder Bartpflege?"],
+    pl: ["Barber shop", "Strzyżenie męskie, fade czy broda?"],
   },
   meikkaus: {
     fi: ["Varaa meikkaus", "Juhlameikki, häämeikki vai koemeikki?"],
     en: ["Book a make-up artist", "Party make-up, bridal make-up or a trial?"],
     vi: ["nơi trang điểm", "Cần trang điểm dự tiệc, cô dâu hay trang điểm thử?"],
     de: ["Make-up-Artist", "Abend-Make-up, Braut-Make-up oder Probetermin?"],
+    pl: ["Makijaż", "Makijaż wieczorowy, ślubny czy próbny?"],
   },
 };
 
@@ -90,6 +112,11 @@ export function listingIntro(x: { kind: ServiceSlug; lang: Lang; place: string; 
     return {
       lead: `${what} in ${x.fullName} gesucht? Vergleichen Sie Preise und Lage ${n ? `von ${n} Salons` : "der Salons"} und buchen Sie Ihren Wunschtermin.`,
       more: `${kinds} Leistungen und Preise stehen auf der Seite des Salons.`,
+    };
+  if (x.lang === "pl")
+    return {
+      lead: `${what} ${plWhere(x.place, x.city, x.fullName)}. Porównaj ceny i lokalizację ${n === 1 ? "salonu" : n ? `${n} salonów` : "salonów"} i umów wizytę w dogodnym terminie.`,
+      more: `${kinds} Usługi i ceny znajdziesz na stronie salonu.`,
     };
   return {
     lead: `Tìm ${what} ở ${x.fullName}? So sánh giá và vị trí của ${n ? `${n} tiệm` : "các tiệm"}, rồi đặt lịch giờ bạn muốn.`,

@@ -1,0 +1,4006 @@
+[
+  {
+    "id": "holy-spa-cafe-krakow",
+    "name": "Holy SPA & Cafe",
+    "area": "krakow",
+    "address": "ul. Księdza Mikołaja Kuczkowskiego 16, 31-618 Kraków",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.holyspaandcafe.pl/",
+    "bookingUrl": "https://holyspaandcafe.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 519 714 710",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://holyspaandcafe.pl/",
+      "https://www.instagram.com/holyholisticspa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.097149,
+    "lng": 19.989244,
+    "facebook": "https://www.facebook.com/Holyspaandcafe",
+    "embed": false
+  },
+  {
+    "id": "may-thai-massage-s-c-krakow",
+    "name": "May Thai Massage S.C",
+    "area": "krakow",
+    "address": "ul. Poselska 20, 31-002 Kraków",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://maythai.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 12 430 61 04",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://maythai.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.058224,
+    "lng": 19.938915,
+    "facebook": "https://www.facebook.com/336144763520551"
+  },
+  {
+    "id": "gabinety-masazu-leczniczego-krakow",
+    "name": "Gabinety Masażu Leczniczego",
+    "area": "krakow",
+    "address": "ul. Armii Krajowej 6, 30-150 Kraków",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.masaz-leczniczy.info/",
+    "bookingUrl": "https://gml-gabinety-masazu-leczniczego.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 505 447 323",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masaz-leczniczy.info/",
+      "https://www.instagram.com/masaz_krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.070839,
+    "lng": 19.900978,
+    "facebook": "https://www.facebook.com/Gabinety.Masazu.Leczniczego",
+    "embed": false
+  },
+  {
+    "id": "verde-massage-and-beauty-krakow",
+    "name": "Verde Massage and Beauty",
+    "area": "krakow",
+    "address": "ul. Bracka 6, 31-005 Kraków",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.spaverde.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 784 874 707",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Facial by Mokosh",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.spaverde.pl/",
+    "sourceUrls": [
+      "https://www.spaverde.pl/",
+      "https://www.instagram.com/verdemassagebeauty"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.060188,
+    "lng": 19.936346,
+    "facebook": "https://www.facebook.com/VerdeMassageBeauty"
+  },
+  {
+    "id": "chaiyo-thai-massage-krakow",
+    "name": "CHAIYO Thai Massage",
+    "area": "krakow",
+    "address": "ul. Józefa Dietla 103, 31-031 Kraków",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.tajskimasaz.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 607 509 549",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tajskimasaz.pl/krakow/pl",
+      "https://www.instagram.com/chaiyothaimassagekrakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.057476,
+    "lng": 19.946699,
+    "facebook": "https://www.facebook.com/CHAIYOThaiMassage"
+  },
+  {
+    "id": "salon-maha-punye-ayurveda-krakow",
+    "name": "Salon Maha Punye Ayurveda",
+    "area": "krakow",
+    "address": "ul. Ruczaj 43, 30-409 Kraków",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.mahapunye.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 539 338 836",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mahapunye.com/",
+      "https://www.instagram.com/salon_maha_punye_ayurveda"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.027313,
+    "lng": 19.916569,
+    "facebook": "https://www.facebook.com/krakowayurveda"
+  },
+  {
+    "id": "harmony-krakow",
+    "name": "Harmony",
+    "area": "krakow",
+    "address": "ul. Szwedzka 23, 30-324 Kraków",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://harmonyspa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 517 977 444",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://harmonyspa.pl/",
+      "https://www.instagram.com/twojaharmony"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.047356,
+    "lng": 19.923618,
+    "facebook": "https://www.facebook.com/MasazHarmony"
+  },
+  {
+    "id": "studio-twojego-zdrowia-krakow",
+    "name": "Studio Twojego Zdrowia",
+    "area": "krakow",
+    "address": "ul. Karmelicka 36, 31-128 Kraków",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.studiotwojegozdrowia.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 662 121 683",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiotwojegozdrowia.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.066273,
+    "lng": 19.92955,
+    "facebook": "https://www.facebook.com/Studiotwojegozdrowia"
+  },
+  {
+    "id": "centrum-betula-krakow",
+    "name": "Centrum Betula",
+    "area": "krakow",
+    "address": "ul. Pszenna 5, 30-654 Kraków",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://centrum-betula.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/66581_centrum-betula_masaz_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 518 515 052",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://centrum-betula.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.021847,
+    "lng": 19.955513,
+    "facebook": "https://www.facebook.com/Centrum.Betula",
+    "embed": false
+  },
+  {
+    "id": "cialodusza-gabinet-masazu-krakow",
+    "name": "Ciałodusza Gabinet Masażu",
+    "area": "krakow",
+    "address": "ul. Józefitów 2/2, 30-039 Kraków",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.cialoduszamasaz.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 880 742 213",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cialoduszamasaz.pl/",
+      "https://www.instagram.com/cialodusza"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.071484,
+    "lng": 19.924387,
+    "facebook": "https://www.facebook.com/103657042314894"
+  },
+  {
+    "id": "thai-smile-krakow",
+    "name": "Thai Smile",
+    "area": "krakow",
+    "address": "pl. Generała Władysława Sikorskiego 2/2, 31-142 Kraków",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://thai-smile.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 531 905 965",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thai-smile.pl/",
+      "https://www.instagram.com/thaismilemassage"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.061569,
+    "lng": 19.928146,
+    "facebook": "https://www.facebook.com/1581603315413514"
+  },
+  {
+    "id": "holistycy-krakow",
+    "name": "Holistycy",
+    "area": "krakow",
+    "address": "ul. Odrzańska 5, 30-408 Kraków",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://holistycy.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 889 514 921",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://holistycy.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.026669,
+    "lng": 19.929697,
+    "facebook": "https://www.facebook.com/holistycy.centrum.terapeutyczne"
+  },
+  {
+    "id": "you-may-massage-krakow",
+    "name": "YOU MAY massage",
+    "area": "krakow",
+    "address": "ul. Świętego Filipa 7/8b, 31-150 Kraków",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://youmaymassage.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/100061_you-may-massage_masaz_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 662 213 616",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://youmaymassage.pl/",
+      "https://www.instagram.com/youmaymassage"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.068748,
+    "lng": 19.939283,
+    "facebook": "https://www.facebook.com/youmayofficemassage",
+    "embed": false
+  },
+  {
+    "id": "thaibali-massage-krakow",
+    "name": "ThaiBali Massage",
+    "area": "krakow",
+    "address": "ul. Floriańska 36, Kraków",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.thaibali.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 12 341 47 71",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thaibaligarden.pl/",
+      "https://www.instagram.com/thaibaligarden"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.064407,
+    "lng": 19.940763,
+    "facebook": "https://www.facebook.com/thaibali36"
+  },
+  {
+    "id": "indicum-krakow",
+    "name": "Indicum",
+    "area": "krakow",
+    "address": "Rynek Podgórski 12/2, 30-518 Kraków",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://indicum.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 579 528 098",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "LOMI LOMI NUI HAWAJSKI MASAŻ 1h",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "ODŻYWCZY MASAŻ RELAKSACYJNY MASŁEM SHEA 1h",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "MASAŻ CIEPŁYMI OLEJKAMI – AROMATERAPIA 1h",
+        "amount": 170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.indicum.pl/cennik/",
+    "sourceUrls": [
+      "https://www.indicum.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.044941,
+    "lng": 19.948652,
+    "facebook": "https://www.facebook.com/p/Indicum-Gabinet-Terapii-Naturalnych-Kobido-100063626047633"
+  },
+  {
+    "id": "massage-mission-health-and-spa-krakow",
+    "name": "Massage Mission Health and Spa",
+    "area": "krakow",
+    "address": "ul. Sławkowska 3, 31-014 Kraków",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://paryseq.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 515 743 716",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://paryseq.com/",
+      "https://www.instagram.com/paryseq.spa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.063274,
+    "lng": 19.937447,
+    "facebook": "https://www.facebook.com/paryseq.spa"
+  },
+  {
+    "id": "roman-salon-fryzjerski-krakow",
+    "name": "Roman. Salon fryzjerski",
+    "area": "krakow",
+    "address": "ul. Gołębia 1, 31-007 Kraków",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.salonroman.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 12 422 76 27",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie Inoa, Diacolor",
+        "amount": 420,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie Kevin Murphy",
+        "amount": 420,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure (bez malowania)",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż KOBIDO",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny z maską algową",
+        "amount": 225,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny z maską algową i masażem",
+        "amount": 245,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonroman.pl/cennik",
+    "sourceUrls": [
+      "https://www.salonroman.pl/",
+      "https://www.instagram.com/salon_roman"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.06041,
+    "lng": 19.935709,
+    "facebook": "https://www.facebook.com/ROMANHairBeauty"
+  },
+  {
+    "id": "colette-salon-fryzur-krakow",
+    "name": "Colette. Salon fryzur",
+    "area": "krakow",
+    "address": "ul. Blich 5, 31-502 Kraków",
+    "services": [
+      "fryzjer",
+      "salon-kosmetyczny",
+      "makijaz"
+    ],
+    "website": "http://www.saloncolette.com/",
+    "bookingUrl": "https://booksy.com/pl-pl/21625_salon-colette-blich_fryzjer_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 12 430 32 06",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie + mycie",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie włosów",
+        "amount": 200,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.saloncolette.com/fryzjer-damski",
+    "sourceUrls": [
+      "https://www.saloncolette.com/",
+      "https://www.instagram.com/salon_colette_krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.060516,
+    "lng": 19.948141,
+    "facebook": "https://www.facebook.com/281618685286308",
+    "embed": false
+  },
+  {
+    "id": "hair-by-kot-krakow",
+    "name": "Hair by Kot",
+    "area": "krakow",
+    "address": "ul. Władysława Mitkowskiego 4/2LU, 30-337 Kraków",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://www.hairbykot.pl/",
+    "bookingUrl": "https://hairbykot.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 506 997 120",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairbykot.pl/",
+      "https://www.instagram.com/hairbykot"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.045979,
+    "lng": 19.926693,
+    "facebook": "https://www.facebook.com/1853078431417085",
+    "embed": false
+  },
+  {
+    "id": "hair-loft-krakow",
+    "name": "Hair Loft",
+    "area": "krakow",
+    "address": "ul. Urzędnicza 30, 30-051 Kraków",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://www.hairloft.pl/",
+    "bookingUrl": "https://hair-loft.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 793 253 645",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 170,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Kolor (jednolity) + strzyżenie",
+        "amount": 400,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja z refleksami + strzyżenie",
+        "amount": 500,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hairloft.pl/cennik/",
+    "sourceUrls": [
+      "https://hairloft.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.070251,
+    "lng": 19.918343,
+    "facebook": "https://www.facebook.com/105266817921436",
+    "embed": false
+  },
+  {
+    "id": "salon-fryzjerski-teresa-krakow",
+    "name": "Salon Fryzjerski TERESA",
+    "area": "krakow",
+    "address": "ul. Erazma Jerzmanowskiego 32B, 30-836 Kraków",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://salonfryzjerskiteresa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonfryzjerskiteresa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.0131,
+    "lng": 20.0123,
+    "facebook": "https://www.facebook.com/salonteresakrakow/photos"
+  },
+  {
+    "id": "galeria-fryzur-trendy-hair-krakow",
+    "name": "Galeria Fryzur Trendy Hair",
+    "area": "krakow",
+    "address": "ul. Franciszka Bujaka 10/4, 30-611 Kraków",
+    "services": [
+      "fryzjer",
+      "paznokcie"
+    ],
+    "website": "https://www.galeriafryzur.net.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 12 659 47 30",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie Komplet",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie + Refleksy",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Refleksy",
+        "amount": 260,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Hybryda",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.galeriafryzur.net.pl/",
+    "sourceUrls": [
+      "https://www.galeriafryzur.net.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.009895,
+    "lng": 19.946644,
+    "facebook": "https://www.facebook.com/Galeria-Fryzur-Trendy-Hair-1452389111681866"
+  },
+  {
+    "id": "parendi-krakow",
+    "name": "Parendi",
+    "area": "krakow",
+    "address": "ul. Zygmunta Miłkowskiego 11A, 30-349 Kraków",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "barber-shop",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.parendi-salon.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 48 791 93 36",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa (Dermapen)",
+        "amount": 350,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://parendi-salon.pl/cennik/",
+    "sourceUrls": [
+      "https://parendi-salon.pl/",
+      "https://www.instagram.com/parendi_salon_urody"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.028305,
+    "lng": 19.918493,
+    "facebook": "https://www.facebook.com/SalonKosmetycznyParendi"
+  },
+  {
+    "id": "m-k-creative-studio-krakow",
+    "name": "M&K Creative Studio",
+    "area": "krakow",
+    "address": "ul. Starowiślna 64, 31-035 Kraków",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://mkcreative.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/132944_m-k-creative-studio_fryzjer_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 12 632 09 40",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie - włosy bardzo długie (1g 30 min)",
+        "amount": 210,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie - włosy długie (1g 15 min)",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie - włosy długie -30% (1g 30 min)",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie - 30% (30 min)",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie (30 min)",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie maszynką - 30% (30 min)",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mkcreative.pl/cennik/",
+    "sourceUrls": [
+      "https://mkcreative.pl/",
+      "https://www.instagram.com/mk_creative_studio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.05254,
+    "lng": 19.949757,
+    "facebook": "https://www.facebook.com/mkcreativestudio",
+    "embed": false
+  },
+  {
+    "id": "artdream-krakow",
+    "name": "ArtDream",
+    "area": "krakow",
+    "address": "ul. Pułkownika Francesco Nullo 42/u11, 31-543 Kraków",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "barber-shop",
+      "makijaz"
+    ],
+    "website": "http://www.artdream.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 530 004 813",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://artdream.pl/",
+      "https://www.instagram.com/artdream_krakow_",
+      "https://www.tiktok.com/@artdream42"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.065311,
+    "lng": 19.966299,
+    "facebook": "https://www.facebook.com/artdreamkrakow"
+  },
+  {
+    "id": "fryzoteka-krakow",
+    "name": "Fryzoteka",
+    "area": "krakow",
+    "address": "ul. Wielicka 42, 30-552 Kraków",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://fryzoteka.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 881 799 330",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Baleyage",
+        "amount": 190,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie maszynką",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fryzoteka.com/",
+    "sourceUrls": [
+      "https://fryzoteka.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.037647,
+    "lng": 19.966358,
+    "facebook": "https://www.facebook.com/salonfryzoteka"
+  },
+  {
+    "id": "studio-fryzur-daviness-krakow",
+    "name": "Studio Fryzur DAVINESS",
+    "area": "krakow",
+    "address": "ul. Rusznikarska-Deptak 9a, 31-261 Kraków",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.daviness.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/dl/show-business/100623",
+    "bookingPlatform": "booksy",
+    "phone": "+48 12 346 19 40",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.daviness.pl/",
+      "https://www.instagram.com/daviness"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.084953,
+    "lng": 19.928251,
+    "facebook": "https://www.facebook.com/SalonDaviness",
+    "embed": false
+  },
+  {
+    "id": "hair-design-krakow",
+    "name": "Hair Design",
+    "area": "krakow",
+    "address": "ul. Mogilska 120E, 31-445 Kraków",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://hairdesign.pl/",
+    "bookingUrl": "http://hairdesignkrakow.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hairdesign.pl/",
+      "https://www.instagram.com/hairdesignkrakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.068584,
+    "lng": 19.977594,
+    "facebook": "https://www.facebook.com/hairdesign.krakow",
+    "embed": false
+  },
+  {
+    "id": "fryzjernia-kropka-krakow",
+    "name": "Fryzjernia kropka",
+    "area": "krakow",
+    "address": "ul. Budziszyńska 35, 31-619 Kraków",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "barber-shop",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "https://www.fryzjerniakropka.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 12 410 51 10",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Paznokcie żelowe",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie maszynką",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie klasyczne",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Manualne oczyszczanie twarzy",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny z aromaterapią 60 minut",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż gorącymi kamieniami bazaltowymi 60 minut",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż olejowy Abhyanga 60 minut",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fryzjerniakropka.pl/cennik/",
+    "sourceUrls": [
+      "https://fryzjerniakropka.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.096825,
+    "lng": 19.992102,
+    "facebook": "https://www.facebook.com/fryzjerniakropka.krakow"
+  },
+  {
+    "id": "hair-eden-krakow",
+    "name": "Hair Eden",
+    "area": "krakow",
+    "address": "ul. Złoty Róg 13, 30-095 Kraków",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.przedluzanie-wlosow.org/",
+    "bookingUrl": "https://booksy.com/pl-pl/307239_hair-eden_fryzjer_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 505 106 077",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja jednolita",
+        "amount": 300,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja jednolita + strzyżenie",
+        "amount": 400,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Airtouch / balejaż + strzyżenie",
+        "amount": 750,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://przedluzanie-wlosow.org/cennik/",
+    "sourceUrls": [
+      "https://przedluzanie-wlosow.org/",
+      "https://www.instagram.com/hair_eden"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.081768,
+    "lng": 19.897943,
+    "facebook": "https://www.facebook.com/704295872980980",
+    "embed": false
+  },
+  {
+    "id": "hairstyling-and-beauty-studio-monari-krakow",
+    "name": "Hairstyling and Beauty Studio Monari",
+    "area": "krakow",
+    "address": "ul. Wacława Lipińskiego 9, 30-349 Kraków",
+    "services": [
+      "fryzjer",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.studiomonari.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 12 267 44 09",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiomonari.pl/",
+      "https://www.instagram.com/studiomonari",
+      "https://www.tiktok.com/@studiomonari"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.028545,
+    "lng": 19.923803,
+    "facebook": "https://www.facebook.com/StudioFryzurIUrodyMonari"
+  },
+  {
+    "id": "salon-fryzur-jb-krakow",
+    "name": "Salon Fryzur JB",
+    "area": "krakow",
+    "address": "ul. Bieżanowska 87B, 30-826 Kraków",
+    "services": [
+      "fryzjer",
+      "paznokcie"
+    ],
+    "website": "http://www.salonfryzur-jb.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 12 658 60 11",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.salonfryzur-jb.com"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.024487,
+    "lng": 19.994816,
+    "facebook": "https://www.facebook.com/SalonFryzurJb"
+  },
+  {
+    "id": "hair-me-up-basztowa-krakow",
+    "name": "HAIR ME UP Basztowa",
+    "area": "krakow",
+    "address": "ul. Basztowa 23/2, 31-156 Kraków",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.hairmeup.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 516 873 837",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja włosy krótkie",
+        "amount": 395,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja włosy krótkie + Olaplex",
+        "amount": 545,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hairmeup.pl/cennik/",
+    "sourceUrls": [
+      "https://hairmeup.pl/",
+      "https://www.instagram.com/hairmeup_pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.065098,
+    "lng": 19.943846,
+    "facebook": "https://www.facebook.com/hairmeup.krakow"
+  },
+  {
+    "id": "keratine-krakow",
+    "name": "Keratine",
+    "area": "krakow",
+    "address": "ul. Tadeusza Kościuszki 47, 30-114 Kraków",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://www.keratine.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 574 623 637",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://keratine.pl/",
+      "https://www.instagram.com/salon.keratine"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.053223,
+    "lng": 19.920168,
+    "facebook": "https://www.facebook.com/SalonfryzjerskiKeratine"
+  },
+  {
+    "id": "creatif-fryzjerstwo-kosmetyka-krakow",
+    "name": "Creatif Fryzjerstwo Kosmetyka",
+    "area": "krakow",
+    "address": "ul. Szlak 39, 31-153 Kraków",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.crea-tif.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja z refleksami i strzyżeniem",
+        "amount": 280,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja Cover L'oreal ze strzyżeniem",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.crea-tif.pl/uslugi,fryzjerstwo",
+    "sourceUrls": [
+      "https://www.crea-tif.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.071522,
+    "lng": 19.938189,
+    "facebook": "https://www.facebook.com/153835521320869"
+  },
+  {
+    "id": "grazyna-zaklad-fryzjerski-krakow",
+    "name": "Grażyna. Zakład fryzjerski",
+    "area": "krakow",
+    "address": "ul. Górników 3, 30-826 Kraków",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://grazynazakladfryzjerski.wordpress.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 12 657 40 20",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Baleyage – jeden kolor",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Baleyage – dwa kolory",
+        "amount": 110,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://grazynazakladfryzjerski.wordpress.com/cennik/",
+    "sourceUrls": [
+      "https://grazynazakladfryzjerski.wordpress.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.023163,
+    "lng": 19.995644,
+    "facebook": "https://www.facebook.com/GrazynaZakladFryzjerski"
+  },
+  {
+    "id": "hair-trychologia-krakow",
+    "name": "Hair Trychologia",
+    "area": "krakow",
+    "address": "ul. Kalwaryjska 54, 30-504 Kraków",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.hair-plus.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 785 701 861",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hair-plus.pl/",
+      "https://www.instagram.com/trycholog_ja"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.040386,
+    "lng": 19.94241,
+    "facebook": "https://www.facebook.com/hairplus.krakow"
+  },
+  {
+    "id": "studio-fryzur-dla-ciebie-krakow",
+    "name": "Studio Fryzur Dla Ciebie",
+    "area": "krakow",
+    "address": "ul. Grzegórzecka 73, 31-559 Kraków",
+    "services": [
+      "fryzjer",
+      "paznokcie"
+    ],
+    "website": "https://fryzuradlaciebie.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 796 020 545",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fryzuradlaciebie.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.056599,
+    "lng": 19.964691,
+    "facebook": "https://www.facebook.com/dlaciebiestudiofryzur"
+  },
+  {
+    "id": "studio-fryzur-la-monique-krakow",
+    "name": "Studio fryzur -La Monique",
+    "area": "krakow",
+    "address": "os. Dywizjonu 303 76, 31-875 Kraków",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.studiofreya.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Wieloetapowe oczyszczanie wodorowe terapia łączona",
+        "amount": 380,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiofreya.pl/cennik",
+    "sourceUrls": [
+      "https://studiofreya.pl/",
+      "https://www.instagram.com/studio_freya_kosmetologia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.084599,
+    "lng": 20.009577,
+    "facebook": "https://www.facebook.com/FreyaKosmetologia"
+  },
+  {
+    "id": "kingston-barbershop-krakow",
+    "name": "Kingston Barbershop",
+    "area": "krakow",
+    "address": "ul. Powstańców 86, 31-422 Kraków",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://kingstonbarbershop.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 510 018 118",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Fade",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 90,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kingstonbarbershop.pl/",
+    "sourceUrls": [
+      "https://kingstonbarbershop.pl/",
+      "https://www.instagram.com/kingstonbarbershop.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.106464,
+    "lng": 20.012053,
+    "facebook": "https://www.facebook.com/KingstonBarbershoppl"
+  },
+  {
+    "id": "barber-house-krakow",
+    "name": "Barber House",
+    "area": "krakow",
+    "address": "ul. Św. Tomasza 21, 31-020 Kraków",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://barberhouse.pl",
+    "bookingUrl": "https://booksy.com/pl-pl/4875_barber-house_barber-shop_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 884 872 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barberhouse.pl/",
+      "https://www.instagram.com/barberhouse.krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.062649,
+    "lng": 19.940376,
+    "facebook": "https://www.facebook.com/barberkrakow",
+    "embed": false
+  },
+  {
+    "id": "old-school-barbershop-krakow",
+    "name": "Old School Barbershop",
+    "area": "krakow",
+    "address": "ul. Wielopole 18A, 31-072 Kraków",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://oldschoolbarberkrk.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/dl/show-business/10434",
+    "bookingPlatform": "booksy",
+    "phone": "+48 517 075 285",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów / Haircut",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów / Haircut",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Haircut · Strzyżenie i stylizacja włosów",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.oldschoolbarberkrk.pl/",
+    "sourceUrls": [
+      "https://www.oldschoolbarberkrk.pl/",
+      "https://www.instagram.com/oldschoolbarberkrk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.058578,
+    "lng": 19.945312,
+    "facebook": "https://www.facebook.com/102405862771449",
+    "embed": false
+  },
+  {
+    "id": "frisor-barber-shop-krakow",
+    "name": "Frisor Barber Shop",
+    "area": "krakow",
+    "address": "ul. Starowiślna 35, 31-038 Kraków",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://frisor.pl/krakow",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 736 803 503",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://frisor.pl/krakow/",
+      "https://www.tiktok.com/@frisorworkshop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.055546,
+    "lng": 19.946169,
+    "facebook": "https://www.facebook.com/1007045522783510"
+  },
+  {
+    "id": "barber-king-krakow",
+    "name": "Barber King Kraków",
+    "area": "krakow",
+    "address": "ul. Zabłocie 19A, 30-701 Kraków",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://krakowbarberking.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 506 277 557",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie maszynką \"Buzz Cut\"",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie długie włosy",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://krakowbarberking.pl/cennik/",
+    "sourceUrls": [
+      "https://krakowbarberking.pl/",
+      "https://www.instagram.com/barber_king_zablocie",
+      "https://www.tiktok.com/@barberking2021"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.048962,
+    "lng": 19.96002,
+    "facebook": "https://www.facebook.com/profile.php?id=100071702695588"
+  },
+  {
+    "id": "barbershopfelczer-krakow",
+    "name": "BarbershopFelczer",
+    "area": "krakow",
+    "address": "ul. Podłęska 17A/19, 30-865 Kraków",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://barbershopfelczer.pl/",
+    "bookingUrl": "http://barbershopfelczer.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 690 110 918",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://barbershopfelczer.pl/",
+      "https://www.instagram.com/barbershopfelczer"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.009003,
+    "lng": 20.013762,
+    "facebook": "https://www.facebook.com/104923531927999",
+    "embed": false
+  },
+  {
+    "id": "gentlemen-barber-shop-krakow",
+    "name": "Gentlemen Barber Shop Kraków",
+    "area": "krakow",
+    "address": "ul. Józefa Dietla 80/82, 31-073 Kraków",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://gentlemen-krakow.pl/voucher",
+    "bookingUrl": "https://booksy.com/pl-pl/71639_gentlemen-barber-shop-krakow_barber-shop_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 732 126 188",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasyczne strzyżenie maszynką, szybko i zawsze stylowo",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów średniej długości z dopasowaną stylizacją",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie długich włosów z indywidualną stylizacją",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gentlemen-krakow.pl/uslugi",
+    "sourceUrls": [
+      "https://gentlemen-krakow.pl/voucher",
+      "https://www.instagram.com/gentlemen_krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.057297,
+    "lng": 19.945135,
+    "facebook": "https://www.facebook.com/GentlemenBarberShopKrakow",
+    "embed": false
+  },
+  {
+    "id": "ginger-barber-krakow",
+    "name": "Ginger Barber",
+    "area": "krakow",
+    "address": "ul. Ludwika Rydygiera 31/LU 11, 30-695 Kraków",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://gingerbarber.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 518 555 513",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gingerbarber.pl/",
+    "sourceUrls": [
+      "https://gingerbarber.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.005245,
+    "lng": 20.005817,
+    "facebook": "https://www.facebook.com/pages/category/Barber-Shop/Ginger-Barber-1486984931435098"
+  },
+  {
+    "id": "cameleon-salon-fryzur-barber-krakow",
+    "name": "CAMELEON Salon Fryzur & Barber",
+    "area": "krakow",
+    "address": "ul. Gen. Stefana Grota-Roweckiego 37B, 30-348 Kraków",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.cameleon-salon.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/301534_cameleon-salon-fryzur-barber_barber-shop_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 788 625 361",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://cameleon-salon.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.02813,
+    "lng": 19.910179,
+    "facebook": "https://www.facebook.com/609061519114519",
+    "embed": false
+  },
+  {
+    "id": "salon-lori-n-krakow",
+    "name": "Salon Lori'n",
+    "area": "krakow",
+    "address": "ul. Włoska 2a, 30-638 Kraków",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.salonlorin.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 12 292 48 22",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.salonlorin.pl/",
+    "sourceUrls": [
+      "https://www.salonlorin.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.018753,
+    "lng": 19.974722,
+    "facebook": "https://www.facebook.com/836444106475675"
+  },
+  {
+    "id": "herreria-krakow",
+    "name": "Herreria",
+    "area": "krakow",
+    "address": "ul. Dąbrowskiego 21, 30-532 Kraków",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://www.salonherreria.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 609 609 977",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonherreria.pl/",
+      "https://www.instagram.com/herreria_krakowska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.044582,
+    "lng": 19.960609,
+    "facebook": "https://www.facebook.com/Herreriakrk"
+  },
+  {
+    "id": "studio-isabel-krakow",
+    "name": "Studio Isabel",
+    "area": "krakow",
+    "address": "ul. Kwartowa 22, 31-419 Kraków",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.studioisabel.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 692 516 539",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://studioisabel.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.093224,
+    "lng": 19.979431,
+    "facebook": "https://www.facebook.com/Studio-Isabel-281967892151262"
+  },
+  {
+    "id": "the-french-barber-club-krakow",
+    "name": "The French Barber Club",
+    "area": "krakow",
+    "address": "ul. Królowej Jadwigi 217/9, 30-218 Kraków",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://www.tfbc.pl/",
+    "bookingUrl": "https://thefrenchbarberclub.booksy.com/a",
+    "bookingPlatform": "booksy",
+    "phone": "+48 572 870 018",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tfbc.pl/",
+    "sourceUrls": [
+      "https://www.tfbc.pl/",
+      "https://www.instagram.com/thefrenchbarberclub"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.065811,
+    "lng": 19.876192,
+    "facebook": "https://www.facebook.com/290901274106568",
+    "embed": false
+  },
+  {
+    "id": "buttercut-barbershop-krakow",
+    "name": "ButterCUT Barbershop",
+    "area": "krakow",
+    "address": "ul. Grzegórzecka 79C, 31-559 Kraków",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.buttercut.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 668 294 301",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.buttercut.pl/",
+      "https://www.instagram.com/buttercuttermofo"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.05751,
+    "lng": 19.967459,
+    "facebook": "https://www.facebook.com/buttercuttermofo"
+  },
+  {
+    "id": "sakura-barbershop-krakow",
+    "name": "Sakura Barbershop",
+    "area": "krakow",
+    "address": "ul. Mariana Langiewicza 28A/A, 31-425 Kraków",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://sakuradetailing.pl/",
+    "bookingUrl": "http://sakurabarbershop.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 881 736 738",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sakuradetailing.pl/cennik/",
+    "sourceUrls": [
+      "https://sakuradetailing.pl/",
+      "https://www.instagram.com/sakura_detailing_barbershop",
+      "https://www.tiktok.com/@sakura_detailing_barber"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.080437,
+    "lng": 19.947159,
+    "facebook": "https://www.facebook.com/profile.php?id=61560562786931",
+    "embed": false
+  },
+  {
+    "id": "ostrze-barbershop-krakow",
+    "name": "Ostrze Barbershop",
+    "area": "krakow",
+    "address": "ul. Mogilska 13, 31-542 Kraków",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://ostrzebarbershop.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/33357_ostrze-barbershop_barber-shop_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 690 962 032",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie maszynką",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie (bez względu na długość)",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie u mistrza włosów półdługich i długich",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ostrzebarbershop.pl/pl/services/",
+    "sourceUrls": [
+      "https://ostrzebarbershop.pl/pl/",
+      "https://www.instagram.com/ostrze"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.066002,
+    "lng": 19.961943,
+    "facebook": "https://www.facebook.com/BarbershopOstrze",
+    "embed": false
+  },
+  {
+    "id": "pierre-krakow",
+    "name": "Pierre",
+    "area": "krakow",
+    "address": "ul. Michała Bałuckiego 18b, 30-318 Kraków",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.pierresalonfryzjerskikrakow.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 12 357 65 70",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://martasalonfryzjerskikrakow.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.048576,
+    "lng": 19.925915,
+    "facebook": "https://www.facebook.com/SalonFryzjerskoKosmetycznyPierre"
+  },
+  {
+    "id": "l-incontro-krakow",
+    "name": "L'Incontro",
+    "area": "krakow",
+    "address": "al. 29 Listopada 193 lok. LU8, 31-241 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "https://www.lincontro.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 698 421 073",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "HydroDermabrazja – Oczyszczanie wodorowe NOWOŚĆ",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "MEZOTERAPIA MIKROIGŁAWA (Dermapen)",
+        "amount": 260,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lincontro.pl/cennik.html",
+    "sourceUrls": [
+      "https://www.lincontro.pl/",
+      "https://www.instagram.com/lincontro.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.101231,
+    "lng": 19.96406,
+    "facebook": "https://www.facebook.com/wwwLincontroPL"
+  },
+  {
+    "id": "dermedik-krakow",
+    "name": "Dermedik",
+    "area": "krakow",
+    "address": "ul. Józefa Wybickiego 42/2, 31-303 Kraków",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.dermedik.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/97703_dermedik-klinika-medycyny-estetycznej_inni_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 664 053 900",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dermedik.pl/",
+      "https://www.instagram.com/dermedik"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.082619,
+    "lng": 19.919464,
+    "facebook": "https://www.facebook.com/Dermedik",
+    "embed": false
+  },
+  {
+    "id": "beauty-centre-moss-krakow",
+    "name": "Beauty Centre Moss",
+    "area": "krakow",
+    "address": "ul. Prochowa 9, 31-532 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "barber-shop",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "http://www.moss.krakow.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/100661_centrum-urody-moss_salon-kosmetyczny_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 12 446 90 09",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarzy",
+        "amount": 330,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg na twarz",
+        "amount": 460,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "MASAŻ GRECKI 60 min",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.moss.krakow.pl/pl/cennik/",
+    "sourceUrls": [
+      "https://www.moss.krakow.pl/pl/",
+      "https://www.instagram.com/moss.krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.056438,
+    "lng": 19.954941,
+    "facebook": "https://www.facebook.com/mosskrakow",
+    "embed": false
+  },
+  {
+    "id": "face-body-institute-krakow",
+    "name": "Face & Body Institute",
+    "area": "krakow",
+    "address": "ul. Starowiślna 4, 31-038 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.medyczne-fbi.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 793 301 881",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 339,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarzy z pielęgnacją 120 min",
+        "amount": 359,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 310,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://medyczne-fbi.pl/cennik/",
+    "sourceUrls": [
+      "https://medyczne-fbi.pl/",
+      "https://www.instagram.com/face_and_body_institute_krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.058628,
+    "lng": 19.943195,
+    "facebook": "https://www.facebook.com/FaceandBodyInstitute"
+  },
+  {
+    "id": "simply-fine-krakow",
+    "name": "Simply Fine",
+    "area": "krakow",
+    "address": "ul. Pawia 5, 31-154 Kraków",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://www.simplyfine.pl/",
+    "bookingUrl": "https://bukka.pl/salon/1542-simply-fine-krakow-pawia-5",
+    "bookingPlatform": "other",
+    "phone": "+48 12 628 70 39",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://simplyfine.pl/",
+      "https://www.instagram.com/salonysimplyfine"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.066978,
+    "lng": 19.945604,
+    "facebook": "https://www.facebook.com/SalonySimplyFine",
+    "embed": true
+  },
+  {
+    "id": "ego-med-spa-krakow",
+    "name": "Ego Med Spa",
+    "area": "krakow",
+    "address": "ul. Grzegórzecka 67C, 31-559 Kraków",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.ego-medspa.pl/",
+    "bookingUrl": "https://3ee4a0ae.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 508 029 577",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Endermolift Zabieg Wypełniająco – Nawilżający",
+        "amount": 490,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "LPG Zabieg Wypełniająco – Nawilżający",
+        "amount": 490,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Royal Facial / Oxygen Facial",
+        "amount": 490,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://egoskincare.pl/cennik/",
+    "sourceUrls": [
+      "https://egoskincare.pl/",
+      "https://www.instagram.com/egoskincarekrakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.055878,
+    "lng": 19.960426,
+    "facebook": "https://www.facebook.com/203572829689445",
+    "embed": false
+  },
+  {
+    "id": "mg-beauty-concept-krakow",
+    "name": "MG Beauty Concept",
+    "area": "krakow",
+    "address": "ul. Zabłocie 25/L06, 30-701 Kraków",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.mgbeautyconcept.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 500 893 257",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mgbeautyconcept.pl/",
+      "https://www.instagram.com/mg.b.c"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.049698,
+    "lng": 19.961267,
+    "facebook": "https://www.facebook.com/beauty.concept"
+  },
+  {
+    "id": "strefa-urody-krakow",
+    "name": "Strefa Urody",
+    "area": "krakow",
+    "address": "ul. Czerwone Maki 33, 30-392 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer"
+    ],
+    "website": "http://www.strefa-urody.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 500 478 008",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Hybrydowy kolor",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Sama hybryda kolor",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Hybrydy",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.strefa-urody.com.pl/paznokcie_cennik.html",
+    "sourceUrls": [
+      "https://www.strefa-urody.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.011742,
+    "lng": 19.886515,
+    "facebook": "https://www.facebook.com/strefaurody.KP"
+  },
+  {
+    "id": "ambra-day-spa-krakow",
+    "name": "Ambra Day Spa",
+    "area": "krakow",
+    "address": "ul. Królowej Jadwigi 100, 30-202 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "masaz"
+    ],
+    "website": "http://www.ambraspa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 607 100 974",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg manualnego oczyszczania",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydra Global",
+        "amount": 390,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg intensywny nawilżający dla Panów",
+        "amount": 420,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ambraspa.pl/cennik/",
+    "sourceUrls": [
+      "https://www.ambraspa.pl/",
+      "https://www.instagram.com/ambradayspa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.056839,
+    "lng": 19.90144,
+    "facebook": "https://www.facebook.com/ambraspa"
+  },
+  {
+    "id": "farmona-wellness-and-spa-krakow",
+    "name": "Farmona Wellness and Spa",
+    "area": "krakow",
+    "address": "ul. Jugowicka 10C, 30-443 Kraków",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.hotelfarmona.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 696 419 008",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hotelfarmona.pl/",
+      "https://www.instagram.com/hotelfarmona"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.008633,
+    "lng": 19.932396,
+    "facebook": "https://www.facebook.com/FarmonaHotelBusinessSPA"
+  },
+  {
+    "id": "avant-apres-krakow",
+    "name": "Avant Apres",
+    "area": "krakow",
+    "address": "Mostowa 10, 31-061 Kraków",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.avantapres.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 12 357 73 57",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://avantapres.pl/",
+      "https://www.instagram.com/avantapres.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.047668,
+    "lng": 19.946602,
+    "facebook": "https://www.facebook.com/avantapresstyliscifryzur"
+  },
+  {
+    "id": "gabinet-kosmetyczny-nefrezja-krakow",
+    "name": "Gabinet Kosmetyczny Nefrezja",
+    "area": "krakow",
+    "address": "ul. Bieżanowska 65, 30-812 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz"
+    ],
+    "website": "http://www.nefrezja.com",
+    "bookingUrl": "https://booksy.com/pl-pl/22334_nefrezja-gabinet-kosmetyczny_salon-kosmetyczny_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 694 050 785",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja twarzy z pełną pielęgnacją",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja + infuzja tlenowa",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż KOBIDO wersja De Luxe",
+        "amount": 270,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny z malowaniem",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny bez lakieru",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy + zmycie starego lakieru",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs nowa aplikacja 1:1",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs nowa aplikacja 2:1",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nefrezja.com/cennik/",
+    "sourceUrls": [
+      "https://nefrezja.com/",
+      "https://www.instagram.com/nefrezja_beautysalon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.025471,
+    "lng": 19.991037,
+    "facebook": "https://www.facebook.com/117546011651984",
+    "embed": false
+  },
+  {
+    "id": "mariacki-spa-krakow",
+    "name": "Mariacki Spa",
+    "area": "krakow",
+    "address": "pl. Mariacki 9, 31-042 Kraków",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.mariackispa.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 668 099 388",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido – masaż liftingujący twarzy",
+        "amount": 260,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido beauty ritual",
+        "amount": 420,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido + kinesiotaping",
+        "amount": 310,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mariackispa.pl/cennik/",
+    "sourceUrls": [
+      "https://mariackispa.pl/",
+      "https://www.instagram.com/mariackispa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.061512,
+    "lng": 19.938568,
+    "facebook": "https://www.facebook.com/Mariacki.Spa"
+  },
+  {
+    "id": "strefa-urody-p-piekno-i-relaks-krakow",
+    "name": "Strefa Urody P - Piękno i Relaks",
+    "area": "krakow",
+    "address": "ul. Śliczna 32, 31-444 Kraków",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://strefaurodyp.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 733 490 779",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://strefaurodyp.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.07412,
+    "lng": 19.974905,
+    "facebook": "https://www.facebook.com/1642432559312858"
+  },
+  {
+    "id": "hammam-spa-krakow",
+    "name": "Hammam SPA",
+    "area": "krakow",
+    "address": "ul. Smoleńsk 21, 31-108 Kraków",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://hammamszeherezada.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 511 747 282",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hammamszeherezada.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.058945,
+    "lng": 19.92981,
+    "facebook": "https://www.facebook.com/Hammam-Shahrazad-456308264511774"
+  },
+  {
+    "id": "gabinet-kosmetyczny-arnika-krakow",
+    "name": "Gabinet kosmetyczny Arnika",
+    "area": "krakow",
+    "address": "ul. Borkowska 29E/5, 30-438 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://gabinetarnika.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 788 221 855",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://gabinetarnika.pl/",
+      "https://www.instagram.com/gabinetarnika"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.002319,
+    "lng": 19.902252,
+    "facebook": "https://www.facebook.com/GabinetArnika"
+  },
+  {
+    "id": "beautypark-solvay-krakow",
+    "name": "BeautyPark Solvay",
+    "area": "krakow",
+    "address": "ul. Zakopiańska 105, 30-418 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://www.beauty-park.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/103786_beauty-park-solvay_salon-kosmetyczny_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 797 803 424",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beauty-park.pl/",
+      "https://www.instagram.com/beauty_park_solvay"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.014114,
+    "lng": 19.927992,
+    "facebook": "https://www.facebook.com/BeautyParkSolvay",
+    "embed": false
+  },
+  {
+    "id": "beauty-m-studio-urody-krakow",
+    "name": "Beauty M Studio Urody",
+    "area": "krakow",
+    "address": "ul. Przemysłowa 4, 30-701 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "https://www.beauty-m.pl/",
+    "bookingUrl": "https://beautym.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 12 354 99 45",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie kawitacyjne + terapia PCA SKIN",
+        "amount": 290,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne + terapia PCA SKIN",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy + serum+ maska algowa/kremowa",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs 1:1",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beauty-m.pl/cenniki/",
+    "sourceUrls": [
+      "https://beauty-m.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.049248,
+    "lng": 19.959389,
+    "facebook": "https://www.facebook.com/beautymstudiourody",
+    "embed": false
+  },
+  {
+    "id": "studio-urody-karmin-krakow",
+    "name": "Studio Urody Karmin",
+    "area": "krakow",
+    "address": "ul. Bociana 4/4, 31-231 Kraków",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.studiokarmin.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/13955_unique-karmin-studio-piekna_salon-kosmetyczny_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 788 325 598",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiokarmin.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.0924,
+    "lng": 19.956667,
+    "facebook": "https://www.facebook.com/studiourodykarmin",
+    "embed": false
+  },
+  {
+    "id": "yasumi-krakow-cechowa-krakow",
+    "name": "YASUMI Kraków Cechowa",
+    "area": "krakow",
+    "address": "ul. Cechowa 12, 30-614 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "https://krakow-cechowa.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/277239_yasumi-krakow-cechowa_salon-kosmetyczny_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 571 579 102",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://krakow-cechowa.yasumi.pl/",
+      "https://www.instagram.com/yasumi_krakow_cechowa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.004436,
+    "lng": 19.947186,
+    "facebook": "https://www.facebook.com/yasumi.krakow.cechowa",
+    "embed": false
+  },
+  {
+    "id": "salon-urody-daphne-day-spa-krakow",
+    "name": "Salon Urody Daphne Day Spa",
+    "area": "krakow",
+    "address": "ul. Ludwika Węgierskiego 4, 30-213 Kraków",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.daphne.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/139231_daphne-day-spa_salon-kosmetyczny_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 517 259 791",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Japoński Masaż Twarzy Kobido",
+        "amount": 300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://daphne.pl/",
+    "sourceUrls": [
+      "https://daphne.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.059498,
+    "lng": 19.896051,
+    "facebook": "https://www.facebook.com/130083197042357",
+    "embed": false
+  },
+  {
+    "id": "salon-urody-mona-krakow",
+    "name": "Salon Urody MONA",
+    "area": "krakow",
+    "address": "ul. Odrzańska 13, 30-408 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.mona-salon.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 12 269 37 67",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mona-salon.pl/",
+      "https://www.instagram.com/salonurodymona"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.026077,
+    "lng": 19.931213,
+    "facebook": "https://www.facebook.com/mona.salon.krakow"
+  },
+  {
+    "id": "day-spa-cascada-krakow",
+    "name": "Day Spa Cascada",
+    "area": "krakow",
+    "address": "ul. Szuwarowa 1, 30-384 Kraków",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.cascada-spa.com/",
+    "bookingUrl": "https://medestetycznakozakiewicz.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 515 899 604",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.cascada-spa.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.018444,
+    "lng": 19.905317,
+    "facebook": "https://www.facebook.com/559422170741441",
+    "embed": false
+  },
+  {
+    "id": "oasis-beauty-salon-and-spa-krakow",
+    "name": "Oasis Beauty Salon and Spa",
+    "area": "krakow",
+    "address": "ul. Józefa Dietla 47, 31-054 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://salon-oasis.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 518 739 012",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny Kraków 90 min",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salon-oasis.pl/masaz/",
+    "sourceUrls": [
+      "https://salon-oasis.pl/",
+      "https://www.instagram.com/oasis_beauty_spa_krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.052052,
+    "lng": 19.942348,
+    "facebook": "https://www.facebook.com/SalonOasisPL"
+  },
+  {
+    "id": "estetica-krakow",
+    "name": "Estetica",
+    "area": "krakow",
+    "address": "ul. Sławkowska 6, 31-014 Kraków",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.estetica.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 12 422 80 30",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydramemory complete",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Regimen urban longevity facial",
+        "amount": 420,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://estetica.pl/cennik",
+    "sourceUrls": [
+      "https://estetica.pl/",
+      "https://www.instagram.com/esteticastudio.krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.063374,
+    "lng": 19.937222,
+    "facebook": "https://www.facebook.com/EsteticaStudio"
+  },
+  {
+    "id": "relaksarium-spa-krakow",
+    "name": "Relaksarium SPA",
+    "area": "krakow",
+    "address": "ul. Lwowska 1/14, 30-548 Kraków",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.lwowska1.pl/spa",
+    "bookingUrl": "https://booksy.com/pl-pl/67502_relaksarium-lwowska_masaz_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 12 612 63 00",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido - Liftingujący japoński masaż twarzy Nowość!",
+        "amount": 259,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Ultranawilżenie - zabieg na twarz nawilżająco-kojący",
+        "amount": 299,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Anty-smogowy oddech - zabieg na twarz oczyszczający",
+        "amount": 299,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lwowska1.pl/spa-w-krakowie-sauny-i-masaze/rytualy-masaze-pielegnacja-cennik",
+    "sourceUrls": [
+      "https://www.lwowska1.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.046101,
+    "lng": 19.955734,
+    "facebook": "https://www.facebook.com/1956230911319906",
+    "embed": false
+  },
+  {
+    "id": "lesne-spa-krakow",
+    "name": "Leśne Spa",
+    "area": "krakow",
+    "address": "ul. Gajowa 16, 30-426 Kraków",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.lesnespa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 602 622 887",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lesnespa.pl/pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.020634,
+    "lng": 19.924189,
+    "facebook": "https://www.facebook.com/124484924233086"
+  },
+  {
+    "id": "salon-celeste-krakow",
+    "name": "Salon Celeste",
+    "area": "krakow",
+    "address": "ul. Grzegórzecka 73, 31-559 Kraków",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.salonceleste.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 500 062 445",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonceleste.pl/",
+      "https://www.instagram.com/celeste_krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.056572,
+    "lng": 19.964981,
+    "facebook": "https://www.facebook.com/celestekrakow"
+  },
+  {
+    "id": "yasumi-pradnik-medestetic-krakow",
+    "name": "YASUMI PRĄDNIK - Medestetic",
+    "area": "krakow",
+    "address": "ul. Władysława Łokietka 94/1, 31-334 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://krakow-pradnik.yasumi.pl/",
+    "bookingUrl": "https://yasumi-krakow-pradnik.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 794 731 313",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://krakow-pradnik.yasumi.pl/",
+      "https://www.instagram.com/yasumi_polskahttps"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.092232,
+    "lng": 19.917503,
+    "facebook": "https://www.facebook.com/yasumikrkpradnik",
+    "embed": false
+  },
+  {
+    "id": "spa-beauty-room-krakow",
+    "name": "Spa Beauty Room",
+    "area": "krakow",
+    "address": "ul. Podłęska 1/3, 30-865 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://www.spabeautyroom.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 517 019 215",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling węglowy – twarz 75min",
+        "amount": 360,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://spabeautyroom.pl/cennik/zabiegi-laserowe/",
+    "sourceUrls": [
+      "https://spabeautyroom.pl/",
+      "https://www.instagram.com/spa.beauty.room"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.00996,
+    "lng": 20.016548,
+    "facebook": "https://www.facebook.com/SpaBeautyRoom"
+  },
+  {
+    "id": "allbeauty-studio-krakow",
+    "name": "AllBeauty Studio",
+    "area": "krakow",
+    "address": "ul. Ruczaj 60, 30-385 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.allbeautystudio.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/104135_allbeauty-studio-kosmetyka-trychologia_paznokcie_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 602 217 384",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "C-Retinal Anti-aging zabieg na twarz",
+        "amount": 350,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg oczyszczania twarzy",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na naturalnej płytce",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci metodą żelową",
+        "amount": 170,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z malowaniem",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://allbeautystudio.pl/kosmetyka-krakow-ruczaj-manicure-pedicure-yumi-lashes-depilacja-zabiegi-rzesy/cennik/",
+    "sourceUrls": [
+      "https://allbeautystudio.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.026768,
+    "lng": 19.915073,
+    "facebook": "https://www.facebook.com/1038865006305618",
+    "embed": false
+  },
+  {
+    "id": "bodycare-krakow",
+    "name": "Bodycare",
+    "area": "krakow",
+    "address": "ul. Rydlówka 44/LU 4, 30-363 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.bodycare-bc.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/10857_bodycare_salon-kosmetyczny_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 577 255 501",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bodycare-bc.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.035778,
+    "lng": 19.930954,
+    "facebook": "https://www.facebook.com/BodyCareSalonKosmetyczny",
+    "embed": false
+  },
+  {
+    "id": "salon-magnetic-krakow",
+    "name": "Salon Magnetic",
+    "area": "krakow",
+    "address": "ul. Starowiślna 76, 31-035 Kraków",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://magneticpolska.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 880 514 314",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://magneticpolska.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.051777,
+    "lng": 19.950521,
+    "facebook": "https://www.facebook.com/1027113050686969"
+  },
+  {
+    "id": "miod-i-wanilia-krakow",
+    "name": "Miód i Wanilia",
+    "area": "krakow",
+    "address": "ul. Powstańców 30f, 31-422 Kraków",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://miodiwanilia.pl/",
+    "bookingUrl": "https://miodiwanilia.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 502 357 295",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://miodiwanilia.pl/",
+      "https://www.instagram.com/miodiwanilia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.093304,
+    "lng": 19.967604,
+    "facebook": "https://www.facebook.com/miodiwanilia",
+    "embed": false
+  },
+  {
+    "id": "dermline-krakow",
+    "name": "Dermline",
+    "area": "krakow",
+    "address": "ul. Beskidzka 30B/11B, 30-611 Kraków",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "https://dermline.krakow.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/8421_dermline-salon-kosmetyczny-krakow_salon-kosmetyczny_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 795 937 913",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z odżywką",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z malowaniem gładkim",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny twarzy + maska kremowa",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny twarzy + maska algowa",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja twarzy + maska kremowa",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dermline.krakow.pl/cennik/",
+    "sourceUrls": [
+      "https://dermline.krakow.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.016018,
+    "lng": 19.951487,
+    "facebook": "https://www.facebook.com/dermline.info",
+    "embed": false
+  },
+  {
+    "id": "gabinet-kosmetyczny-czerwona-pomarancza-krakow",
+    "name": "Gabinet Kosmetyczny Czerwona Pomarańcza",
+    "area": "krakow",
+    "address": "ul. Prof. Michała Bobrzyńskiego 31B, 30-348 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.gabinetkosmetyczny.net.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 696 348 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://gabinetkosmetyczny.net.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.020279,
+    "lng": 19.899179,
+    "facebook": "https://www.facebook.com/389627827825360"
+  },
+  {
+    "id": "femmalium-med-spa-krakow",
+    "name": "Femmalium MED SPA",
+    "area": "krakow",
+    "address": "ul. Barska 69, 30-307 Kraków",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://femmalium.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 789 464 198",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://femmalium.eu/",
+      "https://www.instagram.com/femmalium_clinic"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.04549,
+    "lng": 19.932758,
+    "facebook": "https://www.facebook.com/femmalium"
+  },
+  {
+    "id": "sanavida-spa-wellness-krakow",
+    "name": "Sanavida Spa & Wellness",
+    "area": "krakow",
+    "address": "ul. Kraków. Gęsia 22a, 31-535 Kraków",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://galaxyhotel.pl/pl/spa-i-basen",
+    "bookingUrl": "https://booksy.com/pl-pl/63286_janiczek-studio-urody-spa-wellness_spa-i-wellness_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny 60 min",
+        "amount": 269,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż BioOleo 60 min",
+        "amount": 299,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż gorącymi kamieniami 60 min",
+        "amount": 299,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://galaxyhotel.pl/pl/masaze",
+    "sourceUrls": [
+      "https://galaxyhotel.pl/pl/spa",
+      "https://www.tiktok.com/@hotel_galaxy_krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.053474,
+    "lng": 19.958197,
+    "facebook": "https://www.facebook.com/475417885866899",
+    "embed": false
+  },
+  {
+    "id": "naturelle-krakow",
+    "name": "NaturElle",
+    "area": "krakow",
+    "address": "ul. Spółdzielców 3, 30-682 Kraków",
+    "services": [
+      "przedluzanie-rzes",
+      "paznokcie",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.naturelle.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 793 737 357",
+    "prices": [
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Założenie rzęs 1:1",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Założenie rzęs light volume (do 5D)",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Założenie rzęs mega volume",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + odżywka",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + hybryda",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny + sonoforeza",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg nawilżająco-odmładzający WaterBox",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie Manualne",
+        "amount": 170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://naturelle.com.pl/cennik/",
+    "sourceUrls": [
+      "http://naturelle.com.pl/",
+      "https://www.instagram.com/sylwia_brylowska_naturelle"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.018787,
+    "lng": 19.981623,
+    "facebook": "https://www.facebook.com/naturellesylwiabrylowska"
+  },
+  {
+    "id": "esthederma-gabinet-kosmetyczny-krakow",
+    "name": "Esthederma Gabinet Kosmetyczny",
+    "area": "krakow",
+    "address": "ul. Beera Meiselsa 8, 31-058 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "makijaz"
+    ],
+    "website": "http://www.esthederma.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 533 016 116",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.esthederma.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.050591,
+    "lng": 19.941797,
+    "facebook": "https://www.facebook.com/esthederma"
+  },
+  {
+    "id": "salon-kosmetyczny-impresja-krakow",
+    "name": "Salon Kosmetyczny Impresja",
+    "area": "krakow",
+    "address": "ul. Henryka Niewodniczańskiego 49A, 32-020 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.impresja-kosmetyka.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 792 476 370",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling Kawitacyjny",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarzy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg bankietowy",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Utwardzanie paznokci żelem",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.impresja-kosmetyka.pl/cennik/",
+    "sourceUrls": [
+      "https://www.impresja-kosmetyka.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.980377,
+    "lng": 19.945644,
+    "facebook": "https://www.facebook.com/348665085220192"
+  },
+  {
+    "id": "salon-urody-galatea-krakow",
+    "name": "Salon Urody Galatea",
+    "area": "krakow",
+    "address": "ul. Jana Sabały 70, 31-479 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.salongalatea.pl/",
+    "bookingUrl": "https://salonurodygalatea.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 501 124 303",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salongalatea.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.093735,
+    "lng": 19.984272,
+    "facebook": "https://www.facebook.com/291097734325867",
+    "embed": false
+  },
+  {
+    "id": "farma-urody-krakow",
+    "name": "Farma Urody",
+    "area": "krakow",
+    "address": "ul. Marsz. Józefa Piłsudskiego 6, 31-109 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "fryzjer",
+      "masaz"
+    ],
+    "website": "https://www.farmaurody.com.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/105085_farma-urody_salon-kosmetyczny_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 519 635 752",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż twarzy Kobido",
+        "amount": 230,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://farmaurody.com.pl/cennik23/",
+    "sourceUrls": [
+      "https://farmaurody.com.pl/",
+      "https://www.instagram.com/farmaurodykrakow_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.060253,
+    "lng": 19.930887,
+    "facebook": "https://www.facebook.com/FarmaUrodyKrakow",
+    "embed": false
+  },
+  {
+    "id": "absolute-esthetic-krakow",
+    "name": "Absolute Esthetic",
+    "area": "krakow",
+    "address": "ul. płk. pil. Stefana Łaszkiewicza 2, 31-445 Kraków",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://absoluteesthetic.pl/",
+    "bookingUrl": "https://absoluteesthetic.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 789 730 006",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://absoluteesthetic.pl/",
+      "https://www.instagram.com/absoluteesthetic"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.069046,
+    "lng": 19.975992,
+    "facebook": "https://www.facebook.com/absoluteesthetic",
+    "embed": false
+  },
+  {
+    "id": "studio-urody-attraction-krakow",
+    "name": "Studio Urody Attraction",
+    "area": "krakow",
+    "address": "ul. Jana Karola Chodkiewicza 4, 31-532 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.attraction.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 662 291 020",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.attraction.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.057915,
+    "lng": 19.954691,
+    "facebook": "https://www.facebook.com/160310144017511"
+  },
+  {
+    "id": "dotyk-lata-krakow",
+    "name": "Dotyk Lata",
+    "area": "krakow",
+    "address": "ul. Bajeczna 2, 31-566 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://dotyklata.pl/",
+    "bookingUrl": "https://www.moment.pl/dotyklata",
+    "bookingPlatform": "moment",
+    "phone": "+48 12 311 23 93",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Face SPA Monoi – zabieg odżywczy",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja/p.kawitacyjny",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa z użyciem DNC roller",
+        "amount": 210,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny bez malowania",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z malowaniem",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dotyklata.pl/cennik/",
+    "sourceUrls": [
+      "https://dotyklata.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.057453,
+    "lng": 19.975389,
+    "facebook": "https://www.facebook.com/DotykLata",
+    "embed": false
+  },
+  {
+    "id": "sekrety-urody-krakow",
+    "name": "Sekrety Urody Kraków",
+    "area": "krakow",
+    "address": "ul. Stańczyka 7/LU2, 30-126 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "fryzjer"
+    ],
+    "website": "https://bebeautykrakow.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/63745_be-beauty-salon-urody_fryzjer_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 697 222 192",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bebeautykrakow.pl/",
+      "https://www.instagram.com/sekretyurodykrakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.077629,
+    "lng": 19.894087,
+    "facebook": "https://www.facebook.com/sekretyurodykrakow",
+    "embed": false
+  },
+  {
+    "id": "studio-urody-krakow",
+    "name": "Studio Urody",
+    "area": "krakow",
+    "address": "ul. Krowoderska 29/1, 30-141 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer"
+    ],
+    "website": "http://www.fryzjer-spa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/17086_studio-urody-bold-beautiful_salon-kosmetyczny_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fryzjer-spa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.068535,
+    "lng": 19.937256,
+    "facebook": "https://www.facebook.com/2289318871088531",
+    "embed": false
+  },
+  {
+    "id": "yasumi-krakow",
+    "name": "Yasumi",
+    "area": "krakow",
+    "address": "ul. Bartosza Głowackiego 24, 30-085 Kraków",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://krakow.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/105853_yasumi-krakow-glowackiego-24_salon-kosmetyczny_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 535 446 442",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://krakow.yasumi.pl/",
+      "https://www.instagram.com/yasumi_krakow_glowackiego"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.078594,
+    "lng": 19.907141,
+    "facebook": "https://www.facebook.com/Yasumi.Krakow.Glowackiego",
+    "embed": false
+  },
+  {
+    "id": "salon-urody-i-zdrowia-paradise-krakow",
+    "name": "Salon Urody i Zdrowia Paradise",
+    "area": "krakow",
+    "address": "ul. Kazimierza Wielkiego 47/3, 30-074 Kraków",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.salonurodyparadise.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 515 264 506",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny, maska – twarz",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny, zabieg – twarz",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny, oczyszczanie manualne, maska – twarz",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure biologiczny",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure frezarkowy/cążkowy",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonurodyparadise.pl/cennik/",
+    "sourceUrls": [
+      "https://salonurodyparadise.pl/",
+      "https://www.instagram.com/salon_urody_paradise_krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.07317,
+    "lng": 19.920433,
+    "facebook": "https://www.facebook.com/salonurodyparadise"
+  },
+  {
+    "id": "clinics-beauty-krakow",
+    "name": "Clinics Beauty Kraków",
+    "area": "krakow",
+    "address": "ul. Józefa Dietla 46/lu.2, 31-039 Kraków",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://clinicsbeauty.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/224161_clinics-beauty_medycyna-estetyczna_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 789 251 111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://clinicsbeauty.pl/",
+      "https://www.instagram.com/clinicsbeauty.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.052673,
+    "lng": 19.941948,
+    "facebook": "https://www.facebook.com/ClinicsBeautyKrakow",
+    "embed": false
+  },
+  {
+    "id": "the-doll-factory-krakow",
+    "name": "The Doll Factory",
+    "area": "krakow",
+    "address": "ul. Zakopiańska 2A/2, 30-418 Kraków",
+    "services": [
+      "fryzjer",
+      "paznokcie"
+    ],
+    "website": "http://www.thedollfactory.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 886 036 563",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy JEDEN KOLOR",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.thedollfactory.pl/oferta/kosmetyka/",
+    "sourceUrls": [
+      "http://www.thedollfactory.pl/",
+      "https://www.instagram.com/thedollfactory.krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.028625,
+    "lng": 19.936777,
+    "facebook": "https://www.facebook.com/thedollfactory"
+  },
+  {
+    "id": "body-chillout-krakow",
+    "name": "Body Chillout",
+    "area": "krakow",
+    "address": "ul. Tadeusza Szafrana 5A/U3, 30-363 Kraków",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.bodychillout.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 602 633 683",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bodychillout.pl/",
+      "https://www.instagram.com/bodychillout.krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.034527,
+    "lng": 19.93301,
+    "facebook": "https://www.facebook.com/bodychillout.krakow"
+  },
+  {
+    "id": "blue-nails-beauty-krakow",
+    "name": "Blue nails&beauty",
+    "area": "krakow",
+    "address": "ul. Karola Bunscha 14, 30-392 Kraków",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://salonblue.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/105791_blue-nails-beauty_salon-kosmetyczny_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 516 028 938",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe - PREMIUM",
+        "amount": 298,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonblue.pl/",
+    "sourceUrls": [
+      "https://salonblue.pl/",
+      "https://www.instagram.com/salonbluekrk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.015469,
+    "lng": 19.885427,
+    "facebook": "https://www.facebook.com/salonbluepl",
+    "embed": false
+  },
+  {
+    "id": "salon-pazur-krakow",
+    "name": "Salon Pazur",
+    "area": "krakow",
+    "address": "os. Oświecenia 33B/D, 31-636 Kraków",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.salonpazur.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 780 050 830",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonpazur.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.091766,
+    "lng": 19.990494,
+    "facebook": "https://www.facebook.com/pazursalon"
+  },
+  {
+    "id": "beauty-art-rzesy-i-paznokcie-krakow",
+    "name": "Beauty Art Rzęsy i Paznokcie",
+    "area": "krakow",
+    "address": "ul. Turniejowa 65/4, 30-619 Kraków",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.szczerba-beauty.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/4230_beauty-art-rzesy-pazury_salon-kosmetyczny_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 533 152 265",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie Paznokci metodą żelową / jeden kolor",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure Hybrydowy / jeden kolor",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure Hybrydowy / baza",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie Rzęs 1:1",
+        "amount": 210,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://szczerba-beauty.pl/beauty-art-rzesy-pazury/",
+    "sourceUrls": [
+      "https://szczerba-beauty.pl/",
+      "https://www.tiktok.com/@beauty_art_paulina_sz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.010197,
+    "lng": 19.960926,
+    "facebook": "https://www.facebook.com/1236616126359878",
+    "embed": false
+  },
+  {
+    "id": "chic-nails-krakow",
+    "name": "Chic Nails",
+    "area": "krakow",
+    "address": "ul. Gen. Antoniego Madalińskiego 7, 30-303 Kraków",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://chicnails.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 730 209 310",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure Biologiczny",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + Odżywka",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://chicnails.pl/cennik/",
+    "sourceUrls": [
+      "https://chicnails.pl/",
+      "https://www.instagram.com/chicnailspl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.052841,
+    "lng": 19.92827,
+    "facebook": "https://www.facebook.com/ChicNailsPL"
+  },
+  {
+    "id": "wrzos-studio-paznokci-krakow",
+    "name": "Wrzos Studio Paznokci",
+    "area": "krakow",
+    "address": "ul. Dobrego Pasterza 21, 31-416 Kraków",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.wrzospaznokcie.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 516 200 918",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Hybrydowy",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Hybrydowy z opracowaniem",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.wrzospaznokcie.pl/",
+    "sourceUrls": [
+      "https://www.wrzospaznokcie.pl/",
+      "https://www.instagram.com/wrzos_paznokcie_krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.088585,
+    "lng": 19.959564,
+    "facebook": "https://www.facebook.com/wrzospaznokcie"
+  },
+  {
+    "id": "celebro-krakow",
+    "name": "Celebro",
+    "area": "krakow",
+    "address": "ul. Alfreda Dauna 97/U7, 30-629 Kraków",
+    "services": [
+      "paznokcie",
+      "fryzjer"
+    ],
+    "website": "http://www.studio-celebro.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 720 871 871",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci + kolor, krótkie/średnie",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studio-celebro.pl/",
+    "sourceUrls": [
+      "https://studio-celebro.pl/",
+      "https://www.instagram.com/celebro.krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.020699,
+    "lng": 19.976435,
+    "facebook": "https://www.facebook.com/celebro.krakow"
+  },
+  {
+    "id": "mvk-krakow",
+    "name": "MVK",
+    "area": "krakow",
+    "address": "ul. Lwowska 1, 30-548 Kraków",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://mvk.ua/pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 12 300 20 96",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mvk.ua/pl",
+      "https://www.tiktok.com/@mvk.ua"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.045967,
+    "lng": 19.955555,
+    "facebook": "https://www.facebook.com/mvk.ua"
+  },
+  {
+    "id": "joy-lab-krakow",
+    "name": "Joy Lab",
+    "area": "krakow",
+    "address": "ul. Tadeusza Kościuszki 75/LU3, 30-114 Kraków",
+    "services": [
+      "paznokcie",
+      "fryzjer",
+      "makijaz"
+    ],
+    "website": "http://joylab.beauty/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 786 134 408",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://joylab.beauty/",
+      "https://www.instagram.com/joylab_krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.053001,
+    "lng": 19.917002,
+    "facebook": "https://www.facebook.com/191717170682526"
+  },
+  {
+    "id": "magja-paznokcie-krakow",
+    "name": "MagJa Paznokcie Kraków",
+    "area": "krakow",
+    "address": "al. 29 Listopada 32, 31-401 Kraków",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://SALONMAGJA.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 500 200 467",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://SALONMAGJA.pl/",
+      "https://www.instagram.com/magja_paznokcie_krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.078953,
+    "lng": 19.948879,
+    "facebook": "https://www.facebook.com/magja.paznokcie.krakow"
+  },
+  {
+    "id": "mistrz-salon-fryzjerski-manicure-pedicure-uslugi-k-krakow",
+    "name": "Mistrz. Salon fryzjerski, manicure, pedicure, usługi kosmetyczne",
+    "area": "krakow",
+    "address": "ul. Radziwiłłowska 26a, 31-026 Kraków",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://www.misterwhat.pl/company/594106-mistrz-salon-fryzjerski-manicure-pedicure-uslugi-kosmetyczne-krakow",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 600 049 786",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.misterwhat.pl/company/594106-mistrz-salon-fryzjerski-manicure-pedicure-uslugi-kosmetyczne-krakow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.063652,
+    "lng": 19.946579
+  },
+  {
+    "id": "wiolashes-krakow",
+    "name": "Wiolashes",
+    "area": "krakow",
+    "address": "ul. Korony Polskiej 1, 31-619 Kraków",
+    "services": [
+      "przedluzanie-rzes"
+    ],
+    "website": "https://wiolashes.com/",
+    "bookingUrl": "https://booksy.com/pl-pl/103927_wiolashes_brwi-i-rzesy_8820_krakow",
+    "bookingPlatform": "booksy",
+    "phone": "+48 509 685 663",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://wiolashes.com/",
+      "https://www.instagram.com/wiolashes.instructor"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.0965,
+    "lng": 19.994444,
+    "facebook": "https://www.facebook.com/Wiolashes-Wiola-Zaj%C4%85c-Szkolenia-Krak%C3%B3w-103662501712511",
+    "embed": false
+  },
+  {
+    "id": "shee-studio-makijazu-permanentnego-krakow",
+    "name": "Shee Studio Makijażu Permanentnego",
+    "area": "krakow",
+    "address": "ul. Szlak 9, 31-161 Kraków",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://www.shee.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 506 389 548",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://shee.pl/",
+      "https://www.instagram.com/shee_studio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.070484,
+    "lng": 19.933907,
+    "facebook": "https://www.facebook.com/Shee-Studio-makija%C5%BCu-Permanentnego-569367169767876"
+  }
+]

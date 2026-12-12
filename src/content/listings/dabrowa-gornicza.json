@@ -1,0 +1,302 @@
+[
+  {
+    "id": "studio-urody-pastelle-dabrowa-gornicza",
+    "name": "Studio Urody Pastelle",
+    "area": "dabrowa-gornicza",
+    "address": "ul. Królowej Jadwigi 25B, 41-300 Dąbrowa Górnicza",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://pastelle.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 781 397 474",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pastelle.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.3255,
+    "lng": 19.201818,
+    "facebook": "https://www.facebook.com/p/Studio-Urody-Pastelle-100038899101494"
+  },
+  {
+    "id": "gabinet-kosmetologii-healthy-skin-dabrowa-gornicza",
+    "name": "Gabinet Kosmetologii Healthy Skin",
+    "area": "dabrowa-gornicza",
+    "address": "ul. 3 Maja 12A, 41-300 Dąbrowa Górnicza",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://healthy-skin.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 660 205 201",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://healthy-skin.pl/",
+      "https://www.instagram.com/gabinet.healthy.skin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.324181,
+    "lng": 19.183474,
+    "facebook": "https://www.facebook.com/Gabinet-Kosmetologii-Healthy-Skin-103807515112318"
+  },
+  {
+    "id": "salon-urody-esse-dabrowa-gornicza",
+    "name": "Salon Urody ESSE",
+    "area": "dabrowa-gornicza",
+    "address": "ul. Jaworowa 2, 41-310 Dąbrowa Górnicza",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "https://salonurodyesse.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 500 206 805",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonurodyesse.pl/",
+      "https://www.instagram.com/salonurodyesse"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.317974,
+    "lng": 19.178663,
+    "facebook": "https://www.facebook.com/salonurodyesse"
+  },
+  {
+    "id": "marsi-beauty-kosmetologia-estetyczna-dabrowa-gornicza",
+    "name": "Marsi Beauty Kosmetologia Estetyczna",
+    "area": "dabrowa-gornicza",
+    "address": "ul. Tysiąclecia 39, 41-303 Dąbrowa Górnicza",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.marsibeauty.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/135785_marsi-beauty-kosmetologia-estetyczna_salon-kosmetyczny_12293_dabrowa-gornicza",
+    "bookingPlatform": "booksy",
+    "phone": "+48 797 794 435",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://marsibeauty.pl/",
+      "https://www.instagram.com/marsi.beauty"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.327545,
+    "lng": 19.22703,
+    "facebook": "https://www.facebook.com/marsibeauty",
+    "embed": false
+  },
+  {
+    "id": "gabinet-kosmetyczny-mona-dabrowa-gornicza",
+    "name": "Gabinet kosmetyczny MONA",
+    "area": "dabrowa-gornicza",
+    "address": "ul. Morcinka 3, 41-303 Dąbrowa Górnicza",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.gabinetmona.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 261 80 67",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure + lakier (odżywka)",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gabinetmona.pl/cennik/",
+    "sourceUrls": [
+      "https://gabinetmona.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.332947,
+    "lng": 19.213907,
+    "facebook": "https://www.facebook.com/gabinetmona"
+  },
+  {
+    "id": "royalbeauty-dabrowa-gornicza",
+    "name": "RoyalBeauty",
+    "area": "dabrowa-gornicza",
+    "address": "al. Tadeusza Kościuszki 9A, 41-300 Dąbrowa Górnicza",
+    "services": [
+      "przedluzanie-rzes",
+      "paznokcie"
+    ],
+    "website": "https://medbeautyclinic.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/134919_med-beauty-clinic_medycyna-estetyczna_12293_dabrowa-gornicza",
+    "bookingPlatform": "booksy",
+    "phone": "+48 600 447 566",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://medbeautyclinic.pl/",
+      "https://www.instagram.com/_medbeauty_clinic"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.326469,
+    "lng": 19.1873,
+    "facebook": "https://www.facebook.com/kurczalskarolina",
+    "embed": false
+  },
+  {
+    "id": "studio-urody-lustro-dabrowa-gornicza",
+    "name": "Studio Urody Lustro",
+    "area": "dabrowa-gornicza",
+    "address": "ul. Chemiczna 7A, 42-520 Dąbrowa Górnicza",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz"
+    ],
+    "website": "http://www.twojkosmetologdg.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 692 458 048",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://twojkosmetologdg.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.376602,
+    "lng": 19.265678,
+    "facebook": "https://www.facebook.com/102459029870519"
+  },
+  {
+    "id": "kacik-urody-dabrowa-gornicza",
+    "name": "Kącik Urody",
+    "area": "dabrowa-gornicza",
+    "address": "ul. Hugo Kołłątaja 23, 41-300 Dąbrowa Górnicza",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.kacikurody.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 795 717 147",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem lakierem",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Paznokcie hybrydowe przedłużane( do 3mm) -1 kolor",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lewypawel.wixsite.com/kacikurody/produkty",
+    "sourceUrls": [
+      "https://lewypawel.wixsite.com/kacikurody"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.32254,
+    "lng": 19.195461,
+    "facebook": "https://www.facebook.com/kacikurody.net"
+  },
+  {
+    "id": "debowa-estetic-dabrowa-gornicza",
+    "name": "Dębowa Estetic",
+    "area": "dabrowa-gornicza",
+    "address": "ul. Włodzimierza Majakowskiego 44, 41-300 Dąbrowa Górnicza",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://debowaestetic.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 502 470 599",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://debowaestetic.pl/",
+      "https://www.instagram.com/debowa_estetic"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.321892,
+    "lng": 19.215593,
+    "facebook": "https://www.facebook.com/profile?id=100087292031719"
+  },
+  {
+    "id": "wyspa-piekna-dabrowa-gornicza",
+    "name": "Wyspa Piękna",
+    "area": "dabrowa-gornicza",
+    "address": "ul. Norwida 28, 41-300 Dąbrowa Górnicza",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://wyspapieknadg.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 518 403 139",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://wyspapieknadg.pl/",
+      "https://www.instagram.com/wyspa_piekna_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.323437,
+    "lng": 19.213482,
+    "facebook": "https://www.facebook.com/p/Wyspa-Pi%C4%99kna-100037903764132"
+  },
+  {
+    "id": "slow-studio-masazu-i-pielegnacji-ciala-dabrowa-gornicza",
+    "name": "SLOW studio masażu i pielęgnacji ciała",
+    "area": "dabrowa-gornicza",
+    "address": "ul. Kościuszki 19/8/4, 41-300 Dąbrowa Górnicza",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.slowmasaze.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 794 130 249",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://slowmasaze.pl/",
+      "https://www.instagram.com/slowmasaze"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.323368,
+    "lng": 19.187231,
+    "facebook": "https://www.facebook.com/Slow-masaże-412621619279290"
+  }
+]

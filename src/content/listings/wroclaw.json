@@ -1,0 +1,2634 @@
+[
+  {
+    "id": "kandara-beauty-wroclaw",
+    "name": "Kandara beauty",
+    "area": "wroclaw",
+    "address": "ul. Zwycięska 9-23/7, 53-033 Wrocław",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.kandara.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 71 719 58 58",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 590,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe twarzy",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "THALION RELAKSACYJNY MASAŻ OCEAN BLISS BODY MASSAGE (60 min)",
+        "amount": 290,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kandara.pl/cennik/",
+    "sourceUrls": [
+      "https://kandara.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.060173,
+    "lng": 17.003437,
+    "facebook": "https://www.facebook.com/544484132320065"
+  },
+  {
+    "id": "beauty-balinese-boutique-wroclaw",
+    "name": "Beauty Balinese Boutique",
+    "area": "wroclaw",
+    "address": "ul. Szewska 18, 50-139 Wrocław",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.beautybalineseboutique.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 71 758 54 67",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://beautybalineseboutique.pl/pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.110668,
+    "lng": 17.035196,
+    "facebook": "https://www.facebook.com/133100956722599"
+  },
+  {
+    "id": "yasumi-beauty-centre-wroclaw",
+    "name": "Yasumi Beauty Centre",
+    "area": "wroclaw",
+    "address": "ul. Ślężna 27a, 53-301 Wrocław",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://wroclaw.yasumi.pl/",
+    "bookingUrl": "https://yasumiwroclaw.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 692 451 405",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://wroclaw.yasumi.pl/cennik",
+    "sourceUrls": [
+      "https://wroclaw.yasumi.pl/",
+      "https://www.instagram.com/yasumi_wroclaw_slezna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.095604,
+    "lng": 17.031033,
+    "facebook": "https://www.facebook.com/WroclawYasumi",
+    "embed": false
+  },
+  {
+    "id": "centrum-urody-badalyan-wroclaw",
+    "name": "Centrum Urody Badalyan",
+    "area": "wroclaw",
+    "address": "al. Jana Kasprowicza 95, 51-146 Wrocław",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://badalyan.pl/",
+    "bookingUrl": "https://449a6050.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 727 933 139",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://badalyan.pl/pl/",
+      "https://www.instagram.com/centrumurodybadalyan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.137856,
+    "lng": 17.055401,
+    "facebook": "https://www.facebook.com/CUBadalyan",
+    "embed": false
+  },
+  {
+    "id": "salon-urody-roksana-wroclaw",
+    "name": "Salon Urody ROKSANA",
+    "area": "wroclaw",
+    "address": "ul. Pomorska 27, 50-216 Wrocław",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.salon-roksana.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 71 328 87 53",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://salon-roksana.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.118824,
+    "lng": 17.031837,
+    "facebook": "https://www.facebook.com/149148821853537"
+  },
+  {
+    "id": "instytut-urody-beauty92-wroclaw",
+    "name": "Instytut Urody Beauty92",
+    "area": "wroclaw",
+    "address": "ul. Krzycka 92BCD, 53-020 Wrocław",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "makijaz"
+    ],
+    "website": "https://www.beauty92.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 722 350 350",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonkosmetycznywroclaw.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.067024,
+    "lng": 16.988981,
+    "facebook": "https://www.facebook.com/instytuturodybeauty92"
+  },
+  {
+    "id": "centrum-kosmetologii-inzynierska-wroclaw",
+    "name": "Centrum Kosmetologii Inżynierska",
+    "area": "wroclaw",
+    "address": "ul. Inżynierska 25 B, 53-228 Wrocław",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.centrumkosmetologii.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 669 760 358",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg nawilżający – skóra sucha i odwodniona",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydrate – Zabieg nawilżający",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe / Basic Hydra Prime",
+        "amount": 300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://centrumkosmetologii.pl/",
+    "sourceUrls": [
+      "https://centrumkosmetologii.pl/",
+      "https://www.instagram.com/kosmetologiainzynierska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.095055,
+    "lng": 16.989693,
+    "facebook": "https://www.facebook.com/kosmetologiainzynierska"
+  },
+  {
+    "id": "beauty-avenue-centrum-urody-wroclaw",
+    "name": "Beauty Avenue Centrum Urody",
+    "area": "wroclaw",
+    "address": "ul. Grabiszyńska 210/U12, 53-235 Wrocław",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://beautyavenue.com.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/1961_beauty-avenue_salon-kosmetyczny_13750_wroclaw?do=invite",
+    "bookingPlatform": "booksy",
+    "phone": "+48 71 790 19 82",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Nanofrax – specjalistyczny zabieg na twarz",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "GENEO Hydrate + Sonosoreza",
+        "amount": 340,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyavenue.com.pl/cennik/",
+    "sourceUrls": [
+      "https://beautyavenue.com.pl/",
+      "https://www.instagram.com/beautyavenue.wroclaw"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.09626,
+    "lng": 16.988167,
+    "facebook": "https://www.facebook.com/beautyavenuewroclaw",
+    "embed": false
+  },
+  {
+    "id": "gabinet-kosmetyki-estetycznej-medithetik-wroclaw",
+    "name": "Gabinet Kosmetyki Estetycznej MediThetik",
+    "area": "wroclaw",
+    "address": "ul. Jana Sebastiana Bacha 2, 50-305 Wrocław",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.medithetik.pl/",
+    "bookingUrl": "https://04fb8b3e.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 508 229 443",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.medithetik.pl/",
+      "https://www.instagram.com/medithetik"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.127392,
+    "lng": 17.056341,
+    "facebook": "https://www.facebook.com/121849101714216",
+    "embed": false
+  },
+  {
+    "id": "studio-urody-melani-wroclaw",
+    "name": "Studio Urody Melani",
+    "area": "wroclaw",
+    "address": "ul. Piwna 17, 50-353 Wrocław",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://studiomelani.pl/",
+    "bookingUrl": "http://juliasegalstudio.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 696 419 535",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy + peeling kawitacyjny",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy + mikrodermpbrazja lub oksydermobrazja",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja + ampułka + maska",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiomelani.pl/cennik",
+    "sourceUrls": [
+      "https://studiomelani.pl/",
+      "https://www.instagram.com/studiourodymelani"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.113804,
+    "lng": 17.054577,
+    "facebook": "https://www.facebook.com/studiourodymelani",
+    "embed": false
+  },
+  {
+    "id": "studio-urody-czar-piekna-wroclaw",
+    "name": "Studio Urody Czar Piękna",
+    "area": "wroclaw",
+    "address": "ul. Grabiszyńska 90a, 53-437 Wrocław",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://www.czarpiekna.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.czarpiekna.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.100903,
+    "lng": 17.0075,
+    "facebook": "https://www.facebook.com/537179206303777"
+  },
+  {
+    "id": "yasumi-institute-of-health-and-beauty-legnicka-wroclaw",
+    "name": "Yasumi Institute of Health and Beauty Legnicka",
+    "area": "wroclaw",
+    "address": "ul. Legnicka 52, 54-204 Wrocław",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://legnickawroclaw.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/103766_instytut-zdrowia-i-urody-yasumi-legnicka_salon-kosmetyczny_13750_wroclaw",
+    "bookingPlatform": "booksy",
+    "phone": "+48 513 513 225",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://legnickawroclaw.yasumi.pl/",
+      "https://www.instagram.com/yasumi_wroclaw_legnicka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.120129,
+    "lng": 16.995043,
+    "facebook": "https://www.facebook.com/yasumilegnicka",
+    "embed": false
+  },
+  {
+    "id": "upiekszalnia-studio-stylu-i-urody-wroclaw",
+    "name": "Upiększalnia Studio Stylu i Urody",
+    "area": "wroclaw",
+    "address": "al. Lipowa 21, 53-124 Wrocław",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://www.upiekszalnia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 514 204 380",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie",
+        "amount": 499,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido - lifting bez skalpela",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja tlenowa",
+        "amount": 495,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure Klasyczny / Biologiczny bez malowania",
+        "amount": 95,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure Klasyczny / Biologiczny z malowaniem",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure Hybrydowy",
+        "amount": 160,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://upiekszalnia.pl/uslugi/kosmetyka/",
+    "sourceUrls": [
+      "https://upiekszalnia.pl/",
+      "https://www.instagram.com/upiekszalnia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.082867,
+    "lng": 17.019098,
+    "facebook": "https://www.facebook.com/upiekszalnia.wroclaw"
+  },
+  {
+    "id": "centrum-estetica-trycholog-kosmetolog-wroclaw",
+    "name": "Centrum Estetica Trycholog Kosmetolog",
+    "area": "wroclaw",
+    "address": "ul. Hansa Poelziga 6/2, 54-115 Wrocław",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.centrumestetica.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 605 153 489",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg kojąco-odżywczy",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg oczyszczająco-odżywczy",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg odżywczo-liftingujący",
+        "amount": 350,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://centrumestetica.com/cennik/",
+    "sourceUrls": [
+      "https://centrumestetica.com/",
+      "https://www.instagram.com/centrum.estetica"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.13681,
+    "lng": 16.92338,
+    "facebook": "https://www.facebook.com/centrumesteticatrychologkosmetolog"
+  },
+  {
+    "id": "salon-urody-mada-wroclaw",
+    "name": "Salon Urody Mada",
+    "area": "wroclaw",
+    "address": "ul. Świeradowska 51/57, 50-559 Wrocław",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://www.salonmada.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/16446_salon-urody-mada_fryzjer_13750_wroclaw",
+    "bookingPlatform": "booksy",
+    "phone": "+48 71 336 11 85",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Paznokcie, pierwsza wizyta Manicure hybrydowy",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużenie na tipsie z hybrydą 2 h 15 min",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy, lakiery Semilac 1 h 10 min",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Maszynką z cieniowaniem (fade) 30 min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonmada.pl/cennik.html",
+    "sourceUrls": [
+      "https://salonmada.pl/",
+      "https://www.instagram.com/salonurodymada"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.076172,
+    "lng": 17.042027,
+    "facebook": "https://www.facebook.com/SalonUrodyMada",
+    "embed": false
+  },
+  {
+    "id": "salon-vinci-wroclaw",
+    "name": "Salon VINCI",
+    "area": "wroclaw",
+    "address": "ul. Litewska 14c/gabinet nr1, 51-354 Wrocław",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://salonvinci.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/124756_salon-vinci_salon-kosmetyczny_13750_wroclaw?do=invite&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXT07J0UvKz88urtRLzs/VT/TPcXPxCg1NrkwCAPHZXHoiAAAA",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonvinci.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.142319,
+    "lng": 17.126707,
+    "facebook": "https://www.facebook.com/salonvinci",
+    "embed": false
+  },
+  {
+    "id": "podwikastudio-wroclaw",
+    "name": "Podwikastudio",
+    "area": "wroclaw",
+    "address": "ul. Kaszubska 15, 50-214 Wrocław",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://www.podwikastudio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 71 307 32 19",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Stylista Koloryzacja + cięcie włosy średnie 2h",
+        "amount": 310,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Stylista Koloryzacja + cięcie włosy długie 2h",
+        "amount": 330,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Dyrektor Artystyczny Koloryzacja włosy krótkie 2h",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.podwikastudio.pl/usugi",
+    "sourceUrls": [
+      "https://www.podwikastudio.pl/",
+      "https://www.instagram.com/podwika_studio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.120735,
+    "lng": 17.029072,
+    "facebook": "https://www.facebook.com/PodwikaStudio"
+  },
+  {
+    "id": "atelier-urody-diamond-beauty-spa-wroclaw",
+    "name": "Atelier Urody Diamond Beauty Spa",
+    "area": "wroclaw",
+    "address": "ul. Łukasza Górnickiego 3/1, 50-352 Wrocław",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "makijaz"
+    ],
+    "website": "http://d-b-s.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 668 323 772",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://d-b-s.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.115593,
+    "lng": 17.055214,
+    "facebook": "https://www.facebook.com/profile.php?id=100057387703098"
+  },
+  {
+    "id": "strefa-pielegnacji-ciala-wroclaw",
+    "name": "Strefa Pielęgnacji Ciała",
+    "area": "wroclaw",
+    "address": "ul. Dziadoszańska 29, 54-153 Wrocław",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://strefapielegnacjiciala.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/dl/show-business/105653",
+    "bookingPlatform": "booksy",
+    "phone": "+48 506 214 888",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z klasycznym lakierem",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://strefapielegnacjiciala.pl/",
+    "sourceUrls": [
+      "https://strefapielegnacjiciala.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.137081,
+    "lng": 16.980251,
+    "facebook": "https://www.facebook.com/134221299996892",
+    "embed": false
+  },
+  {
+    "id": "lumos-nox-salon-kosmetyczny-wroclaw",
+    "name": "Lumos Nox Salon Kosmetyczny",
+    "area": "wroclaw",
+    "address": "ul. Ludwika Solskiego 44, 52-416 Wrocław",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://lumosnox.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 534 932 883",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure naturalny",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure winylowy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lumosnox.pl/cennik/",
+    "sourceUrls": [
+      "https://lumosnox.pl/",
+      "https://www.instagram.com/lumosnox_salonkosmetyczny"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.08234,
+    "lng": 16.968813,
+    "facebook": "https://www.facebook.com/people/Lumos-Nox-Salon-Kosmetyczny/100087588190075"
+  },
+  {
+    "id": "esteem-beauty-miejskie-spa-wroclaw",
+    "name": "Esteem Beauty Miejskie Spa",
+    "area": "wroclaw",
+    "address": "ul. Gen. Tadeusza Kutrzeby 103, 52-213 Wrocław",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.esteembeauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 667 943 676",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Autorski rytuał kobido by Esteem 120min",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido 90min",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido + kinesiotaping Bio-estetyczny 105min",
+        "amount": 330,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż antycellulitowy 60min",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż gorącymi kamieniami 60min",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż klasyczny/relaksacyjny 60min",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.esteembeauty.pl/zabiegi/",
+    "sourceUrls": [
+      "http://www.esteembeauty.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.049416,
+    "lng": 17.017319,
+    "facebook": "https://www.facebook.com/249381045095071"
+  },
+  {
+    "id": "red-to-kill-wroclaw",
+    "name": "Red to Kill",
+    "area": "wroclaw",
+    "address": "ul. Powstańców Śląskich 95/Tower, 53-332 Wrocław",
+    "services": [
+      "paznokcie",
+      "fryzjer",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.redtokill.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 575 460 500",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure z odżywką 50 min",
+        "amount": 119,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa – twarz 45 min",
+        "amount": 329,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://redtokill.pl/",
+    "sourceUrls": [
+      "https://redtokill.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.09375,
+    "lng": 17.01972,
+    "facebook": "https://www.facebook.com/1210989318936921"
+  },
+  {
+    "id": "pasja-studio-estetyki-ciala-wroclaw",
+    "name": "PASJA Studio Estetyki Ciała",
+    "area": "wroclaw",
+    "address": "ul. Adama Jerzego Czartoryskiego 4C, 51-126 Wrocław",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.pasja.wroclaw.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/310082_pasja-studio-estetyki-ciala-strefa-kobiecych-masazy_masaz_13750_wroclaw",
+    "bookingPlatform": "booksy",
+    "phone": "+48 668 914 085",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pasja.wroclaw.pl/",
+      "https://www.instagram.com/pasja_dobrystan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.155064,
+    "lng": 17.044493,
+    "facebook": "https://www.facebook.com/jpasja",
+    "embed": false
+  },
+  {
+    "id": "dream-style-wroclaw",
+    "name": "Dream & Style",
+    "area": "wroclaw",
+    "address": "ul. Krzycka 35, 53-019 Wrocław",
+    "services": [
+      "paznokcie",
+      "fryzjer",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.lenabeauty.art/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 605 858 777",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie włosy krótkie (do ucha)",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie włosy średnie (do ramion)",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie włosy długie (za ramiona)",
+        "amount": 130,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.lenabeauty.art/oferta/wlosy",
+    "sourceUrls": [
+      "https://www.lenabeauty.art/",
+      "https://www.instagram.com/lenabeautyart",
+      "https://www.tiktok.com/@lenabeauty.art"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.071293,
+    "lng": 17.00028,
+    "facebook": "https://www.facebook.com/lenabeauty.art"
+  },
+  {
+    "id": "wroclaw-beauty-lounge-wroclaw",
+    "name": "Wroclaw Beauty Lounge",
+    "area": "wroclaw",
+    "address": "ul. Stefana Jaracza 54, 50-305 Wrocław",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://wroclawbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 733 552 465",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://wroclawbeauty.com/",
+      "https://www.instagram.com/ilona.pravko.kosmetolog"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.125607,
+    "lng": 17.057489,
+    "facebook": "https://www.facebook.com/wrobeautylounge"
+  },
+  {
+    "id": "salon-kosmetyczny-flami-wroclaw",
+    "name": "Salon kosmetyczny FLAMI",
+    "area": "wroclaw",
+    "address": "ul. Słowiańska 13, 50-235 Wrocław",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://salonflami.wixsite.com/flami",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 600 198 203",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe 3-etapowe",
+        "amount": 225,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe 5-etapowe",
+        "amount": 270,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonflami.wixsite.com/flami/cennik",
+    "sourceUrls": [
+      "https://salonflami.wixsite.com/flami",
+      "https://www.instagram.com/salonkosmetyczny.flami"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.123466,
+    "lng": 17.040611,
+    "facebook": "https://www.facebook.com/salonkosmetycznyFlami"
+  },
+  {
+    "id": "babeczki-gabinet-kosmetyczny-wroclaw",
+    "name": "Babeczki Gabinet Kosmetyczny",
+    "area": "wroclaw",
+    "address": "ul. Dzielna 3b, 54-152 Wrocław",
+    "services": [
+      "salon-kosmetyczny",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://gabinetkosmetyczny-wroclaw.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 724 039 717",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido 1 godz. 15 min",
+        "amount": 218,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gabinetkosmetyczny-wroclaw.pl/masaze/",
+    "sourceUrls": [
+      "https://gabinetkosmetyczny-wroclaw.pl/",
+      "https://www.instagram.com/babeczki_gabinet_kosmetyczny"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.137634,
+    "lng": 16.970818,
+    "facebook": "https://www.facebook.com/babeczkiwroclaw"
+  },
+  {
+    "id": "b-beauty-wroclaw",
+    "name": "B Beauty",
+    "area": "wroclaw",
+    "address": "ul. Stanisława Hartmana 4/2u, 54-701 Wrocław",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://bbeautywroclaw.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/101918_b-beauty-aesthetic-kosmetology-center_salon-kosmetyczny_13750_wroclaw?do=invite&_branch_match_id=1246503516568156322&utm_medium=merchant_customer_invite&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXT07J0UvKz88urtRLzs8Fcp3Kqvy98kudkwDKxMayIgAAAA%3D%3D",
+    "bookingPlatform": "booksy",
+    "phone": "+48 796 049 312",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bbeautywroclaw.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.161057,
+    "lng": 16.873764,
+    "facebook": "https://www.facebook.com/centrumspabbeauty",
+    "embed": false
+  },
+  {
+    "id": "pracownia-urody-dermalogica-wroclaw",
+    "name": "Pracownia Urody Dermalogica",
+    "area": "wroclaw",
+    "address": "ul. Gwiaździsta 8, 53-413 Wrocław",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.pracowniadermalogica.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 516 821 900",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pracowniadermalogica.pl/",
+      "https://www.instagram.com/pracownia_urody_dermalogica"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.098217,
+    "lng": 17.023214,
+    "facebook": "https://www.facebook.com/pracownia.dermalogica"
+  },
+  {
+    "id": "gabinet-manola-wroclaw",
+    "name": "Gabinet Manola",
+    "area": "wroclaw",
+    "address": "ul. Sudecka 106A, 53-129 Wrocław",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.manola.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/191701_gabinet-manola_salon-kosmetyczny_13750_wroclaw?do=invite&_branch_match_id=1162648035609254140&utm_medium=merchant_customer_invite&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXT07J0UvKz88urtRLzs%2FVD0kL8PEzrnL3q0oCAE2biOMiAAAA",
+    "bookingPlatform": "booksy",
+    "phone": "+48 730 467 241",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://manola.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.082802,
+    "lng": 17.017467,
+    "facebook": "https://www.facebook.com/446063255588649",
+    "embed": false
+  },
+  {
+    "id": "sugar-studio-depilacja-laserowa-i-pasta-cukrowa-wroclaw",
+    "name": "Sugar Studio Depilacja Laserowa i Pastą Cukrową",
+    "area": "wroclaw",
+    "address": "ul. Szczytnicka 40/1a, 50-382 Wrocław",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.sugarstudio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 574 292 826",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie Wodorowe Basic",
+        "amount": 270,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie Wodorowe Premium",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Dermomedica Mezoterapia Mikroięłowa Nanofrax - Twarz",
+        "amount": 400,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sugarstudio.pl/cennik/",
+    "sourceUrls": [
+      "https://sugarstudio.pl/",
+      "https://www.instagram.com/sugarstudio_wroclaw"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.113297,
+    "lng": 17.054619,
+    "facebook": "https://www.facebook.com/sugarstudiowroclaw"
+  },
+  {
+    "id": "twoja-kosmetyczka-wroclaw",
+    "name": "Twoja Kosmetyczka",
+    "area": "wroclaw",
+    "address": "ul. Kozanowska 79, 54-152 Wrocław",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://twojakosmetyczka.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 71 789 38 72",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg intensywnie nawilżający",
+        "amount": 190,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia bezigłowa twarz",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż KOBIDO",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.twojakosmetyczka.eu/cennik/zabiegi-na-twarz.html",
+    "sourceUrls": [
+      "https://www.twojakosmetyczka.eu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.13932,
+    "lng": 16.96981,
+    "facebook": "https://www.facebook.com/twojakosmetyczkawroclaw"
+  },
+  {
+    "id": "l-esthetique-wroclaw",
+    "name": "L'Esthetique",
+    "area": "wroclaw",
+    "address": "ul. Więzienna 21a lok 7, 50-118 Wrocław",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.lesthetique.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 693 516 555",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure z odżywką",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lesthetique.pl/",
+    "sourceUrls": [
+      "https://lesthetique.pl/",
+      "https://www.instagram.com/lesthetique_salon_kosmetyczny"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.111996,
+    "lng": 17.032309,
+    "facebook": "https://www.facebook.com/SalonKosmetycznyLesthetique"
+  },
+  {
+    "id": "studio-endermologie-wroclaw",
+    "name": "Studio Endermologie",
+    "area": "wroclaw",
+    "address": "ul. Wambierzycka 2/1, 50-537 Wrocław",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://01pszczola.wixsite.com/studioendermologie",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 662 094 125",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://01pszczola.wixsite.com/studioendermologie"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.076359,
+    "lng": 17.048292,
+    "facebook": "https://www.facebook.com/studioendermologie"
+  },
+  {
+    "id": "royal-laser-wroclaw",
+    "name": "Royal Laser",
+    "area": "wroclaw",
+    "address": "ul. Ruska 43/44, 50-079 Wrocław",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.royallaser.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 71 341 73 74",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.royallaser.pl/",
+      "https://www.instagram.com/royallaser_wroclaw"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.110748,
+    "lng": 17.024391,
+    "facebook": "https://www.facebook.com/ROYALLASERESTETIC"
+  },
+  {
+    "id": "emka-beauty-wroclaw",
+    "name": "EMKA Beauty",
+    "area": "wroclaw",
+    "address": "ul. Objazdowa 6/23 a, 54-513 Wrocław",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.emkabeauty.pl/",
+    "bookingUrl": "http://emkabeauty.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 536 055 984",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://emkadiet.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.122368,
+    "lng": 16.927053,
+    "facebook": "https://www.facebook.com/100646498928568",
+    "embed": false
+  },
+  {
+    "id": "as-salon-kosmetyki-profesjonalnej-wroclaw",
+    "name": "As Salon Kosmetyki Profesjonalnej",
+    "area": "wroclaw",
+    "address": "ul. Ołowiana 9, 53-430 Wrocław",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://as-salon.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 609 831 491",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://as-salon.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.098511,
+    "lng": 17.005791,
+    "facebook": "https://www.facebook.com/ASalonKosmetykiProfesjonalej"
+  },
+  {
+    "id": "auri-wroclaw",
+    "name": "Auri",
+    "area": "wroclaw",
+    "address": "ul. Odkrywców 44, 53-212 Wrocław",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.pieknoauri.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 883 977 756",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Firmowy masaż AURI (60 min)",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż klasyczny całego ciała (60 min)",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż całego ciała z elementami Peloha (60 minut)",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie skóry twarzy",
+        "amount": 360,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hyaluronic Acid Hydra Pevonia Botanica",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydra-Cloud Mask Treatment Pevonia Botanica",
+        "amount": 500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.pieknoauri.pl/cennik/",
+    "sourceUrls": [
+      "https://www.pieknoauri.pl/",
+      "https://www.instagram.com/piekno_auri"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.086666,
+    "lng": 16.984219,
+    "facebook": "https://www.facebook.com/pieknoauri"
+  },
+  {
+    "id": "new-derm-gabinet-kosmetologii-i-trychologii-wroclaw",
+    "name": "New DERM Gabinet Kosmetologii i Trychologii",
+    "area": "wroclaw",
+    "address": "ul. Marszałka Józefa Piłsudskiego 89/8, 50-019 Wrocław",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.new-derm.pl/",
+    "bookingUrl": "http://newderm.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 601 528 686",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.new-derm.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.10038,
+    "lng": 17.033268,
+    "facebook": "https://www.facebook.com/pages/NEW-DERM-Gabinet-Kosmetologii-Estetycznej/205238022855907",
+    "embed": false
+  },
+  {
+    "id": "green-spa-wroclaw",
+    "name": "Green Spa",
+    "area": "wroclaw",
+    "address": "ul. Zwycięska 43, 53-033 Wrocław",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.green-spa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 883 951 388",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.green-spa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.059269,
+    "lng": 17.012751,
+    "facebook": "https://www.facebook.com/294074744127859"
+  },
+  {
+    "id": "babor-beauty-spa-wroclaw",
+    "name": "Babor Beauty SPA",
+    "area": "wroclaw",
+    "address": "al. Generała Józefa Hallera 210, 53-203 Wrocław",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://longevite.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 662 261 615",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://longevite.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.093567,
+    "lng": 16.979486,
+    "facebook": "https://www.facebook.com/instytut.longevite"
+  },
+  {
+    "id": "bali-beauty-wroclaw",
+    "name": "bAli beauty",
+    "area": "wroclaw",
+    "address": "ul. Bolesława Prusa 6a, 50-319 Wrocław",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://balibeauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 720 724 725",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa",
+        "amount": 265,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido",
+        "amount": 305,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż kobido + maska rozświetlająca z wit.C",
+        "amount": 355,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure podstawowy",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem GREEN LAK",
+        "amount": 145,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://balibeauty.pl/cennik/",
+    "sourceUrls": [
+      "https://balibeauty.pl/",
+      "https://www.instagram.com/balibeauty.wro"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.118988,
+    "lng": 17.041485,
+    "facebook": "https://www.facebook.com/bAli-beauty-106519891956035"
+  },
+  {
+    "id": "estetic-place-wroclaw",
+    "name": "Estetic Place",
+    "area": "wroclaw",
+    "address": "ul. Świeradowska 51/57, 50-559 Wrocław",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.esteticplace.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 698 677 811",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://esteticplace.pl/",
+      "https://www.instagram.com/estetic_place_wroclaw"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.076172,
+    "lng": 17.04203,
+    "facebook": "https://www.facebook.com/esteticplace"
+  },
+  {
+    "id": "anne-claire-wroclaw",
+    "name": "Anne Claire",
+    "area": "wroclaw",
+    "address": "ul. Tadeusza Zielińskiego 49, 53-533 Wrocław",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "barber-shop",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.AnneClaire.pl/",
+    "bookingUrl": "https://www.moment.pl/anne-claire-fabryka-piekna",
+    "bookingPlatform": "moment",
+    "phone": "+48 512 695 953",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Eksfoliacja kwasem +peeling kawitacyjny +ampułka* +maska",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja + ampułka* + maska",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.AnneClaire.pl/salon-kosmetyczny/cennik/",
+    "sourceUrls": [
+      "http://www.AnneClaire.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.099396,
+    "lng": 17.021753,
+    "facebook": "https://www.facebook.com/SalonAnneClaire",
+    "embed": false
+  },
+  {
+    "id": "barber-shop-papa-wroclaw",
+    "name": "Barber Shop Papa",
+    "area": "wroclaw",
+    "address": "ul. Kiełczowska 51B, 51-315 Wrocław",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://www.bspapa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/16064_barber-shop-papa_barber-shop_13750_wroclaw",
+    "bookingPlatform": "booksy",
+    "phone": "+48 739 219 800",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie klasyczne",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie maszynką",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie klasyczne",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bspapa.pl/",
+    "sourceUrls": [
+      "https://bspapa.pl/",
+      "https://www.instagram.com/barber_shop_papa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.146484,
+    "lng": 17.127094,
+    "facebook": "https://www.facebook.com/profile.php?id=100063566107509",
+    "embed": false
+  },
+  {
+    "id": "alex-barber-man-wroclaw",
+    "name": "Alex Barber Man",
+    "area": "wroclaw",
+    "address": "ul. Sokolnicza 7/17/18, 53-676 Wrocław",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://alexbarberman.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/71438_alex-barber-man-sokolnicza-7-17_barber-shop_13750_wroclaw",
+    "bookingPlatform": "booksy",
+    "phone": "+48 782 408 151",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie klasyczne",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Skin fade",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://alexbarberman.pl/",
+    "sourceUrls": [
+      "https://alexbarberman.pl/",
+      "https://www.instagram.com/alexbarber_man"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.111599,
+    "lng": 17.019878,
+    "facebook": "https://www.facebook.com/Alex-Barber-Man-110861217321824",
+    "embed": false
+  },
+  {
+    "id": "barbersky-wroclaw",
+    "name": "Barbersky",
+    "area": "wroclaw",
+    "address": "ul. Czekoladowa 58/58a, 52-326 Wrocław",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://barberskywroclaw.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 575 352 227",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barberskywroclaw.pl/",
+      "https://www.instagram.com/barberskywroclaw"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.059357,
+    "lng": 16.973953,
+    "facebook": "https://www.facebook.com/Barbersky-104590384299347"
+  },
+  {
+    "id": "barber-shop-wroclaw",
+    "name": "Barber Shop Wroclaw",
+    "area": "wroclaw",
+    "address": "ul. Strzegomska 282, 54-432 Wrocław",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://barberacademy.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 500 190 403",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barberacademy.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.108864,
+    "lng": 16.955593,
+    "facebook": "https://www.facebook.com/Barber-Academy-Ewa-Wolaniuk-Kloc-107273635134542"
+  },
+  {
+    "id": "garaz-fryzur-meskich-wroclaw",
+    "name": "Garaż Fryzur Męskich",
+    "area": "wroclaw",
+    "address": "ul. Jagodzińska 21, 52-129 Wrocław",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://fryzjerjagodno.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 503 096 789",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fryzjerjagodno.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.058327,
+    "lng": 17.06072,
+    "facebook": "https://www.facebook.com/garazfryzurmeskich"
+  },
+  {
+    "id": "dom-warkoczy-wroclaw",
+    "name": "Dom Warkoczy Wrocław",
+    "area": "wroclaw",
+    "address": "ul. Wincentego Stysia 45c, 53-413 Wrocław",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://domwarkoczy.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 799 114 557",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://domwarkoczy.pl/",
+      "https://www.tiktok.com/@ewazdomwarkoczywroclaw"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.099277,
+    "lng": 17.018089,
+    "facebook": "https://www.facebook.com/BordonEwa"
+  },
+  {
+    "id": "wroclawscy-fryzjerzy-wroclaw",
+    "name": "Wrocławscy Fryzjerzy",
+    "area": "wroclaw",
+    "address": "ul. Niemczańska 39, 50-561 Wrocław",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "https://fryzjer-wroclaw.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 516 179 170",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fryzjer-wroclaw.com/",
+      "https://www.instagram.com/wroclawscy_fryzjerzy"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.073353,
+    "lng": 17.03816,
+    "facebook": "https://www.facebook.com/WroclawscyFryzjerzy"
+  },
+  {
+    "id": "studio-83-wroclaw",
+    "name": "Studio 83",
+    "area": "wroclaw",
+    "address": "ul. Żeromskiego 83, 50-312 Wrocław",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.studio83.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 575 737 474",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.studio83.eu/",
+      "https://www.instagram.com/studio_83_salon_fryzjerski"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.126678,
+    "lng": 17.050636,
+    "facebook": "https://www.facebook.com/Studio-83-285720558215233"
+  },
+  {
+    "id": "hedonist-hair-wroclaw",
+    "name": "Hedonist Hair",
+    "area": "wroclaw",
+    "address": "ul. Księcia Witolda 44/U2, 50-203 Wrocław",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.hedonisthair.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hedonisthair.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.115219,
+    "lng": 17.025553,
+    "facebook": "https://www.facebook.com/HedonistHairPL"
+  },
+  {
+    "id": "fryzjer-pawlo-wroclaw",
+    "name": "Fryzjer Pawlo",
+    "area": "wroclaw",
+    "address": "ul. Warmińska 20, 54-110 Wrocław",
+    "services": [
+      "fryzjer",
+      "paznokcie"
+    ],
+    "website": "http://www.fryzjer-pawlo.pl/",
+    "bookingUrl": "http://salonfryzjerskipawlo.booksy.com/a",
+    "bookingPlatform": "booksy",
+    "phone": "+48 574 222 256",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.fryzjer-pawlo.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.147301,
+    "lng": 16.940714,
+    "facebook": "https://www.facebook.com/salonfryzjerskipawlo",
+    "embed": false
+  },
+  {
+    "id": "ab-salon-kosmetyczno-fryzjerski-wroclaw",
+    "name": "AB Salon Kosmetyczno-Fryzjerski",
+    "area": "wroclaw",
+    "address": "ul. Jedności Narodowej 146 a, 50-302 Wrocław",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.absalon.com.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie nożyczkami – całość",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie włosów długich + mycie",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie bez mycia",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy kolor",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żelowanie naturalnej płytki",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny z algami",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny z masażem i algami",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Manualne oczyszczanie twarzy",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny ciała 60 minut",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż gorącymi kamieniami 60 minut",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.absalon.com.pl/cennik/",
+    "sourceUrls": [
+      "http://www.absalon.com.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.124722,
+    "lng": 17.046568,
+    "facebook": "https://www.facebook.com/231143613718626"
+  },
+  {
+    "id": "pablo-studio-hairstyles-wroclaw",
+    "name": "pablo studio hairstyles",
+    "area": "wroclaw",
+    "address": "Traktorowa 8, 52-213 Wrocław",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.pracowniafryzurpablo.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 889 034 635",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie nożem Chińskim",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Baleyage",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Odrost",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.pracowniafryzurpablo.pl/cennik/",
+    "sourceUrls": [
+      "http://www.pracowniafryzurpablo.pl/",
+      "https://www.instagram.com/pracowniafryzurpablo"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.051857,
+    "lng": 17.020298,
+    "facebook": "https://www.facebook.com/Pracownia.Fryzur.Pablo.Martynski.Pawel"
+  },
+  {
+    "id": "hair-spa-official-wroclaw",
+    "name": "Hair Spa Official",
+    "area": "wroclaw",
+    "address": "ul. Gen. Władysława Sikorskiego 7N, 53-659 Wrocław",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://hairspawroclaw.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 724 920 420",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hairspawroclaw.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.114586,
+    "lng": 17.02047,
+    "facebook": "https://www.facebook.com/HairSpaWroclaw"
+  },
+  {
+    "id": "luxfera-hair-studio-wroclaw",
+    "name": "Luxfera Hair Studio",
+    "area": "wroclaw",
+    "address": "ul. Małopanewska 4B / B2, 54-212 Wrocław",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://www.luxfera.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 536 857 303",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.luxfera.pl/",
+      "https://www.instagram.com/luxferahair"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.122074,
+    "lng": 16.987217,
+    "facebook": "https://www.facebook.com/luxferahair"
+  },
+  {
+    "id": "atelier-fryzur-wroclaw",
+    "name": "Atelier Fryzur",
+    "area": "wroclaw",
+    "address": "ul. Ofiar Oświęcimskich 15, 50-069 Wrocław",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://salon-atelier.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 71 794 79 87",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://salon-atelier.pl/",
+      "https://www.instagram.com/atelierwroclaw"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.108517,
+    "lng": 17.031366,
+    "facebook": "https://www.facebook.com/salonatelierfryzur"
+  },
+  {
+    "id": "pracownia-fryzjerska-musso-wroclaw",
+    "name": "Pracownia Fryzjerska Musso",
+    "area": "wroclaw",
+    "address": "ul. Grabiszyńska 190, 53-228 Wrocław",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.musso.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/341458_musso-hair-studio_inni_13750_wroclaw",
+    "bookingPlatform": "booksy",
+    "phone": "+48 537 477 533",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 150,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja podstawowa",
+        "amount": 400,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://musso.pl/",
+    "sourceUrls": [
+      "https://musso.pl/",
+      "https://www.instagram.com/musso_hair_studio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.096554,
+    "lng": 16.989939,
+    "facebook": "https://www.facebook.com/889105564566112",
+    "embed": false
+  },
+  {
+    "id": "darius-atelier-fryzjerskie-wroclaw",
+    "name": "DARIUS Atelier Fryzjerskie",
+    "area": "wroclaw",
+    "address": "ul. Wincentego Stysia 43A, 53-525 Wrocław",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.darius.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 605 523 990",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.darius.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.099525,
+    "lng": 17.018759,
+    "facebook": "https://www.facebook.com/106352581225018"
+  },
+  {
+    "id": "salon-fryzjerski-u-malgosi-wroclaw",
+    "name": "Salon Fryzjerski u Małgosi",
+    "area": "wroclaw",
+    "address": "ul. Edmunda Osmańczyka 8a, 54-058 Wrocław",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://umalgosi.wroclaw.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 539 919 065",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://umalgosi.wroclaw.pl/",
+    "sourceUrls": [
+      "https://umalgosi.wroclaw.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.16394,
+    "lng": 16.897802,
+    "facebook": "https://www.facebook.com/FryzjerkaMalgosia"
+  },
+  {
+    "id": "zaczesane-wroclaw",
+    "name": "Zaczesane",
+    "area": "wroclaw",
+    "address": "ul. Gajowa 12, 50-519 Wrocław",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://Zaczesane.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 509 509 937",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://Zaczesane.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.095009,
+    "lng": 17.041191,
+    "facebook": "https://www.facebook.com/288253327694721"
+  },
+  {
+    "id": "fryzjer-elle-wroclaw",
+    "name": "Fryzjer elle",
+    "area": "wroclaw",
+    "address": "ul. Legnicka 55, 54-203 Wrocław",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.fryzjer-elle.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 165 256",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.fryzjer-elle.pl/",
+    "sourceUrls": [
+      "http://www.fryzjer-elle.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.123547,
+    "lng": 16.989225,
+    "facebook": "https://www.facebook.com/pages/Salon-Fryzjersko-Kosmetyczny-elle/362242190473529"
+  },
+  {
+    "id": "velo-massage-wroclaw",
+    "name": "Velō Massage Wrocław",
+    "area": "wroclaw",
+    "address": "ul. Mińska 60, 54-610 Wrocław",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://velomassage.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 533 610 231",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.velomassage.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.1059,
+    "lng": 16.948156,
+    "facebook": "https://www.facebook.com/101739862102721"
+  },
+  {
+    "id": "chaiyo-thai-massage-wroclaw",
+    "name": "CHAIYO Thai Massage",
+    "area": "wroclaw",
+    "address": "ul. Ruska 35, 50-079 Wrocław",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://masaz-tajski-wroclaw.pl/kontakt/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 667 755 387",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż tajski z olejkami aromatycznymi 60 minut",
+        "amount": 230,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://masaz-tajski-wroclaw.pl/oferta/",
+    "sourceUrls": [
+      "https://masaz-tajski-wroclaw.pl/kontakt/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.111004,
+    "lng": 17.023735,
+    "facebook": "https://www.facebook.com/535776299918900"
+  },
+  {
+    "id": "kavi-wellness-wroclaw",
+    "name": "KaVi Wellness",
+    "area": "wroclaw",
+    "address": "ul. Partyzantów 94, 51-675 Wrocław",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.kavi.com.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 722 160 760",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kavi.pl/",
+      "https://www.instagram.com/kaviwellness"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.108917,
+    "lng": 17.107441,
+    "facebook": "https://www.facebook.com/kaviwellness"
+  },
+  {
+    "id": "centrum-masazu-health-and-beauty-wroclaw",
+    "name": "CENTRUM MASAŻU Health and Beauty",
+    "area": "wroclaw",
+    "address": "ul. Inżynierska 47A/U24, 53-228 Wrocław",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.centrum-masazu.com/",
+    "bookingUrl": "https://booksy.com/pl-pl/129389_centrum-masazu-health-and-beauty_masaz_13750_wroclaw?do=invite&_branch_match_id=1318209297545836770&utm_medium=merchant_customer_invite&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXT07J0UvKz88urtRLzs%2FVz7SMzPBIN4sq90wCAJpkmI0iAAAA",
+    "bookingPlatform": "booksy",
+    "phone": "+48 451 006 103",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.centrum-masazu.com/pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.095181,
+    "lng": 16.987846,
+    "facebook": "https://www.facebook.com/118016438003424",
+    "embed": false
+  },
+  {
+    "id": "ivroxe-salon-masazu-wroclaw",
+    "name": "IvRoxe Salon Masażu Wrocław",
+    "area": "wroclaw",
+    "address": "ul. Księcia Witolda 44, 50-202 Wrocław",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://ivroxe.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 510 776 910",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ivroxe.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.115215,
+    "lng": 17.025553,
+    "facebook": "https://www.facebook.com/110352831848664"
+  },
+  {
+    "id": "thai-lanna-salon-masazu-wroclaw",
+    "name": "Thai Lanna salon masażu Wrocław",
+    "area": "wroclaw",
+    "address": "ul. Powstańców Śląskich 95, 55-332 Wrocław",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.salon-thailanna.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 537 844 771",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Tradycyjny masaż tajski 60 min",
+        "amount": 175,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Tajski masaż olejkami 60 min",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż olejkami na gorąco 60 min",
+        "amount": 215,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salon-thailanna.pl/masaze/",
+    "sourceUrls": [
+      "https://salon-thailanna.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.093826,
+    "lng": 17.018944,
+    "facebook": "https://www.facebook.com/315386701934763"
+  },
+  {
+    "id": "sabai-home-wroclaw",
+    "name": "Sabai Home",
+    "area": "wroclaw",
+    "address": "ul. Klimasa 37/1, 50-515 Wrocław",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://sabaihome.wroclaw.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/155243_sabai-home-masaz-tajski_masaz_13750_wroclaw",
+    "bookingPlatform": "booksy",
+    "phone": "+48 721 605 864",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sabaihome.wroclaw.pl/",
+      "https://www.instagram.com/sabaihome_massage"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.080379,
+    "lng": 17.063236,
+    "facebook": "https://www.facebook.com/sabaihomemasaztajski",
+    "embed": false
+  },
+  {
+    "id": "od-nowa-centrum-masazu-wroclaw",
+    "name": "Od Nowa Centrum Masażu",
+    "area": "wroclaw",
+    "address": "ul. Stacyjna 1, 53-613 Wrocław",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.masaz-odnowa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/150139_od-nowa-centrum-masazu_masaz_13750_wroclaw",
+    "bookingPlatform": "booksy",
+    "phone": "+48 601 849 101",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "MASAŻ RELAKSACYJNY 50 min",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "MASAŻ KLASYCZNY 50 min",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "MASAŻ SPORTOWY 50 min",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://masaz-odnowa.pl/ceny/",
+    "sourceUrls": [
+      "https://masaz-odnowa.pl/",
+      "https://www.instagram.com/od.nowa.centrum.masazu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.116974,
+    "lng": 16.999193,
+    "facebook": "https://www.facebook.com/od.nowa.centrum.masazu",
+    "embed": false
+  },
+  {
+    "id": "masazownia-wroclaw",
+    "name": "Masażownia Wrocław",
+    "area": "wroclaw",
+    "address": "pl. Bema 2/3, 50-265 Wrocław",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://www.masazowniawroclaw.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 696 401 403",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.masazowniawroclaw.pl/",
+      "https://www.instagram.com/masazownia.wroclaw"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.116264,
+    "lng": 17.041901,
+    "facebook": "https://www.facebook.com/masazownia.wroclaw"
+  },
+  {
+    "id": "ahimsa-salon-masazu-balijskiego-wroclaw",
+    "name": "Ahimsa Salon Masażu Balijskiego",
+    "area": "wroclaw",
+    "address": "ul. Wełniana 31, 54-059 Wrocław",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.salonahimsa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/311083_ahimsa-salon-masazu-balijskiego_masaz_13750_wroclaw",
+    "bookingPlatform": "booksy",
+    "phone": "+48 605 030 311",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonahimsa.pl/",
+      "https://www.instagram.com/ahimsa.salon.masazu",
+      "https://www.tiktok.com/@ahimsa_salon_masazu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.158524,
+    "lng": 16.897446,
+    "facebook": "https://www.facebook.com/profile.php?id=61578244882449",
+    "embed": false
+  },
+  {
+    "id": "body-quest-wroclaw",
+    "name": "Body Quest",
+    "area": "wroclaw",
+    "address": "ul. Majerankowa 28, 51-180 Wrocław",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.bodyquest.pl/",
+    "bookingUrl": "https://bodyquest.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 692 166 224",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż sportowy 50 min",
+        "amount": 260,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż antycellulitowy 50 min",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż aromaterapeutyczny świecą 60 min",
+        "amount": 280,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bodyquest.pl/oferta-i-cennik/",
+    "sourceUrls": [
+      "https://bodyquest.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.173347,
+    "lng": 17.001757,
+    "facebook": "https://www.facebook.com/people/Body-Quest/100057405791111",
+    "embed": false
+  },
+  {
+    "id": "stylizacja-paznokci-efekt-wroclaw",
+    "name": "Stylizacja paznokci Efekt",
+    "area": "wroclaw",
+    "address": "ul. Jerzego Bajana 11A, 54-129 Wrocław",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.efektpaznokcie.pl/",
+    "bookingUrl": "https://saloner.pl/salon/stylizacja-paznokci-efekt/",
+    "bookingPlatform": "other",
+    "phone": "+48 669 219 162",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Hybryda kolor",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Hybryda wzmocniona",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure clear",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://efektpaznokcie.pl/",
+    "sourceUrls": [
+      "https://efektpaznokcie.pl/",
+      "https://www.instagram.com/stylizacjapaznokciefekt"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.128986,
+    "lng": 16.964691,
+    "facebook": "https://www.facebook.com/1605417329710569",
+    "embed": true
+  },
+  {
+    "id": "olanails-wroclaw",
+    "name": "OlaNails",
+    "area": "wroclaw",
+    "address": "ul. Legnicka 62a C.H, 52-204 Wrocław",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.olanails.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 505 333 092",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy, baza kolorowa1 h 30 min",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy, kolor1 h 30 min",
+        "amount": 150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.olanails.pl/",
+    "sourceUrls": [
+      "https://www.olanails.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.122383,
+    "lng": 16.989086,
+    "facebook": "https://www.facebook.com/1939437792944140"
+  },
+  {
+    "id": "mvk-wroclaw",
+    "name": "MVK Wroclaw",
+    "area": "wroclaw",
+    "address": "ul. Generała Romualda Traugutta 9/19, 50-449 Wrocław",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://mvk.ua/pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 71 880 80 96",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mvk.ua/pl",
+      "https://www.tiktok.com/@mvk.ua"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.106911,
+    "lng": 17.04324,
+    "facebook": "https://www.facebook.com/mvk.ua"
+  },
+  {
+    "id": "bibi-nailbar-wroclaw",
+    "name": "Bibi Nailbar",
+    "area": "wroclaw",
+    "address": "ul. Tęczowa 27b, 53-601 Wrocław",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://bibinailbar.pl/",
+    "bookingUrl": "https://bibinailbar.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 785 515 111",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure bez malowania",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem odżywką",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bibinailbar.pl/",
+    "sourceUrls": [
+      "https://bibinailbar.pl/",
+      "https://www.instagram.com/bibi.nailbar"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.106297,
+    "lng": 17.01577,
+    "facebook": "https://www.facebook.com/bibinailbar.wroclaw",
+    "embed": false
+  },
+  {
+    "id": "nails-by-pola-wroclaw",
+    "name": "Nails by Pola",
+    "area": "wroclaw",
+    "address": "ul. Stanisława Kunickiego 10b/I, 54-616 Wrocław",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://www.nails-by-pola.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 735 929 338",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nails-by-pola.com/",
+      "https://www.instagram.com/nails_by_pola"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.096184,
+    "lng": 16.943468,
+    "facebook": "https://www.facebook.com/nailsbyPola"
+  },
+  {
+    "id": "permanent-makeup-studio-rosa-wroclaw",
+    "name": "Permanent Makeup Studio Rosa",
+    "area": "wroclaw",
+    "address": "ul. Sokolnicza 5/64, 53-676 Wrocław",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.makijazpermanentny-rosa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 666 510 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.makijazpermanentny-rosa.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.110626,
+    "lng": 17.018948,
+    "facebook": "https://www.facebook.com/StudioRosaMakijazPermanentny"
+  }
+]

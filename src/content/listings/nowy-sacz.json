@@ -1,0 +1,573 @@
+[
+  {
+    "id": "salon-fryzjerski-palisander-nowy-sacz",
+    "name": "Salon Fryzjerski Palisander",
+    "area": "nowy-sacz",
+    "address": "Rynek 13, 33-300 Nowy Sącz",
+    "services": [
+      "fryzjer",
+      "paznokcie"
+    ],
+    "website": "http://palisander.net.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 506 119 997",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://palisander.net.pl/",
+      "https://www.instagram.com/palisander_salon_fryzjerski"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.624935,
+    "lng": 20.690355,
+    "facebook": "https://www.facebook.com/387355454676215"
+  },
+  {
+    "id": "awangarda-hair-and-beauty-nowy-sacz",
+    "name": "Awangarda Hair and Beauty",
+    "area": "nowy-sacz",
+    "address": "ul. Jacka Malczewskiego 2, 33-300 Nowy Sącz",
+    "services": [
+      "fryzjer",
+      "barber-shop",
+      "salon-kosmetyczny",
+      "makijaz"
+    ],
+    "website": "http://studioawangarda.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/36823_awangarda-hair-beauty_fryzjer_10383_nowy-sacz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 18 547 77 77",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie + polerowanie",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 200,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://studioawangarda.pl/cennik",
+    "sourceUrls": [
+      "https://studioawangarda.pl/",
+      "https://www.instagram.com/awangardahairbeauty",
+      "https://www.tiktok.com/@awangardahairbeauty"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.609959,
+    "lng": 20.709833,
+    "facebook": "https://www.facebook.com/AwangardaHair",
+    "embed": false
+  },
+  {
+    "id": "hell-hair-nowy-sacz",
+    "name": "Hell Hair",
+    "area": "nowy-sacz",
+    "address": "ul. Ogrodowa 82a/1, 33-300 Nowy Sącz",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://hell-hair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 696 394 336",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hell-hair.com/",
+      "https://www.instagram.com/hellhair_ns",
+      "https://www.tiktok.com/@hellhairns"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.611813,
+    "lng": 20.681654,
+    "facebook": "https://www.facebook.com/HellHairNs"
+  },
+  {
+    "id": "centrum-przedluzania-wlosow-oaza-piekna-nowy-sacz",
+    "name": "Centrum Przedłużania Włosów Oaza Piękna",
+    "area": "nowy-sacz",
+    "address": "ul. Grodzka 2, 33-300 Nowy Sącz",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.oazapiekna.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 505 049 543",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.oazapiekna.eu/",
+      "https://www.instagram.com/oazapieknans"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.613754,
+    "lng": 20.694698,
+    "facebook": "https://www.facebook.com/oazapieknans"
+  },
+  {
+    "id": "she-gabinet-kosmetyczny-nowy-sacz",
+    "name": "She Gabinet Kosmetyczny Nowy Sącz",
+    "area": "nowy-sacz",
+    "address": "ul. Jana Freislera 2, 33-300 Nowy Sącz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "makijaz"
+    ],
+    "website": "https://gabinet-she.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 665 990 144",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydrospheric Therapy – zabieg nawilżający",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Neuro Gaba Therapy – zabieg odmładzający (bankietowy)",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Tytanowy – paznokcie krótkie/długie",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Hybrydowy wzmocniony bazą proteinową",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie metodą żelową krótkie/długie",
+        "amount": 130,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://gabinet-she.pl/cennik/",
+    "sourceUrls": [
+      "https://gabinet-she.pl/",
+      "https://www.instagram.com/she_gabinetkosmetyczny"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.608345,
+    "lng": 20.721464,
+    "facebook": "https://www.facebook.com/shesacz"
+  },
+  {
+    "id": "loft-nowy-sacz",
+    "name": "Loft",
+    "area": "nowy-sacz",
+    "address": "ul. Nawojowska 1, 33-300 Nowy Sącz",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://loft-salon.pl/",
+    "bookingUrl": "https://www.moment.pl/loft-hair-design-cosmetic-studio",
+    "bookingPlatform": "moment",
+    "phone": "+48 577 008 155",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://loft-salon.pl/",
+      "https://www.instagram.com/loft_nowy_sacz_studio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.613914,
+    "lng": 20.703978,
+    "facebook": "https://www.facebook.com/422538414946445",
+    "embed": false
+  },
+  {
+    "id": "hawana-beauty-club-nowy-sacz",
+    "name": "Hawana Beauty Club",
+    "area": "nowy-sacz",
+    "address": "ul. Lwowska 101, 33-300 Nowy Sącz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://www.hawanabeauty.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/103199_hawana-beauty-club_salon-kosmetyczny_10383_nowy-sacz",
+    "bookingPlatform": "booksy",
+    "phone": "+48 510 200 512",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja (twarzy) + serum + maska",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne + serum + maska",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny + serum + maska",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hawanabeauty.pl/cennik.html",
+    "sourceUrls": [
+      "https://www.hawanabeauty.pl/",
+      "https://www.instagram.com/hawana_beautyclub"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.624744,
+    "lng": 20.713284,
+    "facebook": "https://www.facebook.com/HawanaBeautyClub",
+    "embed": false
+  },
+  {
+    "id": "kanon-piekna-nowy-sacz",
+    "name": "Kanon Piekna",
+    "area": "nowy-sacz",
+    "address": "ul. Mieczysława Romanowskiego 2/1, 33-300 Nowy Sącz",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://salonkanonpiekna.pl/",
+    "bookingUrl": "https://kanon-piekna1.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 537 670 100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonkanonpiekna.pl/",
+      "https://www.instagram.com/salonkanonpiekna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.625744,
+    "lng": 20.689934,
+    "facebook": "https://www.facebook.com/426905817704144",
+    "embed": false
+  },
+  {
+    "id": "studio-urody-endorfina-nowy-sacz",
+    "name": "Studio Urody Endorfina",
+    "area": "nowy-sacz",
+    "address": "ul. Jagiellońska 49/2/1, 33-300 Nowy Sącz",
+    "services": [
+      "salon-kosmetyczny",
+      "makijaz"
+    ],
+    "website": "http://www.studiourodyendorfina.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 531 399 649",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiourodyendorfina.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.617626,
+    "lng": 20.695103,
+    "facebook": "https://www.facebook.com/StudioUrodyEndorfina"
+  },
+  {
+    "id": "yasumi-spa-nowy-sacz",
+    "name": "Yasumi Spa",
+    "area": "nowy-sacz",
+    "address": "ul. Tarnowska 17, 33-300 Nowy Sącz",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://nowysacz.yasumi.pl/",
+    "bookingUrl": "https://salon-ns.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 607 505 555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nowysacz.yasumi.pl/",
+      "https://www.instagram.com/yasumi_nowysacz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.632542,
+    "lng": 20.691795,
+    "facebook": "https://www.facebook.com/YASUMIINS",
+    "embed": false
+  },
+  {
+    "id": "beautymed-estetic-nowy-sacz",
+    "name": "BeautyMed Estetic",
+    "area": "nowy-sacz",
+    "address": "ul. Marcinkowicka 46, 33-300 Nowy Sącz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://beautymedestetic.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 600 115 600",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautymedestetic.pl/",
+      "https://www.instagram.com/beautymed_estetic"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.634872,
+    "lng": 20.667751,
+    "facebook": "https://www.facebook.com/pages/category/Medical---Health/BeautyMed-Estetic-103891834664873"
+  },
+  {
+    "id": "elite-art-nowy-sacz",
+    "name": "Elite-Art",
+    "area": "nowy-sacz",
+    "address": "ul. Browarna 26A, 33-300 Nowy Sącz",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://elite-art.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 18 442 71 18",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://elite-art.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.613163,
+    "lng": 20.720013,
+    "facebook": "https://www.facebook.com/Elite-Art-Galeria-Sztuki-Fryzjerstwo-Kosmetyka-506619262716999"
+  },
+  {
+    "id": "natura-med-nowy-sacz",
+    "name": "Natura Med",
+    "area": "nowy-sacz",
+    "address": "ul. Władysława Barbackiego 24A, 33-300 Nowy Sącz",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.naturamed.pl/",
+    "bookingUrl": "https://www.moment.pl/s/natura-med",
+    "bookingPlatform": "moment",
+    "phone": "+48 535 253 825",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.naturamed.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.614414,
+    "lng": 20.690248,
+    "facebook": "https://www.facebook.com/116538855082614",
+    "embed": false
+  },
+  {
+    "id": "m-artist-nowy-sacz",
+    "name": "M.Artist",
+    "area": "nowy-sacz",
+    "address": "ul. Nawojowska 122b, 33-300 Nowy Sącz",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://studiomartist.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 510 332 105",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiomartist.pl/",
+      "https://www.instagram.com/studio.m.artist"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.598595,
+    "lng": 20.718382,
+    "facebook": "https://www.facebook.com/M.Artist.NowySacz"
+  },
+  {
+    "id": "estheticskin-depilacja-salon-urody-nowy-sacz",
+    "name": "EstheticSkin Depilacja Salon Urody",
+    "area": "nowy-sacz",
+    "address": "ul. Jana Długosza 19, 33-300 Nowy Sącz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://estheticskin.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 788 788 842",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na naturalnej płytce + hybryda",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://estheticskin.pl/cennik/",
+    "sourceUrls": [
+      "https://estheticskin.pl/",
+      "https://www.instagram.com/estheticskin_nowysacz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.620102,
+    "lng": 20.696234,
+    "facebook": "https://www.facebook.com/228926590479305"
+  },
+  {
+    "id": "beauty-derm-centrum-kosmetyczno-laserowe-nowy-sacz",
+    "name": "Beauty Derm Centrum Kosmetyczno-Laserowe",
+    "area": "nowy-sacz",
+    "address": "ul. Mieczysława Romanowskiego 11, 33-300 Nowy Sącz",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "http://www.atelierurody.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 18 442 01 45",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.atelierurody.com.pl/",
+      "https://www.instagram.com/beauty_derm_ns"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.625423,
+    "lng": 20.688511,
+    "facebook": "https://www.facebook.com/CentrumKosmetyczneBeautyDerm"
+  },
+  {
+    "id": "barber-shot-nowy-sacz",
+    "name": "Barber Shot Nowy Sącz",
+    "area": "nowy-sacz",
+    "address": "ul. Jagiellońska 29, 33-300 Nowy Sącz",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://barbershot.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barbershot.pl/",
+      "https://www.instagram.com/barber_shot_",
+      "https://www.tiktok.com/@barber_shot.ns"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.622078,
+    "lng": 20.692318,
+    "facebook": "https://www.facebook.com/717834941952991"
+  },
+  {
+    "id": "bliss-studio-kosmetyki-profesjonalnej-i-makijazu-p-nowy-sacz",
+    "name": "Bliss Studio Kosmetyki Profesjonalnej i Makijażu Permanentnego",
+    "area": "nowy-sacz",
+    "address": "ul. Krańcowa 14, 33-300 Nowy Sącz",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://bliss-studio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 502 089 829",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://bliss-studio.pl/cennik",
+    "sourceUrls": [
+      "http://bliss-studio.pl/",
+      "https://www.instagram.com/bliss_studio14"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.623466,
+    "lng": 20.70384,
+    "facebook": "https://www.facebook.com/BlissStudioNowySacz"
+  },
+  {
+    "id": "amari-spa-nowy-sacz",
+    "name": "AMARI SPA Nowy Sącz",
+    "area": "nowy-sacz",
+    "address": "ul. Grodzka 29, 33-300 Nowy Sącz",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://nowysacz.amarispa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 500 665 483",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://amarispa.pl/nowysacz/",
+      "https://www.instagram.com/amarispa_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.613762,
+    "lng": 20.700132,
+    "facebook": "https://www.facebook.com/AmariSpaTajskiMasaz"
+  }
+]

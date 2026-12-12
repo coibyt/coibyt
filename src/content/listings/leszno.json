@@ -1,0 +1,351 @@
+[
+  {
+    "id": "gorynia-leszno",
+    "name": "Gorynia",
+    "area": "leszno",
+    "address": "ul. Gabriela Narutowicza 36, 64-100 Leszno",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://www.juliagorynia.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 509 499 510",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 370,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Refleks AirTouch",
+        "amount": 468,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Refleks Blonde Voyage",
+        "amount": 506,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://juliagorynia.pl/salon/cennik/",
+    "sourceUrls": [
+      "https://juliagorynia.pl/",
+      "https://www.instagram.com/gorynia_hair_trychology"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.848427,
+    "lng": 16.576412,
+    "facebook": "https://www.facebook.com/Gorynia"
+  },
+  {
+    "id": "salon-urody-magnifique-leszno",
+    "name": "Salon Urody Magnifique",
+    "area": "leszno",
+    "address": "ul. Królowej Jadwigi 12, 64-100 Leszno",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://salon-magnifique.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy połączone z zabiegiem regulującym",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny z pomalowanie kolorem",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny z odżywką wzmacniającą",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy założenie",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://salon-magnifique.pl/index.php?option=com_content&view=category&layout=blog&id=11&Itemid=129",
+    "sourceUrls": [
+      "http://salon-magnifique.pl/",
+      "https://www.instagram.com/salon_urody_magnifique"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.842911,
+    "lng": 16.578512,
+    "facebook": "https://www.facebook.com/salonurodymagnifique"
+  },
+  {
+    "id": "salon-kosmetyczny-lejdis-leszno",
+    "name": "Salon Kosmetyczny Lejdis",
+    "area": "leszno",
+    "address": "al. Wojska Polskiego 20A, 05-084 Leszno",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.salonlejdis.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 602 248 025",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja Tlenowa",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny z maską",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure biologiczny",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy na bazie proteinowej",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonlejdis.pl/cennik/",
+    "sourceUrls": [
+      "https://www.salonlejdis.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 52.257187,
+    "lng": 20.586548,
+    "facebook": "https://www.facebook.com/184698651732922"
+  },
+  {
+    "id": "bingo-leszno",
+    "name": "Bingo",
+    "area": "leszno",
+    "address": "ul. Sebastiana Klonowicza 5, 64-100 Leszno",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.instytutleszno.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 65 520 60 56",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://instytutleszno.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.842293,
+    "lng": 16.568338,
+    "facebook": "https://www.facebook.com/1385303158413069"
+  },
+  {
+    "id": "imperiumstudio-leszno",
+    "name": "ImperiumStudio",
+    "area": "leszno",
+    "address": "ul. Jagiellońska 4, 64-100 Leszno",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://imperiumstudioleszno.wixsite.com/imperium-studio",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 505 319 667",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Hybryda",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na naturalnej płytce",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Hybryda ( sama baza)",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://imperiumstudioleszno.wixsite.com/imperium-studio/general-5",
+    "sourceUrls": [
+      "https://imperiumstudioleszno.wixsite.com/imperium-studio",
+      "https://www.instagram.com/imperium_leszno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.844513,
+    "lng": 16.583179,
+    "facebook": "https://www.facebook.com/profile.php?id=61556030715069"
+  },
+  {
+    "id": "studio-platinum-leszno",
+    "name": "Studio Platinum",
+    "area": "leszno",
+    "address": "ul. Święciechowska 27, 64-100 Leszno",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.studioplatinum.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 609 200 282",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studioplatinum.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.84523,
+    "lng": 16.555984,
+    "facebook": "https://www.facebook.com/p/Studio-modelowania-sylwetki-Platinum-100054408763978"
+  },
+  {
+    "id": "pura-linea-hair-leszno",
+    "name": "Pura Linea Hair",
+    "area": "leszno",
+    "address": "ul. Zielona 14, 64-100 Leszno",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://WWW.PURALINEA-HAIR.PL/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 500 650 535",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://puralinea-hair.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.843544,
+    "lng": 16.575869,
+    "facebook": "https://www.facebook.com/1209992142396129"
+  },
+  {
+    "id": "art-team-pracownia-wizerunku-leszno",
+    "name": "Art Team Pracownia Wizerunku",
+    "area": "leszno",
+    "address": "ul. Stasia Tarkowskiego 12, 64-100 Leszno",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://artteam-leszno.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/213019_art-team_fryzjer_17369_leszno",
+    "bookingPlatform": "booksy",
+    "phone": "+48 697 178 530",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://artteam-leszno.pl/",
+      "https://www.instagram.com/artteam.pracownia_wizerunku"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.866959,
+    "lng": 16.581903,
+    "facebook": "https://www.facebook.com/ArtTeam.Salon",
+    "embed": false
+  },
+  {
+    "id": "otium-massage-center-and-wellness-leszno",
+    "name": "OTIUM massage center and wellness",
+    "area": "leszno",
+    "address": "ul. Geodetów 9, 64-100 Leszno",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://otium-centrum.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 732 776 794",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://otium-centrum.com.pl/",
+      "https://www.instagram.com/otium_centrum_masazu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.823891,
+    "lng": 16.601486,
+    "facebook": "https://www.facebook.com/OtiumCentrumMasazu"
+  },
+  {
+    "id": "yasmin-studio-masazu-leszno",
+    "name": "Yasmin Studio Masażu",
+    "area": "leszno",
+    "address": "ul. Holenderska 30, 64-100 Leszno",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.yasminstudio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 784 388 149",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż terapeutyczny całego ciała 60min",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Relaksacyjny masaż ciepłymi olejami 60min",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Nawilżający masaż masłem Shea 60min",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://yasminstudio.pl/",
+    "sourceUrls": [
+      "http://yasminstudio.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.847088,
+    "lng": 16.602428,
+    "facebook": "https://www.facebook.com/yasminstudiomasazu"
+  }
+]

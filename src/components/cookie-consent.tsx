@@ -33,6 +33,15 @@ function strings(locale: string) {
       policy: "Datenschutzerklärung",
       settings: "Cookie-Einstellungen",
     };
+  if (locale === "pl")
+    return {
+      title: "Pliki cookie i prywatność",
+      body: "Używamy niezbędnych plików cookie, aby strona działała. Za Twoją zgodą używamy też plików cookie Google i Meta, aby mierzyć odwiedziny i pokazywać dopasowane reklamy.",
+      accept: "Akceptuj wszystkie",
+      decline: "Tylko niezbędne",
+      policy: "Polityka prywatności",
+      settings: "Ustawienia plików cookie",
+    };
   return {
     title: "Cookies & privacy",
     body: "We use necessary cookies to make the site work. With your permission we also use Google and Meta cookies to measure visits and show relevant ads.",

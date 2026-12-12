@@ -1,0 +1,833 @@
+[
+  {
+    "id": "haro-laser-spa-sosnowiec",
+    "name": "HaRo Laser Spa",
+    "area": "sosnowiec",
+    "address": "ul. Orląt Lwowskich 6, 41-208 Sosnowiec",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.harolaserspa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/104897_haro-laser-spa_inni_12268_sosnowiec",
+    "bookingPlatform": "booksy",
+    "phone": "+48 570 075 355",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.harolaserspa.pl/",
+      "https://www.instagram.com/harolaserspa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.24128,
+    "lng": 19.150057,
+    "facebook": "https://www.facebook.com/HaRoLaserSpa",
+    "embed": false
+  },
+  {
+    "id": "trichodermedica-sosnowiec",
+    "name": "Trichodermedica Sosnowiec",
+    "area": "sosnowiec",
+    "address": "ul. Bolesława Prusa 54, 41-219 Sosnowiec",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "barber-shop",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://trichodermedica.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/82068_trichodermedica-anna-wilkusz_salon-kosmetyczny_12268_sosnowiec",
+    "bookingPlatform": "booksy",
+    "phone": "+48 780 760 730",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja trychologiczna",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Stylizacja żelowa na naturalnej płytce",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg kojąco-nawilżający",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny kwasem salicylowym",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://trichodermedica.pl/cennik",
+    "sourceUrls": [
+      "https://trichodermedica.pl/",
+      "https://www.instagram.com/trichodermedica_sosnowiec"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.296047,
+    "lng": 19.156349,
+    "facebook": "https://www.facebook.com/profile.php?id=100063586838493",
+    "embed": false
+  },
+  {
+    "id": "lauren-salon-urody-sosnowiec",
+    "name": "Lauren Salon Urody",
+    "area": "sosnowiec",
+    "address": "ul. Generała Józefa Hallera 76, 41-200 Sosnowiec",
+    "services": [
+      "salon-kosmetyczny",
+      "fryzjer"
+    ],
+    "website": "http://salonlauren.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 249 252",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonlauren.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.294422,
+    "lng": 19.11742,
+    "facebook": "https://www.facebook.com/laurensalonurody"
+  },
+  {
+    "id": "esthetique-centrum-urody-sosnowiec",
+    "name": "Esthetique Centrum Urody",
+    "area": "sosnowiec",
+    "address": "ul. Modrzejowska 12, 41-200 Sosnowiec",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://esthetiquesosnowiec.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 500 289 255",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure z malowaniem paznokci",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedluzanie paznokci na tipsie + kolor",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://esthetiquesosnowiec.pl/cennik/",
+    "sourceUrls": [
+      "http://esthetiquesosnowiec.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.277042,
+    "lng": 19.12854,
+    "facebook": "https://www.facebook.com/530205810357289"
+  },
+  {
+    "id": "shintai-spa-sosnowiec",
+    "name": "Shintai Spa",
+    "area": "sosnowiec",
+    "address": "ul. Sucha 16, 41-205 Sosnowiec",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.shintai.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 781 646 404",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://shintai.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.295597,
+    "lng": 19.131943,
+    "facebook": "https://www.facebook.com/pages/Shintai-Spa/202741833079879"
+  },
+  {
+    "id": "salon-kosmetyczny-monro-sosnowiec",
+    "name": "Salon Kosmetyczny MonRo",
+    "area": "sosnowiec",
+    "address": "ul. Wspólna 3, 41-200 Sosnowiec",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.monro.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 796 604 474",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.monro.pl/",
+      "https://www.instagram.com/salon_kosmetyczny_monro"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.273666,
+    "lng": 19.128521,
+    "facebook": "https://www.facebook.com/269795753142553"
+  },
+  {
+    "id": "fabryka-urody-sosnowiec",
+    "name": "Fabryka Urody",
+    "area": "sosnowiec",
+    "address": "ul. Gen. Stefana Grota-Roweckiego 203/apartament 16, 41-200 Sosnowiec",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.fabryka-urody.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 724 02 24",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.fabryka-urody.com/",
+      "https://www.instagram.com/fabrykaurody.sosnowiec"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.293873,
+    "lng": 19.102591,
+    "facebook": "https://www.facebook.com/FabrykaUrodySosnowiec"
+  },
+  {
+    "id": "face-to-face-institute-sosnowiec",
+    "name": "Face To Face Institute",
+    "area": "sosnowiec",
+    "address": "ul. Ostrogórska 24, 41-200 Sosnowiec",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.facetoface-instytut.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 666 220 591",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://facetoface-instytut.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.271358,
+    "lng": 19.13512,
+    "facebook": "https://www.facebook.com/Instytut-Kosmetologii-i-Medycyny-Estetycznej-194159460708776"
+  },
+  {
+    "id": "studio-urody-bosko-sosnowiec",
+    "name": "Studio Urody Bosko",
+    "area": "sosnowiec",
+    "address": "ul. Kalinowa 9, 41-208 Sosnowiec",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.studiobosko.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 308 392",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa z kwasami",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiobosko.com/cennik/",
+    "sourceUrls": [
+      "https://studiobosko.com/",
+      "https://www.instagram.com/idealniegabinet"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.259521,
+    "lng": 19.17384,
+    "facebook": "https://www.facebook.com/1899330086762539"
+  },
+  {
+    "id": "esthetics-beauty-sosnowiec",
+    "name": "Esthetics Beauty",
+    "area": "sosnowiec",
+    "address": "al. Wolności 2, 41-219 Sosnowiec",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.esthetics-beauty.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/105167_esthetics-beauty_fryzjer_12268_sosnowiec",
+    "bookingPlatform": "booksy",
+    "phone": "+48 32 296 97 65",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.esthetics-beauty.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.295849,
+    "lng": 19.184204,
+    "facebook": "https://www.facebook.com/EstheticsBeautyOfficial",
+    "embed": false
+  },
+  {
+    "id": "instytut-kosmetologii-perla-sosnowiec",
+    "name": "Instytut Kosmetologii Perła",
+    "area": "sosnowiec",
+    "address": "ul. Naftowa 8, 41-200 Sosnowiec",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.perlasosnowiec.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/4633_instytut-kosmetologii-perla_salon-kosmetyczny_12268_sosnowiec",
+    "bookingPlatform": "booksy",
+    "phone": "+48 601 973 206",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://perlasosnowiec.pl/",
+      "https://www.instagram.com/perla.sosnowiec"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.270061,
+    "lng": 19.122845,
+    "facebook": "https://www.facebook.com/salonperlasosnowiec",
+    "embed": false
+  },
+  {
+    "id": "salon-kosmetyczny-diamond-beauty-sosnowiec",
+    "name": "Salon Kosmetyczny Diamond Beauty",
+    "area": "sosnowiec",
+    "address": "ul. Ciasna 10, 41-209 Sosnowiec",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.diamondbeautylidiawolna.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 571 278 150",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://diamondbeautylidiawolna.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.277027,
+    "lng": 19.116806,
+    "facebook": "https://www.facebook.com/601517230266147"
+  },
+  {
+    "id": "diamond-line-sosnowiec",
+    "name": "Diamond Line",
+    "area": "sosnowiec",
+    "address": "ul. Modrzejowska 20, 41-200 Sosnowiec",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.diamond-line.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/100327_diamond-line_medycyna-estetyczna_12268_sosnowiec",
+    "bookingPlatform": "booksy",
+    "phone": "+48 510 655 323",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Wodorowe oczyszczanie twarz",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Wodorowe oczyszczanie twarz+maska ledowa",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://diamond-line.pl/cennik",
+    "sourceUrls": [
+      "https://www.diamond-line.pl/",
+      "https://www.instagram.com/diamondline.pl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.276329,
+    "lng": 19.130022,
+    "facebook": "https://www.facebook.com/diamondline.pmu",
+    "embed": false
+  },
+  {
+    "id": "beauty-fit-sosnowiec",
+    "name": "Beauty Fit",
+    "area": "sosnowiec",
+    "address": "ul. Jana Kilińskiego 8, 41-209 Sosnowiec",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://beauty-fit.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 816 351",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido 1 h 15 min",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beauty-fit.com.pl/masaz-kobido.html",
+    "sourceUrls": [
+      "https://beauty-fit.com.pl/",
+      "https://www.instagram.com/dr.pawel.antonczak"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.278748,
+    "lng": 19.121498,
+    "facebook": "https://www.facebook.com/BeautyFitSosnowiec"
+  },
+  {
+    "id": "podo-cosmetic-sosnowiec",
+    "name": "PODO Cosmetic",
+    "area": "sosnowiec",
+    "address": "ul. Marsz. Józefa Piłsudskiego 9, 41-209 Sosnowiec",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://www.podolog.sosnowiec.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 502 167 702",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://podolog.sosnowiec.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.277252,
+    "lng": 19.120758,
+    "facebook": "https://www.facebook.com/1377649545675264"
+  },
+  {
+    "id": "vivente-estetica-sosnowiec",
+    "name": "Vivente Estetica",
+    "area": "sosnowiec",
+    "address": "ul. Stefana Żeromskiego 14/5, 41-205 Sosnowiec",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://viventeestetica.pl/newsletter/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 882 872 735",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Ha Hero – zabieg nawilżający dla skóry odwodnionej",
+        "amount": 320,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://viventeestetica.pl/oferta/",
+    "sourceUrls": [
+      "https://viventeestetica.pl/newsletter/",
+      "https://www.instagram.com/vivente.estetica"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.286877,
+    "lng": 19.132376,
+    "facebook": "https://www.facebook.com/profile.php?id=61570503057965"
+  },
+  {
+    "id": "salon-fryzjerski-beata-sosnowiec",
+    "name": "Salon Fryzjerski Beata",
+    "area": "sosnowiec",
+    "address": "ul. Henryka Dietla 7c, 41-214 Sosnowiec",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.starterfirm.pl/katalog/27-uroda/1322-beata-salon-fryzjerski-pogon-sosnowiec",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 290 76 97",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.starterfirm.pl/katalog/27-uroda/1322-beata-salon-fryzjerski-pogon-sosnowiec"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.288528,
+    "lng": 19.12281,
+    "facebook": "https://www.facebook.com/166812483516339"
+  },
+  {
+    "id": "salon-fryzjerski-sowex-sosnowiec",
+    "name": "Salon fryzjerski SOWEX",
+    "area": "sosnowiec",
+    "address": "ul. Jana Dekerta 20, 41-200 Sosnowiec",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://fryzjer1.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 292 30 86",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://fryzjer1.pl/",
+    "sourceUrls": [
+      "https://fryzjer1.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.274559,
+    "lng": 19.128923,
+    "facebook": "https://www.facebook.com/sowex1"
+  },
+  {
+    "id": "studio-fryzjerskie-obsydian-sosnowiec",
+    "name": "Studio Fryzjerskie Obsydian",
+    "area": "sosnowiec",
+    "address": "ul. Sielecka 8, 41-200 Sosnowiec",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://obsydianstudio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 512 332 915",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://obsydianstudio.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.280651,
+    "lng": 19.143057,
+    "facebook": "https://www.facebook.com/109748061968811"
+  },
+  {
+    "id": "lash-bar-sosnowiec",
+    "name": "Lash Bar",
+    "area": "sosnowiec",
+    "address": "ul. Władysława Warneńczyka 2, 41-200 Sosnowiec",
+    "services": [
+      "przedluzanie-rzes",
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.lashbar.pl/",
+    "bookingUrl": "https://lash-bar.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 669 976 877",
+    "prices": [
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs 1:1",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs małe objętości 2D-3D",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie rzęs duże objętości 4D-6D",
+        "amount": 290,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowych",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci żelem",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lashbar.pl/cennik",
+    "sourceUrls": [
+      "https://www.lashbar.pl/",
+      "https://www.instagram.com/lash_bar_poland"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.275333,
+    "lng": 19.13376,
+    "facebook": "https://www.facebook.com/LashBarWAkademiiBerendowiczKublin",
+    "embed": false
+  },
+  {
+    "id": "olwi-beauty-atelier-sosnowiec",
+    "name": "OLWI Beauty Atelier",
+    "area": "sosnowiec",
+    "address": "ul. Braci Mieroszewskich 124A, 41-219 Sosnowiec",
+    "services": [
+      "przedluzanie-rzes",
+      "fryzjer",
+      "barber-shop",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://olwibeautyatelier.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/272986_olwi_salon-kosmetyczny_12268_sosnowiec?do=invite&utm_medium=profile_share_from_profile",
+    "bookingPlatform": "booksy",
+    "phone": "+48 536 171 321",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg WYCISZAJĄCY AzelPeel - TWARZ",
+        "amount": 319,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg DYNIOWY na trądzik - TWARZ",
+        "amount": 329,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg ANTI-AGING Słodka WIŚNIA - TWARZ",
+        "amount": 349,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://olwibeautyatelier.pl/cennik/",
+    "sourceUrls": [
+      "https://olwibeautyatelier.pl/",
+      "https://www.instagram.com/olwi.beautyatelier"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.313259,
+    "lng": 19.195343,
+    "facebook": "https://www.facebook.com/562527186937088",
+    "embed": false
+  },
+  {
+    "id": "blade-glory-barbershop-sosnowiec",
+    "name": "Blade & Glory Barbershop",
+    "area": "sosnowiec",
+    "address": "ul. Klimontowska 47, 41-200 Sosnowiec",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.bladeandglory.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 725 666 162",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bladeandglory.pl/",
+      "https://www.instagram.com/bladeandglory",
+      "https://www.tiktok.com/@bladeandglorybarbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.275257,
+    "lng": 19.164768,
+    "facebook": "https://www.facebook.com/bladeandglorybarbershop"
+  },
+  {
+    "id": "jo-permanent-makeup-cosmetology-sosnowiec",
+    "name": "JO Permanent Makeup & Cosmetology",
+    "area": "sosnowiec",
+    "address": "ul. 3 Maja 7, 41-200 Sosnowiec",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.jopmu.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 086 812",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jopmu.pl/",
+      "https://www.instagram.com/joannaogrodnik.pmu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.278103,
+    "lng": 19.126266,
+    "facebook": "https://www.facebook.com/joannaogrodnikjopmu"
+  },
+  {
+    "id": "vital-gabinet-masazu-sosnowiec",
+    "name": "VITAL Gabinet Masażu",
+    "area": "sosnowiec",
+    "address": "ul. Kalinowa 171, 41-208 Sosnowiec",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://vital-masaz.pl/",
+    "bookingUrl": "https://vitalgabinetmasazu.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 732 926 343",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż leczniczy pleców i kręgosłupa 30 minut",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż ajurwedyjski 90 minut",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny 90 minut",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://vital-masaz.pl/",
+    "sourceUrls": [
+      "https://vital-masaz.pl/",
+      "https://www.instagram.com/vital_sosnowiec"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.26115,
+    "lng": 19.183458,
+    "facebook": "https://www.facebook.com/vitalsosnowiec",
+    "embed": false
+  },
+  {
+    "id": "gabinet-utrzymania-zdrowia-holistyczni-sosnowiec",
+    "name": "Gabinet Utrzymania Zdrowia Holistyczni",
+    "area": "sosnowiec",
+    "address": "ul. Konwalii 1, 41-214 Sosnowiec",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.aloeholistyczni.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 509 177 866",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://aloeholistyczni.pl/",
+      "https://www.instagram.com/roszkowskitadeusz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.293137,
+    "lng": 19.098333,
+    "facebook": "https://www.facebook.com/491623770870557"
+  },
+  {
+    "id": "manufaktura-relaksu-sosnowiec",
+    "name": "Manufaktura Relaksu",
+    "area": "sosnowiec",
+    "address": "ul. Teofila Lenartowicza 108, 41-219 Sosnowiec",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://manufakturarelaksu.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/128695_manufaktura-relaksu_masaz_12268_sosnowiec",
+    "bookingPlatform": "booksy",
+    "phone": "+48 510 127 237",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż Autorski MR 60 min",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż Balijski 60 min",
+        "amount": 380,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż Tajski 60 min",
+        "amount": 380,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://manufakturarelaksu.pl/oferta.php",
+    "sourceUrls": [
+      "https://manufakturarelaksu.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.293739,
+    "lng": 19.192873,
+    "facebook": "https://www.facebook.com/MasazManufaktura",
+    "embed": false
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "gabinet-kosmetyczny-kenaz-legnica",
+    "name": "Gabinet Kosmetyczny Kenaz",
+    "area": "legnica",
+    "address": "ul. Św. Maksymiliana Kolbe 12, 59-220 Legnica",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.kenaz-kosmetyka.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/103548_kenaz_salon-kosmetyczny_15453_legnica",
+    "bookingPlatform": "booksy",
+    "phone": "+48 669 312 548",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie",
+        "amount": 300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kenaz-kosmetyka.pl/cennik",
+    "sourceUrls": [
+      "https://kenaz-kosmetyka.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.20039,
+    "lng": 16.15328,
+    "facebook": "https://www.facebook.com/gabinetkosmetycznylegnica",
+    "embed": false
+  },
+  {
+    "id": "epi-laser-legnica",
+    "name": "Epi Laser",
+    "area": "legnica",
+    "address": "ul. Wrocławska 27 lok 15 parter od strony parkingu, 59-220 Legnica",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.epilaser.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/106471_epi-laser_inni_15453_legnica",
+    "bookingPlatform": "booksy",
+    "phone": "+48 732 702 702",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://epilaser.pl/",
+      "https://www.instagram.com/epilaserlegnica"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.209023,
+    "lng": 16.170118,
+    "facebook": "https://www.facebook.com/epilaser.legnica",
+    "embed": false
+  },
+  {
+    "id": "odnowa-kosmetologia-estetyczna-legnica",
+    "name": "OdNowa Kosmetologia Estetyczna",
+    "area": "legnica",
+    "address": "ul. Wrocławska 43/11, 59-220 Legnica",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.odnowa-estetyka.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 607 831 245",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.odnowa-estetyka.pl/",
+      "https://www.instagram.com/odnowa_kosmetyka_estetyczna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.209126,
+    "lng": 16.171917,
+    "facebook": "https://www.facebook.com/669127736856353"
+  },
+  {
+    "id": "yasumi-medestetic-legnica",
+    "name": "Yasumi Medestetic",
+    "area": "legnica",
+    "address": "ul. Benjamina Bilsego 7/5, 59-220 Legnica",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.legnica.yasumi.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/100694_instytut-zdrowia-i-urody-yasumi-legnica_salon-kosmetyczny_15453_legnica",
+    "bookingPlatform": "booksy",
+    "phone": "+48 884 744 845",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://legnica.yasumi.pl/",
+      "https://www.instagram.com/yasumi_legnica"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.207733,
+    "lng": 16.15789,
+    "facebook": "https://www.facebook.com/YasumiPolska",
+    "embed": false
+  },
+  {
+    "id": "pracownia-fryzjerska-legnica",
+    "name": "Pracownia Fryzjerska",
+    "area": "legnica",
+    "address": "ul. Rzemieślnicza 7-9, 59-220 Legnica",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.fryzjerlegnica.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 603 330 006",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fryzjerlegnica.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 51.208466,
+    "lng": 16.177195,
+    "facebook": "https://www.facebook.com/pg/Pracownia-Fryzjerska-Anny-Szanciło-212445415464648"
+  }
+]

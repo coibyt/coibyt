@@ -1,0 +1,1253 @@
+[
+  {
+    "id": "amari-spa-opole",
+    "name": "Amari Spa Opole",
+    "area": "opole",
+    "address": "ul. Powstańców Śląskich 28, 45-285 Opole",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://opole.amarispa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 919 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://amarispa.pl/opole/",
+      "https://www.instagram.com/amarispa_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.661285,
+    "lng": 17.920122,
+    "facebook": "https://www.facebook.com/AmariSpaTajskiMasaz"
+  },
+  {
+    "id": "studio-sensuum-opole",
+    "name": "studio sensuum",
+    "area": "opole",
+    "address": "ul. Leona Powolnego 10, 45-078 Opole",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://studiosensuum.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 693 930 418",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiosensuum.pl/",
+      "https://www.instagram.com/studio_sensuum"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.663918,
+    "lng": 17.923649,
+    "facebook": "https://www.facebook.com/169181859602473"
+  },
+  {
+    "id": "dom-dla-duszy-opole",
+    "name": "Dom Dla Duszy",
+    "area": "opole",
+    "address": "ul. Fabryczna 1/5, 45-349 Opole",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.majdecka.pl/",
+    "bookingUrl": "http://domdladuszy.booksy.com/h",
+    "bookingPlatform": "booksy",
+    "phone": "+48 737 469 248",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż Misą Tybetańską – 45 min",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż zestawem Mis Tybetańskich – 45 min",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.majdecka.pl/cennik/",
+    "sourceUrls": [
+      "https://www.majdecka.pl/",
+      "https://www.instagram.com/domdladuszy_masazopole"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.662998,
+    "lng": 17.942432,
+    "facebook": "https://www.facebook.com/martamajdecka",
+    "embed": false
+  },
+  {
+    "id": "vip-salon-urody-opole",
+    "name": "Vip Salon Urody",
+    "area": "opole",
+    "address": "ul. Gen. Stefana Grota-Roweckiego 2D, 45-268 Opole",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.vipsalonurody.pl/",
+    "bookingUrl": "https://vipsalonurody.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 600 382 118",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.vipsalonurody.pl/1_7_cennik.html",
+    "sourceUrls": [
+      "http://www.vipsalonurody.pl/",
+      "https://www.instagram.com/salon_urody_vip_opole"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.676743,
+    "lng": 17.9436,
+    "facebook": "https://www.facebook.com/vipsalonurody",
+    "embed": false
+  },
+  {
+    "id": "salon-body-life-opole",
+    "name": "Salon Body Life",
+    "area": "opole",
+    "address": "ul. Ozimska 183a, 45-309 Opole",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.body-life.pl/",
+    "bookingUrl": "https://salonbodylife.booksy.com/f/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 513 337 664",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja tlenowa",
+        "amount": 220,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia bezigłowa",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarzy",
+        "amount": 200,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://body-life.pl/zabiegi-na-twarz/",
+    "sourceUrls": [
+      "https://body-life.pl/",
+      "https://www.instagram.com/salonbodylife"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.670029,
+    "lng": 17.966246,
+    "facebook": "https://www.facebook.com/SalonUrodyBodyLife",
+    "embed": false
+  },
+  {
+    "id": "salon-piekne-cialo-opole",
+    "name": "Salon Piękne Ciało",
+    "area": "opole",
+    "address": "pl. Wolności 4/5, 45-018 Opole",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://salonpieknecialo.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 502 063 987",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny z ampułką i maską algową",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne całej twarzy",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "MIKRODERMABRAZJA DIAMENTOWA dla cer grubych, potrądzikowych",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Paznokcie żelowe na naturalnej płytce z kolorem",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Paznokcie żelowe z przedłużeniem i z kolorem",
+        "amount": 240,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonpieknecialo.pl/cennik/",
+    "sourceUrls": [
+      "https://salonpieknecialo.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.667526,
+    "lng": 17.92313,
+    "facebook": "https://www.facebook.com/salonpieknecialo"
+  },
+  {
+    "id": "symfonia-piekna-opole",
+    "name": "Symfonia Piękna",
+    "area": "opole",
+    "address": "ul. Joachima Lelewela 2, 45-857 Opole",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.symfoniapiekna.opole.pl/",
+    "bookingUrl": "https://symfoniapiekna.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 530 273 551",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 380,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "HYDRALURONIC – zabieg nawilżający",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://symfoniapiekna.opole.pl/cennik/",
+    "sourceUrls": [
+      "http://symfoniapiekna.opole.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.662281,
+    "lng": 17.893494,
+    "facebook": "https://www.facebook.com/pages/Symfonia-Pi%C4%99kna/212711198866406",
+    "embed": false
+  },
+  {
+    "id": "gabinet-zdrowa-skora-opole",
+    "name": "Gabinet Zdrowa SkÓRa",
+    "area": "opole",
+    "address": "ul. 1 Maja 49, 45-069 Opole",
+    "services": [
+      "paznokcie",
+      "przedluzanie-rzes",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.zdrowaskora.opole.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 518 730 851",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Żel bazowy bez koloru",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://zdrowaskora.opole.pl/cennik/",
+    "sourceUrls": [
+      "https://zdrowaskora.opole.pl/",
+      "https://www.instagram.com/gabinet_zdrowa_skora_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.663643,
+    "lng": 17.933451,
+    "facebook": "https://www.facebook.com/zdrowaskoragabinet"
+  },
+  {
+    "id": "studio-kosmetyczne-alessandro-opole",
+    "name": "Studio kosmetyczne Alessandro",
+    "area": "opole",
+    "address": "ul. Tarnopolska 119/1, 45-316 Opole",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.alessandroopole.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 604 405 363",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Żelowanie paznokci z przedłużeniem",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.alessandroopole.pl/index.php?go=76",
+    "sourceUrls": [
+      "https://www.alessandroopole.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.676975,
+    "lng": 17.964651,
+    "facebook": "https://www.facebook.com/alessandro.opole"
+  },
+  {
+    "id": "art-deco-opole",
+    "name": "Art Deco",
+    "area": "opole",
+    "address": "ul. Kresowa 18, 45-316 Opole",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://artdeco.opole.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 604 459 958",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://artdeco.opole.pl/",
+      "https://www.instagram.com/art_deco_opole"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.679474,
+    "lng": 17.967588,
+    "facebook": "https://www.facebook.com/artdecoopole"
+  },
+  {
+    "id": "ambasada-urody-opole",
+    "name": "Ambasada Urody Opole",
+    "area": "opole",
+    "address": "ul. Kazimierza Pużaka 13, 45-272 Opole",
+    "services": [
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.ambasadaurody.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido – Japoński Masaż Liftingujący Twarzy",
+        "amount": 200,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://ambasadaurody.com/masaze-i-zabiegi/",
+    "sourceUrls": [
+      "https://ambasadaurody.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.687187,
+    "lng": 17.951599,
+    "facebook": "https://www.facebook.com/ambasadaurodyopole"
+  },
+  {
+    "id": "willa-wrzosowa-atelier-urody-opole",
+    "name": "Willa Wrzosowa Atelier Urody",
+    "area": "opole",
+    "address": "ul. Wrzosowa 12D, 45-469 Opole",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.salonurody.opole.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 793 210 629",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonurody.opole.pl/",
+      "https://www.instagram.com/willa_wrzosowa_atelier_urody"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.667274,
+    "lng": 17.978369,
+    "facebook": "https://www.facebook.com/175884975818531"
+  },
+  {
+    "id": "kosmetyka-estetyczna-katarzyna-opole",
+    "name": "Kosmetyka Estetyczna Katarzyna",
+    "area": "opole",
+    "address": "ul. Oleska 10, 45-052 Opole",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://katarzynanowak.coach/",
+    "bookingUrl": "https://wpadaj.pl/salon/gabinet-kosmetyczny-katarzyna/oferta",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydradermie 1000",
+        "amount": 350,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://katarzynanowak.coach/",
+    "sourceUrls": [
+      "https://katarzynanowak.coach/",
+      "https://www.instagram.com/gabinet_kosmetyczny_katarzyna_",
+      "https://www.tiktok.com/@kosmetyczkaopole"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.671974,
+    "lng": 17.927372,
+    "facebook": "https://www.facebook.com/katarzyna.nowak.5099",
+    "embed": true
+  },
+  {
+    "id": "gabinet-frela-opole",
+    "name": "Gabinet Frela",
+    "area": "opole",
+    "address": "ul. Grunwaldzka 12, 45-054 Opole",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://frela.opole.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/209804_gabinet-kosmetologiczny-frela_salon-kosmetyczny_12930_opole",
+    "bookingPlatform": "booksy",
+    "phone": "+48 668 415 100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://frela.opole.pl/",
+      "https://www.instagram.com/gabinet_frela"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.670815,
+    "lng": 17.928898,
+    "facebook": "https://www.facebook.com/profile.php?id=61551366575892",
+    "embed": false
+  },
+  {
+    "id": "mani-color-opole",
+    "name": "Mani Color",
+    "area": "opole",
+    "address": "ul. Chabrów 58/5, 45-222 Opole",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.paznokcieopole.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 792 606 601",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Paznokcie żelowe",
+        "amount": 155,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Paznokcie żelowe na formie długość do 3",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Paznokcie hybrydowe",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.paznokcieopole.pl/oferta/",
+    "sourceUrls": [
+      "https://www.paznokcieopole.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.681091,
+    "lng": 17.932663,
+    "facebook": "https://www.facebook.com/194325611081664"
+  },
+  {
+    "id": "silhouette-dcd-opole",
+    "name": "Silhouette DCD Opole",
+    "area": "opole",
+    "address": "ul. Bielska 17/01 Atrium Malinka z tyłu polo Marketu, 45-065 Opole",
+    "services": [
+      "paznokcie",
+      "fryzjer",
+      "barber-shop",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.dcdpaznokcie.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dcdpaznokcie.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.672237,
+    "lng": 17.970375,
+    "facebook": "https://www.facebook.com/silhouettedcd"
+  },
+  {
+    "id": "akai-instytut-urody-opole",
+    "name": "Akai Instytut Urody",
+    "area": "opole",
+    "address": "ul. Żytomierska 29, 45-316 Opole",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer"
+    ],
+    "website": "http://www.akai.opole.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 609 445 131",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 189,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 189,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 279,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Metoda hybrydowa",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Jeden kolor ze strzyżeniem",
+        "amount": 235,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Pasemka , sombre, ombre ze strzyżeniem",
+        "amount": 510,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Refleksy plus toner plus strzyżenie",
+        "amount": 460,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://akai.opole.pl/",
+    "sourceUrls": [
+      "http://akai.opole.pl/",
+      "https://www.instagram.com/akai_instytut_urody"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.679825,
+    "lng": 17.966555,
+    "facebook": "https://www.facebook.com/p/AKAI-Instytut-Urody-100063645190023"
+  },
+  {
+    "id": "gabinet-kosmetyczny-nela-opole",
+    "name": "Gabinet kosmetyczny Nela",
+    "area": "opole",
+    "address": "ul. Niemodlińska 21, 45-710 Opole",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://nela.opole.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 77 474 10 10",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia mikroigłowa",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure francuski",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + malowane",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nela.opole.pl/cennik/",
+    "sourceUrls": [
+      "https://nela.opole.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.666405,
+    "lng": 17.904919,
+    "facebook": "https://www.facebook.com/106500504329326"
+  },
+  {
+    "id": "house-of-body-opole",
+    "name": "House of body",
+    "area": "opole",
+    "address": "ul. Niemodlińska 23/25, 45-710 Opole",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.houseofbody.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 506 609 565",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://houseofbody.pl/",
+      "https://www.instagram.com/house.ofbody"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.665939,
+    "lng": 17.903704,
+    "facebook": "https://www.facebook.com/houseofbody"
+  },
+  {
+    "id": "mezocosmetic-opole",
+    "name": "MezoCosmetic",
+    "area": "opole",
+    "address": "ul. Romana Horoszkiewicza 6, 45-301 Opole",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://mezocosmetic.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/103216_mezocosmetic_salon-kosmetyczny_12930_opole",
+    "bookingPlatform": "booksy",
+    "phone": "+48 884 705 701",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarzy",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny + serum + alga",
+        "amount": 210,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mezocosmetic.pl/cennik/",
+    "sourceUrls": [
+      "https://mezocosmetic.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.672066,
+    "lng": 17.950727,
+    "facebook": "https://www.facebook.com/people/MezoCosmetic/100063623769612",
+    "embed": false
+  },
+  {
+    "id": "fabryka-relaksu-opole",
+    "name": "Fabryka Relaksu",
+    "area": "opole",
+    "address": "ul. Krakowska 37, 45-075 Opole",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.fabryka-relaksu.opole.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 512 740 890",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fabryka-relaksu.opole.pl/",
+      "https://www.instagram.com/fabryka.relaksu.opole"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.665821,
+    "lng": 17.924746,
+    "facebook": "https://www.facebook.com/FabrykaRelaksuOpole"
+  },
+  {
+    "id": "salon-urody-la-diamente-opole",
+    "name": "Salon Urody La Diamente",
+    "area": "opole",
+    "address": "ul. Kazimierza Sosnkowskiego 40/42, 45-265 Opole",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.ladiamente.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 535 666 785",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ladiamente.pl/cennik.php",
+    "sourceUrls": [
+      "https://ladiamente.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.682259,
+    "lng": 17.946196,
+    "facebook": "https://www.facebook.com/Gabinet-kosmetyczny-La-Diamente-Bogumi%C5%82a-Ast-279090475816843"
+  },
+  {
+    "id": "manualnie-by-karolina-opole",
+    "name": "Manualnie.by.Karolina",
+    "area": "opole",
+    "address": "ul. Chabrów 50A, 46-020 Opole",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.manualnie.opole.pl/",
+    "bookingUrl": "https://bodymaniastudiourody81.booksy.com/a/",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Relaksacyjny masaż pleców 40min",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Klasyczny masaż pleców 45min",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido 90min",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido + maska 110min",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne 90-150min",
+        "amount": 260,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.bodymania.studio/cennik",
+    "sourceUrls": [
+      "https://www.bodymania.studio/",
+      "https://www.instagram.com/bodymania.studio.urody"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.682961,
+    "lng": 17.938236,
+    "facebook": "https://www.facebook.com/bodymania.studio",
+    "embed": false
+  },
+  {
+    "id": "studio-just-you-opole",
+    "name": "Studio Just You",
+    "area": "opole",
+    "address": "ul. Zagrodowa 1, 45-416 Opole",
+    "services": [
+      "przedluzanie-rzes"
+    ],
+    "website": "https://studiojustyou.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 790 414 623",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiojustyou.pl/",
+      "https://www.instagram.com/studiojustyou",
+      "https://www.tiktok.com/@studiojustyou"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.674763,
+    "lng": 17.981966,
+    "facebook": "https://www.facebook.com/studiojustyou"
+  },
+  {
+    "id": "satori-gabinet-kosmetyki-holistycznej-opole",
+    "name": "Satori Gabinet Kosmetyki Holistycznej",
+    "area": "opole",
+    "address": "ul. Haliny Poświatowskiej 3/5, 45-002 Opole",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.gabinetsatori.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 454 113",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://gabinetsatori.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.672573,
+    "lng": 17.917482,
+    "facebook": "https://www.facebook.com/satorigabinetkosmetykiholistycznej"
+  },
+  {
+    "id": "salon-gracja-opole",
+    "name": "Salon Gracja Opole",
+    "area": "opole",
+    "address": "Rynek 12, 45-015 Opole",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.salongracja.com.pl/",
+    "bookingUrl": "http://gracja.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 77 454 34 14",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salongracja.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.668964,
+    "lng": 17.921906,
+    "facebook": "https://www.facebook.com/p/Salon-Gracja-Opole-100046393945731",
+    "embed": false
+  },
+  {
+    "id": "gentlemen-s-barber-shop-opole",
+    "name": "Gentlemen's Barber Shop Opole",
+    "area": "opole",
+    "address": "ul. Niemodlińska 75, 45-864 Opole",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.gbsopole.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 575 986 701",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Skin Fade",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.gbsopole.pl/",
+    "sourceUrls": [
+      "http://www.gbsopole.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.661194,
+    "lng": 17.891172,
+    "facebook": "https://www.facebook.com/GBSOPOLE"
+  },
+  {
+    "id": "salon-elleven-opole",
+    "name": "Salon Elleven",
+    "area": "opole",
+    "address": "ul. Bronisława Koraszewskiego 11, 45-011 Opole",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "salon-kosmetyczny",
+      "makijaz"
+    ],
+    "website": "https://www.elleven.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 730 811 411",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.elleven.pl/",
+      "https://www.instagram.com/salon.elleven"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.669121,
+    "lng": 17.920967,
+    "facebook": "https://www.facebook.com/salon.elleven"
+  },
+  {
+    "id": "k-s-professional-studio-fryzjerskie-i-barber-opole",
+    "name": "K&S Professional Studio Fryzjerskie i Barber",
+    "area": "opole",
+    "address": "ul. Chmielowicka 33, 45-758 Opole",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://ksprofessionalstudio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 575 900 471",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.ksprofessionalstudio.pl/barber",
+    "sourceUrls": [
+      "https://www.ksprofessionalstudio.pl/",
+      "https://www.instagram.com/ksprofessionalopole"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.654125,
+    "lng": 17.899757,
+    "facebook": "https://www.facebook.com/ksprofessionalopole"
+  },
+  {
+    "id": "salon-fryzjerski-aga-opole",
+    "name": "Salon fryzjerski AGA",
+    "area": "opole",
+    "address": "ul. Augustyna Kośnego 20, 46-056 Opole",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://salonfryzjerskiaga.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://salonfryzjerskiaga.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.669868,
+    "lng": 17.930706,
+    "facebook": "https://www.facebook.com/salonagaopole"
+  },
+  {
+    "id": "alewlosy-opole",
+    "name": "Alewlosy",
+    "area": "opole",
+    "address": "ul. Ozimska 14-16 P.H. Rzemieślnik II piętro, 45-057 Opole",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.alewlosy.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 507 164 871",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja",
+        "amount": 100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://alewlosy.com/cennik/",
+    "sourceUrls": [
+      "https://alewlosy.com/",
+      "https://www.instagram.com/alewlosy_opole",
+      "https://www.tiktok.com/@alewlosy"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.667339,
+    "lng": 17.926939,
+    "facebook": "https://www.facebook.com/fryzjerAlewlosy"
+  },
+  {
+    "id": "trendy-hair-salon-fryzjerski-opole",
+    "name": "Trendy Hair. Salon fryzjerski",
+    "area": "opole",
+    "address": "ul. Krakowska 53 Lok 3, 45-018 Opole",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://karinakraffczyk.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 77 453 25 65",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 160,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://karinakraffczyk.pl/",
+    "sourceUrls": [
+      "https://karinakraffczyk.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.664009,
+    "lng": 17.925694,
+    "facebook": "https://www.facebook.com/karinakraffczyk"
+  },
+  {
+    "id": "studio-fryzjerskie-ines-opole",
+    "name": "Studio Fryzjerskie Ines",
+    "area": "opole",
+    "address": "ul. Grota-Roweckiego 12A, 45-268 Opole",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.fryzjerzy.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fryzjerzy.com/",
+      "https://www.instagram.com/fryzjerzycom"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.67728,
+    "lng": 17.947098,
+    "facebook": "https://www.facebook.com/fryzjerzycom"
+  },
+  {
+    "id": "diament-uslugi-fryzjerskie-opole",
+    "name": "Diament. Usługi fryzjerskie",
+    "area": "opole",
+    "address": "ul. Niemodlińska 23, 46-020 Opole",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.diamentfitspa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 77 457 23 00",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure+malowanie",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja+kwasy",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny Peel Mission",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://diamentfitspa.pl/cennik/",
+    "sourceUrls": [
+      "http://diamentfitspa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.665916,
+    "lng": 17.903683,
+    "facebook": "https://www.facebook.com/1329820590396007"
+  },
+  {
+    "id": "annails-opole",
+    "name": "AnNails",
+    "area": "opole",
+    "address": "ul. Rzeszowska 12, 45-316 Opole",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.szkolenia.annails.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 306 324",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://szkolenia.annails.pl/",
+      "https://www.instagram.com/annailsannahryniow"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.672447,
+    "lng": 17.960245,
+    "facebook": "https://www.facebook.com/annailsannahryniow"
+  },
+  {
+    "id": "kreacja-nail-spa-opole",
+    "name": "Kreacja Nail Spa",
+    "area": "opole",
+    "address": "ul. Wojciecha Drzymały 2a, 45-342 Opole",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.kreacjanailspa.pl/",
+    "bookingUrl": "https://596a2015.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 666 847 971",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kreacjanailspa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.665535,
+    "lng": 17.942736,
+    "facebook": "https://www.facebook.com/418220098642661",
+    "embed": false
+  },
+  {
+    "id": "anlash-bar-opole",
+    "name": "AnLash Bar",
+    "area": "opole",
+    "address": "al. Solidarności 26, 45-404 Opole",
+    "services": [
+      "przedluzanie-rzes",
+      "salon-kosmetyczny"
+    ],
+    "website": "https://anlashbar.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 514 441 886",
+    "prices": [
+      {
+        "service": "przedluzanie-rzes",
+        "label": "5-8 d",
+        "amount": 260,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia Mikroigłowa",
+        "amount": 500,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://anlashbar.pl/cennik/",
+    "sourceUrls": [
+      "https://anlashbar.pl/",
+      "https://www.instagram.com/anlash_bar"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.674747,
+    "lng": 17.969774,
+    "facebook": "https://www.facebook.com/anlashbarr"
+  }
+]

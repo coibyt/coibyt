@@ -1,0 +1,2421 @@
+[
+  {
+    "id": "studio-fryzur-prestige-katowice",
+    "name": "Studio Fryzur Prestige",
+    "area": "katowice",
+    "address": "ul. Graniczna 8, 40-017 Katowice",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.studio-prestige-katowice.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 782 33 53",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie + mycie + suszenie – włosy krótkie",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie + mycie + suszenie – włosy średnie",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie + mycie + suszenie – włosy długie",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studio-prestige-katowice.pl/cennik/",
+    "sourceUrls": [
+      "https://www.studio-prestige-katowice.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.257027,
+    "lng": 19.035837,
+    "facebook": "https://www.facebook.com/124270244399958"
+  },
+  {
+    "id": "butter-cut-katowice",
+    "name": "Butter CUT Katowice",
+    "area": "katowice",
+    "address": "ul. Henryka Dąbrowskiego 1, 40-032 Katowice",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.buttercut.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 796 417 814",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.buttercut.pl/",
+      "https://www.instagram.com/buttercuttermofo"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.255161,
+    "lng": 19.021332,
+    "facebook": "https://www.facebook.com/buttercuttermofo"
+  },
+  {
+    "id": "trycholog-katowice-med-experts-skin-hair-katowice",
+    "name": "Trycholog Katowice Med Experts Skin Hair",
+    "area": "katowice",
+    "address": "ul. Wyszyńskiego 4, 40-132 Katowice",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.medexperts.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/102056_med-experts-skin-hair_inni_11597_katowice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 792 788 588",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://medexperts.pl/",
+      "https://www.instagram.com/med_experts_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.271351,
+    "lng": 19.022415,
+    "facebook": "https://www.facebook.com/Medexpertskatowice",
+    "embed": false
+  },
+  {
+    "id": "unikat-studio-katowice",
+    "name": "Unikat Studio",
+    "area": "katowice",
+    "address": "ul. Krzyżowa 9, 40-111 Katowice",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.unikatstudio.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 204 32 91",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://unikatstudio.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.277931,
+    "lng": 19.007486,
+    "facebook": "https://www.facebook.com/167790170030857"
+  },
+  {
+    "id": "cutcut-salon-fryzjerski-katowice",
+    "name": "CUTCUT Salon Fryzjerski",
+    "area": "katowice",
+    "address": "ul. Bażantów 22, 40-668 Katowice",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://cutcut.eu/",
+    "bookingUrl": "https://booksy.com/pl-pl/36404_cutcut_fryzjer_11597_katowice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 509 043 007",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja 1 kolor",
+        "amount": 290,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Sombre/Ombre",
+        "amount": 360,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://cutcut.eu/",
+    "sourceUrls": [
+      "https://cutcut.eu/",
+      "https://www.instagram.com/salon.cutcut"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.20068,
+    "lng": 18.986664,
+    "facebook": "https://www.facebook.com/saloncutcut",
+    "embed": false
+  },
+  {
+    "id": "studio-fryzjerskie-en-vogue-katowice",
+    "name": "Studio Fryzjerskie En Vogue",
+    "area": "katowice",
+    "address": "ul. Teatralna 14, 40-003 Katowice",
+    "services": [
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://www.envogue.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 253 80 67",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja odrost",
+        "amount": 280,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja całość 1 kolor",
+        "amount": 300,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie maszynką",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://envogue.pl/cennik/",
+    "sourceUrls": [
+      "https://envogue.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.259789,
+    "lng": 19.024477,
+    "facebook": "https://www.facebook.com/387016821358148"
+  },
+  {
+    "id": "anette-beauty-salon-hair-salon-katowice",
+    "name": "Anette Beauty Salon Hair Salon",
+    "area": "katowice",
+    "address": "ul. Poniatowskiego 30, 40-055 Katowice",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.anette.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 536 571 009",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://anette.com.pl/zabiegi-na-twarz/",
+    "sourceUrls": [
+      "https://anette.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.250641,
+    "lng": 19.013124,
+    "facebook": "https://www.facebook.com/115417628523169"
+  },
+  {
+    "id": "salon-fryzjersko-kosmetyczny-jozef-katowice",
+    "name": "Salon Fryzjersko-Kosmetyczny Józef",
+    "area": "katowice",
+    "address": "ul. Jankego 117, 40-616 Katowice",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.salon-jozef.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 205 95 85",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.salon-jozef.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.210915,
+    "lng": 18.983561,
+    "facebook": "https://www.facebook.com/1184844664862145"
+  },
+  {
+    "id": "clarins-andrzeja25-kosmetyka-fryzjerstwo-katowice",
+    "name": "Clarins Andrzeja25 Kosmetyka & Fryzjerstwo",
+    "area": "katowice",
+    "address": "ul. Andrzeja 25, 40-061 Katowice",
+    "services": [
+      "fryzjer",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.andrzeja25.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/98816_clarins-andrzeja-25_salon-kosmetyczny_11597_katowice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 668 552 052",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://andrzeja25.pl/",
+      "https://www.instagram.com/larose.andrzeja25"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.256821,
+    "lng": 19.014429,
+    "facebook": "https://www.facebook.com/watch/Andrzeja25.Clarins",
+    "embed": false
+  },
+  {
+    "id": "hanna-hair-style-katowice",
+    "name": "Hanna Hair Style",
+    "area": "katowice",
+    "address": "ul. Plebiscytowa 2, 40-035 Katowice",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.hannahair.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 251 01 81",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hannahair.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.256248,
+    "lng": 19.021412,
+    "facebook": "https://www.facebook.com/passionforhair"
+  },
+  {
+    "id": "analiza-kolorystycza-fryzjer-z-pasja-katowice",
+    "name": "Analiza kolorystycza& Fryzjer z pasją",
+    "area": "katowice",
+    "address": "ul. Ułańska 11, 40-887 Katowice",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.analiza-kolorystyczna.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 792 046 826",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://analiza-kolorystyczna.com.pl/",
+      "https://www.instagram.com/annakowolik_katowice_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.285046,
+    "lng": 18.967134,
+    "facebook": "https://www.facebook.com/profile.php?id=100056588963445"
+  },
+  {
+    "id": "salon-fryzjersko-kosmetyczny-katowice",
+    "name": "Salon Fryzjersko Kosmetyczny",
+    "area": "katowice",
+    "address": "ul. Brynowska 58, 40-584 Katowice",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.stylielegancja.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 252 16 98",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie włosy krótkie",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Farbowanie włosy długie",
+        "amount": 280,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://stylielegancja.com/salon-fryzjerski-Katowice/",
+    "sourceUrls": [
+      "http://stylielegancja.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.233864,
+    "lng": 18.995634,
+    "facebook": "https://www.facebook.com/Styl-i-Elegancja-Fryzjerstwo-Kosmetyka-1399910676761275"
+  },
+  {
+    "id": "swiat-piekna-katowice",
+    "name": "Świat Piękna",
+    "area": "katowice",
+    "address": "ul. Grażyńskiego 7A, 40-126 Katowice",
+    "services": [
+      "fryzjer",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "salon-kosmetyczny",
+      "makijaz"
+    ],
+    "website": "https://www.swiatpiekna.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 203 31 54",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.swiatpiekna.eu/",
+      "https://www.instagram.com/swiatpiekna_katolove"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.26577,
+    "lng": 19.02227,
+    "facebook": "https://www.facebook.com/salonswiatpiekna"
+  },
+  {
+    "id": "hair-station-katowice",
+    "name": "Hair Station",
+    "area": "katowice",
+    "address": "ul. Bażantów 20A/1, 40-668 Katowice",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://www.hair-station.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 756 456",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie damskie (komplet)",
+        "amount": 145,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja (komplet)",
+        "amount": 360,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja + balejaż",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hair-station.pl/",
+    "sourceUrls": [
+      "https://www.hair-station.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.200912,
+    "lng": 18.983402,
+    "facebook": "https://www.facebook.com/101187545178756"
+  },
+  {
+    "id": "lumberjack-barber-shop-katowice",
+    "name": "Lumberjack Barber Shop Katowice",
+    "area": "katowice",
+    "address": "al. Wojciecha Korfantego 2, 40-004 Katowice",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.lumberjackbarber.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 514 553 222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lumberjackbarber.com/",
+      "https://www.instagram.com/lumberjack_barber_shop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.26136,
+    "lng": 19.021612,
+    "facebook": "https://www.facebook.com/p/Lumberjack-Barber-Shop-Katowice-100063636426571"
+  },
+  {
+    "id": "golarnia-barbershop-katowice",
+    "name": "Golarnia Barbershop",
+    "area": "katowice",
+    "address": "ul. Generała Zygmunta Waltera-Jankego 147, 40-617 Katowice",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "https://golarnia.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/77096_golarnia-barber-shop-katowice_barber-shop_11597_katowice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 783 680 673",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie 30′",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "LUX Strzyżenie 60′",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie 30′",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie półdługich / długich 60′",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://golarnia.pl/",
+    "sourceUrls": [
+      "https://golarnia.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.208881,
+    "lng": 18.979202,
+    "facebook": "https://www.facebook.com/golarniabarbershop",
+    "embed": false
+  },
+  {
+    "id": "barber-shop-meskie-sprawy-w-kato-katowice",
+    "name": "Barber Shop Męskie Sprawy w Kato",
+    "area": "katowice",
+    "address": "ul. Andrzeja 9, 40-061 Katowice",
+    "services": [
+      "barber-shop",
+      "fryzjer"
+    ],
+    "website": "http://barberkatowice.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 516 162 777",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie męskie",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Strzyżenie włosów maszynką",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Strzyżenie długich włosów",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://barberkatowice.pl/strzyzenie-meskie/",
+    "sourceUrls": [
+      "https://barberkatowice.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.256176,
+    "lng": 19.017363,
+    "facebook": "https://www.facebook.com/meskiesprawywkato"
+  },
+  {
+    "id": "fame-barber-shop-katowice",
+    "name": "Fame Barber Shop",
+    "area": "katowice",
+    "address": "al. Wojciecha Korfantego 51, 40-160 Katowice",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://famebarber.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/142247_fame-barber-shop_barber-shop_11597_katowice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 698 532 823",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "STRZYŻENIE WŁOSÓW 30 min",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://famebarber.pl/",
+    "sourceUrls": [
+      "https://famebarber.pl/",
+      "https://www.instagram.com/fame_barber_shop_katowice"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.267746,
+    "lng": 19.024969,
+    "facebook": "https://www.facebook.com/BarberShopFame",
+    "embed": false
+  },
+  {
+    "id": "keratynove-katowice",
+    "name": "Keratynove",
+    "area": "katowice",
+    "address": "ul. Gospodarcza 44, 40-432 Katowice",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.keratynove.PL/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 730 120 015",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://keratynove.pl/",
+      "https://www.instagram.com/keratynove_katowice"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.246277,
+    "lng": 19.073311,
+    "facebook": "https://www.facebook.com/profile.php?id=100083133526789"
+  },
+  {
+    "id": "studio-urody-kesja-katowice",
+    "name": "Studio Urody Kesja",
+    "area": "katowice",
+    "address": "ul. Jesionowa 16, 40-158 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.studiokesja.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 508 817 572",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiokesja.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.276535,
+    "lng": 19.025373,
+    "facebook": "https://www.facebook.com/410443608991467"
+  },
+  {
+    "id": "amari-spa-katowice",
+    "name": "Amari Spa",
+    "area": "katowice",
+    "address": "ul. Astrów 10, 40-075 Katowice",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://katowice.amarispa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 512 738 639",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://amarispa.pl/katowice/",
+      "https://www.instagram.com/amarispa_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.24844,
+    "lng": 19.015039,
+    "facebook": "https://www.facebook.com/AmariSpaTajskiMasaz"
+  },
+  {
+    "id": "centrum-urody-butterfly-katowice",
+    "name": "Centrum Urody Butterfly Katowice",
+    "area": "katowice",
+    "address": "ul. Markiefki 78, 40-211 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz"
+    ],
+    "website": "http://www.centrumbutterfly.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 795 580 590",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie tradycyjne + peeling migdałowy",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja + maska w płacie rewitalizująca",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja + peeling migdałowy",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure podstawowy",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + malowanie lakierem",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żelowanie paznokci na ich naturalną długość",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie i zagęszczanie rzęs",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Przedłużanie i zagęszczanie rzęs Efekt Kim",
+        "amount": 260,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż stemplami ziołowymi 1h",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://centrumbutterfly.pl/cennik/",
+    "sourceUrls": [
+      "https://centrumbutterfly.pl/",
+      "https://www.instagram.com/centrum_urody_katowice"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.267323,
+    "lng": 19.040379,
+    "facebook": "https://www.facebook.com/157873294256188"
+  },
+  {
+    "id": "gabinet-urody-a-a-katowice",
+    "name": "Gabinet Urody A&A",
+    "area": "katowice",
+    "address": "ul. Francuska 11, 40-025 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "masaz",
+      "makijaz"
+    ],
+    "website": "http://www.agabinet.pl/",
+    "bookingUrl": "https://agabinet.booksy.com/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 32 726 71 77",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure żelowy",
+        "amount": 170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://agabinet.pl/zele-uv",
+    "sourceUrls": [
+      "https://agabinet.pl/",
+      "https://www.instagram.com/gabineturodyaa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.256111,
+    "lng": 19.027657,
+    "facebook": "https://www.facebook.com/gabinet.urody.francuska11",
+    "embed": false
+  },
+  {
+    "id": "makadamia-katowice",
+    "name": "Makadamia",
+    "area": "katowice",
+    "address": "ul. Czeremchowa 10, 40-750 Katowice",
+    "services": [
+      "paznokcie",
+      "makijaz"
+    ],
+    "website": "http://www.makadamiaspa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/168932_makadamia-centrum-urody_salon-kosmetyczny_11597_katowice?do=invite&_branch_match_id=1193861080574283100&utm_medium=merchant_customer_invite&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXT07J0UvKz88urtRLzs%2FVL%2FAKrwoPKKuo8EwCAHjufGIiAAAA",
+    "bookingPlatform": "booksy",
+    "phone": "+48 660 237 103",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://makadamiaspa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.197182,
+    "lng": 18.976618,
+    "facebook": "https://www.facebook.com/478244228856918",
+    "embed": false
+  },
+  {
+    "id": "salon-wadas-katowice",
+    "name": "Salon Wadas",
+    "area": "katowice",
+    "address": "pl. Wyzwolenia 10, 40-423 Katowice",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "https://salonwadas.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 574 198 018",
+    "prices": [
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja globalna",
+        "amount": 400,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Koloryzacja 3D",
+        "amount": 600,
+        "from": true
+      },
+      {
+        "service": "fryzjer",
+        "label": "Balayage",
+        "amount": 550,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://salonwadas.pl/fryzjer-damski/",
+    "sourceUrls": [
+      "https://salonwadas.pl/",
+      "https://www.instagram.com/salon_wadas",
+      "https://www.tiktok.com/@salonwadas"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.243275,
+    "lng": 19.081375,
+    "facebook": "https://www.facebook.com/Salon-Wadas-189470084880797"
+  },
+  {
+    "id": "beauty-day-spa-katowice",
+    "name": "Beauty Day Spa Katowice",
+    "area": "katowice",
+    "address": "ul. Józefowska 135, 40-144 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://bemedica.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/106213_beauty-medica_inni_11597_katowice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 786 131 818",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bemedica.pl/",
+      "https://www.instagram.com/beauty_medica_katowice"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.287033,
+    "lng": 19.009945,
+    "facebook": "https://www.facebook.com/beautymedicakatowice",
+    "embed": false
+  },
+  {
+    "id": "studio-urody-esserebella-katowice",
+    "name": "Studio Urody EssereBella",
+    "area": "katowice",
+    "address": "ul. Owsiana 24, 40-780 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "makijaz"
+    ],
+    "website": "http://esserebella.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 660 633 071",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Manualne oczyszczanie twarzy z ampułką i maską",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Liftingujący masaż kobido z maską",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Utwardzenie paznokci żelem założenie (kolor)",
+        "amount": 195,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Przedłużanie paznokci żelem (kolor)",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż fotograficzny",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż wieczorowy",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "makijaz",
+        "label": "Makijaż ślubny",
+        "amount": 300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://esserebella.pl/cennik/",
+    "sourceUrls": [
+      "http://esserebella.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.226105,
+    "lng": 18.924131,
+    "facebook": "https://www.facebook.com/1448048872137178"
+  },
+  {
+    "id": "salon-urody-evolution-katowice",
+    "name": "Salon Urody Evolution",
+    "area": "katowice",
+    "address": "ul. Piastów 6, 40-866 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "fryzjer",
+      "barber-shop"
+    ],
+    "website": "http://www.evolution.katowice.pl",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 32 355 59 00",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg na twarz",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja tlenowa",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Infuzja tlenowa + peeling kawitacyjny",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://evolution.katowice.pl/cennik/",
+    "sourceUrls": [
+      "https://evolution.katowice.pl/",
+      "https://www.instagram.com/salon.evolution"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.275051,
+    "lng": 18.984623,
+    "facebook": "https://www.facebook.com/SalonUrodyEvolution"
+  },
+  {
+    "id": "studio-urody-lapena-katowice",
+    "name": "Studio Urody LAPENA",
+    "area": "katowice",
+    "address": "ul. Liliowa 15, 40-631 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://lapenauroda.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 603 606 020",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lapenauroda.pl/",
+      "https://www.instagram.com/lapenauroda"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.216072,
+    "lng": 18.997677,
+    "facebook": "https://www.facebook.com/lapenauroda"
+  },
+  {
+    "id": "salon-kosmetyczny-bellissima-katowice",
+    "name": "Salon Kosmetyczny Bellissima",
+    "area": "katowice",
+    "address": "ul. Strzelców Bytomskich 16, 40-303 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.bellissima-kosmetyka.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 796 003 607",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne",
+        "amount": 190,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure bez malowania / z odżywką",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bellissima-kosmetyka.pl/cennik/",
+    "sourceUrls": [
+      "https://bellissima-kosmetyka.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.27739,
+    "lng": 19.070169,
+    "facebook": "https://www.facebook.com/SalonKosmetycznyBellissima"
+  },
+  {
+    "id": "rezerwat-piekna-katowice",
+    "name": "Rezerwat Piękna",
+    "area": "katowice",
+    "address": "ul. Tartaczna 22, 40-749 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.rezerwatpiekna.pl/",
+    "bookingUrl": "https://rezerwatpiekna.booksy.com/a/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 533 175 530",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg odmładzający - bankietowy",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg Bankietowy: wygładzająco- nawilżający",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg kwasowy Nanili rozświetlająco-napinający - twarz",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rezerwatpiekna.pl/cennik/",
+    "sourceUrls": [
+      "https://rezerwatpiekna.pl/",
+      "https://www.instagram.com/rezerwatpiekna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.195835,
+    "lng": 19.032116,
+    "facebook": "https://www.facebook.com/RezerwatPiekna",
+    "embed": false
+  },
+  {
+    "id": "yey-salon-urody-katowice",
+    "name": "YEY Salon Urody",
+    "area": "katowice",
+    "address": "ul. Tomasza 12, 40-564 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://yeysalon.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/99546_yey-salon-urody_salon-kosmetyczny_11597_katowice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 507 416 718",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://yeysalon.pl/",
+      "https://www.instagram.com/yeysalonurody"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.231808,
+    "lng": 18.978209,
+    "facebook": "https://www.facebook.com/yeysalon",
+    "embed": false
+  },
+  {
+    "id": "jolie-salonik-estetyki-katowice",
+    "name": "JOLIE Salonik Estetyki",
+    "area": "katowice",
+    "address": "ul. Zbożowa 42B, 40-657 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://jolie.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 789 155 335",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie wodorowe",
+        "amount": 240,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg Bankietowy",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling chemiczny na twarz",
+        "amount": 215,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny, kolor (IZA - INSTRUKTOR)",
+        "amount": 155,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy wzmocniony żelem, kolor (IZA - INSTRUKTOR)",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure Tytanowy, kolor (IZA - INSTRUKTOR)",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://jolie.com.pl/cennik/",
+    "sourceUrls": [
+      "https://jolie.com.pl/",
+      "https://www.instagram.com/salonik.estetyki.jolie"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.213333,
+    "lng": 18.977766,
+    "facebook": "https://www.facebook.com/760678473961708"
+  },
+  {
+    "id": "studio-urody-diamond-katowice",
+    "name": "Studio Urody Diamond",
+    "area": "katowice",
+    "address": "ul. Księdza Franciszka Ścigały 8A, 40-208 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.salon-diamond.com.pl/oferta.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 501 844 416",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny + maska (twarz)",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny + ultradźwięki z serum + maska (twarz)",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja diamentowa + maska (twarz)",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.salon-diamond.com.pl/cennik.html",
+    "sourceUrls": [
+      "http://www.salon-diamond.com.pl/oferta.html"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.264061,
+    "lng": 19.040068,
+    "facebook": "https://www.facebook.com/1459591291029307"
+  },
+  {
+    "id": "instytut-zdrowia-i-urody-prestige-katowice",
+    "name": "Instytut Zdrowia i Urody Prestige",
+    "area": "katowice",
+    "address": "ul. Brynowska 65, 40-519 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://www.prestigeuroda.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 605 531 415",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg na twarz",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg oczyszczania manualnego twarzy z ZO",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Bioaktywny żel Gen factor",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Gen Factor Ph kwasy + bioaktywny żel Gen Factor",
+        "amount": 270,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://prestigeuroda.pl/cennik/",
+    "sourceUrls": [
+      "http://prestigeuroda.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.232216,
+    "lng": 18.995485,
+    "facebook": "https://www.facebook.com/120793034601759"
+  },
+  {
+    "id": "instytut-pieknosci-izabella-katowice",
+    "name": "Instytut Piękności Izabella",
+    "area": "katowice",
+    "address": "ul. Wilimowskiego 2, 40-074 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "fryzjer"
+    ],
+    "website": "https://trychologia-slask.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://trychologia-slask.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.255898,
+    "lng": 19.010122,
+    "facebook": "https://www.facebook.com/klinikatrychologii"
+  },
+  {
+    "id": "studio-burda-katowice",
+    "name": "Studio Burda",
+    "area": "katowice",
+    "address": "ul. Mikołowska 47, 40-065 Katowice",
+    "services": [
+      "fryzjer"
+    ],
+    "website": "http://www.zageszczaniewlosow.eu/",
+    "bookingUrl": "https://studioburdakatowice.booksy.com/a/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 789 324 237",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zageszczaniewlosow.eu/",
+      "https://www.instagram.com/studioburda_katowice"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.251926,
+    "lng": 19.007238,
+    "facebook": "https://www.facebook.com/373238352689465",
+    "embed": false
+  },
+  {
+    "id": "sensual-skin-face-body-katowice",
+    "name": "Sensual Skin Face & Body",
+    "area": "katowice",
+    "address": "ul. Pijarska 1/3, 40-750 Katowice",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://www.sensualskin.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/100839_sensual-skin-face-body-bazantowo_salon-kosmetyczny_11597_katowice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 506 625 628",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sensualskin.pl/",
+      "https://www.instagram.com/sensualskinface"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.196991,
+    "lng": 18.981207,
+    "facebook": "https://www.facebook.com/sensulaskinbazantowo",
+    "embed": false
+  },
+  {
+    "id": "city-spa-and-wellness-katowice",
+    "name": "City Spa and Wellness",
+    "area": "katowice",
+    "address": "ul. Henryka Jordana 19, 40-043 Katowice",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.cityspa.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 797 905 967",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cityspa.com.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.251507,
+    "lng": 19.013977,
+    "facebook": "https://www.facebook.com/KatowiceCitySpa"
+  },
+  {
+    "id": "matleena-beauty-katowice",
+    "name": "Matleena Beauty",
+    "area": "katowice",
+    "address": "ul. Gawronów 6, 40-527 Katowice",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.matleena.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/104840_matleena-beauty_salon-kosmetyczny_11597_katowice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 504 275 641",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://matleena.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.236786,
+    "lng": 19.005133,
+    "facebook": "https://www.facebook.com/matleenabeauty",
+    "embed": false
+  },
+  {
+    "id": "studio-eos-katowice",
+    "name": "Studio Eos",
+    "area": "katowice",
+    "address": "ul. Generała Zygmunta Waltera-Jankego 82, 40-616 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes",
+      "fryzjer",
+      "barber-shop",
+      "masaz"
+    ],
+    "website": "http://www.studioeos.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 511 866 662",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 195,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg bankietowy z fototerapią",
+        "amount": 380,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż Kobido 1:30 h",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Lakier hybrydowy na płytkę",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Opracowanie paznokcia dystroficznego",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Założenie rzęs metodą 1:1 (2h30min)",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Założenie rzęs objętość 2-6D (2h30min)",
+        "amount": 330,
+        "from": false
+      },
+      {
+        "service": "przedluzanie-rzes",
+        "label": "Założenie rzęs duża objętość 7-12D (3h)",
+        "amount": 330,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studioeos.pl/cennik-kosmetyka/",
+    "sourceUrls": [
+      "https://studioeos.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.212585,
+    "lng": 18.987425,
+    "facebook": "https://www.facebook.com/StudioEos.Katowice"
+  },
+  {
+    "id": "studio-kosmetyczne-prestige-spa-katowice",
+    "name": "Studio Kosmetyczne Prestige SPA",
+    "area": "katowice",
+    "address": "ul. Józefowska 35, 40-144 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "http://www.prestigespa.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 535 544 655",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Osmoclean – głębokie oczyszczanie wersja podstawowa",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia bezigłowa (20 min.)",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia bezigłowa (zab. odmładzający)",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy (naturalna płytka)",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żelowanie naturalnej płytki",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żelowanie z przedłużeniem na tipsie",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://prestigespa.pl/cennik/",
+    "sourceUrls": [
+      "https://prestigespa.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.27821,
+    "lng": 19.016319,
+    "facebook": "https://www.facebook.com/Studio-Kosmetyczne-Prestige-249670048431515"
+  },
+  {
+    "id": "so-skin-studio-kosmetyczne-katowice",
+    "name": "SO SKIN Studio Kosmetyczne",
+    "area": "katowice",
+    "address": "ul. Dąbrówki 3, 40-081 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie",
+      "przedluzanie-rzes"
+    ],
+    "website": "http://www.soskinstudio.com/",
+    "bookingUrl": "https://booksy.com/pl-pl/99165_so-skin-studio-kosmetyczne_salon-kosmetyczny_11597_katowice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 500 222 500",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarzy + wyciszająca maska algowa",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarzy + kwasy + maska",
+        "amount": 340,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.soskinstudio.com/cennik/",
+    "sourceUrls": [
+      "https://www.soskinstudio.com/",
+      "https://www.instagram.com/so_skin_studio_kosmetyczne"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.26181,
+    "lng": 19.009481,
+    "facebook": "https://www.facebook.com/SO-SKIN-Studio-Kosmetyczne-1001771896644390",
+    "embed": false
+  },
+  {
+    "id": "miasto-urody-katowice",
+    "name": "Miasto Urody",
+    "area": "katowice",
+    "address": "ul. Panewnicka 212, 40-772 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://miasto-urody.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 517 108 858",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydradermie Youth",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydradermie Youth Express",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydradermie Youth AGE",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure tradycyjny",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel hybrydowy",
+        "amount": 140,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://miasto-urody.pl/cennik/",
+    "sourceUrls": [
+      "https://miasto-urody.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.229923,
+    "lng": 18.942595,
+    "facebook": "https://www.facebook.com/MiastoUrody"
+  },
+  {
+    "id": "slowikow-1-katowice",
+    "name": "Słowików 1",
+    "area": "katowice",
+    "address": "ul. Słowików 1, 40-534 Katowice",
+    "services": [
+      "fryzjer",
+      "salon-kosmetyczny",
+      "masaz"
+    ],
+    "website": "http://www.slowikow1.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/99101_slowikow1_inni_11597_katowice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 32 200 02 10",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://slowikow1.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.231129,
+    "lng": 18.99955,
+    "facebook": "https://www.facebook.com/slowikow1",
+    "embed": false
+  },
+  {
+    "id": "reflex-katowice",
+    "name": "Reflex",
+    "area": "katowice",
+    "address": "ul. Dziewięciu z Wujka 2D, 40-596 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://studiofryzjerskiereflex.blogspot.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 509 132 870",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja +maska algowa",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja + maska algowa+ sonoforeza z ampułką",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mezoterapia bezigłowa+ampułka z koncentratem",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://studiofryzjerskiereflex.blogspot.com/p/oferowane-usugi.html",
+    "sourceUrls": [
+      "http://studiofryzjerskiereflex.blogspot.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.241405,
+    "lng": 18.988768,
+    "facebook": "https://www.facebook.com/359189950899605"
+  },
+  {
+    "id": "dermoteka-kosmetologia-estetyczna-katowice",
+    "name": "DERMOTEKA Kosmetologia Estetyczna",
+    "area": "katowice",
+    "address": "ul. Szarotek 56, 40-748 Katowice",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "http://dermoteka.com.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 728 811 553",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dermoteka.com.pl/",
+      "https://www.instagram.com/dermoteka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.194092,
+    "lng": 18.951576,
+    "facebook": "https://www.facebook.com/dermoteka"
+  },
+  {
+    "id": "perla-beauty-katowice",
+    "name": "Perla Beauty",
+    "area": "katowice",
+    "address": "ul. Zawiszy Czarnego 9, 40-872 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "http://perlabeauty.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 606 686 066",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z malowaniem paznokci (1 kolor)",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Żel na naturalną płytkę",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://perlabeauty.pl/oferta/dlonie-i-stopy",
+    "sourceUrls": [
+      "https://perlabeauty.pl/",
+      "https://www.instagram.com/perlabeauty_katowice"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.277561,
+    "lng": 18.977022,
+    "facebook": "https://www.facebook.com/293748437398377"
+  },
+  {
+    "id": "la-rosa-negra-kosmetologia-estetyczna-katowice",
+    "name": "La Rosa Negra Kosmetologia Estetyczna",
+    "area": "katowice",
+    "address": "ul. Józefowska 46, 40-144 Katowice",
+    "services": [
+      "salon-kosmetyczny",
+      "paznokcie"
+    ],
+    "website": "https://larosanegra-kosmetologia.pl/index.html",
+    "bookingUrl": "https://wpadaj.pl/salon/la-rosa-negra-kosmetologia-laseroterapia/oferta",
+    "bookingPlatform": "other",
+    "phone": "+48 789 055 166",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie manualne twarzy",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny na twarz",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja na twarz",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure podstawowy",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + monofaza",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + hybryda",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://larosanegra-kosmetologia.pl/kosmetologia-katowice-cennik.html",
+    "sourceUrls": [
+      "https://larosanegra-kosmetologia.pl/index.html",
+      "https://www.instagram.com/larosanegra_kosmetologia",
+      "https://www.tiktok.com/@larosanegra_kosmetologia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.279369,
+    "lng": 19.015554,
+    "facebook": "https://www.facebook.com/larosanegrakosmetologia",
+    "embed": true
+  },
+  {
+    "id": "hey-zlotko-katowice",
+    "name": "Hey Zlotko",
+    "area": "katowice",
+    "address": "ul. Generała Zygmunta Waltera-Jankego 47, 40-613 Katowice",
+    "services": [
+      "przedluzanie-rzes"
+    ],
+    "website": "http://heyzlotko.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/105172_hey-zlotko_brwi-i-rzesy_11597_katowice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 737 333 096",
+    "prices": [
+      {
+        "service": "przedluzanie-rzes",
+        "label": "PRZEDŁUŻANIE RZĘS Mega Volume",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://heyzlotko.pl/uslugi-i-cennik/",
+    "sourceUrls": [
+      "https://heyzlotko.pl/",
+      "https://www.instagram.com/salon_heyzlotko"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.217075,
+    "lng": 18.990116,
+    "facebook": "https://www.facebook.com/heyzlotko",
+    "embed": false
+  },
+  {
+    "id": "skinbenefit-katowice",
+    "name": "SkinBenefit Katowice",
+    "area": "katowice",
+    "address": "ul. Wajdy 10, 40-175 Katowice",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://skinbenefit.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 789 474 331",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://skinbenefit.pl/",
+      "https://www.instagram.com/skinbenefit_katowice"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.271538,
+    "lng": 19.036657,
+    "facebook": "https://www.facebook.com/profile.php?id=100090423185911"
+  },
+  {
+    "id": "sense-spa-holistic-katowice",
+    "name": "Sense spa&holistic",
+    "area": "katowice",
+    "address": "ul. Henryka Sienkiewicza 3, 40-031 Katowice",
+    "services": [
+      "paznokcie",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.sense-spa.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/230255_sensespa-holistic_paznokcie_11597_katowice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 600 808 498",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z malowaniem",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg oczyszczająco–odżywczy",
+        "amount": 380,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Oczyszczanie twarzy z maską",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny z maską i pełną pielęgnacją",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sense-spa.pl/cennik/",
+    "sourceUrls": [
+      "https://sense-spa.pl/",
+      "https://www.instagram.com/sense.spa.and.holistic"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.255829,
+    "lng": 19.023115,
+    "facebook": "https://www.facebook.com/117290544649332",
+    "embed": false
+  },
+  {
+    "id": "glow-room-sisters-katowice",
+    "name": "Glow Room Sisters",
+    "area": "katowice",
+    "address": "ul. Armii Krajowej 133, 40-750 Katowice",
+    "services": [
+      "salon-kosmetyczny"
+    ],
+    "website": "https://glowroomsisters.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/119909_glow-room-sisters_medycyna-estetyczna_11597_katowice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 516 378 348",
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Twarz — mezoterapia mikroigłowa",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Hydrate",
+        "amount": 350,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://glowroomsisters.pl/cennik/",
+    "sourceUrls": [
+      "https://glowroomsisters.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.204071,
+    "lng": 18.976398,
+    "facebook": "https://www.facebook.com/glowroomua",
+    "embed": false
+  },
+  {
+    "id": "natural-space-herbal-and-manual-therapy-katowice",
+    "name": "Natural Space Herbal and Manual Therapy",
+    "area": "katowice",
+    "address": "ul. Armii Krajowej 74, 40-653 Katowice",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://naturalspace.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/105128_natural-space-herbal-manual-therapy_medycyna-naturalna_11597_katowice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 795 301 390",
+    "prices": [
+      {
+        "service": "masaz",
+        "label": "Masaż relaksacyjny 60 min",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż gorącymi kamieniami 60 min",
+        "amount": 220,
+        "from": false
+      },
+      {
+        "service": "masaz",
+        "label": "Masaż Ciała Gua Sha 60 min",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż KOBIDO 60 min",
+        "amount": 170,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Masaż kobido + peeling kawitacyjny 90 min",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Kobido z boosterem kolagenowym 75 min",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://naturalspace.pl/cennik.html",
+    "sourceUrls": [
+      "https://naturalspace.pl/",
+      "https://www.instagram.com/naturalspace_therapy"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.210209,
+    "lng": 18.973661,
+    "facebook": "https://www.facebook.com/profile.php?id=100064318651549",
+    "embed": false
+  },
+  {
+    "id": "nail-and-beauty-center-katowice",
+    "name": "Nail and Beauty Center",
+    "area": "katowice",
+    "address": "ul. Henryka Dąbrowskiego 14, 40-032 Katowice",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://nailcenter.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 506 185 711",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure + painting with regular polish",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Corrective manicure with the use of hybrid base coat",
+        "amount": 190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nailcenter.pl/price-list/",
+    "sourceUrls": [
+      "https://nailcenter.pl/",
+      "https://www.instagram.com/gabinetnailcenter"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.255165,
+    "lng": 19.023094,
+    "facebook": "https://www.facebook.com/nbcenter"
+  },
+  {
+    "id": "belike-studio-stylizacji-paznokci-katowice",
+    "name": "BeLike Studio stylizacji paznokci",
+    "area": "katowice",
+    "address": "ul. Barlickiego 5, 40-820 Katowice",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "https://belike.pl/",
+    "bookingUrl": "https://booksy.com/pl-pl/38353_be-like-magdalena-kania_paznokcie_11597_katowice",
+    "bookingPlatform": "booksy",
+    "phone": "+48 694 094 092",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://belike.pl/",
+      "https://www.instagram.com/magda_kania_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.258663,
+    "lng": 18.968933,
+    "facebook": "https://www.facebook.com/belike.nails",
+    "embed": false
+  },
+  {
+    "id": "fairynails-katowice",
+    "name": "FairyNails Katowice",
+    "area": "katowice",
+    "address": "pl. Karola Miarki 6, 40-035 Katowice",
+    "services": [
+      "paznokcie",
+      "masaz"
+    ],
+    "website": "https://fairynails.pl/",
+    "bookingUrl": "https://fairynailskatowice.booksy.com/h",
+    "bookingPlatform": "booksy",
+    "phone": "+48 516 841 716",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure higieniczny",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy lub żelowy na gołą płytkę",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fairynails.pl/",
+    "sourceUrls": [
+      "https://fairynails.pl/",
+      "https://www.instagram.com/fairynailskato",
+      "https://www.tiktok.com/@fairynailskatowice"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.25412,
+    "lng": 19.018198,
+    "facebook": "https://www.facebook.com/fairynailskato",
+    "embed": false
+  },
+  {
+    "id": "madam-glamm-stylizacja-paznokci-katowice",
+    "name": "Madam Glamm Stylizacja Paznokci",
+    "area": "katowice",
+    "address": "ul. Kijowska 55, 50-754 Katowice",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://madamglamm.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 602 678 049",
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Przedłużenie paznokci żel -kolor",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "paznokcie",
+        "label": "Utwardzenie naturalnych paznokci żelem -kolor",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy -kolor",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://madamglamm.pl/",
+    "sourceUrls": [
+      "https://madamglamm.pl/",
+      "https://www.instagram.com/madamglamm"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.234367,
+    "lng": 18.961922,
+    "facebook": "https://www.facebook.com/Madam-Glamm-Stylizacja-Paznokci-Monika-Markiewicz-219639335293836"
+  },
+  {
+    "id": "chmury-manicure-pedicure-katowice",
+    "name": "Chmury Manicure Pedicure",
+    "area": "katowice",
+    "address": "ul. Jana III Sobieskiego 11, 40-082 Katowice",
+    "services": [
+      "paznokcie"
+    ],
+    "website": "http://www.chmury.eu/",
+    "bookingUrl": "https://chmury.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny bez malowania",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure klasyczny z malowaniem",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "paznokcie",
+        "label": "Manicure hybrydowy",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://chmury.eu/cennik/",
+    "sourceUrls": [
+      "https://chmury.eu/",
+      "https://www.instagram.com/salon_chmury"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.261459,
+    "lng": 19.011366,
+    "facebook": "https://www.facebook.com/salonchmury",
+    "embed": false
+  },
+  {
+    "id": "mindful-massage-and-body-art-katowice",
+    "name": "Mindful Massage and Body Art",
+    "area": "katowice",
+    "address": "ul. Kaskady 71a, 40-748 Katowice",
+    "services": [
+      "masaz",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.mindful.org.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 664 051 651",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mindful.org.pl/",
+      "https://www.instagram.com/mindful_dayspa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.174011,
+    "lng": 18.945869,
+    "facebook": "https://www.facebook.com/MindfulmassageMK"
+  },
+  {
+    "id": "balans-studio-masazu-katowice",
+    "name": "Balans Studio Masażu",
+    "area": "katowice",
+    "address": "ul. Graniczna 61B, 40-018 Katowice",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.balans.katowice.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 722 340 244",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://balans.katowice.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.248383,
+    "lng": 19.035057,
+    "facebook": "https://www.facebook.com/997646786941112"
+  },
+  {
+    "id": "thai-pan-oriental-touch-katowice",
+    "name": "Thai Pan Oriental Touch",
+    "area": "katowice",
+    "address": "ul. Henryka Mikołaja Góreckiego 13, 40-206 Katowice",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://thai-pan.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 537 700 220",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thai-pan.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.266037,
+    "lng": 19.034109,
+    "facebook": "https://www.facebook.com/thaipan.polska"
+  },
+  {
+    "id": "saya-spa-katowice",
+    "name": "Saya Spa",
+    "area": "katowice",
+    "address": "ul. Poleska 6, 40-733 Katowice",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.sayaspa.pl/",
+    "bookingUrl": "https://sayaspa.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": "+48 535 781 909",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sayaspa.pl/",
+      "https://www.instagram.com/saya_spa_katowice"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.222977,
+    "lng": 18.968712,
+    "facebook": "https://www.facebook.com/saya.katowice",
+    "embed": false
+  },
+  {
+    "id": "m-a-ukochana-katowice",
+    "name": "M.A. Ukochana",
+    "area": "katowice",
+    "address": "ul. Tadeusza Kościuszki 38/14, 40-048 Katowice",
+    "services": [
+      "masaz"
+    ],
+    "website": "https://maukochana.pl/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+48 789 560 141",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://maukochana.pl/",
+      "https://www.instagram.com/m.a._ukochana"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.252647,
+    "lng": 19.016134,
+    "facebook": "https://www.facebook.com/m.a.ukochana"
+  },
+  {
+    "id": "kopalnia-relaksu-katowice",
+    "name": "Kopalnia Relaksu",
+    "area": "katowice",
+    "address": "ul. Warszawska 21, 40-009 Katowice",
+    "services": [
+      "masaz"
+    ],
+    "website": "http://www.kopalniarelaksu.pl/",
+    "bookingUrl": "https://kopalniarelaksu21.booksy.com/a/",
+    "bookingPlatform": "booksy",
+    "phone": "+48 534 899 729",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kopalniarelaksu.pl/",
+      "https://www.instagram.com/kopalnia.relaksu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.258404,
+    "lng": 19.026726,
+    "facebook": "https://www.facebook.com/p/Kopalnia-Relaksu-Salon-Masa%C5%BCu-100092373020847",
+    "embed": false
+  },
+  {
+    "id": "przedluzanie-i-zageszczanie-rzes-perfecteye-katowice",
+    "name": "Przedłużanie i zagęszczanie rzęs Perfecteye",
+    "area": "katowice",
+    "address": "ul. Tadeusza Kościuszki 180, 40-524 Katowice",
+    "services": [
+      "przedluzanie-rzes",
+      "salon-kosmetyczny"
+    ],
+    "website": "http://www.perfecteye.pl/",
+    "bookingUrl": "https://perfecteye.booksy.com",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Mikrodermabrazja",
+        "amount": 190,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Zabieg bankietowy",
+        "amount": 235,
+        "from": true
+      },
+      {
+        "service": "salon-kosmetyczny",
+        "label": "Peeling kawitacyjny + sonoforeza",
+        "amount": 235,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.perfecteye.pl/cennik",
+    "sourceUrls": [
+      "https://www.perfecteye.pl/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.231285,
+    "lng": 18.997471,
+    "facebook": "https://www.facebook.com/214452428574413",
+    "embed": false
+  }
+]
