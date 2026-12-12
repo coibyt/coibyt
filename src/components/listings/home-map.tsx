@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { plSalons } from "@/lib/listings/intro";
+import { csSalons, plSalons } from "@/lib/listings/intro";
 import dynamic from "next/dynamic";
 import { Link } from "@/i18n/navigation";
 import type { MapBusiness, MapPin } from "@/components/search-map";
@@ -90,6 +90,17 @@ const T = {
     other: "Inne kraje", area: "Miejsce", allAreas: "Wszystkie dzielnice",
     salons: (n: number) => `${n} ${plSalons(n)}`,
   },
+  cs: {
+    eyebrow: "Mapa VaraaAi",
+    title: "Najděte salon ve svém okolí",
+    sub: "Všechny salony na mapě i s cenami. Klepněte na salon, prohlédněte si ho a objednejte se.",
+    near: "V okolí",
+    locating: "Zjišťujeme vaši polohu…",
+    denied: "Polohu se nepodařilo zjistit. Povolte ji v prohlížeči.",
+    list: "Zobrazit seznam",
+    other: "Další země", area: "Místo", allAreas: "Všechny čtvrti",
+    salons: (n: number) => `${n} ${csSalons(n)}`,
+  },
 } as const;
 
 function km(a: [number, number], b: [number, number]) {
@@ -113,7 +124,7 @@ export function HomeMap({
   /** The visitor's country: its regions come first, other countries below. */
   country: string | null;
 }) {
-  const lang = locale === "fi" || locale === "en" || locale === "de" || locale === "pl" ? locale : "vi";
+  const lang = locale === "fi" || locale === "en" || locale === "de" || locale === "pl" || locale === "cs" ? locale : "vi";
   const t = T[lang];
   const [city, setCity] = useState(cities.find((c) => c.market === initial)?.market ?? cities[0]?.market);
   const [visible, setVisible] = useState(false);

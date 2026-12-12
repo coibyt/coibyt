@@ -1,10 +1,11 @@
 import type { Country, Lang } from "./index";
 
 export const COUNTRY_NAME: Record<Country, Record<Lang, string>> = {
-  FI: { fi: "Suomi", en: "Finland", vi: "Phần Lan", de: "Finnland", pl: "Finlandia" },
-  VN: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam", de: "Vietnam", pl: "Wietnam" },
-  DE: { fi: "Saksa", en: "Germany", vi: "Đức", de: "Deutschland", pl: "Niemcy" },
-  PL: { fi: "Puola", en: "Poland", vi: "Ba Lan", de: "Polen", pl: "Polska" },
+  FI: { fi: "Suomi", en: "Finland", vi: "Phần Lan", de: "Finnland", pl: "Finlandia", cs: "Finsko" },
+  VN: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam", de: "Vietnam", pl: "Wietnam", cs: "Vietnam" },
+  DE: { fi: "Saksa", en: "Germany", vi: "Đức", de: "Deutschland", pl: "Niemcy", cs: "Německo" },
+  PL: { fi: "Puola", en: "Poland", vi: "Ba Lan", de: "Polen", pl: "Polska", cs: "Polsko" },
+  CZ: { fi: "Tšekki", en: "Czech Republic", vi: "Cộng hòa Séc", de: "Tschechien", pl: "Czechy", cs: "Česko" },
 };
 
 // Which province, region or state each directory city belongs to, for the area
@@ -83,6 +84,21 @@ const CITIES: Record<string, string[]> = {
   "Warmińsko-Mazurskie": ["olsztyn", "elblag"],
   Lubuskie: ["zielona-gora", "gorzow-wielkopolski"],
   Opolskie: ["opole"],
+  // Czech Republic
+  Praha: ["praha"],
+  "Středočeský kraj": ["kladno", "mlada-boleslav", "pribram", "kolin", "kutna-hora", "beroun", "melnik", "ricany"],
+  "Jihočeský kraj": ["ceske-budejovice", "tabor", "pisek", "strakonice", "jindrichuv-hradec"],
+  "Plzeňský kraj": ["plzen", "klatovy"],
+  "Karlovarský kraj": ["karlovy-vary", "cheb", "sokolov"],
+  "Ústecký kraj": ["usti-nad-labem", "most", "teplice", "chomutov", "decin", "litomerice"],
+  "Liberecký kraj": ["liberec", "jablonec-nad-nisou", "ceska-lipa"],
+  "Královéhradecký kraj": ["hradec-kralove", "trutnov", "nachod"],
+  "Pardubický kraj": ["pardubice", "chrudim"],
+  "Kraj Vysočina": ["jihlava", "trebic", "havlickuv-brod", "zdar-nad-sazavou"],
+  "Jihomoravský kraj": ["brno", "znojmo", "breclav", "hodonin", "vyskov", "blansko"],
+  "Olomoucký kraj": ["olomouc", "prostejov", "prerov", "sumperk"],
+  "Zlínský kraj": ["zlin", "kromeriz", "vsetin", "uherske-hradiste", "valasske-mezirici"],
+  "Moravskoslezský kraj": ["ostrava", "havirov", "opava", "frydek-mistek", "karvina", "trinec", "novy-jicin", "krnov"],
 };
 
 /** City slug → region name. */

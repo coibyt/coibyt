@@ -1,0 +1,404 @@
+[
+  {
+    "id": "2m-vlasove-studio-jablonec-nad-nisou",
+    "name": "2M Vlasové studio",
+    "area": "jablonec-nad-nisou",
+    "address": "Dvorská 4954/7, 466 01 Jablonec nad Nisou",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.2mvlasovestudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 045 540",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://2mvlasovestudio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.722416,
+    "lng": 15.169653,
+    "facebook": "https://www.facebook.com/profile.php?id=100084263340111"
+  },
+  {
+    "id": "kadernice-marketa-jablonec-nad-nisou",
+    "name": "Kadeřnice Markéta",
+    "area": "jablonec-nad-nisou",
+    "address": "Soukenná 984/9, 466 01 Jablonec nad Nisou",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://kadernictvimarketa.subrinaprof.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Stříhání vlasů s foukanou",
+        "amount": 390,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení odrostů (do 3cm)",
+        "amount": 740,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení celých vlasů",
+        "amount": 780,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://kadernictvimarketa.subrinaprof.cz/",
+    "sourceUrls": [
+      "http://kadernictvimarketa.subrinaprof.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.722672,
+    "lng": 15.169392,
+    "facebook": "https://www.facebook.com/kadernicejablonec"
+  },
+  {
+    "id": "phenomenal-barber-jablonec-jablonec-nad-nisou",
+    "name": "Phenomenal Barber Jablonec",
+    "area": "jablonec-nad-nisou",
+    "address": "Antonína Chvojky 6 – 8, 466 01 Jablonec nad Nisou",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.phenomenal.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 616 841",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://phenomenal.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.723404,
+    "lng": 15.171292,
+    "facebook": "https://www.facebook.com/373892270002591"
+  },
+  {
+    "id": "tony-s-barbershop-jablonec-nad-nisou",
+    "name": "Tony's Barbershop",
+    "area": "jablonec-nad-nisou",
+    "address": "Poštovní 9, 466 01 Jablonec nad Nisou",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.tonysbarbershop.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 003 849",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Střih vlasů",
+        "amount": 420,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih vlasů",
+        "amount": 420,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tonysbarbershop.cz/",
+    "sourceUrls": [
+      "https://tonysbarbershop.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.723965,
+    "lng": 15.166337,
+    "facebook": "https://www.facebook.com/105533328843447"
+  },
+  {
+    "id": "salon-boho-jablonec-nad-nisou",
+    "name": "Salón BOHO",
+    "area": "jablonec-nad-nisou",
+    "address": "Polní 3369/12, 466 01 Jablonec nad Nisou",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://salonboho.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 770 295",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonboho.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.727551,
+    "lng": 15.158346,
+    "facebook": "https://www.facebook.com/profile.php?id=100069427267563"
+  },
+  {
+    "id": "zenzen-jablonec-nad-nisou",
+    "name": "ZenZen",
+    "area": "jablonec-nad-nisou",
+    "address": "Palackého 1766/4, 466 01 Jablonec nad Nisou",
+    "services": [
+      "manikura",
+      "masaze",
+      "liceni"
+    ],
+    "website": "http://www.zenzen.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 685 550",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra pro přírodní nehty",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Gellak",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "CND Shellac",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Líčení slavnostní",
+        "amount": 800,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Líčení svatební",
+        "amount": 800,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://zenzen.cz/cenik/",
+    "sourceUrls": [
+      "http://zenzen.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.728615,
+    "lng": 15.170593,
+    "facebook": "https://www.facebook.com/zenzencz"
+  },
+  {
+    "id": "studio-relaxace-jablonec-jablonec-nad-nisou",
+    "name": "Studio Relaxace Jablonec",
+    "area": "jablonec-nad-nisou",
+    "address": "Komenského 4847/15, 466 01 Jablonec nad Nisou",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://relaxacestudio.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 823 145",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://relaxacestudio.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.723629,
+    "lng": 15.16892,
+    "facebook": "https://www.facebook.com/1843300425895449"
+  },
+  {
+    "id": "studio-lucie-jablonec-nad-nisou",
+    "name": "Studio Lucie",
+    "area": "jablonec-nad-nisou",
+    "address": "Pražská 139, 468 01 Jablonec nad Nisou",
+    "services": [
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://www.lucie-studio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Přírodní manikúra",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "P-shine",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Gellak",
+        "amount": 570,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.lucie-studio.cz/kontakt.html",
+    "sourceUrls": [
+      "http://www.lucie-studio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.707245,
+    "lng": 15.177283,
+    "facebook": "https://www.facebook.com/luciestudiojbc"
+  },
+  {
+    "id": "nehtove-studio-veronika-jablonec-nad-nisou",
+    "name": "Nehtové Studio Veronika",
+    "area": "jablonec-nad-nisou",
+    "address": "Československé armády 106/13, 466 05 Jablonec nad Nisou",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.nehty-veronika.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nehty-veronika.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.743801,
+    "lng": 15.153382,
+    "facebook": "https://www.facebook.com/215031515333566"
+  },
+  {
+    "id": "japedik-jablonec-nad-nisou",
+    "name": "JaPedik",
+    "area": "jablonec-nad-nisou",
+    "address": "Saskova 2103/52, 466 01 Jablonec nad Nisou",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.japedik.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 419 105",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.japedik.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.730518,
+    "lng": 15.171486,
+    "facebook": "https://www.facebook.com/JaPedik-109681040571981"
+  },
+  {
+    "id": "lashes-studio-am-jablonec-nad-nisou",
+    "name": "Lashes Studio AM",
+    "area": "jablonec-nad-nisou",
+    "address": "Saskova 52, 460 01 Jablonec nad Nisou",
+    "services": [
+      "prodlouzeni-ras"
+    ],
+    "website": "https://www.am-studio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 550 777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.am-studio.cz/",
+      "https://www.instagram.com/lashes.studio.am"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.730484,
+    "lng": 15.171583,
+    "facebook": "https://www.facebook.com/426263261442754"
+  },
+  {
+    "id": "bright-salon-jablonec-nad-nisou",
+    "name": "Bright salon",
+    "area": "jablonec-nad-nisou",
+    "address": "Emilie Floriánové 810/2, 466 01 Jablonec nad Nisou",
+    "services": [
+      "prodlouzeni-ras",
+      "kosmetika"
+    ],
+    "website": "https://www.brightsalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 732 225 160",
+    "prices": [
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Řasa na řasu (1:1)",
+        "amount": 1100,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Hybrid řasy",
+        "amount": 1200,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Prodloužené řasy 1:1 💛 💵",
+        "amount": 600,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Základní kosmetické ošetření 90 min",
+        "amount": 1000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.brightsalon.cz/cenik/",
+    "sourceUrls": [
+      "https://www.brightsalon.cz/",
+      "https://www.instagram.com/bright_salon_elis"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.725266,
+    "lng": 15.17205,
+    "facebook": "https://www.facebook.com/profile.php?id=61559939390335"
+  },
+  {
+    "id": "naliceno-jablonec-nad-nisou",
+    "name": "Nalíčeno",
+    "area": "jablonec-nad-nisou",
+    "address": "Dvorská 9, 466 01 Jablonec nad Nisou",
+    "services": [
+      "liceni"
+    ],
+    "website": "https://www.naliceno.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 142 994",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.naliceno.cz/",
+      "https://www.instagram.com/naliceno_kaja_cermakova"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.72237,
+    "lng": 15.169259,
+    "facebook": "https://www.facebook.com/profile.php?id=61554749791917"
+  }
+]

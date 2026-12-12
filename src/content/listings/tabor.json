@@ -1,0 +1,298 @@
+[
+  {
+    "id": "effe-collective-tabor",
+    "name": "Effe Collective",
+    "area": "tabor",
+    "address": "Kotnovská 132, 390 01 Tábor",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.effecollective.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 033 627",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.effecollective.cz/",
+      "https://www.instagram.com/effecollective.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.412201,
+    "lng": 14.656908,
+    "facebook": "https://www.facebook.com/1957468584524178"
+  },
+  {
+    "id": "artemis-tabor",
+    "name": "Artemis",
+    "area": "tabor",
+    "address": "Vančurova 2904, 390 01 Tábor",
+    "services": [
+      "prodlouzeni-ras",
+      "kadernictvi",
+      "kosmetika"
+    ],
+    "website": "http://www.artemis-beauty.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 614 451",
+    "prices": [
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Prodloužení řas metodou UV",
+        "amount": 2500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.artemis-beauty.cz/ceny/",
+    "sourceUrls": [
+      "https://www.artemis-beauty.cz/",
+      "https://www.instagram.com/artemis__beauty__salon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.413181,
+    "lng": 14.665678,
+    "facebook": "https://www.facebook.com/ArtemisBeautysalonTabor"
+  },
+  {
+    "id": "salon-mon-cheri-tabor",
+    "name": "Salón Mon Chéri",
+    "area": "tabor",
+    "address": "Bílkova 1238, 390 02 Tábor",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.salonmoncheri.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 728 885 337",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonmoncheri.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.411369,
+    "lng": 14.675229,
+    "facebook": "https://www.facebook.com/kosmetikaMONCHERI"
+  },
+  {
+    "id": "kosmeticky-salon-visage-unique-tabor",
+    "name": "Kosmetický salon Visage Unique",
+    "area": "tabor",
+    "address": "Roháčova 639/18, 390 02 Tábor",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://visageunique.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 064 411",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://visageunique.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.413185,
+    "lng": 14.671074,
+    "facebook": "https://www.facebook.com/kosmetikavu"
+  },
+  {
+    "id": "salon-krasy-tabor",
+    "name": "Salon krásy Tábor",
+    "area": "tabor",
+    "address": "U Lípy 64, 390 01 Tábor",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://www.salonkrasytabor.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 549 401",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra",
+        "amount": 490,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Gel-lak ( Booster collor- Platinum )",
+        "amount": 690,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonkrasytabor.cz/pedikura/",
+    "sourceUrls": [
+      "https://www.salonkrasytabor.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.408775,
+    "lng": 14.657898,
+    "facebook": "https://www.facebook.com/194462467231577"
+  },
+  {
+    "id": "katka-beauty-tabor",
+    "name": "Katka Beauty",
+    "area": "tabor",
+    "address": "Smetanova 561, 390 02 Tábor",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://katka-beauty.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.katka-beauty.cz/",
+      "https://www.instagram.com/katka.beauty"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.413456,
+    "lng": 14.672289,
+    "facebook": "https://www.facebook.com/KatkaBeautyTabor"
+  },
+  {
+    "id": "pure-glow-tabor",
+    "name": "Pure Glow",
+    "area": "tabor",
+    "address": "Budějovická 805/37, 390 02 Tábor",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.pureglow.cz/",
+    "bookingUrl": "https://www.notino.cz/salony/pure-glow-kosmeticky-salon_1/",
+    "bookingPlatform": "notino",
+    "phone": "+420 739 304 722",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling Carelika",
+        "amount": 1500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pureglow.cz/",
+    "sourceUrls": [
+      "https://pureglow.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.411026,
+    "lng": 14.672452,
+    "facebook": "https://www.facebook.com/pureglowkosmetickysalon",
+    "embed": false
+  },
+  {
+    "id": "studio-elodie-tabor",
+    "name": "Studio Elodie",
+    "area": "tabor",
+    "address": "Vožická 3176, 390 02 Tábor",
+    "services": [
+      "manikura",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.studioelodie.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 724 471 901",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studioelodie.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.414349,
+    "lng": 14.683608,
+    "facebook": "https://www.facebook.com/383228328396250"
+  },
+  {
+    "id": "kade-vas-rodinny-kadernik-tabor",
+    "name": "KADE - Váš Rodinný Kadeřník",
+    "area": "tabor",
+    "address": "Erbenova 566/3, 390 02 Tábor",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.mojekade.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 732 924 628",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Zesvětlující techniky & střih",
+        "amount": 1150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.mojekade.cz/cenik-kadernictvi",
+    "sourceUrls": [
+      "https://www.mojekade.cz/",
+      "https://www.instagram.com/kade_vasrodinnykadernik"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.413033,
+    "lng": 14.67237,
+    "facebook": "https://www.facebook.com/KADE-V%C3%A1%C5%A1-Rodinn%C3%BD-Kade%C5%99n%C3%ADk-148216162701225"
+  },
+  {
+    "id": "thajske-masaze-ban-thai-tabor",
+    "name": "Thajské masáže Ban Thai",
+    "area": "tabor",
+    "address": "Budějovická 1097/11, 390 02 Tábor",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.banthaimassage.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 722 907 979",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.banthaimassage.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.411823,
+    "lng": 14.668216,
+    "facebook": "https://www.facebook.com/101545947946461"
+  },
+  {
+    "id": "masazni-studio-vv-tabor",
+    "name": "Masážní studio VV",
+    "area": "tabor",
+    "address": "9. května 678, 390 02 Tábor",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.studiovv.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 252 655",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Masáž celého těla 90 min",
+        "amount": 1700,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiovv.cz/",
+    "sourceUrls": [
+      "https://www.studiovv.cz/",
+      "https://www.instagram.com/masazni_studiovv"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.412537,
+    "lng": 14.670778,
+    "facebook": "https://www.facebook.com/studiovv.cz"
+  }
+]

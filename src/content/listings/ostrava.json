@@ -1,0 +1,1841 @@
+[
+  {
+    "id": "old-new-town-barbershop-ostrava",
+    "name": "Old & New Town Barbershop Ostrava",
+    "area": "ostrava",
+    "address": "S. K. Neumanna 608, 702 00 Ostrava",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.oldtownbarbershop.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 025 085",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.oldtownbarbershop.cz/",
+      "https://www.instagram.com/oldtownbarbershop.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.838131,
+    "lng": 18.285576,
+    "facebook": "https://www.facebook.com/oldtownbarbershopostrava"
+  },
+  {
+    "id": "grease-barbershop-ostrava",
+    "name": "Grease Barbershop",
+    "area": "ostrava",
+    "address": "17. listopadu 676/46, 708 00 Ostrava",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://greasebarbershop.cz/",
+    "bookingUrl": "https://booking.reservanto.cz/Modal/?id=14875&seg=3",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 704 196 874",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 580,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://greasebarbershop.cz/cenik/",
+    "sourceUrls": [
+      "https://greasebarbershop.cz/",
+      "https://www.instagram.com/grease_barbershop",
+      "https://www.tiktok.com/@grease_barbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.831497,
+    "lng": 18.164825,
+    "facebook": "https://www.facebook.com/greasebarber",
+    "embed": true
+  },
+  {
+    "id": "champions-barber-shop-ostrava",
+    "name": "Champions Barber Shop Ostrava",
+    "area": "ostrava",
+    "address": "Stodolní 835/17, 702 00 Ostrava",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.championsbarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 735 152 898",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.championsbarber.cz/",
+      "https://www.instagram.com/champions.barber.shop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.835285,
+    "lng": 18.28356,
+    "facebook": "https://www.facebook.com/781182728887418"
+  },
+  {
+    "id": "ambassador-barbers-ostrava",
+    "name": "Ambassador Barbers Ostrava",
+    "area": "ostrava",
+    "address": "Na Hradbách 546/8, 702 00 Ostrava",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.ambassadorbarbers.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 193 131",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Stříhání",
+        "amount": 280,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ambassadorbarbers.cz/",
+    "sourceUrls": [
+      "https://www.ambassadorbarbers.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.83725,
+    "lng": 18.29262,
+    "facebook": "https://www.facebook.com/ambassadorostrava"
+  },
+  {
+    "id": "alessandro-barbershop-ostrava",
+    "name": "Alessandro Barbershop",
+    "area": "ostrava",
+    "address": "Jugoslávská 40, 700 30 Ostrava",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://alessandrobarbershop.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 271 961",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih (Haircut)",
+        "amount": 650,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://alessandrobarbershop.cz/",
+    "sourceUrls": [
+      "https://alessandrobarbershop.cz/",
+      "https://www.instagram.com/alessandrobarbershop23"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.804901,
+    "lng": 18.241156,
+    "facebook": "https://www.facebook.com/Alessandrobarbershop23"
+  },
+  {
+    "id": "marcello-barbershop-ostrava",
+    "name": "Marcello barbershop",
+    "area": "ostrava",
+    "address": "Alšovo nám. 688/7, 708 00 Ostrava",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://www.marcellobarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 720 977 211",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Střih",
+        "amount": 560,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Haircut pánský střih",
+        "amount": 560,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih",
+        "amount": 560,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.marcellobarber.cz/",
+    "sourceUrls": [
+      "https://www.marcellobarber.cz/",
+      "https://www.instagram.com/marcello_barberis"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.830421,
+    "lng": 18.168734,
+    "facebook": "https://www.facebook.com/103127414775006"
+  },
+  {
+    "id": "holly-pansky-salon-ostrava",
+    "name": "HOLLY pánský salon",
+    "area": "ostrava",
+    "address": "Hornopolní 933/36, 702 00 Ostrava",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.hollypanskysalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 728 680 257",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih (cca 60 min)",
+        "amount": 620,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hollypanskysalon.cz/cenik/",
+    "sourceUrls": [
+      "https://www.hollypanskysalon.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.83606,
+    "lng": 18.277231,
+    "facebook": "https://www.facebook.com/hollypanskysalon"
+  },
+  {
+    "id": "dream-men-ostrava",
+    "name": "Dream men",
+    "area": "ostrava",
+    "address": "U Stadiónu 5, 702 00 Ostrava",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://dream-men.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 659 997",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dream-men.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.835423,
+    "lng": 18.266497,
+    "facebook": "https://www.facebook.com/212182358934157"
+  },
+  {
+    "id": "strihneme-si-ostrava",
+    "name": "Střihneme si",
+    "area": "ostrava",
+    "address": "Lvovská 2187/9, 708 00 Ostrava",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.strihnemesi.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 792 333 756",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.strihnemesi.cz/",
+      "https://www.instagram.com/strihnemesi"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.837326,
+    "lng": 18.18808,
+    "facebook": "https://www.facebook.com/St%C5%99ihneme-si-2238579319744100"
+  },
+  {
+    "id": "realcutz-barbershop-ostrava",
+    "name": "REALcutz. Barbershop",
+    "area": "ostrava",
+    "address": "Purkyňova 787/6, 702 00 Ostrava",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://realcutzbarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 771 169 190",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.realcutzbarber.cz/",
+      "https://www.instagram.com/realcutz.barbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.835827,
+    "lng": 18.290277,
+    "facebook": "https://www.facebook.com/p/Realcutz-barbershop-61573954174480"
+  },
+  {
+    "id": "profil-barbershop-ostrava",
+    "name": "PROFIL Barbershop",
+    "area": "ostrava",
+    "address": "Janáčkova 1813/6, 702 00 Ostrava",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://profilbarbershop.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 313 084",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 600,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://profilbarbershop.cz/",
+    "sourceUrls": [
+      "https://profilbarbershop.cz/",
+      "https://www.instagram.com/profilbarbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.837166,
+    "lng": 18.284458,
+    "facebook": "https://www.facebook.com/821485684377121"
+  },
+  {
+    "id": "syndicut-barbershop-n-01-ostrava",
+    "name": "Syndicut Barbershop N.01",
+    "area": "ostrava",
+    "address": "Rodimcevova 25, 700 30 Ostrava",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://www.syndicutbarbers.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 721 001 533",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.syndicutbarbers.cz/",
+      "https://www.instagram.com/syndicutbarbershops"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.792377,
+    "lng": 18.238363,
+    "facebook": "https://www.facebook.com/syndicutbarbershops"
+  },
+  {
+    "id": "upper-cuts-ostrava",
+    "name": "Upper/cuts",
+    "area": "ostrava",
+    "address": "Na Hradbách 120/2, 702 00 Ostrava",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://uppercuts.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 735 008 941",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Stříhání vlasů",
+        "amount": 650,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://uppercuts.cz/",
+    "sourceUrls": [
+      "https://uppercuts.cz/",
+      "https://www.instagram.com/uppercuts_ostrava"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.836876,
+    "lng": 18.291534,
+    "facebook": "https://www.facebook.com/936894632831069"
+  },
+  {
+    "id": "arth-studio-ostrava",
+    "name": "ARTH.studio",
+    "area": "ostrava",
+    "address": "Sokolská třída 352/112, 702 00 Ostrava",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://arthstudio.cz/",
+    "bookingUrl": "https://noona.app/arthstudio/book",
+    "bookingPlatform": "noona",
+    "phone": "+420 735 008 177",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.arthstudio.cz/",
+      "https://www.instagram.com/arth.hair"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.851879,
+    "lng": 18.278,
+    "facebook": "https://www.facebook.com/profile.php?id=61579580177103",
+    "embed": true
+  },
+  {
+    "id": "relax-days-ostrava",
+    "name": "Relax Days Ostrava",
+    "area": "ostrava",
+    "address": "Zkrácená 2703/84, 700 30 Ostrava",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "https://www.relaxdays.cz/ostrava",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 629 153",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Relaxační masáž 50 min",
+        "amount": 1150,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Havajská masáž 50 min",
+        "amount": 1150,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Sportovní masáž 50 min",
+        "amount": 1150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.relaxdays.cz/cenik-ostrava",
+    "sourceUrls": [
+      "https://www.relaxdays.cz/ostrava"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.803181,
+    "lng": 18.251287,
+    "facebook": "https://www.facebook.com/325337894270005"
+  },
+  {
+    "id": "salon-style-ostrava",
+    "name": "Salon Style",
+    "area": "ostrava",
+    "address": "Vítkovická 3080/10, 702 00 Ostrava",
+    "services": [
+      "prodlouzeni-ras",
+      "manikura"
+    ],
+    "website": "http://www.salonstyleostrava.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon-style.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.829964,
+    "lng": 18.277454,
+    "facebook": "https://www.facebook.com/416254188477277"
+  },
+  {
+    "id": "dermaandrea-ostrava",
+    "name": "DermaAndrea",
+    "area": "ostrava",
+    "address": "Alžírská 1539, 708 00 Ostrava",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.dermaandrea.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 208 839",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dermaandrea.cz/",
+      "https://www.instagram.com/dermaandrea"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.823353,
+    "lng": 18.189804,
+    "facebook": "https://www.facebook.com/KosmetikaAP"
+  },
+  {
+    "id": "salon-p-m-ostrava",
+    "name": "Salon P.M",
+    "area": "ostrava",
+    "address": "28. října 220/51, 702 00 Ostrava",
+    "services": [
+      "manikura",
+      "kadernictvi",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.salon-ostrava.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 323 211",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra Komfort – Manikúra Péče s peelingem",
+        "amount": 810,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra Wellness – Manikúra Regenerace rukou",
+        "amount": 1200,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih – foukaná + styling – Kadeřnictví",
+        "amount": 800,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení – střih – foukaná + styling – Kadeřnictví",
+        "amount": 1600,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melírovací techniky – balayage – Kadeřnictví",
+        "amount": 2400,
+        "from": true
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetika Basic (60 min)",
+        "amount": 990,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetika Luxury (90 min)",
+        "amount": 1390,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salon-ostrava.cz/cenik/",
+    "sourceUrls": [
+      "https://salon-ostrava.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.833599,
+    "lng": 18.29048,
+    "facebook": "https://www.facebook.com/salon.pedikury.manikury"
+  },
+  {
+    "id": "studio-krasa-a-zdravi-ostrava",
+    "name": "Studio krása a zdraví",
+    "area": "ostrava",
+    "address": "Bratří Sedláčků 302/30, 721 00 Ostrava",
+    "services": [
+      "kosmetika",
+      "kadernictvi",
+      "masaze"
+    ],
+    "website": "http://studiokrasaazdravi.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 719 707",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kompletní kosmetika",
+        "amount": 1100,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí a foukaná",
+        "amount": 350,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva",
+        "amount": 750,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melír",
+        "amount": 800,
+        "from": true
+      },
+      {
+        "service": "masaze",
+        "label": "Celková relaxační klasická masáž | 90min",
+        "amount": 1500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiokrasaazdravi.cz/",
+    "sourceUrls": [
+      "https://studiokrasaazdravi.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.814148,
+    "lng": 18.200375
+  },
+  {
+    "id": "vipbody-ostrava",
+    "name": "Vipbody",
+    "area": "ostrava",
+    "address": "Hasičská 551/52, 700 30 Ostrava",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://vipbody.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 723 304",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://vipbody.cz/",
+      "https://www.instagram.com/vipbodyostrava"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.792374,
+    "lng": 18.260031,
+    "facebook": "https://www.facebook.com/vipbodyostrava"
+  },
+  {
+    "id": "studio-karin-ostrava",
+    "name": "Studio Karin",
+    "area": "ostrava",
+    "address": "Dvořákova 2, 702 00 Ostrava",
+    "services": [
+      "kadernictvi",
+      "manikura"
+    ],
+    "website": "http://www.studio-karin.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 668 927",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 600,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih základní",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Foukání vlasů, vlny, žehlení",
+        "amount": 400,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://studio-karin.cz/",
+    "sourceUrls": [
+      "https://studio-karin.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.837978,
+    "lng": 18.287989,
+    "facebook": "https://www.facebook.com/516566968399680"
+  },
+  {
+    "id": "janca-studio-ostrava",
+    "name": "Janča Studio",
+    "area": "ostrava",
+    "address": "Alžírská 20, 708 00 Ostrava",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.jancastudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 362 818",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Shellac ruce60 min",
+        "amount": 720,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra30 min",
+        "amount": 350,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jancastudio.cz/cenik",
+    "sourceUrls": [
+      "https://www.jancastudio.cz/",
+      "https://www.instagram.com/janca.studio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.823566,
+    "lng": 18.190325,
+    "facebook": "https://www.facebook.com/jancastudio"
+  },
+  {
+    "id": "studio-nian-ostrava",
+    "name": "Studio NIAN",
+    "area": "ostrava",
+    "address": "Generála Janka 1159/7, 709 00 Ostrava",
+    "services": [
+      "manikura",
+      "kosmetika"
+    ],
+    "website": "http://www.nian.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 253 094",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nian.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.833424,
+    "lng": 18.260971,
+    "facebook": "https://www.facebook.com/profile.php?id=100063813182298"
+  },
+  {
+    "id": "salon-krasy-hanah-ostrava",
+    "name": "Salon krásy Hanah",
+    "area": "ostrava",
+    "address": "Velflíkova 285, 700 30 Ostrava",
+    "services": [
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://salonhanah.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 729 090",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonhanah.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.794388,
+    "lng": 18.261713,
+    "facebook": "https://www.facebook.com/455288831218369"
+  },
+  {
+    "id": "studio-esteticke-kosmetiky-ostrava",
+    "name": "Studio estetické kosmetiky",
+    "area": "ostrava",
+    "address": "Bohumíra Četyny 3025, 700 30 Ostrava",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.studioestetickekosmetiky.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 214 308",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studioestetickekosmetiky.cz/",
+      "https://www.instagram.com/studio.esteticke.kosmetiky"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.779232,
+    "lng": 18.250443,
+    "facebook": "https://www.facebook.com/StudioEstetickeKosmetiky"
+  },
+  {
+    "id": "salon-me-ostrava",
+    "name": "Salon ME",
+    "area": "ostrava",
+    "address": "Opavská 774/91, 708 00 Ostrava",
+    "services": [
+      "manikura"
+    ],
+    "website": "https://salonme.cz/",
+    "bookingUrl": "https://vlasove-studio-me.reservio.com/booking",
+    "bookingPlatform": "reservio",
+    "phone": "+420 604 776 281",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonme.cz/",
+      "https://www.instagram.com/_salon_me_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.83416,
+    "lng": 18.168547,
+    "facebook": "https://www.facebook.com/483214638197849",
+    "embed": false
+  },
+  {
+    "id": "studio-krasa-a-zdravi-danuse-ostrava",
+    "name": "Studio Krása a Zdraví Danuše",
+    "area": "ostrava",
+    "address": "Nádražní 1110/44, 702 00 Ostrava",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "kadernictvi",
+      "masaze"
+    ],
+    "website": "http://www.studiodanuse.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 156 012",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí + foukaná+ styling",
+        "amount": 350,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí+ střih+ foukaná+ styling",
+        "amount": 400,
+        "from": true
+      },
+      {
+        "service": "masaze",
+        "label": "Klasické masáže (60 minut)",
+        "amount": 600,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Bowenova masáž (60 minut)",
+        "amount": 600,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiodanuse.cz/cenik/",
+    "sourceUrls": [
+      "https://studiodanuse.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.838856,
+    "lng": 18.284634,
+    "facebook": "https://www.facebook.com/1754100374838400"
+  },
+  {
+    "id": "salon-v-bavlnce-ostrava",
+    "name": "Salon V bavlnce",
+    "area": "ostrava",
+    "address": "Solná 1472/5, 702 00 Ostrava",
+    "services": [
+      "liceni"
+    ],
+    "website": "http://www.salonvbavlnce.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 919 527",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonvbavlnce.cz/",
+      "https://www.instagram.com/salon_v_bavlnce"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.836628,
+    "lng": 18.291887,
+    "facebook": "https://www.facebook.com/salonvbavlnce"
+  },
+  {
+    "id": "maxwave-ostrava",
+    "name": "MaxWave",
+    "area": "ostrava",
+    "address": "Janáčkova 1426, 702 00 Ostrava",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.maxwave.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 724 907 090",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "BOTANEA – přírodní barva",
+        "amount": 1600,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melír",
+        "amount": 800,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "BARVENÍ, STŘIH, FOUKANÁ – krátká délka",
+        "amount": 1550,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://maxwave.cz/cenik/",
+    "sourceUrls": [
+      "https://maxwave.cz/",
+      "https://www.instagram.com/max_wave_ostrava"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.836964,
+    "lng": 18.283947,
+    "facebook": "https://www.facebook.com/maxwaveostrava"
+  },
+  {
+    "id": "top-kosmetika-ostrava",
+    "name": "Top Kosmetika Ostrava",
+    "area": "ostrava",
+    "address": "28. října 1837/25, 702 00 Ostrava",
+    "services": [
+      "manikura",
+      "kadernictvi",
+      "masaze"
+    ],
+    "website": "http://www.topkosmetikaostrava.cz/index.php",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 129 444",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.topkosmetikaostrava.cz/index.php"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.835136,
+    "lng": 18.292042,
+    "facebook": "https://www.facebook.com/118137098375345"
+  },
+  {
+    "id": "zona-zdravi-ostrava",
+    "name": "Zóna zdraví",
+    "area": "ostrava",
+    "address": "Porubská 552/26, 708 00 Ostrava",
+    "services": [
+      "kosmetika",
+      "kadernictvi",
+      "liceni"
+    ],
+    "website": "http://www.zonazdravi.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 602 130 808",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pegrastore.cz/",
+      "https://www.instagram.com/pegrastore.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.827038,
+    "lng": 18.17219,
+    "facebook": "https://www.facebook.com/PegraStore"
+  },
+  {
+    "id": "the-beauty-story-ostrava",
+    "name": "The Beauty Story",
+    "area": "ostrava",
+    "address": "Jantarová 3344/4, 702 00 Ostrava",
+    "services": [
+      "manikura",
+      "prodlouzeni-ras"
+    ],
+    "website": "http://thebeautystory.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 735 516 999",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra klasická",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra s klasickým lakem",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Lakování s gellakem",
+        "amount": 380,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Volume 3D, 4D",
+        "amount": 1100,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Volume 5D, 6D, 8D",
+        "amount": 1200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thebeautystory.cz/",
+    "sourceUrls": [
+      "https://thebeautystory.cz/",
+      "https://www.instagram.com/thebeautystoryy"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.830742,
+    "lng": 18.285635,
+    "facebook": "https://www.facebook.com/thebeautystoryy"
+  },
+  {
+    "id": "studio-kili-ostrava",
+    "name": "Studio kili",
+    "area": "ostrava",
+    "address": "Na Hradbách 2632/18, 702 00 Ostrava",
+    "services": [
+      "manikura",
+      "kosmetika"
+    ],
+    "website": "http://www.studiokili.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 859 573",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiokili.cz/",
+      "https://www.instagram.com/studio.kili"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.837677,
+    "lng": 18.294342,
+    "facebook": "https://www.facebook.com/244214435752337"
+  },
+  {
+    "id": "institut-esthederm-ostrava",
+    "name": "Institut Esthederm",
+    "area": "ostrava",
+    "address": "Poštovní 9, 702 00 Ostrava",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.salonesthederm.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 292 833",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://drizgova.cz/",
+      "https://www.instagram.com/salonesthederm_drizgova"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.836323,
+    "lng": 18.290977,
+    "facebook": "https://www.facebook.com/salondrizgova"
+  },
+  {
+    "id": "studio-tehulka-ostrava",
+    "name": "Studio Těhulka",
+    "area": "ostrava",
+    "address": "Šaldova 1397/7, 700 30 Ostrava",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.studio-tehulka.cz/",
+    "bookingUrl": "https://studio-tehulka.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 777 704 000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studio-tehulka.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.806179,
+    "lng": 18.243652,
+    "facebook": "https://www.facebook.com/studiotehulka",
+    "embed": false
+  },
+  {
+    "id": "carevna-ostrava",
+    "name": "Carevna",
+    "area": "ostrava",
+    "address": "Na Jánské 1733/25, 710 00 Ostrava",
+    "services": [
+      "prodlouzeni-ras"
+    ],
+    "website": "http://www.carevna.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 555 787",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.carevna.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.836327,
+    "lng": 18.329018,
+    "facebook": "https://www.facebook.com/carevnavioletlashes"
+  },
+  {
+    "id": "salon-agata-ostrava",
+    "name": "Salon AGATA",
+    "area": "ostrava",
+    "address": "Přívozská 1272/32, 702 00 Ostrava",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.salonagata.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 320 021",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonagata.cz/",
+      "https://www.instagram.com/salonagataostrava"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.839897,
+    "lng": 18.288668,
+    "facebook": "https://www.facebook.com/profile.php?id=100025590705055"
+  },
+  {
+    "id": "mandalu-ostrava",
+    "name": "ManDaLu",
+    "area": "ostrava",
+    "address": "Korunní 41, 709 00 Ostrava",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.mandalu.eu/",
+    "bookingUrl": "https://www.notino.cz/salony/studio-mandalu_1/",
+    "bookingPlatform": "notino",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.mandalu.eu/",
+      "https://www.instagram.com/studiomandalu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.830853,
+    "lng": 18.256994,
+    "facebook": "https://www.facebook.com/StudioManDaLu",
+    "embed": false
+  },
+  {
+    "id": "bospa-ostrava",
+    "name": "BOSPA",
+    "area": "ostrava",
+    "address": "Varenská 3098/40A, 702 00 Ostrava",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://bospa.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 770 047",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://bospa.cz/",
+      "https://www.instagram.com/bospa_ostrava"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.835247,
+    "lng": 18.268885,
+    "facebook": "https://www.facebook.com/euphoriaostrava"
+  },
+  {
+    "id": "sport-spa-ostrava",
+    "name": "Sport Spa",
+    "area": "ostrava",
+    "address": "Dr. Šavrdy 3019/5, 700 30 Ostrava",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.sport-spa.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 660 278",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Hořčíková regenerační masáž 60 minut",
+        "amount": 900,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sport-spa.cz/cenik/",
+    "sourceUrls": [
+      "https://www.sport-spa.cz/",
+      "https://www.instagram.com/masaze_sucha_pedikura_ostrava"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.775932,
+    "lng": 18.247309,
+    "facebook": "https://www.facebook.com/SportSpaOstrava"
+  },
+  {
+    "id": "ansi-ostrava",
+    "name": "ANSI",
+    "area": "ostrava",
+    "address": "Těšínská 1265/295, 716 00 Ostrava",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.salon-ansi.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 762 702",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Christina Comodex chemický peeling",
+        "amount": 1100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salon-ansi.cz/",
+    "sourceUrls": [
+      "https://salon-ansi.cz/",
+      "https://www.instagram.com/salon_ansi"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.814415,
+    "lng": 18.335781,
+    "facebook": "https://www.facebook.com/salon.ansi"
+  },
+  {
+    "id": "salon-noblessa-ostrava",
+    "name": "Salon Noblessa",
+    "area": "ostrava",
+    "address": "U Mostu 1160/3, 700 30 Ostrava",
+    "services": [
+      "liceni",
+      "kosmetika"
+    ],
+    "website": "http://noblessa.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 851 092",
+    "prices": [
+      {
+        "service": "liceni",
+        "label": "Denní líčení",
+        "amount": 1500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://noblessa.cz/cenik-vizazistickych-sluzeb-liceni/",
+    "sourceUrls": [
+      "http://noblessa.cz/",
+      "https://www.instagram.com/stolbovaiv"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.801567,
+    "lng": 18.257795,
+    "facebook": "https://www.facebook.com/noblessa.cz"
+  },
+  {
+    "id": "studio-elegante-ostrava",
+    "name": "studio Elegante",
+    "area": "ostrava",
+    "address": "Hornopolní 933/36, 702 00 Ostrava",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://studioelegante.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 986 973",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studioelegante.cz/",
+      "https://www.instagram.com/studio_elegante_ostrava"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.835899,
+    "lng": 18.276926,
+    "facebook": "https://www.facebook.com/184823201392123"
+  },
+  {
+    "id": "svet-promen-ostrava",
+    "name": "Svět Proměn",
+    "area": "ostrava",
+    "address": "30. dubna 3059/6, 702 00 Ostrava",
+    "services": [
+      "liceni"
+    ],
+    "website": "http://www.svetpromen.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 822 995",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://svetpromen.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.839897,
+    "lng": 18.284792,
+    "facebook": "https://www.facebook.com/686515295014806"
+  },
+  {
+    "id": "mauricio-ostrava",
+    "name": "Mauricio",
+    "area": "ostrava",
+    "address": "Dr. Martínka 1489/1, 700 30 Ostrava",
+    "services": [
+      "kadernictvi",
+      "barber-shop"
+    ],
+    "website": "https://www.themauricio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 853 800",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Střih",
+        "amount": 550,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://themauricio.cz/cenik/",
+    "sourceUrls": [
+      "https://themauricio.cz/",
+      "https://www.instagram.com/mauriciopalkik"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.784916,
+    "lng": 18.257935,
+    "facebook": "https://www.facebook.com/themauricio.cz"
+  },
+  {
+    "id": "kadernicke-studio-estetic-ostrava",
+    "name": "Kadeřnické studio ESTETIC",
+    "area": "ostrava",
+    "address": "Dr. Martínka 1295, 700 30 Ostrava",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.kadernictviestetic.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 778 581 590",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kadernictviestetic.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.784332,
+    "lng": 18.259901,
+    "facebook": "https://www.facebook.com/profile.php?id=100057074605109"
+  },
+  {
+    "id": "kadernictvi-bella-ostrava",
+    "name": "Kadeřnictví Bella",
+    "area": "ostrava",
+    "address": "Hornopolní 2971/61, 702 00 Ostrava",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://kadernictvi-bella.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 812 642",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Barvení",
+        "amount": 310,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kadernictvi-bella.webnode.cz/sluzby/",
+    "sourceUrls": [
+      "https://kadernictvi-bella.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.841919,
+    "lng": 18.266962,
+    "facebook": "https://www.facebook.com/287397507976114"
+  },
+  {
+    "id": "havelhair-ostrava",
+    "name": "HavelHair",
+    "area": "ostrava",
+    "address": "Kostelní 100/22, 702 00 Ostrava",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.havelhair.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 722 673 733",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, Péče, Foukaná, Styling",
+        "amount": 690,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, Péče, Střih, Foukaná, Styling",
+        "amount": 790,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, Péče, Střih, Barva – odrost, Foukaná, Styling",
+        "amount": 1650,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.havelhair.cz/cenik/",
+    "sourceUrls": [
+      "https://www.havelhair.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.836533,
+    "lng": 18.295736,
+    "facebook": "https://www.facebook.com/havelhair"
+  },
+  {
+    "id": "hair-studio-limp-ostrava",
+    "name": "Hair studio LIMP",
+    "area": "ostrava",
+    "address": "Poštovní 1474/16, 702 00 Ostrava",
+    "services": [
+      "kadernictvi",
+      "manikura"
+    ],
+    "website": "http://www.studio-limp.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 340 222",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, střih, foukaná, styling",
+        "amount": 500,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, foukaná, styling",
+        "amount": 300,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva, mytí, střih, foukaná, styling",
+        "amount": 1000,
+        "from": true
+      },
+      {
+        "service": "manikura",
+        "label": "Nehtova modeláž gelem",
+        "amount": 650,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Gel lak",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studio-limp.cz/",
+    "sourceUrls": [
+      "https://www.studio-limp.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.837387,
+    "lng": 18.289671,
+    "facebook": "https://www.facebook.com/256894737725918"
+  },
+  {
+    "id": "kk-beauty-ostrava",
+    "name": "KK Beauty",
+    "area": "ostrava",
+    "address": "Generála Janka 1157/3, 709 00 Ostrava",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.estetikaostrava.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 734 259 980",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.estetikaostrava.cz/",
+      "https://www.instagram.com/kk_katrin_zabenska",
+      "https://www.tiktok.com/@kkkatarin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.834278,
+    "lng": 18.260948,
+    "facebook": "https://www.facebook.com/people/KK-Beauty-Katrin-%C5%BDabenska-Ostrava-zdrav%C3%A9-a-kr%C3%A1sn%C3%A9-vlasy/100063701943997"
+  },
+  {
+    "id": "family-salon-ostrava",
+    "name": "Family Salon",
+    "area": "ostrava",
+    "address": "náměstí Gen. Svobody 2037/1, 700 30 Ostrava",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.familysalon.webnode.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 090 871",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Barvení - krátké vlasy",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení - polodlouhé vlasy",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení - dlouhé vlasy",
+        "amount": 350,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://familysalon.webnode.cz/cenik/",
+    "sourceUrls": [
+      "https://familysalon.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.797268,
+    "lng": 18.256269
+  },
+  {
+    "id": "studio-astra-ostrava",
+    "name": "Studio Astra",
+    "area": "ostrava",
+    "address": "Plzeňská 2621/2, 700 30 Ostrava",
+    "services": [
+      "kadernictvi",
+      "manikura"
+    ],
+    "website": "http://www.studioastra.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 724 901 908",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Barvení",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melír",
+        "amount": 300,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.studioastra.cz/panske-kadernictvi/",
+    "sourceUrls": [
+      "https://www.studioastra.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.794582,
+    "lng": 18.248028,
+    "facebook": "https://www.facebook.com/151003524923587"
+  },
+  {
+    "id": "masazni-salon-adelaid-ostrava",
+    "name": "Masazni Salon Adelaid",
+    "area": "ostrava",
+    "address": "Zdeňka Chalabaly 3041/2, 700 30 Ostrava",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "https://www.adelaid.cz",
+    "bookingUrl": "https://booking.reservanto.cz/Modal/?id=12099&seg=3&rId=42964&mode=spr",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 725 657 778",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.adelaid.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.778183,
+    "lng": 18.246727,
+    "facebook": "https://www.facebook.com/masazeadelaid",
+    "embed": true
+  },
+  {
+    "id": "ostrava-thai-ostrava",
+    "name": "Ostrava Thai",
+    "area": "ostrava",
+    "address": "Škroupova 6, 702 00 Ostrava",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.thaispot.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thaispot.cz/",
+      "https://www.instagram.com/thaispot.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.836445,
+    "lng": 18.28529,
+    "facebook": "https://www.facebook.com/thaispot"
+  },
+  {
+    "id": "sampao-ostrava",
+    "name": "Sampao",
+    "area": "ostrava",
+    "address": "Hornopolní 933/36, 702 00 Ostrava",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.sampao.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 456 922",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.sampao.cz/",
+      "https://www.instagram.com/sampaothajskemasaze"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.835705,
+    "lng": 18.276945,
+    "facebook": "https://www.facebook.com/sampaocz"
+  },
+  {
+    "id": "shiatsu-centrum-ostrava",
+    "name": "Shiatsu centrum",
+    "area": "ostrava",
+    "address": "Třebovická 5080/41, 722 00 Ostrava",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.shiatsucentrum.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 650 415",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.shiatsucentrum.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.834412,
+    "lng": 18.194561,
+    "facebook": "https://www.facebook.com/Shiatsucentrumostrava"
+  },
+  {
+    "id": "jl-masaze-ostrava",
+    "name": "JL Masáže",
+    "area": "ostrava",
+    "address": "Nádražní 996, 702 00 Ostrava",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.jlmasaze.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 778 443 909",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Masáže – 60 minut",
+        "amount": 800,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://jlmasaze.cz/zmena-ceniku-jl-masaze-zari-2026/",
+    "sourceUrls": [
+      "https://jlmasaze.cz/",
+      "https://www.instagram.com/JL_masaze"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.849846,
+    "lng": 18.270308,
+    "facebook": "https://www.facebook.com/JLmasaze"
+  },
+  {
+    "id": "flexible-spa-ostrava",
+    "name": "Flexible Spa",
+    "area": "ostrava",
+    "address": "Jantarová 3347/7 Opavská 6201, 702 00 Ostrava",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.flexiblespa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 410 307",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.flexiblespa.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.830482,
+    "lng": 18.286839,
+    "facebook": "https://www.facebook.com/102643411159096"
+  },
+  {
+    "id": "kosmetika-a-masaze-sari-ostrava",
+    "name": "Kosmetika a masáže Šari",
+    "area": "ostrava",
+    "address": "Mjr. Nováka 1392, 700 30 Ostrava",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://kosmetikaamasazesari.myfox.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 106 334",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetikaamasazesari.myfox.cz/",
+      "https://www.instagram.com/kosmetika_masaze_sari"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.785362,
+    "lng": 18.265873,
+    "facebook": "https://www.facebook.com/276876432461450"
+  },
+  {
+    "id": "calm-masaz-ostrava",
+    "name": "Calm masáž",
+    "area": "ostrava",
+    "address": "Nádražní 891/114, 702 00 Ostrava",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.calm-masaz.cz/",
+    "bookingUrl": "https://calm-masaz.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 739 128 851",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Masáž pro páry – 60 minut",
+        "amount": 1299,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://calm-masaz.cz/sluzby/",
+    "sourceUrls": [
+      "https://calm-masaz.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.846436,
+    "lng": 18.280434,
+    "facebook": "https://www.facebook.com/115550011402630",
+    "embed": false
+  },
+  {
+    "id": "masrette-masaze-ostrava",
+    "name": "Masrette Masáže",
+    "area": "ostrava",
+    "address": "U Hrůbků 2997/154, 700 30 Ostrava",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.masrette.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 673 600",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.masrette.cz/",
+      "https://www.instagram.com/masrette"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.807858,
+    "lng": 18.232021,
+    "facebook": "https://www.facebook.com/255039521603150"
+  },
+  {
+    "id": "tres-beaux-salon-ostrava",
+    "name": "Très Beaux Salon",
+    "area": "ostrava",
+    "address": "Vřesinská 199/59, 708 00 Ostrava",
+    "services": [
+      "manikura"
+    ],
+    "website": "https://tresbeauxsalon.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 778 433 831",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tresbeauxsalon.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.822025,
+    "lng": 18.15806,
+    "facebook": "https://www.facebook.com/profile.php?id=61552779850476"
+  }
+]

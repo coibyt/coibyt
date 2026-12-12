@@ -1,0 +1,170 @@
+[
+  {
+    "id": "chris-hair-salon-prerov",
+    "name": "Chris Hair Salon",
+    "area": "prerov",
+    "address": "nám. T. G. Masaryka 224/13, 750 02 Přerov",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://salonchris.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 606 654",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "02 Dámský střih",
+        "amount": 600,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "03 Foukaná",
+        "amount": 400,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "05 Micromelír",
+        "amount": 2300,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://salonchris.cz/",
+    "sourceUrls": [
+      "https://salonchris.cz/",
+      "https://www.instagram.com/chris_hairsalon",
+      "https://www.tiktok.com/@chrishairsalon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.455299,
+    "lng": 17.449696,
+    "facebook": "https://www.facebook.com/profile.php?id=100063545662068"
+  },
+  {
+    "id": "permanentni-makeup-prerov",
+    "name": "Permanentní makeup",
+    "area": "prerov",
+    "address": "Velká Dlážka 527/6, 750 02 Přerov",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://ilanails.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 635 202",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Přírodní manikúra",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ilanails.webnode.cz/cenik2/",
+    "sourceUrls": [
+      "https://ilanails.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.455173,
+    "lng": 17.441372,
+    "facebook": "https://www.facebook.com/179031742171615"
+  },
+  {
+    "id": "relaxacni-centrum-adam-prerov",
+    "name": "Relaxační centrum Adam",
+    "area": "prerov",
+    "address": "Dluhonská 1391/41, 750 02 Přerov",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://adam-pr.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.adam-pr.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.455189,
+    "lng": 17.440256,
+    "facebook": "https://www.facebook.com/Geopatogenn%C3%AD-z%C3%B3ny-elektrosmog-zdrav%C3%AD-800556356690012"
+  },
+  {
+    "id": "studio-wendy-prerov",
+    "name": "Studio Wendy",
+    "area": "prerov",
+    "address": "Velká Dlážka 527/6, 750 02 Přerov",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.studiowendy.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 419 300",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://studiowendy.eu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.458096,
+    "lng": 17.44449,
+    "facebook": "https://www.facebook.com/StudioW3ndy"
+  },
+  {
+    "id": "bara-studio-prerov",
+    "name": "Bara Studio",
+    "area": "prerov",
+    "address": "Smetanova 9, 750 02 Přerov",
+    "services": [
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://www.barastudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 897 961",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Masáž celotělová 90 min",
+        "amount": 1200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.barastudio.cz/cenik/",
+    "sourceUrls": [
+      "https://www.barastudio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.450729,
+    "lng": 17.451738,
+    "facebook": "https://www.facebook.com/839860696058643"
+  },
+  {
+    "id": "masalu-prerov",
+    "name": "Masalu",
+    "area": "prerov",
+    "address": "Kosmákova 42, 750 02 Přerov",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.masalu.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 839 239",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.masalu.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.455387,
+    "lng": 17.462626,
+    "facebook": "https://www.facebook.com/salonmasalu"
+  }
+]

@@ -1,0 +1,820 @@
+[
+  {
+    "id": "panske-a-detske-kadernictvi-chester-pardubice",
+    "name": "Panske a Detske Kadernictvi Chester",
+    "area": "pardubice",
+    "address": "Československé armády 2087, 530 03 Pardubice",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.chesterstudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 558 288",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih",
+        "amount": 300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://chesterstudio.cz/cenik-sluzeb/",
+    "sourceUrls": [
+      "https://www.chesterstudio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.024929,
+    "lng": 15.762966,
+    "facebook": "https://www.facebook.com/people/Vlasov%C3%A9-Studio-Chester/100031340802350"
+  },
+  {
+    "id": "serious-barbershop-pardubice",
+    "name": "Serious Barbershop",
+    "area": "pardubice",
+    "address": "třída Míru 65, 530 02 Pardubice",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.seriousbarbershop.com/",
+    "bookingUrl": "https://serious-barber-shop.reservio.com/booking",
+    "bookingPlatform": "reservio",
+    "phone": "+420 737 319 492",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih vlasů — martin",
+        "amount": 520,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih vlasů — dominik",
+        "amount": 520,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih vlasů — premium",
+        "amount": 760,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Klasický střih vlasů — martin",
+        "amount": 520,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Klasický střih vlasů — dominik",
+        "amount": 520,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Klasický střih vlasů — premium",
+        "amount": 760,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://seriousbarbershop.cz/",
+    "sourceUrls": [
+      "https://seriousbarbershop.cz/",
+      "https://www.instagram.com/seriousbarbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.036808,
+    "lng": 15.77386,
+    "facebook": "https://www.facebook.com/Seriouscosmetics",
+    "embed": false
+  },
+  {
+    "id": "barber-shop-pardubice",
+    "name": "Barber Shop",
+    "area": "pardubice",
+    "address": "Havlíčkova 445/79, 530 02 Pardubice",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.combedmonkey.cz/",
+    "bookingUrl": "https://combed-monkey-barber-shop.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 704 724 670",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.combedmonkey.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.035213,
+    "lng": 15.767303,
+    "facebook": "https://www.facebook.com/105930411012436",
+    "embed": false
+  },
+  {
+    "id": "beauty-house-pardubice",
+    "name": "Beauty House",
+    "area": "pardubice",
+    "address": "Bokova 237, 530 03 Pardubice",
+    "services": [
+      "kosmetika",
+      "liceni"
+    ],
+    "website": "https://beautyhouse.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 733 161 017",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Konturovací ošetření pleti",
+        "amount": 2350,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling NOON AESTHETICS",
+        "amount": 2150,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Svatební líčení",
+        "amount": 3000,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Plesové ličení",
+        "amount": 1800,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyhouse.cz/cenik/",
+    "sourceUrls": [
+      "https://beautyhouse.cz/",
+      "https://www.instagram.com/beautyhousecz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.028,
+    "lng": 15.79087,
+    "facebook": "https://www.facebook.com/permanentpardubice"
+  },
+  {
+    "id": "studio-slunecnice-pardubice",
+    "name": "Studio Slunečnice",
+    "area": "pardubice",
+    "address": "Jana Zajíce 983, 530 12 Pardubice",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://studioslunecnicehostovska.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 314 541",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studioslunecnicehostovska.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.04335,
+    "lng": 15.808069,
+    "facebook": "https://www.facebook.com/michaela.hostovska"
+  },
+  {
+    "id": "salon-haro-pardubice",
+    "name": "Salon Haro",
+    "area": "pardubice",
+    "address": "Ke Stájím 1226, 530 07 Pardubice",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://haro-pardubice.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 073 676",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://haro-pardubice.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.023457,
+    "lng": 15.725481,
+    "facebook": "https://www.facebook.com/773118782810367"
+  },
+  {
+    "id": "kosmeticky-salon-art-of-beauty-pardubice",
+    "name": "Kosmetický salon Art of Beauty",
+    "area": "pardubice",
+    "address": "Na Okrouhlíku 1680, 530 03 Pardubice",
+    "services": [
+      "kosmetika",
+      "manikura"
+    ],
+    "website": "http://www.artofbeauty.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Fracie lak / gellak",
+        "amount": 650,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.artofbeauty.cz/manikura-pardubice",
+    "sourceUrls": [
+      "https://www.artofbeauty.cz/",
+      "https://www.instagram.com/kosmeticky_salon_art_of_beauty"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.038113,
+    "lng": 15.796725,
+    "facebook": "https://www.facebook.com/kosmetickysalonartofbeauty"
+  },
+  {
+    "id": "kosmeticke-studio-jana-pardubice",
+    "name": "Kosmetické Studio Jana",
+    "area": "pardubice",
+    "address": "Smilova 386, 530 02 Pardubice",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.kosmetickestudiojana.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kosmetickestudiojana.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.03476,
+    "lng": 15.774294,
+    "facebook": "https://www.facebook.com/kosmetickestudiojana.cz"
+  },
+  {
+    "id": "brow-beauty-studio-pardubice",
+    "name": "Brow & Beauty Studio",
+    "area": "pardubice",
+    "address": "Pernštýnská 15, 530 02 Pardubice",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.brow-beauty.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 286 045",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://brow-beauty.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.039577,
+    "lng": 15.779021,
+    "facebook": "https://www.facebook.com/1310520169104134"
+  },
+  {
+    "id": "permanentni-krasa-pardubice",
+    "name": "Permanentní Krása Pardubice",
+    "area": "pardubice",
+    "address": "Bartoňova 826, 530 12 Pardubice",
+    "services": [
+      "kosmetika",
+      "manikura"
+    ],
+    "website": "http://www.ladyimage.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 313 711",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření 30 – 45 min",
+        "amount": 1360,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Mezoterapie",
+        "amount": 1700,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra",
+        "amount": 650,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Modeláž nehtů",
+        "amount": 650,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.ladyimage.cz/sluzby-a-cenik/",
+    "sourceUrls": [
+      "https://www.ladyimage.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.041424,
+    "lng": 15.809257,
+    "facebook": "https://www.facebook.com/Permanentn%C3%AD-Kr%C3%A1sa-Pardubice-105616220788633"
+  },
+  {
+    "id": "head-spa-zuya-pardubice",
+    "name": "Head Spa Zuya",
+    "area": "pardubice",
+    "address": "Sladkovského 767, 530 02 Pardubice",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.zuya.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 962 590",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zuya.cz/",
+      "https://www.instagram.com/head_spa_zuya"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.035301,
+    "lng": 15.773471,
+    "facebook": "https://www.facebook.com/profile.php?id=61575290429240"
+  },
+  {
+    "id": "kosmetika-pardubice",
+    "name": "Kosmetika",
+    "area": "pardubice",
+    "address": "17. listopadu 512, 530 02 Pardubice",
+    "services": [
+      "kosmetika",
+      "prodlouzeni-ras",
+      "masaze"
+    ],
+    "website": "http://kosmetika-pardubice.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 732 586 051",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Čištění pleti / akné",
+        "amount": 990,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Anti-age • gold ošetření pleti",
+        "amount": 1500,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Lifting • luxury ošetření pleti",
+        "amount": 1390,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://kosmetika-pardubice.cz/cenik/",
+    "sourceUrls": [
+      "http://kosmetika-pardubice.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.033535,
+    "lng": 15.770054,
+    "facebook": "https://www.facebook.com/pardubicekosmetika"
+  },
+  {
+    "id": "marma-studio-pardubice",
+    "name": "Marma studio Pardubice",
+    "area": "pardubice",
+    "address": "Bohdanečská 12, 530 09 Pardubice",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://marmapce.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 148 822",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.marmapce.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.056629,
+    "lng": 15.757674,
+    "facebook": "https://www.facebook.com/100923314626755"
+  },
+  {
+    "id": "guinot-pardubice",
+    "name": "Guinot",
+    "area": "pardubice",
+    "address": "Pod Vinicí 2843, 530 02 Pardubice",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://institut-re.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 721 207 277",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.institut-re.cz/",
+      "https://www.instagram.com/institutkrasy_pardubice"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.028084,
+    "lng": 15.853189,
+    "facebook": "https://www.facebook.com/institutkrasyradkaesposito"
+  },
+  {
+    "id": "magma-masaze-pardubce-pardubice",
+    "name": "Magma Masáže Pardubce",
+    "area": "pardubice",
+    "address": "Bělehradská 542, 530 09 Pardubice",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "https://masazemagma.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 599 820",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Magma masáž 60 min",
+        "amount": 990,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Královská masáž 60 min",
+        "amount": 2000,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Marocká omlazující masáž 60 min",
+        "amount": 1090,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Základní kosmetické ošetření",
+        "amount": 1290,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kompletní kosmetické ošetření",
+        "amount": 1490,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Prémiové kosmetické ošetření",
+        "amount": 1790,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://masazemagma.cz/cenik",
+    "sourceUrls": [
+      "https://masazemagma.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.047195,
+    "lng": 15.760145,
+    "facebook": "https://www.facebook.com/103455314647830"
+  },
+  {
+    "id": "pece-o-nohy-pardubice",
+    "name": "Péče o nohy",
+    "area": "pardubice",
+    "address": "tř. Míru 60, 530 02 Pardubice",
+    "services": [
+      "manikura"
+    ],
+    "website": "https://jehlickova.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 723 911 721",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jehlickova.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.037117,
+    "lng": 15.77501,
+    "facebook": "https://www.facebook.com/110816673810768"
+  },
+  {
+    "id": "thajske-masaze-thaiwat-pardubice",
+    "name": "Thajské masáže Thaiwat",
+    "area": "pardubice",
+    "address": "K Polabinám 1893, 530 02 Pardubice",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.thaiwat.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 020 023",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thaiwat.cz/",
+      "https://www.instagram.com/masazethaiwat"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.036186,
+    "lng": 15.766231,
+    "facebook": "https://www.facebook.com/profile.php?id=61558725361540"
+  },
+  {
+    "id": "farfalla-motylek-pardubice",
+    "name": "Farfalla-Motýlek",
+    "area": "pardubice",
+    "address": "Bělehradská 542, 530 09 Pardubice",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.farfalla-motylek.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 735 072 345",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Základní ošetření Basic",
+        "amount": 890,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://farfalla-motylek.webnode.cz/cenik/",
+    "sourceUrls": [
+      "https://farfalla-motylek.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.047321,
+    "lng": 15.760082,
+    "facebook": "https://www.facebook.com/pages/Farfalla-Mot%C3%BDlek/812989805424428"
+  },
+  {
+    "id": "masazni-salon-santi-pardubice",
+    "name": "Masážní salon Šánti",
+    "area": "pardubice",
+    "address": "tř. Míru 110, 530 02 Pardubice",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.shiatsu-santi.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 723 518 722",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Masáž 45min",
+        "amount": 1100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.shiatsu-santi.cz/clanky/cenik.html",
+    "sourceUrls": [
+      "https://www.shiatsu-santi.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.037312,
+    "lng": 15.775236,
+    "facebook": "https://www.facebook.com/323983037635484"
+  },
+  {
+    "id": "masaze-kosmetika-sedmikraska-pardubice",
+    "name": "Masaze Kosmetika Sedmikraska",
+    "area": "pardubice",
+    "address": "Pražská 22, 530 06 Pardubice",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.masaze-sedmikraska.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 167 515",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.masaze-sedmikraska.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.020378,
+    "lng": 15.700781,
+    "facebook": "https://www.facebook.com/1682853181762942"
+  },
+  {
+    "id": "kadernictvi-linda-pardubice",
+    "name": "Kadeřnictví Linda",
+    "area": "pardubice",
+    "address": "Štrossova 511, 530 03 Pardubice",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://kadernictvi-linda.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 548 133",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih (+ mytí, foukání a styling)",
+        "amount": 600,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva, střih, foukání a styling",
+        "amount": 1100,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melír, střih, foukání a styling",
+        "amount": 1200,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kadernictvi-linda.cz/",
+    "sourceUrls": [
+      "https://kadernictvi-linda.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.039288,
+    "lng": 15.785033,
+    "facebook": "https://www.facebook.com/kadernictvilinda/reviews"
+  },
+  {
+    "id": "viola-kadernicky-salon-pardubice",
+    "name": "VIOLA, kadeřnický salon Pardubice",
+    "area": "pardubice",
+    "address": "Sladkovského 995, 530 02 Pardubice",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://salon-viola.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 725 998 680",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukání a vodová",
+        "amount": 400,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih + foukaná nebo vodová",
+        "amount": 600,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih + barvení nebo melírování",
+        "amount": 1500,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://salon-viola.cz/cenik/",
+    "sourceUrls": [
+      "https://salon-viola.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.035503,
+    "lng": 15.773519,
+    "facebook": "https://www.facebook.com/1878244999118717"
+  },
+  {
+    "id": "kadernictvi-kosmetika-pardubice",
+    "name": "Kadeřnictví, kosmetika - Pardubice",
+    "area": "pardubice",
+    "address": "17. listopadu 239, 530 02 Pardubice",
+    "services": [
+      "manikura",
+      "kosmetika",
+      "liceni"
+    ],
+    "website": "http://www.kadernictvikosmetika.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 752 616",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Gel lak",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Gelové nehty",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "P-Shine",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Svatební líčení",
+        "amount": 450,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.kadernictvikosmetika.com/cenik-pardubice.php",
+    "sourceUrls": [
+      "http://www.kadernictvikosmetika.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.033859,
+    "lng": 15.76862,
+    "facebook": "https://www.facebook.com/420083861459071"
+  },
+  {
+    "id": "adhair-pardubice",
+    "name": "_adhair_",
+    "area": "pardubice",
+    "address": "Milheimova 707, 530 02 Pardubice",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.hairbarsalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 251 992",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairbarsalon.cz/",
+      "https://www.instagram.com/_hairbarsalon_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.029099,
+    "lng": 15.768894,
+    "facebook": "https://www.facebook.com/101957214956655"
+  },
+  {
+    "id": "studio-andrea-pedikura-manikura-pardubice",
+    "name": "Studio Andrea - pedikúra & manikúra",
+    "area": "pardubice",
+    "address": "Semtínská 42, 533 53 Pardubice",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.studio-andrea.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "P-shine",
+        "amount": 350,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studio-andrea.cz/inpage/cenik/",
+    "sourceUrls": [
+      "https://www.studio-andrea.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.062424,
+    "lng": 15.757134,
+    "facebook": "https://www.facebook.com/716246788490677"
+  }
+]

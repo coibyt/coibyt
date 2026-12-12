@@ -1,0 +1,125 @@
+[
+  {
+    "id": "tess-cosmetic-pribram",
+    "name": "TESS Cosmetic",
+    "area": "pribram",
+    "address": "Riegrova 160, 261 01 Příbram",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.tesscosmetic.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 720 636 884",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření ULTRA",
+        "amount": 1390,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tesscosmetic.cz/",
+    "sourceUrls": [
+      "https://tesscosmetic.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.691856,
+    "lng": 14.008822,
+    "facebook": "https://www.facebook.com/107291915288438"
+  },
+  {
+    "id": "salon-ambrozie-pribram",
+    "name": "Salon Ambrozie",
+    "area": "pribram",
+    "address": "Dvořákovo nábř. 170, 261 01 Příbram",
+    "services": [
+      "manikura",
+      "kadernictvi",
+      "masaze",
+      "liceni"
+    ],
+    "website": "http://www.salonambrozie.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 285 967",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonambrozie.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.690113,
+    "lng": 14.006476,
+    "facebook": "https://www.facebook.com/106069654996072"
+  },
+  {
+    "id": "salon-nexus-beauty-pribram",
+    "name": "Salon Nexus Beauty",
+    "area": "pribram",
+    "address": "Březnická 395, 261 01 Příbram",
+    "services": [
+      "manikura"
+    ],
+    "website": "https://www.nexusbeauty.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 530 062",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nexusbeauty.cz/",
+      "https://www.instagram.com/nexus.salon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.684151,
+    "lng": 14.007123,
+    "facebook": "https://www.facebook.com/profile.php?id=100095116963870"
+  },
+  {
+    "id": "helve-kosmeticky-salon-pribram",
+    "name": "Helve kosmetický salón",
+    "area": "pribram",
+    "address": "Čechovská 57, 261 01 Příbram",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.helve.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 602 105 081",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://helve.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.688873,
+    "lng": 14.009668,
+    "facebook": "https://www.facebook.com/HelveSalon"
+  },
+  {
+    "id": "kosmeticke-a-relaxacni-studio-pribram",
+    "name": "Kosmetické a relaxační studio",
+    "area": "pribram",
+    "address": "Drkolnovská 287, 261 01 Příbram",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.kosmetika-pribram.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 602 845 554",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetika-pribram.cz/",
+      "https://www.instagram.com/studio_sarky_koziskove"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.673817,
+    "lng": 13.984486,
+    "facebook": "https://www.facebook.com/StudioSarkyKoziskove"
+  }
+]

@@ -1,0 +1,474 @@
+[
+  {
+    "id": "s-t-udio-hair-body-kromeriz",
+    "name": "S.T.udio hair&body",
+    "area": "kromeriz",
+    "address": "Jánská 199/15, 767 01 Kroměříž",
+    "services": [
+      "kadernictvi",
+      "manikura"
+    ],
+    "website": "http://www.silvieteperova.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 550 762",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih (komplet)",
+        "amount": 600,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná,styling",
+        "amount": 400,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Balayage, airtouch",
+        "amount": 1800,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://silvieteperova.cz/kadernictvi/",
+    "sourceUrls": [
+      "https://silvieteperova.cz/",
+      "https://www.instagram.com/studiokromeriz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.297653,
+    "lng": 17.391418,
+    "facebook": "https://www.facebook.com/studiokromeriz"
+  },
+  {
+    "id": "kadernicke-studio-jitka-kromeriz",
+    "name": "Kadeřnické studio Jitka",
+    "area": "kromeriz",
+    "address": "Moravcova 261, 767 01 Kroměříž",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://studiojitka.subrinaprof.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná komplet",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih komplet",
+        "amount": 600,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva komplet (celé vlasy) + střih",
+        "amount": 1080,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiojitka.subrinaprof.cz/cenik.html",
+    "sourceUrls": [
+      "https://studiojitka.subrinaprof.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.298206,
+    "lng": 17.396765,
+    "facebook": "https://www.facebook.com/116001708439927"
+  },
+  {
+    "id": "kadernictvi-styl-kromeriz",
+    "name": "Kadeřnictví Styl",
+    "area": "kromeriz",
+    "address": "Tylova 245, 767 01 Kroměříž",
+    "services": [
+      "kadernictvi",
+      "barber-shop"
+    ],
+    "website": "http://www.kadernictvikromeriz.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 207 785",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 270,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení",
+        "amount": 690,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melírování vlasů",
+        "amount": 860,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Fade Cut",
+        "amount": 320,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kadernictvikromeriz.cz/cenik.html",
+    "sourceUrls": [
+      "https://www.kadernictvikromeriz.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.29771,
+    "lng": 17.396702,
+    "facebook": "https://www.facebook.com/KadernictviKromeriz"
+  },
+  {
+    "id": "kadernicky-salon-de-luxe-finish-kromeriz",
+    "name": "Kadeřnický Salon De Luxe Finish",
+    "area": "kromeriz",
+    "address": "Kotojedská 434/17d, 767 01 Kroměříž",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://tomaszehnula.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 721 284 919",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://tomaszehnula.cz/",
+      "https://www.instagram.com/tomaszehnula"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.293476,
+    "lng": 17.400135,
+    "facebook": "https://www.facebook.com/deluxefinish"
+  },
+  {
+    "id": "tarani-kromeriz",
+    "name": "Tarani",
+    "area": "kromeriz",
+    "address": "Kollárova 528/1, 767 01 Kroměříž",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://eshop.tarani.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 272 929",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tarani.cz/",
+      "https://www.instagram.com/tarani_cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.295994,
+    "lng": 17.392132,
+    "facebook": "https://www.facebook.com/tarani-824435434271478"
+  },
+  {
+    "id": "le-charme-francouzska-kosmeticka-pece-kromeriz",
+    "name": "Le Charme / francouzská kosmetická péče",
+    "area": "kromeriz",
+    "address": "Komenského náměstí 435/6, 767 01 Kroměříž",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.lecharmekromeriz.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 337 101",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lecharmekromeriz.cz/",
+      "https://www.instagram.com/le_charme_kosmetika"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.298534,
+    "lng": 17.398064,
+    "facebook": "https://www.facebook.com/KosmetickySalonBiologiqueRechercheKromeriz"
+  },
+  {
+    "id": "estetika-a-kosmetika-alens-kromeriz",
+    "name": "Estetika a Kosmetika Alens",
+    "area": "kromeriz",
+    "address": "Lesní 285/27, 767 01 Kroměříž",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://estetikakosmetika-kromeriz.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 341 220",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kompletní ošetření / cca 60 – 90 min",
+        "amount": 1050,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://estetikakosmetika-kromeriz.cz/cenik/",
+    "sourceUrls": [
+      "https://estetikakosmetika-kromeriz.cz/",
+      "https://www.instagram.com/estetikakosmetikaalens"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.277534,
+    "lng": 17.390532,
+    "facebook": "https://www.facebook.com/Kosmetika-Alens-346478972154724"
+  },
+  {
+    "id": "gross-for-beauty-spa-kromeriz",
+    "name": "Gross for Beauty & Spa",
+    "area": "kromeriz",
+    "address": "Velehradská 578/23, 767 01 Kroměříž",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://gross-beauty.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://gross-beauty.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.295067,
+    "lng": 17.389675,
+    "facebook": "https://www.facebook.com/151465401658833"
+  },
+  {
+    "id": "b-beauty-kosmeticky-salon-kromeriz",
+    "name": "B- Beauty- kosmetický salón",
+    "area": "kromeriz",
+    "address": "náměstí Míru 350/2a, 767 01 Kroměříž",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://b-beautysalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 629 556",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling",
+        "amount": 980,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling vrstvený",
+        "amount": 1180,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.b-beautysalon.cz/cenik/",
+    "sourceUrls": [
+      "https://www.b-beautysalon.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.29641,
+    "lng": 17.388124,
+    "facebook": "https://www.facebook.com/286098848263851"
+  },
+  {
+    "id": "kosmeticke-studio-amalka-kromeriz",
+    "name": "Kosmetické Studio Amálka",
+    "area": "kromeriz",
+    "address": "Spáčilova 569/27, 767 01 Kroměříž",
+    "services": [
+      "kosmetika",
+      "liceni"
+    ],
+    "website": "http://www.studioamalka.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 294 349",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling",
+        "amount": 940,
+        "from": true
+      },
+      {
+        "service": "liceni",
+        "label": "Večerní líčení",
+        "amount": 890,
+        "from": true
+      },
+      {
+        "service": "liceni",
+        "label": "Svatební líčení v den svatby",
+        "amount": 990,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.studioamalka.cz/cenik/",
+    "sourceUrls": [
+      "https://www.studioamalka.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.297119,
+    "lng": 17.405584,
+    "facebook": "https://www.facebook.com/276272582569147"
+  },
+  {
+    "id": "salon-nada-r-kromeriz",
+    "name": "salon Nada R",
+    "area": "kromeriz",
+    "address": "Komenského nám. 370, 767 01 Kroměříž",
+    "services": [
+      "kosmetika",
+      "kadernictvi"
+    ],
+    "website": "https://nada-r.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 092 055",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nada-r.cz/",
+      "https://www.instagram.com/nad.ram"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.299213,
+    "lng": 17.398291,
+    "facebook": "https://www.facebook.com/salon.nada.r"
+  },
+  {
+    "id": "m-e-kosmeticke-studio-kromeriz",
+    "name": "M&E Kosmetické studio Kroměříž",
+    "area": "kromeriz",
+    "address": "Komenského náměstí 435/6, 767 01 Kroměříž",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.kosmeticke-studio-kromeriz.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 704 148 073",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmeticke-studio-kromeriz.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.297379,
+    "lng": 17.387459,
+    "facebook": "https://www.facebook.com/ME-Kosmetick%C3%BD-sal%C3%B3n-Krom%C4%9B%C5%99%C3%AD%C5%BE-107729894841592"
+  },
+  {
+    "id": "salon-dane-kromeriz",
+    "name": "Salon Dane",
+    "area": "kromeriz",
+    "address": "Malý val 1541/45, 767 01 Kroměříž",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.kosmetikakromeriz.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetikakromeriz.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.300014,
+    "lng": 17.390392,
+    "facebook": "https://www.facebook.com/373749989431302"
+  },
+  {
+    "id": "studio-kate-kg-kromeriz",
+    "name": "Studio Kate KG",
+    "area": "kromeriz",
+    "address": "Vrchlického 5000, 767 01 Kroměříž",
+    "services": [
+      "prodlouzeni-ras"
+    ],
+    "website": "http://studiokate.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 736 511 036",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiokate.cz/",
+      "https://www.instagram.com/studio_kate_kg"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.28875,
+    "lng": 17.414108,
+    "facebook": "https://www.facebook.com/ktelupilova"
+  },
+  {
+    "id": "head-barber-kromeriz",
+    "name": "Head Barber",
+    "area": "kromeriz",
+    "address": "Kovářská 18/6, 767 01 Kroměříž",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://www.headbarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 480 812",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.headbarber.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.297813,
+    "lng": 17.392248,
+    "facebook": "https://www.facebook.com/110436531852408"
+  },
+  {
+    "id": "massage-kromeriz",
+    "name": "Massage Kroměříž",
+    "area": "kromeriz",
+    "address": "Albertova 4062, 767 01 Kroměříž",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.masaze-kromeriz.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 732 523 597",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.masaze-kromeriz.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.290833,
+    "lng": 17.384632,
+    "facebook": "https://www.facebook.com/464770336973045"
+  }
+]

@@ -1,0 +1,712 @@
+[
+  {
+    "id": "masaze-nibiru-zlin",
+    "name": "Masaze Nibiru",
+    "area": "zlin",
+    "address": "J. A. Bati 5520, 760 01 Zlín",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.masaze-nibiru.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 103 154",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.masaze-nibiru.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.223366,
+    "lng": 17.657833,
+    "facebook": "https://www.facebook.com/masazenibiru"
+  },
+  {
+    "id": "masaze-u-lesa-zlin",
+    "name": "Masáže U lesa",
+    "area": "zlin",
+    "address": "Na Pavelce 205, 763 14 Zlín",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.masazeulesa.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 297 677",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://masazeulesa.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.284039,
+    "lng": 17.761889,
+    "facebook": "https://www.facebook.com/279220585583112"
+  },
+  {
+    "id": "masaze-zlin",
+    "name": "Masáže Zlín",
+    "area": "zlin",
+    "address": "Dlouhá 2699, 760 01 Zlín",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.masazezlin.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 732 648 891",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.masazezlin.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.229088,
+    "lng": 17.670988,
+    "facebook": "https://www.facebook.com/530750007010660"
+  },
+  {
+    "id": "dermolymfa-zlin",
+    "name": "DermoLymfa",
+    "area": "zlin",
+    "address": "J. A. Bati 5645, 760 01 Zlín",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.dermolymfa.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 577 522 215",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dermolymfa.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.222107,
+    "lng": 17.65427
+  },
+  {
+    "id": "arnika-zlin",
+    "name": "Arnika",
+    "area": "zlin",
+    "address": "nám. Práce 2512, 760 01 Zlín",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.arnikasvetmasazi.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 090 147",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://arnikasvetmasazi.cz/",
+      "https://www.instagram.com/RADELESEK"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.221268,
+    "lng": 17.661364,
+    "facebook": "https://www.facebook.com/arnikasvetmasazi.cz"
+  },
+  {
+    "id": "salon-yve-zlin",
+    "name": "Salon Yve",
+    "area": "zlin",
+    "address": "Kvítková 4123, Zlín",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.yve.cz/",
+    "bookingUrl": "https://www.notino.cz/salony/salon-yve?source_caller=ui&shortlink=lbbsjxf8&c=salon_detail_redirect&pid=notino_partner&deep_link_value=https%3A%2F%2Fnotino.cz%2Fsalony%2Fsalon-yve&af_xp=custom",
+    "bookingPlatform": "notino",
+    "phone": "+420 777 537 076",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 690,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Foukání",
+        "amount": 450,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva celé vlasy",
+        "amount": 1050,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.yve.cz/cenik",
+    "sourceUrls": [
+      "https://www.yve.cz/",
+      "https://www.instagram.com/salon_yve"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.227413,
+    "lng": 17.671709,
+    "facebook": "https://www.facebook.com/profile.php?id=100063661627331",
+    "embed": false
+  },
+  {
+    "id": "power-salon-zlin",
+    "name": "Power Salon",
+    "area": "zlin",
+    "address": "tř. Svobody 1119, 763 02 Zlín",
+    "services": [
+      "manikura",
+      "kadernictvi",
+      "kosmetika",
+      "liceni"
+    ],
+    "website": "https://www.powersalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 723 566 049",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.powersalon.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.206776,
+    "lng": 17.592821,
+    "facebook": "https://www.facebook.com/361161518061900"
+  },
+  {
+    "id": "studio-tve-krasy-zlin",
+    "name": "Studio Tve Krasy",
+    "area": "zlin",
+    "address": "Štefánikova 2454, 760 01 Zlín",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.studiotvekrasy.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 722 524 366",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiotvekrasy.cz/",
+      "https://www.instagram.com/studio_tve_krasy"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.224228,
+    "lng": 17.67474,
+    "facebook": "https://www.facebook.com/studiotvekrasy"
+  },
+  {
+    "id": "brow-studio-ille-zlin",
+    "name": "Brow Studio ILLé",
+    "area": "zlin",
+    "address": "Štefánikova 458, 760 01 Zlín",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://carestudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 952 984",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření",
+        "amount": 1300,
+        "from": true
+      },
+      {
+        "service": "kosmetika",
+        "label": "Hloubkové čištění",
+        "amount": 1250,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Hydrafacial",
+        "amount": 3100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://carestudio.cz/sluzby/pletova_osetreni/",
+    "sourceUrls": [
+      "https://carestudio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.224689,
+    "lng": 17.674009,
+    "facebook": "https://www.facebook.com/browstudioille"
+  },
+  {
+    "id": "beauty-house-zlin",
+    "name": "Beauty House Zlín",
+    "area": "zlin",
+    "address": "Strže 521, 760 01 Zlín",
+    "services": [
+      "kosmetika",
+      "prodlouzeni-ras"
+    ],
+    "website": "http://beautyhousezlin.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 735 883 855",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautyhousezlin.cz/",
+      "https://www.instagram.com/beautyhousezlin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.200962,
+    "lng": 17.688021,
+    "facebook": "https://www.facebook.com/beautystudiozlin"
+  },
+  {
+    "id": "dk-beauty-zlin",
+    "name": "DK Beauty Zlín",
+    "area": "zlin",
+    "address": "nám. Práce 2512, 760 01 Zlín",
+    "services": [
+      "kosmetika",
+      "prodlouzeni-ras"
+    ],
+    "website": "http://dkbeautyzlin.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 350 250",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Mikrodermabraze",
+        "amount": 1100,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Hloubkové čištění",
+        "amount": 700,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.dkbeautyzlin.cz/",
+    "sourceUrls": [
+      "https://www.dkbeautyzlin.cz/",
+      "https://www.instagram.com/dk_beautyzl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.22118,
+    "lng": 17.661421,
+    "facebook": "https://www.facebook.com/106682184465778"
+  },
+  {
+    "id": "evanti-studio-zlin",
+    "name": "Evanti Studio",
+    "area": "zlin",
+    "address": "tř. Tomáše Bati 56, 760 01 Zlín",
+    "services": [
+      "prodlouzeni-ras",
+      "manikura"
+    ],
+    "website": "http://www.evanti.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 049 353",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.evanti.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.225384,
+    "lng": 17.675419,
+    "facebook": "https://www.facebook.com/EvantiRasyNehtyZlin"
+  },
+  {
+    "id": "kosmeticko-regeneracni-institut-zlin",
+    "name": "Kosmeticko regenerační institut",
+    "area": "zlin",
+    "address": "Bartošova 4393, 760 01 Zlín",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "prodlouzeni-ras",
+      "kadernictvi",
+      "masaze",
+      "liceni"
+    ],
+    "website": "http://www.kosmetika-regenerace.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Rocklac, Shellac",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra za sucha",
+        "amount": 240,
+        "from": true
+      },
+      {
+        "service": "manikura",
+        "label": "Rock lak včetně manikúry a ošetření olejíčkem",
+        "amount": 260,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Thajská masáž (90 min)",
+        "amount": 900,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Thajská olejová masáž (80 min)",
+        "amount": 900,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Sportovní masáž (30 min)",
+        "amount": 400,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetika-regenerace.cz/cenik",
+    "sourceUrls": [
+      "https://www.kosmetika-regenerace.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.226906,
+    "lng": 17.665174,
+    "facebook": "https://www.facebook.com/114875558588171"
+  },
+  {
+    "id": "oaza-klidu-zlin",
+    "name": "Oáza klidu",
+    "area": "zlin",
+    "address": "tř. Tomáše Bati 508, 762 73 Zlín",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.oaza-klidu.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 792 777 232",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Bezolejová masáž s protahováním 60 min",
+        "amount": 1149,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.oaza-klidu.cz/",
+    "sourceUrls": [
+      "https://www.oaza-klidu.cz/",
+      "https://www.instagram.com/oazaklidu.masaz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.22121,
+    "lng": 17.654419,
+    "facebook": "https://www.facebook.com/oazaklidu.cz"
+  },
+  {
+    "id": "kosmetikan-zlin",
+    "name": "KosmetikaN",
+    "area": "zlin",
+    "address": "Zlínská 133, 763 14 Zlín",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.kosmetika-nikola.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 654 808",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetika-nikola.cz/",
+      "https://www.instagram.com/kosmetikan_133"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.260189,
+    "lng": 17.702236,
+    "facebook": "https://www.facebook.com/KosmetikaN133"
+  },
+  {
+    "id": "depilconcept-zlin",
+    "name": "DepilConcept Zlín",
+    "area": "zlin",
+    "address": "tř. Tomáše Bati 508, Zlín",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.depil-concept.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 734 619 066",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.depil-concept.cz/",
+      "https://www.instagram.com/depilconcept_czechoslovakia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.221367,
+    "lng": 17.654469,
+    "facebook": "https://www.facebook.com/depilconcept.sk"
+  },
+  {
+    "id": "estetika-zlin",
+    "name": "Estetika Zlín",
+    "area": "zlin",
+    "address": "nám. Práce 2512, 762 70 Zlín",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.estetikazlin.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 016 300",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.estetikazlin.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.221256,
+    "lng": 17.661283,
+    "facebook": "https://www.facebook.com/213752281976184"
+  },
+  {
+    "id": "kosmetika-tatana-zlin",
+    "name": "Kosmetika Taťána",
+    "area": "zlin",
+    "address": "Kvítková 7107, 760 01 Zlín",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.kosmetikatatana.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetikatatana.cz/",
+      "https://www.instagram.com/kosmetikatatana"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.227276,
+    "lng": 17.669855,
+    "facebook": "https://www.facebook.com/Kosmetika-Ta%C5%A5%C3%A1na-103717455646563"
+  },
+  {
+    "id": "kadernictvi-matrix-zlin",
+    "name": "Kadeřnictví MATRIX",
+    "area": "zlin",
+    "address": "Nábřeží 279, 760 01 Zlín",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.kadernictvizlin.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 736 746 669",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský STŘIH",
+        "amount": 350,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "BARVENÍ a 3D BARVENÍ",
+        "amount": 750,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kadernictvizlin.com/",
+    "sourceUrls": [
+      "https://kadernictvizlin.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.221191,
+    "lng": 17.638943,
+    "facebook": "https://www.facebook.com/kadernictvizlinmatrix"
+  },
+  {
+    "id": "salon-km-hair-zlin",
+    "name": "Salon KM Hair",
+    "area": "zlin",
+    "address": "J. A. Bati 5542, 760 01 Zlín",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://kmhair.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 224 992",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Stříhání, mytí, foukaná, styling",
+        "amount": 780,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, foukaná, styling",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení odrostu, stříhání, foukaná, styling",
+        "amount": 1480,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kmhair.cz/cenik/",
+    "sourceUrls": [
+      "https://kmhair.cz/",
+      "https://www.instagram.com/salon_km_hair_zlin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.222687,
+    "lng": 17.655291,
+    "facebook": "https://www.facebook.com/KristynaMarusakovaHairstylist"
+  },
+  {
+    "id": "kids-cut-zlin",
+    "name": "Kids cut",
+    "area": "zlin",
+    "address": "Přímá 671, 760 01 Zlín",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.kidscut.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 734 628 333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kidscut.cz/",
+      "https://www.instagram.com/kidscut_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.220829,
+    "lng": 17.640959,
+    "facebook": "https://www.facebook.com/122104834994003825"
+  },
+  {
+    "id": "rh-kadernictvi-zlin",
+    "name": "RH Kadeřnictví",
+    "area": "zlin",
+    "address": "Soudní 5, 760 01 Zlín",
+    "services": [
+      "kadernictvi",
+      "manikura"
+    ],
+    "website": "https://vasestudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://vasestudio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.226078,
+    "lng": 17.66498,
+    "facebook": "https://www.facebook.com/101360822353932"
+  },
+  {
+    "id": "na-fesaka-zlin",
+    "name": "Na Fešáka",
+    "area": "zlin",
+    "address": "nám. Práce 2523, 760 01 Zlín",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.nafesaka.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 585 500",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih Deluxe 40-60 min",
+        "amount": 800,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nafesaka.cz/cs/",
+    "sourceUrls": [
+      "https://www.nafesaka.cz/cs/",
+      "https://www.instagram.com/nafesaka_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.222111,
+    "lng": 17.661936,
+    "facebook": "https://www.facebook.com/profile.php?id=100087297271146"
+  },
+  {
+    "id": "renata-nail-design-zlin",
+    "name": "Renáta Nail Design Zlín",
+    "area": "zlin",
+    "address": "Kvítková 3643, 760 01 Zlín",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.nehtymichelle.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nehtymichelle.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.227413,
+    "lng": 17.670721,
+    "facebook": "https://www.facebook.com/111183278910280"
+  },
+  {
+    "id": "eve-nails-zlin",
+    "name": "eve nails",
+    "area": "zlin",
+    "address": "Ve Žlebech 688, 763 14 Zlín",
+    "services": [
+      "manikura"
+    ],
+    "website": "https://evamatouskova.myfox.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 724 093 273",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://evamatouskova.myfox.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.261623,
+    "lng": 17.725939,
+    "facebook": "https://www.facebook.com/nehtove.studio.zlin.nehty"
+  }
+]

@@ -1,0 +1,493 @@
+[
+  {
+    "id": "barber-shop-cooper-jihlava",
+    "name": "Barber Shop Cooper",
+    "area": "jihlava",
+    "address": "Komenského 1372/40, 586 01 Jihlava",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.cooperbarber.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 733 309 399",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.cooperbarber.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.399536,
+    "lng": 15.589087,
+    "facebook": "https://www.facebook.com/cooperbarber"
+  },
+  {
+    "id": "barber-shop-gents-jihlava",
+    "name": "Barber Shop Gents",
+    "area": "jihlava",
+    "address": "Čajkovského 654/37, 586 01 Jihlava",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.gentsbarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 722 896 807",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Střih na sucho | 45 min",
+        "amount": 600,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih na sucho | 45 min",
+        "amount": 600,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih dlouhých vlasů | 60 min",
+        "amount": 650,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gentsbarber.cz/",
+    "sourceUrls": [
+      "https://www.gentsbarber.cz/",
+      "https://www.instagram.com/barbershopgents"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.393379,
+    "lng": 15.59271,
+    "facebook": "https://www.facebook.com/109118091969106"
+  },
+  {
+    "id": "tress-salon-jihlava",
+    "name": "TRESS salon",
+    "area": "jihlava",
+    "address": "Čajkovského 665/17, 586 01 Jihlava",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "kadernictvi",
+      "liceni"
+    ],
+    "website": "http://www.tress-salon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 720 321 812",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Gel-lak",
+        "amount": 230,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Přírodní manikúra",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "P-shine",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih dámský: krátké",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Baleage a jiné melírovací techniky",
+        "amount": 1550,
+        "from": true
+      },
+      {
+        "service": "liceni",
+        "label": "Večerní líčení",
+        "amount": 800,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Denní líčení",
+        "amount": 600,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Svatební Make-up",
+        "amount": 1700,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tress-salon.cz/cenik/",
+    "sourceUrls": [
+      "https://www.tress-salon.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.393398,
+    "lng": 15.593865,
+    "facebook": "https://www.facebook.com/TRESS-salon-364811667600528"
+  },
+  {
+    "id": "studio-93-jihlava",
+    "name": "Studio 93",
+    "area": "jihlava",
+    "address": "Komenského 32, 586 01 Jihlava",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.studio93.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 677 346",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studio93.cz/",
+      "https://www.instagram.com/milan_tran93"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.398724,
+    "lng": 15.589051,
+    "facebook": "https://www.facebook.com/p/Studio-93-100070985906711"
+  },
+  {
+    "id": "studio-in-jihlava",
+    "name": "Studio IN Jihlava",
+    "area": "jihlava",
+    "address": "U Dlouhé stěny 38, 586 01 Jihlava",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.studio-in-jihlava.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 890 984",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studio-in-jihlava.cz/",
+      "https://www.instagram.com/studio.injihlava"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.391926,
+    "lng": 15.595647,
+    "facebook": "https://www.facebook.com/studio.injihlava"
+  },
+  {
+    "id": "studio-trio-jihlava",
+    "name": "Studio Trio",
+    "area": "jihlava",
+    "address": "S. K. Neumanna 20, 586 01 Jihlava",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://studio-trio.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 212 089",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studio-trio.webnode.cz/",
+      "https://www.instagram.com/_studio_trio_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.405067,
+    "lng": 15.557508,
+    "facebook": "https://www.facebook.com/StudioTrio"
+  },
+  {
+    "id": "studio-devi-jihlava",
+    "name": "Studio Déví",
+    "area": "jihlava",
+    "address": "Havlíčkova 5457/24, 586 01 Jihlava",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.studiodevi.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 721 518 799",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Klasické ošetření pleti 60 min",
+        "amount": 850,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling",
+        "amount": 1700,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Relaxační masáž 60 min",
+        "amount": 700,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Sportovní masáž 60 min",
+        "amount": 900,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.studiodevi.cz/",
+    "sourceUrls": [
+      "http://www.studiodevi.cz/",
+      "https://www.instagram.com/studio.devi_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.401424,
+    "lng": 15.588678,
+    "facebook": "https://www.facebook.com/studioDEVIstudio"
+  },
+  {
+    "id": "universe-beauty-jihlava",
+    "name": "Universe Beauty",
+    "area": "jihlava",
+    "address": "Mrštíkova 1133/30, 586 01 Jihlava",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.veronikapmu.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 004 655",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://veronikapmu.cz/",
+      "https://www.instagram.com/veronika.deutscharova"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.394508,
+    "lng": 15.58986,
+    "facebook": "https://www.facebook.com/PhibrowsVeronikaDeutscharova"
+  },
+  {
+    "id": "play-kosmeticky-salon-jihlava",
+    "name": "Play Kosmetický Salon",
+    "area": "jihlava",
+    "address": "Havlíčkova 24, 586 01 Jihlava",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "liceni"
+    ],
+    "website": "http://www.playkosmetika.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 903 349",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Hloubkové čištění",
+        "amount": 700,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Denní make-up",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Večerní make-up",
+        "amount": 600,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Svatební make-up v den svatby",
+        "amount": 700,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.playkosmetika.cz/cenik",
+    "sourceUrls": [
+      "http://www.playkosmetika.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.401455,
+    "lng": 15.588658,
+    "facebook": "https://www.facebook.com/pages/Kosmetick%C3%BD-salon-P-L-A-Y/66204068412"
+  },
+  {
+    "id": "salon-my-moment-jihlava",
+    "name": "Salon MY MOMENT",
+    "area": "jihlava",
+    "address": "Znojemská 994/16, 586 01 Jihlava",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.mymomentjihlava.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 360,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Barber střih",
+        "amount": 490,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih s mytím",
+        "amount": 730,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih částečný",
+        "amount": 580,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení vlasů",
+        "amount": 700,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mymomentjihlava.cz/",
+    "sourceUrls": [
+      "https://www.mymomentjihlava.cz/",
+      "https://www.instagram.com/salon_mymoment_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.393097,
+    "lng": 15.591396,
+    "facebook": "https://www.facebook.com/profile.php?id=61556625480211"
+  },
+  {
+    "id": "kosmetika-a-masaze-nikavero-jihlava",
+    "name": "Kosmetika a masáže Nikavero",
+    "area": "jihlava",
+    "address": "Věžní 4284/28, Jihlava",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://kosmetika-masaze.webnode.cz/",
+    "bookingUrl": "https://www.notino.cz/salony/kosmetika-a-masaze-nikavero/",
+    "bookingPlatform": "notino",
+    "phone": "+420 730 849 441",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "90 MIN - celková masáž",
+        "amount": 1150,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Celková masáž - 90 min",
+        "amount": 1150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetika-masaze.webnode.cz/masaze/",
+    "sourceUrls": [
+      "https://kosmetika-masaze.webnode.cz/",
+      "https://www.instagram.com/kosmetika_nikavero"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.396248,
+    "lng": 15.58623,
+    "facebook": "https://www.facebook.com/profile.php?id=61575641218387",
+    "embed": false
+  },
+  {
+    "id": "masazni-studio-simpy-jihlava",
+    "name": "Masážní studio Simpy",
+    "area": "jihlava",
+    "address": "Věžní 1248, 586 01 Jihlava",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.masaze-simpy.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 915 723",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masaze-simpy.cz/",
+      "https://www.instagram.com/studiosimpy"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.394905,
+    "lng": 15.587125,
+    "facebook": "https://www.facebook.com/MASAZESIMPY"
+  },
+  {
+    "id": "janes-masazni-studio-jihlava",
+    "name": "Janes Masážní Studio",
+    "area": "jihlava",
+    "address": "5. května 3474/2, 586 01 Jihlava",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.janesstudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 058 657",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.janesstudio.cz/",
+      "https://www.instagram.com/janesmasaznistudio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.420158,
+    "lng": 15.595279,
+    "facebook": "https://www.facebook.com/1640291282855019"
+  },
+  {
+    "id": "masazevjihlave-cz-jihlava",
+    "name": "masazevjihlave.cz",
+    "area": "jihlava",
+    "address": "Vrchlického 2497/57, 586 01 Jihlava",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://namaserskykurz.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 602 377 591",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://namaserskykurz.cz/",
+      "https://www.instagram.com/na_masersky_kurz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.397099,
+    "lng": 15.57294,
+    "facebook": "https://www.facebook.com/namaserskykurz.cz"
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "id": "alfa-relax-valasske-mezirici",
+    "name": "Alfa Relax",
+    "area": "valasske-mezirici",
+    "address": "Na Mlynářce 128/6, 757 01 Valašské Meziříčí",
+    "services": [
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://www.alfa-relax.cz/",
+    "bookingUrl": "https://alfa-relax.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 608 044 849",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.alfa-relax.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.477936,
+    "lng": 17.973,
+    "facebook": "https://www.facebook.com/456464404499373",
+    "embed": false
+  },
+  {
+    "id": "kosmetika-sympathy-salon-valasske-mezirici",
+    "name": "Kosmetika Sympathy salon",
+    "area": "valasske-mezirici",
+    "address": "Křižná 33/4, 757 01 Valašské Meziříčí",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.vercabeauty.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 833 944",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vercabeauty.cz/",
+      "https://www.instagram.com/pmu_salonsympathy"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.472164,
+    "lng": 17.971407,
+    "facebook": "https://www.facebook.com/veronika.polachova.75"
+  },
+  {
+    "id": "euforia-studio-valasske-mezirici",
+    "name": "Euforia studio",
+    "area": "valasske-mezirici",
+    "address": "Na Potůčkách 537/5, 757 01 Valašské Meziříčí",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://euforialazne.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 737 555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://euforialazne.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.476948,
+    "lng": 17.978065,
+    "facebook": "https://www.facebook.com/301005526672797"
+  },
+  {
+    "id": "zen-rituals-valasske-mezirici",
+    "name": "ZEN Rituals",
+    "area": "valasske-mezirici",
+    "address": "Křižná 250, 757 01 Valašské Meziříčí",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.zenrituals.cz/",
+    "bookingUrl": "https://zenrituals.simplybook.it/v2/",
+    "bookingPlatform": "other",
+    "phone": "+420 730 820 830",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://zenrituals.cz/",
+      "https://www.instagram.com/zen_rituals_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.47348,
+    "lng": 17.964401,
+    "facebook": "https://www.facebook.com/535597386314342",
+    "embed": true
+  }
+]

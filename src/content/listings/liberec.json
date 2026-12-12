@@ -1,0 +1,1126 @@
+[
+  {
+    "id": "carlos-liberec",
+    "name": "Carlos",
+    "area": "liberec",
+    "address": "Pražská 7/5, 460 07 Liberec",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://www.carlos-panskeholicstvi.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 725 914 588",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.carlos-panskeholicstvi.cz/",
+    "sourceUrls": [
+      "https://www.carlos-panskeholicstvi.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.768681,
+    "lng": 15.057356,
+    "facebook": "https://www.facebook.com/113885084634797"
+  },
+  {
+    "id": "the-pirate-s-barber-liberec",
+    "name": "The Pirate's Barber",
+    "area": "liberec",
+    "address": "Revoluční 126/11, 460 01 Liberec",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://www.thepiratesbarber.cz/cs",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 413 886",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thepiratesbarber.cz/cs",
+      "https://www.instagram.com/liberec_barber"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.766602,
+    "lng": 15.057234,
+    "facebook": "https://www.facebook.com/974422325750212"
+  },
+  {
+    "id": "kings-barbers-liberec",
+    "name": "Kings Barbers",
+    "area": "liberec",
+    "address": "1. máje 354, 460 07 Liberec",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.kings-barbers.cz/",
+    "bookingUrl": "https://kings-barbers.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 774 285 232",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Střih (klasický střih vlasů)",
+        "amount": 490,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kings-barbers.cz/",
+    "sourceUrls": [
+      "https://kings-barbers.cz/",
+      "https://www.instagram.com/kingpin.barber"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.762272,
+    "lng": 15.047849,
+    "facebook": "https://www.facebook.com/KINGS-Barbers-Liberec-115978072380264",
+    "embed": false
+  },
+  {
+    "id": "body-image-liberec",
+    "name": "Body Image",
+    "area": "liberec",
+    "address": "Tovaryšský vrch 1358, 460 01 Liberec",
+    "services": [
+      "prodlouzeni-ras",
+      "manikura",
+      "kosmetika"
+    ],
+    "website": "http://www.body-image.webnode.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 602 461 980",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Základní kosmetické ošetření",
+        "amount": 550,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://body-image.webnode.cz/cenik/",
+    "sourceUrls": [
+      "https://body-image.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.770782,
+    "lng": 15.055975,
+    "facebook": "https://www.facebook.com/561376660547575"
+  },
+  {
+    "id": "daycare-liberec",
+    "name": "Daycare",
+    "area": "liberec",
+    "address": "Žitavská 234/63, 460 01 Liberec",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "https://www.daycareliberec.cz/",
+    "bookingUrl": "https://daycare.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 606 144 699",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření pleti",
+        "amount": 1290,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.daycareliberec.cz/",
+    "sourceUrls": [
+      "https://www.daycareliberec.cz/",
+      "https://www.instagram.com/daycare_salon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.773499,
+    "lng": 15.039457,
+    "facebook": "https://www.facebook.com/salondaycare",
+    "embed": false
+  },
+  {
+    "id": "salon-calme-liberec",
+    "name": "Salon Calme",
+    "area": "liberec",
+    "address": "Široká 163/12, 460 01 Liberec",
+    "services": [
+      "prodlouzeni-ras",
+      "kosmetika"
+    ],
+    "website": "http://www.saloncalme.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 099 100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.saloncalme.cz/",
+      "https://www.instagram.com/saloncalme.delisova"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.768036,
+    "lng": 15.054565,
+    "facebook": "https://www.facebook.com/profile.php?id=61576098285568"
+  },
+  {
+    "id": "divine-spa-liberec",
+    "name": "Divine Spa",
+    "area": "liberec",
+    "address": "Klicperova 496, 460 01 Liberec",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.divinespa.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 572 725",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://divinespa.cz/",
+      "https://www.instagram.com/divine_spa_beauty_institute"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.762314,
+    "lng": 15.064423,
+    "facebook": "https://www.facebook.com/204877772920795"
+  },
+  {
+    "id": "studio-easy-liberec",
+    "name": "Studio Easy",
+    "area": "liberec",
+    "address": "1. máje 59, 460 07 Liberec",
+    "services": [
+      "manikura",
+      "kadernictvi",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://studioeasy.cz/",
+    "bookingUrl": "https://marketa-pedi.reservio.com/services",
+    "bookingPlatform": "reservio",
+    "phone": "+420 774 603 388",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "CND Shellac",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Gel lak",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kompletní kosmetické ošetření pleti (60 minut)",
+        "amount": 850,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Anti-age kosmetické ošetření pleti s biofází (90 minut)",
+        "amount": 1350,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Základní kosmetické ošetření (45 minut)",
+        "amount": 700,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studioeasy.cz/adela.php",
+    "sourceUrls": [
+      "https://studioeasy.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.766647,
+    "lng": 15.054349,
+    "facebook": "https://www.facebook.com/357883754419532",
+    "embed": false
+  },
+  {
+    "id": "salon-villa-liberec",
+    "name": "Salon Villa",
+    "area": "liberec",
+    "address": "Jungmannova 373/20, 460 01 Liberec",
+    "services": [
+      "manikura",
+      "prodlouzeni-ras",
+      "kadernictvi",
+      "kosmetika"
+    ],
+    "website": "http://www.salonvilla.cz/",
+    "bookingUrl": "https://noona.app/cs/salonvilla2",
+    "bookingPlatform": "noona",
+    "phone": null,
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "GelLak",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Makro manikúra + gel lak",
+        "amount": 800,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "P-shine",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Nová aplikace řasa na řasu 1:1",
+        "amount": 1200,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Nová aplikace přirozený objem 2D-3D",
+        "amount": 1400,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih + foukaná",
+        "amount": 750,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná",
+        "amount": 600,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení komplet",
+        "amount": 1500,
+        "from": true
+      },
+      {
+        "service": "kosmetika",
+        "label": "Základní kosmetické ošetření pleti (60 – 90 minut)",
+        "amount": 1100,
+        "from": true
+      },
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling 1 ošetření",
+        "amount": 1200,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Dermarollerová mezoterapie 1 ošetření",
+        "amount": 1800,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.salonvilla.cz/cenik/",
+    "sourceUrls": [
+      "http://www.salonvilla.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.767387,
+    "lng": 15.045705,
+    "facebook": "https://www.facebook.com/pages/Salon-Villa/502059256526157",
+    "embed": true
+  },
+  {
+    "id": "salon-mk-liberec",
+    "name": "Salon MK",
+    "area": "liberec",
+    "address": "Zahradní 628/36, 460 01 Liberec",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.mksalon-liberec.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 683 399",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Kombinované melírování",
+        "amount": 920,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih - mytí, sušení",
+        "amount": 480,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "MIX Střih - mytí, sušení, výstřih vzoru",
+        "amount": 500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.mksalon-liberec.cz/cenik.htm",
+    "sourceUrls": [
+      "http://www.mksalon-liberec.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.777294,
+    "lng": 15.0489,
+    "facebook": "https://www.facebook.com/mkliberec"
+  },
+  {
+    "id": "haaro-naturo-liberec",
+    "name": "Haaro Naturo",
+    "area": "liberec",
+    "address": "Chelčického 293, 460 05 Liberec",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.haaro-naturo.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 374 065",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.haaro-naturo.cz/",
+      "https://www.instagram.com/haaro_naturo"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.771252,
+    "lng": 15.071624,
+    "facebook": "https://www.facebook.com/haaronaturo"
+  },
+  {
+    "id": "petra-beauty-salon-liberec",
+    "name": "Petra Beauty Salon",
+    "area": "liberec",
+    "address": "Hřibová 504, 460 08 Liberec",
+    "services": [
+      "kosmetika",
+      "manikura"
+    ],
+    "website": "http://www.petrabeautysalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Základní vyčištění pleti - cca 60 minut",
+        "amount": 800,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Suchá manikúra - cca 60 minut",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "P-shine - cca 60 minut",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Gellak - cca 60 minut",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://petrabeautysalon.cz/cenik/",
+    "sourceUrls": [
+      "https://petrabeautysalon.cz/",
+      "https://www.instagram.com/petrabeautylbc"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.741695,
+    "lng": 15.008513,
+    "facebook": "https://www.facebook.com/petrabeautylbc"
+  },
+  {
+    "id": "alla-beauty-and-relax-liberec",
+    "name": "Alla Beauty and Relax",
+    "area": "liberec",
+    "address": "Na Humnech 888/15a, 460 03 Liberec",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "masaze",
+      "liceni"
+    ],
+    "website": "https://www.kosmetikaliberec.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 733 299 972",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Gel lak",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Přístrojová manikúra",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Večerní, slavnostní líčení",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Svatební líčení",
+        "amount": 1000,
+        "from": true
+      },
+      {
+        "service": "liceni",
+        "label": "Photo make-up",
+        "amount": 1000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kosmetikaliberec.cz/cenik/",
+    "sourceUrls": [
+      "https://kosmetikaliberec.cz/",
+      "https://www.instagram.com/kosmetikaallabeauty"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.76553,
+    "lng": 15.049562,
+    "facebook": "https://www.facebook.com/AllaBeauty"
+  },
+  {
+    "id": "hey-beauty-liberec",
+    "name": "Hey beauty!",
+    "area": "liberec",
+    "address": "Liliová 1427/3, 460 01 Liberec",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "prodlouzeni-ras",
+      "masaze"
+    ],
+    "website": "http://www.heybeauty.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 725 596 488",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kosmetika",
+        "amount": 900,
+        "from": true
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra",
+        "amount": 600,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.heybeauty.cz/",
+    "sourceUrls": [
+      "https://www.heybeauty.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.771179,
+    "lng": 15.059481,
+    "facebook": "https://www.facebook.com/hey_beauty_liberec"
+  },
+  {
+    "id": "nadine-natura-liberec",
+    "name": "Nadine Natura",
+    "area": "liberec",
+    "address": "Moskevská 52/24, 460 01 Liberec",
+    "services": [
+      "manikura",
+      "kosmetika"
+    ],
+    "website": "http://www.nadine-natura.cz/",
+    "bookingUrl": "http://booking.reservanto.cz/Modal?id=12905",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 773 751 843",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Přístrojová manikúra",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra s gel lakem",
+        "amount": 790,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření hydratační a regenerační 90minut",
+        "amount": 1490,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření liftingové 90minut",
+        "amount": 1490,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Anti-age ošetření pleti 90minut",
+        "amount": 1490,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nadine-natura.cz/cenik/",
+    "sourceUrls": [
+      "https://www.nadine-natura.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.767063,
+    "lng": 15.057817,
+    "facebook": "https://www.facebook.com/studionadinenatura",
+    "embed": true
+  },
+  {
+    "id": "harmony-line-liberec",
+    "name": "Harmony Line Liberec",
+    "area": "liberec",
+    "address": "Šafaříkova 417/4, 460 01 Liberec",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.harmonyline-liberec.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 851 518",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Breussova masáž 45 min",
+        "amount": 700,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.harmonyline-liberec.cz/cenik2",
+    "sourceUrls": [
+      "https://www.harmonyline-liberec.cz/",
+      "https://www.instagram.com/harmony_line_liberec"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.768147,
+    "lng": 15.046191,
+    "facebook": "https://www.facebook.com/harmonylineliberec"
+  },
+  {
+    "id": "nadia-beaute-visage-liberec",
+    "name": "Nadia Beauté Visage",
+    "area": "liberec",
+    "address": "Pražská 132/4, 460 01 Liberec",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://nadiabeautevisage.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 974 153",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nadiabeautevisage.cz/",
+      "https://www.instagram.com/nadiabeautevisage"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.768909,
+    "lng": 15.05716,
+    "facebook": "https://www.facebook.com/kosmetika.Nada"
+  },
+  {
+    "id": "salon-madisson-liberec",
+    "name": "Salón Madisson",
+    "area": "liberec",
+    "address": "Hrazená 906/10, 460 07 Liberec",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://salonmadisson.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 975 603",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonmadisson.cz/",
+      "https://www.instagram.com/salon_madisson_lenka_velvarska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.766815,
+    "lng": 15.053347,
+    "facebook": "https://www.facebook.com/283616518700140"
+  },
+  {
+    "id": "kosmetika-nike-liberec",
+    "name": "Kosmetika Niké Liberec",
+    "area": "liberec",
+    "address": "Bezručova 148/10, 460 08 Liberec",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.kosmetikanike.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 725 859 089",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetikanike.cz/",
+      "https://www.instagram.com/salon_nike"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.747318,
+    "lng": 15.029567,
+    "facebook": "https://www.facebook.com/profile.php?id=100086450647051"
+  },
+  {
+    "id": "salon-liris-liberec",
+    "name": "Salon LIRIS",
+    "area": "liberec",
+    "address": "Sovova 584/2, 460 14 Liberec",
+    "services": [
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://www.salon-liris.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 043 123",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-liris.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.778072,
+    "lng": 15.081355,
+    "facebook": "https://www.facebook.com/2001691060052248"
+  },
+  {
+    "id": "studio-accent-liberec",
+    "name": "Studio Accent Liberec",
+    "area": "liberec",
+    "address": "Pražská 893/21, 460 07 Liberec",
+    "services": [
+      "manikura",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.studioaccent.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 222 069",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Masáž čínská Tuina 60 min",
+        "amount": 1000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studioaccent.cz/portfolio/masaze/",
+    "sourceUrls": [
+      "https://studioaccent.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.767307,
+    "lng": 15.056854,
+    "facebook": "https://www.facebook.com/319474948161876"
+  },
+  {
+    "id": "studio-zeny-liberec",
+    "name": "Studio Ženy",
+    "area": "liberec",
+    "address": "Svobody 784, 460 15 Liberec",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.studiozeny.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 234 989",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření",
+        "amount": 1300,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.studiozeny.cz/",
+    "sourceUrls": [
+      "https://www.studiozeny.cz/",
+      "https://www.instagram.com/studio.zeny"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.767609,
+    "lng": 15.094587,
+    "facebook": "https://www.facebook.com/www.studiozeny.cz"
+  },
+  {
+    "id": "kosmetika-adela-liberec",
+    "name": "Kosmetika Adéla",
+    "area": "liberec",
+    "address": "Křižanská 155, 460 10 Liberec",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.kosmetikaadela.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetikaadela.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.76561,
+    "lng": 15.010779,
+    "facebook": "https://www.facebook.com/125262474000379"
+  },
+  {
+    "id": "relaxacni-kosmetika-jsi-krasna-liberec",
+    "name": "Relaxační kosmetika Jsi krásná",
+    "area": "liberec",
+    "address": "Moskevská 27/14, 460 01 Liberec",
+    "services": [
+      "kosmetika",
+      "liceni"
+    ],
+    "website": "http://www.jsi-krasna.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 228 887",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Organická odborná hloubková péče min 90min",
+        "amount": 1500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jsi-krasna.cz/cenik/",
+    "sourceUrls": [
+      "https://www.jsi-krasna.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.767845,
+    "lng": 15.057998,
+    "facebook": "https://www.facebook.com/391479271008717"
+  },
+  {
+    "id": "shairent-liberec",
+    "name": "Shairent",
+    "area": "liberec",
+    "address": "Na Jezírku 335/10, 460 06 Liberec",
+    "services": [
+      "kadernictvi",
+      "manikura"
+    ],
+    "website": "http://www.shairent.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 849 977",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Stříhání vlasů",
+        "amount": 510,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih na sucho",
+        "amount": 350,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná vlasů",
+        "amount": 310,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://shairent.cz/",
+    "sourceUrls": [
+      "https://shairent.cz/",
+      "https://www.instagram.com/shairent_liberec",
+      "https://www.tiktok.com/@salonshairent"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.755184,
+    "lng": 15.064817,
+    "facebook": "https://www.facebook.com/shairentcz"
+  },
+  {
+    "id": "kadernictvi-slunicko-liberec",
+    "name": "Kadeřnictví Sluníčko",
+    "area": "liberec",
+    "address": "Ruprechtická 1167/50, 460 01 Liberec",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://kadernictvi-slunicko3.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 667 834",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih vlasů, foukaná",
+        "amount": 550,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih, foukaná",
+        "amount": 950,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámské melírování vlasů, střih, foukaná",
+        "amount": 1200,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kadernictvi-slunicko3.webnode.cz/",
+    "sourceUrls": [
+      "https://kadernictvi-slunicko3.webnode.cz/",
+      "https://www.instagram.com/hairstyle.katie"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.779625,
+    "lng": 15.063317,
+    "facebook": "https://www.facebook.com/profile.php?id=100095042897143"
+  },
+  {
+    "id": "hanky-hair-studio-liberec",
+    "name": "Hanky hair studio Liberec",
+    "area": "liberec",
+    "address": "U Nisy 916/III.7, 460 07 Liberec",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.hanky.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Zesvětlování - balayage - folyage",
+        "amount": 2700,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melír + střih",
+        "amount": 2700,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hanky.cz/cenik/",
+    "sourceUrls": [
+      "https://www.hanky.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.7537,
+    "lng": 15.038656,
+    "facebook": "https://www.facebook.com/154920911299770"
+  },
+  {
+    "id": "hubata-kadernice-liberec",
+    "name": "Hubatá kadeřnice",
+    "area": "liberec",
+    "address": "nám. Dr. E. Beneše 176/31, 460 01 Liberec",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://hubatakadernice.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 721 089 979",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hubatakadernice.cz/",
+      "https://www.instagram.com/hubata_kadernice"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.769909,
+    "lng": 15.059031,
+    "facebook": "https://www.facebook.com/hubatakaderniceklarka"
+  },
+  {
+    "id": "nehty-modelaz-liberec",
+    "name": "Nehty-Modeláž Liberec",
+    "area": "liberec",
+    "address": "Hrazená 906/10, 460 07 Liberec",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.studio4women.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 734 218 470",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra + CND Shellac",
+        "amount": 750,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studio4women.cz/",
+    "sourceUrls": [
+      "https://www.studio4women.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.766953,
+    "lng": 15.053268,
+    "facebook": "https://www.facebook.com/Nehty-Modeláž-Liberec-192735377800145"
+  },
+  {
+    "id": "alice-nails-liberec",
+    "name": "Alice Nails Liberec",
+    "area": "liberec",
+    "address": "Nad Pianovkou 203, 460 14 Liberec",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.alicenails.cz/",
+    "bookingUrl": "https://alice-nails-liberec.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": null,
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Bio Sculpture gel manikúra",
+        "amount": 800,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Základní manikúra",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Luxusní manikúra",
+        "amount": 700,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://alicenails.cz/",
+    "sourceUrls": [
+      "http://alicenails.cz/",
+      "https://www.instagram.com/alice_nails_liberec"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.797989,
+    "lng": 15.066517,
+    "facebook": "https://www.facebook.com/881353158734617",
+    "embed": false
+  },
+  {
+    "id": "thajske-masaze-wandee-liberec",
+    "name": "Thajské masáže Wandee",
+    "area": "liberec",
+    "address": "5. května 63, 460 01 Liberec",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.wandee.cz/",
+    "bookingUrl": "https://thajske-masaze-wandee.reservio.com/services",
+    "bookingPlatform": "reservio",
+    "phone": "+420 604 737 344",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Tradiční thajská masáž 60 min",
+        "amount": 800,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Thajská olejová masáž 60 min",
+        "amount": 800,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Relaxační masáž 60 min",
+        "amount": 800,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://wandee.cz/cenik-masazi/",
+    "sourceUrls": [
+      "https://wandee.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.771782,
+    "lng": 15.063422,
+    "facebook": "https://www.facebook.com/395171167535347",
+    "embed": false
+  },
+  {
+    "id": "jk-masazni-studio-trigger-point-therapy-liberec",
+    "name": "JK Masážní studio Trigger point therapy",
+    "area": "liberec",
+    "address": "Sokolská 199/17, 460 01 Liberec",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.jkmasaznistudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 355 474",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jkmasaznistudio.cz/",
+      "https://www.instagram.com/jkmasaznistudio_trigger_point"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.771542,
+    "lng": 15.057068,
+    "facebook": "https://www.facebook.com/122436244180929"
+  }
+]

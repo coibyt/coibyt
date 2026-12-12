@@ -1,0 +1,128 @@
+[
+  {
+    "id": "studio-andrea-trinec",
+    "name": "Studio Andrea",
+    "area": "trinec",
+    "address": "Rybářská 1295, 739 61 Třinec",
+    "services": [
+      "manikura",
+      "kosmetika"
+    ],
+    "website": "http://www.studioandrea.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Intenzivní, speciální kosmetické ošetření",
+        "amount": 2100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.studioandrea.com/cenik.html",
+    "sourceUrls": [
+      "http://www.studioandrea.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.661129,
+    "lng": 18.684635,
+    "facebook": "https://www.facebook.com/292230939799"
+  },
+  {
+    "id": "kosmeticke-studio-luna-trinec",
+    "name": "Kosmetické Studio LUNA",
+    "area": "trinec",
+    "address": "Poštovní 445, 739 61 Třinec",
+    "services": [
+      "kosmetika",
+      "liceni"
+    ],
+    "website": "https://booqme.cz/cs/rezervace/kosmeticke-studio-luna",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "liceni",
+        "label": "Svatební líčení v den svatby",
+        "amount": 800,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://booqme.app/cs/rezervace/kosmeticke-studio-luna",
+    "sourceUrls": [
+      "https://booqme.app/cs/rezervace/kosmeticke-studio-luna",
+      "https://www.instagram.com/kosmetika.trinechttps"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.680363,
+    "lng": 18.667315,
+    "facebook": "https://www.facebook.com/111890557338470"
+  },
+  {
+    "id": "kadernicky-salon-anett-trinec",
+    "name": "Kadeřnický salon Anett",
+    "area": "trinec",
+    "address": "Jablunkovská 241, 739 61 Třinec",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://kadernickysalon-anett.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kadernickysalon-anett.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.677883,
+    "lng": 18.67186,
+    "facebook": "https://www.facebook.com/Kadeřnický-salon-Anett.cz"
+  },
+  {
+    "id": "kadernictvi-mt-trinec",
+    "name": "Kadeřnictví MT",
+    "area": "trinec",
+    "address": "1. máje 123, 739 61 Třinec",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://kadernictvi-mt.cz/",
+    "bookingUrl": "https://www.notino.cz/salony/kadernictvi-mt_1/",
+    "bookingPlatform": "notino",
+    "phone": "+420 792 377 855",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih vlasů s foukanou",
+        "amount": 710,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí a foukání vlasů",
+        "amount": 490,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kadernictvi-mt.cz/",
+    "sourceUrls": [
+      "https://kadernictvi-mt.cz/",
+      "https://www.instagram.com/kadernictvi.trinec"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.680695,
+    "lng": 18.669331,
+    "facebook": "https://www.facebook.com/kadernikmt",
+    "embed": false
+  }
+]

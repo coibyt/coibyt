@@ -1,0 +1,780 @@
+[
+  {
+    "id": "the-crown-barber-shop-kladno",
+    "name": "The Crown Barber Shop",
+    "area": "kladno",
+    "address": "T. G. Masaryka 106, 272 01 Kladno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://www.thecrownbarbershop.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 722 836 799",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih",
+        "amount": 450,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Klasický střih",
+        "amount": 450,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih dlouhých vlasů",
+        "amount": 690,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://thecrownbarbershop.cz/",
+    "sourceUrls": [
+      "https://thecrownbarbershop.cz/",
+      "https://www.instagram.com/thecrown_barbershops"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.146389,
+    "lng": 14.102319,
+    "facebook": "https://www.facebook.com/thecrownbarbershopkladno"
+  },
+  {
+    "id": "kingsman-the-barber-shop-kladno",
+    "name": "Kingsman The Barber Shop",
+    "area": "kladno",
+    "address": "Purkyňova 3367, 272 01 Kladno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://www.kingsmanbs.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 723 245 776",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Střih",
+        "amount": 610,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih",
+        "amount": 610,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kingsmanbs.cz/",
+    "sourceUrls": [
+      "https://www.kingsmanbs.cz/",
+      "https://www.instagram.com/kingsmanthebarbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.141613,
+    "lng": 14.099611,
+    "facebook": "https://www.facebook.com/404573266608888"
+  },
+  {
+    "id": "barber-asteri-kladno",
+    "name": "Barber Asteri",
+    "area": "kladno",
+    "address": "nám. Sítná 3113, 272 01 Kladno",
+    "services": [
+      "manikura"
+    ],
+    "website": "https://beauty-salon-asteri.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 725 171 919",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Gellak + úprava nehtů",
+        "amount": 500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beauty-salon-asteri.webnode.cz/pedikura/",
+    "sourceUrls": [
+      "https://beauty-salon-asteri.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.13681,
+    "lng": 14.10099,
+    "facebook": "https://www.facebook.com/KadernictviAsteri"
+  },
+  {
+    "id": "balance-barber-shop-kladno",
+    "name": "Balance Barber Shop",
+    "area": "kladno",
+    "address": "Havířská 568, 272 01 Kladno",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://balancebarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 728 712 986",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://balancebarber.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.145874,
+    "lng": 14.09896,
+    "facebook": "https://www.facebook.com/2137663363152061"
+  },
+  {
+    "id": "studio-wellnesstop-kladno",
+    "name": "Studio WellnessTop",
+    "area": "kladno",
+    "address": "Vítězná 2536, 272 04 Kladno",
+    "services": [
+      "manikura",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.wellness-top.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 725 025 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.wellness-top.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.140038,
+    "lng": 14.080767,
+    "facebook": "https://www.facebook.com/StudioWellnessTop"
+  },
+  {
+    "id": "studiogold-kladno",
+    "name": "StudioGold",
+    "area": "kladno",
+    "address": "Floriánská 665, 272 01 Kladno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.studiogold.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 537 377",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiogold.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.145321,
+    "lng": 14.101586,
+    "facebook": "https://www.facebook.com/StudioGoldCZ"
+  },
+  {
+    "id": "salon-mikkelsen-kladno",
+    "name": "Salon Mikkelsen",
+    "area": "kladno",
+    "address": "Italská 2306, 272 01 Kladno",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.mikkelsen.cz/",
+    "bookingUrl": "https://mikkelsen.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 720 353 617",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mikkelsen.cz/",
+      "https://www.instagram.com/wix"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.132404,
+    "lng": 14.117521,
+    "facebook": "https://www.facebook.com/wix",
+    "embed": false
+  },
+  {
+    "id": "trochu-jinak-kladno",
+    "name": "Trochu Jinak",
+    "area": "kladno",
+    "address": "Komenského 404, 272 01 Kladno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.trochu-jinak.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 724 468 100",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih dlouhé vlasy",
+        "amount": 1800,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení",
+        "amount": 1350,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Kreativní barvení",
+        "amount": 1450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://trochu-jinak.cz/cenik/",
+    "sourceUrls": [
+      "https://trochu-jinak.cz/",
+      "https://www.instagram.com/trochujinak.cz",
+      "https://www.tiktok.com/@studiotrochujinak"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.144508,
+    "lng": 14.099426,
+    "facebook": "https://www.facebook.com/trochujinak.cz"
+  },
+  {
+    "id": "kosmetika-marta-kladno",
+    "name": "Kosmetika Marta",
+    "area": "kladno",
+    "address": "Dlouhá 457, 272 01 Kladno",
+    "services": [
+      "kosmetika",
+      "manikura"
+    ],
+    "website": "http://www.kosmetikakladno.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kosmetika anti agae",
+        "amount": 1400,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetika - kolagenové ošetření",
+        "amount": 1100,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Diamantová mikrodermabraze",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra",
+        "amount": 400,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetikakladno.cz/clanky/cenik/",
+    "sourceUrls": [
+      "https://www.kosmetikakladno.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.139355,
+    "lng": 14.118379,
+    "facebook": "https://www.facebook.com/721264784591796"
+  },
+  {
+    "id": "kosmetika-hanka-kladno",
+    "name": "Kosmetika Hanka",
+    "area": "kladno",
+    "address": "Na Stráni 612, 272 01 Kladno",
+    "services": [
+      "kosmetika",
+      "manikura"
+    ],
+    "website": "https://kosmetikahanka.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetikahanka.eu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.145847,
+    "lng": 14.095095,
+    "facebook": "https://www.facebook.com/kosmetickahanka"
+  },
+  {
+    "id": "k-studio-kladno",
+    "name": "K-Studio",
+    "area": "kladno",
+    "address": "I. Olbrachta 2627, 272 01 Kladno",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.kstudiokladno.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 950 413",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "1 ošetření pleti",
+        "amount": 1090,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Hydrafacial",
+        "amount": 1490,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kstudiokladno.cz/ceny/",
+    "sourceUrls": [
+      "https://www.kstudiokladno.cz/",
+      "https://www.instagram.com/k_studio_kladno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.144695,
+    "lng": 14.104554,
+    "facebook": "https://www.facebook.com/profile.php?id=100075673878605"
+  },
+  {
+    "id": "n-beauty-bar-kladno",
+    "name": "N Beauty Bar",
+    "area": "kladno",
+    "address": "Vodárenská 2376, 272 01 Kladno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.nbeautybar.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 971 483",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nbeautybar.cz/",
+      "https://www.instagram.com/nbeautybar.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.132786,
+    "lng": 14.114511,
+    "facebook": "https://www.facebook.com/nikol.beauty.bar"
+  },
+  {
+    "id": "ellivisage-kladno",
+    "name": "Ellivisage",
+    "area": "kladno",
+    "address": "Ctiborova 426, 272 01 Kladno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.ellivisage.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 312 245 468",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ellivisage.cz/",
+      "https://www.instagram.com/ellivisage_kadernictvi"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.144409,
+    "lng": 14.101765,
+    "facebook": "https://www.facebook.com/ellivisage"
+  },
+  {
+    "id": "cosmetics-by-zaneta-kladno",
+    "name": "Cosmetics_by_Žaneta",
+    "area": "kladno",
+    "address": "Italská 2422, Kladno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://cosmeticsbyzaneta.wixsite.com/zaneta-cosmetics",
+    "bookingUrl": "https://noona.app/cs/perfectskinbeautybar/MaZRkqpvjJsXkevxA",
+    "bookingPlatform": "noona",
+    "phone": "+420 721 509 078",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cosmeticsbyzaneta.wixsite.com/zaneta-cosmetics",
+      "https://www.instagram.com/cosmetics_by_zaneta"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.13139,
+    "lng": 14.115002,
+    "facebook": "https://www.facebook.com/profile.php?id=61563343779262",
+    "embed": true
+  },
+  {
+    "id": "salon-ella-kladno",
+    "name": "Salon Ella",
+    "area": "kladno",
+    "address": "Italská 2365, 272 01 Kladno",
+    "services": [
+      "manikura",
+      "kadernictvi",
+      "barber-shop",
+      "kosmetika"
+    ],
+    "website": "https://salonella.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 594 567",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra kombinovaná",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra+gel lak",
+        "amount": 700,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra kombinovaná + P.Shine",
+        "amount": 570,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí + foukaná + styling",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Stříhání + foukaná + styling",
+        "amount": 420,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení (barvy KYO)",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření ZÁKLADNÍ",
+        "amount": 890,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření PREMIUM",
+        "amount": 1290,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonella.cz/cenik/",
+    "sourceUrls": [
+      "https://salonella.cz/",
+      "https://www.instagram.com/elisa__tattoo"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.133011,
+    "lng": 14.115554,
+    "facebook": "https://www.facebook.com/kadernictvi.ella"
+  },
+  {
+    "id": "studio-pro-krasu-kladno",
+    "name": "Studio Pro Krásu",
+    "area": "kladno",
+    "address": "U Hvězdy 2302, 272 01 Kladno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.studio-prokrasu.cz/",
+    "bookingUrl": "https://noona.app/cs/prokrasu",
+    "bookingPlatform": "noona",
+    "phone": "+420 607 156 910",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studio-prokrasu.cz/",
+      "https://www.instagram.com/studioprokrasu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.134769,
+    "lng": 14.113473,
+    "facebook": "https://www.facebook.com/109229058755021",
+    "embed": true
+  },
+  {
+    "id": "hairart-kladno",
+    "name": "HairArt",
+    "area": "kladno",
+    "address": "T. G. Masaryka 105, 272 01 Kladno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.hairart.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 072 030",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Kompletně nový melír, dle náročnosti a délky vlasů",
+        "amount": 3000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairart.cz/",
+    "sourceUrls": [
+      "https://www.hairart.cz/",
+      "https://www.instagram.com/hairart_jiri_kozisek"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.146179,
+    "lng": 14.101756,
+    "facebook": "https://www.facebook.com/hairartjirikozisek"
+  },
+  {
+    "id": "kadernictvi-exclusive-kladno",
+    "name": "Kadeřnictví Exclusive",
+    "area": "kladno",
+    "address": "Suchardova 511, 272 01 Kladno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://kadernictviexclusive.myfox.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 352 339",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kadernictviexclusive.myfox.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.14452,
+    "lng": 14.101378,
+    "facebook": "https://www.facebook.com/Kade%C5%99nictv%C3%AD-Exclusive-OC-Central-Kladno-299586824185699"
+  },
+  {
+    "id": "swing-hair-and-beauty-studio-kladno",
+    "name": "Swing Hair and Beauty Studio",
+    "area": "kladno",
+    "address": "Poděbradova 923, 272 01 Kladno",
+    "services": [
+      "kadernictvi",
+      "manikura",
+      "kosmetika",
+      "liceni"
+    ],
+    "website": "http://www.studioswing.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 312 245 901",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Nová modeláž krátké nehty (cca 2-2,5 hod.)",
+        "amount": 1200,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Kombinovaná manikúra, zaleštění včelího vosku, olej",
+        "amount": 570,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Diamantová mikrodermabraze",
+        "amount": 1500,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Hloubkové čištění pleti ultrazvukovou špachtlí (45 min)",
+        "amount": 530,
+        "from": true
+      },
+      {
+        "service": "kosmetika",
+        "label": "Ošetření pleti koncentrovaným kyslíkem",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Denní líčení",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Večerní líčení",
+        "amount": 650,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Svatební líčení",
+        "amount": 1250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studioswing.cz/sluzby.html",
+    "sourceUrls": [
+      "https://www.studioswing.cz/",
+      "https://www.instagram.com/studioswingcz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.14505,
+    "lng": 14.098664,
+    "facebook": "https://www.facebook.com/studioswing.cz"
+  },
+  {
+    "id": "studio-amadeus-kladno",
+    "name": "Studio Amadeus",
+    "area": "kladno",
+    "address": "I. Olbrachta 84, 272 01 Kladno",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.studioamadeuskladno.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 312 241 998",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studioamadeuskladno.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.145893,
+    "lng": 14.102864,
+    "facebook": "https://www.facebook.com/studioamadeus13"
+  },
+  {
+    "id": "kadernictvi-teryssa-kladno",
+    "name": "Kadeřnictví Teryssa",
+    "area": "kladno",
+    "address": "Na Stráni 612, 272 01 Kladno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://kadernictviteryssa.wixsite.com/home",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 103 524",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Melírovací technika",
+        "amount": 700,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Vodová foukaná polodlouhé vlasy",
+        "amount": 290,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Vodová foukaná dlouhé vlasy",
+        "amount": 320,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kadernictviteryssa.wixsite.com/home/cenik",
+    "sourceUrls": [
+      "https://kadernictviteryssa.wixsite.com/home"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.145844,
+    "lng": 14.095041,
+    "facebook": "https://www.facebook.com/kadernictviteryssa"
+  },
+  {
+    "id": "uvolnujici-masaze-kladno",
+    "name": "Uvolňující Masáže Kladno",
+    "area": "kladno",
+    "address": "Čermákova 1010, 272 01 Kladno",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.masaze-kladno.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 380 810",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.masaze-kladno.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.143505,
+    "lng": 14.091265,
+    "facebook": "https://www.facebook.com/292845051359356"
+  },
+  {
+    "id": "hongfa-thai-massage-kladno",
+    "name": "Hongfa Thai massage",
+    "area": "kladno",
+    "address": "Poděbradova 923, 272 01 Kladno",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://thaimassagehongfa.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 860 649",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thaimassagehongfa.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.145058,
+    "lng": 14.09866,
+    "facebook": "https://www.facebook.com/138375832936506"
+  },
+  {
+    "id": "masaze-medita-kladno",
+    "name": "Masáže Medita",
+    "area": "kladno",
+    "address": "Nám. Starosty Pavla 331, 272 01 Kladno",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://masaze-medita.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 123 691",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://masaze-medita.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.146587,
+    "lng": 14.102454,
+    "facebook": "https://www.facebook.com/336110387100515"
+  }
+]

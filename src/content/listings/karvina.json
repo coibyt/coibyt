@@ -1,0 +1,141 @@
+[
+  {
+    "id": "m-m-barber-shop-karvina",
+    "name": "M&M Barber shop",
+    "area": "karvina",
+    "address": "Ciolkovského 843/52, 734 01 Karviná",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://mmbarbershop.cz/home.php",
+    "bookingUrl": "https://m-m-barber-shop.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 777 974 640",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 550,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mmbarbershop.cz/",
+    "sourceUrls": [
+      "https://mmbarbershop.cz/",
+      "https://www.instagram.com/mmbarbershopkarvina"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.850403,
+    "lng": 18.558496,
+    "facebook": "https://www.facebook.com/mmbarbershopkarvina",
+    "embed": false
+  },
+  {
+    "id": "kadernictvi-venus-karvina",
+    "name": "Kadeřnictví Venus",
+    "area": "karvina",
+    "address": "tř. Osvobození 1731/32, 735 06 Karviná",
+    "services": [
+      "kadernictvi",
+      "manikura",
+      "barber-shop"
+    ],
+    "website": "https://venuskadernik.wordpress.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 596 345 077",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Kreativní střih",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melír",
+        "amount": 300,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melír více barev",
+        "amount": 300,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Kreativní střih",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://venuskadernik.wordpress.com/",
+    "sourceUrls": [
+      "https://venuskadernik.wordpress.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.860874,
+    "lng": 18.540007,
+    "facebook": "https://www.facebook.com/venus.kadernictvi"
+  },
+  {
+    "id": "studio-j-t-karvina",
+    "name": "Studio J.T",
+    "area": "karvina",
+    "address": "Dvořákova 1633/16, 735 06 Karviná",
+    "services": [
+      "manikura"
+    ],
+    "website": "https://www.studiojtkarvina.cz/o-mne",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 612 758",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiojtkarvina.cz/o-mne",
+      "https://www.instagram.com/odbornapedikurajtkarvina"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.861969,
+    "lng": 18.538403,
+    "facebook": "https://www.facebook.com/studiojtkarvina"
+  },
+  {
+    "id": "ap-beauty-karvina",
+    "name": "AP beauty",
+    "area": "karvina",
+    "address": "Fryštátská 2063, 733 01 Karviná",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://apbeauty.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 360 383",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Celkové kosmetické ošetřění + ultrazvuk",
+        "amount": 1230,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Celkové kosmetické ošetření + Mikrodermabraze",
+        "amount": 1280,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://apbeauty.cz/cenik/",
+    "sourceUrls": [
+      "http://apbeauty.cz/",
+      "https://www.instagram.com/apbeautykarvina"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.852139,
+    "lng": 18.548822,
+    "facebook": "https://www.facebook.com/AP-beauty-954303111297401/timeline"
+  }
+]

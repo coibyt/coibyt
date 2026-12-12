@@ -43,6 +43,7 @@ import {
   otherCityLinks,
   pageHeading,
   pagePath,
+  cityThenPlace,
   placeInCity,
   placeName,
   profilePath,
@@ -64,7 +65,7 @@ function parse(m: Market, p: Awaited<ListingParams>) {
 }
 
 /** Not what a new customer books: refills, removals and repairs. */
-const NOT_FOR_NEW = /huolto|poisto|korjaus|junior|refill|infill|removal|repair|dặm|tháo|sửa|auffüllen|entfern|uzupełn|zdjęcie|usuni/i;
+const NOT_FOR_NEW = /huolto|poisto|korjaus|junior|refill|infill|removal|repair|dặm|tháo|sửa|auffüllen|entfern|uzupełn|zdjęcie|usuni|doplnění|odstranění|oprava/i;
 
 async function varaaaiSalons(m: Market, service: string, place: string) {
   const slugs = varaaaiSlugsFor(m, place);
@@ -130,8 +131,8 @@ async function load(m: Market, p: Awaited<ListingParams>) {
 
 function introOf(m: Market, service: string, place: string, lang: Lang, total: number) {
   const name = placeName(m, place, lang);
-  // German and Polish say "Berlin Mitte", the others "Kamppi, Helsinki".
-  const fullName = (lang === "de" || lang === "pl") && place !== m.city ? `${m.cityTail[lang] ?? m.cityTail.en} ${name}` : placeInCity(m, place, lang);
+  // German, Polish and Czech say "Berlin Mitte", the others "Kamppi, Helsinki".
+  const fullName = lang === "de" || lang === "pl" || lang === "cs" ? cityThenPlace(m, place, lang) : placeInCity(m, place, lang);
   return listingIntro({ kind: kindOf(m, service), lang, place, city: m.city, name, fullName, total });
 }
 
@@ -142,7 +143,7 @@ export async function listingMetadata(marketId: MarketId, params: ListingParams)
   if (!d) return {};
   const t = LISTING_STRINGS[d.lang];
   const h1 = pageHeading(m, d.service, d.place, d.lang);
-  const title = d.lang === "fi" ? `${h1} – vertaa hintoja ja varaa aika | VaraaAi` : d.lang === "en" ? `${h1} – compare prices & book | VaraaAi` : d.lang === "de" ? `${h1} – Preise vergleichen & buchen | VaraaAi` : d.lang === "pl" ? `${h1} – porównaj ceny i umów wizytę | VaraaAi` : `${h1} – so sánh giá & đặt lịch | VaraaAi`;
+  const title = d.lang === "fi" ? `${h1} – vertaa hintoja ja varaa aika | VaraaAi` : d.lang === "en" ? `${h1} – compare prices & book | VaraaAi` : d.lang === "de" ? `${h1} – Preise vergleichen & buchen | VaraaAi` : d.lang === "pl" ? `${h1} – porównaj ceny i umów wizytę | VaraaAi` : d.lang === "cs" ? `${h1} – srovnejte ceny a objednejte se | VaraaAi` : `${h1} – so sánh giá & đặt lịch | VaraaAi`;
   const description = metaDescription(
     `${introOf(m, d.service, d.place, d.lang, d.total).lead}${d.range ? ` ${t.priceRange(d.range.lo, d.range.hi)}.` : ""}`,
   );
@@ -298,7 +299,7 @@ function OtherSalonCard({ l, m, service, lang, rating }: { l: Listing; m: Market
 }
 
 /** Salons of a city outside its named areas. */
-const OTHER_AREAS = { fi: "Muut alueet", en: "Other areas", vi: "Khu vực khác", de: "Weitere Stadtteile", pl: "Inne dzielnice" } as const;
+const OTHER_AREAS = { fi: "Muut alueet", en: "Other areas", vi: "Khu vực khác", de: "Weitere Stadtteile", pl: "Inne dzielnice", cs: "Další čtvrti" } as const;
 /** Cards shown in full per area; the rest of a long list is name and address only. */
 const FULL_CARDS = 25;
 

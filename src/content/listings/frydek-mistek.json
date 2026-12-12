@@ -1,0 +1,472 @@
+[
+  {
+    "id": "salon-tara77-frydek-mistek",
+    "name": "Salon Tara77",
+    "area": "frydek-mistek",
+    "address": "tř. T. G. Masaryka 1129, 738 01 Frýdek-Místek",
+    "services": [
+      "kosmetika",
+      "prodlouzeni-ras",
+      "liceni"
+    ],
+    "website": "http://www.kosmetika-frydek-mistek.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 724 938 596",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Ošetření pleti čistým kyslíkem",
+        "amount": 2000,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling",
+        "amount": 800,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kompletní ošetření pleti (1,5 h)",
+        "amount": 1500,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Prodlužování řas metodou “řasa na řasu“",
+        "amount": 1500,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Svatební líčení",
+        "amount": 1500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetika-frydek-mistek.cz/services/",
+    "sourceUrls": [
+      "https://kosmetika-frydek-mistek.cz/",
+      "https://www.instagram.com/salontara77"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.684345,
+    "lng": 18.353199,
+    "facebook": "https://www.facebook.com/299448917112901"
+  },
+  {
+    "id": "kosmeticke-studio-carpe-diem-frydek-mistek",
+    "name": "Kosmeticke Studio Carpe Diem",
+    "area": "frydek-mistek",
+    "address": "8. pěšího pluku 81, 738 01 Frýdek-Místek",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.kosmetikacarpediem.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 448 428",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetikacarpediem.cz/",
+      "https://www.instagram.com/kosmetikacarpediem"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.676895,
+    "lng": 18.343954,
+    "facebook": "https://www.facebook.com/kosmetickestudiocarpediem"
+  },
+  {
+    "id": "odpocivarna-frydek-mistek",
+    "name": "Odpočívárna",
+    "area": "frydek-mistek",
+    "address": "nám. Svobody 14, 738 02 Frýdek-Místek",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.odpocivarna.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 623 967",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.odpocivarna.eu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.67503,
+    "lng": 18.341619,
+    "facebook": "https://www.facebook.com/odpocivarna.eu"
+  },
+  {
+    "id": "salon-white-rose-frydek-mistek",
+    "name": "Salon White Rose",
+    "area": "frydek-mistek",
+    "address": "Hluboká 76, 738 01 Frýdek-Místek",
+    "services": [
+      "manikura",
+      "kadernictvi",
+      "barber-shop",
+      "masaze"
+    ],
+    "website": "http://www.white-rose.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 733 184 257",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih krátké vlasy (mytí, střih ,foukání, styling)",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih polodlouhé vlasy (mytí, střih, foukání ,styling)",
+        "amount": 480,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih dlouhé vlasy ( mytí, střih, foukání, styling)",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.white-rose.cz/cenik-kadernictvi/",
+    "sourceUrls": [
+      "https://www.white-rose.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.686703,
+    "lng": 18.34716,
+    "facebook": "https://www.facebook.com/152839551536769"
+  },
+  {
+    "id": "studio-belleza-frydek-mistek",
+    "name": "Studio Belleza",
+    "area": "frydek-mistek",
+    "address": "tř. T. G. Masaryka 505, 738 01 Frýdek-Místek",
+    "services": [
+      "manikura",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.studiobelleza.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 874 823",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Gellak",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiobelleza.cz/pedikura/",
+    "sourceUrls": [
+      "https://studiobelleza.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.685204,
+    "lng": 18.352602,
+    "facebook": "https://www.facebook.com/608407729236226"
+  },
+  {
+    "id": "relax-pod-vezi-frydek-mistek",
+    "name": "Relax pod věží",
+    "area": "frydek-mistek",
+    "address": "Na Půstkách 68, 738 01 Frýdek-Místek",
+    "services": [
+      "kosmetika",
+      "manikura"
+    ],
+    "website": "http://www.relaxpodvezi.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 650 630",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kosmetika - základ",
+        "amount": 700,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetika - speciál",
+        "amount": 950,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetika - premium",
+        "amount": 1200,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra",
+        "amount": 380,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.relaxpodvezi.cz/",
+    "sourceUrls": [
+      "https://www.relaxpodvezi.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.686478,
+    "lng": 18.34845,
+    "facebook": "https://www.facebook.com/100521212275571"
+  },
+  {
+    "id": "depilconcept-frydek-mistek",
+    "name": "DepilConcept Frýdek-Místek",
+    "area": "frydek-mistek",
+    "address": "tř. T. G. Masaryka 1129, 738 01 Frýdek-Místek",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.depil-concept.cz/pobocka/frydekmistek",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 211 700",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.depil-concept.cz/pobocka/frydekmistek",
+      "https://www.instagram.com/depilconcept_czechoslovakia"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.684246,
+    "lng": 18.353029,
+    "facebook": "https://www.facebook.com/depilconcept.sk"
+  },
+  {
+    "id": "kate-beauty-frydek-mistek",
+    "name": "Kate Beauty",
+    "area": "frydek-mistek",
+    "address": "Bruzovská 1816, 738 01 Frýdek-Místek",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "https://www.katebeauty.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 798 013",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Hloubková péče 70 min",
+        "amount": 1200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.katebeauty.cz/terminy/",
+    "sourceUrls": [
+      "https://www.katebeauty.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.679588,
+    "lng": 18.353138,
+    "facebook": "https://www.facebook.com/197300883460865"
+  },
+  {
+    "id": "nicole-studio-care-head-spa-prodluzovani-vlasu-frydek-mistek",
+    "name": "NICOLE studio care (Head spa & prodlužování vlasů)",
+    "area": "frydek-mistek",
+    "address": "tř. T. G. Masaryka 603, 738 01 Frýdek-Místek",
+    "services": [
+      "kadernictvi",
+      "kosmetika"
+    ],
+    "website": "https://nicolestudiocare.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 809 276",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nicolestudiocare.cz/",
+      "https://www.instagram.com/nicolestudiocare"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.681816,
+    "lng": 18.355787,
+    "facebook": "https://www.facebook.com/people/Nicole-studio-care/61586045774320"
+  },
+  {
+    "id": "suchy-sestrih-barbershop-frydek-mistek",
+    "name": "Suchý sestřih Barbershop",
+    "area": "frydek-mistek",
+    "address": "J. V. Sládka 37, 738 01 Frýdek-Místek",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.suchysestrih.cz/",
+    "bookingUrl": "https://suchy-sestrih-barbershop.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 771 158 414",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Stříhání, mytí vlasů, styling",
+        "amount": 360,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://suchysestrih.cz/",
+    "sourceUrls": [
+      "https://suchysestrih.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.67577,
+    "lng": 18.340078,
+    "facebook": "https://www.facebook.com/109479790971426",
+    "embed": false
+  },
+  {
+    "id": "mensvision-barbers-frydek-mistek",
+    "name": "MENSVISION Barbers",
+    "area": "frydek-mistek",
+    "address": "tř. T. G. Masaryka 1121, 738 01 Frýdek-Místek",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.mensvision.cz/",
+    "bookingUrl": "https://mensvisionbarbersalon.reservio.com/mensvision",
+    "bookingPlatform": "reservio",
+    "phone": "+420 731 723 395",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Střihání vlasů",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střihání vlasů",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení krátkých vlasů do 1,2 cm",
+        "amount": 1000,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení středních vlasů (1,5 – 5 cm)",
+        "amount": 1500,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.mensvision.cz/",
+    "sourceUrls": [
+      "https://www.mensvision.cz/",
+      "https://www.instagram.com/mensvisionbarbers"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.682499,
+    "lng": 18.354969,
+    "facebook": "https://www.facebook.com/MensVisionsalon",
+    "embed": false
+  },
+  {
+    "id": "pm-barber-shop-fm-frydek-mistek",
+    "name": "PM Barber Shop FM",
+    "area": "frydek-mistek",
+    "address": "Pionýrů 1757, 738 01 Frýdek-Místek",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://www.pmbarbershop.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 770 778 187",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 600,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.pmbarbershop.cz/",
+    "sourceUrls": [
+      "https://www.pmbarbershop.cz/",
+      "https://www.instagram.com/pm_barber_shop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.681099,
+    "lng": 18.340307,
+    "facebook": "https://www.facebook.com/PM-barber-shop-313899249193588"
+  },
+  {
+    "id": "permanentni-makeup-frydek-mistek-vizaz-studiogita-frydek-mistek",
+    "name": "Permanentni makeup Frydek-Mistek Vizaz studiogita.cz obocifrydekmistek.cz odstranenioboci.cz",
+    "area": "frydek-mistek",
+    "address": "Frýdlantská 2144, 738 01 Frýdek-Místek",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.studiogita.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 822 041",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiogita.cz/domains/studiogita.cz/",
+      "https://www.instagram.com/vizaz_studio_gita"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.6716,
+    "lng": 18.34494,
+    "facebook": "https://www.facebook.com/studiogita"
+  },
+  {
+    "id": "tajemstvi-maserny-frydek-mistek",
+    "name": "Tajemství masérny",
+    "area": "frydek-mistek",
+    "address": "Ostravská 1556, Frýdek-Místek",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://fm.tajemstvimaserny.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 300 069",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "90minutová masáž 💆🏼",
+        "amount": 1100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fm.tajemstvimaserny.cz/",
+    "sourceUrls": [
+      "https://fm.tajemstvimaserny.cz/",
+      "https://www.instagram.com/tajemstvi_maserny_fm"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.675575,
+    "lng": 18.33972,
+    "facebook": "https://www.facebook.com/profile.php?id=61550468578277"
+  }
+]

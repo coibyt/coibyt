@@ -1,0 +1,156 @@
+[
+  {
+    "id": "kadernictvi-praminek-blansko",
+    "name": "Kadeřnictví Pramínek",
+    "area": "blansko",
+    "address": "A. Skotáka 1373/1, 678 01 Blansko",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.kadernictvi-blansko.cz/",
+    "bookingUrl": "https://kadernictvi-praminek.reservio.com/booking",
+    "bookingPlatform": "reservio",
+    "phone": "+420 737 131 190",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih",
+        "amount": 440,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení + střih",
+        "amount": 1150,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Ombre, Bayalage + střih",
+        "amount": 2000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kadernictvi-blansko.cz/cenik/",
+    "sourceUrls": [
+      "https://www.kadernictvi-blansko.cz/",
+      "https://www.instagram.com/kadernictvipraminek"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.364185,
+    "lng": 16.642725,
+    "facebook": "https://www.facebook.com/profile.php?id=100054607862744",
+    "embed": false
+  },
+  {
+    "id": "kadernictvi-black-hair-blansko",
+    "name": "Kadeřnictví Black Hair",
+    "area": "blansko",
+    "address": "Bezručova 2273/4a, 678 01 Blansko",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://blackhair.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 732 758 968",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih, foukaná / žehlení",
+        "amount": 390,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Vodová, střih",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení, střih, foukaná",
+        "amount": 800,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://blackhair.cz/",
+    "sourceUrls": [
+      "https://blackhair.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.365959,
+    "lng": 16.644474,
+    "facebook": "https://www.facebook.com/blackhairblansko"
+  },
+  {
+    "id": "kosmeticke-studio-nellis-blansko",
+    "name": "Kosmetické studio Nellis",
+    "area": "blansko",
+    "address": "Komenského 10, 678 01 Blansko",
+    "services": [
+      "kosmetika",
+      "manikura"
+    ],
+    "website": "http://www.studionellisblansko.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 733 776 200",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Čištění pleti",
+        "amount": 1100,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Lakováním gel lack/shellack",
+        "amount": 950,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Základní manikúra",
+        "amount": 490,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "P-shine",
+        "amount": 580,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.studionellisblansko.cz/price-list.html",
+    "sourceUrls": [
+      "http://www.studionellisblansko.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.359955,
+    "lng": 16.638977,
+    "facebook": "https://www.facebook.com/364277147019342"
+  },
+  {
+    "id": "panske-kadernictvi-blansko",
+    "name": "Pánské kadeřnictví",
+    "area": "blansko",
+    "address": "nám. Svobody 15/7, 678 01 Blansko",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.kadernictviblansko.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 730 266 377",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kadernictviblansko.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.363506,
+    "lng": 16.644749,
+    "facebook": "https://www.facebook.com/1943246042554805"
+  }
+]

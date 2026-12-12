@@ -1,0 +1,456 @@
+[
+  {
+    "id": "relax-centrum-beroun",
+    "name": "Relax Centrum",
+    "area": "beroun",
+    "address": "Česká 60, 266 01 Beroun",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://kosmetika-beroun.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 860 283",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetika-beroun.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.964981,
+    "lng": 14.074005,
+    "facebook": "https://www.facebook.com/relax.beroun"
+  },
+  {
+    "id": "slunecnice-salon-beroun",
+    "name": "Slunečnice Salón",
+    "area": "beroun",
+    "address": "Plzeňská 95/44 V budově Jazykové školy, 266 01 Beroun",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://slunecnicesalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 352 381",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Čištění pleti ultrazvukovou špachtlí 60 min",
+        "amount": 990,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling 90 min",
+        "amount": 1390,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.slunecnicesalon.cz/kosmeticka-pece/",
+    "sourceUrls": [
+      "https://www.slunecnicesalon.cz/",
+      "https://www.instagram.com/slunecnicesalonvberoune"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.961239,
+    "lng": 14.066092,
+    "facebook": "https://www.facebook.com/slunecnicesalon"
+  },
+  {
+    "id": "eny-salon-beroun",
+    "name": "Eny-Salon",
+    "area": "beroun",
+    "address": "Politických vězňů 40/40, 266 01 Beroun",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.eny-salon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 671 713",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.eny-salon.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.964222,
+    "lng": 14.069469,
+    "facebook": "https://www.facebook.com/profile.php?id=100057832701175"
+  },
+  {
+    "id": "krasna-jsi-beroun",
+    "name": "Krásná Jsi",
+    "area": "beroun",
+    "address": "nám. M. Poštové 854/3, 266 01 Beroun",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://krasnajsi.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 724 573 095",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://krasnajsi.cz/",
+      "https://www.instagram.com/krasnajsi"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.962631,
+    "lng": 14.070803,
+    "facebook": "https://www.facebook.com/krasnajsi"
+  },
+  {
+    "id": "beauty-beauty-beroun",
+    "name": "Beauty beauty",
+    "area": "beroun",
+    "address": "Pod Šibencem 1006, 266 01 Beroun",
+    "services": [
+      "kosmetika",
+      "liceni"
+    ],
+    "website": "http://www.beautybeauty.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 627 296",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Hloubková péče a čas jen pro sebe (Kompletní péče)",
+        "amount": 2490,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Líčení na míru (včetně trsů řas)",
+        "amount": 1800,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautybeauty.cz/sluzby/",
+    "sourceUrls": [
+      "https://www.beautybeauty.cz/",
+      "https://www.instagram.com/kosmetika_makeup_beroun"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.972965,
+    "lng": 14.080492,
+    "facebook": "https://www.facebook.com/profile.php?id=100067199413955"
+  },
+  {
+    "id": "kadernictvi-monika-beroun",
+    "name": "Kadeřnictví Monika",
+    "area": "beroun",
+    "address": "Kostelní 2, 266 01 Beroun",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://kadernictvi-monika.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, střih, úprava – krátké vlasy",
+        "amount": 700,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, střih, úprava – polodlouhé",
+        "amount": 850,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, střih, úprava – dlouhé",
+        "amount": 950,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kadernictvi-monika.cz/",
+    "sourceUrls": [
+      "https://kadernictvi-monika.cz/",
+      "https://www.instagram.com/kadernictvimonika_beroun"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.96336,
+    "lng": 14.07108,
+    "facebook": "https://www.facebook.com/kadernictvi.monika.1"
+  },
+  {
+    "id": "kadernictvi-beroun",
+    "name": "Kadeřnictví Beroun",
+    "area": "beroun",
+    "address": "Havlíčkova 8, 266 01 Beroun",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.kadernictviberoun.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 573 299",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Mytí + foukaná",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih + foukaná",
+        "amount": 580,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih na sucho",
+        "amount": 260,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kadernictviberoun.com/damske-kadernictvi/",
+    "sourceUrls": [
+      "https://kadernictviberoun.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.961914,
+    "lng": 14.069173,
+    "facebook": "https://www.facebook.com/kadernictvihavlickova8"
+  },
+  {
+    "id": "my-vlasy-beroun",
+    "name": "My vlasy",
+    "area": "beroun",
+    "address": "Palackého 92/3, 266 01 Beroun",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.myvlasy.cz/",
+    "bookingUrl": "https://my-vlasy.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 775 344 792",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih komplet",
+        "amount": 890,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva + foukaná komplet",
+        "amount": 1290,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná komplet",
+        "amount": 490,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.myvlasy.cz/cenik/",
+    "sourceUrls": [
+      "https://www.myvlasy.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.963364,
+    "lng": 14.071974,
+    "facebook": "https://www.facebook.com/107305698350068",
+    "embed": false
+  },
+  {
+    "id": "ak-barber-beroun-bez-objednani-walk-ins-beroun",
+    "name": "AK Barber Beroun - Bez objednání (walk-ins)",
+    "area": "beroun",
+    "address": "Havlíčkova 128, 266 01 Beroun",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://www.akbarber.com/beroun/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 502 831",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasické pánské stříhání",
+        "amount": 449,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.akbarber.com/pobocky/beroun",
+    "sourceUrls": [
+      "https://www.akbarber.com/pobocky/beroun",
+      "https://www.instagram.com/ak.barbers.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.962627,
+    "lng": 14.073246,
+    "facebook": "https://www.facebook.com/akbarber.cz"
+  },
+  {
+    "id": "monsieur-barbershop-beroun",
+    "name": "Monsieur Barbershop",
+    "area": "beroun",
+    "address": "Holandská 117, Beroun",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://monsieurbarbershop.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 736 787 837",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih dlouhých vlasů",
+        "amount": 600,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://monsieurbarbershop.com/",
+    "sourceUrls": [
+      "https://monsieurbarbershop.com/",
+      "https://www.instagram.com/monsieur_barbershop_beroun"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.962421,
+    "lng": 14.072387,
+    "facebook": "https://www.facebook.com/p/Monsieur-Barber-Shop-Beroun-61575695248554"
+  },
+  {
+    "id": "blade-barbershop-beroun",
+    "name": "Blade Barbershop",
+    "area": "beroun",
+    "address": "Na Klášteře 33, Beroun",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://bladebarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 592 992",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bladebarber.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.963528,
+    "lng": 14.075051,
+    "facebook": "https://www.facebook.com/159160960604142"
+  },
+  {
+    "id": "hot-spot-beroun",
+    "name": "Hot Spot Beroun",
+    "area": "beroun",
+    "address": "Husovo náměstí 82/10, 266 01 Beroun",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.thehotspot.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 776 630",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thehotspot.cz/",
+      "https://www.instagram.com/hot_spot_beroun"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.963631,
+    "lng": 14.073741,
+    "facebook": "https://www.facebook.com/profile.php?id=100086214214178"
+  },
+  {
+    "id": "montra-thajske-masaze-beroun",
+    "name": "Montra- Thajské masáže",
+    "area": "beroun",
+    "address": "Slapská 130, Beroun",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.montra.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 758 755",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.montra.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.962708,
+    "lng": 14.073337,
+    "facebook": "https://www.facebook.com/beroun.cz"
+  },
+  {
+    "id": "kosmetika-a-masaze-alabastr-beroun",
+    "name": "Kosmetika a Masáže Alabastr",
+    "area": "beroun",
+    "address": "Plzeňská 29, 266 01 Beroun",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.alabastr.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.alabastr.cz/",
+      "https://www.instagram.com/studio_alabastr"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.962509,
+    "lng": 14.069327,
+    "facebook": "https://www.facebook.com/1478630655492511"
+  },
+  {
+    "id": "blondie-lashes-beroun",
+    "name": "Blondie Lashes Beroun",
+    "area": "beroun",
+    "address": "Na Máchovně 1610, 266 01 Beroun",
+    "services": [
+      "prodlouzeni-ras",
+      "kosmetika"
+    ],
+    "website": "http://www.blondielashes.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 734 219 740",
+    "prices": [
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Clasické řasy 1:1 nové",
+        "amount": 1500,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Volume lashes nové",
+        "amount": 2000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.blondielashes.cz/cenik/",
+    "sourceUrls": [
+      "https://www.blondielashes.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.95657,
+    "lng": 14.040758,
+    "facebook": "https://www.facebook.com/165380850518569"
+  }
+]

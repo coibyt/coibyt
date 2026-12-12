@@ -21,7 +21,7 @@ const T = {
   en: { title: "See the salon's pages", website: "Website", open: "Open in a new tab", noFrame: "The salon's website can only be viewed on its own page.", openSite: "Open the salon's website" },
   fi: { title: "Salongin omat sivut", website: "Verkkosivut", open: "Avaa uuteen välilehteen", noFrame: "Salongin verkkosivut näkyvät vain omalla sivullaan.", openSite: "Avaa salongin verkkosivut" },
   de: { title: "Seiten des Salons", website: "Website", open: "In neuem Tab öffnen", noFrame: "Die Website des Salons lässt sich nur auf ihrer eigenen Seite ansehen.", openSite: "Website des Salons öffnen" },
-  pl: { title: "Strony salonu", website: "Strona www", open: "Otwórz w nowej karcie", noFrame: "Stronę tego salonu można zobaczyć tylko pod jej własnym adresem.", openSite: "Otwórz stronę salonu" },
+  pl: { title: "Strony salonu", website: "Strona www", open: "Otwórz w nowej karcie", noFrame: "Stronę tego salonu można zobaczyć tylko pod jej własnym adresem.", openSite: "Otwórz stronę salonu" }, cs: { title: "Stránky salonu", website: "Web", open: "Otevřít na nové kartě", noFrame: "Web tohoto salonu se dá zobrazit jen na jeho vlastní adrese.", openSite: "Otevřít web salonu" },
 } as const;
 const EVENT = { facebook: "fb", tiktok: "tt", instagram: "ig", website: "out" } as const;
 

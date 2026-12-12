@@ -1,0 +1,275 @@
+[
+  {
+    "id": "jh-atelier-most",
+    "name": "JH Ateliér",
+    "area": "most",
+    "address": "Moskevská 14, 434 01 Most",
+    "services": [
+      "manikura",
+      "masaze"
+    ],
+    "website": "https://jhatelier.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 410 320",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Uvolňující masáž 60 minut",
+        "amount": 650,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://jhatelier.cz/nase-sluzby/masaze/",
+    "sourceUrls": [
+      "https://jhatelier.cz/",
+      "https://www.instagram.com/jh_ateliermost"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.506268,
+    "lng": 13.642962,
+    "facebook": "https://www.facebook.com/jhateliermost"
+  },
+  {
+    "id": "tvuj-salon-most",
+    "name": "Tvůj salon",
+    "area": "most",
+    "address": "Moskevská 3336, 434 01 Most",
+    "services": [
+      "manikura",
+      "kadernictvi",
+      "kosmetika"
+    ],
+    "website": "http://www.tvuj-salon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 054 957",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra",
+        "amount": 550,
+        "from": true
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetika",
+        "amount": 1100,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.tvuj-salon.cz/",
+    "sourceUrls": [
+      "https://www.tvuj-salon.cz/",
+      "https://www.instagram.com/tvujsalon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.50552,
+    "lng": 13.642201,
+    "facebook": "https://www.facebook.com/tvujsalon"
+  },
+  {
+    "id": "studio-paris-most",
+    "name": "Studio PARIS",
+    "area": "most",
+    "address": "Průběžná 3175, 434 01 Most",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.studio-paris.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 199 235",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studio-paris.cz/",
+      "https://www.instagram.com/studio_paris"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.500744,
+    "lng": 13.628293,
+    "facebook": "https://www.facebook.com/studioparismost"
+  },
+  {
+    "id": "studio-pro-zdravi-a-krasu-most",
+    "name": "Studio pro zdraví a krásu",
+    "area": "most",
+    "address": "Jana Průchy 1915, 434 01 Most",
+    "services": [
+      "kosmetika",
+      "kadernictvi",
+      "masaze"
+    ],
+    "website": "http://www.studioprokrasu.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 223 208",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření akné",
+        "amount": 690,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Masáž celé tělo (90 minut)",
+        "amount": 900,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Relaxační masáže celé tělo (90minut)",
+        "amount": 650,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studioprokrasu.cz/priceMost.html",
+    "sourceUrls": [
+      "https://studioprokrasu.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.499966,
+    "lng": 13.641623,
+    "facebook": "https://www.facebook.com/198902073570865"
+  },
+  {
+    "id": "hn-beauty-most",
+    "name": "HN beauty",
+    "area": "most",
+    "address": "Obránců míru 2945/3, 434 01 Most",
+    "services": [
+      "prodlouzeni-ras",
+      "manikura"
+    ],
+    "website": "https://www.hnbeauty.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 718 210",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hnbeauty.cz/",
+      "https://www.instagram.com/hn.beauty_phibrows"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.50322,
+    "lng": 13.639338,
+    "facebook": "https://www.facebook.com/p/HN-beauty-100078201318103"
+  },
+  {
+    "id": "kadernictvi-most-le-fate-most",
+    "name": "Kadeřnictví Most Le Fate",
+    "area": "most",
+    "address": "Františka Malíka 1016, 434 01 Most",
+    "services": [
+      "kadernictvi",
+      "barber-shop"
+    ],
+    "website": "http://kadernictvilefate.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 344 204",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kadernictvilefate.cz/",
+      "https://www.instagram.com/kadernictvi_le_fate"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.493347,
+    "lng": 13.658478,
+    "facebook": "https://www.facebook.com/PopovicovaNada"
+  },
+  {
+    "id": "kadernictvi-marcela-most",
+    "name": "Kadeřnictví Marcela",
+    "area": "most",
+    "address": "Kpt. Jaroše 37, 434 01 Most",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://kadernictvimarcela-most.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kadernictvimarcela-most.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.492432,
+    "lng": 13.647912,
+    "facebook": "https://www.facebook.com/113357382161610"
+  },
+  {
+    "id": "defacto-studio-most",
+    "name": "Defacto Studio",
+    "area": "most",
+    "address": "Maxe Švabinského 287/2663, 434 01 Most",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://salon-de-facto.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 415 458",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-de-facto.webnode.cz/",
+      "https://www.instagram.com/webnode_ag"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.498413,
+    "lng": 13.635952,
+    "facebook": "https://www.facebook.com/webnode"
+  },
+  {
+    "id": "veru-masaze-most",
+    "name": "Veru masáže",
+    "area": "most",
+    "address": "Lidická 24/5, 434 01 Most",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.verumasaze.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 004 664",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://verumasaze.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.493851,
+    "lng": 13.646542,
+    "facebook": "https://www.facebook.com/261597024295796"
+  },
+  {
+    "id": "nehtove-studio-mk-nails-most",
+    "name": "Nehtové studio MK nails Most",
+    "area": "most",
+    "address": "Lomená 45/4, 434 01 Most",
+    "services": [
+      "manikura"
+    ],
+    "website": "https://mkmost.wixsite.com/website",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 266 642",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mkmost.wixsite.com/website"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.510773,
+    "lng": 13.62754,
+    "facebook": "https://www.facebook.com/lomena45"
+  }
+]

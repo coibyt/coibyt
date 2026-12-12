@@ -1,0 +1,159 @@
+[
+  {
+    "id": "panskestrihani-cz-vsetin",
+    "name": "Panskestrihani.cz",
+    "area": "vsetin",
+    "address": "Smetanova 1462, 755 01 Vsetín",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.panskestrihani.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 758 410",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.panskestrihani.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.337147,
+    "lng": 17.991753,
+    "facebook": "https://www.facebook.com/PanskeStrihani"
+  },
+  {
+    "id": "art-studio-vsetin",
+    "name": "Art Studio",
+    "area": "vsetin",
+    "address": "Na Příkopě 814, Vsetín",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.krasneoboci.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 223 668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.krasneoboci.eu/",
+      "https://www.instagram.com/artstudio_pavlazezulkova"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.338203,
+    "lng": 17.991522,
+    "facebook": "https://www.facebook.com/Art-Studio-Pavla-Zezulkov%C3%A1-132259640961188"
+  },
+  {
+    "id": "kosmetika-vsetin",
+    "name": "Kosmetika Vsetín",
+    "area": "vsetin",
+    "address": "Rokytnice 413, Vsetín",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.centrumpk.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 869 514",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.centrumpk.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.332851,
+    "lng": 17.987226,
+    "facebook": "https://www.facebook.com/463902716961457"
+  },
+  {
+    "id": "salon-afrodite-vsetin",
+    "name": "Salon Afrodíté",
+    "area": "vsetin",
+    "address": "Dolní náměstí 347, 755 01 Vsetín",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.salonafrodite-vsetin.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 175 173",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonafrodite-vsetin.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.339939,
+    "lng": 17.992628,
+    "facebook": "https://www.facebook.com/Salon-Afrod%C3%ADt%C3%A9-108843284113824"
+  },
+  {
+    "id": "kosmetika-black-white-vsetin",
+    "name": "Kosmetika Black & White Vsetín",
+    "area": "vsetin",
+    "address": "Svárov 671, Vsetín",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://kosmetika-blackandwhite.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 688 691",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetika-blackandwhite.cz/",
+      "https://www.instagram.com/kosmetikablackandwhite"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.337318,
+    "lng": 17.992403,
+    "facebook": "https://www.facebook.com/profile.php?id=61582845830525"
+  },
+  {
+    "id": "masaze-atlas-vsetin",
+    "name": "Masaze Atlas",
+    "area": "vsetin",
+    "address": "Smetanova 669, 755 01 Vsetín",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.masazeatlas.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 704 205 544",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.masazeatlas.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.336697,
+    "lng": 17.993073,
+    "facebook": "https://www.facebook.com/104608441331069"
+  },
+  {
+    "id": "studio-empatie-vsetin",
+    "name": "Studio Empatie",
+    "area": "vsetin",
+    "address": "Josefa Sousedíka 1204, 755 01 Vsetín",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "https://studio-empatievsetin.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 962 926",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studio-empatievsetin.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.338264,
+    "lng": 17.988867,
+    "facebook": "https://www.facebook.com/110592988643889"
+  }
+]

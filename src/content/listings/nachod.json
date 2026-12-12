@@ -1,0 +1,141 @@
+[
+  {
+    "id": "phenomenal-barbershop-nachod",
+    "name": "Phenomenal Barbershop",
+    "area": "nachod",
+    "address": "Tyršova 201, 547 01 Náchod",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.phenomenal.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 250 598",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://phenomenal.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.415115,
+    "lng": 16.160221,
+    "facebook": "https://www.facebook.com/262725737921470"
+  },
+  {
+    "id": "kosmeticky-salon-life-style-nachod",
+    "name": "Kosmetický salon Life Style",
+    "area": "nachod",
+    "address": "Čechova 342, 547 01 Náchod",
+    "services": [
+      "prodlouzeni-ras"
+    ],
+    "website": "http://www.life-styl.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 684 689",
+    "prices": [
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Metodou 1:1 nový set",
+        "amount": 1500,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Metodou VOLUME",
+        "amount": 1950,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://life-styl.eu/cenik/",
+    "sourceUrls": [
+      "https://life-styl.eu/",
+      "https://www.instagram.com/life_styl_nachod"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.41291,
+    "lng": 16.159889,
+    "facebook": "https://www.facebook.com/lifestylnachod"
+  },
+  {
+    "id": "zuzi-pmu-studio-nachod",
+    "name": "Zuzi PMU Studio",
+    "area": "nachod",
+    "address": "Žižkova 902, 547 01 Náchod",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.zuzipmu.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 644 839",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zuzipmu.cz/",
+      "https://www.instagram.com/zuzi.pmustudio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.416573,
+    "lng": 16.17131,
+    "facebook": "https://www.facebook.com/100729662293097"
+  },
+  {
+    "id": "salon-krasy-letna-nachod",
+    "name": "Salon krásy Letná",
+    "area": "nachod",
+    "address": "Českých bratří 407, Náchod",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.salonkrasyletna.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 615 970",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonkrasyletna.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.409176,
+    "lng": 16.15719,
+    "facebook": "https://www.facebook.com/239874285876361"
+  },
+  {
+    "id": "phenomenalnailsnachod",
+    "name": "Phenomenalnailsnachod",
+    "area": "nachod",
+    "address": "Tyršova 208, 547 01 Náchod",
+    "services": [
+      "manikura"
+    ],
+    "website": "https://www.phenomenal.cz/nehtove-studio-nachod",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 612 004",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra klasik dámská",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra s lakováním",
+        "amount": 460,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://phenomenalnails.cz/",
+    "sourceUrls": [
+      "https://phenomenalnails.cz/",
+      "https://www.instagram.com/phenomenal.nailsnachod"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.415352,
+    "lng": 16.160069,
+    "facebook": "https://www.facebook.com/people/Phenomenalnailsnachod/61552608669357"
+  }
+]

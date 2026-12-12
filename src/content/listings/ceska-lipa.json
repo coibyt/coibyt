@@ -1,0 +1,293 @@
+[
+  {
+    "id": "body-studio-ceska-lipa",
+    "name": "Body Studio",
+    "area": "ceska-lipa",
+    "address": "Vězeňská 186/10, 470 01 Česká Lípa",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.bodystudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 260 838",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Čokoládová masáž 90min",
+        "amount": 1590,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bodystudio.cz/cenik",
+    "sourceUrls": [
+      "https://bodystudio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.687546,
+    "lng": 14.536842,
+    "facebook": "https://www.facebook.com/bodystudioceskalipa"
+  },
+  {
+    "id": "studio-elite-ceska-lipa",
+    "name": "Studio Elite",
+    "area": "ceska-lipa",
+    "address": "Sokolská 262/24, 470 01 Česká Lípa",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.studioelite.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 734 386 279",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studioelite.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.685093,
+    "lng": 14.535674,
+    "facebook": "https://www.facebook.com/studioelitecz"
+  },
+  {
+    "id": "studio-fatima-ceska-lipa",
+    "name": "Studio Fatima",
+    "area": "ceska-lipa",
+    "address": "Klášterní 466, 470 01 Česká Lípa",
+    "services": [
+      "manikura",
+      "prodlouzeni-ras",
+      "kadernictvi",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.studiofatima.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 319 195",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná",
+        "amount": 500,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih+foukaná(úprava)",
+        "amount": 690,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih + foukaná nový",
+        "amount": 779,
+        "from": true
+      },
+      {
+        "service": "kosmetika",
+        "label": "Základní ošetření pleti (suchá, citlivá, smíšená, mastná)",
+        "amount": 990,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling s kyselinou Glykolovou a vitamínem C",
+        "amount": 1290,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiofatima.cz/cenik/",
+    "sourceUrls": [
+      "https://studiofatima.cz/",
+      "https://www.instagram.com/studiofatima_ceskalipa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.686951,
+    "lng": 14.534678,
+    "facebook": "https://www.facebook.com/studioFatimaCeskaLipa"
+  },
+  {
+    "id": "spirit-relax-ceska-lipa",
+    "name": "Spirit Relax",
+    "area": "ceska-lipa",
+    "address": "Jiráskova 702/38, 470 01 Česká Lípa",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://kosmetika.spiritrelax.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 582 994",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetika.spiritrelax.cz/",
+      "https://www.instagram.com/spirit_relax"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.685947,
+    "lng": 14.540283,
+    "facebook": "https://www.facebook.com/109919007957605"
+  },
+  {
+    "id": "aura-beauty-salon-ceska-lipa",
+    "name": "Aura Beauty Salon",
+    "area": "ceska-lipa",
+    "address": "Paní Zdislavy 421/2, 470 01 Česká Lípa",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://aurasalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 330 862",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://aurasalon.cz/",
+      "https://www.instagram.com/salonauracl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.685936,
+    "lng": 14.533202,
+    "facebook": "https://www.facebook.com/salonauracl"
+  },
+  {
+    "id": "salon-jane-ceska-lipa",
+    "name": "Salon Jane",
+    "area": "ceska-lipa",
+    "address": "Moskevská 21/20, 470 01 Česká Lípa",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.salonjane.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 727 936 764",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonjane.cz/",
+      "https://www.instagram.com/salonjane_cl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.6856,
+    "lng": 14.540091,
+    "facebook": "https://www.facebook.com/100573384676239"
+  },
+  {
+    "id": "studio-gemini-kosmeticky-salon-ceska-lipa",
+    "name": "studio Gemini kosmetický salon Česká Lípa",
+    "area": "ceska-lipa",
+    "address": "Zámecká 47, 470 01 Česká Lípa",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.studiogemini.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 702 126 129",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiogemini.eu/",
+      "https://www.instagram.com/studiogemini.eu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.685436,
+    "lng": 14.53902,
+    "facebook": "https://www.facebook.com/studiogemini.eu"
+  },
+  {
+    "id": "amandari-spa-ceska-lipa",
+    "name": "Amandari SPA",
+    "area": "ceska-lipa",
+    "address": "J. Seiferta 1384, 470 01 Česká Lípa",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.amandarispa.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 693 396",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.amandarispa.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.675552,
+    "lng": 14.544278,
+    "facebook": "https://www.facebook.com/100572656663007"
+  },
+  {
+    "id": "b-s-barbershop-ceska-lipa",
+    "name": "B&S Barbershop",
+    "area": "ceska-lipa",
+    "address": "Paní Zdislavy 298/1, 470 01 Česká Lípa",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.bsbarbershop.cz/",
+    "bookingUrl": "https://b-s-barbershop.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://bsbarbershop.cz/",
+      "https://www.instagram.com/bs.barbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.685806,
+    "lng": 14.533072,
+    "facebook": "https://www.facebook.com/BS.barbershop2018",
+    "embed": false
+  },
+  {
+    "id": "kadernictvi-mirka-ceska-lipa",
+    "name": "Kadeřnictví Mirka",
+    "area": "ceska-lipa",
+    "address": "Ruská 1405/9, 470 01 Česká Lípa",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.kadernictvi-mirka.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 732 264 785",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení",
+        "amount": 270,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná",
+        "amount": 350,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kadernictvi-mirka.cz/",
+    "sourceUrls": [
+      "https://kadernictvi-mirka.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.686298,
+    "lng": 14.525022,
+    "facebook": "https://www.facebook.com/mirkakadernictvi"
+  }
+]

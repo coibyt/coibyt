@@ -1,0 +1,190 @@
+[
+  {
+    "id": "george-s-barber-shop-litomerice",
+    "name": "George's barber shop",
+    "area": "litomerice",
+    "address": "Lidická 73/12, 412 01 Litoměřice",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://www.georgesbarbershop.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 720 207 750",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.georgesbarbershop.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.53574,
+    "lng": 14.130434,
+    "facebook": "https://www.facebook.com/Georges-barber-shop-714563435667938"
+  },
+  {
+    "id": "studio-visage-litomerice",
+    "name": "Studio Visage",
+    "area": "litomerice",
+    "address": "Dlouhá 199/32, 412 01 Litoměřice",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.nioblulitomerice.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 724 861 810",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nioblulitomerice.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.533592,
+    "lng": 14.136872,
+    "facebook": "https://www.facebook.com/jafralitomerice"
+  },
+  {
+    "id": "terice-salon-litomerice",
+    "name": "Terice Salon",
+    "area": "litomerice",
+    "address": "Palachova 687, 412 01 Litoměřice",
+    "services": [
+      "prodlouzeni-ras",
+      "manikura"
+    ],
+    "website": "https://www.terice-salon.cz/",
+    "bookingUrl": "https://noona.app/salonterice",
+    "bookingPlatform": "noona",
+    "phone": "+420 777 990 565",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.terice-salon.cz/",
+      "https://www.instagram.com/terice_salon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.537086,
+    "lng": 14.131596,
+    "facebook": "https://www.facebook.com/profile.php?id=61565909384005",
+    "embed": true
+  },
+  {
+    "id": "kosmeticky-salon-marcell-litomerice",
+    "name": "Kosmetický salon Marcell - Litoměřice",
+    "area": "litomerice",
+    "address": "Palachova 687/7, 412 01 Litoměřice",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://mar-cell.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 225 120",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mar-cell.cz/",
+      "https://www.instagram.com/beranova.marcela"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.537064,
+    "lng": 14.131513,
+    "facebook": "https://www.facebook.com/profile.php?id=61579346729323"
+  },
+  {
+    "id": "atelier-promen-litomerice",
+    "name": "Ateliér Proměn",
+    "area": "litomerice",
+    "address": "Mírové nám. 9/1, 412 01 Litoměřice",
+    "services": [
+      "liceni",
+      "kosmetika"
+    ],
+    "website": "http://www.atelierpromen.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 602 970 326",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://atelierpromen.cz/",
+      "https://www.instagram.com/atelierpromen"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.535549,
+    "lng": 14.132304,
+    "facebook": "https://www.facebook.com/570971269656295"
+  },
+  {
+    "id": "kosmetika-lila-litomerice",
+    "name": "Kosmetika Lila",
+    "area": "litomerice",
+    "address": "5. května 143, 412 01 Litoměřice",
+    "services": [
+      "prodlouzeni-ras",
+      "liceni"
+    ],
+    "website": "http://kosmetikalila.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 035 027",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://kosmetikalila.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.534996,
+    "lng": 14.131411,
+    "facebook": "https://www.facebook.com/kosmetikalila"
+  },
+  {
+    "id": "sampaguita-litomerice",
+    "name": "Sampaguita",
+    "area": "litomerice",
+    "address": "M. Majerové 2250, 412 01 Litoměřice",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.sampaguita.cz/",
+    "bookingUrl": "https://sampaguita-kapa.reservio.com/sampaguita",
+    "bookingPlatform": "reservio",
+    "phone": "+420 776 849 134",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sampaguita.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.544758,
+    "lng": 14.130336,
+    "facebook": "https://www.facebook.com/sampaguita.cz",
+    "embed": false
+  },
+  {
+    "id": "studio-posh-litomerice",
+    "name": "Studio Posh",
+    "area": "litomerice",
+    "address": "Masarykova 794/67, 412 01 Litoměřice",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.studioposh.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 601 551 535",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studioposh.cz/",
+      "https://www.instagram.com/studioposh_litomerice"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.543404,
+    "lng": 14.124248,
+    "facebook": "https://www.facebook.com/studioposh.cz"
+  }
+]

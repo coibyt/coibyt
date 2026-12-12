@@ -1,0 +1,443 @@
+[
+  {
+    "id": "willy-s-barber-shop-karlovy-vary",
+    "name": "Willy's Barber Shop",
+    "area": "karlovy-vary",
+    "address": "Jaltská 1213/10, 360 01 Karlovy Vary",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.thebarbershop.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 602 415 200",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih, styling a mytí hlavy",
+        "amount": 480,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih a styling",
+        "amount": 380,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thebarbershop.cz/",
+    "sourceUrls": [
+      "https://www.thebarbershop.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.229343,
+    "lng": 12.866442,
+    "facebook": "https://www.facebook.com/1875239912746019"
+  },
+  {
+    "id": "holicstvi-patyas-karlovy-vary",
+    "name": "Holičství Patyas",
+    "area": "karlovy-vary",
+    "address": "Chebská 156/74, 360 06 Karlovy Vary",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://holicstvipatyas.cz/",
+    "bookingUrl": "https://holicstvi-patyas.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 608 522 234",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://holicstvipatyas.cz/",
+      "https://www.instagram.com/holicstvipatyas"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.22892,
+    "lng": 12.834802,
+    "facebook": "https://www.facebook.com/holicstvipatyas",
+    "embed": false
+  },
+  {
+    "id": "cutback-barber-karlovy-vary",
+    "name": "Cutback Barber",
+    "area": "karlovy-vary",
+    "address": "Chebská 73, Karlovy Vary",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://www.cutbackbarber.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 727 866 289",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cutbackbarber.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.229549,
+    "lng": 12.838102,
+    "facebook": "https://www.facebook.com/297200830142255"
+  },
+  {
+    "id": "shelby-barbershop-karlovy-vary",
+    "name": "Shelby Barbershop",
+    "area": "karlovy-vary",
+    "address": "Chebská 73/48, 360 06 Karlovy Vary",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://www.barbershelby.cz/",
+    "bookingUrl": "https://noona.app/cs/shelbybarbershop",
+    "bookingPlatform": "noona",
+    "phone": "+420 777 573 517",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 470,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.barbershelby.cz/",
+    "sourceUrls": [
+      "https://www.barbershelby.cz/",
+      "https://www.instagram.com/__shelby_barber__"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.229568,
+    "lng": 12.838343,
+    "facebook": "https://www.facebook.com/424376474097743",
+    "embed": true
+  },
+  {
+    "id": "sansei-royal-thai-massage-karlovy-vary",
+    "name": "Sansei Royal Thai Massage",
+    "area": "karlovy-vary",
+    "address": "Lázeňská 19/1, 360 01 Karlovy Vary",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.sansei.cz/",
+    "bookingUrl": "https://www.fresha.com/cs/a/sansei-royal-thai-massage-karlovy-vary-19-lazenska-1-yzhtz8vv",
+    "bookingPlatform": "fresha",
+    "phone": "+420 359 901 364",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Masáž horkými kameny 90 min",
+        "amount": 2200,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://sansei.cz/",
+    "sourceUrls": [
+      "https://sansei.cz/",
+      "https://www.instagram.com/sanseicz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.224762,
+    "lng": 12.882932,
+    "facebook": "https://www.facebook.com/190673708153490",
+    "embed": false
+  },
+  {
+    "id": "masaze-aura-karlovy-vary",
+    "name": "Masáže AURA",
+    "area": "karlovy-vary",
+    "address": "Západní 1401/63, 360 01 Karlovy Vary",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://masazeaura.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 183 990",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://Masazeaura.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.228085,
+    "lng": 12.847944,
+    "facebook": "https://www.facebook.com/masazeaura"
+  },
+  {
+    "id": "masaze-sedme-nebe-karlovy-vary",
+    "name": "masáže Sedmé nebe",
+    "area": "karlovy-vary",
+    "address": "Vančurova 32/3, 360 17 Karlovy Vary",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.masazesedmenebe.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 076 606",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.masazesedmenebe.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.248585,
+    "lng": 12.831405,
+    "facebook": "https://www.facebook.com/100668252852541"
+  },
+  {
+    "id": "alzbetiny-lazne-karlovy-vary",
+    "name": "Alzbetiny Lazne",
+    "area": "karlovy-vary",
+    "address": "Smetanovy sady 1145/1, 360 01 Karlovy Vary",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.spa5.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 702 043 274",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://spa5.cz/",
+      "https://www.instagram.com/alzbetinylazne"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.230064,
+    "lng": 12.872196,
+    "facebook": "https://www.facebook.com/spa5.cz"
+  },
+  {
+    "id": "kosmeticky-salon-barbio-karlovy-vary",
+    "name": "Kosmetický salon Barbio",
+    "area": "karlovy-vary",
+    "address": "Fibichova 763/2A, 360 17 Karlovy Vary",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://barborakosmetika.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 267 830",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barborakosmetika.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.23904,
+    "lng": 12.839746,
+    "facebook": "https://www.facebook.com/kadernictviukacky"
+  },
+  {
+    "id": "garbo-beauty-salon-karlovy-vary",
+    "name": "Garbo beauty salon",
+    "area": "karlovy-vary",
+    "address": "Plzeňská 1445/11, 360 01 Karlovy Vary",
+    "services": [
+      "kosmetika",
+      "manikura"
+    ],
+    "website": "http://www.garbo-beautysalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 263 841",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.garbo-beautysalon.cz/",
+      "https://www.instagram.com/garbobeauty"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.223438,
+    "lng": 12.842134,
+    "facebook": "https://www.facebook.com/garbobeauty"
+  },
+  {
+    "id": "kosmetika-karlovy-vary",
+    "name": "Kosmetika Karlovy Vary",
+    "area": "karlovy-vary",
+    "address": "Zahradní 653/13, 360 01 Karlovy Vary",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.beautysalonperfection.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 423 890",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautysalonperfection.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.22715,
+    "lng": 12.877419,
+    "facebook": "https://www.facebook.com/kosmetikavary"
+  },
+  {
+    "id": "in-style-elen-karlovy-vary",
+    "name": "In Style Elen",
+    "area": "karlovy-vary",
+    "address": "Dr. Davida Bechera 32, 360 01 Karlovy Vary",
+    "services": [
+      "manikura",
+      "kadernictvi"
+    ],
+    "website": "https://instyle-elen.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 646 352",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra s klasickým lakem",
+        "amount": 700,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra s gel lakem",
+        "amount": 850,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih dámský",
+        "amount": 850,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení vlasů",
+        "amount": 800,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Foukání",
+        "amount": 550,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://instyle-elen.cz/",
+    "sourceUrls": [
+      "https://instyle-elen.cz/",
+      "https://www.instagram.com/in_style_elen"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.230053,
+    "lng": 12.867229,
+    "facebook": "https://www.facebook.com/115419741549914"
+  },
+  {
+    "id": "perfection-beauty-salon-karlovy-vary",
+    "name": "Perfection Beauty Salon",
+    "area": "karlovy-vary",
+    "address": "Zahradní 653/13, 360 01 Karlovy Vary",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://perfection-beauty-salon-veronika-7.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 207 603",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://perfection-beauty-salon-veronika-7.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.22715,
+    "lng": 12.877419,
+    "facebook": "https://www.facebook.com/2206933879384810"
+  },
+  {
+    "id": "hair-design-moskevska-karlovy-vary",
+    "name": "Hair Design Moskevská",
+    "area": "karlovy-vary",
+    "address": "Moskevská 56, 360 01 Karlovy Vary",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.hairdesignmoskevska.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 353 331 717",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih dámských vlasů",
+        "amount": 350,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení",
+        "amount": 350,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hairdesignmoskevska.cz/",
+    "sourceUrls": [
+      "https://hairdesignmoskevska.cz/",
+      "https://www.instagram.com/hair_design_moskevska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.227718,
+    "lng": 12.861066,
+    "facebook": "https://www.facebook.com/Hair-Design-Moskevská-308032362643418"
+  },
+  {
+    "id": "ps-hair-visage-studio-karlovy-vary",
+    "name": "PS hair visage studio",
+    "area": "karlovy-vary",
+    "address": "Vítězná 15, 360 01 Karlovy Vary",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.pshair.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 855 491",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva odrost",
+        "amount": 950,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva Celá",
+        "amount": 1150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.pshair.cz/",
+    "sourceUrls": [
+      "https://www.pshair.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.233688,
+    "lng": 12.872705,
+    "facebook": "https://www.facebook.com/profile.php?id=100047318717922"
+  }
+]

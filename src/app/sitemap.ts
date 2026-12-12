@@ -43,7 +43,7 @@ function entry(path: string, priority: number, changeFrequency: Freq, lastModifi
   };
 }
 
-/** A directory page; Germany's also exist in German and Poland's in Polish. */
+/** A directory page; Germany's also exist in German, Poland's in Polish and the Czech Republic's in Czech. */
 function directoryEntry(m: Market, path: string, priority: number, freq: Freq, at?: Date): Entry {
   const e = entry(path, priority, freq, at);
   const own = OWN_LANGUAGE[countryOf(m)];

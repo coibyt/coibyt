@@ -1,0 +1,168 @@
+[
+  {
+    "id": "vitalis-relaxacni-aqua-masaz-zdar-nad-sazavou",
+    "name": "Vitalis - Relaxační Aqua Masáž",
+    "area": "zdar-nad-sazavou",
+    "address": "nám. Republiky 1488/1, 591 01 Žďár nad Sázavou",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://studiovitalis.cz/",
+    "bookingUrl": "https://noona.app/cs/vitalis",
+    "bookingPlatform": "noona",
+    "phone": "+420 721 411 015",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Celotělová masáž 30 min",
+        "amount": 400,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiovitalis.cz/",
+    "sourceUrls": [
+      "https://studiovitalis.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.562069,
+    "lng": 15.941079,
+    "facebook": "https://www.facebook.com/105731364661313",
+    "embed": true
+  },
+  {
+    "id": "masaze-zdar-zdar-nad-sazavou",
+    "name": "Masáže - Žďár",
+    "area": "zdar-nad-sazavou",
+    "address": "Švermova 1132/4, 591 01 Žďár nad Sázavou",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.masaze-zdar.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 580 185",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Breussova masáž /40min",
+        "amount": 600,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.masaze-zdar.cz/cenik-str-7-1-7-2.html",
+    "sourceUrls": [
+      "https://www.masaze-zdar.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.561657,
+    "lng": 15.940054,
+    "facebook": "https://www.facebook.com/140610195995518"
+  },
+  {
+    "id": "barber-shop-mens-club-zdar-na-sazavou-zdar-nad-sazavou",
+    "name": "Barber Shop Mens Club Ždár na Sazavou",
+    "area": "zdar-nad-sazavou",
+    "address": "Havlíčkovo náměstí 152/4, 591 01 Žďár nad Sázavou",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://barbermensclub.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 728 380 445",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Classic Barber (střih s mytím)",
+        "amount": 430,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://barbermensclub.cz/panske-holicstvi-barber-shop-trebic/",
+    "sourceUrls": [
+      "https://barbermensclub.cz/",
+      "https://www.instagram.com/barbershop_mensclub"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.564369,
+    "lng": 15.939778,
+    "facebook": "https://www.facebook.com/barbershopmensclub"
+  },
+  {
+    "id": "studio-la-monique-zdar-nad-sazavou",
+    "name": "Studio La Monique",
+    "area": "zdar-nad-sazavou",
+    "address": "Havlíčkovo náměstí 152/4, 591 01 Žďár nad Sázavou",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://www.la-monique.cz/kontakt/",
+    "bookingUrl": "https://noona.app/cs/lamoniquemonikapodhajska",
+    "bookingPlatform": "noona",
+    "phone": "+420 564 407 579",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.la-monique.cz/kontakt/",
+      "https://www.instagram.com/lamoniquemonikapodhajska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.564247,
+    "lng": 15.939757,
+    "facebook": "https://www.facebook.com/profile.php?id=61589158770062",
+    "embed": true
+  },
+  {
+    "id": "kosmetika-lymfa-zdar-nad-sazavou",
+    "name": "Kosmetika Lymfa",
+    "area": "zdar-nad-sazavou",
+    "address": "Husova 3, 591 01 Žďár nad Sázavou",
+    "services": [
+      "kosmetika",
+      "manikura"
+    ],
+    "website": "http://www.kosmetikalymfa.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 980 495",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetikalymfa.cz/",
+      "https://www.instagram.com/kosmetika_lymfa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.560692,
+    "lng": 15.937943,
+    "facebook": "https://www.facebook.com/KosmetikaLymfa"
+  },
+  {
+    "id": "pedikura-zdar-zdar-nad-sazavou",
+    "name": "Pedikúra Žďár",
+    "area": "zdar-nad-sazavou",
+    "address": "Horní 1679/22, 591 01 Žďár nad Sázavou",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.pedikurazdar.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 733 143 743",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Lakování nehtů lakem, gellakem",
+        "amount": 300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.pedikurazdar.cz/cenik/",
+    "sourceUrls": [
+      "https://www.pedikurazdar.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.559921,
+    "lng": 15.943188,
+    "facebook": "https://www.facebook.com/PedikuraZdarRH"
+  }
+]

@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "doe-s-barber-shop-olomouc",
+    "name": "Doe's Barber Shop",
+    "area": "olomouc",
+    "address": "Erbenova 2, 779 00 Olomouc",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.doesbarbershop.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 836 775",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.doesbarbershop.cz/",
+      "https://www.instagram.com/doesbarbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.595493,
+    "lng": 17.242504,
+    "facebook": "https://www.facebook.com/barbershopolomouc"
+  },
+  {
+    "id": "goldman-barber-escandelle-hair-olomouc",
+    "name": "Goldman Barber & Escandelle Hair",
+    "area": "olomouc",
+    "address": "Pavlovická 272/18, 779 00 Olomouc",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://www.goldmanbarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 730 517 751",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Haircut",
+        "amount": 650,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.goldmanbarber.cz/cenik",
+    "sourceUrls": [
+      "https://www.goldmanbarber.cz/",
+      "https://www.instagram.com/goldman_escandelle"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.601624,
+    "lng": 17.278339,
+    "facebook": "https://www.facebook.com/holicstviolomouc"
+  },
+  {
+    "id": "mamo-barber-shop-olomouc",
+    "name": "Mamo Barber Shop",
+    "area": "olomouc",
+    "address": "Havlíčkova 651/3, 779 00 Olomouc",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://booking.mamobarbershop.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 724 664",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Střih delších vlasů • mytí • styling",
+        "amount": 699,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://booking.mamobarbershop.cz/",
+    "sourceUrls": [
+      "https://booking.mamobarbershop.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.591469,
+    "lng": 17.249317,
+    "facebook": "https://www.facebook.com/profile.php?id=61557229076036"
+  },
+  {
+    "id": "romeos-barbershop-olomouc",
+    "name": "Romeos Barbershop",
+    "area": "olomouc",
+    "address": "Schweitzerova 39, 779 00 Olomouc",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://romeosbarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 723 371 784",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih",
+        "amount": 650,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://romeosbarber.cz/cenik/",
+    "sourceUrls": [
+      "https://romeosbarber.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.582191,
+    "lng": 17.249538,
+    "facebook": "https://www.facebook.com/112853603456280"
+  },
+  {
+    "id": "patrichelloo-barber-studio-olomouc",
+    "name": "Patrichelloo Barber Studio",
+    "area": "olomouc",
+    "address": "Rokycanova 808/1a, 779 00 Olomouc",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://barberstudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 454 636",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barberstudio.cz/",
+      "https://www.instagram.com/patrichelloo_barberstudio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.585308,
+    "lng": 17.258472,
+    "facebook": "https://www.facebook.com/profile.php?id=61550942681699"
+  },
+  {
+    "id": "fresh-cut-barbers-olomouc",
+    "name": "Fresh Cut Barbers",
+    "area": "olomouc",
+    "address": "Schweitzerova 798/99, 779 00 Olomouc",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://freshcutbarbers.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 703 346 827",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Fresh Cut Gentleman",
+        "amount": 650,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://freshcutbarbers.cz",
+    "sourceUrls": [
+      "https://freshcutbarbers.cz",
+      "https://www.instagram.com/freshcutbarbersclub"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.573456,
+    "lng": 17.24823,
+    "facebook": "https://www.facebook.com/freshcutbarbersclub"
+  },
+  {
+    "id": "salon-verto-olomouc",
+    "name": "Salon Verto",
+    "area": "olomouc",
+    "address": "Janského 546/11, 779 00 Olomouc",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://salonverto.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 056 111",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Balayage/foilayage",
+        "amount": 2970,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.salonverto.cz/cenik/",
+    "sourceUrls": [
+      "https://www.salonverto.cz/",
+      "https://www.instagram.com/salonverto",
+      "https://www.tiktok.com/@salon.verto"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.577141,
+    "lng": 17.242523,
+    "facebook": "https://www.facebook.com/salonverto"
+  },
+  {
+    "id": "body-factory-olomouc",
+    "name": "Body Factory Olomouc",
+    "area": "olomouc",
+    "address": "Komenského 16, 779 00 Olomouc",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.bfolomouc.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 354 954",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kosmetika",
+        "amount": 650,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Čištění pleti UV špachtlí",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bfolomouc.cz/cenik/",
+    "sourceUrls": [
+      "https://www.bfolomouc.cz/",
+      "https://www.instagram.com/body_factory_olomouc"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.597294,
+    "lng": 17.265959,
+    "facebook": "https://www.facebook.com/492178244625931"
+  },
+  {
+    "id": "scene-wellness-olomouc",
+    "name": "Scene Wellness",
+    "area": "olomouc",
+    "address": "Ostravská 975/1, 779 00 Olomouc",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.scene-wellness.cz/rezervace",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 585 312 442",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.scene-wellness.cz/rezervace",
+      "https://www.instagram.com/scenewellness"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.589714,
+    "lng": 17.286812,
+    "facebook": "https://www.facebook.com/SceneWellnessOlomouc"
+  },
+  {
+    "id": "salon-iva-olomouc",
+    "name": "Salon Iva",
+    "area": "olomouc",
+    "address": "Schweitzerova 127/37, 779 00 Olomouc",
+    "services": [
+      "manikura",
+      "prodlouzeni-ras",
+      "kosmetika"
+    ],
+    "website": "http://www.salon-iva.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon-iva.cz/",
+      "https://www.instagram.com/salonivaolomouc"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.582363,
+    "lng": 17.249521,
+    "facebook": "https://www.facebook.com/Salon-Iva-1526611074307069"
+  },
+  {
+    "id": "l-n-beauty-lounge-olomouc",
+    "name": "L&N beauty lounge",
+    "area": "olomouc",
+    "address": "Schweitzerova 99a, 779 00 Olomouc",
+    "services": [
+      "prodlouzeni-ras",
+      "manikura",
+      "kadernictvi"
+    ],
+    "website": "http://www.lnbeautylounge.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 269 255",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lnbeautylounge.com/",
+      "https://www.instagram.com/ln_beautylounge"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.574135,
+    "lng": 17.24827,
+    "facebook": "https://www.facebook.com/lnbeautyloungecom"
+  },
+  {
+    "id": "balneo-lazne-flora-olomouc",
+    "name": "Balneo - Lázně Flora",
+    "area": "olomouc",
+    "address": "Krapkova 439/34, 779 00 Olomouc",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://laznefloraolomouc.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 702 003 963",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Základní kosmetické ošetření 90 minut",
+        "amount": 1300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://laznefloraolomouc.cz/ceny",
+    "sourceUrls": [
+      "https://laznefloraolomouc.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.591213,
+    "lng": 17.243654,
+    "facebook": "https://www.facebook.com/profile.php?id=100057104535658"
+  },
+  {
+    "id": "salon-de-beaute-olomouc",
+    "name": "SALON De Beaute Olomouc",
+    "area": "olomouc",
+    "address": "Křivá 7, 779 00 Olomouc",
+    "services": [
+      "kosmetika",
+      "prodlouzeni-ras"
+    ],
+    "website": "https://salondebeauteolomouc.myfox.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 143 531",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salondebeauteolomouc.myfox.cz/?fbclid=PAZnRzaANt2vpleHRuA2FlbQIxMQABp5khWGvkz7u7mbNrqEA6LNP8wXW8CTEmz87IlDAbn7ZSSZIfdaj1JOIFdGUL_aem_sOY5KmObf7fbOdJLV3iDdQ"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.590416,
+    "lng": 17.252604,
+    "facebook": "https://www.facebook.com/103318817933734"
+  },
+  {
+    "id": "salon-dea-olomouc",
+    "name": "Salon Dea",
+    "area": "olomouc",
+    "address": "tř. Svornosti 13, 779 00 Olomouc",
+    "services": [
+      "manikura",
+      "kadernictvi",
+      "kosmetika"
+    ],
+    "website": "http://www.salon-dea.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 732 617 355",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Základní ošetření",
+        "amount": 530,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-dea.cz/cenik/",
+    "sourceUrls": [
+      "https://www.salon-dea.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.594769,
+    "lng": 17.239334,
+    "facebook": "https://www.facebook.com/450951138411235"
+  },
+  {
+    "id": "studio-emporio-olomouc",
+    "name": "Studio Emporio",
+    "area": "olomouc",
+    "address": "Ibsenova 105/11, 779 00 Olomouc",
+    "services": [
+      "prodlouzeni-ras"
+    ],
+    "website": "http://www.studio-emporio.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 267 632",
+    "prices": [
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Prodlužování řas",
+        "amount": 2500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studio-emporio.cz/cenik",
+    "sourceUrls": [
+      "https://www.studio-emporio.cz/",
+      "https://www.instagram.com/studio.emporio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.582939,
+    "lng": 17.249897,
+    "facebook": "https://www.facebook.com/kosmetika.olomouc"
+  },
+  {
+    "id": "salon-107-olomouc",
+    "name": "Salon 107",
+    "area": "olomouc",
+    "address": "U Reálky 4, 779 00 Olomouc",
+    "services": [
+      "liceni",
+      "kadernictvi",
+      "kosmetika"
+    ],
+    "website": "https://www.alhea.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 844 959",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Barvení / melír / ombré",
+        "amount": 1750,
+        "from": true
+      },
+      {
+        "service": "kosmetika",
+        "label": "Celkové ošetření pleti",
+        "amount": 2100,
+        "from": true
+      },
+      {
+        "service": "kosmetika",
+        "label": "Hloubkové čištění pleti",
+        "amount": 1590,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.alhea.cz/",
+    "sourceUrls": [
+      "https://www.alhea.cz/",
+      "https://www.instagram.com/alena.brenzova"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.594711,
+    "lng": 17.262924,
+    "facebook": "https://www.facebook.com/salon107.kozusany"
+  },
+  {
+    "id": "ayurveda-olomouc",
+    "name": "Ayurveda",
+    "area": "olomouc",
+    "address": "Jarmily Glazarové 370/5a, 779 00 Olomouc",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.ayurveda-olomouc.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 643 142",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.pranastudio.cz/",
+      "https://www.instagram.com/pranastudio.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.60675,
+    "lng": 17.239847,
+    "facebook": "https://www.facebook.com/1151147451730722"
+  },
+  {
+    "id": "salon-lapenna-olomouc",
+    "name": "Salon Lapenna",
+    "area": "olomouc",
+    "address": "Dolní Hejčínská 86/5, 779 00 Olomouc",
+    "services": [
+      "kadernictvi",
+      "manikura",
+      "prodlouzeni-ras",
+      "barber-shop",
+      "kosmetika"
+    ],
+    "website": "http://www.lapenna.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 160 096",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Mytí + foukaná + styling",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih (mytí, foukaná, styling)60 min",
+        "amount": 520,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva po celé délce (mytí, foukaná, styling)",
+        "amount": 1260,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Prodlužování řas \"CASHMERE\" 1:12 h 30 min",
+        "amount": 1100,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 290,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "SKIN RESULTS Phyris (chemický peeling)60 min",
+        "amount": 690,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Mezoterapie SC Lift MESO",
+        "amount": 2500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lapenna.cz/cenik/",
+    "sourceUrls": [
+      "https://lapenna.cz/",
+      "https://www.instagram.com/lapenna.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.604485,
+    "lng": 17.240824,
+    "facebook": "https://www.facebook.com/salonlapenna"
+  },
+  {
+    "id": "studio-promen-olomouc",
+    "name": "Studio Proměn",
+    "area": "olomouc",
+    "address": "Riegrova 26, 779 00 Olomouc",
+    "services": [
+      "manikura",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.studiopromen.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 130 494",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Nehtová modeláž",
+        "amount": 700,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Diamantová mikrodermabraze",
+        "amount": 600,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kompletní ošetření pleti 24-karátovým zlatem",
+        "amount": 1700,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiopromen.cz/cenik/",
+    "sourceUrls": [
+      "https://www.studiopromen.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.595058,
+    "lng": 17.247925,
+    "facebook": "https://www.facebook.com/282907551874886"
+  },
+  {
+    "id": "sense-of-body-olomouc",
+    "name": "Sense of body",
+    "area": "olomouc",
+    "address": "Stará Víska 155/2, 779 00 Olomouc",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://senseofbody.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 529 767",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://senseofbody.cz/",
+      "https://www.instagram.com/senseofbody_olomouc"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.592968,
+    "lng": 17.284309,
+    "facebook": "https://www.facebook.com/olomoucbody"
+  },
+  {
+    "id": "studio-sarmant-olomouc",
+    "name": "Studio Šarmant",
+    "area": "olomouc",
+    "address": "Havlíčkova 11, 779 00 Olomouc",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.sarmant.cz/kosmetika-larens/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 818 776",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sarmant.cz/kosmetika-larens/",
+      "https://www.instagram.com/milenamala_uspesnekosmeticky"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.59116,
+    "lng": 17.248514,
+    "facebook": "https://www.facebook.com/kolagen123"
+  },
+  {
+    "id": "dansy-claire-studio-cosmetics-olomouc",
+    "name": "Dansy Claire studio cosmetics",
+    "area": "olomouc",
+    "address": "třída Svobody 639/20, 779 00 Olomouc",
+    "services": [
+      "kosmetika",
+      "prodlouzeni-ras"
+    ],
+    "website": "http://www.dansyclaire-studio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 391 903",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dansyclaire-studio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.591518,
+    "lng": 17.249828,
+    "facebook": "https://www.facebook.com/Dansy-Claire-studio-cosmetics-860192473999170"
+  },
+  {
+    "id": "missi-beauty-studio-olomouc",
+    "name": "Missi Beauty Studio",
+    "area": "olomouc",
+    "address": "Náves Svobody 5/8, 779 00 Olomouc",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.missibeautystudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 778 558 987",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://missibeautystudio.cz/",
+      "https://www.instagram.com/missibeautystudio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.575172,
+    "lng": 17.294619,
+    "facebook": "https://www.facebook.com/permanentnimakeupobociolomouc"
+  },
+  {
+    "id": "opravi-lova-beauty-specialist-olomouc",
+    "name": "opravi.lova beauty specialist",
+    "area": "olomouc",
+    "address": "Dolní náměstí 16, Olomouc",
+    "services": [
+      "prodlouzeni-ras"
+    ],
+    "website": "http://www.opravi-lova8.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 113 244",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://opravi-lova8.webnode.cz/",
+      "https://www.instagram.com/webnode_ag"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.592384,
+    "lng": 17.253145,
+    "facebook": "https://www.facebook.com/webnode"
+  },
+  {
+    "id": "bp-aesthetics-olomouc",
+    "name": "BP aesthetics",
+    "area": "olomouc",
+    "address": "Nezvalova 2A, 779 00 Olomouc",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://bpaesthetics.cz/",
+    "bookingUrl": "https://bp-aesthetics-s-r-o.reservio.com/booking",
+    "bookingPlatform": "reservio",
+    "phone": "+420 601 060 598",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling",
+        "amount": 1200,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://bpaesthetics.cz/cenik/",
+    "sourceUrls": [
+      "https://bpaesthetics.cz/",
+      "https://www.instagram.com/bp_aestheticscz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.591862,
+    "lng": 17.269566,
+    "facebook": "https://www.facebook.com/131051016644310",
+    "embed": false
+  },
+  {
+    "id": "studio-esthetique-olomouc",
+    "name": "Studio Esthétique",
+    "area": "olomouc",
+    "address": "Helceletova 188/9, 779 00 Olomouc",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.kosmeticke-studio.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 044 680",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Kombinovaná masáž (2 - 3 druhy masáží) 60 min",
+        "amount": 1200,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Klasická masáž 30 - 60 min",
+        "amount": 800,
+        "from": true
+      },
+      {
+        "service": "masaze",
+        "label": "Regenerační a relaxační masáž 60 min",
+        "amount": 1000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmeticke-studio.eu/cenik",
+    "sourceUrls": [
+      "https://www.kosmeticke-studio.eu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.598629,
+    "lng": 17.255037,
+    "facebook": "https://www.facebook.com/Studio-Esth%C3%A9tique-264327593591021"
+  },
+  {
+    "id": "profi-estetic-studio-olomouc",
+    "name": "Profi Estetic Studio",
+    "area": "olomouc",
+    "address": "Lazecká 94/2, 779 00 Olomouc",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.profiestetic.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 333 178",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.profiestetic.cz/",
+      "https://www.instagram.com/webnode_ag"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.599602,
+    "lng": 17.251211,
+    "facebook": "https://www.facebook.com/Hel.Antoinette"
+  },
+  {
+    "id": "luxusni-holeni-olomouc",
+    "name": "Luxusní Holení",
+    "area": "olomouc",
+    "address": "Na Vozovce 268/36, 779 00 Olomouc",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://www.luxusni-holeni.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 163 895",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.luxusni-holeni.cz/",
+      "https://www.instagram.com/luxusni_holeni"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.592476,
+    "lng": 17.238142,
+    "facebook": "https://www.facebook.com/LuxusniHoleni"
+  },
+  {
+    "id": "hair-o-olomouc",
+    "name": "Hair O",
+    "area": "olomouc",
+    "address": "Denisova 305/23, 779 00 Olomouc",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.hairo.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 021 474",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Klasické barvení odrostů, péče",
+        "amount": 1500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairo.cz/",
+    "sourceUrls": [
+      "https://www.hairo.cz/",
+      "https://www.instagram.com/hairocz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.595707,
+    "lng": 17.254869,
+    "facebook": "https://www.facebook.com/hairocz"
+  },
+  {
+    "id": "hairdressers-nina-olomouc",
+    "name": "Hairdressers NINA",
+    "area": "olomouc",
+    "address": "Sokolská 10, 772 00 Olomouc",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.kadernictvinina-olomouc.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 696 994",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Mytí a foukaná komplet krátké vlasy",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí a foukaná komplet dlouhé vlasy",
+        "amount": 380,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih komplet krátké vlasy",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kadernictvinina-olomouc.cz/",
+    "sourceUrls": [
+      "https://kadernictvinina-olomouc.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.596298,
+    "lng": 17.248808,
+    "facebook": "https://www.facebook.com/253645221458479"
+  },
+  {
+    "id": "studio-jane-olomouc",
+    "name": "Studio Jane",
+    "area": "olomouc",
+    "address": "Březinova 8, 779 00 Olomouc",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.studiojane.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 847 823",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiojane.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.593075,
+    "lng": 17.273335,
+    "facebook": "https://www.facebook.com/studiojane.cz"
+  },
+  {
+    "id": "barb-hair-nicky-s-olomouc",
+    "name": "Barb&Hair Nicky's",
+    "area": "olomouc",
+    "address": "1. máje 869/27, 779 00 Olomouc",
+    "services": [
+      "manikura"
+    ],
+    "website": "https://www.nickys.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 156 046",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nickys.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.596874,
+    "lng": 17.262878,
+    "facebook": "https://www.facebook.com/barbhairnickys"
+  },
+  {
+    "id": "art-hair-design-olomouc",
+    "name": "Art Hair Design",
+    "area": "olomouc",
+    "address": "třída Kosmonautů 1288/1, 779 00 Olomouc",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://arthairdesign.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 308 081",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih – základní",
+        "amount": 1200,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih – náročný",
+        "amount": 1550,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení",
+        "amount": 2050,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://arthairdesign.cz/cenik/",
+    "sourceUrls": [
+      "https://arthairdesign.cz/",
+      "https://www.instagram.com/art_hair_design_olomouc"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.590206,
+    "lng": 17.266962,
+    "facebook": "https://www.facebook.com/Art-Hair-Design-390537477649446"
+  },
+  {
+    "id": "planet-hair-olomouc",
+    "name": "Planet Hair",
+    "area": "olomouc",
+    "address": "Ztracená 269/36, Olomouc",
+    "services": [
+      "kadernictvi",
+      "kosmetika"
+    ],
+    "website": "https://www.planethair.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 735 229 462",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih se přidává zvlášť jako jeden společný doplněk za",
+        "amount": 300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.planethair.cz/sluzby-cenik-olomouc/",
+    "sourceUrls": [
+      "https://www.planethair.cz/",
+      "https://www.instagram.com/planet.hair_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.5952,
+    "lng": 17.254267,
+    "facebook": "https://www.facebook.com/profile.php?id=61554186262165"
+  },
+  {
+    "id": "iwhairstylist-olomouc",
+    "name": "IWhairstylist",
+    "area": "olomouc",
+    "address": "17. listopadu 1215, 779 00 Olomouc",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://iwhairstylist.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 564 113",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://iwhairstylist.cz/",
+      "https://www.instagram.com/iwhairstylist"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.589088,
+    "lng": 17.259808,
+    "facebook": "https://www.facebook.com/IWhairstylist"
+  },
+  {
+    "id": "zelena-hlava-eco-hair-salon-olomouc",
+    "name": "Zelená hlava eco hair salon",
+    "area": "olomouc",
+    "address": "tř. Svobody 39, 779 00 Olomouc",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.zelenahlava.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 705 215 253",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná",
+        "amount": 690,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Čistení, maska, střih",
+        "amount": 2300,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih",
+        "amount": 2500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.zelenahlava.cz/cenik2/",
+    "sourceUrls": [
+      "https://www.zelenahlava.cz/",
+      "https://www.instagram.com/zelenahlavaecohairsalon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.590702,
+    "lng": 17.252007,
+    "facebook": "https://www.facebook.com/ZelenaHlavaGreenHead"
+  },
+  {
+    "id": "omega-kadernicky-salon-olomouc",
+    "name": "OMEGA kadeřnický salón",
+    "area": "olomouc",
+    "address": "Legionářská 1299/19, 779 00 Olomouc",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://kadernictvi.omegasport.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 585 205 709",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih dámsky",
+        "amount": 650,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva",
+        "amount": 1300,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melír",
+        "amount": 1110,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://kadernictvi.omegasport.cz/cenik/",
+    "sourceUrls": [
+      "http://kadernictvi.omegasport.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.600872,
+    "lng": 17.246122,
+    "facebook": "https://www.facebook.com/219221134778776"
+  },
+  {
+    "id": "donna-in-hair-studio-olomouc",
+    "name": "Donna In Hair Studio",
+    "area": "olomouc",
+    "address": "Schweitzerova 527/39, 779 00 Olomouc",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.donnain.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 498 573",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.donnain.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.582317,
+    "lng": 17.249737,
+    "facebook": "https://www.facebook.com/Donna-in-hair-studio-290650860952007"
+  },
+  {
+    "id": "kadernictvi-na-litovelske-olomouc",
+    "name": "Kadeřnictví na Litovelské",
+    "area": "olomouc",
+    "address": "Litovelská 15, 779 00 Olomouc",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://kadernictvinalitovelske.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://litovelska.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.596081,
+    "lng": 17.238636
+  },
+  {
+    "id": "asivlasy-olomouc",
+    "name": "AsiVlasy",
+    "area": "olomouc",
+    "address": "Družební 769/2F, Olomouc",
+    "services": [
+      "kadernictvi",
+      "barber-shop"
+    ],
+    "website": "http://www.asivlasy.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 158 908",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 850,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Balayage & Ombré",
+        "amount": 1800,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 500,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.asivlasy.cz/",
+    "sourceUrls": [
+      "https://www.asivlasy.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.574646,
+    "lng": 17.250158,
+    "facebook": "https://www.facebook.com/asivlasy.cz"
+  },
+  {
+    "id": "nehtove-studio-la-cutie-olomouc",
+    "name": "Nehtové studio La Cutie",
+    "area": "olomouc",
+    "address": "Žerotínovo náměstí 152/3, 779 00 Olomouc",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.nehtovestudioolomouc.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 453 449",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "P-Shine manikúra ( cca 35 min)",
+        "amount": 299,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nehtovestudioolomouc.webnode.cz/cenik/",
+    "sourceUrls": [
+      "https://nehtovestudioolomouc.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.593178,
+    "lng": 17.253351,
+    "facebook": "https://www.facebook.com/420743367967125"
+  },
+  {
+    "id": "edit-studio-olomouc",
+    "name": "EDIT studio",
+    "area": "olomouc",
+    "address": "Litovelská 14, 779 00 Olomouc",
+    "services": [
+      "manikura"
+    ],
+    "website": "https://editstudio.cz/zruseni/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 897 043",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://editstudio.cz/zruseni/",
+      "https://www.instagram.com/editstudio.cz",
+      "https://www.tiktok.com/@editstudio.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.59613,
+    "lng": 17.23892,
+    "facebook": "https://www.facebook.com/editstudio.cz"
+  },
+  {
+    "id": "masaze-u-jarosky-olomouc",
+    "name": "Masáže u Jarošky",
+    "area": "olomouc",
+    "address": "Hálkova 171/2, 779 00 Olomouc",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://masaze-u-jarosky.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 178 422",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masaze-u-jarosky.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.590969,
+    "lng": 17.27352
+  },
+  {
+    "id": "salon-alnisi-kosmetika-a-masaze-olomouc",
+    "name": "Salon Alnisi , kosmetika a masáže",
+    "area": "olomouc",
+    "address": "Mozartova 234/29, 779 00 Olomouc",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.alnisi.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 602 606 815",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.alnisi.cz/",
+      "https://www.instagram.com/salon_alnisi"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.593285,
+    "lng": 17.239094,
+    "facebook": "https://www.facebook.com/profile.php?id=61559657322106"
+  },
+  {
+    "id": "masaze-jsc-olomouc",
+    "name": "Masáže JSC Olomouc",
+    "area": "olomouc",
+    "address": "Pekařská 36/16, 779 00 Olomouc",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.jsc-masaze-olomouc.cz/",
+    "bookingUrl": "https://masaze-jsc-jana-sejdova.reservio.com/services",
+    "bookingPlatform": "reservio",
+    "phone": "+420 737 958 869",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jsc-masaze-olomouc.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.595356,
+    "lng": 17.253529,
+    "facebook": "https://www.facebook.com/MasazeJSCJanadSEJDOVASerynova",
+    "embed": false
+  },
+  {
+    "id": "sen-sawan-thajske-masaze-olomouc",
+    "name": "SEN SAWAN Thajské masáže",
+    "area": "olomouc",
+    "address": "8. května 18, 779 00 Olomouc",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.thajske-masaze-olomouc.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 703 127 328",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Zeštíhlující thajská masáž 90 min",
+        "amount": 1890,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thajske-masaze-olomouc.cz/masaze/",
+    "sourceUrls": [
+      "https://thajske-masaze-olomouc.cz/",
+      "https://www.instagram.com/sen_sawan_olomouc"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.595318,
+    "lng": 17.24929,
+    "facebook": "https://www.facebook.com/thajskemasazeolomouc"
+  },
+  {
+    "id": "fitmasaze-olomouc",
+    "name": "Fitmasáže",
+    "area": "olomouc",
+    "address": "Radova 598/2, 779 00 Olomouc",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.fitmasaze.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 698 542",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fitmasaze.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.577866,
+    "lng": 17.256075,
+    "facebook": "https://www.facebook.com/fitmasaze"
+  },
+  {
+    "id": "nevidomi-maseri-olomouc",
+    "name": "Nevidomí maséři Olomouc",
+    "area": "olomouc",
+    "address": "Hybešova 200/6, 779 00 Olomouc",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://maseriolomouc.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 939 646",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://maseriolomouc.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.587666,
+    "lng": 17.283037,
+    "facebook": "https://www.facebook.com/1712246369102546"
+  },
+  {
+    "id": "permanentni-make-up-klepalka-olomouc",
+    "name": "Permanentní Make-up Klepalka",
+    "area": "olomouc",
+    "address": "8. května 15, 779 00 Olomouc",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.klepalka.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 025 258",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Hloubkově hydratační ošetření pleti",
+        "amount": 1380,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Ošetření pleti s rozšířenými póry",
+        "amount": 1380,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Omlazující platinové ošetření pleti",
+        "amount": 1780,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://klepalka.cz/",
+    "sourceUrls": [
+      "https://klepalka.cz/",
+      "https://www.instagram.com/klepalka_pmu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.595562,
+    "lng": 17.249208,
+    "facebook": "https://www.facebook.com/profile.php?id=100085292423548"
+  }
+]

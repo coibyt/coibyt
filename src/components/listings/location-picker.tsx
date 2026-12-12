@@ -20,7 +20,7 @@ import { PLACE_CHIP, PLACE_CHIP_HERE, PLACE_CHIP_IDLE, PLACE_HERE, PLACE_IDLE, P
 const T = {
   fi: { label: "Alue", choose: "Valitse alue", all: "Kaikki alueet", otherCountries: "Muut maat" },
   de: { label: "Ort", choose: "Region wählen", all: "Alle Stadtteile", otherCountries: "Andere Länder" },
-  pl: { label: "Miejsce", choose: "Wybierz województwo lub miasto", all: "Wszystkie dzielnice", otherCountries: "Inne kraje" },
+  pl: { label: "Miejsce", choose: "Wybierz województwo lub miasto", all: "Wszystkie dzielnice", otherCountries: "Inne kraje" }, cs: { label: "Místo", choose: "Vyberte kraj nebo město", all: "Všechny čtvrti", otherCountries: "Další země" },
   en: { label: "Area", choose: "Choose an area", all: "All areas", otherCountries: "Other countries" },
   vi: { label: "Khu vực", choose: "Chọn tỉnh, thành phố", all: "Tất cả khu vực", otherCountries: "Xem quốc gia khác" },
 } as const;

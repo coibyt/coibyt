@@ -1,0 +1,268 @@
+[
+  {
+    "id": "salon-rose-decin",
+    "name": "Salon Rose",
+    "area": "decin",
+    "address": "Pohraniční 328/16, 405 02 Děčín",
+    "services": [
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://www.salonrose.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 065 085",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonrose.cz/",
+      "https://www.instagram.com/salon.rose.decin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.780388,
+    "lng": 14.215584,
+    "facebook": "https://www.facebook.com/profile?id=100063815402856"
+  },
+  {
+    "id": "damsky-svet-decin",
+    "name": "Dámský Svět",
+    "area": "decin",
+    "address": "Fügnerova 359/14, 405 02 Děčín",
+    "services": [
+      "prodlouzeni-ras",
+      "manikura",
+      "kadernictvi"
+    ],
+    "website": "http://www.damskysvet.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 734 523 523",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Stříhání dámské",
+        "amount": 840,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení se střihem",
+        "amount": 1320,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.damskysvet.cz/cenik",
+    "sourceUrls": [
+      "http://www.damskysvet.cz/",
+      "https://www.instagram.com/damskysvet"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.777889,
+    "lng": 14.216908,
+    "facebook": "https://www.facebook.com/damskysvet.cz"
+  },
+  {
+    "id": "salon-jasmin-decin",
+    "name": "Salon Jasmín",
+    "area": "decin",
+    "address": "K. Čapka 211/1, 405 02 Děčín",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.salonjasmin.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 794 003",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://salonjasmin.cz/",
+      "https://www.instagram.com/tereza.piercing"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.781738,
+    "lng": 14.210585,
+    "facebook": "https://www.facebook.com/people/Permanentn%C3%AD-make-up-salon-Jasm%C3%ADn-Radka-Gavrunov%C3%A1-D%C4%9B%C4%8D%C3%ADn/100063702394931"
+  },
+  {
+    "id": "sedmi-kraska-decin",
+    "name": "Sedmi-kráska",
+    "area": "decin",
+    "address": "Na Skřivance 337/2, 405 02 Děčín",
+    "services": [
+      "kosmetika",
+      "manikura"
+    ],
+    "website": "https://www.salon-sedmi-kraska.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 702 929 134",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Wellnes s gellakem",
+        "amount": 1140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-sedmi-kraska.cz/",
+    "sourceUrls": [
+      "https://www.salon-sedmi-kraska.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.777031,
+    "lng": 14.201993,
+    "facebook": "https://www.facebook.com/Salon7Kraska"
+  },
+  {
+    "id": "studio-lady-decin",
+    "name": "Studio Lady",
+    "area": "decin",
+    "address": "Pohraniční 463/5, 405 02 Děčín",
+    "services": [
+      "manikura",
+      "prodlouzeni-ras",
+      "masaze",
+      "liceni"
+    ],
+    "website": "http://www.salony-krasy.cz/salony/studio-lady/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salony-krasy.cz/salony/studio-lady",
+      "https://www.instagram.com/salonykrasy"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.779938,
+    "lng": 14.215471,
+    "facebook": "https://www.facebook.com/161531767304547"
+  },
+  {
+    "id": "perfect-studio-eva-decin",
+    "name": "Perfect Studio Eva",
+    "area": "decin",
+    "address": "Weberova 1537, 405 02 Děčín",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://perfectstudioeva.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Profesionální ošetření pleti Phyris komplet",
+        "amount": 1090,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://perfectstudioeva.cz/cenik.php",
+    "sourceUrls": [
+      "http://perfectstudioeva.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.758163,
+    "lng": 14.189765,
+    "facebook": "https://www.facebook.com/Perfect-studio-Eva-2190891034557294"
+  },
+  {
+    "id": "temi-esthetic-beauty-decin",
+    "name": "TeMi Esthetic Beauty",
+    "area": "decin",
+    "address": "Teplická 1190/47, 405 02 Děčín",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://temi-esthetic-beauty.cz/",
+    "bookingUrl": "https://noona.app/cs/temiestheticbeauty",
+    "bookingPlatform": "noona",
+    "phone": "+420 702 802 852",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.temi-esthetic-beauty.cz/",
+      "https://www.instagram.com/temi.esthetic.beauty"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.775639,
+    "lng": 14.195935,
+    "facebook": "https://www.facebook.com/815034211689972",
+    "embed": true
+  },
+  {
+    "id": "hogo-fogo-barbers-decin",
+    "name": "HOGO FOGO Barbers",
+    "area": "decin",
+    "address": "Oblouková 1413/3, 405 02 Děčín",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.hogofogobarbers.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 582 767",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih vlasů",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Klasický střih vlasů",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hogofogobarbers.cz/",
+    "sourceUrls": [
+      "https://www.hogofogobarbers.cz/",
+      "https://www.instagram.com/hogofogobarbers"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.77774,
+    "lng": 14.216466,
+    "facebook": "https://www.facebook.com/HOGOFOGODecin"
+  },
+  {
+    "id": "silvie-kadernictvi-decin",
+    "name": "Silvie Kadeřnictví",
+    "area": "decin",
+    "address": "Teplická 1493/30, 405 02 Děčín",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.kadernictvidecin.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Kompletní střih + styling + foukaná",
+        "amount": 480,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Balayage",
+        "amount": 1550,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kadernictvidecin.cz/",
+    "sourceUrls": [
+      "https://www.kadernictvidecin.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.775753,
+    "lng": 14.19751,
+    "facebook": "https://www.facebook.com/kadernictvidecin"
+  }
+]

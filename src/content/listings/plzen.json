@@ -1,0 +1,1778 @@
+[
+  {
+    "id": "institut-krasy-plzen",
+    "name": "Institut Krásy Plzeň",
+    "area": "plzen",
+    "address": "Bezručova 143/16, 301 00 Plzeň",
+    "services": [
+      "kosmetika",
+      "masaze",
+      "liceni"
+    ],
+    "website": "http://www.institutkrasy.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 123 527",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kompletní kosmetické ošetření",
+        "amount": 1500,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "IPL fotorejuvenace + chemický peeling + O3 terapie",
+        "amount": 1900,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Líčení denní",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Líčení večerní",
+        "amount": 650,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Líčení svatební bez umělých řas",
+        "amount": 1000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://institutkrasy.cz/cenik/",
+    "sourceUrls": [
+      "https://institutkrasy.cz/",
+      "https://www.instagram.com/institut_krasy"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.745674,
+    "lng": 13.37641,
+    "facebook": "https://www.facebook.com/institutkrasy"
+  },
+  {
+    "id": "top-style-salon-plzen",
+    "name": "Top Style Salon",
+    "area": "plzen",
+    "address": "Rooseveltova 45/17, 301 00 Plzeň",
+    "services": [
+      "kadernictvi",
+      "barber-shop"
+    ],
+    "website": "http://www.topstylesalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 370 380 738",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Barvení odrostu",
+        "amount": 2250,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení odrostu se střihem",
+        "amount": 2750,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 1050,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.topstylesalon.cz/",
+    "sourceUrls": [
+      "https://www.topstylesalon.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.749458,
+    "lng": 13.379122,
+    "facebook": "https://www.facebook.com/1579333002304437"
+  },
+  {
+    "id": "beauty-salon-plzen",
+    "name": "Beauty Salon Plzeň",
+    "area": "plzen",
+    "address": "Slovanská 389/16, 326 00 Plzeň",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "https://beautysalonplzen.eu/",
+    "bookingUrl": "https://www.notino.cz/salony/beauty-salon-plzen/",
+    "bookingPlatform": "notino",
+    "phone": "+420 724 317 544",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautysalonplzen.eu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.737156,
+    "lng": 13.387836,
+    "facebook": "https://www.facebook.com/167979296618839",
+    "embed": false
+  },
+  {
+    "id": "le-salon-papillon-plzen",
+    "name": "Le Salon Papillon",
+    "area": "plzen",
+    "address": "Otýlie Beníškové 14, 301 00 Plzeň",
+    "services": [
+      "kosmetika",
+      "kadernictvi"
+    ],
+    "website": "http://www.lepapillon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 957 460",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Základní ošetření pleti",
+        "amount": 1150,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kompletní ošetření pleti",
+        "amount": 1250,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Dermapen-mezoterapie",
+        "amount": 2300,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení a úprava (40 min)",
+        "amount": 700,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lepapillon.cz/cenik",
+    "sourceUrls": [
+      "https://www.lepapillon.cz/",
+      "https://www.instagram.com/lesalonpapillon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.753128,
+    "lng": 13.378222,
+    "facebook": "https://www.facebook.com/lesalonpapillon"
+  },
+  {
+    "id": "michelle-health-beauty-centre-plzen",
+    "name": "Michelle Health & Beauty Centre",
+    "area": "plzen",
+    "address": "Prešovská 337/6, 301 00 Plzeň",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.michaelacechovaofficial.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 732 751 385",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.michaelacechovaofficial.cz/",
+      "https://www.instagram.com/StudioMichelleStyle"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.749233,
+    "lng": 13.3797,
+    "facebook": "https://www.facebook.com/michaela.cechova.758"
+  },
+  {
+    "id": "salon-exclusive-presovska-plzen",
+    "name": "Salon Exclusive Prešovská",
+    "area": "plzen",
+    "address": "Prešovská 170/5, 301 00 Plzeň",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.salonpresovska.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 455 000",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Melírovací techniky",
+        "amount": 900,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "DÁMSKÝ STŘIH (komplet)",
+        "amount": 750,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Ozdravný střih",
+        "amount": 1290,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonpresovska.cz/cenik",
+    "sourceUrls": [
+      "https://www.salonpresovska.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.746429,
+    "lng": 13.375548,
+    "facebook": "https://www.facebook.com/SalonPresovska"
+  },
+  {
+    "id": "celebrity-look-plzen",
+    "name": "Celebrity Look",
+    "area": "plzen",
+    "address": "Bezručova 31, 301 00 Plzeň",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://celebritylook.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 762 282",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 1200,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení",
+        "amount": 2000,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení odrostů do 3Cm",
+        "amount": 1500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.celebritylook.cz/cenik/",
+    "sourceUrls": [
+      "https://www.celebritylook.cz/",
+      "https://www.instagram.com/celebritylook.plzen"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.745739,
+    "lng": 13.374452,
+    "facebook": "https://www.facebook.com/celebritylookplzen"
+  },
+  {
+    "id": "vs-laser-plzen",
+    "name": "VS laser",
+    "area": "plzen",
+    "address": "Sokolovská 2035/82, 323 00 Plzeň",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.vslasera.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 339 126",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vslasera.cz/cs/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.773045,
+    "lng": 13.369073,
+    "facebook": "https://www.facebook.com/VS-Lasera-132966986778282"
+  },
+  {
+    "id": "salon-krasy-tiffany-plzen",
+    "name": "Salon Krásy Tiffany",
+    "area": "plzen",
+    "address": "nám. Republiky 136/22, 301 00 Plzeň",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "liceni"
+    ],
+    "website": "http://www.salontiffany.cz/",
+    "bookingUrl": "https://salon-krasy-tiffany2.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 722 095 726",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Základní manikúra",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Olejová manikúra",
+        "amount": 1100,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Make-up denní (45-60min.)",
+        "amount": 1000,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Make-up večerní / slavnostní (60-75min.)",
+        "amount": 1200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salontiffany.cz/https-salontiffany-cz-https-salontiffany-cz-sluzby/",
+    "sourceUrls": [
+      "https://salontiffany.cz/",
+      "https://www.instagram.com/salonkrasytiffany"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.746384,
+    "lng": 13.377062,
+    "facebook": "https://www.facebook.com/salontiffanyplzen",
+    "embed": false
+  },
+  {
+    "id": "studio-michaela-plzen",
+    "name": "Studio Michaela",
+    "area": "plzen",
+    "address": "Lábkova 2, 318 00 Plzeň",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.studio-michaela.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Nehtová modeláž gelem - nové",
+        "amount": 750,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Gellak potažení nehtů",
+        "amount": 600,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studio-michaela.cz/cenik-plzen.html",
+    "sourceUrls": [
+      "https://www.studio-michaela.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.742676,
+    "lng": 13.333076,
+    "facebook": "https://www.facebook.com/studiokrasymichaela"
+  },
+  {
+    "id": "beautypoint-kosmeticky-salon-plzen",
+    "name": "BeautyPoint Kosmetický salon Plzeň",
+    "area": "plzen",
+    "address": "Jagellonská 494/7, 301 00 Plzeň",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://beautypointsalon.cz/",
+    "bookingUrl": "https://kadernictvi-a-kosmetika-dvorska.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 721 020 347",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautypointsalon.cz/",
+      "https://www.instagram.com/beautypoint_kosmetika"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.743313,
+    "lng": 13.37538,
+    "facebook": "https://www.facebook.com/1486916028004943",
+    "embed": false
+  },
+  {
+    "id": "decorty-plzen",
+    "name": "DecorTy",
+    "area": "plzen",
+    "address": "Purkyňova 1024/21, 301 00 Plzeň",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://www.decorty.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 721 100 999",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Mikrodermabraze",
+        "amount": 1890,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Mikrodermabraze + ultrazvuk",
+        "amount": 2290,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling",
+        "amount": 1890,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Klasická manikúra",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra klasik + gel lak",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.decorty.cz/uvod/uvod/uvod/hromadny-cenik/",
+    "sourceUrls": [
+      "https://www.decorty.cz/uvod/uvod/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.740993,
+    "lng": 13.375858,
+    "facebook": "https://www.facebook.com/1765886603674441"
+  },
+  {
+    "id": "harmonizacni-a-regeneracni-centrum-plzen",
+    "name": "Harmonizační a regenerační centrum PLZEŇ",
+    "area": "plzen",
+    "address": "Na Terasách 1490/2, 312 00 Plzeň",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://janakovarikova.com/",
+    "bookingUrl": "https://jana-kovarikova.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 605 246 145",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://janakovarikova.com/",
+      "https://www.instagram.com/uzdrav_svou_vnitrni_bohyni"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.745792,
+    "lng": 13.424455,
+    "facebook": "https://www.facebook.com/uzdravsvouvnitrnibohyni",
+    "embed": false
+  },
+  {
+    "id": "salon-loos-plzen",
+    "name": "Salon Loos",
+    "area": "plzen",
+    "address": "Koperníkova 917/20, 301 00 Plzeň",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://salon-loos.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-loos.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.743889,
+    "lng": 13.36741,
+    "facebook": "https://www.facebook.com/profile.php?id=1799558317"
+  },
+  {
+    "id": "design-block-plzen",
+    "name": "Design Block",
+    "area": "plzen",
+    "address": "Smetanovy sady 11, 301 00 Plzeň",
+    "services": [
+      "liceni",
+      "manikura",
+      "kadernictvi",
+      "masaze"
+    ],
+    "website": "http://www.designblock.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 728 278 276",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih krátké vlasy",
+        "amount": 950,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih polodlouhé vlasy",
+        "amount": 1150,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih dlouhé vlasy",
+        "amount": 1350,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.designblock.cz/cenik/",
+    "sourceUrls": [
+      "https://www.designblock.cz/home/",
+      "https://www.instagram.com/dita_bezdekova"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.744938,
+    "lng": 13.373649,
+    "facebook": "https://www.facebook.com/124959994242941"
+  },
+  {
+    "id": "skin-story-plzen",
+    "name": "Skin Story Plzeň",
+    "area": "plzen",
+    "address": "Francouzská třída 2020/11, 326 00 Plzeň",
+    "services": [
+      "kosmetika",
+      "manikura"
+    ],
+    "website": "http://www.skinstory.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 505 509",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.skinstory.cz/",
+      "https://www.instagram.com/skinstory_plzen"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.730251,
+    "lng": 13.401628,
+    "facebook": "https://www.facebook.com/362071673654068"
+  },
+  {
+    "id": "legrands-plzen",
+    "name": "Legrands",
+    "area": "plzen",
+    "address": "Schwarzova 1975/60, 301 00 Plzeň",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.legrands.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 725 129 203",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.legrands.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.730255,
+    "lng": 13.364367,
+    "facebook": "https://www.facebook.com/pages/Kadeřnictv%C3%AD-Golden-Hair/1504826993063785"
+  },
+  {
+    "id": "salon-helena-plzen",
+    "name": "Salon Helena",
+    "area": "plzen",
+    "address": "Plachého 28, 301 00 Plzeň",
+    "services": [
+      "kosmetika",
+      "kadernictvi"
+    ],
+    "website": "http://www.salon-helena.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kompletní kosmetické ošetření",
+        "amount": 1040,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kompletní ošetření De Luxe",
+        "amount": 1190,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kompletní ošetření Sensitive",
+        "amount": 1060,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-helena.cz/cenik-nasich-sluzeb",
+    "sourceUrls": [
+      "https://www.salon-helena.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.743279,
+    "lng": 13.368272,
+    "facebook": "https://www.facebook.com/600145153673690"
+  },
+  {
+    "id": "j-art-kosmetika-plzen",
+    "name": "J-ART kosmetika Plzeň",
+    "area": "plzen",
+    "address": "Vltavínová 1308/5, 326 00 Plzeň",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.kosmetika-plzen.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 397 047",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetika-plzen.cz/",
+      "https://www.instagram.com/j_art.kosmetika"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.697685,
+    "lng": 13.423903,
+    "facebook": "https://www.facebook.com/kosmetikaanehty11"
+  },
+  {
+    "id": "lady-kosmetika-plzen",
+    "name": "Lady kosmetika",
+    "area": "plzen",
+    "address": "Zahradnická 734/3b, 326 00 Plzeň",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.plzen-kosmetika.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 176 617",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Hloubkové čištění pleti (cca 60 - 75 min.)",
+        "amount": 950,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kompletní ošetření pleti s práškovou alginátovou maskou",
+        "amount": 1700,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.plzen-kosmetika.cz/cenik/",
+    "sourceUrls": [
+      "https://www.plzen-kosmetika.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.734791,
+    "lng": 13.425693,
+    "facebook": "https://www.facebook.com/105648127631961"
+  },
+  {
+    "id": "studio-klementyna-plzen",
+    "name": "Studio Klementýna",
+    "area": "plzen",
+    "address": "U Cvičiště 1133/16, 312 00 Plzeň",
+    "services": [
+      "prodlouzeni-ras",
+      "kosmetika"
+    ],
+    "website": "http://www.studio-klementyna8.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 300 087",
+    "prices": [
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Nová aplikace 1:1 řasa na řasu + 2D zahuštění",
+        "amount": 1000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://studio-klementyna8.webnode.cz/cenik-sluzeb/",
+    "sourceUrls": [
+      "https://studio-klementyna8.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.753994,
+    "lng": 13.425394,
+    "facebook": "https://www.facebook.com/120510611438642"
+  },
+  {
+    "id": "depilation-pilsen-intimo-plzen",
+    "name": "Depilation Pilsen Intimo",
+    "area": "plzen",
+    "address": "nám. T. G. Masaryka 16, 320 00 Plzeň",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.depilacevplzni.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 529 860",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.depilacevplzni.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.740623,
+    "lng": 13.373632,
+    "facebook": "https://www.facebook.com/depilaceplzen"
+  },
+  {
+    "id": "permac-plzen-permanentni-make-up-v-plzni-plzen",
+    "name": "Permáč Plzeň - Permanentní make up v Plzni",
+    "area": "plzen",
+    "address": "Prokopova 237/23, 301 00 Plzeň",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.permanentnimakeup.info/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 535 849",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.permanentnimakeup.info/",
+      "https://www.instagram.com/permac_plzen"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.742363,
+    "lng": 13.37937,
+    "facebook": "https://www.facebook.com/1121892341169047"
+  },
+  {
+    "id": "pion-plzen",
+    "name": "Pion",
+    "area": "plzen",
+    "address": "Slovanská 1, 326 00 Plzeň",
+    "services": [
+      "manikura",
+      "kadernictvi",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.pionsalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 904 664",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.pionsalon.cz/",
+      "https://www.instagram.com/pionsalonschool"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.738373,
+    "lng": 13.387428,
+    "facebook": "https://www.facebook.com/profile.php?id=61570914444343"
+  },
+  {
+    "id": "salon-samui-plzen",
+    "name": "Salon Samui",
+    "area": "plzen",
+    "address": "nám. Republiky 14A, 301 00 Plzeň",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.salonsamui.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 440 036",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonsamui.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.746471,
+    "lng": 13.379348,
+    "facebook": "https://www.facebook.com/salonsamuithajskemasaze"
+  },
+  {
+    "id": "masaze-onyx-plzen",
+    "name": "Masáže Onyx Plzeň",
+    "area": "plzen",
+    "address": "Purkyňova 592/12, 301 00 Plzeň",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://masazeonyx.cz/",
+    "bookingUrl": "https://booking.reservanto.cz/Modal/?id=15041&rId=17847",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 774 416 467",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.masazeonyx.cz/",
+      "https://www.instagram.com/masaze_onyx_plzen"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.741283,
+    "lng": 13.37774,
+    "facebook": "https://www.facebook.com/masazeonyx.cz",
+    "embed": true
+  },
+  {
+    "id": "thajske-masaze-plzen",
+    "name": "Thajské masáže Plzeň",
+    "area": "plzen",
+    "address": "Smrková 1457/23A, 312 00 Plzeň",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.thai-plzen.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 377 471 004",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thai-plzen.cz/",
+      "https://www.instagram.com/thai_plzen"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.751419,
+    "lng": 13.419316,
+    "facebook": "https://www.facebook.com/thaiplzen"
+  },
+  {
+    "id": "flirthair-plzen",
+    "name": "FlirtHair Plzeň",
+    "area": "plzen",
+    "address": "Gerská 1951/15, 323 00 Plzeň",
+    "services": [
+      "prodlouzeni-ras",
+      "kadernictvi"
+    ],
+    "website": "http://www.flirthair.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 377 538 513",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih standard",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih krátké vlasy",
+        "amount": 650,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih polodlouhé vlasy",
+        "amount": 730,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.flirthair.cz/sluzby-a-cenik",
+    "sourceUrls": [
+      "https://www.flirthair.cz/",
+      "https://www.instagram.com/flirthair"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.776196,
+    "lng": 13.367323,
+    "facebook": "https://www.facebook.com/FlirtHairPlzen"
+  },
+  {
+    "id": "chikkita-massage-plzen",
+    "name": "Chikkita Massage Plzeň",
+    "area": "plzen",
+    "address": "Palackého 274/10, 301 00 Plzeň",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://chikkitamassageplzen.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 009 295",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Tradiční thajská masáž 60 min",
+        "amount": 1200,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Olejová thajská masáž 60 min",
+        "amount": 1200,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "THAJSKÁ MIX MASÁŽ 60 min",
+        "amount": 1200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://chikkita.cz/",
+    "sourceUrls": [
+      "https://chikkita.cz/",
+      "https://www.instagram.com/chikkita_wellnes"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.747673,
+    "lng": 13.37186,
+    "facebook": "https://www.facebook.com/chikkitamassage"
+  },
+  {
+    "id": "thajske-masaze-bango-plzen",
+    "name": "Thajské masáže Bango",
+    "area": "plzen",
+    "address": "U Staré hospody 314/1a, 326 00 Plzeň",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://thajske-masaze.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 377 242 490",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thajske-masaze.eu/",
+      "https://www.instagram.com/thajskemasazebango"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.712738,
+    "lng": 13.411799,
+    "facebook": "https://www.facebook.com/thajskemasazebango"
+  },
+  {
+    "id": "massage-point-plzen",
+    "name": "Massage Point Plzeň",
+    "area": "plzen",
+    "address": "Karlovarská 442/109, 323 00 Plzeň",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.massagepoint.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 025 712",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Thajská tradiční masáž (60 minut)",
+        "amount": 1000,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Thajská olejová masáž (60 minut)",
+        "amount": 1000,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Aroma masáž (60 minut)",
+        "amount": 900,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.massagepoint.cz/cenik-sluzeb/",
+    "sourceUrls": [
+      "https://www.massagepoint.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.770931,
+    "lng": 13.363513,
+    "facebook": "https://www.facebook.com/Massage-Point-Thajsk%C3%A9-tradi%C4%8Dn%C3%AD-mas%C3%A1%C5%BEe-100672415913588"
+  },
+  {
+    "id": "carpe-diem-plzen",
+    "name": "Carpe Diem",
+    "area": "plzen",
+    "address": "Lobezská 1568/62, 326 00 Plzeň",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://www.carpediem.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 437 961",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Základní ošetření",
+        "amount": 890,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Breussova masáž 45 min",
+        "amount": 950,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.carpediem.cz/cenik/",
+    "sourceUrls": [
+      "https://www.carpediem.cz/",
+      "https://www.instagram.com/lecivydotek"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.735733,
+    "lng": 13.404871,
+    "facebook": "https://www.facebook.com/profile.php?id=100054647551288"
+  },
+  {
+    "id": "masaze-plzen",
+    "name": "Masaze Plzen",
+    "area": "plzen",
+    "address": "Květná 2734/57, 326 00 Plzeň",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.masaze-maskova.cz/",
+    "bookingUrl": "https://www.fresha.com/cs/book-now/masaze-plzen-eliska-maskova-k255rnkf/services",
+    "bookingPlatform": "fresha",
+    "phone": "+420 605 945 093",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.masaze-maskova.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.727036,
+    "lng": 13.390979,
+    "facebook": "https://www.facebook.com/Mas%C3%A1%C5%BEe-Eli%C5%A1ka-M%C3%A1%C5%A1kov%C3%A1-255954545111730",
+    "embed": false
+  },
+  {
+    "id": "grand-barber-shop-plzen",
+    "name": "Grand Barber Shop",
+    "area": "plzen",
+    "address": "Bezručova 184/29, 301 00 Plzeň",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.grandbarbershop.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 702 846 633",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Střih vlasů",
+        "amount": 830,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih vlasů",
+        "amount": 830,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.grandbarbershop.cz/cenik/",
+    "sourceUrls": [
+      "https://www.grandbarbershop.cz/",
+      "https://www.instagram.com/grand_barber_shop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.745728,
+    "lng": 13.374596,
+    "facebook": "https://www.facebook.com/grandbarbershop"
+  },
+  {
+    "id": "holicstvi-u-pauliho-plzen",
+    "name": "Holičství u Paulího",
+    "area": "plzen",
+    "address": "Rooseveltova 10/9, 301 00 Plzeň",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.holicstviupauliho.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 724 999 180",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih",
+        "amount": 890,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.holicstviupauliho.cz/sluzby/",
+    "sourceUrls": [
+      "https://www.holicstviupauliho.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.748714,
+    "lng": 13.378953,
+    "facebook": "https://www.facebook.com/626167890852015"
+  },
+  {
+    "id": "7-barber-a-salon-plzen",
+    "name": "7 Barber a Salon",
+    "area": "plzen",
+    "address": "Houškova 499/7, 326 00 Plzeň",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://7barber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 601 151 053",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Střih Klasika, fade nebo nový look",
+        "amount": 330,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih V našem odděleném dámském salonu",
+        "amount": 800,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://7barber.cz/",
+    "sourceUrls": [
+      "https://7barber.cz/",
+      "https://www.instagram.com/7barberplzen",
+      "https://www.tiktok.com/@7barbershopasalon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.738579,
+    "lng": 13.389771,
+    "facebook": "https://www.facebook.com/profile.php?id=100063717363584"
+  },
+  {
+    "id": "shelby-barber-shop-plzen",
+    "name": "Shelby Barber Shop Plzeň",
+    "area": "plzen",
+    "address": "Bezručova 176/24, 301 00 Plzeň",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.shelbybarbershop.cz/",
+    "bookingUrl": "https://next-barber-shop.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 720 525 106",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.shelbybarbershop.cz/",
+      "https://www.instagram.com/shelby.barber.shop.pilsen"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.745808,
+    "lng": 13.375312,
+    "facebook": "https://www.facebook.com/ShelbyBarberShopPlzen",
+    "embed": false
+  },
+  {
+    "id": "ak-barbers-plzen",
+    "name": "Ak Barbers",
+    "area": "plzen",
+    "address": "Gerská 2030/23, 323 00 Plzeň",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://www.akbarber.com/plzen/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 502 831",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasické pánské stříhání",
+        "amount": 449,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.akbarber.com/pobocky/plzen",
+    "sourceUrls": [
+      "https://www.akbarber.com/pobocky/plzen",
+      "https://www.instagram.com/ak.barbers.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.778893,
+    "lng": 13.368746,
+    "facebook": "https://www.facebook.com/akbarber.cz"
+  },
+  {
+    "id": "istanbul-barber-plzen",
+    "name": "Istanbul Barber Plzeň",
+    "area": "plzen",
+    "address": "Pražská 87/14, 301 00 Plzeň",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://istanbul-barber.webnode.cz/cenik/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 442 578",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Barber cut - fade",
+        "amount": 560,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://istanbul-barber.webnode.cz/cenik/",
+    "sourceUrls": [
+      "https://istanbul-barber.webnode.cz/cenik/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.747894,
+    "lng": 13.37996
+  },
+  {
+    "id": "m-m-holicstvi-plzen",
+    "name": "M&M Holičství",
+    "area": "plzen",
+    "address": "Jagellonská 494/7, 301 00 Plzeň",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.mmholicstvi.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 704 082 043",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pravidelný střih",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mmholicstvi.cz/sluzby-cenik/",
+    "sourceUrls": [
+      "https://www.mmholicstvi.cz/",
+      "https://www.instagram.com/mmholicstvi"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.741848,
+    "lng": 13.37651,
+    "facebook": "https://www.facebook.com/profile.php?id=61554097289091"
+  },
+  {
+    "id": "desert-bloom-hair-salon-plzen",
+    "name": "Desert Bloom Hair salon",
+    "area": "plzen",
+    "address": "Veleslavínova 32/28, 301 00 Plzeň",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.desert-bloom.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 736 608 611",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://desert-bloom.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.748974,
+    "lng": 13.37826,
+    "facebook": "https://www.facebook.com/102594616509801"
+  },
+  {
+    "id": "kadernictvi-saturn-plzen",
+    "name": "Kadeřnictví Saturn",
+    "area": "plzen",
+    "address": "Masarykova 18/952, 312 00 Plzeň",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.kadernictvi-saturn.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 609 536",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Plastický střih na suché vlasy, střih za sucha",
+        "amount": 320,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kadernictvi-saturn.cz/cenik/",
+    "sourceUrls": [
+      "https://www.kadernictvi-saturn.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.756153,
+    "lng": 13.419606,
+    "facebook": "https://www.facebook.com/KadernictviSaturn"
+  },
+  {
+    "id": "kadernictvi-salon-nicol-plzen",
+    "name": "Kadeřnictví Salon Nicol Plzeň",
+    "area": "plzen",
+    "address": "Francouzská třída 2022/15, 326 00 Plzeň",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.kadernictviplzen.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 722 580 656",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dlouhé vlasy (mikromelír dle hustoty)",
+        "amount": 3000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kadernictviplzen.cz/",
+    "sourceUrls": [
+      "https://kadernictviplzen.cz/",
+      "https://www.instagram.com/kadernictvinicol"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.72987,
+    "lng": 13.401865,
+    "facebook": "https://www.facebook.com/professionalni.kadernictvi.plzen"
+  },
+  {
+    "id": "kadernice-zuzana-plzen",
+    "name": "Kadeřnice Zuzana",
+    "area": "plzen",
+    "address": "Dominikánská 14, 301 00 Plzeň",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://kadernicezuzana.cz/",
+    "bookingUrl": "https://kadernictvi22.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná komplet",
+        "amount": 350,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná + střih",
+        "amount": 550,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva (odrosty) + střih + foukaná",
+        "amount": 1100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kadernicezuzana.cz/",
+    "sourceUrls": [
+      "https://kadernicezuzana.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.749645,
+    "lng": 13.377527,
+    "facebook": "https://www.facebook.com/pg/kadernicezuza",
+    "embed": false
+  },
+  {
+    "id": "vrabcak-detske-kadernictvi-plzen",
+    "name": "Vrabčák, dětské kadeřnictví",
+    "area": "plzen",
+    "address": "Havlíčkova 761/15, 301 00 Plzeň",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.salonvrabcak.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 604 075",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Základní střih",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "1. stříhání",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Krátký střih s mytím a foukáním",
+        "amount": 850,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonvrabcak.cz/",
+    "sourceUrls": [
+      "https://www.salonvrabcak.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.742714,
+    "lng": 13.374048,
+    "facebook": "https://www.facebook.com/VrabcakDK"
+  },
+  {
+    "id": "vlasove-studio-in-plzen",
+    "name": "Vlasové studio In",
+    "area": "plzen",
+    "address": "Pražská 27, 301 00 Plzeň",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.vlasovestudioin.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 810 118",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 550,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení + kompletní úprava",
+        "amount": 1420,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melírování + kompletní úprava",
+        "amount": 1450,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.vlasovestudioin.cz/",
+    "sourceUrls": [
+      "https://www.vlasovestudioin.cz/",
+      "https://www.instagram.com/vlasovestudio_in"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.746952,
+    "lng": 13.381228,
+    "facebook": "https://www.facebook.com/kadernickysalonTWIN"
+  },
+  {
+    "id": "vlasova-stylistka-l-b-plzen",
+    "name": "Vlasová stylistka L.B",
+    "area": "plzen",
+    "address": "Skrétova 475/8, 301 00 Plzeň",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.blhair.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 721 821 090",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.blhair.cz/",
+      "https://www.instagram.com/b.l._hair"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.74688,
+    "lng": 13.370399,
+    "facebook": "https://www.facebook.com/157547284425021"
+  },
+  {
+    "id": "kadernictvi-mimose-plzen",
+    "name": "Kadeřnictví Mimose",
+    "area": "plzen",
+    "address": "Slovanské údolí 322/57, 318 00 Plzeň",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.mimose.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 377 381 774",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://Www.mimose.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.741875,
+    "lng": 13.336482,
+    "facebook": "https://www.facebook.com/Kade%C5%99nictv%C3%AD-Mimose-342952875745573"
+  },
+  {
+    "id": "lavion-beauty-salon-manikura-plzen",
+    "name": "L’avion Beauty Salon manikúra Plzeň",
+    "area": "plzen",
+    "address": "Solní 253/15, 301 00 Plzeň",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.lavion-salon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 732 728 245",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lavion-salon.com/",
+      "https://www.instagram.com/lavion_salon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.748196,
+    "lng": 13.375296,
+    "facebook": "https://www.facebook.com/397856333417305"
+  },
+  {
+    "id": "gold-nails-beauty-plzen",
+    "name": "Gold Nails & Beauty",
+    "area": "plzen",
+    "address": "Gerská 2030/23, 323 00 Plzeň",
+    "services": [
+      "manikura",
+      "kosmetika"
+    ],
+    "website": "http://goldnails.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 630 900",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra klasik",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra + vitamin",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra + shelac",
+        "amount": 550,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://goldnails.cz/",
+    "sourceUrls": [
+      "https://goldnails.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.778687,
+    "lng": 13.368984,
+    "facebook": "https://www.facebook.com/112650710172841"
+  },
+  {
+    "id": "nehtova-modelaz-plzen-bory-plzen",
+    "name": "Nehtová modeláž Plzeň Bory",
+    "area": "plzen",
+    "address": "Žižkova 2491, 301 00 Plzeň",
+    "services": [
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://katalogalfaomegaservisu.cz/sluzby/nehtova-modelaz-plzen/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 724 322 055",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://katalogalfaomegaservisu.cz/nehtova-modelaz-plzen/",
+    "sourceUrls": [
+      "https://katalogalfaomegaservisu.cz/nehtova-modelaz-plzen/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.730183,
+    "lng": 13.368537,
+    "facebook": "https://www.facebook.com/seosluzby.rychly.5"
+  },
+  {
+    "id": "salon-jasmina-plzen",
+    "name": "Salon Jasmína",
+    "area": "plzen",
+    "address": "Stanko Vodičky 1416/4, 326 00 Plzeň",
+    "services": [
+      "manikura",
+      "kosmetika"
+    ],
+    "website": "http://www.salonjasmina.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 954 623",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Modeláž gelových nehtů",
+        "amount": 950,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Lakování Gellak – ruce",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kompletní ošetření FRESH",
+        "amount": 950,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.salonjasmina.cz/cenik/",
+    "sourceUrls": [
+      "http://www.salonjasmina.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.73494,
+    "lng": 13.402848,
+    "facebook": "https://www.facebook.com/815889131780401"
+  },
+  {
+    "id": "pedikura-doubravka-plzen",
+    "name": "Pedikúra Doubravka",
+    "area": "plzen",
+    "address": "Železničářská 1002/60, 312 00 Plzeň",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://pedikuraplzen.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 565 497",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pedikuraplzen.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.754288,
+    "lng": 13.416669,
+    "facebook": "https://www.facebook.com/285931688157812"
+  },
+  {
+    "id": "hair-make-up-studio-plzen",
+    "name": "Hair & Make-up studio",
+    "area": "plzen",
+    "address": "Červenohrádecká 186/50, 312 00 Plzeň",
+    "services": [
+      "liceni",
+      "kosmetika"
+    ],
+    "website": "http://www.hairmakeupstudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 721 650 115",
+    "prices": [
+      {
+        "service": "liceni",
+        "label": "Líčení (1 hod)",
+        "amount": 1200,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Standartní kosmetika (60 min)",
+        "amount": 1390,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling (60 min)",
+        "amount": 1700,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairmakeupstudio.cz/",
+    "sourceUrls": [
+      "https://www.hairmakeupstudio.cz/",
+      "https://www.instagram.com/hms.plzen"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.756378,
+    "lng": 13.45673,
+    "facebook": "https://www.facebook.com/101239847969735"
+  },
+  {
+    "id": "studio-vizaz-plzen",
+    "name": "Studio Vizáž",
+    "area": "plzen",
+    "address": "Dílenská 202/14, 312 00 Plzeň",
+    "services": [
+      "kosmetika",
+      "manikura"
+    ],
+    "website": "http://www.studiovizazplzen.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 844 669",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiovizazplzen.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.757488,
+    "lng": 13.416001,
+    "facebook": "https://www.facebook.com/studiovizazplzen"
+  }
+]

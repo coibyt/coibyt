@@ -1,0 +1,198 @@
+[
+  {
+    "id": "relaxation-studio-hawaii-vyskov",
+    "name": "Relaxation Studio Hawaii",
+    "area": "vyskov",
+    "address": "Kpt. O. Jaroše 235, 682 01 Vyškov",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.studiohavaj.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 517 324 604",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://studiohavaj.cz/",
+      "https://www.instagram.com/studiohavaj"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.274643,
+    "lng": 17.007862,
+    "facebook": "https://www.facebook.com/studiohavaj"
+  },
+  {
+    "id": "sen-sawan-vyskov",
+    "name": "Sen Sawan",
+    "area": "vyskov",
+    "address": "Kroměřížská 449/4, 682 01 Vyškov",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.thajske-masaze-vyskov.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 111 877",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Zeštíhlující thajská masáž 90 min",
+        "amount": 1890,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thajske-masaze-vyskov.cz/masaze/",
+    "sourceUrls": [
+      "https://thajske-masaze-vyskov.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.2798,
+    "lng": 17.011751,
+    "facebook": "https://www.facebook.com/923376007862765"
+  },
+  {
+    "id": "kosmeticke-studio-iva-vyskov",
+    "name": "Kosmetické Studio Iva",
+    "area": "vyskov",
+    "address": "Puškinova 409/63, 682 01 Vyškov",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.idolvyskov.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Základní ošetření (50 minut)",
+        "amount": 799,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.idolvyskov.cz/cenik/",
+    "sourceUrls": [
+      "https://www.idolvyskov.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.276569,
+    "lng": 16.982718,
+    "facebook": "https://www.facebook.com/362835790821189"
+  },
+  {
+    "id": "x-nails-vyskov",
+    "name": "X-nails",
+    "area": "vyskov",
+    "address": "Sušilova 41/2, 682 01 Vyškov",
+    "services": [
+      "manikura",
+      "kadernictvi"
+    ],
+    "website": "http://www.x-nails.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 735 055 075",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.x-nails.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.278572,
+    "lng": 16.999441,
+    "facebook": "https://www.facebook.com/xnailscz"
+  },
+  {
+    "id": "jj-s-barber-shop-vyskov",
+    "name": "JJ's Barber shop",
+    "area": "vyskov",
+    "address": "Dukelská 119/10, 682 01 Vyškov",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://jjsbarbershop.cz/",
+    "bookingUrl": "https://jj-s-barbershop2.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 733 292 508",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Klasický střih",
+        "amount": 550,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jjsbarbershop.cz/",
+    "sourceUrls": [
+      "https://www.jjsbarbershop.cz/",
+      "https://www.instagram.com/jjsbarbershop_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.280815,
+    "lng": 17.000616,
+    "facebook": "https://www.facebook.com/107511959074608",
+    "embed": false
+  },
+  {
+    "id": "neveska-barbershop-vizaz-vyskov",
+    "name": "Neveska Barbershop & Vizáž",
+    "area": "vyskov",
+    "address": "Svatopluka Čecha 248/13, 682 01 Vyškov",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.neveska.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 724 791 221",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 350,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Střih Comfort (s mytím)",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení a melír",
+        "amount": 600,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih Express (bez mytí)",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih Comfort (s mytím)",
+        "amount": 400,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.neveska.cz/",
+    "sourceUrls": [
+      "https://www.neveska.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.276768,
+    "lng": 16.991568,
+    "facebook": "https://www.facebook.com/profile.php?id=100086297894637"
+  }
+]

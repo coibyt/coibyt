@@ -1,0 +1,385 @@
+[
+  {
+    "id": "vision-by-tawan-ricany",
+    "name": "VISION by TAWAN",
+    "area": "ricany",
+    "address": "Černokostelecká 616, 251 01 Říčany",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.vision-salon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 025 053",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vision-salon.cz/",
+      "https://www.instagram.com/vision_by_tawan"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.998196,
+    "lng": 14.671282,
+    "facebook": "https://www.facebook.com/820764204738374"
+  },
+  {
+    "id": "charde-ricany",
+    "name": "Chardé",
+    "area": "ricany",
+    "address": "17. listopadu 216/29, 251 01 Říčany",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.charde.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 723 559 210",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.charde.cz/",
+      "https://www.instagram.com/yellow_rose_ceska_republika"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.994091,
+    "lng": 14.658866,
+    "facebook": "https://www.facebook.com/chardecz"
+  },
+  {
+    "id": "beauty-salon-kascho-ricany",
+    "name": "Beauty Salon Kascho",
+    "area": "ricany",
+    "address": "Černokostelecká 526/55a, 251 01 Říčany",
+    "services": [
+      "manikura",
+      "kadernictvi"
+    ],
+    "website": "http://www.kascho.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 563 640",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Nová modeláž nad 0,6 cm VO",
+        "amount": 900,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Nová modeláž do 0,5 cm VO",
+        "amount": 800,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra s lakováním",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://kascho.cz/",
+    "sourceUrls": [
+      "http://kascho.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.997139,
+    "lng": 14.674874,
+    "facebook": "https://www.facebook.com/253837714766167"
+  },
+  {
+    "id": "salon-dominique-ricany",
+    "name": "Salon dominique Říčany",
+    "area": "ricany",
+    "address": "Široká 16/6, 251 01 Říčany",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "prodlouzeni-ras",
+      "masaze"
+    ],
+    "website": "http://www.liposukce-dominique.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 132 440",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.liposukce-dominique.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.99091,
+    "lng": 14.6569,
+    "facebook": "https://www.facebook.com/pages/Salon-Dominique/189655304407704"
+  },
+  {
+    "id": "zen-ritual-ricany",
+    "name": "ZEN Ritual",
+    "area": "ricany",
+    "address": "Dobrovského 641, 251 01 Říčany",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.zenritual.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 769 050",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zenritual.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.994526,
+    "lng": 14.682706,
+    "facebook": "https://www.facebook.com/ZEN-Ritual-421112421610896"
+  },
+  {
+    "id": "salon-permanent-beauty-ricany",
+    "name": "salon Permanent Beauty",
+    "area": "ricany",
+    "address": "Černokostelecká 245/67, 251 01 Říčany",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "kadernictvi"
+    ],
+    "website": "https://www.permanentbeauty.cz/contact/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 265 734",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Základní kosmetické ošetření",
+        "amount": 1400,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Regenerační kosmetické ošetření",
+        "amount": 1600,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Klasická manikúra",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra s lakováním",
+        "amount": 590,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra + Gel lak",
+        "amount": 690,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.permanentbeauty.cz/price-list/",
+    "sourceUrls": [
+      "https://www.permanentbeauty.cz/contact/",
+      "https://www.instagram.com/salonpermanentbeauty"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.996185,
+    "lng": 14.6782,
+    "facebook": "https://www.facebook.com/people/Salon-Permanent-Beauty/100075730395955"
+  },
+  {
+    "id": "advance-studio-ricany",
+    "name": "Advance Studio",
+    "area": "ricany",
+    "address": "Černokostelecká 676, 251 01 Říčany",
+    "services": [
+      "kadernictvi",
+      "manikura"
+    ],
+    "website": "http://www.advancestudio.cz",
+    "bookingUrl": "https://hairstyle-consulting-s-r-o.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 723 374 011",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 1200,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih, barva",
+        "amount": 2500,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih, melír",
+        "amount": 3700,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.advancestudio.cz/sluzby/kadernictvi/",
+    "sourceUrls": [
+      "https://www.advancestudio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.994724,
+    "lng": 14.682032,
+    "facebook": "https://www.facebook.com/advancestudio",
+    "embed": false
+  },
+  {
+    "id": "soraya-beauty-studio-ricany",
+    "name": "Soraya beauty studio",
+    "area": "ricany",
+    "address": "Smetanova 161/13, 251 01 Říčany",
+    "services": [
+      "liceni",
+      "masaze"
+    ],
+    "website": "http://www.sorayabeauty.cz/",
+    "bookingUrl": "https://soraya-beauty.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 734 295 005",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sorayabeauty.cz/",
+      "https://www.instagram.com/soraya_beautystudio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.990715,
+    "lng": 14.659279,
+    "facebook": "https://www.facebook.com/profile.php?id=61584303783215",
+    "embed": false
+  },
+  {
+    "id": "the-original-barber-ricany",
+    "name": "The Original Barber Říčany",
+    "area": "ricany",
+    "address": "Černokostelecká 45, 251 01 Říčany",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.originalbarberricany.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 783 563",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.theoriginalbarber.cz/pobocky/original-barber-ricany"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.998276,
+    "lng": 14.671072,
+    "facebook": "https://www.facebook.com/955164224622334"
+  },
+  {
+    "id": "salon-styl-ricany",
+    "name": "Salon Styl",
+    "area": "ricany",
+    "address": "Černokostelecká 2095, 251 01 Říčany",
+    "services": [
+      "kadernictvi",
+      "kosmetika"
+    ],
+    "website": "http://www.salonstyl.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 323 631 078",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonstyl.cz/",
+      "https://www.instagram.com/salonstyl"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.996063,
+    "lng": 14.677938,
+    "facebook": "https://www.facebook.com/search/top"
+  },
+  {
+    "id": "thajske-masaze-ricany",
+    "name": "Thajské masáže Říčany",
+    "area": "ricany",
+    "address": "Černokostelecká 120/86, 251 01 Říčany",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.thajskemasazericany.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 602 737 092",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Tradiční thajská masáž 60 min",
+        "amount": 849,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Thajská olejová masáž 60 min",
+        "amount": 849,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Olejová masáž aromatickým olejem 60 min",
+        "amount": 890,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thajskemasazericany.cz/cenik",
+    "sourceUrls": [
+      "https://thajskemasazericany.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.997311,
+    "lng": 14.67345,
+    "facebook": "https://www.facebook.com/217325694797780"
+  },
+  {
+    "id": "shellac-bara-ricany-pece-o-prirodni-nehty-ricany",
+    "name": "Shellac Bára Říčany - péče o přírodní nehty",
+    "area": "ricany",
+    "address": "Černokostelecká 452/64, 251 01 Říčany",
+    "services": [
+      "manikura"
+    ],
+    "website": "https://shellacricany.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 732 418 801",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra",
+        "amount": 490,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Shellac®",
+        "amount": 850,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.shellacricany.cz/cenik/",
+    "sourceUrls": [
+      "https://www.shellacricany.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.999149,
+    "lng": 14.66752,
+    "facebook": "https://www.facebook.com/213274365940036"
+  }
+]

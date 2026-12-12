@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Star, X } from "lucide-react";
 import { ReviewForm, Sticker } from "@/components/listings/review-form";
 
-type Lang = "vi" | "en" | "fi" | "de" | "pl";
+type Lang = "vi" | "en" | "fi" | "de" | "pl" | "cs";
 interface Post {
   id: string;
   parentId: string | null;
@@ -89,6 +89,20 @@ const TEXT = {
     flagged: "Zgłoszono, dziękujemy",
     photoAlt: "Zdjęcie dodane przez odwiedzającego",
   },
+  cs: {
+    title: "Recenze",
+    first: "Napište o tomto salonu první recenzi.",
+    count: (n: number) => (n === 1 ? "1 recenze" : n < 5 ? `${n} recenze` : `${n} recenzí`),
+    stars: (n: number) => (n === 1 ? "1 hvězdička" : n < 5 ? `${n} hvězdičky` : `${n} hvězdiček`),
+    write: "Napsat recenzi",
+    close: "Zavřít",
+    thanks: "Děkujeme. Vaše recenze je už vidět.",
+    source: "Recenze píší návštěvníci stránek. VaraaAi neověřuje, zda v salonu byli. Pokud je něco nepravdivé nebo urážlivé, klepněte na Nahlásit.",
+    reply: "Komentovat",
+    flag: "Nahlásit",
+    flagged: "Nahlášeno, děkujeme",
+    photoAlt: "Fotka přidaná návštěvníkem",
+  },
 } as const;
 
 function Stars({ value, label, className = "h-4 w-4" }: { value: number; label: string; className?: string }) {
@@ -124,7 +138,7 @@ function Entry({ post: p, posts, depth, listingId, lang, reload }: { post: Post;
     <>
       <p className="min-w-0 text-sm">
         <span className="font-bold text-ink-900">{p.nickname}</span>{" "}
-        <span className="text-ink-500">· {new Date(p.createdAt).toLocaleDateString(lang === "vi" ? "vi-VN" : lang === "fi" ? "fi-FI" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : "en-GB")}</span>
+        <span className="text-ink-500">· {new Date(p.createdAt).toLocaleDateString(lang === "vi" ? "vi-VN" : lang === "fi" ? "fi-FI" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : lang === "cs" ? "cs-CZ" : "en-GB")}</span>
         {p.email && <span className="block truncate text-xs text-ink-500">{p.email}</span>}
       </p>
       {p.rating && <Stars value={p.rating} label={t.stars(p.rating)} />}
@@ -184,7 +198,7 @@ const TEMPLATE_TEXT = {
   en: { first: "Be the first to review this website template.", source: "Reviews are sent by visitors. If something is false or offensive, press Report." },
   fi: { first: "Ole ensimmäinen, joka arvostelee tämän kotisivupohjan.", source: "Arvostelut ovat kävijöiden lähettämiä. Jos sisältö on virheellistä tai asiatonta, paina Ilmoita." },
   de: { first: "Bewerten Sie diese Website-Vorlage als Erste oder Erster.", source: "Die Bewertungen stammen von Besuchern. Ist etwas falsch oder beleidigend, tippen Sie auf Melden." },
-  pl: { first: "Dodaj pierwszą opinię o tym szablonie strony.", source: "Opinie pochodzą od odwiedzających stronę. Jeśli coś jest nieprawdziwe lub obraźliwe, dotknij „Zgłoś”." },
+  pl: { first: "Dodaj pierwszą opinię o tym szablonie strony.", source: "Opinie pochodzą od odwiedzających stronę. Jeśli coś jest nieprawdziwe lub obraźliwe, dotknij „Zgłoś”." }, cs: { first: "Ohodnoťte tuto šablonu webu jako první.", source: "Recenze píší návštěvníci. Pokud je něco nepravdivé nebo urážlivé, klepněte na Nahlásit." },
 } as const;
 
 /** Reviews of a directory salon or a website template. Loaded in the browser, so the page itself stays cached. */

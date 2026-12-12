@@ -56,10 +56,10 @@ export function InstallAppBanner({ locale }: { locale: string }) {
     }
   }
 
-  const title = locale === "vi" ? "Cài đặt ứng dụng VaraaAi" : locale === "fi" ? "Asenna VaraaAi-sovellus" : locale === "de" ? "VaraaAi-App installieren" : locale === "pl" ? "Zainstaluj aplikację VaraaAi" : "Install the VaraaAi app";
+  const title = locale === "vi" ? "Cài đặt ứng dụng VaraaAi" : locale === "fi" ? "Asenna VaraaAi-sovellus" : locale === "de" ? "VaraaAi-App installieren" : locale === "pl" ? "Zainstaluj aplikację VaraaAi" : locale === "cs" ? "Nainstalujte si aplikaci VaraaAi" : "Install the VaraaAi app";
   const subtitle =
-    locale === "vi" ? "Đặt lịch nhanh hơn ngay trên màn hình chính" : locale === "fi" ? "Varaa nopeammin suoraan aloitusnäytöltä" : locale === "de" ? "Schneller buchen, direkt vom Startbildschirm" : locale === "pl" ? "Rezerwuj szybciej, prosto z ekranu głównego" : "Book faster, right from your home screen";
-  const installLabel = locale === "vi" ? "Cài đặt" : locale === "fi" ? "Asenna" : locale === "de" ? "Installieren" : locale === "pl" ? "Zainstaluj" : "Install";
+    locale === "vi" ? "Đặt lịch nhanh hơn ngay trên màn hình chính" : locale === "fi" ? "Varaa nopeammin suoraan aloitusnäytöltä" : locale === "de" ? "Schneller buchen, direkt vom Startbildschirm" : locale === "pl" ? "Rezerwuj szybciej, prosto z ekranu głównego" : locale === "cs" ? "Rezervujte rychleji přímo z plochy telefonu" : "Book faster, right from your home screen";
+  const installLabel = locale === "vi" ? "Cài đặt" : locale === "fi" ? "Asenna" : locale === "de" ? "Installieren" : locale === "pl" ? "Zainstaluj" : locale === "cs" ? "Nainstalovat" : "Install";
 
   return (
     <>
@@ -76,7 +76,7 @@ export function InstallAppBanner({ locale }: { locale: string }) {
           </button>
           <button
             onClick={dismiss}
-            aria-label={locale === "vi" ? "Đóng" : locale === "fi" ? "Sulje" : locale === "de" ? "Schließen" : locale === "pl" ? "Zamknij" : "Close"}
+            aria-label={locale === "vi" ? "Đóng" : locale === "fi" ? "Sulje" : locale === "de" ? "Schließen" : locale === "pl" ? "Zamknij" : locale === "cs" ? "Zavřít" : "Close"}
             className="shrink-0 text-ink-400 hover:text-ink-700"
           >
             <X className="h-5 w-5" />
@@ -90,7 +90,7 @@ export function InstallAppBanner({ locale }: { locale: string }) {
           <p className="mt-2 text-sm text-ink-700">
             {locale === "vi"
               ? "Nhấn nút Chia sẻ (hình vuông có mũi tên) ở thanh công cụ Safari, sau đó chọn \"Thêm vào Màn hình chính\"."
-              : locale === "fi" ? "Napauta Safarin työkalupalkin Jaa-painiketta (neliö, jossa nuoli) ja valitse \"Lisää Koti-valikkoon\"." : locale === "de" ? "Tippen Sie in der Safari-Symbolleiste auf „Teilen“ (Quadrat mit Pfeil) und wählen Sie „Zum Home-Bildschirm“." : locale === "pl" ? "Dotknij przycisku „Udostępnij” (kwadrat ze strzałką) na pasku Safari i wybierz „Do ekranu początkowego”." : 'Tap the Share button (square with an arrow) in Safari\'s toolbar, then choose "Add to Home Screen".'}
+              : locale === "fi" ? "Napauta Safarin työkalupalkin Jaa-painiketta (neliö, jossa nuoli) ja valitse \"Lisää Koti-valikkoon\"." : locale === "de" ? "Tippen Sie in der Safari-Symbolleiste auf „Teilen“ (Quadrat mit Pfeil) und wählen Sie „Zum Home-Bildschirm“." : locale === "pl" ? "Dotknij przycisku „Udostępnij” (kwadrat ze strzałką) na pasku Safari i wybierz „Do ekranu początkowego”." : locale === "cs" ? "Na liště prohlížeče Safari klepněte na tlačítko Sdílet (čtverec se šipkou) a vyberte „Přidat na plochu“." : 'Tap the Share button (square with an arrow) in Safari\'s toolbar, then choose "Add to Home Screen".'}
           </p>
         </InstallHintModal>
       )}
@@ -101,7 +101,7 @@ export function InstallAppBanner({ locale }: { locale: string }) {
           <p className="mt-2 text-sm text-ink-700">
             {locale === "vi"
               ? "Mở menu trình duyệt của bạn (thường là biểu tượng ⋮ hoặc ≡) và chọn \"Cài đặt ứng dụng\" hoặc \"Thêm vào màn hình chính\"."
-              : locale === "fi" ? "Avaa selaimen valikko (yleensä ⋮- tai ≡-kuvake) ja valitse \"Asenna sovellus\" tai \"Lisää aloitusnäyttöön\"." : locale === "de" ? "Öffnen Sie das Menü Ihres Browsers (meist ⋮ oder ≡) und wählen Sie „App installieren“ oder „Zum Startbildschirm hinzufügen“." : locale === "pl" ? "Otwórz menu przeglądarki (zwykle ⋮ lub ≡) i wybierz „Zainstaluj aplikację” lub „Dodaj do ekranu głównego”." : 'Open your browser\'s menu (usually a ⋮ or ≡ icon) and choose "Install app" or "Add to Home Screen".'}
+              : locale === "fi" ? "Avaa selaimen valikko (yleensä ⋮- tai ≡-kuvake) ja valitse \"Asenna sovellus\" tai \"Lisää aloitusnäyttöön\"." : locale === "de" ? "Öffnen Sie das Menü Ihres Browsers (meist ⋮ oder ≡) und wählen Sie „App installieren“ oder „Zum Startbildschirm hinzufügen“." : locale === "pl" ? "Otwórz menu przeglądarki (zwykle ⋮ lub ≡) i wybierz „Zainstaluj aplikację” lub „Dodaj do ekranu głównego”." : locale === "cs" ? "Otevřete nabídku prohlížeče (obvykle ⋮ nebo ≡) a vyberte „Instalovat aplikaci“ nebo „Přidat na plochu“." : 'Open your browser\'s menu (usually a ⋮ or ≡ icon) and choose "Install app" or "Add to Home Screen".'}
           </p>
         </InstallHintModal>
       )}

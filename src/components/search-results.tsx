@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { plSalons } from "@/lib/listings/intro";
+import { csSalons, plSalons } from "@/lib/listings/intro";
 import dynamic from "next/dynamic";
 import { useRouter, useSearchParams } from "next/navigation";
 import { List, Map as MapIcon, LocateFixed, Loader2, SearchX, Globe2 } from "lucide-react";
@@ -136,6 +136,22 @@ const TEXT = {
     more: "Więcej salonów w okolicy",
     moreHint: "Te salony nie przyjmują jeszcze rezerwacji przez VaraaAi. Dotknij, aby zobaczyć ceny, mapę i stronę rezerwacji salonu.",
     seeAll: "Zobacz wszystkie w katalogu",
+  },
+  cs: {
+    count: (n: number) => `${n} ${csSalons(n)}`,
+    near: "V okolí",
+    list: "Seznam",
+    map: "Mapa",
+    noGeo: "Váš prohlížeč nepodporuje zjištění polohy.",
+    geoDenied: "Polohu se nepodařilo zjistit. Povolte k ní přístup.",
+    empty: "Nenašli jsme žádný odpovídající salon",
+    emptyHint: "Zkuste kratší slovo (třeba „nehty“, „řasy“ nebo „střih“), odeberte město nebo vyberte kategorii výše.",
+    sortedByDistance: "Seřazeno podle vzdálenosti",
+    inCountry: "Salony:",
+    changeCountry: "Změnit zemi",
+    more: "Další salony v okolí",
+    moreHint: "Tyto salony zatím nepřijímají rezervace přes VaraaAi. Klepnutím zobrazíte ceny, mapu a rezervační stránku salonu.",
+    seeAll: "Zobrazit všechny v katalogu",
   },
 };
 

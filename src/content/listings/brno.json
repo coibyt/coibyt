@@ -1,0 +1,5371 @@
+[
+  {
+    "id": "infinit-maximus-brno",
+    "name": "Infinit Maximus",
+    "area": "brno",
+    "address": "Hrázní 327/4a, 635 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.maximus.infinit.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 546 213 264",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Infinit masáž 50 min",
+        "amount": 2235,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://maximus.infinit.cz/cenik",
+    "sourceUrls": [
+      "https://maximus.infinit.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.243347,
+    "lng": 16.515987,
+    "facebook": "https://www.facebook.com/InfinitMaximus"
+  },
+  {
+    "id": "salon-galapa-brno",
+    "name": "Salon Galapa Brno",
+    "area": "brno",
+    "address": "M. Horákové 23, 602 00 Brno",
+    "services": [
+      "kadernictvi",
+      "manikura",
+      "prodlouzeni-ras",
+      "barber-shop",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.galapa.cz/",
+    "bookingUrl": "https://booking.reservanto.cz/Modal/?id=18077",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 720 532 740",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Balayage / Ombré / Melír / Foilage",
+        "amount": 3357,
+        "from": true
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Řasy nový set – Řasa na řasu",
+        "amount": 800,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Řasy nový set – Light volume",
+        "amount": 1100,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Řasy nový set – Mega volume",
+        "amount": 1500,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Základní ošetření pleti (90 min.)",
+        "amount": 1305,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.galapa.cz/cenik/",
+    "sourceUrls": [
+      "https://www.galapa.cz/",
+      "https://www.instagram.com/salongalapa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.201447,
+    "lng": 16.614784,
+    "facebook": "https://www.facebook.com/galapa.cz",
+    "embed": true
+  },
+  {
+    "id": "4comfort-brno",
+    "name": "4Comfort",
+    "area": "brno",
+    "address": "Fryčajova 698/29, 614 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.4comfort.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 734 156 340",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Ajurvédská masáž (50 min)",
+        "amount": 1590,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Havajská masáž Lomi Lomi (50 min)",
+        "amount": 1490,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Klasická / sportovní masáž (50 min)",
+        "amount": 1490,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.4comfort.cz/cenik",
+    "sourceUrls": [
+      "https://www.4comfort.cz/",
+      "https://www.instagram.com/4comfort"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.230591,
+    "lng": 16.648447,
+    "facebook": "https://www.facebook.com/4Comfort"
+  },
+  {
+    "id": "kidcut-kometka-brno",
+    "name": "Kidcut Kometka",
+    "area": "brno",
+    "address": "Střední 26, 602 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.kidcutkometka.cz/",
+    "bookingUrl": "https://kidcutkometka.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 607 029 181",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámské střihy",
+        "amount": 540,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kidcutkometka.cz/cenik2/",
+    "sourceUrls": [
+      "https://www.kidcutkometka.cz/",
+      "https://www.instagram.com/kometkakidcut"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.2132,
+    "lng": 16.605101,
+    "facebook": "https://www.facebook.com/search/top",
+    "embed": false
+  },
+  {
+    "id": "cutcrew-brno",
+    "name": "CutCrew",
+    "area": "brno",
+    "address": "Milady Horákové 339/42, 602 00 Brno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://cutcrew.cz/",
+    "bookingUrl": "https://booking.reservanto.cz/Modal/?id=13546&lId=12855",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 777 999 024",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cutcrew.cz/",
+      "https://www.instagram.com/cutcrew.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.201359,
+    "lng": 16.615242,
+    "facebook": "https://www.facebook.com/woodmasters.cz",
+    "embed": true
+  },
+  {
+    "id": "dermaestet-brno",
+    "name": "Dermaestet",
+    "area": "brno",
+    "address": "Křižíkova 2989/68a, 612 00 Brno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.dermaestet.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 533 534 580",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dermaestet.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.22385,
+    "lng": 16.606956,
+    "facebook": "https://www.facebook.com/297125730365375"
+  },
+  {
+    "id": "kbk-aesthetic-brno",
+    "name": "KBK Aesthetic",
+    "area": "brno",
+    "address": "Horova 3259/9a, 616 00 Brno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.kbkstudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 725 891 157",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Základní ošetření pleti",
+        "amount": 950,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Základní ošetření pleti 60 minut",
+        "amount": 1310,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření AKNÉ STOP",
+        "amount": 1580,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kbkstudio.cz/cenik/",
+    "sourceUrls": [
+      "https://www.kbkstudio.cz/",
+      "https://www.instagram.com/kbk_aesthetic"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.212612,
+    "lng": 16.577684,
+    "facebook": "https://www.facebook.com/KBKstudio"
+  },
+  {
+    "id": "wellness-park-luzanky-brno",
+    "name": "Wellness park Lužánky",
+    "area": "brno",
+    "address": "Lužánecká 2016/7, 602 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.wellnessparkluzanky.cz/",
+    "bookingUrl": "https://booking.reservanto.cz/Modal/?id=21780",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 778 791 014",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wellnessparkluzanky.cz/",
+      "https://www.instagram.com/wellnessparkluzanky"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.20509,
+    "lng": 16.611389,
+    "facebook": "https://www.facebook.com/wellnessparkluzanky",
+    "embed": true
+  },
+  {
+    "id": "mraz-leci-brno",
+    "name": "Mráz léčí",
+    "area": "brno",
+    "address": "Zoubkova 398/36, 634 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.mrazleci.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 184 034",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mrazleci.cz/",
+      "https://www.instagram.com/mrazleci"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.182068,
+    "lng": 16.560949,
+    "facebook": "https://www.facebook.com/mrazleci"
+  },
+  {
+    "id": "slimfox-brno",
+    "name": "SlimFOX",
+    "area": "brno",
+    "address": "Sukova 49/4, 602 00 Brno",
+    "services": [
+      "manikura",
+      "kosmetika"
+    ],
+    "website": "http://www.slimfox.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 947 657",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.slimfox.cz/",
+      "https://www.instagram.com/slimfox_cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.195568,
+    "lng": 16.612585,
+    "facebook": "https://www.facebook.com/116603131700757"
+  },
+  {
+    "id": "t-studio-brno",
+    "name": "T studio",
+    "area": "brno",
+    "address": "Oblá 75a, 634 00 Brno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://tstudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 308 586",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih základní na sucho",
+        "amount": 360,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Složitější střih typu Barber",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih & styling",
+        "amount": 600,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva",
+        "amount": 1200,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melír",
+        "amount": 1300,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.tstudio.cz/cenik/",
+    "sourceUrls": [
+      "https://www.tstudio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.176464,
+    "lng": 16.553139,
+    "facebook": "https://www.facebook.com/tstudio.brno"
+  },
+  {
+    "id": "studio-vika-brno",
+    "name": "Studio VIKA",
+    "area": "brno",
+    "address": "Tábor 523/44d, 602 00 Brno",
+    "services": [
+      "kadernictvi",
+      "liceni"
+    ],
+    "website": "https://www.studiovika.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 044 233",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná - krátké vlasy",
+        "amount": 340,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná - polodlouhé vlasy",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná - dlouhé vlasy",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Daily makeup - denní makeup",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Night makeup - večerní makeup",
+        "amount": 600,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Denní makeup",
+        "amount": 500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiovika.cz/cs/",
+    "sourceUrls": [
+      "https://www.studiovika.cz/cs/",
+      "https://www.instagram.com/studiovika.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.213013,
+    "lng": 16.593935,
+    "facebook": "https://www.facebook.com/studiovikabrno"
+  },
+  {
+    "id": "dotek-slunce-brno",
+    "name": "Dotek slunce",
+    "area": "brno",
+    "address": "Běhounská 106/3, 602 00 Brno",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "prodlouzeni-ras"
+    ],
+    "website": "http://www.dotekslunce.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 720 956 320",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dotekslunce.com/",
+      "https://www.instagram.com/dotek_slunce"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.193321,
+    "lng": 16.611263,
+    "facebook": "https://www.facebook.com/751343154984738"
+  },
+  {
+    "id": "studio-veveri-brno",
+    "name": "Studio Veveří",
+    "area": "brno",
+    "address": "Veveří 473/35, 602 00 Brno",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://studioveveri.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 993 212",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studioveveri.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.201557,
+    "lng": 16.599012,
+    "facebook": "https://www.facebook.com/1739349826300376"
+  },
+  {
+    "id": "boutique-salon-maximus-kralovska-pece-brno",
+    "name": "Boutique Salon Maximus - Královská péče",
+    "area": "brno",
+    "address": "Hrázní 327/4a, 635 00 Brno",
+    "services": [
+      "manikura",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "https://www.kralovska-pece.cz/",
+    "bookingUrl": "https://booking.reservanto.cz/Modal/?id=19084",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 702 830 774",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kralovska-pece.cz/",
+      "https://www.instagram.com/kralovska.pece"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.243515,
+    "lng": 16.515802,
+    "facebook": "https://www.facebook.com/kralovska.pece.cz",
+    "embed": true
+  },
+  {
+    "id": "studio-belle-brno",
+    "name": "Studio Belle",
+    "area": "brno",
+    "address": "Kšírova 163/217, 619 00 Brno",
+    "services": [
+      "manikura",
+      "kosmetika"
+    ],
+    "website": "https://www.studiobelle.cz/vymena-odkazu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 442 255",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Klasická manikúra",
+        "amount": 350,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiobelle.cz/sluzby/pedikura-brno/",
+    "sourceUrls": [
+      "https://www.studiobelle.cz/vymena-odkazu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.166615,
+    "lng": 16.616673,
+    "facebook": "https://www.facebook.com/1558418147744525"
+  },
+  {
+    "id": "relax-beauty-brno",
+    "name": "Relax Beauty",
+    "area": "brno",
+    "address": "Kollárova 3122/1a, 612 00 Brno",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "prodlouzeni-ras",
+      "kadernictvi",
+      "barber-shop",
+      "masaze"
+    ],
+    "website": "http://www.relaxbeautybrno.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 722 465 079",
+    "prices": [
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Prodlužování řas metodou řasa na řasu 90 min",
+        "amount": 1380,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Vakuové masáže SPM + mezoterapie 90 min",
+        "amount": 1480,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://relaxbeautybrno.cz/cenik-kosmetika/",
+    "sourceUrls": [
+      "https://relaxbeautybrno.cz/",
+      "https://www.instagram.com/relax_beauty_brno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.225727,
+    "lng": 16.595343,
+    "facebook": "https://www.facebook.com/RelaxBeautyBrno"
+  },
+  {
+    "id": "yourtime-salon-brno",
+    "name": "YourTime Salon",
+    "area": "brno",
+    "address": "Jana Babáka 3, 612 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.yourtimesalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 598 253",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih vlasů",
+        "amount": 980,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Speciální techniky (barva+melír)",
+        "amount": 2080,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melírování vlasů",
+        "amount": 2680,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.yourtimesalon.cz/cenik/",
+    "sourceUrls": [
+      "https://www.yourtimesalon.cz/",
+      "https://www.instagram.com/yourtime.salon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.214714,
+    "lng": 16.589787,
+    "facebook": "https://www.facebook.com/106235541075795"
+  },
+  {
+    "id": "beauty-atelier-leny-brno",
+    "name": "Beauty Atelier Leny",
+    "area": "brno",
+    "address": "Kounicova 66, 602 00 Brno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.beautyatelierleny.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 919 785",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyatelierleny.cz/",
+      "https://www.instagram.com/beauty_atelier_leny"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.212982,
+    "lng": 16.592424,
+    "facebook": "https://www.facebook.com/Beauty-Atelier-Leny-104496844250041"
+  },
+  {
+    "id": "manel-beauty-salon-brno",
+    "name": "Manel Beauty Salon",
+    "area": "brno",
+    "address": "Zelný trh 292/11, 602 00 Brno",
+    "services": [
+      "kosmetika",
+      "manikura"
+    ],
+    "website": "http://www.kosmetickysalonbrno.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 772 677",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Klasická manikúra",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Modeláž nehtů",
+        "amount": 980,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetickysalonbrno.com/manelo/manikura/",
+    "sourceUrls": [
+      "https://www.kosmetickysalonbrno.com/",
+      "https://www.instagram.com/manelo_beauty_salon_brno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.192184,
+    "lng": 16.607836,
+    "facebook": "https://www.facebook.com/beautysalon.MANELO"
+  },
+  {
+    "id": "baj-s-by-voono-brno",
+    "name": "Baj's by VOONO",
+    "area": "brno",
+    "address": "Údolní 400/36, 602 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://kadernictvi.voono.cz/",
+    "bookingUrl": "https://noona.app/cs/bajsbyvoono1/book?iframe=true&darkModeDisabled=true&showCancelButton=true",
+    "bookingPlatform": "noona",
+    "phone": "+420 777 889 099",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 1000,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení hennou",
+        "amount": 2000,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dvoufázové barvení hennou",
+        "amount": 3000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kadernictvi.voono.cz/",
+    "sourceUrls": [
+      "https://kadernictvi.voono.cz/",
+      "https://www.instagram.com/voonocz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.198513,
+    "lng": 16.59392,
+    "facebook": "https://www.facebook.com/228447950970119",
+    "embed": true
+  },
+  {
+    "id": "kosmeticke-studio-s-f-brno",
+    "name": "Kosmetické Studio S&F",
+    "area": "brno",
+    "address": "Tomešova 503/1, 602 00 Brno",
+    "services": [
+      "prodlouzeni-ras"
+    ],
+    "website": "http://www.kosmetickestudio-sf.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 722 478 385",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kosmetickestudio-sf.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.196751,
+    "lng": 16.592558,
+    "facebook": "https://www.facebook.com/pages/Kosmetick%E9-studio-SF/497079443673232"
+  },
+  {
+    "id": "permanent-institut-brno",
+    "name": "Permanent Institut",
+    "area": "brno",
+    "address": "Králova 279, 616 00 Brno",
+    "services": [
+      "manikura",
+      "kosmetika"
+    ],
+    "website": "https://www.permanentinstitut.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 754 998",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.permanentinstitut.cz/",
+      "https://www.instagram.com/permanent_institut"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.210678,
+    "lng": 16.582903,
+    "facebook": "https://www.facebook.com/permanentinstitut"
+  },
+  {
+    "id": "jacob-the-stylers-brno",
+    "name": "JACOB & The Stylers",
+    "area": "brno",
+    "address": "Dvořákova 10, 602 00 Brno",
+    "services": [
+      "kadernictvi",
+      "barber-shop"
+    ],
+    "website": "https://salona.cz/salon/202/order",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salona.app/cs-cz/salon/202/order"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.196018,
+    "lng": 16.61116,
+    "facebook": "https://www.facebook.com/163830023789731"
+  },
+  {
+    "id": "arteba-brno",
+    "name": "Arteba",
+    "area": "brno",
+    "address": "Koperníkova 4526/1, 615 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.artebastudio.cz/",
+    "bookingUrl": "https://www.notino.cz/salony/arteba-kadernicke-studio_1/",
+    "bookingPlatform": "notino",
+    "phone": "+420 770 611 003",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.artebastudio.cz/",
+      "https://www.instagram.com/artebastudio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.20166,
+    "lng": 16.637871,
+    "facebook": "https://www.facebook.com/ArtebaStudio",
+    "embed": false
+  },
+  {
+    "id": "n-m-kosmeticky-salon-brno",
+    "name": "N&M Kosmetický Salon",
+    "area": "brno",
+    "address": "Husova 355/13, 602 00 Brno",
+    "services": [
+      "kosmetika",
+      "manikura"
+    ],
+    "website": "http://www.nmsalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 577 414",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření GIGI Laboratories – NUTRI-PEPTIDE ( 90min)",
+        "amount": 1750,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření GIGI Laboratories – BIOPLASMA ( 90min)",
+        "amount": 1750,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření Larens ANTI ACNE ( 90min)",
+        "amount": 1650,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://nmsalon.cz/cenik/",
+    "sourceUrls": [
+      "http://nmsalon.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.193096,
+    "lng": 16.604752,
+    "facebook": "https://www.facebook.com/253434484710212"
+  },
+  {
+    "id": "salon-diossa-brno",
+    "name": "Salon Diossa",
+    "area": "brno",
+    "address": "Hrubého 11, 612 00 Brno",
+    "services": [
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://www.salondiossa.cz/",
+    "bookingUrl": "https://booking.reservanto.cz/Modal?id=12295",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 608 412 204",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Masáž 60 min",
+        "amount": 950,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salondiossa.cz/masaze/",
+    "sourceUrls": [
+      "https://www.salondiossa.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.219173,
+    "lng": 16.600338,
+    "facebook": "https://www.facebook.com/106275801085734",
+    "embed": true
+  },
+  {
+    "id": "a3-studio-brno-slatina-brno",
+    "name": "A3 studio Brno Slatina",
+    "area": "brno",
+    "address": "Tilhonova 1426/3a, 627 00 Brno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.a3studio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 198 310",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://a3studio.8u.cz/",
+      "https://www.instagram.com/a3studio_patriciekonecna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.178154,
+    "lng": 16.682377,
+    "facebook": "https://www.facebook.com/A3studioSlatina"
+  },
+  {
+    "id": "studio-ally-brno",
+    "name": "Studio Ally",
+    "area": "brno",
+    "address": "Lidická 971/25, 602 00 Brno",
+    "services": [
+      "prodlouzeni-ras",
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://studioally.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 544 174",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studioally.cz/",
+      "https://www.instagram.com/allystudiobrno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.202469,
+    "lng": 16.606918,
+    "facebook": "https://www.facebook.com/Studio-Ally-249680475973461"
+  },
+  {
+    "id": "salon-s-citem-brno",
+    "name": "Salon s citem",
+    "area": "brno",
+    "address": "Sokolova 32, 619 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://salonscitem.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 767 316",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukání vlasů",
+        "amount": 740,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonscitem.cz/cenik/",
+    "sourceUrls": [
+      "https://www.salonscitem.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.165829,
+    "lng": 16.613644,
+    "facebook": "https://www.facebook.com/220687055383121"
+  },
+  {
+    "id": "perfect-visage-brno",
+    "name": "Perfect Visage",
+    "area": "brno",
+    "address": "Halasovo nám. 1, 638 00 Brno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.perfectvisage.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 601 100 302",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.perfectvisage.cz/",
+      "https://www.instagram.com/perfectvisage_cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.222931,
+    "lng": 16.627394,
+    "facebook": "https://www.facebook.com/perfect.visage.cz"
+  },
+  {
+    "id": "roniq-studio-brno",
+    "name": "Roniq studio",
+    "area": "brno",
+    "address": "Křenová 313/79, 602 00 Brno",
+    "services": [
+      "liceni",
+      "manikura",
+      "prodlouzeni-ras"
+    ],
+    "website": "http://roniqstudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 721 034",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://roniqstudio.cz/",
+      "https://www.instagram.com/roniq.studio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.191357,
+    "lng": 16.626822,
+    "facebook": "https://www.facebook.com/RONIQ-studio-101492525447631"
+  },
+  {
+    "id": "cellulite-centrum-brno",
+    "name": "Cellulite Centrum Brno",
+    "area": "brno",
+    "address": "Bašty 8, 602 00 Brno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://celulitida-hubnuti.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 576 140",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.celulitida-hubnuti.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.190628,
+    "lng": 16.609238,
+    "facebook": "https://www.facebook.com/1940686426157043"
+  },
+  {
+    "id": "studio-hela-brno",
+    "name": "Studio HELA",
+    "area": "brno",
+    "address": "Branka 1267/3, 624 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.studiohela.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 516 489",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "STP1 - Mytí-střih-dotvarování-styling",
+        "amount": 650,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "STP2 - Mytí-střih-dotvarování-styling",
+        "amount": 750,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "STP3 - Mytí-střih-dotvarování-styling",
+        "amount": 850,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiohela.cz/",
+    "sourceUrls": [
+      "https://www.studiohela.cz/",
+      "https://www.instagram.com/elenaruzickova",
+      "https://www.tiktok.com/@elen.studio.hela"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.220463,
+    "lng": 16.55377,
+    "facebook": "https://www.facebook.com/studio.hela"
+  },
+  {
+    "id": "feel-better-brno",
+    "name": "Feel Better",
+    "area": "brno",
+    "address": "Houbalova 6b, 628 00 Brno",
+    "services": [
+      "manikura",
+      "prodlouzeni-ras",
+      "kosmetika",
+      "masaze",
+      "liceni"
+    ],
+    "website": "http://www.feelbetter.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 733 535 275",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Aplikace CND Shellac včetně manikúry",
+        "amount": 520,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikura klasic",
+        "amount": 390,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "P-shine včetně manikúry",
+        "amount": 440,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Večerní líčení",
+        "amount": 550,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://feelbetter.cz/cenik",
+    "sourceUrls": [
+      "https://feelbetter.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.2052,
+    "lng": 16.672562,
+    "facebook": "https://www.facebook.com/FeelBetterStudio"
+  },
+  {
+    "id": "the-brows-salon-brno",
+    "name": "The Brows Salon",
+    "area": "brno",
+    "address": "Veveří 39, 602 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.thebrows.cz/smp",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 728 781 599",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thebrows.cz/smp/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.201782,
+    "lng": 16.598736,
+    "facebook": "https://www.facebook.com/232849940383033"
+  },
+  {
+    "id": "o-la-la-brno",
+    "name": "O la la",
+    "area": "brno",
+    "address": "Kohoutovická 866/50, 641 00 Brno",
+    "services": [
+      "kadernictvi",
+      "liceni"
+    ],
+    "website": "http://www.olala.cz/",
+    "bookingUrl": "https://booking.reservanto.cz/Modal/?id=24711",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 703 637 373",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.olala.cz/",
+      "https://www.instagram.com/olala_permanentmakeup"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.207256,
+    "lng": 16.493122,
+    "facebook": "https://www.facebook.com/2504151873057116",
+    "embed": true
+  },
+  {
+    "id": "sokele-beauty-brno",
+    "name": "Sokele Beauty",
+    "area": "brno",
+    "address": "Kšírova 217, 619 00 Brno",
+    "services": [
+      "kosmetika",
+      "kadernictvi"
+    ],
+    "website": "http://www.sokele.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 695 568",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "FOUKANÁ(krátké/mikádo/dlouhé)",
+        "amount": 450,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "MELÍR KORUNA HLAVY (krátké/mikádo/dlouhé)",
+        "amount": 2650,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "MELÍR KORUNA HLAVY+STŘIH (krátké/mikádo/dlouhé)",
+        "amount": 3150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.sokele.cz/cenik/",
+    "sourceUrls": [
+      "https://www.sokele.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.166664,
+    "lng": 16.616762,
+    "facebook": "https://www.facebook.com/janasokelov"
+  },
+  {
+    "id": "desiree-kosmetika-brno",
+    "name": "Desiree kosmetika",
+    "area": "brno",
+    "address": "Nezvalova 399/4, 638 00 Brno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://desiree-kosmetika.webnode.cz/",
+    "bookingUrl": "https://kosmetika-desiree.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 605 484 688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://desiree-kosmetika.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.225075,
+    "lng": 16.626345,
+    "facebook": "https://www.facebook.com/484308831423027",
+    "embed": false
+  },
+  {
+    "id": "la-rue-studio-visage-brno",
+    "name": "La rue studio visage",
+    "area": "brno",
+    "address": "Úvoz 489/24, 602 00 Brno",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.larue.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 560 467",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.larue.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.193649,
+    "lng": 16.595495,
+    "facebook": "https://www.facebook.com/349378881864245"
+  },
+  {
+    "id": "babor-brno",
+    "name": "BABOR Brno",
+    "area": "brno",
+    "address": "Úvoz 204/66, 602 00 Brno",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.kosmetickysalon.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 362 775",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetickysalon.eu/",
+      "https://www.instagram.com/babor_brno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.197826,
+    "lng": 16.593939,
+    "facebook": "https://www.facebook.com/1398361123754238"
+  },
+  {
+    "id": "studio-lenna-brno",
+    "name": "Studio Lenna",
+    "area": "brno",
+    "address": "Štefánikova 136/66, 612 00 Brno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://kosmetickestudio-lenna.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 771 319",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetickestudio-lenna.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.216106,
+    "lng": 16.599634,
+    "facebook": "https://www.facebook.com/100499566284299"
+  },
+  {
+    "id": "studio-mia-brno",
+    "name": "Studio Mia",
+    "area": "brno",
+    "address": "U Leskavy 25, 625 00 Brno",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.roci.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 938 089",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra",
+        "amount": 550,
+        "from": true
+      },
+      {
+        "service": "manikura",
+        "label": "Modeláž nehtů",
+        "amount": 680,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.roci.cz/nehty.html",
+    "sourceUrls": [
+      "https://www.roci.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.164356,
+    "lng": 16.569719,
+    "facebook": "https://www.facebook.com/329415004075664"
+  },
+  {
+    "id": "studio-ivka-brno",
+    "name": "Studio IvKa",
+    "area": "brno",
+    "address": "Staňkova 8C, 602 00 Brno",
+    "services": [
+      "prodlouzeni-ras",
+      "kosmetika"
+    ],
+    "website": "http://www.brno-kosmetika.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 462 510",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.brno-kosmetika.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.209171,
+    "lng": 16.605236,
+    "facebook": "https://www.facebook.com/577872185645513"
+  },
+  {
+    "id": "beauty-style-brno",
+    "name": "Beauty Style Brno",
+    "area": "brno",
+    "address": "Nováčkova 58, 614 00 Brno",
+    "services": [
+      "kosmetika",
+      "liceni"
+    ],
+    "website": "http://www.beautystylebrno.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 799 506 472",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautystylebrno.cz/",
+      "https://www.instagram.com/beautystylebrno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.21133,
+    "lng": 16.631699,
+    "facebook": "https://www.facebook.com/611596398908968"
+  },
+  {
+    "id": "salon-michelle-brno",
+    "name": "salon Michelle",
+    "area": "brno",
+    "address": "Horova 3191/6B, 616 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.salonmichelle.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 636 632",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih včetně foukané",
+        "amount": 830,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná",
+        "amount": 460,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melír",
+        "amount": 960,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonmichelle.cz/sluzby-cenik/",
+    "sourceUrls": [
+      "https://www.salonmichelle.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.212769,
+    "lng": 16.577736,
+    "facebook": "https://www.facebook.com/241444152534364"
+  },
+  {
+    "id": "afroucesy-brno-copanky-a-open-rasta-brno",
+    "name": "Afroúčesy Brno - copánky a open rasta",
+    "area": "brno",
+    "address": "Cihlářská 640/17b, 602 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.afroucesy.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 028 245",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.afroucesy.cz/",
+      "https://www.instagram.com/afroucesy.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.204021,
+    "lng": 16.604572,
+    "facebook": "https://www.facebook.com/copankyadredy"
+  },
+  {
+    "id": "studio-danna-brno",
+    "name": "Studio Danna",
+    "area": "brno",
+    "address": "Minská 212, 616 00 Brno",
+    "services": [
+      "kadernictvi",
+      "manikura"
+    ],
+    "website": "http://www.studiodanna.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 726 244",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.studiodanna.cz/",
+      "https://www.instagram.com/studio_danna",
+      "https://www.tiktok.com/@studiodanna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.211933,
+    "lng": 16.580738,
+    "facebook": "https://www.facebook.com/117216038135875"
+  },
+  {
+    "id": "em-beauty-studio-brno",
+    "name": "Em Beauty Studio",
+    "area": "brno",
+    "address": "Tyršova 2375/70, 612 00 Brno",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.em-beauty-studio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 835 499",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.em-beauty-studio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.222675,
+    "lng": 16.584833,
+    "facebook": "https://www.facebook.com/EmBeautyStudio"
+  },
+  {
+    "id": "studio-krasy-v-divadelni-brno",
+    "name": "Studio Krásy v Divadelní",
+    "area": "brno",
+    "address": "Divadelní 616/4, 602 00 Brno",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "kadernictvi",
+      "liceni"
+    ],
+    "website": "http://www.studiokrasyvdivadelni.cz/",
+    "bookingUrl": "https://booking.reservanto.cz/Modal/?id=21221",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 605 273 646",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih + foukání(30min.-60min.)",
+        "amount": 480,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Svatební líčení",
+        "amount": 3000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiokrasyvdivadelni.cz/cenik-kadernictvi-brno/",
+    "sourceUrls": [
+      "https://www.studiokrasyvdivadelni.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.195,
+    "lng": 16.613388,
+    "facebook": "https://www.facebook.com/pages/Studio-kr%C3%A1sy-v-Divadeln%C3%AD/158297044504922",
+    "embed": true
+  },
+  {
+    "id": "barva-beauty-brno",
+    "name": "BARVA Beauty",
+    "area": "brno",
+    "address": "Lidická 73, 602 00 Brno",
+    "services": [
+      "manikura",
+      "masaze"
+    ],
+    "website": "https://www.barva.beauty/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 728 870 280",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.barva.beauty/",
+      "https://www.instagram.com/barva_beauty",
+      "https://www.tiktok.com/@barvabeauty"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.206188,
+    "lng": 16.604895,
+    "facebook": "https://www.facebook.com/barvabeauty"
+  },
+  {
+    "id": "md-salon-brno",
+    "name": "MD Salon",
+    "area": "brno",
+    "address": "Hybešova 725/40, 602 00 Brno",
+    "services": [
+      "liceni"
+    ],
+    "website": "http://www.md-salon.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 588 335",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.md-salon.eu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.189793,
+    "lng": 16.600836,
+    "facebook": "https://www.facebook.com/689924547713692"
+  },
+  {
+    "id": "th-wellness-brno",
+    "name": "TH Wellness",
+    "area": "brno",
+    "address": "náměstí Svornosti 2573/6, 616 00 Brno",
+    "services": [
+      "manikura",
+      "prodlouzeni-ras",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://thwellness.cz/",
+    "bookingUrl": "https://th-wellness2.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 776 882 315",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Perfektní klasická manikúra",
+        "amount": 380,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Klasická manikúra s lakem",
+        "amount": 580,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Královská manikúra",
+        "amount": 680,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thwellness.cz/cenik/",
+    "sourceUrls": [
+      "https://www.thwellness.cz/",
+      "https://www.instagram.com/th_wellness"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.215366,
+    "lng": 16.581762,
+    "facebook": "https://www.facebook.com/thwellnessbrno",
+    "embed": false
+  },
+  {
+    "id": "salon-esthetique-brno",
+    "name": "Salon Esthetique",
+    "area": "brno",
+    "address": "Lidická 38, 602 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.esthetique.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 732 159",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Nový střih",
+        "amount": 600,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení",
+        "amount": 1400,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.esthetique.cz/cenik",
+    "sourceUrls": [
+      "https://www.esthetique.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.203316,
+    "lng": 16.607187,
+    "facebook": "https://www.facebook.com/Salon-Esthetiquesro-182951261716211"
+  },
+  {
+    "id": "studio-illa-brno",
+    "name": "Studio Illa",
+    "area": "brno",
+    "address": "Veveří 315/39, 602 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.studio-illa.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 926 894",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studio-illa.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.201721,
+    "lng": 16.598618,
+    "facebook": "https://www.facebook.com/103509519229327"
+  },
+  {
+    "id": "studio-feelgood-brno",
+    "name": "Studio FeelGood",
+    "area": "brno",
+    "address": "Jana Babáka 1861/3, 616 00 Brno",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.studio-feelgood.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 930 941",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Individuální masáž (60 minut)",
+        "amount": 1440,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Individuální masáž s CST (60 minut)",
+        "amount": 1620,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Harmonizující celotělová masáž nahřátým olejem (60 minut)",
+        "amount": 1560,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studio-feelgood.cz/cenik-od-2-2026/",
+    "sourceUrls": [
+      "https://www.studio-feelgood.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.214535,
+    "lng": 16.588926,
+    "facebook": "https://www.facebook.com/330336944394275"
+  },
+  {
+    "id": "myesthetics-brno",
+    "name": "MyEsthetics",
+    "area": "brno",
+    "address": "Orlí 7, 602 00 Brno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.myesthetics.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 736 212 862",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.my-sono.cz/myesthetics/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.193653,
+    "lng": 16.610455,
+    "facebook": "https://www.facebook.com/104511458014219"
+  },
+  {
+    "id": "salon7nebe-brno",
+    "name": "Salon7nebe",
+    "area": "brno",
+    "address": "Pod Kaštany 2281/12, 616 00 Brno",
+    "services": [
+      "manikura",
+      "prodlouzeni-ras",
+      "kadernictvi",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.salonsedmenebe.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Nová modeláž",
+        "amount": 950,
+        "from": true
+      },
+      {
+        "service": "manikura",
+        "label": "Základní manikúra",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Gellak",
+        "amount": 700,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, foukaná",
+        "amount": 350,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, střih, foukaná",
+        "amount": 500,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva, střih, foukaná",
+        "amount": 950,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.salonsedmenebe.cz/cenik/",
+    "sourceUrls": [
+      "http://www.salonsedmenebe.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.210503,
+    "lng": 16.590809,
+    "facebook": "https://www.facebook.com/Salon7nebe-447274788791738"
+  },
+  {
+    "id": "to-samoe-place-brno",
+    "name": "TO SAMOE place",
+    "area": "brno",
+    "address": "Leitnerova 16, 602 00 Brno",
+    "services": [
+      "manikura"
+    ],
+    "website": "https://brno.beauty/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 703 323 109",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://brno.beauty/",
+      "https://www.instagram.com/tosamoe.place"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.188839,
+    "lng": 16.602381,
+    "facebook": "https://www.facebook.com/tosamoe.place"
+  },
+  {
+    "id": "absolut-beauty-brno",
+    "name": "Absolut Beauty",
+    "area": "brno",
+    "address": "Tábor 48b, 602 00 Brno",
+    "services": [
+      "kosmetika",
+      "kadernictvi",
+      "masaze"
+    ],
+    "website": "http://www.absolutbeauty.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 602 602 707",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Mikrodermabraze",
+        "amount": 880,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.absolutbeauty.cz/cenik/",
+    "sourceUrls": [
+      "https://www.absolutbeauty.cz/",
+      "https://www.instagram.com/absolutbeauty2"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.213596,
+    "lng": 16.594866,
+    "facebook": "https://www.facebook.com/Absolut.Beauty.Brno"
+  },
+  {
+    "id": "myslbella-brno",
+    "name": "Myslbella",
+    "area": "brno",
+    "address": "Myslbekova 26, 615 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.myslbella.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 736 786 208",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, střih, foukaná a styling",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.myslbella.cz/p/cenik.html",
+    "sourceUrls": [
+      "http://www.myslbella.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.200218,
+    "lng": 16.636038,
+    "facebook": "https://www.facebook.com/517445345118274"
+  },
+  {
+    "id": "kosmetika-marie-brno",
+    "name": "Kosmetika Marie",
+    "area": "brno",
+    "address": "Hybešova 40, 602 00 Brno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.kosmetika-marie.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Ošetření pleti",
+        "amount": 1200,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Základní kosmetické ošetření",
+        "amount": 1000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetika-marie.cz/cenik/",
+    "sourceUrls": [
+      "https://www.kosmetika-marie.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.189571,
+    "lng": 16.600508,
+    "facebook": "https://www.facebook.com/100311649345996"
+  },
+  {
+    "id": "profytouch-salon-krasy-brno",
+    "name": "Profytouch salon krásy",
+    "area": "brno",
+    "address": "Durďákova 804/2, 613 00 Brno",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "liceni"
+    ],
+    "website": "https://www.zlatafirma.cz/company/profytouch-studio-krasy-969257",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zlatafirma.cz/company/profytouch-studio-krasy-969257"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.202713,
+    "lng": 16.618734,
+    "facebook": "https://www.facebook.com/profile.php?id=100092190513980"
+  },
+  {
+    "id": "salon-manon-brno",
+    "name": "Salón Manon",
+    "area": "brno",
+    "address": "Kamínky 3a, 634 00 Brno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.salonmanon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 888 506",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonmanon.cz/",
+      "https://www.instagram.com/manon_brno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.177162,
+    "lng": 16.559956,
+    "facebook": "https://www.facebook.com/Manonkosmetika"
+  },
+  {
+    "id": "market-beauty-rooms-brno",
+    "name": "Markét Beauty Rooms",
+    "area": "brno",
+    "address": "Branka 1339/81, 624 00 Brno",
+    "services": [
+      "kosmetika",
+      "kadernictvi",
+      "masaze",
+      "liceni"
+    ],
+    "website": "https://www.marketbeautyrooms.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 820 822",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Barva | Master Stylist",
+        "amount": 3750,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva | Top Stylist",
+        "amount": 3400,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva | Hair Stylist",
+        "amount": 3100,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Denní / přirozené líčení",
+        "amount": 1500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.marketbeautyrooms.cz/cenik/",
+    "sourceUrls": [
+      "https://www.marketbeautyrooms.cz/",
+      "https://www.instagram.com/marketbeautyrooms"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.219273,
+    "lng": 16.547447,
+    "facebook": "https://www.facebook.com/marketbeautyrooms"
+  },
+  {
+    "id": "moni-moni-beauty-salon-brno",
+    "name": "MONI MONI beauty salon",
+    "area": "brno",
+    "address": "Příkop 838/6, 602 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://monimoni.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 527 224",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://monimoni.cz/",
+      "https://www.instagram.com/monimonibeautysalon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.199902,
+    "lng": 16.614178,
+    "facebook": "https://www.facebook.com/monimoni.cz"
+  },
+  {
+    "id": "mapeko-brno",
+    "name": "Mapeko",
+    "area": "brno",
+    "address": "Chopinova 303/13, 623 00 Brno",
+    "services": [
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://www.mapeko-brno.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 112 920",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra klasická",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mapeko-brno.cz/",
+    "sourceUrls": [
+      "https://mapeko-brno.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.194542,
+    "lng": 16.530619,
+    "facebook": "https://www.facebook.com/956835951096959"
+  },
+  {
+    "id": "studio-artistic-brno",
+    "name": "Studio Artistic",
+    "area": "brno",
+    "address": "Veselá 199/5, 602 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.studioartistic.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 641 603",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 900,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih krátké vlasy",
+        "amount": 670,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení a střih",
+        "amount": 1500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.studioartistic.cz/cenik",
+    "sourceUrls": [
+      "http://www.studioartistic.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.195076,
+    "lng": 16.606022,
+    "facebook": "https://www.facebook.com/1389963451305312"
+  },
+  {
+    "id": "kosmetika-studio-tana-brno",
+    "name": "Kosmetika Studio Táňa",
+    "area": "brno",
+    "address": "Deštná 257/2c, 644 00 Brno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.tanastudio.cz/sluzby/permanentni-make-up/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 710 526",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tanastudio.cz/sluzby/permanentni-make-up/",
+      "https://www.instagram.com/kosmetikastudiotana"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.254513,
+    "lng": 16.622862,
+    "facebook": "https://www.facebook.com/studiotanabrno"
+  },
+  {
+    "id": "dermatokosmetika-charme-brno",
+    "name": "Dermatokosmetika Charme",
+    "area": "brno",
+    "address": "Pekařská 80, 602 00 Brno",
+    "services": [
+      "kosmetika",
+      "kadernictvi"
+    ],
+    "website": "http://www.salon-charme.cz/",
+    "bookingUrl": "http://bookings.reservio.com/13lV3kE1b4/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 777 311 072",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon-charme.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.191772,
+    "lng": 16.597239,
+    "facebook": "https://www.facebook.com/167234416768443",
+    "embed": false
+  },
+  {
+    "id": "babor-stare-brno",
+    "name": "BABOR Staré Brno",
+    "area": "brno",
+    "address": "Hlinky 277/29, 603 00 Brno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://baborkosmetika.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.baborkosmetika.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.18956,
+    "lng": 16.58865,
+    "facebook": "https://www.facebook.com/brnobabor"
+  },
+  {
+    "id": "pb-kosmetika-brno",
+    "name": "PB kosmetika",
+    "area": "brno",
+    "address": "Tábor 42d, 602 00 Brno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://pb-kosmetika.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 101 296",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "ČIŠTĚNÍ PLETI (60 min)",
+        "amount": 570,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pb-kosmetika.webnode.cz/cenik/",
+    "sourceUrls": [
+      "https://pb-kosmetika.webnode.cz/",
+      "https://www.instagram.com/pb_kosmetika"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.213013,
+    "lng": 16.593351,
+    "facebook": "https://www.facebook.com/pb.kosmetika"
+  },
+  {
+    "id": "studio-w-brno",
+    "name": "Studio W",
+    "area": "brno",
+    "address": "Křenová 53, 602 00 Brno",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://studio-w.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 565 108",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studio-w.cz/",
+      "https://www.instagram.com/andrea_velanova_studio_w"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.191429,
+    "lng": 16.62262,
+    "facebook": "https://www.facebook.com/StudioWBrno"
+  },
+  {
+    "id": "atelierna-krasno-brno",
+    "name": "Ateliérna krásno",
+    "area": "brno",
+    "address": "Provazníkova 1250/35, 613 00 Brno",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "kadernictvi",
+      "masaze",
+      "liceni"
+    ],
+    "website": "http://www.ateliernakrasno.cz/",
+    "bookingUrl": "https://atelier-na-krasno.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 739 097 558",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ateliernakrasno.cz/",
+      "https://www.instagram.com/atelier_na_krasno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.215088,
+    "lng": 16.625355,
+    "facebook": "https://www.facebook.com/profile.php?id=100086722205956",
+    "embed": false
+  },
+  {
+    "id": "salon-panasz-brno",
+    "name": "Salon Pánász",
+    "area": "brno",
+    "address": "Starobrněnská 334/3, 602 00 Brno",
+    "services": [
+      "prodlouzeni-ras",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.salonpanasz.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 373 230",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Základní kosmetické ošetření (60 minut)",
+        "amount": 1150,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Hydratační kosmetické ošetření (90 minut)",
+        "amount": 1375,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling - jedno ošetření",
+        "amount": 835,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Masáž ženy 60 minut",
+        "amount": 900,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Masáž muži 60 minut",
+        "amount": 1100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonpanasz.eu/cenik",
+    "sourceUrls": [
+      "https://www.salonpanasz.eu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.192474,
+    "lng": 16.607416,
+    "facebook": "https://www.facebook.com/101261006227014"
+  },
+  {
+    "id": "hair-studio-smaragd-brno",
+    "name": "hair Studio Smaragd",
+    "area": "brno",
+    "address": "Rooseveltova 9, 602 00 Brno",
+    "services": [
+      "kadernictvi",
+      "manikura",
+      "kosmetika"
+    ],
+    "website": "http://www.studiosmaragd.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 748 928",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih / styling",
+        "amount": 2050,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 2050,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiosmaragd.cz/",
+    "sourceUrls": [
+      "https://www.studiosmaragd.cz/",
+      "https://www.instagram.com/hairstudiosmaragd"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.1968,
+    "lng": 16.612558,
+    "facebook": "https://www.facebook.com/hairstudiosmaragd"
+  },
+  {
+    "id": "studio-hairex-brno",
+    "name": "Studio Hairex",
+    "area": "brno",
+    "address": "Grohova 118/22, 602 00 Brno",
+    "services": [
+      "kadernictvi",
+      "manikura",
+      "barber-shop",
+      "kosmetika"
+    ],
+    "website": "https://www.hairex.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 799 779",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling",
+        "amount": 1200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hairex.cz/cenik/",
+    "sourceUrls": [
+      "https://hairex.cz/",
+      "https://www.instagram.com/studio.hairex"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.200813,
+    "lng": 16.596169,
+    "facebook": "https://www.facebook.com/studiohairex.cz"
+  },
+  {
+    "id": "kadernictvi-u-hriste-brno",
+    "name": "Kadeřnictví U hřiště",
+    "area": "brno",
+    "address": "U Hřiště 712/21c, 625 00 Brno",
+    "services": [
+      "kadernictvi",
+      "barber-shop"
+    ],
+    "website": "https://www.kadernictviuhriste.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 547 354 318",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná",
+        "amount": 650,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Stříhání + foukaná",
+        "amount": 810,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení vlasů",
+        "amount": 1810,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Stříhání na sucho",
+        "amount": 500,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Stříhání",
+        "amount": 350,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Stříhání, mytí, styling",
+        "amount": 450,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kadernictviuhriste.cz/",
+    "sourceUrls": [
+      "https://kadernictviuhriste.cz/",
+      "https://www.instagram.com/kadernictvi_uhriste"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.168705,
+    "lng": 16.559351,
+    "facebook": "https://www.facebook.com/KadernictviUHriste"
+  },
+  {
+    "id": "m-salon-kadernictvi-brno",
+    "name": "M Salon Kadeřnictví Brno",
+    "area": "brno",
+    "address": "Poštovská 450/6, 602 00 Brno",
+    "services": [
+      "kadernictvi",
+      "barber-shop",
+      "kosmetika"
+    ],
+    "website": "http://www.msalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 542 211 514",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná",
+        "amount": 750,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih a foukaná",
+        "amount": 1050,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva a foukaná",
+        "amount": 1750,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih se stylingem",
+        "amount": 580,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Barber Střih",
+        "amount": 690,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.msalon.cz/cenik",
+    "sourceUrls": [
+      "https://www.msalon.cz/",
+      "https://www.instagram.com/m_salon_brno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.194736,
+    "lng": 16.609972,
+    "facebook": "https://www.facebook.com/msalonkadernictvi"
+  },
+  {
+    "id": "kadernictvi-hair-hub-brno",
+    "name": "Kadeřnictví HAIR HUB",
+    "area": "brno",
+    "address": "Vaškova 1528/2, 615 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://hairhub.cz/",
+    "bookingUrl": "https://noona.app/cs/hairhub",
+    "bookingPlatform": "noona",
+    "phone": "+420 774 335 642",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih",
+        "amount": 790,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih kudrnaté vlasy s CGM",
+        "amount": 1350,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mikromelír",
+        "amount": 4300,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hairhub.cz/",
+    "sourceUrls": [
+      "https://hairhub.cz/",
+      "https://www.instagram.com/hairhub_kadernictvi",
+      "https://www.tiktok.com/@kadernictvi_hair_hub"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.199535,
+    "lng": 16.640884,
+    "facebook": "https://www.facebook.com/kadernictvihairhub",
+    "embed": true
+  },
+  {
+    "id": "fishair-salon-brno",
+    "name": "FisHair Salon",
+    "area": "brno",
+    "address": "Křenová 133/37, 602 00 Brno",
+    "services": [
+      "kadernictvi",
+      "barber-shop"
+    ],
+    "website": "https://www.fishair.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 608 628",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih krátké vlasy",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva celé vlasy krátké",
+        "amount": 900,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melír krátké",
+        "amount": 700,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Střih krátké vlasy",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih s výtratem",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Střih střední vlasy",
+        "amount": 600,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fishair.cz/",
+    "sourceUrls": [
+      "https://www.fishair.cz/",
+      "https://www.instagram.com/fishairsalon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.191498,
+    "lng": 16.620989,
+    "facebook": "https://www.facebook.com/114658464052965"
+  },
+  {
+    "id": "katerina-striha-vlasy-brno",
+    "name": "Kateřina stříhá vlasy",
+    "area": "brno",
+    "address": "Hlinky 277/29, 603 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://katerinastrihavlasy.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://katerinastrihavlasy.cz/",
+      "https://www.instagram.com/katerina_striha_vlasy"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.18969,
+    "lng": 16.588625,
+    "facebook": "https://www.facebook.com/katerinastrihavlasy"
+  },
+  {
+    "id": "kadernictvi-chrlice-brno",
+    "name": "Kadeřnictví Chrlice",
+    "area": "brno",
+    "address": "Břetislavova 386/40, 643 00 Brno",
+    "services": [
+      "kadernictvi",
+      "manikura"
+    ],
+    "website": "http://www.kadernictvichrlice.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 882 314",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kadernictvichrlice.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.150784,
+    "lng": 16.66058,
+    "facebook": "https://www.facebook.com/kadernictvichrlice"
+  },
+  {
+    "id": "kadernictvi-lola-brno",
+    "name": "Kadeřnictví Lola",
+    "area": "brno",
+    "address": "Beethovenova 653/3, 602 00 Brno",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.kaderlola.com/",
+    "bookingUrl": "https://www.notino.cz/salony/kadernictvi-lola_1/",
+    "bookingPlatform": "notino",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kaderlola.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.196148,
+    "lng": 16.610121,
+    "facebook": "https://www.facebook.com/KadernictviLola",
+    "embed": false
+  },
+  {
+    "id": "kadernictvi-balanc-brno",
+    "name": "Kadeřnictví Balanc",
+    "area": "brno",
+    "address": "Bohunická 55/517, 619 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.kadernictvibalanc.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 413 644",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kadernictvibalanc.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.162682,
+    "lng": 16.601368,
+    "facebook": "https://www.facebook.com/Kade%C5%99nictv%C3%AD-Balanc-699656576885223"
+  },
+  {
+    "id": "backstage-hair-salon-brno",
+    "name": "Backstage Hair Salon",
+    "area": "brno",
+    "address": "Husova 13, 602 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.backstagesalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 016 030",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.backstagesalon.cz/",
+      "https://www.instagram.com/backstagebrno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.193077,
+    "lng": 16.604746,
+    "facebook": "https://www.facebook.com/862656060497636"
+  },
+  {
+    "id": "salon-u-vlasku-brno",
+    "name": "Salon U Vlásku",
+    "area": "brno",
+    "address": "Františkánská ulice 498/7, 602 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://salonuvlasku.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 110 033",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 1250,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Kreativní barvení",
+        "amount": 2500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonuvlasku.cz/cenik-kadernictvi/",
+    "sourceUrls": [
+      "https://salonuvlasku.cz/",
+      "https://www.instagram.com/salon.uvlasku"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.19252,
+    "lng": 16.611208,
+    "facebook": "https://www.facebook.com/salon.uvlasku"
+  },
+  {
+    "id": "mm-hair-care-brno",
+    "name": "MM Hair Care",
+    "area": "brno",
+    "address": "Dominikánské nám. 197/3, 602 00 Brno",
+    "services": [
+      "kadernictvi",
+      "manikura",
+      "kosmetika"
+    ],
+    "website": "http://mmhaircare.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 734 311 306",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "P-Shine",
+        "amount": 690,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "CND Shellack",
+        "amount": 660,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Ošetření pleti s rozšířenými póry",
+        "amount": 1800,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Zklidňující ošetření pleti",
+        "amount": 1800,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Platinové ošetření pleti + Superfacial",
+        "amount": 2000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mmhaircare.com/ceny/",
+    "sourceUrls": [
+      "https://mmhaircare.com/",
+      "https://www.instagram.com/mmhaircare"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.194221,
+    "lng": 16.60676,
+    "facebook": "https://www.facebook.com/mmhaircare"
+  },
+  {
+    "id": "lucky-hair-brno",
+    "name": "Lucky Hair",
+    "area": "brno",
+    "address": "Malátova 2405/9, 612 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.luckyhairbrno.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 736 164 070",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.luckyhairbrno.cz/",
+      "https://www.instagram.com/luckyhairbrno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.223831,
+    "lng": 16.597105,
+    "facebook": "https://www.facebook.com/luckyhairnajmanova"
+  },
+  {
+    "id": "kadernicke-studio-pepe-brno",
+    "name": "Kadeřnické studio Pepe",
+    "area": "brno",
+    "address": "Broskvoňová 428/2, 621 00 Brno",
+    "services": [
+      "kadernictvi",
+      "kosmetika"
+    ],
+    "website": "http://www.studiopepe.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 258 812",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiopepe.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.23872,
+    "lng": 16.582071,
+    "facebook": "https://www.facebook.com/kadernicke.studio"
+  },
+  {
+    "id": "kadernictvi-mood-brno",
+    "name": "Kadeřnictví MOOD",
+    "area": "brno",
+    "address": "Slovákova 359/10, 602 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://kadernictvimood.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 921 662",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kadernictvimood.cz/",
+      "https://www.instagram.com/moodkadernictvi"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.200409,
+    "lng": 16.602549,
+    "facebook": "https://www.facebook.com/kadernictvimood.cz"
+  },
+  {
+    "id": "kadernictvi-gabriela-brno",
+    "name": "Kadeřnictví Gabriela",
+    "area": "brno",
+    "address": "Merhautova 1004/134, 613 00 Brno",
+    "services": [
+      "kadernictvi",
+      "barber-shop"
+    ],
+    "website": "http://www.kadernictvigabriela.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kadernictvigabriela.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.210854,
+    "lng": 16.624447,
+    "facebook": "https://www.facebook.com/376963635744803"
+  },
+  {
+    "id": "hair-lab-brno",
+    "name": "Hair Lab",
+    "area": "brno",
+    "address": "náměstí Svobody 702/9, 602 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://hairlab.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 792 302 340",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná",
+        "amount": 690,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná - dlouhé/husté vlasy",
+        "amount": 790,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 1250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hairlab.cz/",
+    "sourceUrls": [
+      "https://hairlab.cz/",
+      "https://www.instagram.com/hair_lab_brno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.194832,
+    "lng": 16.609215,
+    "facebook": "https://www.facebook.com/356450164219773"
+  },
+  {
+    "id": "kadernictvi-mony-ka-brno",
+    "name": "Kadeřnictví Mony&ka",
+    "area": "brno",
+    "address": "Žitná 1765/17, 621 00 Brno",
+    "services": [
+      "kadernictvi",
+      "manikura",
+      "barber-shop",
+      "masaze"
+    ],
+    "website": "http://www.monyka.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 549 216 908",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánské stříhání",
+        "amount": 399,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.monyka.cz/cenik",
+    "sourceUrls": [
+      "https://www.monyka.cz/",
+      "https://www.instagram.com/kadernictvi_monyka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.239113,
+    "lng": 16.587353,
+    "facebook": "https://www.facebook.com/KadernictviMonyka"
+  },
+  {
+    "id": "kadernictvi-voronez-brno",
+    "name": "Kadeřnictví Voroněž",
+    "area": "brno",
+    "address": "Křížkovského 458/47, 603 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://kadernictvivoronez.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 804 724",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih + kompletní servis",
+        "amount": 1100,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná",
+        "amount": 850,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melírování, různé techniky + kompletní servis",
+        "amount": 1950,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://sabinaprokopova.cz/",
+    "sourceUrls": [
+      "https://sabinaprokopova.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.185863,
+    "lng": 16.585281,
+    "facebook": "https://www.facebook.com/626529414099366"
+  },
+  {
+    "id": "kadernicke-studio-splasene-nuzky-brno",
+    "name": "Kadeřnické studio ,,Splašené Nůžky",
+    "area": "brno",
+    "address": "Spodní 670/2, 625 00 Brno",
+    "services": [
+      "kadernictvi",
+      "liceni"
+    ],
+    "website": "http://www.splasene-nuzky.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 722 289 416",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.splasene-nuzky.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.16494,
+    "lng": 16.576105,
+    "facebook": "https://www.facebook.com/178893185633541"
+  },
+  {
+    "id": "gardin-brno",
+    "name": "Gardin",
+    "area": "brno",
+    "address": "Úvoz 129/88, 602 00 Brno",
+    "services": [
+      "kadernictvi",
+      "barber-shop"
+    ],
+    "website": "http://www.gardin.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 750 477",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://gardin.cz/",
+      "https://www.instagram.com/gardin_brno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.200218,
+    "lng": 16.59325,
+    "facebook": "https://www.facebook.com/profile.php?id=100057516606843"
+  },
+  {
+    "id": "kadernictvi-affinage-salon-professional-brno",
+    "name": "Kadeřnictví Affinage Salon Professional",
+    "area": "brno",
+    "address": "Vídeňská 1010/22c, 639 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.kadernictviaffinage.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 727 886 854",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná",
+        "amount": 400,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih + foukaná",
+        "amount": 700,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Kombinované barvení",
+        "amount": 1600,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kadernictviaffinage.cz/cenik/",
+    "sourceUrls": [
+      "https://www.kadernictviaffinage.cz/",
+      "https://www.instagram.com/kadernictvi_affinage"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.1838,
+    "lng": 16.594881,
+    "facebook": "https://www.facebook.com/profile.php?id=100090523712450"
+  },
+  {
+    "id": "dobrovlaska-brno",
+    "name": "Dobrovláska",
+    "area": "brno",
+    "address": "Cihlářská 627/6, 602 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.dobrovlaska.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 792 257 257",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih s foukanou",
+        "amount": 790,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná",
+        "amount": 490,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva + střih + foukaná",
+        "amount": 1590,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://dobrovlaska.cz/cenik",
+    "sourceUrls": [
+      "https://dobrovlaska.cz/",
+      "https://www.instagram.com/dobrovlaska",
+      "https://www.tiktok.com/@dobrovlaska"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.20322,
+    "lng": 16.606293,
+    "facebook": "https://www.facebook.com/dobrovlaska"
+  },
+  {
+    "id": "kadernictvi-alice-brno",
+    "name": "Kadeřnictví ALICE",
+    "area": "brno",
+    "address": "Kopečná 22, 602 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.kadernictvi-alice.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 480,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení",
+        "amount": 880,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melír",
+        "amount": 980,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://kadernictvi-alice.cz/",
+    "sourceUrls": [
+      "http://kadernictvi-alice.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.190239,
+    "lng": 16.605288,
+    "facebook": "https://www.facebook.com/319221274806250"
+  },
+  {
+    "id": "kadernictvi-primaharo-brno",
+    "name": "Kadeřnictví Primaháro",
+    "area": "brno",
+    "address": "Kšírova 382/223, 619 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.primaharo.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 677 322",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.primaharo.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.166351,
+    "lng": 16.616714,
+    "facebook": "https://www.facebook.com/1436866403270224"
+  },
+  {
+    "id": "do-detailu-brno",
+    "name": "Do Detailu",
+    "area": "brno",
+    "address": "Úvoz 422/47, 602 00 Brno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.brnododetailu.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 271 336",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Kompletní stříhání – krátké vlasy",
+        "amount": 520,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Kompletní stříhání – dlouhé vlasy",
+        "amount": 590,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://brnododetailu.cz/",
+    "sourceUrls": [
+      "https://brnododetailu.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.199848,
+    "lng": 16.592993,
+    "facebook": "https://www.facebook.com/1514939365472682"
+  },
+  {
+    "id": "bohunicke-kadernictvi-brno",
+    "name": "Bohunické kadeřnictví",
+    "area": "brno",
+    "address": "Dlouhá 577/3, 625 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.bohunickekadernictvi.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 623 093",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih dámy",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melír přes čepici",
+        "amount": 280,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bohunickekadernictvi.cz/cenik/",
+    "sourceUrls": [
+      "https://www.bohunickekadernictvi.cz/",
+      "https://www.instagram.com/bohunickekadernictvi"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.169811,
+    "lng": 16.581221,
+    "facebook": "https://www.facebook.com/bohunickekadernictvi"
+  },
+  {
+    "id": "hair-play-brno",
+    "name": "Hair Play",
+    "area": "brno",
+    "address": "Sochorova 1, 616 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.hairplay.cz/",
+    "bookingUrl": "https://hair-play2.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 739 270 238",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairplay.cz/",
+      "https://www.instagram.com/steinerova.martina"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.214653,
+    "lng": 16.568892,
+    "facebook": "https://www.facebook.com/profile.php?id=61559628020282",
+    "embed": false
+  },
+  {
+    "id": "kadernictvi-lucie-brno",
+    "name": "Kadeřnictví Lucie",
+    "area": "brno",
+    "address": "Vyšehradská 27, 620 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.kadernictvilucie.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Základní střih",
+        "amount": 250,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kadernictvilucie.com/blank-1",
+    "sourceUrls": [
+      "https://www.kadernictvilucie.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.148678,
+    "lng": 16.658447,
+    "facebook": "https://www.facebook.com/profile.php?id=100089769450888"
+  },
+  {
+    "id": "a-s-p-expert-haircare-czech-republic-brno",
+    "name": "A.S.P Expert Haircare Czech Republic",
+    "area": "brno",
+    "address": "Vídeňská 1010/22c, 639 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.asphair.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 727 886 960",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://asphair.cz/",
+      "https://www.instagram.com/asphair.czech"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.18359,
+    "lng": 16.594633,
+    "facebook": "https://www.facebook.com/asphair.czech"
+  },
+  {
+    "id": "vlasy-podle-filipa-brno",
+    "name": "Vlasy podle Filipa",
+    "area": "brno",
+    "address": "Spěšná 732/4, 602 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://vlasypodlefilipa.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 857 668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vlasypodlefilipa.cz/",
+      "https://www.instagram.com/vlasy_podle_filipa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.182106,
+    "lng": 16.620823,
+    "facebook": "https://www.facebook.com/profile.php?id=61555806907084"
+  },
+  {
+    "id": "newtone-beauty-hair-brno",
+    "name": "NEWTONE Beauty Hair",
+    "area": "brno",
+    "address": "Vídeňská 277/68, 639 00 Brno",
+    "services": [
+      "kadernictvi",
+      "barber-shop"
+    ],
+    "website": "http://www.newtone.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 623 575",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih kompletMytí, střih, péče a styling. 30–60 minut",
+        "amount": 1000,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih komplet",
+        "amount": 1000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://newtone.cz/",
+    "sourceUrls": [
+      "https://newtone.cz/",
+      "https://www.instagram.com/newtone_beauty_hair"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.179516,
+    "lng": 16.594864,
+    "facebook": "https://www.facebook.com/newtonebeautyhair"
+  },
+  {
+    "id": "kadernictvi-barbiro-brno",
+    "name": "Kadeřnictví BARBIRO",
+    "area": "brno",
+    "address": "U Leskavy 27, 625 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.barbiro.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 728 486 485",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná",
+        "amount": 290,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih + Foukaná",
+        "amount": 380,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva - Odrost",
+        "amount": 540,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.barbiro.cz/inpage/cenik/",
+    "sourceUrls": [
+      "https://www.barbiro.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.16394,
+    "lng": 16.569675,
+    "facebook": "https://www.facebook.com/1503082746572568"
+  },
+  {
+    "id": "hairtherapy-vlasove-centrum-brno",
+    "name": "HairTherapy - vlasové centrum",
+    "area": "brno",
+    "address": "Olomoucká 1190/77, 627 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.prodejvlasu.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 266 666",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://prodejvlasu.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.185555,
+    "lng": 16.656923,
+    "facebook": "https://www.facebook.com/hairtherapybrno"
+  },
+  {
+    "id": "le-chat-brno",
+    "name": "Le Chat",
+    "area": "brno",
+    "address": "Dominikánské nám. 187/5, 602 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.lechat.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 963 740",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lechat.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.193947,
+    "lng": 16.607754,
+    "facebook": "https://www.facebook.com/864375543689229"
+  },
+  {
+    "id": "brilliant-cut-brno",
+    "name": "Brilliant Cut",
+    "area": "brno",
+    "address": "Cejl 27, 602 00 Brno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.brilliantcut.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 721 256 707",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Střih klasický",
+        "amount": 610,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih klasický",
+        "amount": 610,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.brilliantcutpohorelice.cz/cenik.htm",
+    "sourceUrls": [
+      "https://www.brilliantcutpohorelice.cz/",
+      "https://www.instagram.com/brilliantcut_pohorelice"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.197678,
+    "lng": 16.617979,
+    "facebook": "https://www.facebook.com/BrilliantCutPohorelice"
+  },
+  {
+    "id": "kadernictvi-sfinx-brno",
+    "name": "Kadeřnictví Sfinx",
+    "area": "brno",
+    "address": "Hrnčířská 15, 602 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.kadernictvi-sfinx.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 205 401",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 500,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kadernictvi-sfinx.cz/nase-sluzby/",
+    "sourceUrls": [
+      "https://www.kadernictvi-sfinx.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.210033,
+    "lng": 16.601137,
+    "facebook": "https://www.facebook.com/438622120034161"
+  },
+  {
+    "id": "kadernice-marta-brno",
+    "name": "Kadeřnice Marta",
+    "area": "brno",
+    "address": "Výstavní 385/9, 603 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.kadernicemarta.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná + styling",
+        "amount": 320,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí + střih + foukaná + styling",
+        "amount": 530,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení INOA",
+        "amount": 690,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://kadernicemarta.cz/?page_id=42",
+    "sourceUrls": [
+      "http://kadernicemarta.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.189869,
+    "lng": 16.591219,
+    "facebook": "https://www.facebook.com/wordpress"
+  },
+  {
+    "id": "striharna-brno",
+    "name": "Stříhárna",
+    "area": "brno",
+    "address": "Mezírka 5, 602 00 Brno",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.striharna.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 186 707",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.striharna.cz/",
+      "https://www.instagram.com/striharna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.201336,
+    "lng": 16.605114,
+    "facebook": "https://www.facebook.com/striharna"
+  },
+  {
+    "id": "kabinet-holicu-brno",
+    "name": "Kabinet Holičů",
+    "area": "brno",
+    "address": "Kotlářská 258/19, 602 00 Brno",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.kabinetholicu.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 726 940",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kabinetholicu.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.206348,
+    "lng": 16.598539,
+    "facebook": "https://www.facebook.com/176501862377389"
+  },
+  {
+    "id": "holic-brno",
+    "name": "Holič",
+    "area": "brno",
+    "address": "Kollárova 4, 612 00 Brno",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.holic-ka.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 576 951",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 270,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://holic-ka.webnode.cz/",
+    "sourceUrls": [
+      "https://holic-ka.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.225983,
+    "lng": 16.594473,
+    "facebook": "https://www.facebook.com/holicstvibrno"
+  },
+  {
+    "id": "kentaur-bar-barber-shop-brno",
+    "name": "Kentaur Bar & Barber Shop",
+    "area": "brno",
+    "address": "Francouzská 69, 602 00 Brno",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.kentaurbrno.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 699 532",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 790,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Skin fade",
+        "amount": 610,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kentaurbrno.cz/sluzby",
+    "sourceUrls": [
+      "https://www.kentaurbrno.cz/",
+      "https://www.instagram.com/kentaur_barber"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.202179,
+    "lng": 16.620911,
+    "facebook": "https://www.facebook.com/kentaurbarbershop"
+  },
+  {
+    "id": "gentlemen-brothers-barber-shop-brno",
+    "name": "Gentlemen Brothers Barber Shop Brno",
+    "area": "brno",
+    "address": "Rooseveltova 583/12, 602 00 Brno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.gentlemenbrothers.cz",
+    "bookingUrl": "https://noona.app/cs/gentlemen-brothers-praha/book",
+    "bookingPlatform": "noona",
+    "phone": "+420 775 735 001",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih",
+        "amount": 860,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Klasické stříhání",
+        "amount": 860,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Klasický střih",
+        "amount": 860,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Klasické stříhání",
+        "amount": 860,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.gentlemenbrothers.cz/",
+    "sourceUrls": [
+      "https://www.gentlemenbrothers.cz/",
+      "https://www.instagram.com/gentlemenbrothers"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.197506,
+    "lng": 16.611227,
+    "facebook": "https://www.facebook.com/109550414815300",
+    "embed": true
+  },
+  {
+    "id": "slunicko-kids-barber-brno",
+    "name": "Sluníčko - Kids Barber",
+    "area": "brno",
+    "address": "Masarykova 318/12, 602 00 Brno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://www.detskekadernictvi.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 753 477",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://detskekadernictvi.eu/",
+      "https://www.instagram.com/slunickokidsbarber"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.192795,
+    "lng": 16.609621,
+    "facebook": "https://www.facebook.com/detskekadernictvibrno"
+  },
+  {
+    "id": "jd-s-barbershop-brno",
+    "name": "JD's Barbershop",
+    "area": "brno",
+    "address": "Jeronýmova 225/1, 618 00 Brno",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://jdsbarbershop.cz/",
+    "bookingUrl": "https://jds-barbershop.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 602 050 615",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih / Haircut",
+        "amount": 540,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://jdsbarbershop.cz/",
+    "sourceUrls": [
+      "https://jdsbarbershop.cz/",
+      "https://www.instagram.com/jd.s_barbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.191326,
+    "lng": 16.634249,
+    "facebook": "https://www.facebook.com/jdsbarbershopbrno",
+    "embed": false
+  },
+  {
+    "id": "valis-barber-brno",
+    "name": "Valis Barber",
+    "area": "brno",
+    "address": "Příkop 4, 602 00 Brno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.valisbarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 578 202",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.valisbarber.cz/",
+      "https://www.instagram.com/valis.barber"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.200298,
+    "lng": 16.614189,
+    "facebook": "https://www.facebook.com/101788625089306"
+  },
+  {
+    "id": "bubeliny-barber-shop-brno",
+    "name": "Bubelíny Barber Shop",
+    "area": "brno",
+    "address": "Trnitá 3, 602 00 Brno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://www.bubelinybs.cz/",
+    "bookingUrl": "https://bubeliny-barbershop.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 728 511 660",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bubelinybs.cz/",
+      "https://www.instagram.com/bubeliny_barber_shop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.188267,
+    "lng": 16.613047,
+    "facebook": "https://www.facebook.com/bubelinybarbershop",
+    "embed": false
+  },
+  {
+    "id": "seladon-barbers-club-brno",
+    "name": "Seladon Barbers Club",
+    "area": "brno",
+    "address": "Gorazdova 91/2, 602 00 Brno",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.seladonbarbers.cz/",
+    "bookingUrl": "https://seladon-barbers-club.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 704 365 999",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Stříhání",
+        "amount": 620,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.seladonbarbers.cz/",
+    "sourceUrls": [
+      "https://www.seladonbarbers.cz/",
+      "https://www.instagram.com/seladon_barbersclub"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.19706,
+    "lng": 16.594376,
+    "facebook": "https://www.facebook.com/seladonbarbersclub",
+    "embed": false
+  },
+  {
+    "id": "jine-holicstvi-brno",
+    "name": "Jiné Holičství",
+    "area": "brno",
+    "address": "Jezuitská 17/15, 602 00 Brno",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://brno.jineholicstvi.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 722 923 123",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://brno.jineholicstvi.cz/",
+      "https://www.instagram.com/jineholicstvi_brno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.197418,
+    "lng": 16.611326,
+    "facebook": "https://www.facebook.com/jineholicstvi"
+  },
+  {
+    "id": "barber-shop-na-pana-brno",
+    "name": "Barber Shop Na Pana",
+    "area": "brno",
+    "address": "Lidická 701/21, 602 00 Brno",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.napana.cz/brno",
+    "bookingUrl": "https://https-barber-shop-na-pana-reservio-com.reservio.com/barber-shop-na-pana-brno/booking/business/service",
+    "bookingPlatform": "reservio",
+    "phone": "+420 737 768 669",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 680,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.napana.cz/brno/",
+    "sourceUrls": [
+      "https://www.napana.cz/brno/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.2019,
+    "lng": 16.607191,
+    "facebook": "https://www.facebook.com/103085365910327",
+    "embed": false
+  },
+  {
+    "id": "barber-shop-gentlemen-mf-brno",
+    "name": "Barber shop Gentlemen MF",
+    "area": "brno",
+    "address": "Pekařská 43, 602 00 Brno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://www.gentlemenmf.cz/",
+    "bookingUrl": "https://gentlemen-mf.reservio.com/booking",
+    "bookingPlatform": "reservio",
+    "phone": "+420 608 108 333",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih",
+        "amount": 690,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Klasický střih",
+        "amount": 690,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Klasický střih bez mytí hlavy",
+        "amount": 590,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih dlouhých vlasů",
+        "amount": 1190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gentlemenmf.cz/cenik/",
+    "sourceUrls": [
+      "https://www.gentlemenmf.cz/",
+      "https://www.instagram.com/gentlemen_mf_barber_shop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.191807,
+    "lng": 16.601088,
+    "facebook": "https://www.facebook.com/100783786089206",
+    "embed": false
+  },
+  {
+    "id": "who-s-next-barber-shop-brno",
+    "name": "Who's Next Barber Shop",
+    "area": "brno",
+    "address": "Reissigova 15, 612 00 Brno",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://www.whosnextbarber.shop/",
+    "bookingUrl": "https://who-s-next-barber-shop.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 604 907 430",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Střih",
+        "amount": 550,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.whosnextbarber.shop/",
+    "sourceUrls": [
+      "https://www.whosnextbarber.shop/",
+      "https://www.instagram.com/whos_next_barber"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.216606,
+    "lng": 16.603092,
+    "facebook": "https://www.facebook.com/whosnextbarberandshop",
+    "embed": false
+  },
+  {
+    "id": "na-strihacku-purkynka-brno",
+    "name": "Na stříhačku - PURKYŇKA",
+    "area": "brno",
+    "address": "Purkyňova 46, 612 00 Brno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.nastrihacku.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 732 818 327",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nastrihacku.cz/",
+      "https://www.instagram.com/nastrihacku",
+      "https://www.tiktok.com/@nastrihacku"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.22084,
+    "lng": 16.585863,
+    "facebook": "https://www.facebook.com/profile.php?id=100084251747262"
+  },
+  {
+    "id": "pasr-barber-shop-brno",
+    "name": "PASR Barber Shop",
+    "area": "brno",
+    "address": "Vídeňská 36, 639 00 Brno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://pasr.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 525 800",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Stříhání vlasů - Haircut",
+        "amount": 660,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Stříhání vlasů - Haircut",
+        "amount": 660,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih dlouhých vlasů",
+        "amount": 990,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pasr.cz/",
+    "sourceUrls": [
+      "https://pasr.cz/",
+      "https://www.instagram.com/pasrbarbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.182171,
+    "lng": 16.594555,
+    "facebook": "https://www.facebook.com/pasrbarbershop"
+  },
+  {
+    "id": "tony-barber-brno",
+    "name": "Tony Barber",
+    "area": "brno",
+    "address": "Cejl 55, 602 00 Brno",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://tonybarberbrno.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 717 799",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tonybarberbrno.cz/",
+      "https://www.instagram.com/skotyy_",
+      "https://www.tiktok.com/@tony.barber768"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.198608,
+    "lng": 16.620623,
+    "facebook": "https://www.facebook.com/tonybarberbrno"
+  },
+  {
+    "id": "barber-shop-u-majkyho-brno",
+    "name": "Barber shop u Majkyho",
+    "area": "brno",
+    "address": "Hybešova 259/21, 602 00 Brno",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://barberumajkyho.cz/",
+    "bookingUrl": "http://barbershop-u-majkyho.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 774 106 707",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barberumajkyho.cz/",
+      "https://www.instagram.com/barbershop_umajkyho"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.189056,
+    "lng": 16.604767,
+    "facebook": "https://www.facebook.com/profile.php?id=100078836521969",
+    "embed": false
+  },
+  {
+    "id": "holicstvi-konig-brno",
+    "name": "Holičství König",
+    "area": "brno",
+    "address": "Poděbradova 628/114, 612 00 Brno",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.holicstvikonig.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 727 984 541",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 280,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://holicstvikonig.cz/sluzby-a-cenik/",
+    "sourceUrls": [
+      "https://holicstvikonig.cz/",
+      "https://www.instagram.com/holicstvikonig"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.215145,
+    "lng": 16.601385,
+    "facebook": "https://www.facebook.com/251922518003296"
+  },
+  {
+    "id": "gravity-barbers-studio-brno",
+    "name": "Gravity Barber’s Studio",
+    "area": "brno",
+    "address": "Lidická 1874/38, 602 00 Brno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://gravitybarbers.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 965 267",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický Střih",
+        "amount": 670,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Klasický Střih",
+        "amount": 670,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení vlasů",
+        "amount": 600,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melír",
+        "amount": 1500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gravitybarbers.cz/",
+    "sourceUrls": [
+      "https://gravitybarbers.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.203415,
+    "lng": 16.607645,
+    "facebook": "https://www.facebook.com/profile.php?id=61577805519675"
+  },
+  {
+    "id": "platini-barber-brno",
+    "name": "Platini Barber",
+    "area": "brno",
+    "address": "Purkyňova 2640/93, 612 00 Brno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://www.platinibarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 156 222",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Střih",
+        "amount": 670,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih",
+        "amount": 670,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih + péče o pleť",
+        "amount": 1190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.platinibarber.cz/",
+    "sourceUrls": [
+      "https://www.platinibarber.cz/",
+      "https://www.instagram.com/platini_barber"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.223309,
+    "lng": 16.582825,
+    "facebook": "https://www.facebook.com/333483983171705"
+  },
+  {
+    "id": "restart-barber-shop-brno",
+    "name": "Restart Barber shop",
+    "area": "brno",
+    "address": "Purkyňova 107, 616 00 Brno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://restartbarbershop.cz/",
+    "bookingUrl": "https://booking.reservanto.cz/Modal/?id=23003",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 792 324 770",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický pánský střih",
+        "amount": 700,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Střih skin fade",
+        "amount": 750,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://restartbarbershop.cz/",
+    "sourceUrls": [
+      "https://restartbarbershop.cz/",
+      "https://www.instagram.com/RESTARTBARBER"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.230881,
+    "lng": 16.576448,
+    "facebook": "https://www.facebook.com/RESTARTBARBER",
+    "embed": true
+  },
+  {
+    "id": "cesky-holic-brno",
+    "name": "Český Holič",
+    "area": "brno",
+    "address": "Čechyňská 547/5, 602 00 Brno",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://ceskyholic.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 423 423",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ceskyholic.cz/",
+      "https://www.instagram.com/ceskyholic.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.190479,
+    "lng": 16.621687,
+    "facebook": "https://www.facebook.com/profile.php?id=61550188512671"
+  },
+  {
+    "id": "b-barber-holicstvi-brno",
+    "name": "B-barber holičství",
+    "area": "brno",
+    "address": "Černovická 33/2b, 617 00 Brno",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://barber-b-studio.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 732 188 553",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barber-b-studio.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.176273,
+    "lng": 16.624319,
+    "facebook": "https://www.facebook.com/profile.php?id=61557455396667"
+  },
+  {
+    "id": "frizerium-brno",
+    "name": "Frizérium",
+    "area": "brno",
+    "address": "Zahradníkova 926/24, 602 00 Brno",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://www.frizerium.cz/",
+    "bookingUrl": "https://johnny-silent-barber.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 736 197 034",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih",
+        "amount": 650,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Klasický střih",
+        "amount": 650,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.frizerium.cz/",
+    "sourceUrls": [
+      "https://www.frizerium.cz/",
+      "https://www.instagram.com/frizerium"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.207485,
+    "lng": 16.598614,
+    "facebook": "https://www.facebook.com/JohnnySilentBarber",
+    "embed": false
+  },
+  {
+    "id": "ld-barber-brno",
+    "name": "LD Barber",
+    "area": "brno",
+    "address": "Kounicova 297/38, 602 00 Brno",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.ldbarber.cz/",
+    "bookingUrl": "https://noona.app/cs/ldbarber",
+    "bookingPlatform": "noona",
+    "phone": "+420 731 486 371",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ldbarber.cz/",
+    "sourceUrls": [
+      "https://www.ldbarber.cz/",
+      "https://www.instagram.com/lukasdostalbarber"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.206474,
+    "lng": 16.596786,
+    "facebook": "https://www.facebook.com/221223307749057",
+    "embed": true
+  },
+  {
+    "id": "okami-barber-shop-brno",
+    "name": "Okami Barber Shop",
+    "area": "brno",
+    "address": "Horova 3215/63, 616 00 Brno",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.okami.cz/",
+    "bookingUrl": "https://okami.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 736 234 835",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://okami.cz/",
+      "https://www.instagram.com/okamibydavid"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.214352,
+    "lng": 16.571531,
+    "facebook": "https://www.facebook.com/189467840910163",
+    "embed": false
+  },
+  {
+    "id": "sen-sawan-brno",
+    "name": "Sen Sawan",
+    "area": "brno",
+    "address": "Vídeňská 277/68, 639 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.thajske-masaze-brno.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 734 754 400",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Zeštíhlující thajská masáž 90 min",
+        "amount": 1890,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thajske-masaze-brno.cz/masaze/",
+    "sourceUrls": [
+      "https://thajske-masaze-brno.cz/",
+      "https://www.instagram.com/sen_sawan_brno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.179493,
+    "lng": 16.594421,
+    "facebook": "https://www.facebook.com/SenSawanThajskeMasaze"
+  },
+  {
+    "id": "masaze-leonis-brno",
+    "name": "Masáže Leonis",
+    "area": "brno",
+    "address": "Purkyňova 71, 612 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.masaze-leonis.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 723 529 570",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Relaxační masáž celého těla 95 min",
+        "amount": 2100,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Čokoládová masáž 95 min",
+        "amount": 2300,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Regenerační masáž s bahnem z Mrtvého moře 95 minut",
+        "amount": 2300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.masaze-leonis.cz/cenik/",
+    "sourceUrls": [
+      "https://www.masaze-leonis.cz/",
+      "https://www.instagram.com/masaze_leonis_brno",
+      "https://www.tiktok.com/@masaze_leonis_brno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.226131,
+    "lng": 16.58246,
+    "facebook": "https://www.facebook.com/masazeleonis"
+  },
+  {
+    "id": "wellness-centrum-tara-brno",
+    "name": "Wellness Centrum TARA",
+    "area": "brno",
+    "address": "Francouzská 14/84, 602 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://centrumtara.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 734 669 111",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Celotělová masáž – 60 minut",
+        "amount": 1190,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://centrumtara.com/",
+    "sourceUrls": [
+      "https://centrumtara.com/",
+      "https://www.instagram.com/centrumtara"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.202202,
+    "lng": 16.624353,
+    "facebook": "https://www.facebook.com/profile.php?id=61551740114462"
+  },
+  {
+    "id": "thai-diamond-thajske-masaze-brno",
+    "name": "Thai DIAMOND Thajské masáže Brno",
+    "area": "brno",
+    "address": "Zemědělská 55, 613 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://thai-diamond.cz/kontakt/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 725 377 477",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://thai-diamond.cz/kontakt/",
+      "https://www.instagram.com/masaze.diamond"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.213177,
+    "lng": 16.624496,
+    "facebook": "https://www.facebook.com/profile.php?id=61553990196907"
+  },
+  {
+    "id": "mira-studio-brno",
+    "name": "Mira Studio",
+    "area": "brno",
+    "address": "Lidická 1874/38, 602 00 Brno",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.mira-studio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 736 150 609",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Základní hodinové kosmetické ošetření pro ženy",
+        "amount": 1350,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Luxusní dvouhodinové kosmetické ošetření pro ženy",
+        "amount": 1900,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mira-studio.cz/kosmetika/",
+    "sourceUrls": [
+      "https://mira-studio.cz/",
+      "https://www.instagram.com/mirastudio_brno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.203339,
+    "lng": 16.607372,
+    "facebook": "https://www.facebook.com/mirastudiobrno"
+  },
+  {
+    "id": "thaimassage-brno",
+    "name": "Thaimassage+",
+    "area": "brno",
+    "address": "Lidická 28, 602 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.thajskemasazebrno.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thajskemasazebrno.cz/",
+      "https://www.instagram.com/thajskemasazebrno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.202251,
+    "lng": 16.607496,
+    "facebook": "https://www.facebook.com/thaimassagebrno"
+  },
+  {
+    "id": "ma-lai-thajske-masaze-brno",
+    "name": "Ma-Lai Thajské Masáže",
+    "area": "brno",
+    "address": "Dvořákova 4, 602 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://brno-thajskemasaze.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 704 091 111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://brno-thajskemasaze.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.195831,
+    "lng": 16.610363,
+    "facebook": "https://www.facebook.com/415935894930496"
+  },
+  {
+    "id": "sportovni-a-rekondicni-masaze-boby-centrum-brno",
+    "name": "Sportovní a rekondiční masáže BOBY Centrum Brno",
+    "area": "brno",
+    "address": "Sportovní 559/2a, 602 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.fitnessboby.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fitnessboby.cz/",
+      "https://www.tiktok.com/@fitness_boby"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.223576,
+    "lng": 16.600576,
+    "facebook": "https://www.facebook.com/bobyfitness"
+  },
+  {
+    "id": "atelier-krasy-masaze-brno",
+    "name": "Ateliér Krásy Masáže",
+    "area": "brno",
+    "address": "Cyrilská 305/2, 602 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://atelierkrasy.cz/",
+    "bookingUrl": "https://atelierkrasy.simplybook.it/v2/",
+    "bookingPlatform": "other",
+    "phone": "+420 724 787 691",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://atelierkrasy.cz/",
+      "https://www.instagram.com/atelierkrasybrno"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.191288,
+    "lng": 16.620707,
+    "facebook": "https://www.facebook.com/profile.php?id=100063522670161",
+    "embed": true
+  },
+  {
+    "id": "liana-massage-center-brno",
+    "name": "Liana Massage Center",
+    "area": "brno",
+    "address": "Údolní 18, 602 00 Brno",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "https://www.lianamassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lianamassage.com/",
+      "https://www.instagram.com/liana_massage_center"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.197674,
+    "lng": 16.599672,
+    "facebook": "https://www.facebook.com/lianamassagecenter"
+  },
+  {
+    "id": "masersky-salon-karonaishi-brno",
+    "name": "Masérský salón Karonaishi",
+    "area": "brno",
+    "address": "Tábor 531, 602 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://karonaishi.me/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 723 996 762",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://karonaishi.me/",
+      "https://www.instagram.com/karonaishi"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.213627,
+    "lng": 16.595583,
+    "facebook": "https://www.facebook.com/111435987302647"
+  },
+  {
+    "id": "masaze-brno",
+    "name": "Masáže Brno",
+    "area": "brno",
+    "address": "Veveří 3163, 616 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://masazeinfo.cz/",
+    "bookingUrl": "https://booking.reservanto.cz/Modal/?id=14292&rId=16220",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 604 530 878",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masazeinfo.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.209404,
+    "lng": 16.58931,
+    "facebook": "https://www.facebook.com/166888393509568",
+    "embed": true
+  },
+  {
+    "id": "masaze-a-lymfodrenaze-brno",
+    "name": "Masáže a lymfodrenáže Brno",
+    "area": "brno",
+    "address": "Teyschlova 1, 635 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://masaze.lymfodrenaze-brno.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 138 455",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masaze.lymfodrenaze-brno.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.219433,
+    "lng": 16.501591,
+    "facebook": "https://www.facebook.com/masaze.lymfodrenaze.brno"
+  },
+  {
+    "id": "thajske-masaze-bangkok-brno",
+    "name": "Thajské masáže Bangkok",
+    "area": "brno",
+    "address": "Husitská 1216/11, 612 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.thajskemasaze-brno.cz/",
+    "bookingUrl": "https://managebooking.reservanto.cz?merchantId=22312",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 603 518 084",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thajskemasaze-brno.cz/",
+      "https://www.instagram.com/thajskemasaze_brno",
+      "https://www.tiktok.com/@bangkok.thai.mass"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.223476,
+    "lng": 16.593258,
+    "facebook": "https://www.facebook.com/thajskemasazebrno",
+    "embed": true
+  },
+  {
+    "id": "masaze-terapie-brno",
+    "name": "Masáže & Terapie",
+    "area": "brno",
+    "address": "Štefánikova 588/63A, 612 00 Brno",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.masazeaterapiebrno.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 704 182 123",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masazeaterapiebrno.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.216423,
+    "lng": 16.598993,
+    "facebook": "https://www.facebook.com/brnomasaz"
+  },
+  {
+    "id": "masaze-lesna-brno",
+    "name": "Masáže Lesná",
+    "area": "brno",
+    "address": "Kosatcová 920/15, 612 00 Brno",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.masazelesna.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 728 047 545",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.masazelesna.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.225471,
+    "lng": 16.615734,
+    "facebook": "https://www.facebook.com/maserskesluzby.s.r.o"
+  },
+  {
+    "id": "masaze-pontika-brno",
+    "name": "Masáže Pontika",
+    "area": "brno",
+    "address": "Strážnická 962/4, 627 00 Brno",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.masaze-pontika.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 645 773",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masaze-pontika.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.179848,
+    "lng": 16.682478,
+    "facebook": "https://www.facebook.com/Masaze.Pontika"
+  },
+  {
+    "id": "cleo-nails-spa-brno",
+    "name": "Cleo nails&spa",
+    "area": "brno",
+    "address": "Řípská 23, 627 00 Brno",
+    "services": [
+      "manikura",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "https://www.saloncleo.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 701 182",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.saloncleo.cz/",
+      "https://www.instagram.com/cleonailscz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.181957,
+    "lng": 16.668921,
+    "facebook": "https://www.facebook.com/CleoBrno"
+  },
+  {
+    "id": "divine-nail-lounge-brno",
+    "name": "Divine Nail Lounge",
+    "area": "brno",
+    "address": "Netroufalky 770, 625 00 Brno",
+    "services": [
+      "manikura",
+      "kadernictvi"
+    ],
+    "website": "http://www.divinenails.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 771 178 888",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Lakování gel lakem",
+        "amount": 390,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Lakování CND Shellac",
+        "amount": 460,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Klasická manikúra",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://divinenails.cz/cenik/",
+    "sourceUrls": [
+      "https://divinenails.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.177174,
+    "lng": 16.565287,
+    "facebook": "https://www.facebook.com/1106276119497619"
+  },
+  {
+    "id": "nail-expert-ltd-brno",
+    "name": "Nail Expert Ltd",
+    "area": "brno",
+    "address": "Josefská 425/25, 602 00 Brno",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.nailexpert.bg/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 316 973",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nailexpert.bg/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.19157,
+    "lng": 16.611744,
+    "facebook": "https://www.facebook.com/114354295378736"
+  },
+  {
+    "id": "pedikura-naboso-brno",
+    "name": "Pedikúra NABOSO",
+    "area": "brno",
+    "address": "Ondrova 31/37, 635 00 Brno",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.pedikuranaboso.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 802 421",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.pedikuranaboso.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.237087,
+    "lng": 16.527367,
+    "facebook": "https://www.facebook.com/PedikuraNaboso"
+  },
+  {
+    "id": "rk-studio-brno",
+    "name": "RK studio",
+    "area": "brno",
+    "address": "Jiráskova 222/18, 602 00 Brno",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.rkstudio-brno.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 724 706",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rkstudio-brno.cz/",
+      "https://www.instagram.com/renatakulichova"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.201183,
+    "lng": 16.596453,
+    "facebook": "https://www.facebook.com/rkstudiobrno"
+  },
+  {
+    "id": "nail-atelier-22-brno",
+    "name": "Nail Atelier 22",
+    "area": "brno",
+    "address": "Minská 55, 616 00 Brno",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://cnd-shellac-la22-nail-design.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 734 373 698",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Gelová modeláž NOVÁ dle délky (salonní) do 1cm vo",
+        "amount": 1300,
+        "from": true
+      },
+      {
+        "service": "manikura",
+        "label": "Svatební manikúra (shellac/gel)",
+        "amount": 1100,
+        "from": true
+      },
+      {
+        "service": "manikura",
+        "label": "Přístrojová manikúra+ lak",
+        "amount": 590,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cnd-shellac-la22-nail-design.webnode.cz/cenik/",
+    "sourceUrls": [
+      "https://cnd-shellac-la22-nail-design.webnode.cz/",
+      "https://www.instagram.com/lucia_albrechtova_la22"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.211525,
+    "lng": 16.582615,
+    "facebook": "https://www.facebook.com/945317595481964"
+  },
+  {
+    "id": "nail-studio-99-brno",
+    "name": "Nail Studio 99",
+    "area": "brno",
+    "address": "Příkop 838/6, 602 00 Brno",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.nailstudio99.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 966 991",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra čistá",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Gelové nehty – Bez barvy",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Gelové nehty – S barvou",
+        "amount": 500,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nailstudio99.cz/cenik/",
+    "sourceUrls": [
+      "https://www.nailstudio99.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.200535,
+    "lng": 16.614244,
+    "facebook": "https://www.facebook.com/nehtovestudio99"
+  },
+  {
+    "id": "nehtove-studio-denlen-brno",
+    "name": "Nehtové studio DENLEN",
+    "area": "brno",
+    "address": "Merhautova 1000/130, 613 00 Brno",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.denlen.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 918 226",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.denlen.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.210724,
+    "lng": 16.624281,
+    "facebook": "https://www.facebook.com/292610581076"
+  },
+  {
+    "id": "nails-ht-86-brno",
+    "name": "Nails HT 86",
+    "area": "brno",
+    "address": "Provazníkova 890/40, 613 00 Brno",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://nailsht86.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 156 865",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Pshine manikúra",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Klasická manikúra",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra + barva",
+        "amount": 500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nailsht86.cz/",
+    "sourceUrls": [
+      "https://nailsht86.cz/",
+      "https://www.instagram.com/nailsht86"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.214172,
+    "lng": 16.623228,
+    "facebook": "https://www.facebook.com/252781471252386"
+  },
+  {
+    "id": "studio-lucie-brno",
+    "name": "Studio Lucie",
+    "area": "brno",
+    "address": "Cyrilská 12, 602 00 Brno",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.studiolucie.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Gel lak + základní suchá manikúra",
+        "amount": 550,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.studiolucie.eu/manikura.html",
+    "sourceUrls": [
+      "http://www.studiolucie.eu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.189987,
+    "lng": 16.61985,
+    "facebook": "https://www.facebook.com/profile.php?id=100063596771877"
+  },
+  {
+    "id": "ip-makeup-brno",
+    "name": "IP Makeup",
+    "area": "brno",
+    "address": "Křivánky 15, 642 00 Brno",
+    "services": [
+      "liceni",
+      "kosmetika"
+    ],
+    "website": "http://www.ipmakeup.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 835 767",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ipmakeup.com/",
+      "https://www.instagram.com/ili_ipmakeup_tanacosmetics"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.178257,
+    "lng": 16.538034,
+    "facebook": "https://www.facebook.com/kosmetika.vizaz.fotoatelier"
+  },
+  {
+    "id": "image21-brno-kadernictvi-vizazistika-brno",
+    "name": "Image21 Brno kadeřnictví vizážistika",
+    "area": "brno",
+    "address": "Pionýrská 251/19, 602 00 Brno",
+    "services": [
+      "liceni",
+      "manikura",
+      "kadernictvi"
+    ],
+    "website": "http://www.image21.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 690 350",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.image21.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.208641,
+    "lng": 16.604918,
+    "facebook": "https://www.facebook.com/1452248094997252"
+  },
+  {
+    "id": "makeup-cosmetics-brno",
+    "name": "makeup cosmetics",
+    "area": "brno",
+    "address": "Dobrovského 2199, 612 00 Brno",
+    "services": [
+      "liceni",
+      "kosmetika"
+    ],
+    "website": "http://www.licenikosmetika.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 108 539",
+    "prices": [
+      {
+        "service": "liceni",
+        "label": "Večerní líčení (plesové)",
+        "amount": 600,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.licenikosmetika.cz/cenik/",
+    "sourceUrls": [
+      "https://www.licenikosmetika.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.219181,
+    "lng": 16.592951,
+    "facebook": "https://www.facebook.com/Licenikosmetika"
+  },
+  {
+    "id": "studio-diva-prodluzovani-vlasu-a-ras-brno",
+    "name": "Studio DIVA: prodlužování vlasů a řas",
+    "area": "brno",
+    "address": "Hrnčířská 9, 612 00 Brno",
+    "services": [
+      "kadernictvi",
+      "barber-shop"
+    ],
+    "website": "http://www.studiodiva.cz/",
+    "bookingUrl": "http://studiodiva.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 733 737 873",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiodiva.cz/",
+      "https://www.instagram.com/studiodiva.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.210045,
+    "lng": 16.601667,
+    "facebook": "https://www.facebook.com/www.studiodiva.cz",
+    "embed": false
+  },
+  {
+    "id": "prodluzovani-ras-brno",
+    "name": "Prodlužování řas",
+    "area": "brno",
+    "address": "Kamínky 289/19, 634 00 Brno",
+    "services": [
+      "prodlouzeni-ras",
+      "kosmetika"
+    ],
+    "website": "http://www.rasyskosmetikou.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 437 691",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rasyskosmetikou.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.179714,
+    "lng": 16.558569,
+    "facebook": "https://www.facebook.com/www.rasyskosmetikou.webnode.cz"
+  }
+]

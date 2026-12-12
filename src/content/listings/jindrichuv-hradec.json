@@ -1,0 +1,143 @@
+[
+  {
+    "id": "salon-kosma-jindrichuv-hradec",
+    "name": "Salon Kosma",
+    "area": "jindrichuv-hradec",
+    "address": "Hvězdná 34, 377 01 Jindřichův Hradec",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.salonkosma.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 803 978",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra",
+        "amount": 470,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Shellac manikúra",
+        "amount": 620,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.salonkosma.cz/cenik.html",
+    "sourceUrls": [
+      "http://www.salonkosma.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.131969,
+    "lng": 14.999681,
+    "facebook": "https://www.facebook.com/salonkosma"
+  },
+  {
+    "id": "salonek-u-slunecnice-jindrichuv-hradec",
+    "name": "Salonek u slunečnice",
+    "area": "jindrichuv-hradec",
+    "address": "Vídeňská 32, 377 01 Jindřichův Hradec",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.masazehradec.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 768 994",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Klasická, relaxační, sportovní masáž celková 90 min",
+        "amount": 950,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Lomi Lomi havajská masáž 90 min",
+        "amount": 1100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://masazehradec.cz/cenik/",
+    "sourceUrls": [
+      "https://masazehradec.cz/",
+      "https://www.instagram.com/silvik.vrbik"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.140888,
+    "lng": 15.003957,
+    "facebook": "https://www.facebook.com/pages/Salonek-u-Slune%C4%8Dnice/300595920110187"
+  },
+  {
+    "id": "studio-kaci-jindrichuv-hradec",
+    "name": "Studio KaCi",
+    "area": "jindrichuv-hradec",
+    "address": "Elišky Krásnohorské 1364, 377 01 Jindřichův Hradec",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.studiokaci.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 736 454 440",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiokaci.cz/",
+      "https://www.instagram.com/studio.kaci"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.152958,
+    "lng": 14.995936,
+    "facebook": "https://www.facebook.com/studio.kaci"
+  },
+  {
+    "id": "kosmeticke-studio-kate-jindrichuv-hradec",
+    "name": "Kosmetické studio KATE",
+    "area": "jindrichuv-hradec",
+    "address": "Kmentova 90, 377 01 Jindřichův Hradec",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.kosmetickestudiokate.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 647 675",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kosmetickestudiokate.cz/",
+      "https://www.instagram.com/kosmeticke_studio_kate"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.147995,
+    "lng": 15.003774,
+    "facebook": "https://www.facebook.com/Kosmeticke-studio-Kate-103554741949310"
+  },
+  {
+    "id": "natalie-barber-jindrichuv-hradec",
+    "name": "Natálie Barber",
+    "area": "jindrichuv-hradec",
+    "address": "Klášterská 76, 377 01 Jindřichův Hradec",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://nrbarber.evenilo.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nrbarber.evenilo.cz/",
+      "https://www.instagram.com/nataliebarber_jh"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.146732,
+    "lng": 15.002563,
+    "facebook": "https://www.facebook.com/nataliebarberjh"
+  }
+]

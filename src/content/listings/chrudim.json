@@ -1,0 +1,114 @@
+[
+  {
+    "id": "jennifer-nehtove-studio-chrudim",
+    "name": "Jennifer Nehtove Studio",
+    "area": "chrudim",
+    "address": "Slovenského národního povstání 1060, 537 01 Chrudim",
+    "services": [
+      "manikura",
+      "prodlouzeni-ras",
+      "kadernictvi"
+    ],
+    "website": "https://jenniferstudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 378 888",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Mani s lakováním – Barevný GelLak",
+        "amount": 430,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Mani s lakováním – Shellac CND",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Akrylové – Gellak / Třpytky",
+        "amount": 530,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://jenniferstudio.cz/menu",
+    "sourceUrls": [
+      "https://jenniferstudio.cz/",
+      "https://www.instagram.com/jennifernehtovestudio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.94891,
+    "lng": 15.810398,
+    "facebook": "https://www.facebook.com/nehtovestudioalbertchurudim"
+  },
+  {
+    "id": "kosmeticky-salon-michaela-chrudim",
+    "name": "Kosmetický salon Michaela",
+    "area": "chrudim",
+    "address": "Fibichova 49, 537 01 Chrudim",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.kosmetickysalonmichaela.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetickysalonmichaela.cz/",
+      "https://www.instagram.com/kosmetickysalonmichaela"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.947788,
+    "lng": 15.790428,
+    "facebook": "https://www.facebook.com/Kosmeticky%CC%81-salon-Michaela-114403190287718"
+  },
+  {
+    "id": "salon-sarka-chrudim",
+    "name": "Salon Šárka",
+    "area": "chrudim",
+    "address": "Svatopluka Čecha 94, 537 01 Chrudim",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://salonsarka.webmium.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://salonsarka.webmium.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.948101,
+    "lng": 15.793969,
+    "facebook": "https://www.facebook.com/SALON-%C5%A0%C3%81RKA-623259024367381"
+  },
+  {
+    "id": "salon-estetik-chrudim",
+    "name": "Salon ESTETIK",
+    "area": "chrudim",
+    "address": "Koželužská 106, 537 01 Chrudim",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.salon-estetik.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 957 540",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon-estetik.cz/",
+      "https://www.instagram.com/salonestetikchrudim"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.947609,
+    "lng": 15.796692,
+    "facebook": "https://www.facebook.com/salon.estetik.chrudim"
+  }
+]

@@ -5,7 +5,7 @@ import { ImagePlus, Loader2, Star, X } from "lucide-react";
 import { shrinkPhoto } from "@/lib/shrink-photo";
 import { MAX_REVIEW_PHOTOS, MAX_REVIEW_VIDEO, REVIEW_STICKERS, type ReviewSticker } from "@/lib/listings/review-stickers";
 
-type Lang = "vi" | "en" | "fi" | "de" | "pl";
+type Lang = "vi" | "en" | "fi" | "de" | "pl" | "cs";
 
 const TEXT = {
   vi: {
@@ -158,6 +158,36 @@ const TEXT = {
       FAILED: "Nie udało się wysłać. Spróbuj ponownie.",
     },
   },
+  cs: {
+    rating: "Kolik hvězdiček dáte?",
+    stars: (n: number) => (n === 1 ? "1 hvězdička" : n < 5 ? `${n} hvězdičky` : `${n} hvězdiček`),
+    nickname: "Přezdívka",
+    email: "E-mail",
+    emailHide: "Skrýt můj e-mail",
+    emailShow: "Zobrazit můj e-mail",
+    review: "Vaše recenze (nepovinné)",
+    comment: "Váš komentář",
+    icons: "Přidat emoji",
+    sticker: "Vyberte nálepku (nepovinné)",
+    media: "Přidat fotky nebo video",
+    mediaHint: "Až 3 fotky a jedno video do 50 MB",
+    photos: "Přidat fotky (až 3)",
+    remove: "Odebrat",
+    sendReview: "Zveřejnit recenzi",
+    sendComment: "Zveřejnit komentář",
+    sending: "Odesílání…",
+    errors: {
+      RATING: "Vyberte počet hvězdiček.",
+      EMPTY: "Napište komentář, vyberte nálepku nebo přidejte fotku.",
+      MONTH: "Z tohoto e-mailu už byl salon tento měsíc hodnocen. Další recenzi můžete přidat příští měsíc.",
+      LINK: "Přezdívka ani text nesmí obsahovat odkazy.",
+      PHOTO: "Tuto fotku nejde použít. Zkuste jinou.",
+      VIDEO: "Toto video nejde použít. Musí být ve formátu MP4, MOV nebo WebM a mít nejvýš 50 MB.",
+      VIDEO_FULL: "Další videa teď nemůžeme přijmout. Odešlete recenzi bez videa.",
+      LATER: "Odeslali jste už hodně příspěvků. Zkuste to znovu za hodinu.",
+      FAILED: "Odeslání se nezdařilo. Zkuste to znovu.",
+    },
+  },
 } as const;
 type ErrorCode = keyof (typeof TEXT)["vi"]["errors"];
 
@@ -192,6 +222,12 @@ const PHRASES = {
     bad: ["Efekt mnie nie przekonał", "Długie czekanie", "Mało uprzejmie", "Nie dość czysto", "Trochę drogo", "Krótko się trzymało", "Mało doradztwa", "Zbyt mocno"],
     goodTitle: "Co Ci się podobało?",
     badTitle: "Co mogłoby być lepsze?",
+  },
+  cs: {
+    good: ["Skvělý výsledek", "Milá obsluha", "Čisto", "Včas", "Férová cena", "Hezké prostředí", "Dobré poradenství", "Jemná práce"],
+    bad: ["Výsledek mě nepřesvědčil", "Dlouhé čekání", "Málo vstřícné", "Ne dost čisté", "Trochu drahé", "Krátce vydrželo", "Málo rad", "Příliš silné"],
+    goodTitle: "Co se vám líbilo?",
+    badTitle: "Co by mohlo být lepší?",
   },
 } as const;
 
@@ -247,7 +283,7 @@ const TEMPLATE_TEXT = {
   en: { rating: "How many stars for this template?", MONTH: "This email has already reviewed this template this month. You can review it again next month." },
   fi: { rating: "Montako tähteä annat pohjalle?", MONTH: "Tällä sähköpostilla on jo arvosteltu tämä pohja tässä kuussa. Voit arvostella sen uudelleen ensi kuussa." },
   de: { rating: "Wie viele Sterne für diese Vorlage?", MONTH: "Mit dieser E-Mail wurde die Vorlage diesen Monat schon bewertet. Nächsten Monat können Sie sie wieder bewerten." },
-  pl: { rating: "Ile gwiazdek dla tego szablonu?", MONTH: "Z tego adresu e-mail oceniono już ten szablon w tym miesiącu. Kolejną ocenę można dodać w następnym miesiącu." },
+  pl: { rating: "Ile gwiazdek dla tego szablonu?", MONTH: "Z tego adresu e-mail oceniono już ten szablon w tym miesiącu. Kolejną ocenę można dodać w następnym miesiącu." }, cs: { rating: "Kolik hvězdiček dáte této šabloně?", MONTH: "Z tohoto e-mailu už byla šablona tento měsíc hodnocena. Znovu ji můžete ohodnotit příští měsíc." },
 } as const;
 
 /** A new review of a salon (or a website template) or, with parentId, a comment under a review or another comment. */

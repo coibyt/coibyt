@@ -21,7 +21,7 @@ export type FocusDetail = { id: string; center: [number, number] };
 const T = {
   fi: { show: "Näytä salongit kartalla", hide: "Piilota kartta" },
   de: { show: "Salons auf der Karte anzeigen", hide: "Karte ausblenden" },
-  pl: { show: "Pokaż salony na mapie", hide: "Ukryj mapę" },
+  pl: { show: "Pokaż salony na mapie", hide: "Ukryj mapę" }, cs: { show: "Zobrazit salony na mapě", hide: "Skrýt mapu" },
   en: { show: "Show the salons on a map", hide: "Hide the map" },
   vi: { show: "Xem các tiệm trên bản đồ", hide: "Ẩn bản đồ" },
 } as const;
@@ -38,7 +38,7 @@ export function DirectoryMap({
   businesses: MapBusiness[];
   pins: MapPin[];
   locale: string;
-  lang: "fi" | "en" | "vi" | "de" | "pl";
+  lang: "fi" | "en" | "vi" | "de" | "pl" | "cs";
   /** Counted as "map:<page>" — which directory page's map was opened. */
   page: string;
   /** Open centered on this salon (a salon's own page). */
@@ -99,13 +99,13 @@ export function DirectoryMap({
 const SHOW = {
   fi: "Näytä kartalla",
   de: "Auf der Karte anzeigen",
-  pl: "Pokaż na mapie",
+  pl: "Pokaż na mapie", cs: "Zobrazit na mapě",
   en: "Show on the map",
   vi: "Xem trên bản đồ",
 } as const;
 
 /** On a salon card: opens the page's VaraaAi map centered on this salon. */
-export function ShowOnMapButton({ id, center, lang }: { id: string; center: [number, number]; lang: "fi" | "en" | "vi" | "de" | "pl" }) {
+export function ShowOnMapButton({ id, center, lang }: { id: string; center: [number, number]; lang: "fi" | "en" | "vi" | "de" | "pl" | "cs" }) {
   return (
     <button
       type="button"

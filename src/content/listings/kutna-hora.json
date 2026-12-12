@@ -1,0 +1,162 @@
+[
+  {
+    "id": "salon-natali-kutna-hora",
+    "name": "Salon Natali",
+    "area": "kutna-hora",
+    "address": "Libušina 387/2, 284 01 Kutná Hora",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://salonnatali.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 733 776 265",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonnatali.cz/",
+      "https://www.instagram.com/natalneprasovabeauty"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.949577,
+    "lng": 15.269565,
+    "facebook": "https://www.facebook.com/profile.php?id=61561179493415"
+  },
+  {
+    "id": "imagine-studio-kutna-hora",
+    "name": "Imagine Studio",
+    "area": "kutna-hora",
+    "address": "Vocelova 394, 284 01 Kutná Hora",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.imagine-kh.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 602 776 447",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://imagine-kh.cz/",
+      "https://www.instagram.com/imagine_lashes_kh"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.95192,
+    "lng": 15.2696,
+    "facebook": "https://www.facebook.com/131982533522377"
+  },
+  {
+    "id": "renesthe-kutna-hora",
+    "name": "RenEsthé",
+    "area": "kutna-hora",
+    "address": "Rejskova 62/9, 284 01 Kutná Hora",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.renesthe.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 723 938 668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.renesthe.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.948677,
+    "lng": 15.264045,
+    "facebook": "https://www.facebook.com/1669949893125333"
+  },
+  {
+    "id": "salon-desire-kutna-hora",
+    "name": "Salon Desire",
+    "area": "kutna-hora",
+    "address": "Benešova 347/68, Kutná Hora",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://salondesire.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 190 038",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salondesire.cz/",
+      "https://www.instagram.com/salondesire_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.957489,
+    "lng": 15.280202,
+    "facebook": "https://www.facebook.com/salondesiremarieschneider"
+  },
+  {
+    "id": "salon-harmonie-kutna-hora",
+    "name": "Salon Harmonie",
+    "area": "kutna-hora",
+    "address": "Hloušecká 276, 284 01 Kutná Hora",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.kosmetika-kolarova.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 465 120",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetika-kolarova.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.950855,
+    "lng": 15.267112,
+    "facebook": "https://www.facebook.com/profile.php?id=100063032570594"
+  },
+  {
+    "id": "lumina-kadernictvi-kutna-hora",
+    "name": "Lumina Kadeřnictví",
+    "area": "kutna-hora",
+    "address": "U Hřiště 223, 284 03 Kutná Hora",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.luminahair.cz/",
+    "bookingUrl": "https://noona.app/cs/kadernictvilumina/book?iframe=true&showCancelButton=true",
+    "bookingPlatform": "noona",
+    "phone": "+420 728 565 701",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.luminahair.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.961536,
+    "lng": 15.290115,
+    "facebook": "https://www.facebook.com/457458281013679",
+    "embed": true
+  },
+  {
+    "id": "thai-malee-kutna-hora",
+    "name": "Thai Malee",
+    "area": "kutna-hora",
+    "address": "Šultysova 170/8, Kutná Hora",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.thaimalee.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 049 211",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thaimalee.cz/",
+      "https://www.instagram.com/thaimalee"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.949497,
+    "lng": 15.267271,
+    "facebook": "https://www.facebook.com/profile.php?id=100087611964952"
+  }
+]

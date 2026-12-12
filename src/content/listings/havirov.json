@@ -1,0 +1,315 @@
+[
+  {
+    "id": "salon-carol-havirov",
+    "name": "Salon Carol",
+    "area": "havirov",
+    "address": "Studentská 1548, 736 01 Havířov",
+    "services": [
+      "manikura",
+      "kosmetika"
+    ],
+    "website": "http://www.saloncarol.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 932 972",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Gel-lak",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra s lakováním lakem",
+        "amount": 380,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra s gel-lakem",
+        "amount": 600,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.saloncarol.cz/pedikura-cenik.html",
+    "sourceUrls": [
+      "http://www.saloncarol.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.77483,
+    "lng": 18.459133,
+    "facebook": "https://www.facebook.com/pages/Salon-Carol/141672539202992"
+  },
+  {
+    "id": "salon-kalina-krasna-havirov",
+    "name": "Salon Kalina Krasna",
+    "area": "havirov",
+    "address": "Školní 68/28, 736 01 Havířov",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "prodlouzeni-ras"
+    ],
+    "website": "https://kalinakrasna.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 744 044",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Celkové ošetření kosmetikou typu Macon",
+        "amount": 850,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Základní ošetření pleti",
+        "amount": 650,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Hydratační ošetření pleti",
+        "amount": 800,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kalinakrasna.webnode.cz/cenik/",
+    "sourceUrls": [
+      "https://kalinakrasna.webnode.cz/",
+      "https://www.instagram.com/salon_kalina_krasna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.802723,
+    "lng": 18.410666,
+    "facebook": "https://www.facebook.com/profile.php?id=100063707101986"
+  },
+  {
+    "id": "kosmeticke-a-relaxacni-centrum-nova-slunecnice-hav-havirov",
+    "name": "Kosmetické a relaxační centrum Nová Slunečnice Havířov",
+    "area": "havirov",
+    "address": "Na Fojtství 1509/16, 736 01 Havířov",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.slunecnicehavirov.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.slunecnicehavirov.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.770973,
+    "lng": 18.439201,
+    "facebook": "https://www.facebook.com/479693432079536"
+  },
+  {
+    "id": "studio-colors-havirov",
+    "name": "Studio Colors Havířov",
+    "area": "havirov",
+    "address": "Dlouhá třída 470/17, 736 01 Havířov",
+    "services": [
+      "manikura",
+      "kadernictvi"
+    ],
+    "website": "http://www.studio-colors.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 600 011",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Barvení",
+        "amount": 700,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí+střih+styling",
+        "amount": 600,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná / Vodová",
+        "amount": 400,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.studio-colors.cz/cenik/",
+    "sourceUrls": [
+      "https://www.studio-colors.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.779549,
+    "lng": 18.43446,
+    "facebook": "https://www.facebook.com/studiocolorshavirov"
+  },
+  {
+    "id": "hali-belli-kosmeticky-salon-havirov",
+    "name": "Hali Belli Kosmetický Salón",
+    "area": "havirov",
+    "address": "Třeneckého 98/8, 736 01 Havířov",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://halibelli.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 138 899",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://halibelli.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.780811,
+    "lng": 18.422859,
+    "facebook": "https://www.facebook.com/hali.belli.beauty.studio"
+  },
+  {
+    "id": "beer-s-barbershop-havirov",
+    "name": "Beer's Barbershop",
+    "area": "havirov",
+    "address": "Široká 582/4, 736 01 Havířov",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.beersbarbershop.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 702 972 718",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beersbarbershop.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.777576,
+    "lng": 18.433361,
+    "facebook": "https://www.facebook.com/beersbarbershop"
+  },
+  {
+    "id": "fade-o-clock-barber-havirov",
+    "name": "Fade o'clock Barber",
+    "area": "havirov",
+    "address": "Na Nábřeží 1459/8a, 736 01 Havířov",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://fadeoclockbarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 353 868",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fadeoclockbarber.cz/",
+      "https://www.instagram.com/fade_o_clock_barber_club"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.772854,
+    "lng": 18.434507,
+    "facebook": "https://www.facebook.com/fadeoclockbarberclub"
+  },
+  {
+    "id": "holicstvi-adam-havirov",
+    "name": "Holičství Adam",
+    "area": "havirov",
+    "address": "Petra Bezruče 1538/2, 736 01 Havířov",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://holicstvi-adam.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://holicstvi-adam.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.7771,
+    "lng": 18.459068,
+    "facebook": "https://www.facebook.com/kveta.macku1"
+  },
+  {
+    "id": "foot-spa-pedikura-havirov",
+    "name": "Foot Spa Pedikúra",
+    "area": "havirov",
+    "address": "Astronautů 1133/1, 736 01 Havířov",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.footspa.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 833 125",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.footspa.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.784065,
+    "lng": 18.435898,
+    "facebook": "https://www.facebook.com/footspa.Havirov"
+  },
+  {
+    "id": "zdrava-pedikura-havirov",
+    "name": "Zdravá Pedikura",
+    "area": "havirov",
+    "address": "U Stromovky 340/44, 736 01 Havířov",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.zdravapedikura.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 701 707",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Gellak ORLY/Londontown / Kinetics",
+        "amount": 280,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.zdravapedikura.cz/cenik/",
+    "sourceUrls": [
+      "https://www.zdravapedikura.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.784355,
+    "lng": 18.429447,
+    "facebook": "https://www.facebook.com/zdravapedikura.cz"
+  },
+  {
+    "id": "masaze-nanjas-havirov",
+    "name": "Masáže Nanjaš",
+    "area": "havirov",
+    "address": "Kmochova 1652/8, 736 01 Havířov",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://masaze-nanjas.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 736 403 530",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://masaze-nanjas.cz/",
+      "https://www.instagram.com/masaze.nanjas"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.775978,
+    "lng": 18.446808,
+    "facebook": "https://www.facebook.com/682547348277983"
+  }
+]

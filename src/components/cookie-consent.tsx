@@ -42,6 +42,15 @@ function strings(locale: string) {
       policy: "Polityka prywatności",
       settings: "Ustawienia plików cookie",
     };
+  if (locale === "cs")
+    return {
+      title: "Cookies a soukromí",
+      body: "Používáme nezbytné cookies, aby stránky fungovaly. S vaším souhlasem používáme také cookies společností Google a Meta, abychom měřili návštěvnost a zobrazovali vhodnou reklamu.",
+      accept: "Přijmout vše",
+      decline: "Jen nezbytné",
+      policy: "Zásady ochrany osobních údajů",
+      settings: "Nastavení cookies",
+    };
   return {
     title: "Cookies & privacy",
     body: "We use necessary cookies to make the site work. With your permission we also use Google and Meta cookies to measure visits and show relevant ads.",

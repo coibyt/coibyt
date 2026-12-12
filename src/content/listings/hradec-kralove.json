@@ -1,0 +1,684 @@
+[
+  {
+    "id": "kadernicky-salon-trinity-hradec-kralove",
+    "name": "Kadeřnický salon Trinity",
+    "area": "hradec-kralove",
+    "address": "Dukelská třída 1/1, 500 02 Hradec Králové",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.kadernictvi-trinity.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 495 539 193",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, maska, foukaná, styling",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, maska, střih, foukaná, styling",
+        "amount": 550,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Precizní barvení Inoa / Majirel, foukaná, styling",
+        "amount": 1200,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kadernictvi-trinity.cz/",
+    "sourceUrls": [
+      "https://www.kadernictvi-trinity.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.21373,
+    "lng": 15.819908,
+    "facebook": "https://www.facebook.com/kadernictvi.Trinity"
+  },
+  {
+    "id": "b-a-s-t-beauty-art-studio-hradec-kralove",
+    "name": "B.A.S.T beauty art studio",
+    "area": "hradec-kralove",
+    "address": "Mánesova 807, Hradec Králové",
+    "services": [
+      "kadernictvi",
+      "masaze"
+    ],
+    "website": "http://www.baststudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Mytí + střih + foukaná",
+        "amount": 350,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí + střih + barva + foukaná",
+        "amount": 690,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí + střih + melír + foukaná",
+        "amount": 790,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.baststudio.cz/kadernictvi/",
+    "sourceUrls": [
+      "https://www.baststudio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.210197,
+    "lng": 15.820761,
+    "facebook": "https://www.facebook.com/329582373724141"
+  },
+  {
+    "id": "kadernicky-salon-perfekt-hradec-kralove",
+    "name": "Kadeřnický salon Perfekt",
+    "area": "hradec-kralove",
+    "address": "Víta Nejedlého 1100/1a, 500 03 Hradec Králové",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.kadernickysalonperfekt.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 309 866",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kadernickysalonperfekt.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.212021,
+    "lng": 15.848553,
+    "facebook": "https://www.facebook.com/218491621357418"
+  },
+  {
+    "id": "kadernicky-salon-terry-hradec-kralove",
+    "name": "Kadeřnický salon Terry",
+    "area": "hradec-kralove",
+    "address": "Chelčického 280, 500 02 Hradec Králové",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.salonterry.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 721 365 549",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonterry.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.213867,
+    "lng": 15.815849,
+    "facebook": "https://www.facebook.com/251074508396965"
+  },
+  {
+    "id": "kadernictvi-top-hradec-kralove",
+    "name": "Kadeřnictví Top",
+    "area": "hradec-kralove",
+    "address": "U Labe 427/1, 500 02 Hradec Králové",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.kadernictvitop.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 344 436",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukání",
+        "amount": 400,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.kadernictvitop.cz/",
+    "sourceUrls": [
+      "http://www.kadernictvitop.cz/",
+      "https://www.instagram.com/kadernictvi_top"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.200691,
+    "lng": 15.821211,
+    "facebook": "https://www.facebook.com/245846971953306"
+  },
+  {
+    "id": "the-royal-barber-shop-hradec-kralove",
+    "name": "The Royal Barber Shop",
+    "area": "hradec-kralove",
+    "address": "Dlouhá 101/13, 500 03 Hradec Králové",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://theroyalbarbershop.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 272 525",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih",
+        "amount": 550,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://theroyalbarbershop.cz/",
+    "sourceUrls": [
+      "https://theroyalbarbershop.cz/",
+      "https://www.instagram.com/theroyal.barbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.210701,
+    "lng": 15.834551,
+    "facebook": "https://www.facebook.com/barbershoptheroyal"
+  },
+  {
+    "id": "mido-barbershop-hradec-kralove",
+    "name": "Mido Barbershop",
+    "area": "hradec-kralove",
+    "address": "nám. Svobody 372/3, 500 02 Hradec Králové",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.midobarbershop.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasické stříhání",
+        "amount": 599,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Klasické stříhání",
+        "amount": 599,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.midobarbershop.com/cs/",
+    "sourceUrls": [
+      "https://www.midobarbershop.com/cs/",
+      "https://www.instagram.com/gentleman_club_cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.210716,
+    "lng": 15.827415,
+    "facebook": "https://www.facebook.com/Maestro-Mido-Style-and-Fashion-464617587012947"
+  },
+  {
+    "id": "salon-rendy-hradec-kralove",
+    "name": "Salon Rendy",
+    "area": "hradec-kralove",
+    "address": "Akátová, 500 09 Hradec Králové",
+    "services": [
+      "prodlouzeni-ras",
+      "kosmetika"
+    ],
+    "website": "http://www.salonrendy.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 733 553 056",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření pleti BioEnzyme Therapy",
+        "amount": 1300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonrendy.cz/cenik/",
+    "sourceUrls": [
+      "https://www.salonrendy.cz/",
+      "https://www.instagram.com/salon_rendyhk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.205093,
+    "lng": 15.875789,
+    "facebook": "https://www.facebook.com/profile.php?id=61561164189973"
+  },
+  {
+    "id": "per-la-hradec-kralove",
+    "name": "Per-La",
+    "area": "hradec-kralove",
+    "address": "Pospíšilova 1234/22b, 500 03 Hradec Králové",
+    "services": [
+      "manikura",
+      "prodlouzeni-ras"
+    ],
+    "website": "http://www.per-la.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 588 145",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.per-la.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.216499,
+    "lng": 15.84968,
+    "facebook": "https://www.facebook.com/108849652908464"
+  },
+  {
+    "id": "estela-hradec-kralove",
+    "name": "Estela",
+    "area": "hradec-kralove",
+    "address": "tř. E. Beneše 1549, 500 12 Hradec Králové",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.estela-hk.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.estela-hk.cz/",
+      "https://www.instagram.com/estelahk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.196175,
+    "lng": 15.838095,
+    "facebook": "https://www.facebook.com/estelahk"
+  },
+  {
+    "id": "kosmeticky-institut-hradec-kralove",
+    "name": "Kosmetický Institut",
+    "area": "hradec-kralove",
+    "address": "Mrštíkova 1122/40, 500 09 Hradec Králové",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "liceni"
+    ],
+    "website": "https://k-institut.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 724 660 074",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://k-institut.cz/",
+      "https://www.instagram.com/kosmetickyinstitut"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.199696,
+    "lng": 15.857542,
+    "facebook": "https://www.facebook.com/kosmetickyinstitutsro"
+  },
+  {
+    "id": "beauty-studio-charisma-hradec-kralove",
+    "name": "Beauty Studio Charisma",
+    "area": "hradec-kralove",
+    "address": "Pospíšilova 341/23, 500 03 Hradec Králové",
+    "services": [
+      "manikura",
+      "prodlouzeni-ras",
+      "masaze"
+    ],
+    "website": "http://studiocharisma.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 571 732",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiocharisma.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.21489,
+    "lng": 15.84511,
+    "facebook": "https://www.facebook.com/Beauty-Studio-Charisma-1224184227614510"
+  },
+  {
+    "id": "kosmeticky-salon-vanilla-hradec-kralove",
+    "name": "Kosmetický salon Vanilla",
+    "area": "hradec-kralove",
+    "address": "Sedláčkova 1680, 500 02 Hradec Králové",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.salonvanilla.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 721 651 883",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonvanilla.cz/",
+      "https://www.instagram.com/kosmeticky_salon_vanilla"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.19997,
+    "lng": 15.809728,
+    "facebook": "https://www.facebook.com/kosmetickysalonvanilla"
+  },
+  {
+    "id": "studio-relax-hradec-kralove",
+    "name": "Studio Relax",
+    "area": "hradec-kralove",
+    "address": "Hořická 364/15, 500 02 Hradec Králové",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://hejdukova.wixsite.com/studio-relax",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 509 018",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hejdukova.wixsite.com/studio-relax"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.214676,
+    "lng": 15.818666,
+    "facebook": "https://www.facebook.com/hejdukova.relax"
+  },
+  {
+    "id": "studio-harmony-hradec-kralove",
+    "name": "Studio Harmony",
+    "area": "hradec-kralove",
+    "address": "Pardubická 757/12a, 500 04 Hradec Králové",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.harmonystudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 602 310 571",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Základní kosmetické ošetření",
+        "amount": 1150,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Regenerační kosmetické ošetření pro zářivou pleť",
+        "amount": 1550,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.harmonystudio.cz/cenik/",
+    "sourceUrls": [
+      "https://www.harmonystudio.cz/",
+      "https://www.instagram.com/studio_harmony_hk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.203728,
+    "lng": 15.793312,
+    "facebook": "https://www.facebook.com/StudioHarmonyHK"
+  },
+  {
+    "id": "kosmetika-luca-hradec-kralove",
+    "name": "Kosmetika Lůca",
+    "area": "hradec-kralove",
+    "address": "Nerudova 615/9, 500 02 Hradec Králové",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://kosmetika-luca.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 736 108 519",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kosmetika-luca.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.209496,
+    "lng": 15.820121,
+    "facebook": "https://www.facebook.com/463328717033692"
+  },
+  {
+    "id": "salon-viktorie-hradec-kralove",
+    "name": "Salón Viktorie",
+    "area": "hradec-kralove",
+    "address": "Akátová 275/3a, 500 09 Hradec Králové",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.salonviktorie.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 415 156",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonviktorie.cz/",
+      "https://www.instagram.com/salonviktorie_hk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.206448,
+    "lng": 15.876,
+    "facebook": "https://www.facebook.com/107621948599198"
+  },
+  {
+    "id": "studio-wellness-perfekt-hradec-kralove",
+    "name": "Studio Wellness Perfekt",
+    "area": "hradec-kralove",
+    "address": "Karla Hynka Máchy 758/8, 500 02 Hradec Králové",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.wellnessperfekt.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 733 180 777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wellnessperfekt.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.211807,
+    "lng": 15.848345,
+    "facebook": "https://www.facebook.com/wellnessperfekt"
+  },
+  {
+    "id": "kosmeticky-salon-gernetic-hradec-kralove",
+    "name": "Kosmetický Salon GERnétic",
+    "area": "hradec-kralove",
+    "address": "Dlouhá 103, 500 03 Hradec Králové",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.ivakleinerova.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 206 242",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ivakleinerova.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.210712,
+    "lng": 15.834604,
+    "facebook": "https://www.facebook.com/GERneticHK"
+  },
+  {
+    "id": "salon-veronika-hradec-kralove",
+    "name": "Salon Veronika",
+    "area": "hradec-kralove",
+    "address": "Smetanovo nábřeží 1188/14, 500 02 Hradec Králové",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.salonveronikahk.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonveronikahk.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.213825,
+    "lng": 15.826901,
+    "facebook": "https://www.facebook.com/285430834939756"
+  },
+  {
+    "id": "lily-nails-hradec-kralove",
+    "name": "Lily Nails",
+    "area": "hradec-kralove",
+    "address": "Čelakovského 503/14, 500 02 Hradec Králové",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://lily-nails.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 271 898",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lily-nails.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.212959,
+    "lng": 15.822765,
+    "facebook": "https://www.facebook.com/1692692920960372"
+  },
+  {
+    "id": "studio-sik-hradec-kralove",
+    "name": "Studio Šik",
+    "area": "hradec-kralove",
+    "address": "Kotěrova 720/9, 500 03 Hradec Králové",
+    "services": [
+      "manikura",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.studiosik.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Modeláž nehtů",
+        "amount": 750,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra SHELLAC CND",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Základní manikúra",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Masáž relaxační - klasická 60 / 90 min",
+        "amount": 680,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.studiosik.cz/cenik/",
+    "sourceUrls": [
+      "https://www.studiosik.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.211128,
+    "lng": 15.829148,
+    "facebook": "https://www.facebook.com/MasazePavelJirasek"
+  },
+  {
+    "id": "thai-touch-hradec-kralove",
+    "name": "THAI Touch",
+    "area": "hradec-kralove",
+    "address": "Eliščino nábř. 842/3, 500 03 Hradec Králové",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.thaitouch.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 044 753",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thaitouch.cz/",
+      "https://www.instagram.com/thai_touch_thajske_masaze"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.214367,
+    "lng": 15.828542,
+    "facebook": "https://www.facebook.com/ThajskemasazeTHAITOUCH"
+  },
+  {
+    "id": "toplenka-masaze-hradec-kralove",
+    "name": "Toplenka masáže",
+    "area": "hradec-kralove",
+    "address": "Střelecká 880/53, 500 02 Hradec Králové",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.toplenkamasaze.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 793 007",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.toplenkamasaze.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.208282,
+    "lng": 15.819658,
+    "facebook": "https://www.facebook.com/305145232878676"
+  },
+  {
+    "id": "studio-kopretina-hradec-kralove",
+    "name": "Studio Kopretina",
+    "area": "hradec-kralove",
+    "address": "Šafaříkova 666/9, 500 02 Hradec Králové",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://studiokopretina.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 261 969",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiokopretina.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.210205,
+    "lng": 15.8247,
+    "facebook": "https://www.facebook.com/studiokopretina"
+  }
+]

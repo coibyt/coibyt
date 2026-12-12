@@ -1,0 +1,838 @@
+[
+  {
+    "id": "rejzr-barbershop-ceske-budejovice",
+    "name": "Rejzr Barbershop",
+    "area": "ceske-budejovice",
+    "address": "Plachého 25, 370 01 České Budějovice",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://rejzr.cz/",
+    "bookingUrl": "https://rejzr-barbershop.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 731 342 432",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasické stříhání",
+        "amount": 500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rejzr.cz/",
+    "sourceUrls": [
+      "https://rejzr.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.976898,
+    "lng": 14.474417,
+    "facebook": "https://www.facebook.com/101776695116469",
+    "embed": false
+  },
+  {
+    "id": "wous-barber-shop-ceske-budejovice",
+    "name": "WOUS Barber Shop",
+    "area": "ceske-budejovice",
+    "address": "Česká 200, 370 01 České Budějovice",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.wous.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 791 901",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wous.cz/",
+      "https://www.instagram.com/wous_barber_shop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.977367,
+    "lng": 14.472628,
+    "facebook": "https://www.facebook.com/637784256348357"
+  },
+  {
+    "id": "caveman-barbershop-cb-ceske-budejovice",
+    "name": "Caveman barbershop ČB",
+    "area": "ceske-budejovice",
+    "address": "Nová 1992/28, 370 01 České Budějovice",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.cavemanbarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 922 827",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Střih",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cavemanbarber.cz/",
+    "sourceUrls": [
+      "https://cavemanbarber.cz/",
+      "https://www.instagram.com/cavemanbarber_cb"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.977467,
+    "lng": 14.480999,
+    "facebook": "https://www.facebook.com/107536105536271"
+  },
+  {
+    "id": "orient-spa-ceske-budejovice",
+    "name": "Orient Spa",
+    "area": "ceske-budejovice",
+    "address": "Skuherského 875/2A, 370 01 České Budějovice",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.orientspa.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 730 873 709",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.orientspa.cz/",
+      "https://www.instagram.com/orientspacb"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.980965,
+    "lng": 14.472366,
+    "facebook": "https://www.facebook.com/orient.spa.3"
+  },
+  {
+    "id": "salon-king-ceske-budejovice",
+    "name": "Salon KING",
+    "area": "ceske-budejovice",
+    "address": "Plukovníka Malého 1856/3, 370 05 České Budějovice",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.salonking.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 633 693",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Základní kosmetické ošetření",
+        "amount": 900,
+        "from": true
+      },
+      {
+        "service": "kosmetika",
+        "label": "Mezoterapie",
+        "amount": 1500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonking.cz/krasa-95-.php",
+    "sourceUrls": [
+      "https://www.salonking.cz/",
+      "https://www.instagram.com/salon.king.cb"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.988731,
+    "lng": 14.449806,
+    "facebook": "https://www.facebook.com/salon.king.cb"
+  },
+  {
+    "id": "studio-miracle-ceske-budejovice",
+    "name": "Studio Miracle",
+    "area": "ceske-budejovice",
+    "address": "Krčínova 1608, České Budějovice",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.studiomiracle.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 281 586",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiomiracle.cz/",
+      "https://www.instagram.com/studiomiracle"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.999832,
+    "lng": 14.453911,
+    "facebook": "https://www.facebook.com/studio.miracle"
+  },
+  {
+    "id": "studio-bona-dea-ceske-budejovice",
+    "name": "Studio Bona Dea",
+    "area": "ceske-budejovice",
+    "address": "U Černé věže 301/13, 370 01 České Budějovice",
+    "services": [
+      "prodlouzeni-ras",
+      "kadernictvi",
+      "kosmetika",
+      "masaze",
+      "liceni"
+    ],
+    "website": "http://studio-bona-dea.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 150 700",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Stylový střih na sucho",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí,střih,foukaná",
+        "amount": 640,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí a foukaná",
+        "amount": 450,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studio-bona-dea.webnode.cz/kadernicky-sluzby/",
+    "sourceUrls": [
+      "https://studio-bona-dea.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.976486,
+    "lng": 14.475545,
+    "facebook": "https://www.facebook.com/134209730076530"
+  },
+  {
+    "id": "x-tream-studio-ceske-budejovice",
+    "name": "X-tream studio",
+    "area": "ceske-budejovice",
+    "address": "J. Boreckého 1071, 370 11 České Budějovice",
+    "services": [
+      "kadernictvi",
+      "liceni"
+    ],
+    "website": "http://www.studioxtream.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 903 978",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studioxtream.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.988838,
+    "lng": 14.457846,
+    "facebook": "https://www.facebook.com/102397753131957"
+  },
+  {
+    "id": "km-browlift-ceske-budejovice",
+    "name": "KM Browlift",
+    "area": "ceske-budejovice",
+    "address": "Jaroslava Bendy 1313/2, 370 07 České Budějovice",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.kmbrowlift.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 003 576",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kmbrowlift.cz/",
+      "https://www.instagram.com/km_browlift"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.982944,
+    "lng": 14.438422,
+    "facebook": "https://www.facebook.com/KM-Browlift-108940500623154"
+  },
+  {
+    "id": "bellezza-professional-cosmetics-studio-ceske-budejovice",
+    "name": "BELLEZZA professional cosmetics studio",
+    "area": "ceske-budejovice",
+    "address": "Dr. Stejskala 112/4, České Budějovice",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "liceni"
+    ],
+    "website": "http://www.bellezzacb.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 503 036",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bellezzacb.cz/",
+      "https://www.instagram.com/bellezza_studio_cb"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.973469,
+    "lng": 14.474693,
+    "facebook": "https://www.facebook.com/bellezzacb"
+  },
+  {
+    "id": "salon-akcent-ceske-budejovice",
+    "name": "Salon Akcent",
+    "area": "ceske-budejovice",
+    "address": "Šumavská 584/1, 370 01 České Budějovice",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.salonakcent.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 721 389 327",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.salonakcent.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.960079,
+    "lng": 14.470407,
+    "facebook": "https://www.facebook.com/1264214423642399"
+  },
+  {
+    "id": "natureteka-ceske-budejovice",
+    "name": "Natureteka",
+    "area": "ceske-budejovice",
+    "address": "Kněžská 326/23, České Budějovice",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.natureteka.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 129 335",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.natureteka.cz/",
+      "https://www.instagram.com/natureteka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.975815,
+    "lng": 14.476748,
+    "facebook": "https://www.facebook.com/people/Natureteka/100063760014684"
+  },
+  {
+    "id": "studio-therapy-ceske-budejovice",
+    "name": "Studio Therapy",
+    "area": "ceske-budejovice",
+    "address": "Karla IV 93, 370 01 České Budějovice",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://studiotherapy.cz/",
+    "bookingUrl": "https://studio-therapy.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 606 368 436",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Havajská masáž- Lomi lomi 40min",
+        "amount": 790,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling pleti",
+        "amount": 1290,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiotherapy.cz/cenik/",
+    "sourceUrls": [
+      "https://www.studiotherapy.cz/",
+      "https://www.instagram.com/studiotherapy_cb_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.973927,
+    "lng": 14.475768,
+    "facebook": "https://www.facebook.com/profile.php?id=100087142795815",
+    "embed": false
+  },
+  {
+    "id": "salon-runa-ceske-budejovice",
+    "name": "Salon Runa",
+    "area": "ceske-budejovice",
+    "address": "Antonína Barcala 404, 370 05 České Budějovice",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://salonruna.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 409 397",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonruna.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.983814,
+    "lng": 14.438051,
+    "facebook": "https://www.facebook.com/pages/category/Massage-Service/Salon-Runa-mas%C3%A1%C5%BEe-618004731664478"
+  },
+  {
+    "id": "topstudio-ceske-budejovice",
+    "name": "Topstudio",
+    "area": "ceske-budejovice",
+    "address": "Šroubárenská 1763/4, 370 08 České Budějovice",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.top-studio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 021 622",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Rolfing masáž / 60 min",
+        "amount": 500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.top-studio.cz/index.php?option=com_content&view=article&id=53&Itemid=48",
+    "sourceUrls": [
+      "http://www.top-studio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.95406,
+    "lng": 14.500628,
+    "facebook": "https://www.facebook.com/444933762269557"
+  },
+  {
+    "id": "timeless-beauty-ceske-budejovice",
+    "name": "Timeless Beauty",
+    "area": "ceske-budejovice",
+    "address": "Kněžská 9, České Budějovice",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://timelessbeauty.cz/",
+    "bookingUrl": "https://timeless-beauty.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 608 191 277",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Ultrazvukové čištění pleti (Ultrasonic skin cleansing)",
+        "amount": 1200,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Hloubková hydratace, nasycení pokožky kyslíkem",
+        "amount": 1600,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Momentální lifting a hloubková hydratace pleti",
+        "amount": 2200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://timelessbeauty.cz/novy-cenik/",
+    "sourceUrls": [
+      "https://timelessbeauty.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.974205,
+    "lng": 14.476235,
+    "facebook": "https://www.facebook.com/255287847890330",
+    "embed": false
+  },
+  {
+    "id": "foxy-beauty-salon-ceske-budejovice",
+    "name": "Foxy Beauty Salon",
+    "area": "ceske-budejovice",
+    "address": "Resslova 1566/27, 370 04 České Budějovice",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.foxybeauty.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 730 520 340",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Důkladné čištění pleti s maskou a závěrečnou péčí",
+        "amount": 1950,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.foxybeauty.cz/sluzby/kosmetika/",
+    "sourceUrls": [
+      "https://www.foxybeauty.cz/",
+      "https://www.instagram.com/foxybeauty.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.979862,
+    "lng": 14.467546,
+    "facebook": "https://www.facebook.com/foxybeauty.cz"
+  },
+  {
+    "id": "skin-soul-studio-ceske-budejovice",
+    "name": "Skin & soul studio",
+    "area": "ceske-budejovice",
+    "address": "Krajinská 270/30, 370 01 České Budějovice",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.skinsoulstudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 131 125",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling",
+        "amount": 1390,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://skinsoulstudio.cz/cenik/",
+    "sourceUrls": [
+      "https://skinsoulstudio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.976807,
+    "lng": 14.473964,
+    "facebook": "https://www.facebook.com/profile.php?id=100063660476444"
+  },
+  {
+    "id": "nadotek-ceske-budejovice",
+    "name": "Nadotek",
+    "area": "ceske-budejovice",
+    "address": "Brožíkova 440/1, 370 01 České Budějovice",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.nadotek.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 724 342 385",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nadotek.cz/",
+      "https://www.instagram.com/masaze_na_dotek"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.968578,
+    "lng": 14.479979,
+    "facebook": "https://www.facebook.com/nadotekmasaze"
+  },
+  {
+    "id": "esmee-kosmeticky-salon-ceske-budejovice",
+    "name": "ESMÉE Kosmetický salon",
+    "area": "ceske-budejovice",
+    "address": "Kostelní 32, 370 04 České Budějovice",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.kosmetikapleti.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 294 563",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Základní kosmetické ošetření 60 min",
+        "amount": 1000,
+        "from": true
+      },
+      {
+        "service": "kosmetika",
+        "label": "Mezoterapie 60 min",
+        "amount": 1800,
+        "from": true
+      },
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling 60 min",
+        "amount": 1300,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetikapleti.cz/",
+    "sourceUrls": [
+      "https://www.kosmetikapleti.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.983295,
+    "lng": 14.474059,
+    "facebook": "https://www.facebook.com/kosmetikaesmee"
+  },
+  {
+    "id": "biodynamicka-kosmetika-dienikolai-ceske-budejovice",
+    "name": "Biodynamicka kosmetika dieNikolai",
+    "area": "ceske-budejovice",
+    "address": "Hroznová 324/4, 370 01 České Budějovice",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.biodynamickakosmetika.cz/zajimavosti/5_kosmetika-s-certifikatem-demeter",
+    "bookingUrl": "http://noona.app/cs/lazena",
+    "bookingPlatform": "noona",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.biodynamickakosmetika.cz/zajimavosti/5_kosmetika-s-certifikatem-demeter"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.975807,
+    "lng": 14.476715,
+    "facebook": "https://www.facebook.com/223102964912947",
+    "embed": true
+  },
+  {
+    "id": "thai-massage-orchidea-ceske-budejovice",
+    "name": "Thai massage Orchidea",
+    "area": "ceske-budejovice",
+    "address": "Plachého 268/21, 370 01 České Budějovice",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.thaimassage-cb.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 786 253",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thaimassagecb.cz/",
+      "https://www.instagram.com/thai_massage_orchidea"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.976665,
+    "lng": 14.474901,
+    "facebook": "https://www.facebook.com/Orchidea21"
+  },
+  {
+    "id": "thajske-masaze-baitei-ceske-budejovice",
+    "name": "Thajské masáže Baitei",
+    "area": "ceske-budejovice",
+    "address": "B. Smetany 1489/1, 370 01 České Budějovice",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.baitei.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 702 592 960",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://baitei.cz/cs/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.980221,
+    "lng": 14.473063,
+    "facebook": "https://www.facebook.com/147590218935436"
+  },
+  {
+    "id": "dip-massage-ceske-budejovice",
+    "name": "DIP Massage",
+    "area": "ceske-budejovice",
+    "address": "Na Sadech 2036/18, 370 01 České Budějovice",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://kaplan-masaze.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 728 373 239",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://kaplan-masaze.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.976871,
+    "lng": 14.478518,
+    "facebook": "https://www.facebook.com/307239549330127"
+  },
+  {
+    "id": "masaze-u-tri-luv-ceske-budejovice",
+    "name": "Masaze U Tri luv",
+    "area": "ceske-budejovice",
+    "address": "U Tří lvů 294/4, 370 01 České Budějovice",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.masaze-u-tri-lvu-marie-vitonova-ceske-budejovice.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 228 230",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.masaze-u-tri-lvu-marie-vitonova-ceske-budejovice.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.971107,
+    "lng": 14.479354,
+    "facebook": "https://www.facebook.com/101134437918608"
+  },
+  {
+    "id": "detske-kadernictvi-madlenka-ceske-budejovice",
+    "name": "Dětské kadeřnictví MADLENKA",
+    "area": "ceske-budejovice",
+    "address": "Na Sadech 1854/29, 370 01 České Budějovice",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.centrum-madlenka.cz/kadernictvi",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 478 427",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.centrum-madlenka.cz/kadernictvi"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.978153,
+    "lng": 14.475411,
+    "facebook": "https://www.facebook.com/detskaakademiemadlenka"
+  },
+  {
+    "id": "centrum-sluzeb-4dvory-ceske-budejovice",
+    "name": "Centrum Služeb 4Dvory",
+    "area": "ceske-budejovice",
+    "address": "Sokolská 63, 370 05 České Budějovice",
+    "services": [
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://www.centrum4dvory.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "P-shine",
+        "amount": 390,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.centrum4dvory.cz/pedikura",
+    "sourceUrls": [
+      "https://www.centrum4dvory.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.981346,
+    "lng": 14.446139,
+    "facebook": "https://www.facebook.com/347562881928301"
+  },
+  {
+    "id": "kadernicke-studio-unikum-ceske-budejovice",
+    "name": "Kadeřnické studio Unikum České Budějovice",
+    "area": "ceske-budejovice",
+    "address": "Česká 190/30, 370 01 České Budějovice",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://kadernictvi-unikum.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 387 314 372",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Mytí – foukaná – střih",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí – foukaná – střih – barva",
+        "amount": 520,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí – foukaná – střih – melír",
+        "amount": 520,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kadernictvi-unikum.cz/cenik/",
+    "sourceUrls": [
+      "https://kadernictvi-unikum.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.976494,
+    "lng": 14.472296,
+    "facebook": "https://www.facebook.com/Kade%C5%99nictv%C3%AD-a-nehtov%C3%A9-studio-UNiKUM-%C4%8Cesk%C3%A9-Bud%C4%9Bjovice-122769816908"
+  },
+  {
+    "id": "veronica-visage-ceske-budejovice",
+    "name": "Veronica Visage",
+    "area": "ceske-budejovice",
+    "address": "Bezdrevská 7, 370 11 České Budějovice",
+    "services": [
+      "liceni"
+    ],
+    "website": "http://www.veronicavisage.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 636 007",
+    "prices": [
+      {
+        "service": "liceni",
+        "label": "Make-up na jakoukoliv příležitost (1 hod)",
+        "amount": 2000,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Pouze make-up",
+        "amount": 1200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.veronicavisage.cz/cenik",
+    "sourceUrls": [
+      "https://www.veronicavisage.cz/",
+      "https://www.instagram.com/veronicavisage"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.992527,
+    "lng": 14.45461,
+    "facebook": "https://www.facebook.com/muaveronicavisage"
+  }
+]

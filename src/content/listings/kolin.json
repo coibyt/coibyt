@@ -1,0 +1,658 @@
+[
+  {
+    "id": "signal-barbershop-kolin",
+    "name": "Signal Barbershop",
+    "area": "kolin",
+    "address": "Politických vězňů 19, 280 02 Kolín",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://www.signalbarbershop.cz/",
+    "bookingUrl": "https://signal-barbershop.reservio.com/services",
+    "bookingPlatform": "reservio",
+    "phone": "+420 777 522 299",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 650,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih dlouhých vlasů",
+        "amount": 700,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.signalbarbershop.cz/cenik/",
+    "sourceUrls": [
+      "https://www.signalbarbershop.cz/",
+      "https://www.instagram.com/signalbarbershop.cz",
+      "https://www.tiktok.com/@signalbarbershop.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.026062,
+    "lng": 15.200068,
+    "facebook": "https://www.facebook.com/115693911426736",
+    "embed": false
+  },
+  {
+    "id": "barber-station-kolin",
+    "name": "Barber Station",
+    "area": "kolin",
+    "address": "Legerova 229, 280 02 Kolín",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://wwww.barberstation.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 792 984 973",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.barberstation.cz/",
+      "https://www.instagram.com/barberstation_kolin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.024818,
+    "lng": 15.200201,
+    "facebook": "https://www.facebook.com/109554800752361"
+  },
+  {
+    "id": "mojbarber-kolin",
+    "name": "MojBarber",
+    "area": "kolin",
+    "address": "Rubešova 57, 280 02 Kolín",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://www.mojbarber.cz/",
+    "bookingUrl": "https://mojbarber.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 777 573 199",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Střih",
+        "amount": 700,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mojbarber.cz/",
+    "sourceUrls": [
+      "https://www.mojbarber.cz/",
+      "https://www.instagram.com/mojbarber_kolin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.027775,
+    "lng": 15.203201,
+    "facebook": "https://www.facebook.com/113798273671279",
+    "embed": false
+  },
+  {
+    "id": "dangerous-barber-kolin",
+    "name": "Dangerous Barber Kolín",
+    "area": "kolin",
+    "address": "Karoliny Světlé 147, 280 02 Kolín",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "https://dangerousbarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 858 564",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dangerousbarber.cz/",
+      "https://www.instagram.com/dangerous_barber_kolin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.027512,
+    "lng": 15.199637,
+    "facebook": "https://www.facebook.com/people/Dangerous-barber/100095372100449"
+  },
+  {
+    "id": "kulturni-barbershop-kolin",
+    "name": "Kulturní BarberShop",
+    "area": "kolin",
+    "address": "Zámecká 85, 280 02 Kolín",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://www.kulturnibarbershop.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 704 364 162",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kulturnibarbershop.cz/",
+      "https://www.instagram.com/kulturnibarbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.028816,
+    "lng": 15.200026,
+    "facebook": "https://www.facebook.com/kulturnibarber"
+  },
+  {
+    "id": "relaxacni-a-kosmeticke-studio-kolin",
+    "name": "Relaxační a Kosmetické Studio",
+    "area": "kolin",
+    "address": "Kovářská 98, 280 02 Kolín",
+    "services": [
+      "kosmetika",
+      "prodlouzeni-ras",
+      "liceni"
+    ],
+    "website": "http://www.kosmetikakolin.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 019 689",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření regenerace +40",
+        "amount": 750,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření anti aging +50",
+        "amount": 850,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření (čistící na akné)",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Prodlužování řas Norek",
+        "amount": 1500,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Klasické prodloužení řas",
+        "amount": 1200,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Objemové řasy 3D, 5D a 8D",
+        "amount": 2000,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Večerní líčení",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Svatební líčení",
+        "amount": 1000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kosmetikakolin.com/pricelist.htm",
+    "sourceUrls": [
+      "https://www.kosmetikakolin.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.028469,
+    "lng": 15.199389,
+    "facebook": "https://www.facebook.com/Kosmetika-Kolín-Studio-Glanc-307484288289"
+  },
+  {
+    "id": "salon-amazing-beauty-kolin",
+    "name": "Salon Amazing Beauty",
+    "area": "kolin",
+    "address": "Sokolská 1115, 280 02 Kolín",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "prodlouzeni-ras",
+      "masaze"
+    ],
+    "website": "http://www.amazing-beauty.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 480 877",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Relaxační masáž 50 min",
+        "amount": 550,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.amazing-beauty.cz/masaze/",
+    "sourceUrls": [
+      "https://www.amazing-beauty.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.029552,
+    "lng": 15.197296,
+    "facebook": "https://www.facebook.com/750910815068420"
+  },
+  {
+    "id": "studio5-kolin",
+    "name": "Studio5",
+    "area": "kolin",
+    "address": "Politických vězňů 32, 280 02 Kolín",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.studiopetka.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 602 609 023",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "AROMA/ANDĚLSKÁ masáž (60 minut)",
+        "amount": 800,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "1 masáž 60 minut",
+        "amount": 800,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "1 masáž (60 minut podle potřeby terapie)",
+        "amount": 800,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.studiopetka.cz/masaze-2/",
+    "sourceUrls": [
+      "http://www.studiopetka.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.026676,
+    "lng": 15.203213,
+    "facebook": "https://www.facebook.com/Studio5-539256356175783"
+  },
+  {
+    "id": "kosmetika-fantasia-kolin",
+    "name": "Kosmetika Fantasia",
+    "area": "kolin",
+    "address": "Na Haldě 110, 280 02 Kolín",
+    "services": [
+      "kosmetika",
+      "liceni"
+    ],
+    "website": "http://www.kosmetikakuprova.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 980 728",
+    "prices": [
+      {
+        "service": "liceni",
+        "label": "Denní líčení",
+        "amount": 650,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Večerní (plesové) líčení",
+        "amount": 850,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kosmetikakuprova.cz/cenik",
+    "sourceUrls": [
+      "https://kosmetikakuprova.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.024399,
+    "lng": 15.20136,
+    "facebook": "https://www.facebook.com/170698379219"
+  },
+  {
+    "id": "viva-studio-kolin",
+    "name": "Viva Studio",
+    "area": "kolin",
+    "address": "Legerova 87, 280 02 Kolín",
+    "services": [
+      "manikura",
+      "kosmetika"
+    ],
+    "website": "http://www.vivastudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 313 129 389",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://vivastudio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.0247,
+    "lng": 15.200071,
+    "facebook": "https://www.facebook.com/102416553251633"
+  },
+  {
+    "id": "beauty-by-jane-kolin",
+    "name": "Beauty by Jane",
+    "area": "kolin",
+    "address": "Na Hradbách 123, 280 02 Kolín",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://beautyjane.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 733 313 235",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautyjane.cz/",
+      "https://www.instagram.com/salonbeautybyjane"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.028057,
+    "lng": 15.199008,
+    "facebook": "https://www.facebook.com/profile.php?id=100083148761644"
+  },
+  {
+    "id": "tm-salon-kolin",
+    "name": "TM Salon",
+    "area": "kolin",
+    "address": "Kouřimská 12, 280 02 Kolín",
+    "services": [
+      "manikura",
+      "kadernictvi"
+    ],
+    "website": "http://www.tmsalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 434 102",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Gellak stavěný",
+        "amount": 990,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih",
+        "amount": 990,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melír",
+        "amount": 3990,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://tomas253.wixsite.com/tmsalon/cenik",
+    "sourceUrls": [
+      "https://tomas253.wixsite.com/tmsalon",
+      "https://www.instagram.com/tmsalon_tomasmartinek"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.026814,
+    "lng": 15.200625,
+    "facebook": "https://www.facebook.com/tomas.martinek.948"
+  },
+  {
+    "id": "christi-aesthetics-beauty-spa-kolin",
+    "name": "Christi aesthetics & beauty spa",
+    "area": "kolin",
+    "address": "Mlýnská 1199, 280 02 Kolín",
+    "services": [
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://www.christi.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 778 119 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://christi.cz/",
+      "https://www.instagram.com/salon.christi"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.030613,
+    "lng": 15.204914,
+    "facebook": "https://www.facebook.com/salon.christi"
+  },
+  {
+    "id": "allen-studio-kolin",
+    "name": "Allen studio",
+    "area": "kolin",
+    "address": "Kmochova 286, 280 02 Kolín",
+    "services": [
+      "liceni",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "https://studioallen.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 888 644",
+    "prices": [
+      {
+        "service": "liceni",
+        "label": "Večerní líčení",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Svatební líčení",
+        "amount": 500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studioallen.cz/kosmetika/",
+    "sourceUrls": [
+      "https://studioallen.cz/",
+      "https://www.instagram.com/studioallenkolin",
+      "https://www.tiktok.com/@studioallen"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.026394,
+    "lng": 15.196488,
+    "facebook": "https://www.facebook.com/profile.php?id=100069841586472"
+  },
+  {
+    "id": "kadernictvi-glanc-kolin",
+    "name": "Kadeřnictví Glanc",
+    "area": "kolin",
+    "address": "Kovářská 98, 280 02 Kolín",
+    "services": [
+      "kadernictvi",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.kadernictvi-glanc.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 202 208",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kadernictvi-glanc.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.028461,
+    "lng": 15.199381,
+    "facebook": "https://www.facebook.com/kadernictviglanc"
+  },
+  {
+    "id": "studio-levandule-kolin",
+    "name": "Studio Levandule",
+    "area": "kolin",
+    "address": "Masarykova 823, 280 02 Kolín",
+    "services": [
+      "manikura",
+      "kadernictvi",
+      "liceni"
+    ],
+    "website": "http://www.studiolevandule.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 321 711 700",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Melírování, AirTouch, Baleyage, Ombre",
+        "amount": 250,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.studiolevandule.cz/cenik/",
+    "sourceUrls": [
+      "https://www.studiolevandule.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.022945,
+    "lng": 15.187024,
+    "facebook": "https://www.facebook.com/studiolevandule"
+  },
+  {
+    "id": "kadernictvi-haro-kolin",
+    "name": "Kadeřnictví HÁRO",
+    "area": "kolin",
+    "address": "Politických vězňů 35, 280 02 Kolín",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.kadernictvi-haro.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 278 819",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukání + stiling",
+        "amount": 1250,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení a zesvětlovaní",
+        "amount": 1800,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kadernictvi-haro.cz/cenik",
+    "sourceUrls": [
+      "https://www.kadernictvi-haro.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.02615,
+    "lng": 15.201123,
+    "facebook": "https://www.facebook.com/harokolin"
+  },
+  {
+    "id": "thajske-masaze-kolin",
+    "name": "Thajské masáže Kolín",
+    "area": "kolin",
+    "address": "Havlíčkova 376, 280 02 Kolín",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.thajske-masaze-kolin.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 736 631 680",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thajske-masaze-kolin.cz/",
+      "https://www.instagram.com/thajske_masaze_kolin"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.012241,
+    "lng": 15.225272,
+    "facebook": "https://www.facebook.com/thajskemasazekolin"
+  },
+  {
+    "id": "thajske-masaze-zen-salon-kolin",
+    "name": "Thajské masáže ZEN SALON",
+    "area": "kolin",
+    "address": "Mostní 73, 280 02 Kolín",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.zensalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 555 611",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zensalon.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.02792,
+    "lng": 15.204026,
+    "facebook": "https://www.facebook.com/ThajskemasazeZENSALON"
+  },
+  {
+    "id": "salon-adriana-kolin",
+    "name": "Salon Adriana",
+    "area": "kolin",
+    "address": "Pražská 18, 280 02 Kolín",
+    "services": [
+      "kadernictvi",
+      "manikura",
+      "barber-shop",
+      "masaze"
+    ],
+    "website": "http://www.salonadriana.eu/",
+    "bookingUrl": "https://noona.app/cs/salonadrianakadernictvivkoline",
+    "bookingPlatform": "noona",
+    "phone": null,
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná",
+        "amount": 400,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih, foukaná",
+        "amount": 500,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva, střih, foukaná",
+        "amount": 1400,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.salonadriana.eu/damske-kadernictvi.html",
+    "sourceUrls": [
+      "http://www.salonadriana.eu/",
+      "https://www.instagram.com/rachelnails09"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.028889,
+    "lng": 15.1936,
+    "facebook": "https://www.facebook.com/108128179249693",
+    "embed": true
+  }
+]

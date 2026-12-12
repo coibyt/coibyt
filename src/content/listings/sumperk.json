@@ -1,0 +1,208 @@
+[
+  {
+    "id": "vlasove-studio-sona-sumperk",
+    "name": "Vlasové studio Soňa",
+    "area": "sumperk",
+    "address": "Fialova 963/12, 787 01 Šumperk",
+    "services": [
+      "kadernictvi",
+      "prodlouzeni-ras",
+      "kosmetika"
+    ],
+    "website": "http://www.studiosona.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Melírování vlasů Syntetika Kompletní",
+        "amount": 500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.studiosona.cz/cenik_vlasy.php",
+    "sourceUrls": [
+      "http://www.studiosona.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.96352,
+    "lng": 16.979078,
+    "facebook": "https://www.facebook.com/pages/Vlasov%C3%A9-Studio-SO%C5%87A/172958199420808"
+  },
+  {
+    "id": "san-andreas-barber-shop-sumperk",
+    "name": "San Andreas Barber Shop",
+    "area": "sumperk",
+    "address": "nám. Míru 19, 787 01 Šumperk",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.sanandreasbarbershop.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 613 306",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický stříh/Classic cut",
+        "amount": 480,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sanandreasbarbershop.cz/",
+    "sourceUrls": [
+      "https://www.sanandreasbarbershop.cz/",
+      "https://www.instagram.com/andrea.san_andreas"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.965683,
+    "lng": 16.970337,
+    "facebook": "https://www.facebook.com/sanandreasbarbershop"
+  },
+  {
+    "id": "panske-kadernictvi-sumperk-vlakove-nadrazi-sumperk",
+    "name": "Pánské kadeřnictví. Šumperk vlakové nádraží",
+    "area": "sumperk",
+    "address": "Jesenická 464/4, 787 01 Šumperk",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.panskekadernictvi.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 583 211 044",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.panskekadernictvi.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.962093,
+    "lng": 16.982155,
+    "facebook": "https://www.facebook.com/panskekadernictvisumperk"
+  },
+  {
+    "id": "beauty-care-medic-sumperk",
+    "name": "Beauty Care Medic",
+    "area": "sumperk",
+    "address": "Slovanská 1779/17, Šumperk",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://beautycaremedic.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 799 022 212",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "RELAXAČNÍ MASÁŽ AROMA OLEJÍČKEM celková 70 minut",
+        "amount": 1150,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "SPORTOVNÍ MASÁŽ celková 70 minut",
+        "amount": 1050,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "KLASICKÁ MASÁŽ celková 70 minut",
+        "amount": 950,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautycaremedic.cz/cenik/",
+    "sourceUrls": [
+      "https://beautycaremedic.cz/",
+      "https://www.instagram.com/beautycaremedic_sumperk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.965229,
+    "lng": 16.973766,
+    "facebook": "https://www.facebook.com/beautycaremedic"
+  },
+  {
+    "id": "kosmeticky-salon-sarka-sumperk",
+    "name": "Kosmetický salón Šárka",
+    "area": "sumperk",
+    "address": "Luční 15, 787 01 Šumperk",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.cosmetik.unas.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.cosmetik.unas.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.958195,
+    "lng": 16.96944,
+    "facebook": "https://www.facebook.com/1139734429410368"
+  },
+  {
+    "id": "amazing-body-care-sumperk",
+    "name": "Amazing Body Care",
+    "area": "sumperk",
+    "address": "Lužickosrbská 114/6, 787 01 Šumperk",
+    "services": [
+      "prodlouzeni-ras"
+    ],
+    "website": "http://www.salonbeautyvisage.cz/",
+    "bookingUrl": "https://salonbeauty-visage.reservio.com/amazing-body-care-s-r-o",
+    "bookingPlatform": "reservio",
+    "phone": "+420 732 800 077",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonbeautyvisage.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.966129,
+    "lng": 16.96986,
+    "facebook": "https://www.facebook.com/102069462127264",
+    "embed": false
+  },
+  {
+    "id": "amy-thajske-masaze-sumperk",
+    "name": "Amy - Thajské masáže",
+    "area": "sumperk",
+    "address": "Lužickosrbská 122, 787 01 Šumperk",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.amythai.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 705 105 284",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Tradiční thajská masáž 60 min",
+        "amount": 890,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Thajská olejová masáž 60 min",
+        "amount": 890,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.amythai.cz/",
+    "sourceUrls": [
+      "https://www.amythai.cz/",
+      "https://www.instagram.com/amy_thajske_masaze_sumperk"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.965645,
+    "lng": 16.969841,
+    "facebook": "https://www.facebook.com/profile.php?id=100087042012374"
+  }
+]

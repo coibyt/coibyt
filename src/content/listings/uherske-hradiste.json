@@ -1,0 +1,295 @@
+[
+  {
+    "id": "alfa-barbershop-uherske-hradiste",
+    "name": "Alfa Barbershop",
+    "area": "uherske-hradiste",
+    "address": "Dlouhá 1391, 686 01 Uherské Hradiště",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://www.alfabarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 770 669 372",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.alfabarber.cz/",
+      "https://www.instagram.com/alfabarber.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.071281,
+    "lng": 17.457102,
+    "facebook": "https://www.facebook.com/alfabarber.cz"
+  },
+  {
+    "id": "studio-barbershop-uherske-hradiste",
+    "name": "Studio Barbershop",
+    "area": "uherske-hradiste",
+    "address": "Hradební 1555, 686 01 Uherské Hradiště",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://studiobarbershop.cz/",
+    "bookingUrl": "https://booking.reservanto.cz/Modal/?id=20228&rId=30345&sId=73222",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 702 001 311",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih 45 minut",
+        "amount": 480,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiobarbershop.cz/",
+    "sourceUrls": [
+      "https://www.studiobarbershop.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.069229,
+    "lng": 17.463709,
+    "facebook": "https://www.facebook.com/105749982534228",
+    "embed": true
+  },
+  {
+    "id": "salon-valentyn-uherske-hradiste",
+    "name": "Salon Valentýn",
+    "area": "uherske-hradiste",
+    "address": "Sloupského 1197, 686 01 Uherské Hradiště",
+    "services": [
+      "kosmetika",
+      "kadernictvi"
+    ],
+    "website": "http://www.salonvalentyn.cz",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 572 556 495",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih krátký - dlouhý vlas",
+        "amount": 310,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva - středně dlouhý vlas",
+        "amount": 630,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva - dlouhý vlas",
+        "amount": 760,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.salonvalentyn.cz/cenik/",
+    "sourceUrls": [
+      "http://www.salonvalentyn.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.069702,
+    "lng": 17.457293,
+    "facebook": "https://www.facebook.com/581341611890747"
+  },
+  {
+    "id": "dream-visage-uherske-hradiste",
+    "name": "Dream Visage",
+    "area": "uherske-hradiste",
+    "address": "Stojanova 478, 686 01 Uherské Hradiště",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.dreamvisage.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 500 709",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dreamvisage.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.066494,
+    "lng": 17.458504,
+    "facebook": "https://www.facebook.com/103808134821216"
+  },
+  {
+    "id": "studio-promeny-uherske-hradiste",
+    "name": "Studio Proměny",
+    "area": "uherske-hradiste",
+    "address": "Nádražní 25, 686 01 Uherské Hradiště",
+    "services": [
+      "liceni"
+    ],
+    "website": "http://www.pinkladies.wbs.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 315 901",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pinkladies.wbs.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.067726,
+    "lng": 17.458588,
+    "facebook": "https://www.facebook.com/studiopromeny"
+  },
+  {
+    "id": "freya-touch-of-beauty-uherske-hradiste",
+    "name": "FREYA touch of beauty",
+    "area": "uherske-hradiste",
+    "address": "Šromova 137, 686 01 Uherské Hradiště",
+    "services": [
+      "liceni"
+    ],
+    "website": "https://www.salonfreya.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 679 333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonfreya.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.070263,
+    "lng": 17.460758,
+    "facebook": "https://www.facebook.com/FREYA-touch-of-beauty-409827452457588"
+  },
+  {
+    "id": "hair-studio-paulina-uherske-hradiste",
+    "name": "Hair Studio Paulina",
+    "area": "uherske-hradiste",
+    "address": "Masarykovo náměstí 34, 686 01 Uherské Hradiště",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.hairstudiopaulina.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 435 243",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, foukaná, stylling",
+        "amount": 1300,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Delší vlasy + foukaná",
+        "amount": 550,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairstudiopaulina.cz/cenik/",
+    "sourceUrls": [
+      "https://www.hairstudiopaulina.cz/",
+      "https://www.instagram.com/hair_studio_paulina"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.06881,
+    "lng": 17.459188,
+    "facebook": "https://www.facebook.com/hairstudiopaulina"
+  },
+  {
+    "id": "evka-kadernictvi-uherske-hradiste",
+    "name": "Evka kadeřnictví",
+    "area": "uherske-hradiste",
+    "address": "Na Splávku 1182, 686 01 Uherské Hradiště",
+    "services": [
+      "kadernictvi",
+      "manikura",
+      "barber-shop"
+    ],
+    "website": "https://www.evkakadernictvi.cz/rezervacni-system/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 721 948 503",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih, mytí, foukání, styling",
+        "amount": 730,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, foukání, styling",
+        "amount": 520,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva, mytí, foukání, styling",
+        "amount": 960,
+        "from": true
+      },
+      {
+        "service": "barber-shop",
+        "label": "Střih vlasů s mytím",
+        "amount": 380,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.evkakadernictvi.cz/kadernictvi/",
+    "sourceUrls": [
+      "https://www.evkakadernictvi.cz/rezervacni-system/",
+      "https://www.instagram.com/evkakadernictvi_pedikura"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.06818,
+    "lng": 17.458206,
+    "facebook": "https://www.facebook.com/evkakadernictvi"
+  },
+  {
+    "id": "sperti-studio-uherske-hradiste",
+    "name": "Sperti Studio",
+    "area": "uherske-hradiste",
+    "address": "Zelný trh 1249, 686 01 Uherské Hradiště",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.spertistudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 016 616",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.spertistudio.cz/",
+      "https://www.instagram.com/spertistudio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.069344,
+    "lng": 17.459053,
+    "facebook": "https://www.facebook.com/spertistudio"
+  },
+  {
+    "id": "anel-permanent-make-up-uherske-hradiste",
+    "name": "Anel Permanent Make-up",
+    "area": "uherske-hradiste",
+    "address": "Protzkarova 51, 686 01 Uherské Hradiště",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.anelstudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 779 100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://anelstudio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.068813,
+    "lng": 17.458935,
+    "facebook": "https://www.facebook.com/728634703851317"
+  }
+]

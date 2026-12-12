@@ -4,11 +4,11 @@ import { TrackLink } from "@/components/listings/track-link";
 // Zalo / WhatsApp / Facebook button for a directory salon: opens the app on the
 // salon's own number, or its Facebook page, so a customer can message the owner for free.
 const LABEL = {
-  zalo: { vi: "Nhắn Zalo", en: "Message on Zalo", fi: "Viesti Zalossa", de: "Über Zalo schreiben", pl: "Napisz na Zalo" },
-  whatsapp: { vi: "Nhắn WhatsApp", en: "WhatsApp", fi: "WhatsApp-viesti", de: "WhatsApp", pl: "WhatsApp" },
-  facebook: { vi: "Facebook của tiệm", en: "Salon's Facebook", fi: "Salongin Facebook", de: "Facebook des Salons", pl: "Facebook salonu" },
-  tiktok: { vi: "TikTok của tiệm", en: "Salon's TikTok", fi: "Salongin TikTok", de: "TikTok des Salons", pl: "TikTok salonu" },
-  instagram: { vi: "Instagram của tiệm", en: "Salon's Instagram", fi: "Salongin Instagram", de: "Instagram des Salons", pl: "Instagram salonu" },
+  zalo: { vi: "Nhắn Zalo", en: "Message on Zalo", fi: "Viesti Zalossa", de: "Über Zalo schreiben", pl: "Napisz na Zalo", cs: "Napsat na Zalo" },
+  whatsapp: { vi: "Nhắn WhatsApp", en: "WhatsApp", fi: "WhatsApp-viesti", de: "WhatsApp", pl: "WhatsApp", cs: "WhatsApp" },
+  facebook: { vi: "Facebook của tiệm", en: "Salon's Facebook", fi: "Salongin Facebook", de: "Facebook des Salons", pl: "Facebook salonu", cs: "Facebook salonu" },
+  tiktok: { vi: "TikTok của tiệm", en: "Salon's TikTok", fi: "Salongin TikTok", de: "TikTok des Salons", pl: "TikTok salonu", cs: "TikTok salonu" },
+  instagram: { vi: "Instagram của tiệm", en: "Salon's Instagram", fi: "Salongin Instagram", de: "Instagram des Salons", pl: "Instagram salonu", cs: "Instagram salonu" },
 } as const;
 const EVENT = { zalo: "zalo", whatsapp: "wa", facebook: "fb", tiktok: "tt", instagram: "ig" } as const;
 const COLOR = {
@@ -26,11 +26,11 @@ const ICON = {
   instagram: "M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.3-3.3a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2Z",
 } as const;
 
-const WEBSITE = { vi: "Website của tiệm", en: "Salon's website", fi: "Salongin verkkosivut", de: "Website des Salons", pl: "Strona salonu" } as const;
+const WEBSITE = { vi: "Website của tiệm", en: "Salon's website", fi: "Salongin verkkosivut", de: "Website des Salons", pl: "Strona salonu", cs: "Web salonu" } as const;
 
 /** Plain grey icon for the area pages, where only the booking button should stand out.
  * The salon's pages open in their tab on its VaraaAi page; a chat opens its app. */
-export function QuietIcon({ id, app, profile, chatHref, lang }: { id: string; app: keyof typeof LABEL | "website"; profile: string; chatHref?: string; lang: "vi" | "en" | "fi" | "de" | "pl" }) {
+export function QuietIcon({ id, app, profile, chatHref, lang }: { id: string; app: keyof typeof LABEL | "website"; profile: string; chatHref?: string; lang: "vi" | "en" | "fi" | "de" | "pl" | "cs" }) {
   const label = app === "website" ? WEBSITE[lang] : LABEL[app][lang];
   return (
     <TrackLink
@@ -51,7 +51,7 @@ export function QuietIcon({ id, app, profile, chatHref, lang }: { id: string; ap
   );
 }
 
-export function ChatButton({ id, app, href, lang }: { id: string; app: keyof typeof LABEL; href: string; lang: "vi" | "en" | "fi" | "de" | "pl" }) {
+export function ChatButton({ id, app, href, lang }: { id: string; app: keyof typeof LABEL; href: string; lang: "vi" | "en" | "fi" | "de" | "pl" | "cs" }) {
   return (
     <TrackLink
       href={href}

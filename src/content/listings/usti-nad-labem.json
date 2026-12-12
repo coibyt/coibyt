@@ -1,0 +1,333 @@
+[
+  {
+    "id": "ketom-thajske-masaze-usti-nad-labem",
+    "name": "Ketom - Thajské masáže",
+    "area": "usti-nad-labem",
+    "address": "Moskevská 1351/5, 400 01 Ústí nad Labem",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.ketom.cz/thajska-masaz/usti-nad-labem/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 420 910 001",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ketom.cz/thajska-masaz/usti-nad-labem/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.662567,
+    "lng": 14.032547,
+    "facebook": "https://www.facebook.com/215899475917659"
+  },
+  {
+    "id": "studio-sawadee-usti-nad-labem",
+    "name": "Studio Sawadee",
+    "area": "usti-nad-labem",
+    "address": "Ve Stromkách 288/12, 400 01 Ústí nad Labem",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.studiosawadee.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 722 704 301",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Thajská olejová masáž 60 min",
+        "amount": 800,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Thajská tradiční masáž 60 min",
+        "amount": 750,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Thajská anti-stress masáž 60 min",
+        "amount": 750,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiosawadee.cz/cenik",
+    "sourceUrls": [
+      "https://www.studiosawadee.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.680664,
+    "lng": 14.003843,
+    "facebook": "https://www.facebook.com/1453076174924409"
+  },
+  {
+    "id": "masaze-usti-nad-labem",
+    "name": "Masáže Ústí nad Labem",
+    "area": "usti-nad-labem",
+    "address": "Moskevská 1351/5, 400 01 Ústí nad Labem",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.ketom.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 420 910 001",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ketom.cz/",
+      "https://www.instagram.com/ketom_thajske_masaze"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.662506,
+    "lng": 14.032542,
+    "facebook": "https://www.facebook.com/KetomThai"
+  },
+  {
+    "id": "studio-julie-usti-nad-labem",
+    "name": "Studio Julie",
+    "area": "usti-nad-labem",
+    "address": "Březová 1295/7, 400 03 Ústí nad Labem",
+    "services": [
+      "kosmetika",
+      "prodlouzeni-ras"
+    ],
+    "website": "http://www.studiojulie.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 822 193",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling 45 min",
+        "amount": 850,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiojulie.cz/",
+    "sourceUrls": [
+      "https://www.studiojulie.cz/",
+      "https://www.instagram.com/studio_julie_rasy_a_kosmetika"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.632393,
+    "lng": 14.055809,
+    "facebook": "https://www.facebook.com/studiojulieul"
+  },
+  {
+    "id": "studio-tess-usti-nad-labem",
+    "name": "Studio Tess",
+    "area": "usti-nad-labem",
+    "address": "Elišky Krásnohorské 1339/15, 400 01 Ústí nad Labem",
+    "services": [
+      "prodlouzeni-ras",
+      "kosmetika"
+    ],
+    "website": "http://studio-tess.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 444 465",
+    "prices": [
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Prodloužení řas 2-3D nový set",
+        "amount": 1650,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Proudloužení řas 4-5D nový set 1¨",
+        "amount": 950,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studio-tess.webnode.cz/prodlouzeni-ras/",
+    "sourceUrls": [
+      "https://studio-tess.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.663857,
+    "lng": 14.039074,
+    "facebook": "https://www.facebook.com/1859400524300510"
+  },
+  {
+    "id": "studio-pod-parkem-usti-nad-labem",
+    "name": "Studio Pod Parkem",
+    "area": "usti-nad-labem",
+    "address": "Pod Parkem 2560/22, 400 11 Ústí nad Labem",
+    "services": [
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://studiopodparkem.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Kombinovaná + gel lak",
+        "amount": 850,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Suchá+ gel lak",
+        "amount": 950,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiopodparkem.cz/pedikura/",
+    "sourceUrls": [
+      "https://www.studiopodparkem.cz/",
+      "https://www.instagram.com/podparkem"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.678543,
+    "lng": 14.031168,
+    "facebook": "https://www.facebook.com/profile.php?id=61552721525023"
+  },
+  {
+    "id": "barber-shop-pepe-usti-nad-labem",
+    "name": "Barber shop pepe",
+    "area": "usti-nad-labem",
+    "address": "Londýnská 1, 400 01 Ústí nad Labem",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://barbershoppepes.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 942 500",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Panský střih",
+        "amount": 460,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://barbershoppepes.webnode.cz/cenik/",
+    "sourceUrls": [
+      "https://barbershoppepes.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.665356,
+    "lng": 14.03184,
+    "facebook": "https://www.facebook.com/1561381420562211"
+  },
+  {
+    "id": "blackgold-barbershop-usti-nad-labem",
+    "name": "BlackGold Barbershop",
+    "area": "usti-nad-labem",
+    "address": "Masarykova 780/228, 400 01 Ústí nad Labem",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://blackgoldbarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 635 918",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Střih",
+        "amount": 580,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://blackgoldbarber.cz/",
+    "sourceUrls": [
+      "https://blackgoldbarber.cz/",
+      "https://www.instagram.com/blackgoldbarbershop_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.675041,
+    "lng": 14.016257,
+    "facebook": "https://www.facebook.com/profile.php?id=100089583840056"
+  },
+  {
+    "id": "hair4u-kadernictvi-usti-nad-labem",
+    "name": "Hair4U kadeřnictví Ústí nad Labem",
+    "area": "usti-nad-labem",
+    "address": "Masarykova 827/191, 400 01 Ústí nad Labem",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.hair4u.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 343 947",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Melír celkový",
+        "amount": 3800,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Balayage + střih",
+        "amount": 3500,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Airtouch Premium",
+        "amount": 6000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.Hair4U.cz/cenik",
+    "sourceUrls": [
+      "https://www.Hair4U.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.674114,
+    "lng": 14.017173,
+    "facebook": "https://www.facebook.com/Hair4U.cz"
+  },
+  {
+    "id": "kadernictvi-ladies-usti-nad-labem",
+    "name": "Kadeřnictví Ladies",
+    "area": "usti-nad-labem",
+    "address": "Revoluční 206/8, 400 01 Ústí nad Labem",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.kadernictviladies.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Barvení",
+        "amount": 430,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Červený melír 2v",
+        "amount": 1410,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Melír přes čepici",
+        "amount": 410,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kadernictviladies.cz/",
+    "sourceUrls": [
+      "https://www.kadernictviladies.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.66032,
+    "lng": 14.042901,
+    "facebook": "https://www.facebook.com/p/Kade%C5%99nictv%C3%AD-Ladies-100084312258147"
+  }
+]

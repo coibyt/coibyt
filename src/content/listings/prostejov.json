@@ -1,0 +1,147 @@
+[
+  {
+    "id": "naisy-gentleman-prostejov",
+    "name": "Naisy Gentleman",
+    "area": "prostejov",
+    "address": "Jiráskovo nám. 429, 796 01 Prostějov",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.naisygentleman.cz/",
+    "bookingUrl": "https://naisy-gentleman.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 776 880 110",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Promelírování vlasů",
+        "amount": 600,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih + hot towel",
+        "amount": 830,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.naisygentleman.cz/",
+    "sourceUrls": [
+      "https://www.naisygentleman.cz/",
+      "https://www.instagram.com/naisygentleman"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.472527,
+    "lng": 17.106737,
+    "facebook": "https://www.facebook.com/profile.php?id=100063715831544",
+    "embed": false
+  },
+  {
+    "id": "salon-infinity-prostejov",
+    "name": "Salon Infinity",
+    "area": "prostejov",
+    "address": "Na Lukách 427/5, 796 04 Prostějov",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.beautynity.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 696 971",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautynity.cz/",
+      "https://www.instagram.com/beautynity.salon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.477726,
+    "lng": 17.087719,
+    "facebook": "https://www.facebook.com/beautynity.cz"
+  },
+  {
+    "id": "zen-garden-beauty-studio-prostejov",
+    "name": "ZEN GARDEN beauty studio",
+    "area": "prostejov",
+    "address": "Kostelecká 264/18, 796 01 Prostějov",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.zengardenbeauty.cz/",
+    "bookingUrl": "https://www.fresha.com/cs/book-now/zen-garden-beauty-studio-j2ijfhrh/services?lid=1432150&eid=3251805&pId=1360076",
+    "bookingPlatform": "fresha",
+    "phone": "+420 736 153 654",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Hloubkové čištění pleti",
+        "amount": 1500,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření Půvabná",
+        "amount": 1450,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření Hodinovka",
+        "amount": 1150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.zengardenbeauty.cz/sluzby/",
+    "sourceUrls": [
+      "https://www.zengardenbeauty.cz/",
+      "https://www.instagram.com/zengarden_beautystudio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.476688,
+    "lng": 17.107899,
+    "facebook": "https://www.facebook.com/profile.php?id=100095279276475",
+    "embed": false
+  },
+  {
+    "id": "evitas-prostejov",
+    "name": "Evitas",
+    "area": "prostejov",
+    "address": "náměstí Padlých hrdinů 2585/7, 796 01 Prostějov",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.evitas.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 102 086",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 790,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení & Střih “Basic”",
+        "amount": 1200,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení & Střih “Extra”",
+        "amount": 1600,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.evitas.cz/",
+    "sourceUrls": [
+      "https://www.evitas.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.473598,
+    "lng": 17.121006,
+    "facebook": "https://www.facebook.com/evitaskadernictviakosmetika"
+  }
+]

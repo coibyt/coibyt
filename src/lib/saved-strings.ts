@@ -70,6 +70,20 @@ const STRINGS = {
     find: "Znajdź salon",
     remove: "Usuń",
   },
+  cs: {
+    like: "To se mi líbí",
+    liked: "Líbí se mi",
+    share: "Sdílet",
+    copied: "Odkaz zkopírován",
+    save: "Uložit",
+    saved: "Uloženo",
+    seeSaved: "Zobrazit uložené salony",
+    title: "Uložené salony",
+    hint: "Seznam je uložený v zařízení, které právě používáte.",
+    empty: "Zatím nemáte uložený žádný salon. Otevřete stránku salonu a klepněte na Uložit.",
+    find: "Najít salon",
+    remove: "Odebrat",
+  },
 };
 
 /** The directory exists in these languages; the rest of the site's languages read English. */

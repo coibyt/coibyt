@@ -3,15 +3,17 @@
 //   Vietnam: /salon/<service>/<place>     (e.g. /salon/noi-mi/quan-1)
 //   Germany: /salons/<service>/<place>    (e.g. /de/salons/nagelstudio/berlin)
 //   Poland:  /salony/<service>/<place>    (e.g. /pl/salony/paznokcie/warszawa)
+//   Czech Republic: /salony-krasy/<service>/<place> (e.g. /cs/salony-krasy/manikura/praha)
 // Each page puts the salons that take bookings on VaraaAi first, then the
 // other salons of the area from src/content/listings (facts and prices
 // copied from the salons' OWN websites or official pages, with source and
 // date), each with a link to the salon's own booking page and a "claim this
 // page" link.
 import activity from "@/content/listing-activity.json";
-import { fiIn, plSalons, plWhere } from "./intro";
+import { csSalons, csWhere, fiIn, plSalons, plWhere } from "./intro";
 import { loadCity } from "./load";
 import { alternatesFor, localizedUrl } from "@/lib/seo";
+import { CZ_CITIES, CZ_IDS, type CzCityId } from "./cs-cities";
 import { DE_CITIES, DE_IDS, type DeCityId } from "./de-cities";
 import { PL_CITIES, PL_IDS, type PlCityId } from "./pl-cities";
 import { ONE_PAGE_VN, VN_CITIES, type OnePageVn } from "./vn-cities";
@@ -74,13 +76,13 @@ export { ONE_PAGE_VN, type OnePageVn };
 
 /** The kind of service; also the Finnish market's URL slug. */
 export type ServiceSlug = "ripsienpidennykset" | "geelikynnet" | "hieronta" | "kasvohoidot" | "kampaamo" | "parturi" | "meikkaus";
-export type Lang = "vi" | "en" | "fi" | "de" | "pl";
-export type MarketId = "fi" | "vn" | "hn" | "dn" | "hp" | "ct" | "hue" | "vt" | "nt" | "bh" | "espoo" | "vantaa" | "tampere" | "turku" | "oulu" | OnePageFi | OnePageVn | DeCityId | PlCityId;
+export type Lang = "vi" | "en" | "fi" | "de" | "pl" | "cs";
+export type MarketId = "fi" | "vn" | "hn" | "dn" | "hp" | "ct" | "hue" | "vt" | "nt" | "bh" | "espoo" | "vantaa" | "tampere" | "turku" | "oulu" | OnePageFi | OnePageVn | DeCityId | PlCityId | CzCityId;
 /** Finnish cities with one page per service for the whole city, no areas. */
 export const ONE_PAGE_FI = ["lahti", "kuopio", "jyvaskyla", "pori", "hameenlinna", "rovaniemi", "joensuu", "seinajoki", "vaasa", "kokkola", "kouvola", "porvoo", "lappeenranta", "jarvenpaa", "hyvinkaa", "lohja", "salo", "rauma", "mikkeli", "kotka", "kerava", "kirkkonummi", "tuusula", "nurmijarvi", "vihti", "riihimaki", "nokia", "ylojarvi", "kangasala", "sastamala", "raisio", "forssa", "imatra", "savonlinna", "kajaani", "iisalmi", "kemi", "tornio"] as const;
 export type OnePageFi = (typeof ONE_PAGE_FI)[number];
-/** Place names: German and Polish only where they differ from the English name. */
-type L = Record<Exclude<Lang, "de" | "pl">, string> & { de?: string; pl?: string };
+/** Place names: German, Polish and Czech only where they differ from the English name. */
+type L = Record<Exclude<Lang, "de" | "pl" | "cs">, string> & { de?: string; pl?: string; cs?: string };
 
 export interface ListingPrice {
   /** The market's URL slug of the service. */
@@ -128,7 +130,7 @@ export interface Market {
   profileBase: string;
   /** The city page's slug, e.g. "helsinki". */
   city: string;
-  currency: "EUR" | "VND" | "PLN";
+  currency: "EUR" | "VND" | "PLN" | "CZK";
   areas: string[];
   /** URL slug → kind of service, in the order shown. */
   services: Record<string, ServiceSlug>;
@@ -261,6 +263,38 @@ function plCity(id: PlCityId): Market {
     cityTail: names,
     centers: { [id]: c.center, ...Object.fromEntries(Object.entries(c.areas).map(([a, x]) => [a, x.center])) },
     names: { paznokcie: { vi: "Làm nail", en: "Nail salons" }, "salon-kosmetyczny": { vi: "Spa chăm sóc da mặt" } },
+  };
+}
+
+/** The Czech cities' services. */
+const CZ_SERVICES: Record<string, ServiceSlug> = {
+  manikura: "geelikynnet",
+  "prodlouzeni-ras": "ripsienpidennykset",
+  kadernictvi: "kampaamo",
+  "barber-shop": "parturi",
+  kosmetika: "kasvohoidot",
+  masaze: "hieronta",
+  liceni: "meikkaus",
+};
+
+function czCity(id: CzCityId): Market {
+  const c = CZ_CITIES[id];
+  const names = { fi: c.fi ?? c.en, en: c.en, vi: c.en, de: c.de ?? c.cs, pl: c.pl ?? c.cs, cs: c.cs };
+  return {
+    id,
+    base: "/salony-krasy",
+    profileBase: "/salon-krasy",
+    city: id,
+    currency: "CZK",
+    areas: Object.keys(c.areas),
+    services: CZ_SERVICES,
+    listings: c.listings,
+    varaaai: {},
+    // Only Prague has areas, its districts: "Praha 5", "Prague 5", "Prag 5".
+    placeNames: { [id]: names, ...Object.fromEntries(Object.entries(c.areas).map(([a, x]) => [a, { fi: x.cs, en: x.en, vi: x.en, de: x.cs.replace("Praha", "Prag"), pl: x.cs.replace("Praha", "Praga"), cs: x.cs }])) },
+    cityTail: names,
+    centers: { [id]: c.center, ...Object.fromEntries(Object.entries(c.areas).map(([a, x]) => [a, x.center])) },
+    names: { manikura: { vi: "Làm nail", en: "Nail salons" }, kosmetika: { vi: "Spa chăm sóc da mặt" } },
   };
 }
 
@@ -797,19 +831,20 @@ export const MARKETS: Record<MarketId, Market> = {
   ...(Object.fromEntries(ONE_PAGE_VN.map((id) => [id, onePageVnCity(id)])) as Record<OnePageVn, Market>),
   ...(Object.fromEntries(DE_IDS.map((id) => [id, deCity(id)])) as Record<DeCityId, Market>),
   ...(Object.fromEntries(PL_IDS.map((id) => [id, plCity(id)])) as Record<PlCityId, Market>),
+  ...(Object.fromEntries(CZ_IDS.map((id) => [id, czCity(id)])) as Record<CzCityId, Market>),
 };
 
-export type Country = "FI" | "VN" | "DE" | "PL";
+export type Country = "FI" | "VN" | "DE" | "PL" | "CZ";
 export function countryOf(m: Market): Country {
-  return m.currency === "VND" ? "VN" : m.currency === "PLN" ? "PL" : m.base === "/salons" ? "DE" : "FI";
+  return m.currency === "VND" ? "VN" : m.currency === "PLN" ? "PL" : m.currency === "CZK" ? "CZ" : m.base === "/salons" ? "DE" : "FI";
 }
 
 /** Languages besides vi, en and fi that a country's directory pages are offered to Google in. */
-export const OWN_LANGUAGE: Partial<Record<Country, "de" | "pl">> = { DE: "de", PL: "pl" };
+export const OWN_LANGUAGE: Partial<Record<Country, "de" | "pl" | "cs">> = { DE: "de", PL: "pl", CZ: "cs" };
 
-/** The directory is written in these languages; German pages are for Google only in Germany, Polish ones in Poland. */
+/** The directory is written in these languages; German pages are for Google only in Germany, Polish ones in Poland, Czech ones in the Czech Republic. */
 export function isDirectoryLocale(locale: string) {
-  return locale === "vi" || locale === "en" || locale === "fi" || locale === "de" || locale === "pl";
+  return locale === "vi" || locale === "en" || locale === "fi" || locale === "de" || locale === "pl" || locale === "cs";
 }
 /** Canonical, hreflang and robots of a directory page. `full`: enough salons to be indexed. */
 export function directorySeo(m: Market, path: string, locale: string, full = true) {
@@ -817,7 +852,7 @@ export function directorySeo(m: Market, path: string, locale: string, full = tru
   const alternates = alternatesFor(path, locale);
   return {
     alternates: own ? { ...alternates, languages: { ...alternates?.languages, [own]: localizedUrl(own, path) } } : alternates,
-    robots: { index: full && (locale === own || (locale !== "de" && locale !== "pl")), follow: true },
+    robots: { index: full && (locale === own || (locale !== "de" && locale !== "pl" && locale !== "cs")), follow: true },
   };
 }
 
@@ -899,25 +934,30 @@ export function pagePath(m: Market, service: string, place: string) {
   return `${m.base}/${service}/${place}`;
 }
 export function langOf(locale: string): Lang {
-  return locale === "fi" || locale === "en" || locale === "de" || locale === "pl" ? locale : "vi";
+  return locale === "fi" || locale === "en" || locale === "de" || locale === "pl" || locale === "cs" ? locale : "vi";
 }
-/** "Kamppi, Helsinki"; a city centre's name already includes its city. */
+/** "Kamppi, Helsinki"; a city centre's name already includes its city, and so does "Prague 5". */
 export function placeInCity(m: Market, place: string, lang: Lang) {
   const p = placeName(m, place, lang);
-  return place === m.city || place === `${m.city}-keskusta` ? p : `${p}, ${m.cityTail[lang] ?? m.cityTail.en}`;
+  return place === m.city || place === `${m.city}-keskusta` || m.currency === "CZK" ? p : `${p}, ${m.cityTail[lang] ?? m.cityTail.en}`;
+}
+/** "Berlin Mitte", "Warszawa Wola"; "Praha 5" already names its city. */
+export function cityThenPlace(m: Market, place: string, lang: Lang) {
+  const p = placeName(m, place, lang);
+  return place === m.city || m.currency === "CZK" ? p : `${m.cityTail[lang] ?? m.cityTail.en} ${p}`;
 }
 export function placeName(m: Market, place: string, lang: Lang) {
   return m.placeNames[place]?.[lang] ?? m.placeNames[place]?.en ?? place;
 }
 
 const SERVICE_NAME: Record<ServiceSlug, Record<Lang, string>> = {
-  ripsienpidennykset: { fi: "Ripsienpidennykset", en: "Eyelash extensions", vi: "Nối mi", de: "Wimpernverlängerung", pl: "Przedłużanie rzęs" },
-  geelikynnet: { fi: "Geelikynnet", en: "Gel nails", vi: "Làm móng gel", de: "Nagelstudio", pl: "Paznokcie" },
-  hieronta: { fi: "Hieronta", en: "Massage", vi: "Massage", de: "Massage", pl: "Masaż" },
-  kasvohoidot: { fi: "Kasvohoidot", en: "Facials", vi: "Chăm sóc da mặt", de: "Kosmetikstudio", pl: "Salon kosmetyczny" },
-  kampaamo: { fi: "Kampaamo", en: "Hair salons", vi: "Làm tóc", de: "Friseur", pl: "Fryzjer" },
-  parturi: { fi: "Parturi", en: "Barbers", vi: "Cắt tóc nam", de: "Barbershop", pl: "Barber shop" },
-  meikkaus: { fi: "Meikkaus", en: "Make-up", vi: "Trang điểm", de: "Make-up", pl: "Makijaż" },
+  ripsienpidennykset: { fi: "Ripsienpidennykset", en: "Eyelash extensions", vi: "Nối mi", de: "Wimpernverlängerung", pl: "Przedłużanie rzęs", cs: "Prodloužení řas" },
+  geelikynnet: { fi: "Geelikynnet", en: "Gel nails", vi: "Làm móng gel", de: "Nagelstudio", pl: "Paznokcie", cs: "Manikúra" },
+  hieronta: { fi: "Hieronta", en: "Massage", vi: "Massage", de: "Massage", pl: "Masaż", cs: "Masáže" },
+  kasvohoidot: { fi: "Kasvohoidot", en: "Facials", vi: "Chăm sóc da mặt", de: "Kosmetikstudio", pl: "Salon kosmetyczny", cs: "Kosmetika" },
+  kampaamo: { fi: "Kampaamo", en: "Hair salons", vi: "Làm tóc", de: "Friseur", pl: "Fryzjer", cs: "Kadeřnictví" },
+  parturi: { fi: "Parturi", en: "Barbers", vi: "Cắt tóc nam", de: "Barbershop", pl: "Barber shop", cs: "Barber shop" },
+  meikkaus: { fi: "Meikkaus", en: "Make-up", vi: "Trang điểm", de: "Make-up", pl: "Makijaż", cs: "Líčení" },
 };
 export function serviceName(m: Market, service: string, lang: Lang) {
   return m.names?.[service]?.[lang] ?? SERVICE_NAME[kindOf(m, service)]?.[lang] ?? service;
@@ -932,6 +972,11 @@ export const PLATFORM_NAME: Record<string, string> = {
   booksy: "Booksy",
   moment: "Moment.pl",
   versum: "Versum",
+  reservio: "Reservio",
+  reservanto: "Reservanto",
+  notino: "Notino",
+  noona: "Noona",
+  bookio: "Bookio",
   salonkee: "Salonkee",
   varaaheti: "Varaaheti",
   facebook: "Facebook",
@@ -945,12 +990,12 @@ export function pageHeading(m: Market, service: string, place: string, lang: Lan
   const full = placeInCity(m, place, lang);
   if (lang === "fi") return `${s} ${p}`;
   if (lang === "en") return `${s} in ${full}`;
-  if (lang === "de" || lang === "pl") return place === m.city ? `${s} ${p}` : `${s} ${m.cityTail[lang] ?? m.cityTail.en} ${p}`;
+  if (lang === "de" || lang === "pl" || lang === "cs") return `${s} ${cityThenPlace(m, place, lang)}`;
   return m.currency === "VND" ? `${s} ${full}` : `${s} tại ${full}`;
 }
 
 export function fmtMoney(n: number, currency: Market["currency"], lang: Lang) {
-  return new Intl.NumberFormat(lang === "fi" ? "fi-FI" : lang === "en" ? "en-IE" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : "vi-VN", {
+  return new Intl.NumberFormat(lang === "fi" ? "fi-FI" : lang === "en" ? "en-IE" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : lang === "cs" ? "cs-CZ" : "vi-VN", {
     style: "currency",
     currency,
     maximumFractionDigits: currency === "VND" || n % 1 === 0 ? 0 : 2,
@@ -959,7 +1004,7 @@ export function fmtMoney(n: number, currency: Market["currency"], lang: Lang) {
 
 export function fmtDate(iso: string, lang: Lang) {
   const d = new Date(`${iso}T12:00:00Z`);
-  return new Intl.DateTimeFormat(lang === "fi" ? "fi-FI" : lang === "en" ? "en-GB" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : "vi-VN", { day: "numeric", month: "numeric", year: "numeric" }).format(d);
+  return new Intl.DateTimeFormat(lang === "fi" ? "fi-FI" : lang === "en" ? "en-GB" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : lang === "cs" ? "cs-CZ" : "vi-VN", { day: "numeric", month: "numeric", year: "numeric" }).format(d);
 }
 
 export const LISTING_STRINGS = {
@@ -1118,6 +1163,37 @@ export const LISTING_STRINGS = {
     empty: "Dla tej okolicy nie dodano jeszcze innych salonów.",
     areaCount: (n: number) => `${n} ${plSalons(n)}`,
   },
+  cs: {
+    crumb: "Salony krásy",
+    priceRange: (lo: string, hi: string) => `Ceny přibližně ${lo}–${hi}`,
+    bookNowTitle: "Rezervujte hned na VaraaAi",
+    bookNowSub: "Vidíte volné termíny a potvrzení dostanete hned, bez telefonování.",
+    bookNow: "Objednat se",
+    rating: (avg: string, n: number) => `${avg} ★ (${n})`,
+    othersTitle: (p: string) => `Další salony: ${p}`,
+    allTitle: (p: string) => `Salony: ${p}`,
+    othersSub: "Údaje a ceny pocházejí z vlastních webů salonů a z otevřených dat Overture Maps. Objednáváte se přímo v salonu.",
+    othersOrder: "Nejdřív ukazujeme nejlépe hodnocené salony (aspoň 3 recenze a 4 hvězdičky), ostatní v náhodném pořadí.",
+    bookThere: "Objednat se",
+    details: "Zobrazit podrobnosti",
+    bookVia: (platform: string) => `Rezervace: ${platform}`,
+    website: "Web",
+    call: "Zavolat",
+    noPrices: "Ceny na webu salonu",
+    priceSource: (date: string) => `Ceny z vlastního webu salonu, ověřeno ${date}. Aktuální cenu vám potvrdí salon.`,
+    claim: "Je to váš salon? Převezměte tuto stránku zdarma a přijímejte rezervace přímo, bez provize.",
+    claimCta: "Převzít tuto stránku",
+    otherPlaces: "Další čtvrti",
+    otherServices: "Další služby",
+    otherCities: "Další města",
+    ownerTitle: "Máte salon?",
+    ownerBody: "VaraaAi je bezplatný rezervační systém pro salony: vlastní rezervační stránka, připomenutí a věrnostní karta. Bez provize ze zákazníků, kteří vás najdou tady.",
+    ownerCta: "Začít zdarma",
+    faqTitle: "Časté dotazy",
+    guidesTitle: "Dobré vědět před návštěvou",
+    empty: "Pro toto místo jsme zatím nepřidali další salony.",
+    areaCount: (n: number) => `${n} ${csSalons(n)}`,
+  },
 } as const;
 
 /** General, salon-independent answers — no prices claimed beyond the page's own data. */
@@ -1133,6 +1209,11 @@ export function listingFaq(m: Market, slug: string, place: string, lang: Lang, r
     return [
       [`${serviceName(m, slug, lang)} ${plWhere(place, m.city, p)}: ile to kosztuje?`, range ? `W salonach na tej stronie ceny wynoszą około ${range.lo}–${range.hi}. Aktualną cenę potwierdzisz w salonie.` : "Ceny znajdziesz powyżej lub na stronach salonów."],
       ...FAQ_PL[service],
+    ];
+  if (lang === "cs")
+    return [
+      [`${serviceName(m, slug, lang)} ${csWhere(place, p)}: kolik to stojí?`, range ? `V salonech na této stránce se ceny pohybují přibližně v rozmezí ${range.lo}–${range.hi}. Aktuální cenu vám potvrdí salon.` : "Ceny najdete výše nebo na webech salonů."],
+      ...FAQ_CS[service],
     ];
   const extra = EXTRA_FAQ[service];
   if (extra) {
@@ -1184,7 +1265,7 @@ export function listingFaq(m: Market, slug: string, place: string, lang: Lang, r
 }
 
 /** Two general questions per newer service; the price question is built from the page's own data. */
-const EXTRA_FAQ: Partial<Record<ServiceSlug, Record<Exclude<Lang, "de" | "pl">, [string, string][]>>> = {
+const EXTRA_FAQ: Partial<Record<ServiceSlug, Record<Exclude<Lang, "de" | "pl" | "cs">, [string, string][]>>> = {
   hieronta: {
     fi: [
       ["Millainen hieronta kannattaa valita?", "Klassinen hieronta sopii lihasjännityksiin, urheiluhieronta palautumiseen ja rentouttava hieronta stressiin. Kerro toiveistasi varatessa."],
@@ -1319,10 +1400,41 @@ const FAQ_PL: Record<ServiceSlug, [string, string][]> = {
   ],
 };
 
+const FAQ_CS: Record<ServiceSlug, [string, string][]> = {
+  ripsienpidennykset: [
+    ["Jak často se prodloužené řasy doplňují?", "Obvykle každé 2–4 týdny, protože přirozené řasy vypadávají a část prodloužených odpadne s nimi."],
+    ["Jaký je rozdíl mezi metodou řasa na řasu a objemovými řasami?", "Při metodě řasa na řasu se na jednu přirozenou řasu lepí jedna umělá. U objemových řas je to vějířek několika tenčích vláken, takže výsledek je hustší."],
+  ],
+  geelikynnet: [
+    ["Jaký je rozdíl mezi gel lakem a gelovými nehty?", "Gel lak je trvanlivý lak na vlastních nehtech. Gelem nebo akrylem se nehty zpevňují nebo prodlužují."],
+    ["Jak dlouho gel lak vydrží?", "Obvykle 2–4 týdny. Potom se lak odstraní a nanese nový, gelové nehty se doplňují."],
+  ],
+  hieronta: [
+    ["Jakou masáž si vybrat?", "Klasická masáž pomáhá na ztuhlé svaly, sportovní při regeneraci a relaxační od stresu. Co potřebujete, řekněte už při objednání."],
+    ["Jak často chodit na masáž?", "Hodně lidí chodí jednou za 2–6 týdnů. Při velmi ztuhlých svalech může být zpočátku lepší chodit častěji."],
+  ],
+  kasvohoidot: [
+    ["Co zahrnuje kosmetické ošetření pleti?", "Obvykle čištění, peeling, masku a masáž. Ošetření se volí podle typu pleti a vašich přání."],
+    ["Jak často chodit na kosmetiku?", "Přibližně jednou za 4–6 týdnů, podle toho, jak se pokožka obnovuje."],
+  ],
+  kampaamo: [
+    ["Proč se ceny barvení tolik liší?", "Cena závisí na délce vlasů a technice (celková barva, melír, balayage). Proto hodně salonů uvádí cenu „od“."],
+    ["Jak často chodit na střih?", "Dlouhé vlasy přibližně jednou za 8–12 týdnů, krátké jednou za 4–6 týdnů."],
+  ],
+  parturi: [
+    ["Jak často stříhat krátké vlasy?", "Přibližně jednou za 3–5 týdnů, aby si účes udržel tvar."],
+    ["Upraví barber i vousy?", "Většina barberů vousy zastřihne i oholí. Služby najdete na stránce salonu."],
+  ],
+  meikkaus: [
+    ["Jak dlouho líčení trvá?", "Večerní líčení zabere obvykle 45–60 minut. Svatební účes a líčení trvají déle."],
+    ["Vyplatí se před svatbou zkušební líčení?", "Ano. Vzhled tak máte domluvený předem. Objednejte se několik týdnů před svatbou."],
+  ],
+};
+
 /** Directory city page for a VaraaAi category, for a visitor in `country`
  * (home page tiles); null when that market has no directory or no such service. */
 export function directoryHrefForCategory(categorySlug: string, country: string | null): string | null {
-  const m = country === "FI" ? MARKETS.fi : country === "VN" ? MARKETS.vn : country === "DE" ? MARKETS.berlin : country === "PL" ? MARKETS.warszawa : null;
+  const m = country === "FI" ? MARKETS.fi : country === "VN" ? MARKETS.vn : country === "DE" ? MARKETS.berlin : country === "PL" ? MARKETS.warszawa : country === "CZ" ? MARKETS.praha : null;
   if (!m) return null;
   const slug = Object.keys(m.services).find((s) => SERVICE_CATEGORY[m.services[s]] === categorySlug);
   return slug ? pagePath(m, slug, m.city) : null;
@@ -1384,6 +1496,7 @@ const CITY_MATCH: Record<MarketId, RegExp> = {
   ...(Object.fromEntries(ONE_PAGE_VN.map((id) => [id, VN_CITIES[id].match])) as Record<OnePageVn, RegExp>),
   ...(Object.fromEntries(DE_IDS.map((id) => [id, DE_CITIES[id].match])) as Record<DeCityId, RegExp>),
   ...(Object.fromEntries(PL_IDS.map((id) => [id, PL_CITIES[id].match])) as Record<PlCityId, RegExp>),
+  ...(Object.fromEntries(CZ_IDS.map((id) => [id, CZ_CITIES[id].match])) as Record<CzCityId, RegExp>),
   vn: /h[oồ]\s*ch[ií]\s*minh|hcm|s[aà]i\s*g[oò]n/i,
 };
 
@@ -1411,7 +1524,9 @@ export function directoryPins(opts: { country: string | null; city: string | nul
           ? MARKETS.berlin
           : opts.country === "PL"
             ? MARKETS.warszawa
-            : null);
+            : opts.country === "CZ"
+              ? MARKETS.praha
+              : null);
   if (!m) return null;
   if (opts.city && !hit && !CITY_MATCH[m.id].test(opts.city)) return null;
   const place = hit?.area ?? m.city;
@@ -1541,6 +1656,22 @@ export const PROFILE_STRINGS = {
     openMaps: "Otwórz w Mapach Google",
     mapHint: "Ten salon i inne w pobliżu, z cenami.",
   },
+  cs: {
+    title: (n: string) => `${n} – ceny a rezervace | VaraaAi`,
+    notOnVaraaai: "Salon zatím nepřijímá rezervace přes VaraaAi. Údaje pocházejí z vlastního webu salonu.",
+    bookTitle: (n: string) => `Objednat se: ${n}`,
+    bookVia: (p: string) => `Objednáváte se ve vlastním rezervačním systému salonu (${p}).`,
+    bookViaOwn: "Objednáváte se na vlastní rezervační stránce salonu.",
+    openNewTab: "Otevřít na nové kartě",
+    openBooking: "Otevřít rezervační stránku salonu",
+    noOnline: "Salon nemá online rezervaci. Objednejte se telefonicky nebo přes jeho web.",
+    services: "Služby",
+    prices: "Ceník",
+    location: "Kde salon najdete",
+    nearby: "Další salony v okolí",
+    openMaps: "Otevřít v Mapách Google",
+    mapHint: "Tento salon a další v okolí, i s cenami.",
+  },
 } as const;
 
 /** The same kind of service in the other cities of the same country ("Other cities"). */
@@ -1554,7 +1685,7 @@ export function otherCityLinks(m: Market, service: string, lang: Lang) {
     });
 }
 
-export const FROM_LABEL: Record<Lang, string> = { fi: "alk.", en: "from", vi: "từ", de: "ab", pl: "od" };
+export const FROM_LABEL: Record<Lang, string> = { fi: "alk.", en: "from", vi: "từ", de: "ab", pl: "od", cs: "od" };
 
 /** What the drawn salon banner shows: area, service names and the lowest
  * price (of `service` when given, else of all its prices). A salon without
@@ -1619,6 +1750,11 @@ export function chatLink(m: Market, l: Listing): { app: "zalo" | "whatsapp"; hre
     // Polish mobiles: 45, 50, 51, 53, 57, 60, 66, 69, 72, 73, 78, 79 and 88…
     return /^(45|5[0137]|6[069]|7[2389]|88)\d{7}$/.test(n) ? { app: "whatsapp", href: `https://wa.me/48${n}` } : null;
   }
+  if (countryOf(m) === "CZ") {
+    const n = l.phone.replace(/\D/g, "").replace(/^(00420|420)(?=\d{9}$)/, "");
+    // Czech mobiles: 60, 70, 72, 73, 77 and 79…
+    return /^(60|7[02379])\d{7}$/.test(n) ? { app: "whatsapp", href: `https://wa.me/420${n}` } : null;
+  }
   let d = l.phone.replace(/\D/g, "");
   if (d.startsWith("00")) d = d.slice(2);
   if (d.startsWith("0")) d = `358${d.slice(1)}`;
@@ -1657,7 +1793,7 @@ export function referencePrice(m: Market, service: string, lang: Lang): string |
       .filter((a) => a.length > 0)
       .map((a) => Math.min(...a))
       .sort((a, b) => a - b);
-    const step = m.currency === "VND" ? 10000 : m.currency === "PLN" ? 10 : 5;
+    const step = m.currency === "VND" ? 10000 : m.currency === "PLN" ? 10 : m.currency === "CZK" ? 50 : 5;
     const at = (q: number) => Math.round(lowest[Math.floor(lowest.length * q)] / step) * step;
     range = lowest.length >= 10 ? [at(0.2), at(0.8)] : null;
     referenceCache.set(key, range);
@@ -1669,7 +1805,7 @@ export const REFERENCE_STRINGS: Record<Lang, { title: string; short: string; not
   en: { title: "Typical prices", short: "Typical price:", note: "What salons that publish their prices usually charge, not this salon's own prices. Ask the salon for the exact price." },
   fi: { title: "Tyypilliset hinnat", short: "Tyypillinen hinta:", note: "Hintansa julkaisseiden salonkien tavallinen hintataso, ei tämän salongin omat hinnat. Kysy tarkka hinta salongilta." },
   de: { title: "Übliche Preise", short: "Üblicher Preis:", note: "Das verlangen Salons, die ihre Preise veröffentlichen, normalerweise. Es sind nicht die Preise dieses Salons. Den genauen Preis erfahren Sie beim Salon." },
-  pl: { title: "Typowe ceny", short: "Typowa cena:", note: "Tyle zwykle biorą salony, które publikują swoje ceny. To nie są ceny tego salonu. Dokładną cenę poznasz w salonie." },
+  pl: { title: "Typowe ceny", short: "Typowa cena:", note: "Tyle zwykle biorą salony, które publikują swoje ceny. To nie są ceny tego salonu. Dokładną cenę poznasz w salonie." }, cs: { title: "Obvyklé ceny", short: "Obvyklá cena:", note: "Tolik si obvykle účtují salony, které své ceny zveřejňují. Nejsou to ceny tohoto salonu. Přesnou cenu vám řekne salon." },
 };
 
 /** Where a map opened for this salon should center: the salon itself, else its area. */
@@ -1735,4 +1871,13 @@ export function plMarketForPlace(place: string): PlCityId {
 /** Which Polish city a /salon-urody/… salon id belongs to. */
 export function plMarketForListing(listingId: string): PlCityId {
   return PL_IDS.find((id) => MARKETS[id].listings.some((l) => l.id === listingId)) ?? "warszawa";
+}
+
+/** Which Czech city a /salony-krasy/… place slug belongs to. */
+export function czMarketForPlace(place: string): CzCityId {
+  return CZ_IDS.find((id) => places(MARKETS[id]).includes(place)) ?? "praha";
+}
+/** Which Czech city a /salon-krasy/… salon id belongs to. */
+export function czMarketForListing(listingId: string): CzCityId {
+  return CZ_IDS.find((id) => MARKETS[id].listings.some((l) => l.id === listingId)) ?? "praha";
 }

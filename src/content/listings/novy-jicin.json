@@ -1,0 +1,216 @@
+[
+  {
+    "id": "hairdressing-salon-art-ego-novy-jicin",
+    "name": "Hairdressing Salon Art Ego",
+    "area": "novy-jicin",
+    "address": "K Nemocnici 210/3, 741 01 Nový Jičín",
+    "services": [
+      "kadernictvi",
+      "manikura",
+      "prodlouzeni-ras"
+    ],
+    "website": "http://www.salon-artego.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 546 711",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 500,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barva",
+        "amount": 1000,
+        "from": true
+      },
+      {
+        "service": "manikura",
+        "label": "Gel lak",
+        "amount": 610,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Řasa na řasu – Nový set",
+        "amount": 1400,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Objemové řasy – Nový set",
+        "amount": 1600,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salon-artego.cz/",
+    "sourceUrls": [
+      "https://salon-artego.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.593063,
+    "lng": 18.011862,
+    "facebook": "https://www.facebook.com/p/Kade%C5%99nick%C3%BD-kosmetick%C3%BD-salon-art-ego-100063534042336"
+  },
+  {
+    "id": "hair-studio-tiskarna-novy-jicin",
+    "name": "Hair Studio Tiskárna",
+    "area": "novy-jicin",
+    "address": "Lidická 132/8, 741 01 Nový Jičín",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.hairstudiotiskarna.cz/rezervace",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 778 781 695",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairstudiotiskarna.cz/rezervace",
+      "https://www.instagram.com/hair_studio_tiskarna"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.593903,
+    "lng": 18.009129,
+    "facebook": "https://www.facebook.com/hairstudiotiskarna"
+  },
+  {
+    "id": "studio-yes-novy-jicin",
+    "name": "Studio Yes",
+    "area": "novy-jicin",
+    "address": "Dolní brána 10, 741 01 Nový Jičín",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.studio-yes.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 792 105",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studio-yes.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.596985,
+    "lng": 18.009457,
+    "facebook": "https://www.facebook.com/studioyes1"
+  },
+  {
+    "id": "mischel-s-salon-novy-jicin",
+    "name": "Mischel's Salon",
+    "area": "novy-jicin",
+    "address": "Gen. Hlaďo 155/35, 741 01 Nový Jičín",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.mischelsalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 007 057",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mischelsalon.cz/",
+      "https://www.instagram.com/mischelssalon"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.592804,
+    "lng": 18.010942,
+    "facebook": "https://www.facebook.com/MischelsSalon"
+  },
+  {
+    "id": "strihacka-novy-jicin",
+    "name": "Stříhačka",
+    "area": "novy-jicin",
+    "address": "Dobrovského 36, 741 01 Nový Jičín",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://strihacka.hair/",
+    "bookingUrl": "https://strihacka.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 774 750 971",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Fresh sestřih",
+        "amount": 490,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://strihacka.hair/",
+    "sourceUrls": [
+      "http://strihacka.hair/",
+      "https://www.instagram.com/strihacka.hair"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.594574,
+    "lng": 18.011795,
+    "facebook": "https://www.facebook.com/strihacka.hair",
+    "embed": false
+  },
+  {
+    "id": "vp-kosmetika-novy-jicin",
+    "name": "VP kosmetika",
+    "area": "novy-jicin",
+    "address": "Gen. Hlaďo 756/20, 741 01 Nový Jičín",
+    "services": [
+      "kosmetika",
+      "prodlouzeni-ras"
+    ],
+    "website": "http://vpkosmetika.cz/",
+    "bookingUrl": "https://www.notino.cz/salony/vp-kosmetika_2?source_caller=ui&shortlink=lbbsjxf8&c=salon_detail_redirect&pid=notino_partner&deep_link_value=https%3A%2F%2Fnotino.cz%2Fsalony%2Fvp-kosmetika_2&af_xp=custom",
+    "bookingPlatform": "notino",
+    "phone": "+420 737 566 224",
+    "prices": [
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Prodlužování řas - OBJEM",
+        "amount": 1800,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Prodlužování řas KAŠMÍR řasa na řasu 1:1",
+        "amount": 1800,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://vpkosmetika.cz/",
+    "sourceUrls": [
+      "https://vpkosmetika.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.593716,
+    "lng": 18.01203,
+    "facebook": "https://www.facebook.com/109771055275381",
+    "embed": false
+  },
+  {
+    "id": "slim-and-beauty-novy-jicin",
+    "name": "Slim and Beauty",
+    "area": "novy-jicin",
+    "address": "Generála Hlaďo 756/20, 741 01 Nový Jičín",
+    "services": [
+      "prodlouzeni-ras"
+    ],
+    "website": "http://slim-and-beauty.webnode.cz/",
+    "bookingUrl": "http://www.supersaas.cz/schedule/slimandbeauty/Slim_and_Beauty",
+    "bookingPlatform": "other",
+    "phone": "+420 603 842 865",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://slim-and-beauty.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.593773,
+    "lng": 18.011917,
+    "facebook": "https://www.facebook.com/1169846636373165",
+    "embed": false
+  }
+]

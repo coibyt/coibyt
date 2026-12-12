@@ -1,0 +1,252 @@
+[
+  {
+    "id": "tombarbershop-teplice",
+    "name": "TomBarbershop",
+    "area": "teplice",
+    "address": "Školní 408, 415 01 Teplice",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.tombarbershop.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 325 124",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tombarbershop.cz/",
+      "https://www.instagram.com/tom_barbershop_teplice",
+      "https://www.tiktok.com/@tom_barbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.641899,
+    "lng": 13.827334,
+    "facebook": "https://www.facebook.com/profile.php?id=100089297277387"
+  },
+  {
+    "id": "safa-studio-teplice",
+    "name": "Safa Studio",
+    "area": "teplice",
+    "address": "Chelčického 3119, 415 01 Teplice",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://studio-safa.cz/",
+    "bookingUrl": "https://studio-safa4.reservio.com/services",
+    "bookingPlatform": "reservio",
+    "phone": "+420 770 660 063",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studio-safa.cz/",
+      "https://www.instagram.com/safa_studio_teplice"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.641247,
+    "lng": 13.832623,
+    "facebook": "https://www.facebook.com/studiosafateplice",
+    "embed": false
+  },
+  {
+    "id": "professional-studio-top-teplice",
+    "name": "Professional Studio Top",
+    "area": "teplice",
+    "address": "Štúrova 638/8, 415 01 Teplice",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://professionalstudiotop.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 132 325",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná (polodlouhé vlasy)",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Foukaná (dlouhé vlasy)",
+        "amount": 330,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://professionalstudiotop.cz/about.html",
+    "sourceUrls": [
+      "http://professionalstudiotop.cz/",
+      "https://www.instagram.com/solarovasimona"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.649761,
+    "lng": 13.839825,
+    "facebook": "https://www.facebook.com/StudioTopTeplice"
+  },
+  {
+    "id": "yess-teplice",
+    "name": "YESS",
+    "area": "teplice",
+    "address": "Štúrova 533, 415 01 Teplice",
+    "services": [
+      "kosmetika",
+      "manikura",
+      "masaze",
+      "liceni"
+    ],
+    "website": "https://yess-studio.cz/contact-2/",
+    "bookingUrl": "https://managebooking.reservanto.cz?merchantId=17849",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 774 666 288",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Hloubkově hydratační ošetření",
+        "amount": 1790,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Trojitý peeling – hloubkový peeling s AHA kyselinami",
+        "amount": 2290,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření nejen pro problematickou pleť",
+        "amount": 1590,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://yess-studio.cz/cenik-in/",
+    "sourceUrls": [
+      "https://yess-studio.cz/contact-2/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.650311,
+    "lng": 13.841855,
+    "facebook": "https://www.facebook.com/224587627714798",
+    "embed": true
+  },
+  {
+    "id": "bali-oriental-spa-teplice",
+    "name": "Bali Oriental Spa",
+    "area": "teplice",
+    "address": "Jateční 1767, 415 01 Teplice",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://www.baliorientalspa.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 602 600 133",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Aroma Anti-stress Masáž 60 min",
+        "amount": 1290,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://baliorientalspa.cz/sluzby/masaze",
+    "sourceUrls": [
+      "https://baliorientalspa.cz/",
+      "https://www.instagram.com/baliorientalspa"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.641315,
+    "lng": 13.816949,
+    "facebook": "https://www.facebook.com/baliorientalspa"
+  },
+  {
+    "id": "salon-renatka-teplice",
+    "name": "Salon Renatka",
+    "area": "teplice",
+    "address": "Bohosudovská 1486, 415 01 Teplice",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://salonrenatka.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 434 499",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://salonrenatka.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.657829,
+    "lng": 13.846781,
+    "facebook": "https://www.facebook.com/552390431518873"
+  },
+  {
+    "id": "salon-sympathy-teplice",
+    "name": "Salon Sympathy",
+    "area": "teplice",
+    "address": "Krupská 28/30, 415 01 Teplice",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.kosmetika-teplice.cz/",
+    "bookingUrl": "https://booking.reservanto.cz/Modal/?id=21471&sId=84461&sIds=84461",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 607 973 859",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmetika-teplice.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.640923,
+    "lng": 13.826276,
+    "facebook": "https://www.facebook.com/259819870542302",
+    "embed": true
+  },
+  {
+    "id": "tajemny-svet-doteku-teplice",
+    "name": "Tajemný svět doteků",
+    "area": "teplice",
+    "address": "Duchcovská 576/24, 415 01 Teplice",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://masaze-teplice.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 841 826",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://masaze-teplice.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.636261,
+    "lng": 13.816744,
+    "facebook": "https://www.facebook.com/masazeteplice"
+  },
+  {
+    "id": "thai-spa-dotek-thajska-teplice",
+    "name": "Thai Spa - Dotek Thajska",
+    "area": "teplice",
+    "address": "U Divadla 2992/504, 415 01 Teplice",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.thai-spa.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 444 433",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thai-spa.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.640434,
+    "lng": 13.82714,
+    "facebook": "https://www.facebook.com/843005222235226"
+  }
+]

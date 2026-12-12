@@ -1,0 +1,425 @@
+[
+  {
+    "id": "mari-ravat-barbershop-opava",
+    "name": "Mari Ravat Barbershop",
+    "area": "opava",
+    "address": "Provaznická 318/5, 746 01 Opava",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.mariravat.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 047 399",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mariravat.cz/",
+      "https://www.instagram.com/mariravat"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.940128,
+    "lng": 17.896336,
+    "facebook": "https://www.facebook.com/barberpremysl"
+  },
+  {
+    "id": "panske-a-detske-kadernictvi-opava",
+    "name": "Pánské a dětské kadeřnictví Opava",
+    "area": "opava",
+    "address": "Hlavní 86/123, 747 06 Opava",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.kadernictvi-opava.cz/",
+    "bookingUrl": "https://booking.reservanto.cz/Modal/?id=21904&rId=35396&sId=88088",
+    "bookingPlatform": "reservanto",
+    "phone": "+420 723 254 389",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kadernictvi-opava.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.918468,
+    "lng": 17.914667,
+    "embed": true
+  },
+  {
+    "id": "art-studio-opava",
+    "name": "ART studio",
+    "area": "opava",
+    "address": "Ostrožná 210, 746 01 Opava",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.studioartopava.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 639 635",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "P-shine",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Gel-lak",
+        "amount": 500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studioartopava.cz/",
+    "sourceUrls": [
+      "https://www.studioartopava.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.937893,
+    "lng": 17.902628,
+    "facebook": "https://www.facebook.com/327209244011147"
+  },
+  {
+    "id": "studio-perla-opava",
+    "name": "Studio PERLA Opava",
+    "area": "opava",
+    "address": "nám. Republiky 4, 746 01 Opava",
+    "services": [
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://www.studioperlaopava.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 490 150",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "MASÁŽ KLASICKÁ, SPORTOVNÍ, REKONDIČNÍ 90 minut",
+        "amount": 1050,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studioperlaopava.cz/masaze/",
+    "sourceUrls": [
+      "https://www.studioperlaopava.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.940693,
+    "lng": 17.897934,
+    "facebook": "https://www.facebook.com/studioperlaopava"
+  },
+  {
+    "id": "studio-bellissimo-opava",
+    "name": "Studio Bellissimo",
+    "area": "opava",
+    "address": "Popská 222, 746 01 Opava",
+    "services": [
+      "manikura",
+      "kadernictvi"
+    ],
+    "website": "http://www.bellissimoopava.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 233 975",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, foukaná",
+        "amount": 350,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, stříhání, foukaná, styling",
+        "amount": 600,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení vlasů",
+        "amount": 1000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.bellissimoopava.cz/kadernictvi/",
+    "sourceUrls": [
+      "https://www.bellissimoopava.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.937626,
+    "lng": 17.90086,
+    "facebook": "https://www.facebook.com/155542875796"
+  },
+  {
+    "id": "salon-angelina-opava",
+    "name": "Salon Angelina",
+    "area": "opava",
+    "address": "Jurečkova 2561/39, 746 01 Opava",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://salonangelina.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonangelina.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.930695,
+    "lng": 17.897804,
+    "facebook": "https://www.facebook.com/p/Salon-Angelina-100054584194436"
+  },
+  {
+    "id": "salon-me-zeny-opava",
+    "name": "Salón mé ženy",
+    "area": "opava",
+    "address": "Na Rybníčku 565/60, 746 01 Opava",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.salonmezeny.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 124 055",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonmezeny.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.935181,
+    "lng": 17.893877,
+    "facebook": "https://www.facebook.com/salonmezeny"
+  },
+  {
+    "id": "jako-v-bavlnce-opava",
+    "name": "Jako v bavlnce",
+    "area": "opava",
+    "address": "Sadová 4, 746 01 Opava",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.jakovbavlnce.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 045 303",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.jakovbavlnce.eu/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.943508,
+    "lng": 17.89817,
+    "facebook": "https://www.facebook.com/1941063676106952"
+  },
+  {
+    "id": "naytiri-opava",
+    "name": "Naytiri",
+    "area": "opava",
+    "address": "Rybářská 12, 746 01 Opava",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://naytiri.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 842 453",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Mezoterapie",
+        "amount": 950,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling",
+        "amount": 900,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://naytiri.webnode.cz/cenik/",
+    "sourceUrls": [
+      "https://naytiri.webnode.cz/",
+      "https://www.instagram.com/naytiri_kosmetika"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.94276,
+    "lng": 17.898268,
+    "facebook": "https://www.facebook.com/naytiri.opava"
+  },
+  {
+    "id": "j-g-studio-opava",
+    "name": "J.G.Studio",
+    "area": "opava",
+    "address": "U Jaktařské brány 154/4, 746 01 Opava",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://jgstudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 984 311",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://jgstudio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.93977,
+    "lng": 17.900089,
+    "facebook": "https://www.facebook.com/jgstudioopava"
+  },
+  {
+    "id": "kosmeticky-a-masazni-salon-kamca-opava",
+    "name": "Kosmetický a Masážní Salon Kamča",
+    "area": "opava",
+    "address": "Sady svobody 448, 746 01 Opava",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://salonkamca.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 575 120",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonkamca.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.935989,
+    "lng": 17.902502,
+    "facebook": "https://www.facebook.com/301188266652796"
+  },
+  {
+    "id": "sakura-massage-opava",
+    "name": "Sakura Massage",
+    "area": "opava",
+    "address": "Provaznická 284/2, 746 01 Opava",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://sakura-massage.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 170 369",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sakura-massage.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.940338,
+    "lng": 17.896717,
+    "facebook": "https://www.facebook.com/Sakura.massage.Opava"
+  },
+  {
+    "id": "sonnarai-tradicni-thajske-masaze-opava",
+    "name": "Sonnarai tradiční Thajské masáže",
+    "area": "opava",
+    "address": "Hrnčířská 282/1, 746 01 Opava",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.sonnaraimasaze.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 826 677",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sonnaraimasaze.cz/",
+      "https://www.instagram.com/sonnaraimasaze.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.938034,
+    "lng": 17.903191,
+    "facebook": "https://www.facebook.com/772014622661858"
+  },
+  {
+    "id": "ritual-studio-opava",
+    "name": "Ritual studio Opava",
+    "area": "opava",
+    "address": "Lidická 723/3, 746 01 Opava",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.ritualstudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 727 811 213",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ritualstudio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.937485,
+    "lng": 17.897602,
+    "facebook": "https://www.facebook.com/105649789162911"
+  },
+  {
+    "id": "regeneracni-studio-jamanaka-opava",
+    "name": "Regenerační studio Jamanaka",
+    "area": "opava",
+    "address": "Rybářská 81/12, 746 01 Opava",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://jamanaka.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 804 489",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jamanaka.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.942783,
+    "lng": 17.89826,
+    "facebook": "https://www.facebook.com/322469088245892"
+  },
+  {
+    "id": "nehtove-studio-veronika-opava",
+    "name": "Nehtové studio Veronika",
+    "area": "opava",
+    "address": "Hlavní 505/133, 747 06 Opava",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.nehtove-studio-veronika.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Gel-lak",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nehtove-studio-veronika.webnode.cz/cenik/",
+    "sourceUrls": [
+      "https://nehtove-studio-veronika.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.918438,
+    "lng": 17.91367,
+    "facebook": "https://www.facebook.com/734016903419029"
+  }
+]

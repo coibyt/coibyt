@@ -1,0 +1,204 @@
+[
+  {
+    "id": "thajske-masaze-znojmo",
+    "name": "Thajské masáže Znojmo",
+    "area": "znojmo",
+    "address": "Divišovo náměstí 252/9, 669 02 Znojmo",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.orientalthaispa.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 776 115 055",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Thajská bylinná masáž 60 min",
+        "amount": 1340,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Thai Sabai olejová masáž 60 min",
+        "amount": 1170,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Olejová aroma masáž 60 min",
+        "amount": 1170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.orientalthaispa.cz/",
+    "sourceUrls": [
+      "http://www.orientalthaispa.cz/",
+      "https://www.instagram.com/orientalthaispa.znojmo"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.857677,
+    "lng": 16.048307,
+    "facebook": "https://www.facebook.com/orientalthaispaznojmo"
+  },
+  {
+    "id": "svet-masazi-znojmo",
+    "name": "Svět masáží Znojmo",
+    "area": "znojmo",
+    "address": "Rudoleckého 22, 669 02 Znojmo",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.svetmasaziznojmo.cz/inpage/uvodni-stranka-931/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 732 592 460",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.svetmasaziznojmo.cz/inpage/uvodni-stranka-931/",
+      "https://www.instagram.com/svetmasaziznojmo_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.85305,
+    "lng": 16.056738,
+    "facebook": "https://www.facebook.com/svetmasaziznojmo"
+  },
+  {
+    "id": "adela-cosmetics-znojmo",
+    "name": "Adéla Cosmetics",
+    "area": "znojmo",
+    "address": "Rudoleckého 8, 669 02 Znojmo",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.adelacosmetics.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.adelacosmetics.com/",
+      "https://www.instagram.com/adelacosmeticscom"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.853924,
+    "lng": 16.055065,
+    "facebook": "https://www.facebook.com/adelacosmeticscom"
+  },
+  {
+    "id": "salon-anastasia-znojmo",
+    "name": "Salon Anastasia",
+    "area": "znojmo",
+    "address": "Jungmannova 1506/15, 669 02 Znojmo",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "https://www.kosmeticka-vyuka-k-puvabu.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 734 104 026",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kosmeticka-vyuka-k-puvabu.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.862434,
+    "lng": 16.046335,
+    "facebook": "https://www.facebook.com/pages/example-account/197494372329"
+  },
+  {
+    "id": "studio-kvartet-znojmo",
+    "name": "Studio Kvartet Znojmo",
+    "area": "znojmo",
+    "address": "Aninská 3291, 671 81 Znojmo",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "http://pedikura-znojmo.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 515 244 055",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://pedikura-znojmo.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.839729,
+    "lng": 16.06304,
+    "facebook": "https://www.facebook.com/102025105036328"
+  },
+  {
+    "id": "vinne-lazne-althansky-palac-znojmo",
+    "name": "Vinné lázně Althanský palác",
+    "area": "znojmo",
+    "address": "Horní nám. 9, Znojmo",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://www.malalouka.cz/lazne/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 601 533 188",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.malalouka.cz/lazne/",
+      "https://www.instagram.com/vinne_lazne_znojmo"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.856071,
+    "lng": 16.047642,
+    "facebook": "https://www.facebook.com/401046089765825"
+  },
+  {
+    "id": "exilis-znojmo",
+    "name": "Exilis Znojmo",
+    "area": "znojmo",
+    "address": "Masarykovo náměstí 450/23, 669 02 Znojmo",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.exilisznojmo.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 337 148",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.exilisznojmo.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.85466,
+    "lng": 16.049284,
+    "facebook": "https://www.facebook.com/pages/Exilis-Znojmo/167698966601899"
+  },
+  {
+    "id": "hair-salon-maky-znojmo",
+    "name": "Hair Salon Maky",
+    "area": "znojmo",
+    "address": "Dělnická 22, 669 02 Znojmo",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "https://www.hairsalonmaky.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 733 290 838",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hairsalonmaky.cz/",
+      "https://www.instagram.com/hair_salon_maky"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.862892,
+    "lng": 16.047853,
+    "facebook": "https://www.facebook.com/hairsalonMaky"
+  }
+]

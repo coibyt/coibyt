@@ -1,0 +1,231 @@
+[
+  {
+    "id": "aura-barbershop-chomutov",
+    "name": "AURA Barbershop",
+    "area": "chomutov",
+    "address": "Ruská 73/11, 430 01 Chomutov",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://www.jacobsbarber.cz/",
+    "bookingUrl": "https://jacobs-barber.reservio.com/booking/business/service",
+    "bookingPlatform": "reservio",
+    "phone": "+420 735 004 044",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Haircut (stříhání vlasů)",
+        "amount": 590,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jacobsbarber.cz/",
+    "sourceUrls": [
+      "https://www.jacobsbarber.cz/",
+      "https://www.instagram.com/jacobs_barber"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.459816,
+    "lng": 13.420514,
+    "facebook": "https://www.facebook.com/Jacobs-Barber-353947338761637",
+    "embed": false
+  },
+  {
+    "id": "estetika-chomutov",
+    "name": "Estetika Chomutov",
+    "area": "chomutov",
+    "address": "Žižkovo náměstí 120, 430 01 Chomutov",
+    "services": [
+      "kosmetika",
+      "kadernictvi",
+      "masaze"
+    ],
+    "website": "http://www.studioprokrasu.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 778 441 711",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření akné",
+        "amount": 690,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Masáž celé tělo (90 minut)",
+        "amount": 900,
+        "from": false
+      },
+      {
+        "service": "masaze",
+        "label": "Relaxační masáže celé tělo (90minut)",
+        "amount": 650,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studioprokrasu.cz/priceMost.html",
+    "sourceUrls": [
+      "https://studioprokrasu.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.460979,
+    "lng": 13.415728,
+    "facebook": "https://www.facebook.com/637347272973653"
+  },
+  {
+    "id": "dum-salve-chomutov",
+    "name": "Dům Salve",
+    "area": "chomutov",
+    "address": "Na Příkopech 5579, 430 01 Chomutov",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.dumsalve.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 725 518 775",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dumsalve.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.461372,
+    "lng": 13.419957,
+    "facebook": "https://www.facebook.com/dumsalve"
+  },
+  {
+    "id": "le-charme-institute-ltd-chomutov",
+    "name": "Le Charme Institute Ltd",
+    "area": "chomutov",
+    "address": "Vršovců 254, 430 01 Chomutov",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.lecharme.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 602 850 850",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lecharme.cz/",
+      "https://www.instagram.com/institute_lecharme"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.459438,
+    "lng": 13.415638,
+    "facebook": "https://www.facebook.com/InstituteLeCharme"
+  },
+  {
+    "id": "sarah-estetic-chomutov",
+    "name": "Sarah Estetic",
+    "area": "chomutov",
+    "address": "28. října 1081, 430 01 Chomutov",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.sarah-estetic.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 724 918 974",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sarah-estetic.cz/",
+      "https://www.instagram.com/sarka.kulichova.pmu"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.459553,
+    "lng": 13.412636,
+    "facebook": "https://www.facebook.com/sarahestetic.cz"
+  },
+  {
+    "id": "angel-face-chomutov",
+    "name": "Angel Face",
+    "area": "chomutov",
+    "address": "Chelčického 97, 430 01 Chomutov",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.angelface.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 721 822 160",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "NOVINKA Kaviárové ošetření pleti 1 h",
+        "amount": 1660,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.angelface.cz/kosmeticka-pece-pro-zeny",
+    "sourceUrls": [
+      "https://www.angelface.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.460262,
+    "lng": 13.417418,
+    "facebook": "https://www.facebook.com/Angel-Face-kosmetick%C3%A9-studio-124996880849605"
+  },
+  {
+    "id": "masaze-sarka-chomutov",
+    "name": "Masáže Šárka",
+    "area": "chomutov",
+    "address": "Čelakovského 3201/4, Chomutov",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.masaze-sarka.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.masaze-sarka.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.464714,
+    "lng": 13.4194,
+    "facebook": "https://www.facebook.com/1050794091798075"
+  },
+  {
+    "id": "kadernictvi-marika-chomutov",
+    "name": "Kadeřnictví Marika",
+    "area": "chomutov",
+    "address": "Jirkovská 5046, 430 05 Chomutov",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.kadernictvi-marika.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 736 670 749",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Foukaní",
+        "amount": 600,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "DÁMSKÝ STŘIH (krátké vlasy) + FOUKÁNÍ + STYLING",
+        "amount": 800,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kadernictvi-marika.cz/cenik/",
+    "sourceUrls": [
+      "https://www.kadernictvi-marika.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.485687,
+    "lng": 13.439534,
+    "facebook": "https://www.facebook.com/111367518214475"
+  }
+]

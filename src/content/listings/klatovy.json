@@ -1,0 +1,113 @@
+[
+  {
+    "id": "salon-jask-design-klatovy",
+    "name": "Salon Jask design",
+    "area": "klatovy",
+    "address": "Václavská 19, 339 01 Klatovy",
+    "services": [
+      "prodlouzeni-ras",
+      "manikura"
+    ],
+    "website": "http://www.jaskdesign.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 774 038 711",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.jaskdesign.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.396904,
+    "lng": 13.294556,
+    "facebook": "https://www.facebook.com/jaskdesign"
+  },
+  {
+    "id": "kosmetika-u-draka-klatovy",
+    "name": "Kosmetika U Draka",
+    "area": "klatovy",
+    "address": "Vídeňská 32, 339 01 Klatovy",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.kosmetikaudraka.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 603 704 743",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kosmetikaudraka.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.393417,
+    "lng": 13.294258,
+    "facebook": "https://www.facebook.com/111702105566012"
+  },
+  {
+    "id": "esthe-studio-klatovy",
+    "name": "esthé studio",
+    "area": "klatovy",
+    "address": "Vídeňská 85, Klatovy",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://esthe-studio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 724 327 211",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.esthe-studio.cz/",
+      "https://www.instagram.com/pavla_hanzlikova"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.391571,
+    "lng": 13.295861,
+    "facebook": "https://www.facebook.com/Pavlahanzlikova.babor"
+  },
+  {
+    "id": "kosmeticky-a-vizazisticky-salon-care-beauty-klatovy",
+    "name": "Kosmetický a vizážistický salon Care & Beauty",
+    "area": "klatovy",
+    "address": "K Zaječímu vrchu 730, 339 01 Klatovy",
+    "services": [
+      "liceni",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.care-and-beauty-klatovy.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "liceni",
+        "label": "Denní líčení",
+        "amount": 450,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Večerní / slavnostní líčení",
+        "amount": 700,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Základní ošetření (60 min)",
+        "amount": 750,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://care-and-beauty-klatovy.webnode.cz/cenik/",
+    "sourceUrls": [
+      "https://care-and-beauty-klatovy.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.38773,
+    "lng": 13.3026,
+    "facebook": "https://www.facebook.com/641133339327584"
+  }
+]

@@ -1,0 +1,243 @@
+[
+  {
+    "id": "joker-barbershop-trebic",
+    "name": "Joker BarberShop",
+    "area": "trebic",
+    "address": "Jihlavská brána 3/8, 674 01 Třebíč",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.jokerbarbershop.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 464 646",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih s mytím",
+        "amount": 430,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih fade",
+        "amount": 540,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.jokerbarbershop.cz/",
+    "sourceUrls": [
+      "http://www.jokerbarbershop.cz/",
+      "https://www.instagram.com/joker___barbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.216072,
+    "lng": 15.877541,
+    "facebook": "https://www.facebook.com/jokerbarbershop7"
+  },
+  {
+    "id": "jefrey-barber-trebic",
+    "name": "Jefrey Barber",
+    "area": "trebic",
+    "address": "Račerovická 1107, 674 01 Třebíč",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.jefreybarber.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 770 132 567",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih",
+        "amount": 520,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Klasický střih",
+        "amount": 520,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih dlouhých vlasů",
+        "amount": 860,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://jefreybarber.com/cenik",
+    "sourceUrls": [
+      "https://jefreybarber.com/",
+      "https://www.instagram.com/jefrey_barber_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.223175,
+    "lng": 15.862905,
+    "facebook": "https://www.facebook.com/people/Jefrey-Barber/100063032511390"
+  },
+  {
+    "id": "salon-splendid-trebic",
+    "name": "Salon Splendid",
+    "area": "trebic",
+    "address": "Františka Hrubína 1106, 674 01 Třebíč",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://salonsplendid.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 723 393 806",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonsplendid.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.221207,
+    "lng": 15.883675,
+    "facebook": "https://www.facebook.com/Salon-Splendid-438150676352835"
+  },
+  {
+    "id": "diamond-style-studio-trebic",
+    "name": "Diamond STYLE studio",
+    "area": "trebic",
+    "address": "Smila Osovského 215/41, 674 01 Třebíč",
+    "services": [
+      "kosmetika",
+      "kadernictvi"
+    ],
+    "website": "https://www.krasanavlas.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 983 177",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.krasanavlas.cz/",
+      "https://www.instagram.com/krasanavlas.cz"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.21434,
+    "lng": 15.886844,
+    "facebook": "https://www.facebook.com/524218107599671"
+  },
+  {
+    "id": "salon-stage-trebic",
+    "name": "Salon-Stage",
+    "area": "trebic",
+    "address": "Masarykovo nám. 127, 674 01 Třebíč",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.salon-stage.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 382 866",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra ZÁKLADNÍ",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra + P-SHINE",
+        "amount": 580,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra + SHELLAC",
+        "amount": 650,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salon-stage.cz/cenik/",
+    "sourceUrls": [
+      "https://www.salon-stage.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.21434,
+    "lng": 15.879341,
+    "facebook": "https://www.facebook.com/SalonStageTrebic"
+  },
+  {
+    "id": "kadernicky-salon-top-trebic",
+    "name": "Kadeřnický Salon Top",
+    "area": "trebic",
+    "address": "Táborská 80/3, 674 01 Třebíč",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.salontop.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 568 821 840",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Melír",
+        "amount": 1000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.salontop.cz/cenik/",
+    "sourceUrls": [
+      "https://www.salontop.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.223717,
+    "lng": 15.871979,
+    "facebook": "https://www.facebook.com/195653947143773"
+  },
+  {
+    "id": "permanentni-make-up-a-kosmetika-stana-trebic",
+    "name": "Permanentní make-up a kosmetika Stáňa",
+    "area": "trebic",
+    "address": "Velkomeziříčská 640/45, 674 01 Třebíč",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://pmu-stana.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 974 572",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pmu-stana.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.21888,
+    "lng": 15.890607,
+    "facebook": "https://www.facebook.com/pmustana"
+  },
+  {
+    "id": "princess-lashes-trebic",
+    "name": "Princess lashes Třebíč",
+    "area": "trebic",
+    "address": "Velkomeziříčská 640/45, Třebíč",
+    "services": [
+      "prodlouzeni-ras"
+    ],
+    "website": "https://www.princesslashestrebic.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 837 100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.princesslashestrebic.cz/",
+      "https://www.instagram.com/princesslashestrebic"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.219021,
+    "lng": 15.890817,
+    "facebook": "https://www.facebook.com/Princess1lashes1Trebic"
+  }
+]

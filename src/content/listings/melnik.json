@@ -1,0 +1,182 @@
+[
+  {
+    "id": "targets-barbershop-melnik",
+    "name": "Targets Barbershop",
+    "area": "melnik",
+    "address": "Kpt. Jaroše 298, 276 01 Mělník",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.barbershopmelnik.cz/",
+    "bookingUrl": "https://target-s-barbershop.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": "+420 728 896 490",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih dlouhých vlasů",
+        "amount": 1250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.barbershopmelnik.cz/",
+    "sourceUrls": [
+      "https://www.barbershopmelnik.cz/",
+      "https://www.instagram.com/targets_barbershop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.351364,
+    "lng": 14.480201,
+    "facebook": "https://www.facebook.com/targetsbarbershop",
+    "embed": false
+  },
+  {
+    "id": "salon-detail-melnik",
+    "name": "Salon Detail Mělník",
+    "area": "melnik",
+    "address": "Nůšařská 4385, 276 01 Mělník",
+    "services": [
+      "kadernictvi"
+    ],
+    "website": "http://www.detail-melnik.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 725 617 177",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://detailmelnik.cz/",
+      "https://www.instagram.com/salondetail"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.360126,
+    "lng": 14.46865,
+    "facebook": "https://www.facebook.com/SalonDetail"
+  },
+  {
+    "id": "kosmetika-teint-studio-melnik",
+    "name": "Kosmetika Teint studio",
+    "area": "melnik",
+    "address": "28. října 321, 276 01 Mělník",
+    "services": [
+      "liceni",
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://www.teintstudio.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 604 824 074",
+    "prices": [
+      {
+        "service": "liceni",
+        "label": "Denní a přirozené líčení",
+        "amount": 1090,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Líčení na focení / portrét",
+        "amount": 1090,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.teintstudio.cz/l/prehled-a-cenik-liceni/",
+    "sourceUrls": [
+      "https://www.teintstudio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.350601,
+    "lng": 14.480806,
+    "facebook": "https://www.facebook.com/104157299711313"
+  },
+  {
+    "id": "katrin-beauty-studio-melnik",
+    "name": "Katrin Beauty Studio",
+    "area": "melnik",
+    "address": "Mladoboleslavská 460/10, 276 01 Mělník",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://permanentmelnik.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 224 725",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kosmetika",
+        "amount": 1500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://permanentmelnik.cz/",
+    "sourceUrls": [
+      "https://permanentmelnik.cz/",
+      "https://www.instagram.com/katrin.beautystudio"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.348473,
+    "lng": 14.489603,
+    "facebook": "https://www.facebook.com/111365094015300"
+  },
+  {
+    "id": "a-studio-melnik",
+    "name": "A Studio",
+    "area": "melnik",
+    "address": "Pražská 103, 276 01 Mělník",
+    "services": [
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.astudio-melnik.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 602 179 947",
+    "prices": [
+      {
+        "service": "kosmetika",
+        "label": "Kosmetika",
+        "amount": 600,
+        "from": true
+      },
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling",
+        "amount": 550,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.astudio-melnik.cz/?cenik,25",
+    "sourceUrls": [
+      "https://www.astudio-melnik.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.345837,
+    "lng": 14.48512,
+    "facebook": "https://www.facebook.com/350111121692590"
+  },
+  {
+    "id": "thajske-masaze-relax-melnik",
+    "name": "Thajské Masáže Relax",
+    "area": "melnik",
+    "address": "Cukrovarská 2072, 276 01 Mělník",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.thajmasaze.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 770 775 775",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thajmasaze.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.340698,
+    "lng": 14.491321,
+    "facebook": "https://www.facebook.com/thajmasazebrandysnadLabem"
+  }
+]

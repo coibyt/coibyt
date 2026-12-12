@@ -1,5 +1,5 @@
 /** Text of the homepage hero and its search bar that isn't in the message
- * catalogues — Vietnamese, English, Finnish, German and Polish, with English for every
+ * catalogues — Vietnamese, English, Finnish, German, Polish and Czech, with English for every
  * other language. */
 const STRINGS = {
   vi: {
@@ -10,7 +10,7 @@ const STRINGS = {
     locating: "Đang tìm…",
     locateFailed: "Không lấy được vị trí — hãy nhập thành phố.",
     allServices: "Tất cả dịch vụ",
-    salonsIn: "salon tại Phần Lan, Đức, Ba Lan và Việt Nam",
+    salonsIn: "salon tại Phần Lan, Đức, Ba Lan, Séc và Việt Nam",
     getApp: "Tải app",
     featured: "Salon nổi bật",
     bookNow: "Đặt lịch",
@@ -26,7 +26,7 @@ const STRINGS = {
     locating: "Locating…",
     locateFailed: "Couldn't get your location — type a city instead.",
     allServices: "All services",
-    salonsIn: "salons in Finland, Germany, Poland and Vietnam",
+    salonsIn: "salons in Finland, Germany, Poland, the Czech Republic and Vietnam",
     getApp: "Get the app",
     featured: "Featured salon",
     bookNow: "Book",
@@ -42,7 +42,7 @@ const STRINGS = {
     locating: "Paikannetaan…",
     locateFailed: "Sijaintia ei saatu — kirjoita kaupunki.",
     allServices: "Kaikki palvelut",
-    salonsIn: "salonkia Suomessa, Saksassa, Puolassa ja Vietnamissa",
+    salonsIn: "salonkia Suomessa, Saksassa, Puolassa, Tšekissä ja Vietnamissa",
     getApp: "Lataa sovellus",
     featured: "Suosittu salonki",
     bookNow: "Varaa",
@@ -58,7 +58,7 @@ const STRINGS = {
     locating: "Standort wird gesucht…",
     locateFailed: "Standort nicht gefunden. Bitte geben Sie eine Stadt ein.",
     allServices: "Alle Leistungen",
-    salonsIn: "Salons in Finnland, Deutschland, Polen und Vietnam",
+    salonsIn: "Salons in Finnland, Deutschland, Polen, Tschechien und Vietnam",
     getApp: "App laden",
     featured: "Salon im Fokus",
     bookNow: "Buchen",
@@ -74,13 +74,29 @@ const STRINGS = {
     locating: "Ustalanie lokalizacji…",
     locateFailed: "Nie udało się ustalić lokalizacji. Wpisz miasto.",
     allServices: "Wszystkie usługi",
-    salonsIn: "salonów w Finlandii, Niemczech, Polsce i Wietnamie",
+    salonsIn: "salonów w Finlandii, Niemczech, Polsce, Czechach i Wietnamie",
     getApp: "Pobierz aplikację",
     featured: "Polecany salon",
     bookNow: "Rezerwuj",
     confirmed: "Potwierdzone",
     confirmedDetail: "Dzisiaj · 14:00",
     reminder: "Przypomnienie 2 godziny wcześniej",
+  },
+  cs: {
+    eyebrow: "Online rezervace 24 hodin denně · Pro zákazníky zdarma",
+    serviceLabel: "Služba nebo salon",
+    areaLabel: "Místo",
+    nearMe: "V okolí",
+    locating: "Zjišťujeme polohu…",
+    locateFailed: "Polohu se nepodařilo zjistit. Zadejte město.",
+    allServices: "Všechny služby",
+    salonsIn: "salonů ve Finsku, Německu, Polsku, Česku a Vietnamu",
+    getApp: "Stáhnout aplikaci",
+    featured: "Doporučený salon",
+    bookNow: "Rezervovat",
+    confirmed: "Potvrzeno",
+    confirmedDetail: "Dnes · 14:00",
+    reminder: "Připomenutí 2 hodiny předem",
   },
 };
 

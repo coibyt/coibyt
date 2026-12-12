@@ -1,0 +1,534 @@
+[
+  {
+    "id": "barber-shop-indigo-mlada-boleslav",
+    "name": "Barber shop Indigo",
+    "area": "mlada-boleslav",
+    "address": "Havlíčkova 885, 293 01 Mladá Boleslav",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "https://barbershopindigo.cz/",
+    "bookingUrl": "https://noona.app/cs/barbershopindigo",
+    "bookingPlatform": "noona",
+    "phone": "+420 770 195 550",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barbershopindigo.cz/",
+      "https://www.instagram.com/barbershopindigo"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.424442,
+    "lng": 14.909291,
+    "facebook": "https://www.facebook.com/barbershopindigo",
+    "embed": true
+  },
+  {
+    "id": "kids-barber-mlada-boleslav",
+    "name": "Kids barber",
+    "area": "mlada-boleslav",
+    "address": "Staroměstské nám. 154, 293 01 Mladá Boleslav",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.kidsbarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kidsbarber.cz/",
+      "https://www.instagram.com/_kidsbarber_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.409962,
+    "lng": 14.901498,
+    "facebook": "https://www.facebook.com/162594066929605"
+  },
+  {
+    "id": "salon-le-chat-mlada-boleslav",
+    "name": "Salon Le Chat",
+    "area": "mlada-boleslav",
+    "address": "Klaudiánova 98/5, 293 01 Mladá Boleslav",
+    "services": [
+      "prodlouzeni-ras",
+      "manikura"
+    ],
+    "website": "http://le-chat-salon.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 362 452",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://le-chat-salon.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.413433,
+    "lng": 14.904779,
+    "facebook": "https://www.facebook.com/salonLeChat"
+  },
+  {
+    "id": "salon-silvia-mlada-boleslav",
+    "name": "Salon Silvia",
+    "area": "mlada-boleslav",
+    "address": "Dukelská 1311, 293 01 Mladá Boleslav",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.salonsilvia.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 169 053",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonsilvia.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.414082,
+    "lng": 14.91514,
+    "facebook": "https://www.facebook.com/677369005629579"
+  },
+  {
+    "id": "glow-studio-mlada-boleslav",
+    "name": "Glow studio Mladá Boleslav",
+    "area": "mlada-boleslav",
+    "address": "Klaudiánova 98/5, 293 01 Mladá Boleslav",
+    "services": [
+      "liceni",
+      "kosmetika"
+    ],
+    "website": "https://skin-therapist.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 254 423",
+    "prices": [
+      {
+        "service": "liceni",
+        "label": "MAKEUP pro svatebčany",
+        "amount": 1800,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.myglowstudio.cz/svatebni-liceni/",
+    "sourceUrls": [
+      "https://www.myglowstudio.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.41349,
+    "lng": 14.904747,
+    "facebook": "https://www.facebook.com/105498732207837"
+  },
+  {
+    "id": "u-souseda-relaxacni-centrum-mlada-boleslav",
+    "name": "U souseda Relaxační centrum",
+    "area": "mlada-boleslav",
+    "address": "Svojsíkova 1348, 293 01 Mladá Boleslav",
+    "services": [
+      "prodlouzeni-ras",
+      "manikura",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.usouseda.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 991 003",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.usouseda.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.429848,
+    "lng": 14.9026,
+    "facebook": "https://www.facebook.com/123121254540326"
+  },
+  {
+    "id": "salon-clivia-mlada-boleslav",
+    "name": "Salon Clivia",
+    "area": "mlada-boleslav",
+    "address": "Na Radouči 1258, 293 01 Mladá Boleslav",
+    "services": [
+      "manikura",
+      "kadernictvi"
+    ],
+    "website": "http://salonclivia.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://salonclivia.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.424408,
+    "lng": 14.903761,
+    "facebook": "https://www.facebook.com/pages/Salon-Clivia/520910254695104"
+  },
+  {
+    "id": "mbella-mlada-boleslav",
+    "name": "MBella",
+    "area": "mlada-boleslav",
+    "address": "Táborská 868/44, 293 01 Mladá Boleslav",
+    "services": [
+      "manikura"
+    ],
+    "website": "https://mbella.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 773 476 805",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mbella.webnode.cz/",
+      "https://www.instagram.com/salonmbella"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.412338,
+    "lng": 14.9182,
+    "facebook": "https://www.facebook.com/mbellamb"
+  },
+  {
+    "id": "villa-lenti-mlada-boleslav",
+    "name": "Villa Lenti",
+    "area": "mlada-boleslav",
+    "address": "Čechova 655/7, 293 01 Mladá Boleslav",
+    "services": [
+      "manikura",
+      "masaze"
+    ],
+    "website": "http://www.villalenti.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 602 184 881",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.villalenti.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.421913,
+    "lng": 14.909918,
+    "facebook": "https://www.facebook.com/110547228970845"
+  },
+  {
+    "id": "wonder-studio-machovka-mlada-boleslav",
+    "name": "Wonder studio Máchovka",
+    "area": "mlada-boleslav",
+    "address": "Máchova 802, 293 01 Mladá Boleslav",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.studiomachovka.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 195 288",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiomachovka.cz/",
+      "https://www.instagram.com/wonderstudiomachovka"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.423363,
+    "lng": 14.915007,
+    "facebook": "https://www.facebook.com/wonderstudiomachovkaa"
+  },
+  {
+    "id": "studio-33-mlada-boleslav",
+    "name": "Studio 33",
+    "area": "mlada-boleslav",
+    "address": "Bezručova 496, 293 01 Mladá Boleslav",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.studio33mb.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 777 805 154",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.studio33mb.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.421188,
+    "lng": 14.905686,
+    "facebook": "https://www.facebook.com/217997248222599"
+  },
+  {
+    "id": "salon-java-mlada-boleslav",
+    "name": "Salon Jáva",
+    "area": "mlada-boleslav",
+    "address": "Táborská 922, 293 01 Mladá Boleslav",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://salonjava.cz/kontakt/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 739 871 995",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonjava.cz/kontakt/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.412899,
+    "lng": 14.91327,
+    "facebook": "https://www.facebook.com/salonjavamb"
+  },
+  {
+    "id": "studio-36-mlada-boleslav",
+    "name": "Studio 36",
+    "area": "mlada-boleslav",
+    "address": "U Stadionu 1234, 293 01 Mladá Boleslav",
+    "services": [
+      "kadernictvi",
+      "barber-shop"
+    ],
+    "website": "http://www.studio36.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 102 261",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Střih + foukaná (krátké)",
+        "amount": 650,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih + foukaná (dlouhé)",
+        "amount": 750,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Barvení krátkých vlasů",
+        "amount": 950,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Pánský střih",
+        "amount": 400,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studio36.cz/",
+    "sourceUrls": [
+      "https://www.studio36.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.427025,
+    "lng": 14.908824,
+    "facebook": "https://www.facebook.com/184388488275198"
+  },
+  {
+    "id": "salon-nefertiti-mlada-boleslav",
+    "name": "Salon Nefertiti",
+    "area": "mlada-boleslav",
+    "address": "U Stadionu 896, 293 01 Mladá Boleslav",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.salonnefertiti.eu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 605 274 851",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.salonnefertiti.eu/",
+      "https://www.instagram.com/hair.by.hamouzova"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.426693,
+    "lng": 14.90802,
+    "facebook": "https://www.facebook.com/109260865252716"
+  },
+  {
+    "id": "estheline-mlada-boleslav",
+    "name": "Estheline",
+    "area": "mlada-boleslav",
+    "address": "Palackého 1493, 293 01 Mladá Boleslav",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "http://www.estheline.cz/",
+    "bookingUrl": "https://estheline.reservio.com/",
+    "bookingPlatform": "reservio",
+    "phone": "+420 732 306 655",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.estheline.cz/",
+      "https://www.instagram.com/estheline_mb"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.421841,
+    "lng": 14.911198,
+    "facebook": "https://www.facebook.com/280087018689253",
+    "embed": false
+  },
+  {
+    "id": "waiwari-thajske-masaze-mlada-boleslav",
+    "name": "Waiwari thajské masáže",
+    "area": "mlada-boleslav",
+    "address": "Štefánikova 937, 293 01 Mladá Boleslav",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.waiwari.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 655 128",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Kombinovaná tradiční a olejová masáž 90 minut",
+        "amount": 1600,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.waiwari.cz/",
+    "sourceUrls": [
+      "https://www.waiwari.cz/",
+      "https://www.instagram.com/waiwarithajskemasaze"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.413208,
+    "lng": 14.922533,
+    "facebook": "https://www.facebook.com/waiwarithajskemasaze"
+  },
+  {
+    "id": "martin-s-massage-mlada-boleslav",
+    "name": "Martin's Massage",
+    "area": "mlada-boleslav",
+    "address": "B. Němcové 1446, 293 01 Mladá Boleslav",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://www.martinsmassage.cz/",
+    "bookingUrl": "https://martin-s-massage2.reservio.com",
+    "bookingPlatform": "reservio",
+    "phone": null,
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Relaxační, Regenerační, sport masáž, Hloubková masáž 45 minut",
+        "amount": 1500,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.martinsmassage.cz/cenik/",
+    "sourceUrls": [
+      "https://www.martinsmassage.cz/",
+      "https://www.instagram.com/martins_massage"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.418354,
+    "lng": 14.906926,
+    "facebook": "https://www.facebook.com/www.martinsmassage.cz",
+    "embed": false
+  },
+  {
+    "id": "studio-zensa-mlada-boleslav",
+    "name": "Studio Zensa",
+    "area": "mlada-boleslav",
+    "address": "Bezručova 1255, 293 01 Mladá Boleslav",
+    "services": [
+      "masaze",
+      "kosmetika"
+    ],
+    "website": "https://www.sarkazimmermannova.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 731 408 456",
+    "prices": [
+      {
+        "service": "masaze",
+        "label": "Kombinovaná masáž 60 minut",
+        "amount": 1000,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sarkazimmermannova.cz/masaze/",
+    "sourceUrls": [
+      "https://www.sarkazimmermannova.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.421955,
+    "lng": 14.901956,
+    "facebook": "https://www.facebook.com/103570855061403"
+  },
+  {
+    "id": "masaze-ibm-palackeho-470-mlada-boleslav",
+    "name": "Masáže IBM, Palackého 470, Mladá Boleslav",
+    "area": "mlada-boleslav",
+    "address": "Palackého 470/14, 293 01 Mladá Boleslav",
+    "services": [
+      "masaze"
+    ],
+    "website": "http://masazeibm.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 608 984 135",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://masazeibm.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.4174,
+    "lng": 14.907952,
+    "facebook": "https://www.facebook.com/713085758736084"
+  },
+  {
+    "id": "vk-studio-nail-mlada-boleslav",
+    "name": "VK Studio Nail",
+    "area": "mlada-boleslav",
+    "address": "Zahradníkova 722/5, 293 01 Mladá Boleslav",
+    "services": [
+      "manikura"
+    ],
+    "website": "https://apnt.app/vkstudionail",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra от",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra+Francie от",
+        "amount": 1000,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra+gellak от",
+        "amount": 800,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://apnt.app/vkstudionail/services?cid=aod8nrgjg358irqru63mselhi7",
+    "sourceUrls": [
+      "https://apnt.app/vkstudionail?fbclid=PAT01DUAQ7fxRleHRuA2FlbQIxMABzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaft6EpUw3imLujVodBu0JAfEfxyPQbLox179Uu-guIXr7DE5C37CcUGljvDgw_aem_rOdRjeV0Q-Z264_9rtAo7A"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 50.410606,
+    "lng": 14.914098,
+    "facebook": "https://www.facebook.com/106043557666469"
+  }
+]

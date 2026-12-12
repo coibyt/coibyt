@@ -1,0 +1,344 @@
+[
+  {
+    "id": "neitbild-barbershop-breclav",
+    "name": "Neitbild barbershop",
+    "area": "breclav",
+    "address": "Sovadinova 3188, 690 02 Břeclav",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.neitbild.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.neitbild.com/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.761532,
+    "lng": 16.888649,
+    "facebook": "https://www.facebook.com/101600068399371"
+  },
+  {
+    "id": "marlen-barber-breclav",
+    "name": "Marlen Barber",
+    "area": "breclav",
+    "address": "J. Palacha 3197/13, 690 02 Břeclav",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://marlenbarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 775 084 775",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih",
+        "amount": 490,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Krátký střih",
+        "amount": 460,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://marlenbarber.cz/",
+    "sourceUrls": [
+      "https://marlenbarber.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.756439,
+    "lng": 16.889555,
+    "facebook": "https://www.facebook.com/107018571966324"
+  },
+  {
+    "id": "panske-kadernictvi-lidka-breclav",
+    "name": "Pánské kadeřnictví Lidka",
+    "area": "breclav",
+    "address": "Záhumní 24, 691 41 Břeclav",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.kadernictvi-lidka.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 607 820 915",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih",
+        "amount": 260,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Střih 0",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Moderní střih",
+        "amount": 320,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Klasický střih",
+        "amount": 260,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Střih 0",
+        "amount": 280,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Moderní střih",
+        "amount": 320,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kadernictvi-lidka.cz/cenik/",
+    "sourceUrls": [
+      "https://www.kadernictvi-lidka.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.754211,
+    "lng": 16.862787,
+    "facebook": "https://www.facebook.com/pages/category/Local-Service/P%C3%A1nsk%C3%A9-kade%C5%99nictv%C3%AD-Lidka-102752925044842"
+  },
+  {
+    "id": "salon-noemi-breclav",
+    "name": "Salon Noemi Břeclav",
+    "area": "breclav",
+    "address": "Vinohradní 2940/17, 690 03 Břeclav",
+    "services": [
+      "manikura"
+    ],
+    "website": "http://www.salon-noemi.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 725 504 450",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon-noemi.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.77496,
+    "lng": 16.896254,
+    "facebook": "https://www.facebook.com/salonNoemiBreclav"
+  },
+  {
+    "id": "viva-beauty-bar-breclav",
+    "name": "Viva Beauty Bar",
+    "area": "breclav",
+    "address": "J. Palacha 118/12, 690 02 Břeclav",
+    "services": [
+      "kadernictvi",
+      "manikura",
+      "prodlouzeni-ras"
+    ],
+    "website": "https://viva-beauty.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 734 254 701",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Dámský střih",
+        "amount": 450,
+        "from": true
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Balayage",
+        "amount": 2000,
+        "from": true
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra + gellak klasický",
+        "amount": 700,
+        "from": false
+      },
+      {
+        "service": "manikura",
+        "label": "Manikúra hygienická",
+        "amount": 500,
+        "from": false
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "2d řasy",
+        "amount": 1000,
+        "from": true
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "3d řasy",
+        "amount": 1100,
+        "from": true
+      },
+      {
+        "service": "prodlouzeni-ras",
+        "label": "Klasické prodloužení řas",
+        "amount": 900,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://viva-beauty.cz/",
+    "sourceUrls": [
+      "https://viva-beauty.cz/",
+      "https://www.instagram.com/viva_beautybar"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.75705,
+    "lng": 16.886751,
+    "facebook": "https://www.facebook.com/profile.php?id=61550640552752"
+  },
+  {
+    "id": "lin-skintherapist-breclav",
+    "name": "LIN skintherapist",
+    "area": "breclav",
+    "address": "Břetislavova 3619/3, 690 02 Břeclav",
+    "services": [
+      "kosmetika"
+    ],
+    "website": "https://www.linskin.cz/uvod",
+    "bookingUrl": "https://noona.app/cs/lin_skintherapist",
+    "bookingPlatform": "noona",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.linskin.cz/uvod",
+      "https://www.instagram.com/linskintherapist__breclav_"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.752747,
+    "lng": 16.890728,
+    "facebook": "https://www.facebook.com/profile.php?id=100071135444183",
+    "embed": true
+  },
+  {
+    "id": "salon-laila-breclav",
+    "name": "Salon Laila",
+    "area": "breclav",
+    "address": "Na Zahradách 3304, 690 02 Břeclav",
+    "services": [
+      "masaze"
+    ],
+    "website": "https://salonlailabreclav.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 737 324 202",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salonlailabreclav.cz/",
+      "https://www.instagram.com/salon.laila.breclav"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.760685,
+    "lng": 16.890419,
+    "facebook": "https://www.facebook.com/SALONLAILA"
+  },
+  {
+    "id": "kosmeticke-studio-simona-breclav",
+    "name": "Kosmetické studio Simona",
+    "area": "breclav",
+    "address": "Sady 28. října 1427/17, 690 02 Břeclav",
+    "services": [
+      "prodlouzeni-ras",
+      "liceni"
+    ],
+    "website": "http://www.sj-kosmetika.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "liceni",
+        "label": "Denní líčení",
+        "amount": 400,
+        "from": false
+      },
+      {
+        "service": "liceni",
+        "label": "Večerní líčení",
+        "amount": 700,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.sj-kosmetika.cz/liceni-2/",
+    "sourceUrls": [
+      "http://www.sj-kosmetika.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.754799,
+    "lng": 16.890089,
+    "facebook": "https://www.facebook.com/sj.kosmetika"
+  },
+  {
+    "id": "newstar-nails-breclav",
+    "name": "Newstar Nails Breclav",
+    "area": "breclav",
+    "address": "J. Palacha 3197, 690 02 Břeclav",
+    "services": [
+      "manikura"
+    ],
+    "website": "https://newstar-nails-breclav.webnode.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 728 555 567",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikůra",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://newstar-nails-breclav.webnode.cz/cenik-preisliste/",
+    "sourceUrls": [
+      "https://newstar-nails-breclav.webnode.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.756283,
+    "lng": 16.889339,
+    "facebook": "https://www.facebook.com/411061302992334"
+  },
+  {
+    "id": "new-york-nails-breclav",
+    "name": "New York Nails",
+    "area": "breclav",
+    "address": "Jungmannova 1, 690 02 Břeclav",
+    "services": [
+      "manikura",
+      "prodlouzeni-ras"
+    ],
+    "website": "http://newyorknails.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 723 488 145",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://newyorknails.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 48.755253,
+    "lng": 16.889439,
+    "facebook": "https://www.facebook.com/p/Studio-new-YORK-NAILS-100086632351376"
+  }
+]

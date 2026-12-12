@@ -1,0 +1,203 @@
+[
+  {
+    "id": "barber-shop-no1-pisek",
+    "name": "Barber Shop No1",
+    "area": "pisek",
+    "address": "Budějovická 273/12, 397 01 Písek",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.barbershopno1.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 724 517 629",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.barbershopno1.cz/",
+      "https://www.instagram.com/barbershopno.1"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.305656,
+    "lng": 14.15253,
+    "facebook": "https://www.facebook.com/646995435666683"
+  },
+  {
+    "id": "knour-barbershop-pisek",
+    "name": "Kňour Barbershop",
+    "area": "pisek",
+    "address": "Harantova 1410, 397 01 Písek",
+    "services": [
+      "barber-shop",
+      "kadernictvi"
+    ],
+    "website": "http://www.knour.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 732 394 500",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih",
+        "amount": 620,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Klasický střih",
+        "amount": 620,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.knour.cz/",
+    "sourceUrls": [
+      "http://www.knour.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.305565,
+    "lng": 14.153919,
+    "facebook": "https://www.facebook.com/knour.cz"
+  },
+  {
+    "id": "kate-s-chop-shop-barber-pisek",
+    "name": "Kate's Chop Shop Barber",
+    "area": "pisek",
+    "address": "tř. Národní svobody 32, 397 01 Písek",
+    "services": [
+      "barber-shop"
+    ],
+    "website": "http://www.katesbarber.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 606 052 025",
+    "prices": [
+      {
+        "service": "barber-shop",
+        "label": "Klasický střih",
+        "amount": 550,
+        "from": false
+      },
+      {
+        "service": "barber-shop",
+        "label": "Skin fade",
+        "amount": 590,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.katesbarber.cz/",
+    "sourceUrls": [
+      "https://www.katesbarber.cz/",
+      "https://www.instagram.com/kates.chopshop"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.310093,
+    "lng": 14.143393,
+    "facebook": "https://www.facebook.com/kates.chopshop"
+  },
+  {
+    "id": "salon-di-parma-pisek",
+    "name": "Salon Di Parma",
+    "area": "pisek",
+    "address": "Budovcova 104/2, 397 01 Písek",
+    "services": [
+      "kadernictvi",
+      "kosmetika"
+    ],
+    "website": "https://salondiparma.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 720 247 474",
+    "prices": [
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, střih, styling",
+        "amount": 350,
+        "from": false
+      },
+      {
+        "service": "kadernictvi",
+        "label": "Mytí, styling, foukání",
+        "amount": 300,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salondiparma.cz/cenik_kadernictvi.html",
+    "sourceUrls": [
+      "https://salondiparma.cz/"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.306129,
+    "lng": 14.150731,
+    "facebook": "https://www.facebook.com/salondiparma"
+  },
+  {
+    "id": "salon-nefertari-pisek",
+    "name": "Salón Nefertari",
+    "area": "pisek",
+    "address": "Vinařického 444, 397 01 Písek",
+    "services": [
+      "manikura",
+      "prodlouzeni-ras",
+      "kosmetika",
+      "masaze"
+    ],
+    "website": "http://www.nefertarisalon.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 723 271 392",
+    "prices": [
+      {
+        "service": "manikura",
+        "label": "Manikúra – Standart",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "kosmetika",
+        "label": "Kosmetické ošetření",
+        "amount": 750,
+        "from": true
+      },
+      {
+        "service": "kosmetika",
+        "label": "Chemický peeling PRIMISSIMA",
+        "amount": 1590,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://nefertarisalon.cz/",
+    "sourceUrls": [
+      "https://nefertarisalon.cz/",
+      "https://www.instagram.com/salonnefertari"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.315136,
+    "lng": 14.14045,
+    "facebook": "https://www.facebook.com/Salonnefertarisro"
+  },
+  {
+    "id": "beauty-salon-si-pisek",
+    "name": "Beauty Salon Si",
+    "area": "pisek",
+    "address": "Na Pakšovce 2243, 397 01 Písek",
+    "services": [
+      "prodlouzeni-ras",
+      "kadernictvi"
+    ],
+    "website": "https://www.vlasyrasy.cz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+420 601 363 015",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://vlasyrasy.cz/",
+      "https://www.instagram.com/vlasyrasy.cz",
+      "https://www.tiktok.com/@salon.si_pisek"
+    ],
+    "checkedAt": "2026-12-12",
+    "lat": 49.300823,
+    "lng": 14.142178,
+    "facebook": "https://www.facebook.com/1461903110734525"
+  }
+]
