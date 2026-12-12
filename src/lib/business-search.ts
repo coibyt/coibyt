@@ -2,7 +2,7 @@ import type { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
 
 // Words people actually type, per category, in the platform's main
-// languages (Vietnamese with and without accents, English, Finnish).
+// languages (Vietnamese with and without accents, English, Finnish, Polish).
 // Salons name their services in their own language — a Finnish salon's
 // "Geelilakkaus" never contains "nail" — so a query is also matched to
 // categories through these lists, not just to literal service names.
@@ -10,16 +10,18 @@ const CATEGORY_KEYWORDS: Record<string, string[]> = {
   nails: [
     "nail", "nails", "móng", "mong", "sơn gel", "son gel", "gel", "manicure", "pedicure", "nối móng",
     "kynsi", "kynnet", "kynsien", "rakennekynnet", "geelilakka", "geelilakkaus", "manikyyri", "jalkahoito", "pedikyyri",
+    "paznokcie", "paznokci", "hybryda", "hybrydowy", "hybrydowe",
   ],
   "eyebrows-lashes": [
     "lash", "lashes", "brow", "brows", "eyelash", "mi", "nối mi", "noi mi", "lông mi", "chân mày", "lông mày",
     "ripset", "ripsi", "ripsien", "ripsienpidennys", "pidennys", "kulmat", "kulmien",
+    "rzęsy", "rzęs", "rzesy", "rzes", "brwi",
   ],
-  "hair-salon": ["hair", "haircut", "tóc", "toc", "cắt tóc", "cat toc", "nhuộm", "uốn", "kampaamo", "hius", "hiukset", "hiustenleikkaus"],
-  barber: ["barber", "cắt tóc nam", "râu", "parturi", "parta"],
-  "spa-massage": ["spa", "massage", "mát xa", "mat xa", "matxa", "hieronta", "hierova"],
-  skincare: ["facial", "skincare", "da mặt", "chăm sóc da", "kasvohoito", "ihonhoito"],
-  makeup: ["makeup", "make-up", "trang điểm", "trang diem", "meikki", "ehostus"],
+  "hair-salon": ["hair", "haircut", "tóc", "toc", "cắt tóc", "cat toc", "nhuộm", "uốn", "kampaamo", "hius", "hiukset", "hiustenleikkaus", "fryzjer", "włosy", "włosów", "wlosy", "strzyżenie", "strzyzenie"],
+  barber: ["barber", "cắt tóc nam", "râu", "parturi", "parta", "broda", "brody"],
+  "spa-massage": ["spa", "massage", "mát xa", "mat xa", "matxa", "hieronta", "hierova", "masaż", "masaz"],
+  skincare: ["facial", "skincare", "da mặt", "chăm sóc da", "kasvohoito", "ihonhoito", "kosmetyczny", "kosmetyczka", "twarz"],
+  makeup: ["makeup", "make-up", "trang điểm", "trang diem", "meikki", "ehostus", "makijaż", "makijaz"],
   wellness: ["wellness", "thư giãn", "hyvinvointi", "rentoutus"],
 };
 
