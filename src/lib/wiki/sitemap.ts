@@ -15,17 +15,18 @@ const abs = (path: string) => `${SITE}${path}`;
 export function wikiSitemap(): Entry[] {
   const locales = wikiLocales();
   if (!locales.length) return [];
-  const main = locales[0];
   const out: Entry[] = [];
   const newest = (l: string) => wikiArticles(l).reduce((d, a) => (a.updated > d ? a.updated : d), "2026-11-26");
 
-  out.push({
-    url: localizedUrl(main, "/wiki"),
-    lastModified: new Date(newest(main)),
-    changeFrequency: "weekly",
-    priority: 0.8,
-    alternates: { languages: Object.fromEntries(locales.map((l) => [l, localizedUrl(l, "/wiki")])) },
-  });
+  // Every language version has an entry of its own, each naming all the others.
+  for (const l of locales)
+    out.push({
+      url: localizedUrl(l, "/wiki"),
+      lastModified: new Date(newest(l)),
+      changeFrequency: "weekly",
+      priority: 0.8,
+      alternates: { languages: Object.fromEntries(locales.map((x) => [x, localizedUrl(x, "/wiki")])) },
+    });
 
   // A chapter is listed for the languages in which it has articles.
   const chapters = new Map<string, { id: string; langs: Record<string, string>; image: string; updated: string }>();
@@ -37,16 +38,12 @@ export function wikiSitemap(): Entry[] {
       chapters.set(category.id, c);
     }
   for (const c of chapters.values()) {
-    const first = locales.find((l) => c.langs[l])!;
-    out.push({ url: c.langs[first], lastModified: new Date(c.updated), changeFrequency: "weekly", priority: 0.7, alternates: { languages: c.langs }, images: [abs(c.image)] });
+    for (const url of Object.values(c.langs)) out.push({ url, lastModified: new Date(c.updated), changeFrequency: "weekly", priority: 0.7, alternates: { languages: c.langs }, images: [abs(c.image)] });
   }
 
-  // One entry per article (keyed by its lesson), with its translations as alternates.
-  const seen = new Set<string>();
+  // One entry per article and language, with its translations as alternates.
   for (const l of locales)
     for (const a of wikiArticles(l)) {
-      if (seen.has(a.lesson)) continue;
-      seen.add(a.lesson);
       const t = translations(a);
       const langs: Record<string, string> = {};
       for (const x of locales) if (t[x]) langs[x] = localizedUrl(x, wikiPath(t[x]!));

@@ -12,7 +12,7 @@ const article: WikiArticle = {
   metaDescription:
     "Jak myć przedłużane rzęsy: unikaj olejów, spień szampon do rzęs bez oleju, szczotkuj ok. 15 sekund na oko, spłucz chłodną wodą i wysusz chłodnym nawiewem.",
   keyword: "jak myć przedłużane rzęsy",
-  keywords: ["jak czyścić przedłużane rzęsy w domu", "czy trzeba myć przedłużane rzęsy", "szampon do przedłużanych rzęs", "olejowy płyn do demakijażu a przedłużane rzęsy", "jak suszyć przedłużane rzęsy", "jak często myć przedłużane rzęsy"],
+  keywords: ["jak myć rzęsy", "jak myć rzęsy żeby nie wypadały", "jak czyścić przedłużane rzęsy w domu", "czy trzeba myć przedłużane rzęsy", "szampon do przedłużanych rzęs", "olejowy płyn do demakijażu a przedłużane rzęsy"],
   excerpt: "Przedłużane rzęsy trzeba myć codziennie, ale mycie w zły sposób sprawia, że szybko wypadają. Trzy kroki mycia w domu i powód, dla którego warto unikać tłustych produktów do demakijażu.",
   published: "2026-12-12",
   updated: "2026-12-12",

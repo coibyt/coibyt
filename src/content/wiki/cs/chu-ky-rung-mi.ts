@@ -4,15 +4,15 @@ const img = (name: string) => `/wiki/chu-ky-rung-mi/${name}.webp`;
 
 const article: WikiArticle = {
   locale: "cs",
-  slug: "je-normalni-ztracet-rasy-kazdy-den",
+  slug: "vypadavani-ras",
   lesson: "chu-ky-rung-mi",
   category: "tips",
-  title: "Je normální ztrácet řasy každý den? Tři fáze života řasy a proč s nimi vypadávají i prodloužení",
-  metaTitle: "Je normální ztrácet řasy každý den? Cyklus růstu řas",
+  title: "Vypadávání řas: kolik řas denně vypadne, tři fáze života řasy a proč s nimi vypadávají i prodloužení",
+  metaTitle: "Vypadávání řas: kolik řas denně vypadne a co je normální",
   metaDescription:
     "Ztráta 2–5 řas denně je normální. Tři fáze života řasy (růst, přechod, odpočinek a vypadnutí), proč s nimi vypadávají prodloužení a proč řasy netrhat.",
-  keyword: "je normální ztrácet řasy každý den",
-  keywords: ["cyklus růstu řas", "kolik řas denně vypadne", "proč mi vypadávají prodloužené řasy", "dorostou vytrhané řasy", "jak dlouho rostou řasy", "vypadává mi hodně řas"],
+  keyword: "vypadávání řas",
+  keywords: ["kolik řas denně vypadne", "vypadávání řas příčina", "cyklus růstu řas", "proč mi vypadávají prodloužené řasy", "dorostou vytrhané řasy", "jak dlouho rostou řasy"],
   excerpt: "Najít každé ráno pár řas je normální. Každá řasa prochází třemi fázemi a prodloužení vypadávají spolu s přírodními řasami, ne proto, že by bylo něco špatně.",
   published: "2026-12-12",
   updated: "2026-12-12",
@@ -28,7 +28,7 @@ const article: WikiArticle = {
     "Doplnění po 2–3 týdnech zaplní mezery po přirozeném vypadávání.",
   ],
   intro: [
-    "Je normální ztrácet řasy každý den? Ano. Najít ráno pár řas na polštáři nebo na tváři se stává každému, s prodloužením i bez něj. Každá řasa má svůj vlastní životní cyklus o třech fázích, a když ho dokončí, vypadne, aby na jejím místě mohla vyrůst nová.",
+    "Vypadávání řas zaskočí každého. Je normální ztrácet řasy každý den? Ano. Najít ráno pár řas na polštáři nebo na tváři se stává každému, s prodloužením i bez něj. Každá řasa má svůj vlastní životní cyklus o třech fázích, a když ho dokončí, vypadne, aby na jejím místě mohla vyrůst nová.",
     "Tento článek vychází z lekce „Proč je normální ztrácet 2–5 řas denně“ z kurzu Moja Beauty v VaraaAi Academy, krátkých videí pro zákaznice salonu Moja Beauty v Helsinkách. Na konci budete rozumět třem fázím života řasy, proč prodloužení vypadávají postupně a proč má smysl doplnění každé dva až tři týdny.",
   ],
   sections: [

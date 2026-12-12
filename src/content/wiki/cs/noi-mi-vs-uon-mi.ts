@@ -12,7 +12,7 @@ const article: WikiArticle = {
   metaDescription:
     "Lash lifting nebo prodloužení řas: doba ošetření, ceny v Moja Beauty, jak dlouho co vydrží, jaký je to pocit na oku a péče po ošetření, plus jak si vybrat.",
   keyword: "lash lifting nebo prodloužení řas",
-  keywords: ["lash lifting nebo prodloužení řas co je lepší", "jak dlouho vydrží lash lifting", "jak dlouho vydrží prodloužené řasy", "lash lifting nebo prodloužení řas cena", "lash lifting na krátké řasy", "lash lifting po prodloužení řas"],
+  keywords: ["lash lifting co to je", "lash lifting nebo prodloužení řas co je lepší", "jak dlouho vydrží lash lifting", "jak dlouho vydrží prodloužené řasy", "lash lifting nebo prodloužení řas cena", "lash lifting na krátké řasy"],
   excerpt: "Lash lifting stočí vaše přírodní řasy; prodloužení přidá nové řasy pro hustotu a délku. Tady je obojí vedle sebe: čas, cena, trvanlivost, pocit a péče po ošetření.",
   published: "2026-12-12",
   updated: "2026-12-12",

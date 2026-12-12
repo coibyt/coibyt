@@ -12,7 +12,7 @@ const article: WikiArticle = {
   metaDescription:
     "Popraskané paty v zimě: výživný krém a bavlněné ponožky každý večer, pravidelná spa pedikúra na silnou kůži, proč nepoužívat žiletku a kdy k odborníkovi.",
   keyword: "popraskané paty",
-  keywords: ["suché popraskané paty v zimě", "jak doma změkčit popraskané paty", "krém na nohy a ponožky přes noc", "mohu si paty holit žiletkou", "jak často chodit na pedikúru", "kdy s popraskanými patami k odborníkovi"],
+  keywords: ["popraskané paty příčina", "suché popraskané paty v zimě", "jak doma změkčit popraskané paty", "krém na nohy a ponožky přes noc", "mohu si paty holit žiletkou", "jak často chodit na pedikúru"],
   excerpt: "Suché, popraskané paty změknou nejrychleji, když spojíte dvě věci: pár minut péče každý večer a občas spa pedikúru v salonu. A dvě věci, kterým se vyhnout, a kdy jít k odborníkovi.",
   published: "2026-12-12",
   updated: "2026-12-12",

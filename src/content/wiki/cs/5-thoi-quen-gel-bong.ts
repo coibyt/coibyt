@@ -4,21 +4,21 @@ const img = (name: string) => `/wiki/5-thoi-quen-gel-bong/${name}.webp`;
 
 const article: WikiArticle = {
   locale: "cs",
-  slug: "proc-se-mi-odlupuje-gel-lak",
+  slug: "proc-se-gel-lak-loupe",
   lesson: "5-thoi-quen-gel-bong",
   category: "tips",
-  title: "Proč se mi odlupuje gel lak? 5 denních návyků, kvůli kterým se gel odlepuje, a jak každý napravit",
-  metaTitle: "Proč se mi odlupuje gel lak? 5 návyků, které změnit",
+  title: "Proč se gel lak loupe? 5 denních návyků, kvůli kterým gel lak nedrží, a jak každý napravit",
+  metaTitle: "Proč se gel lak loupe? 5 návyků, které změnit",
   metaDescription:
     "Odlupuje se vám gel lak už po pár dnech? Často za to můžou návyky: loupání okrajů, nehty jako nářadí, mytí nádobí bez rukavic, sauna a pozdní doplnění.",
-  keyword: "proč se mi odlupuje gel lak",
+  keyword: "proč se gel lak loupe",
   keywords: [
+    "proč mi nedrží gel lak",
+    "gel lak se odlupuje",
     "jak prodloužit trvanlivost gel laku",
     "odlepuje se gel lak na okrajích",
     "sauna po gel laku",
     "mytí nádobí a gel lak",
-    "jak často chodit na doplnění gel laku",
-    "gel lak se odlupuje po pár dnech",
   ],
   excerpt: "Gel lak, který se odlepuje po pár dnech, často nezpůsobil produkt, ale běžné denní návyky. Pět nejčastějších a jak každý z nich napravit.",
   published: "2026-12-12",
@@ -35,7 +35,7 @@ const article: WikiArticle = {
     "**Na doplnění se objednejte včas** a nečekejte déle než čtyři týdny: s růstem nehtu se gel posouvá ke špičce a snáz se láme a odlepuje.",
   ],
   intro: [
-    "Proč se mi odlupuje gel lak už po pár dnech? Tuhle otázku si klade spousta lidí a vinu hledá v laku nebo u manikérky. Přitom řada případů začíná drobnými denními návyky: jednou si něco odloupnete na okraji, otevřete plechovku nehtem, jednou umyjete nádobí bez rukavic. Každý z těchto návyků působí silou nebo vlhkostí, kterou tenká vrstva gelu dlouho nevydrží.",
+    "Proč se gel lak loupe už po pár dnech? Tuhle otázku si klade spousta lidí a vinu hledá v laku nebo u manikérky. Přitom řada případů začíná drobnými denními návyky: jednou si něco odloupnete na okraji, otevřete plechovku nehtem, jednou umyjete nádobí bez rukavic. Každý z těchto návyků působí silou nebo vlhkostí, kterou tenká vrstva gelu dlouho nevydrží.",
     "Tento článek vychází z lekce „5 návyků, kvůli kterým se gel lak odlepuje“ z kurzu Moja Beauty v VaraaAi Academy, což jsou krátká videa pro zákaznice salonu Moja Beauty v Helsinkách. Na konci budete vědět, které návyky vám gel lak kazí, jak každý z nich napravit a kdy se vrátit do salonu, aby se na nehty podívala vaše manikérka.",
   ],
   sections: [

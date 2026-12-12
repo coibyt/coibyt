@@ -4,14 +4,14 @@ const img = (name: string) => `/wiki/pedicure-mua-dong/${name}.webp`;
 
 const article: WikiArticle = {
   locale: "pl",
-  slug: "pedicure-zimowy",
+  slug: "pedicure-zima",
   lesson: "pedicure-mua-dong",
   category: "tips",
-  title: "Pedicure zimowy: co dzieje się podczas 60-minutowego zabiegu na stopy i dlaczego twoje stopy go potrzebują",
-  metaTitle: "Pedicure zimowy: 5 kroków 60-minutowego zabiegu",
+  title: "Pedicure zimą: co dzieje się podczas 60-minutowego zabiegu na stopy i dlaczego twoje stopy go potrzebują",
+  metaTitle: "Pedicure zimą: 5 kroków 60-minutowego zabiegu na stopy",
   metaDescription:
     "Czemu zimą pięty robią się suche i szorstkie, pięć kroków 60-minutowego pedicure zimowego, dlaczego skórę piłuje się delikatnie i pielęgnacja w domu.",
-  keyword: "pedicure zimowy",
+  keyword: "pedicure zimą",
   keywords: ["suche pięty zimą", "co się dzieje podczas pedicure", "etapy pedicure", "pedicure spa 60 minut", "pielęgnacja stóp zimą", "nawilżanie stóp na noc"],
   excerpt: "Zamknięte buty cały dzień i suche, ogrzewane powietrze w domu: zimą pięty robią się najbardziej szorstkie. Oto pięć kroków godzinnego pedicure i mały nawyk, który w domu utrzymuje stopy miękkie.",
   published: "2026-12-12",
@@ -27,7 +27,7 @@ const article: WikiArticle = {
     "W domu **codziennie wieczorem smaruj stopy kremem i zakładaj skarpetki**, żeby pięty były miękkie do następnej wizyty.",
   ],
   intro: [
-    "Pedicure zimowy łatwo odpuścić. Stopy przez miesiące siedzą w skarpetach i butach i nikt ich nie widzi. A jednak właśnie wtedy pięty wysychają najszybciej: zamknięte buty cały dzień, zimne powietrze na zewnątrz i ogrzewane, suche w środku. Skóra robi się szorstka, zahacza o skarpetki i na brzegach może zacząć pękać.",
+    "Pedicure zimą łatwo odpuścić. Stopy przez miesiące siedzą w skarpetach i butach i nikt ich nie widzi. A jednak właśnie wtedy pięty wysychają najszybciej: zamknięte buty cały dzień, zimne powietrze na zewnątrz i ogrzewane, suche w środku. Skóra robi się szorstka, zahacza o skarpetki i na brzegach może zacząć pękać.",
     "Ten artykuł powstał na podstawie lekcji „Pedicure zimowy: dlaczego stopy potrzebują pielęgnacji w chłodzie” z kursu „Moja Beauty: wybór stylu, bezpieczeństwo i pielęgnacja dłoni i stóp” w VaraaAi Academy, czyli krótkich filmów z salonu Moja Beauty w Helsinkach. Po lekturze będziesz wiedzieć, co dzieje się podczas godzinnego pedicure, do czego służy każdy krok i co robić w domu między wizytami.",
   ],
   sections: [

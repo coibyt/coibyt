@@ -4,15 +4,15 @@ const img = (name: string) => `/wiki/cham-soc-sau-lam-mi/${name}.webp`;
 
 const article: WikiArticle = {
   locale: "cs",
-  slug: "pece-po-prodlouzeni-ras",
+  slug: "pece-o-prodlouzene-rasy",
   lesson: "cham-soc-sau-lam-mi",
   category: "tips",
-  title: "Péče po prodloužení řas a po lash liftingu: 3 pravidla pro první dny, aby vaše řasy zůstaly krásné",
-  metaTitle: "Péče po prodloužení řas: 3 pravidla pro řasy a lifting",
+  title: "Péče o prodloužené řasy a řasy po lash liftingu: 3 pravidla pro první dny",
+  metaTitle: "Péče o prodloužené řasy a lash lifting: 3 pravidla",
   metaDescription:
     "Péče po prodloužení řas a lash liftingu: netřít, 24 hodin udržet řasy v suchu a bez sauny, doplnění po 2–3 týdnech, nový lifting po 6–8, plus denní návyky.",
-  keyword: "péče po prodloužení řas",
-  keywords: ["péče po lash liftingu", "jak dlouho nemočit prodloužené řasy", "sauna s prodlouženými řasami", "tření očí s prodlouženými řasami", "jak spát s prodlouženými řasami", "co nedělat po prodloužení řas"],
+  keyword: "péče o prodloužené řasy",
+  keywords: ["péče po prodloužení řas", "péče po lash liftingu", "jak dlouho nemočit prodloužené řasy", "sauna s prodlouženými řasami", "tření očí s prodlouženými řasami", "jak spát s prodlouženými řasami"],
   excerpt: "Netřít, prvních 24 hodin žádná voda a přijít včas: tři pravidla, díky kterým prodloužené řasy i lash lifting vypadají dobře, plus denní návyky, které stojí za to dodržovat.",
   published: "2026-12-12",
   updated: "2026-12-12",
@@ -28,7 +28,7 @@ const article: WikiArticle = {
     "Spěte na zádech nebo lehce na boku, ne obličejem v polštáři.",
   ],
   intro: [
-    "Péče po prodloužení řas, stejně jako péče po lash liftingu, je nejdůležitější v prvních několika dnech. To se lepidlo i roztok pro lifting ještě ustalují a jedno promnutí očí nebo brzká sauna mohou zmařit celou návštěvu, při které jste nehybně leželi. Lekce to shrnuje do tří pravidel: netřít si oči, udržet je 24 hodin v suchu a přijít včas.",
+    "Péče o prodloužené řasy, stejně jako péče po lash liftingu, je nejdůležitější v prvních několika dnech. To se lepidlo i roztok pro lifting ještě ustalují a jedno promnutí očí nebo brzká sauna mohou zmařit celou návštěvu, při které jste nehybně leželi. Lekce to shrnuje do tří pravidel: netřít si oči, udržet je 24 hodin v suchu a přijít včas.",
     "Tento článek vychází z lekce „Péče o řasy po prodloužení nebo liftingu“ z kurzu Moja Beauty v VaraaAi Academy, což jsou krátká videa pro zákaznice salonu Moja Beauty v Helsinkách. Na konci budete vědět, čemu se první den vyhnout, jaké návyky udržují řasy dobře vypadající každý den a kdy se vrátit do salonu.",
   ],
   sections: [

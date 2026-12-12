@@ -4,15 +4,15 @@ const img = (name: string) => `/wiki/do-cong-theo-mat/${name}.webp`;
 
 const article: WikiArticle = {
   locale: "cs",
-  slug: "zakriveni-ras-c-cc-d-l",
+  slug: "zatoceni-ras-c-cc-d-l",
   lesson: "do-cong-theo-mat",
   category: "tips",
-  title: "Zakřivení řas C, CC, D a L u prodloužení: které sluší vašemu tvaru očí",
-  metaTitle: "Zakřivení řas C, CC, D, L: výběr podle tvaru očí",
+  title: "Zatočení řas C, CC, D a L u prodloužení: které sluší vašemu tvaru očí",
+  metaTitle: "Zatočení řas C, CC, D a L: výběr podle tvaru očí",
   metaDescription:
-    "Čím se liší zakřivení řas C, CC, D a L, proč kulaté oči sluší C, malé CC, schovaná víčka D a jednoduchá víčka L a kdy stylistka zvolí jinak.",
-  keyword: "zakřivení řas",
-  keywords: ["zakřivení C nebo D u řas", "co je zakřivení CC", "nejlepší zakřivení řas pro schovaná víčka", "prodloužení řas na jednoduchá víčka", "řasy zakřivení L", "prodloužení řas a brýle"],
+    "Čím se liší zatočení řas C, CC, D a L, proč kulaté oči sluší C, malé CC, schovaná víčka D a jednoduchá víčka L a kdy stylistka zvolí jinak.",
+  keyword: "zatočení řas",
+  keywords: ["řasy zatočení D", "řasy zatočení L", "zatočení řas", "zakřivení C nebo D u řas", "co je zakřivení CC", "nejlepší zatočení řas pro schovaná víčka"],
   excerpt: "C, CC, D nebo L: každé zakřivení prodloužených řas sluší jinému tvaru očí. Co které dělá, proč se vybírá a proč se stylistka dívá také na vaše přírodní řasy.",
   published: "2026-12-12",
   updated: "2026-12-12",
@@ -28,7 +28,7 @@ const article: WikiArticle = {
     "Jde o vodítka podle tvaru očí; stylistka před konečnou volbou písmene zkontroluje také, kterým směrem vaše přírodní řasy rostou.",
   ],
   intro: [
-    "Zakřivení řas při prodloužení určuje, jak řasy sedí na očích, a často je to na první pohled znatelnější než délka. Při stejné sadě stačí přejít z C na D a oči vypadají výrazně otevřeněji; špatná volba nechá řasy schované pod záhybem víčka, nebo trčet, jako by byly zlomené. Velké kulaté oči, malé oči, schovaná víčka i jednoduchá víčka mají každé své zakřivení, které jim sluší.",
+    "Zatočení řas při prodloužení určuje, jak řasy sedí na očích, a často je to na první pohled znatelnější než délka. Při stejné sadě stačí přejít z C na D a oči vypadají výrazně otevřeněji; špatná volba nechá řasy schované pod záhybem víčka, nebo trčet, jako by byly zlomené. Velké kulaté oči, malé oči, schovaná víčka i jednoduchá víčka mají každé své zakřivení, které jim sluší.",
     "Tento článek vychází z lekce „Zakřivení řas C, CC, D a L: které sluší tvaru vašich očí?“ z kurzu Moja Beauty v VaraaAi Academy, krátkých videí pro zákaznice salonu Moja Beauty v Helsinkách. Na konci poznáte svůj tvar očí, pochopíte, proč vám stylistka navrhuje jedno písmeno místo jiného, a budete vědět, co zmínit při konzultaci.",
   ],
   sections: [
@@ -58,8 +58,8 @@ const article: WikiArticle = {
       ],
     },
     {
-      id: "jak-vybrat-zakriveni-ras-podle-tvaru-oci",
-      title: "Jak vybrat zakřivení řas podle tvaru očí",
+      id: "jak-vybrat-zatoceni-ras-podle-tvaru-oci",
+      title: "Jak vybrat zatočení řas podle tvaru očí",
       blocks: [
         {
           table: {
@@ -130,7 +130,7 @@ const article: WikiArticle = {
       a: "CC je mezi C a D a zakřivuje o něco víc než C. Malé oči opticky zvětšuje a rozjasňuje a přitom zůstává přirozené a je to nejoblíbenější zakřivení.",
     },
     {
-      q: "Jaké zakřivení řas je nejlepší pro schovaná víčka?",
+      q: "Jaké zatočení řas je nejlepší pro schovaná víčka?",
       a: "Schovaným víčkům obvykle sluší zakřivení D. Záhyb kůže snadno řasy schová, takže prodloužení potřebuje silné zakřivení, aby se konečky zvedly nad něj a byly vidět při otevřených očích.",
     },
     {

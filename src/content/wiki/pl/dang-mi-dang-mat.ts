@@ -4,15 +4,15 @@ const img = (name: string) => `/wiki/dang-mi-dang-mat/${name}.webp`;
 
 const article: WikiArticle = {
   locale: "pl",
-  slug: "jaki-styl-rzes-do-ksztaltu-oka",
+  slug: "jak-dobrac-rzesy-do-ksztaltu-oka",
   lesson: "dang-mi-dang-mat",
   category: "tips",
-  title: "Jaki styl rzęs do kształtu oka: Doll Eye, Squirrel, Cat Eye czy Wispy",
-  metaTitle: "Jaki styl rzęs do kształtu oka? Od Doll Eye do Wispy",
+  title: "Jak dobrać rzęsy do kształtu oka: Doll Eye, Squirrel, Cat Eye czy Wispy",
+  metaTitle: "Jak dobrać rzęsy do kształtu oka? Od Doll Eye do Wispy",
   metaDescription:
     "Jaki styl rzęs do kształtu oka: Doll Eye na oczy z uniesionymi kącikami, Squirrel na opadające, Cat Eye na blisko osadzone, Wispy na szeroko rozstawione.",
-  keyword: "jaki styl rzęs do kształtu oka",
-  keywords: ["przedłużanie rzęs na opadające oczy", "przedłużanie rzęs na oczy z uniesionymi kącikami", "rzęsy doll eye", "rzęsy squirrel", "rzęsy cat eye", "rzęsy wispy"],
+  keyword: "jak dobrać rzęsy do kształtu oka",
+  keywords: ["jakie rzęsy na opadającą powiekę", "jakie rzęsy wybrać do przedłużania", "przedłużanie rzęs na opadające oczy", "przedłużanie rzęs na oczy z uniesionymi kącikami", "rzęsy doll eye", "rzęsy squirrel"],
   excerpt: "Uniesione, opadające, blisko osadzone czy szeroko rozstawione: każdy kształt oka ma styl rzęs, który mu pochlebia. Naucz się rozpoznać swój kształt i zrozum, dlaczego każdy styl działa.",
   published: "2026-12-12",
   updated: "2026-12-12",
@@ -28,7 +28,7 @@ const article: WikiArticle = {
     "O wyglądzie oczu decyduje, gdzie jest najdłuższa rzęsa. Stylistka i tak ogląda twoje naturalne rzęsy, zanim wybierze styl.",
   ],
   intro: [
-    "Jaki styl rzęs wybrać do kształtu oka? To przede wszystkim kwestia tego, gdzie trafiają najdłuższe rzęsy. Przy tej samej gęstości i skręcie najdłuższy punkt pośrodku, w dwóch trzecich drogi na zewnątrz albo w zewnętrznym kąciku daje trzy zupełnie różne spojrzenia. Oczy z uniesionymi kącikami, opadającymi kącikami, blisko osadzone i szeroko rozstawione mają każde styl, który je równoważy.",
+    "Jak dobrać rzęsy do kształtu oka? To przede wszystkim kwestia tego, gdzie trafiają najdłuższe rzęsy. Przy tej samej gęstości i skręcie najdłuższy punkt pośrodku, w dwóch trzecich drogi na zewnątrz albo w zewnętrznym kąciku daje trzy zupełnie różne spojrzenia. Oczy z uniesionymi kącikami, opadającymi kącikami, blisko osadzone i szeroko rozstawione mają każde styl, który je równoważy.",
     "Ten artykuł powstał na podstawie lekcji „Jaki styl rzęs pasuje do kształtu oka: Doll Eye, Squirrel, Cat Eye, Wispy” z kursu „Moja Beauty: wybór stylu, bezpieczeństwo oraz pielęgnacja dłoni i stóp” w VaraaAi Academy, czyli krótkich filmów dla klientów salonu Moja Beauty w Helsinkach. Dowiesz się, jak rozpoznać swój kształt oka i dlaczego stylistka proponuje jeden styl zamiast innego.",
   ],
   sections: [

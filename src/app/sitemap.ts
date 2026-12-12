@@ -43,11 +43,14 @@ function entry(path: string, priority: number, changeFrequency: Freq, lastModifi
   };
 }
 
-/** A directory page; Germany's also exist in German, Poland's in Polish and the Czech Republic's in Czech. */
-function directoryEntry(m: Market, path: string, priority: number, freq: Freq, at?: Date): Entry {
+/** A directory page; Germany's also exist in German, Poland's in Polish and the Czech Republic's in Czech. That version,
+ * the one people in the country search for, has an entry of its own: Google wants every language version listed as a URL. */
+function directoryEntries(m: Market, path: string, priority: number, freq: Freq, at?: Date): Entry[] {
   const e = entry(path, priority, freq, at);
   const own = OWN_LANGUAGE[countryOf(m)];
-  return own ? { ...e, alternates: { languages: { ...e.alternates?.languages, [own]: localizedUrl(own, path) } } } : e;
+  if (!own) return [e];
+  const all = { ...e, alternates: { languages: { ...e.alternates?.languages, [own]: localizedUrl(own, path) } } };
+  return [{ ...all, url: localizedUrl(own, path) }, all];
 }
 
 /** Template detail pages, each in the language its demo is written in, and
@@ -216,12 +219,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       serviceSlugs(m)
         .flatMap((s) => places(m).map((pl) => ({ s, pl })))
         .filter(({ s, pl }) => listingsFor(m, s, pl).length + varaaaiSlugsFor(m, pl).length >= 3)
-        .map(({ s, pl }) =>
-          directoryEntry(m, pagePath(m, s, pl), pl === m.city ? 0.8 : 0.7, "weekly", latestCheck(listingsFor(m, s, pl).map((l) => l.checkedAt))),
+        .flatMap(({ s, pl }) =>
+          directoryEntries(m, pagePath(m, s, pl), pl === m.city ? 0.8 : 0.7, "weekly", latestCheck(listingsFor(m, s, pl).map((l) => l.checkedAt))),
         ),
     ),
     // One page per directory salon (/salonki/…, /tiem/…).
-    ...Object.values(MARKETS).flatMap((m) => m.listings.map((l) => directoryEntry(m, profilePath(m, l.id), 0.5, "monthly", latestCheck([l.checkedAt])))),
+    ...Object.values(MARKETS).flatMap((m) => m.listings.flatMap((l) => directoryEntries(m, profilePath(m, l.id), 0.5, "monthly", latestCheck([l.checkedAt])))),
     entry("/privacy", 0.2, "yearly"),
     entry("/terms", 0.2, "yearly"),
     ...categories.map((c) => entry(qs(c.slug), 0.8, "daily", byCategory.get(c.slug))),

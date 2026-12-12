@@ -12,7 +12,7 @@ const article: WikiArticle = {
   metaDescription:
     "Czym różnią się skręty rzęs C, CC, D i L: C do okrągłych oczu, CC do małych, D do opadających powiek, L do jednopowiekowych, i kiedy wybiera się inaczej.",
   keyword: "skręt rzęs c cc d",
-  keywords: ["skręt c czy d rzęsy", "co to skręt cc", "jaki skręt rzęs na opadającą powiekę", "przedłużanie rzęs na jednopowiekowe oczy", "skręt l rzęsy", "skręt rzęs przy noszeniu okularów"],
+  keywords: ["skręt rzęs C czy D", "skręt c czy d rzęsy", "co to skręt cc", "jaki skręt rzęs na opadającą powiekę", "przedłużanie rzęs na jednopowiekowe oczy", "skręt l rzęsy"],
   excerpt: "C, CC, D lub L: każdy skręt rzęs pasuje do innego kształtu oka. Co robi każdy z nich, dlaczego się go wybiera i czemu stylistka patrzy też na twoje naturalne rzęsy.",
   published: "2026-12-12",
   updated: "2026-12-12",
@@ -99,7 +99,7 @@ const article: WikiArticle = {
           ],
         },
         { img: { src: img("mi-that-moc-thang-truoc-khi-noi"), alt: "Zbliżenie zamkniętego oka klientki z cienkimi naturalnymi rzęsami, które rosną dość prosto, jeszcze bez przedłużania, na białym płatku", caption: "Stylistka patrzy, jak rosną twoje naturalne rzęsy, zanim wybierze skręt." } },
-        { p: "Twoje dwa oczy też rzadko są identyczne. Rzęsy po jednej stronie mogą być dłuższe lub rzadsze niż po drugiej, więc stylistka czasem lekko koryguje jedną stronę, żeby efekt wyglądał równo. Techniczną stronę planowania długości i skrętu strefa po strefie opisuje artykuł [czym jest mapowanie rzęs](lesson:mi-mapping-hieu-dung)." },
+        { p: "Twoje oczy też rzadko są identyczne. Rzęsy po jednej stronie mogą być dłuższe lub rzadsze niż po drugiej, więc stylistka czasem lekko koryguje jedną stronę, żeby efekt wyglądał równo. Techniczną stronę planowania długości i skrętu strefa po strefie opisuje artykuł [czym jest mapowanie rzęs](lesson:mi-mapping-hieu-dung)." },
       ],
     },
     {

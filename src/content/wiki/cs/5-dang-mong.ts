@@ -4,21 +4,21 @@ const img = (name: string) => `/wiki/5-dang-mong/${name}.webp`;
 
 const article: WikiArticle = {
   locale: "cs",
-  slug: "jaky-tvar-nehtu-zvolit",
+  slug: "tvar-nehtu-podle-ruky",
   lesson: "5-dang-mong",
   category: "tips",
-  title: "Jaký tvar nehtů zvolit? Čtverec, kulatý, mandle, balerína nebo stiletto a který se hodí k vašim rukám",
-  metaTitle: "Jaký tvar nehtů zvolit? Porovnání 5 tvarů nehtů",
+  title: "Tvar nehtů podle ruky: čtverec, kulatý, mandle, balerína nebo stiletto a který se hodí k vám",
+  metaTitle: "Tvar nehtů podle ruky: porovnání 5 tvarů nehtů",
   metaDescription:
     "Jaký tvar nehtů zvolit? Porovnání čtverce, kulatého tvaru, mandle, baleríny a stiletta: který je nejpevnější, který nejkřehčí a jak vybrat podle svých rukou.",
-  keyword: "jaký tvar nehtů zvolit",
+  keyword: "tvar nehtů podle ruky",
   keywords: [
+    "tvar nehtů mandle",
+    "tvar nehtů ballerina",
     "kulaté nebo hranaté nehty",
     "komu sluší nehty do mandle",
     "je balerína a rakev to samé",
     "lámou se nehty stiletto",
-    "tvar nehtů pro široké nehtové lůžko",
-    "nejlepší tvar nehtů na psaní na klávesnici",
   ],
   excerpt: "Změňte tvar nehtů a stejná ruka bude vypadat úplně jinak. Pět oblíbených tvarů, které vydrží, které jsou náročné a jak vybrat ještě před rezervací.",
   published: "2026-12-12",
@@ -35,7 +35,7 @@ const article: WikiArticle = {
     "Máte-li přírodní nehty tenké a slabé, nepilujte je do špičky; dlouhé špičaté tvary noste na modeláži.",
   ],
   intro: [
-    "Jaký tvar nehtů zvolit? Odpověď závisí na vašich rukou, ne na vzorové fotce. Na stejné ruce stačí přechod od čtverce k mandli a prsty vypadají delší a jemnější. Tvar také rozhoduje o tom, jak nehty vydrží: některé tvary sledují špičku prstu a snesou nárazy, jiné vypadají úchvatně, ale ulomí se při prvním zachycení o dvířka skříňky.",
+    "Jaký tvar nehtů zvolit? Vybírejte tvar nehtů podle ruky. Odpověď závisí na vašich prstech a nehtech, ne na vzorové fotce. Na stejné ruce stačí přechod od čtverce k mandli a prsty vypadají delší a jemnější. Tvar také rozhoduje o tom, jak nehty vydrží: některé tvary sledují špičku prstu a snesou nárazy, jiné vypadají úchvatně, ale ulomí se při prvním zachycení o dvířka skříňky.",
     "Tento článek vychází z lekce „5 tvarů nehtů na jedné ruce“ z kurzu Moja Beauty v VaraaAi Academy, krátkých videí pro zákaznice salonu Moja Beauty v Helsinkách. Na konci poznáte pět oblíbených tvarů od sebe, budete vědět, který se hodí k vašim prstům a práci, a dokážete nehtové designérce vysvětlit, co chcete.",
   ],
   sections: [

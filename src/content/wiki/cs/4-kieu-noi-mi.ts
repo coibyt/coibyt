@@ -103,7 +103,7 @@ const article: WikiArticle = {
         },
         { p: "To, kolik unese přírodní řasa, se nemění. Dlouhé a silné řasy snesou vějířky s větším počtem řas. Jemné, krátké nebo řídké řasy, nebo řasy, mezi nimiž je mnoho mladých, potřebují vějířky s menším počtem jemnějších a kratších řas. Příliš těžká sada táhne přírodní řasu dolů, kořínek je namáhaný a řasa může předčasně vypadnout. Podrobně to vysvětluje článek [škodí prodloužení řas přírodním řasám](lesson:noi-mi-co-hai-mi-that)." },
         { note: "Přinést do salonu fotku, podle které se chcete řídit, je dobrý nápad, ale nechte stylistku upřímně říct, zda se hodí k vašim očím a přírodním řasám. Pečlivá stylistka vám u slabších řas na první sadu navrhne něco lehčího a při dalších návštěvách bude hustotu přidávat, až si řasy zvyknou.", kind: "tip", title: "Když přinesete fotku, podle které se chcete řídit" },
-        { p: "Styl je jen polovina věci. Zakřivení (C, CC, D nebo L) určuje, jak řasy sedí na tvaru vašeho oka; navazuje na to lekce o [zakřivení řas podle tvaru oka](lesson:do-cong-theo-mat)." },
+        { p: "Styl je jen polovina věci. Zakřivení (C, CC, D nebo L) určuje, jak řasy sedí na tvaru vašeho oka; navazuje na to lekce o [zatočení řas podle tvaru oka](lesson:do-cong-theo-mat)." },
       ],
     },
     {

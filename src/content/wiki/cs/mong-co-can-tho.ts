@@ -45,7 +45,7 @@ const article: WikiArticle = {
       blocks: [
         { p: "Tvrdá část nehtu, kterou vidíte a lakujete, se nazývá nehtová ploténka. Je tvořená keratinem v mnoha tenkých vrstvách naskládaných na sobě a vzduch nepotřebuje. Překrytí gelem ji „neudusí“." },
         { p: "Nehet se vyživuje z nehtového kořene, což je část ukrytá pod kůží u báze nehtu. Právě tam cévy přivádějí živiny a vzniká nový nehet, který se postupně posouvá ke špičce prstu. To, zda nehet vyroste silný, nebo slabý, tedy nemá nic společného s tím, jestli je jeho povrch holý." },
-        { img: { src: img("mat-cat-dau-ngon-tay-goc-mong-va-mach-mau"), alt: "Ilustrace podélného řezu špičkou prstu, na které je nahoře nehtová ploténka, nehtový kořen skrytý pod kožní řasou a pod ním cévy", caption: "Nehtová ploténka je nahoře. Nehet se vyživuje z kořene pod kůží, prostřednictvím cév." } },
+        { img: { src: img("mat-cat-dau-ngon-tay-goc-mong-va-mach-mau"), alt: "Ilustrace podélného řezu špičkou prstu, na které je nahoře nehtová ploténka, nehtový kořen skrytý pod kožním záhybem a pod ním cévy", caption: "Nehtová ploténka je nahoře. Nehet se vyživuje z kořene pod kůží, prostřednictvím cév." } },
         { note: "Několik týdnů bez gelu nehty nezpevní tak, jak si mnoho lidí myslí. Pokud po pauze vypadají lépe, je to obvykle proto, že poškozená část dorostla a byla ostřižena, nebo proto, že se nehty už nesundávají špatným způsobem.", kind: "info", title: "Co tedy dělá „nechat nehty dýchat“?" },
       ],
     },

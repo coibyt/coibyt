@@ -12,7 +12,7 @@ const article: WikiArticle = {
   metaDescription:
     "Ruská, nebo klasická manikúra: jak se liší práce s nehtovou kůžičkou, jaká vznikne linie u kůžičky, jak dlouho trvá, proč jsou obě hygienické a co se hodí.",
   keyword: "ruská nebo klasická manikúra",
-  keywords: ["co je ruská manikúra", "suchá manikúra", "manikúra frézkou", "klasická manikúra s namáčením", "bolí ruská manikúra", "kleštičky nebo frézka na kůžičku"],
+  keywords: ["ruská manikúra", "co je ruská manikúra", "suchá manikúra", "manikúra frézkou", "klasická manikúra s namáčením", "bolí ruská manikúra"],
   excerpt: "Klasická manikúra ruce namáčí a kůžičku zastřihuje kleštičkami, ruská se dělá nasucho frézkou a malým nástavcem. Postup, linie u kůžičky, čas a hygiena v porovnání.",
   published: "2026-12-12",
   updated: "2026-12-12",

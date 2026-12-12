@@ -12,7 +12,7 @@ const article: WikiArticle = {
   metaDescription:
     "Barva laku na nehty podle pleti: růžová nude a třešňová červená pro světlou, karamel a cihlová pro střední, mocca a vínová pro tmavou, plus test žil na zápěstí.",
   keyword: "barva laku na nehty podle odstínu pleti",
-  keywords: ["barvy laku na nehty pro tmavou pleť", "nejlepší barva laku pro světlou pleť", "barvy laku na nehty pro střední pleť", "studený nebo teplý podtón pleti", "nude lak na nehty podle pleti", "barvy laku, ze kterých ruce vypadají štíhlejší"],
+  keywords: ["barva nehtů", "barvy laku na nehty pro tmavou pleť", "nejlepší barva laku pro světlou pleť", "barvy laku na nehty pro střední pleť", "studený nebo teplý podtón pleti", "nude lak na nehty podle pleti"],
   excerpt: "Stejná lahvička může jedny ruce rozzářit a jiným ubrat. Tady jsou tři odstíny k vyzkoušení pro každý odstín pleti, čemu se vyhnout a jak zjistit svůj podtón.",
   published: "2026-12-12",
   updated: "2026-12-12",

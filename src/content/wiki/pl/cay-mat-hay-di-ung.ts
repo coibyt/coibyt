@@ -4,15 +4,15 @@ const img = (name: string) => `/wiki/cay-mat-hay-di-ung/${name}.webp`;
 
 const article: WikiArticle = {
   locale: "pl",
-  slug: "pieczenie-oczu-po-przedluzaniu-rzes",
+  slug: "uczulenie-na-klej-do-rzes",
   lesson: "cay-mat-hay-di-ung",
   category: "tips",
-  title: "Pieczenie oczu po przedłużaniu rzęs: opary kleju czy alergia na klej do rzęs?",
-  metaTitle: "Pieczenie oczu po przedłużaniu rzęs: opary czy alergia?",
+  title: "Uczulenie na klej do rzęs czy pieczenie od oparów? Jak je odróżnić i co robić",
+  metaTitle: "Uczulenie na klej do rzęs: objawy, kiedy i co robić",
   metaDescription:
     "Pieczenie oczu po przedłużaniu rzęs zwykle wynika z oparów kleju i mija tego dnia. Alergia pojawia się po 1–2 dniach: swędzące, opuchnięte, czerwone powieki.",
-  keyword: "pieczenie oczu po przedłużaniu rzęs",
-  keywords: ["alergia na klej do rzęs", "objawy alergii na przedłużanie rzęs", "opuchnięte powieki po przedłużaniu rzęs", "opary kleju do rzęs", "próba uczuleniowa przed przedłużaniem rzęs", "swędzenie oczu po przedłużaniu rzęs"],
+  keyword: "uczulenie na klej do rzęs",
+  keywords: ["uczulenie na klej do rzęs co robić", "uczulenie na klej do rzęs po jakim czasie", "uczulenie na klej do przedłużania rzęs", "pieczenie oczu po przedłużaniu rzęs", "alergia na klej do rzęs", "objawy alergii na przedłużanie rzęs"],
   excerpt: "Pieczenie i łzawienie oczu zaraz po wizycie na rzęsy to zwykle opary kleju. Swędzące, opuchnięte, czerwone powieki po dniu lub dwóch wskazują na alergię. Jak je odróżnić i co robić.",
   published: "2026-12-12",
   updated: "2026-12-12",
@@ -28,7 +28,7 @@ const article: WikiArticle = {
     "Przed pierwszym pełnym zestawem zrób próbę uczuleniową z kilkoma rzęsami i odczekaj 24–48 godzin.",
   ],
   intro: [
-    "Pieczenie oczu po przedłużaniu rzęs zdarza się w którymś momencie wielu osobom i najczęściej jest niegroźne: klej podczas wiązania uwalnia trochę oparów, oczy chwilę łzawią i na tym koniec. Alergia na klej do rzęs to coś innego. Pojawia się później, wygląda inaczej i wymaga innej reakcji. Wiedza, co jest czym, oszczędza ci martwienia się na zapas, a także lekceważenia czegoś, co zasługuje na uwagę.",
+    "Pieczenie oczu po przedłużaniu rzęs zdarza się w którymś momencie wielu osobom i najczęściej jest niegroźne: klej podczas wiązania uwalnia trochę oparów, oczy chwilę łzawią i na tym koniec. Uczulenie na klej do rzęs to coś innego. Pojawia się później, wygląda inaczej i wymaga innej reakcji. Wiedza, co jest czym, oszczędza ci martwienia się na zapas, a także lekceważenia czegoś, co zasługuje na uwagę.",
     "Ten artykuł powstał na podstawie lekcji „Pieczenie od oparów kleju czy alergia na klej do rzęs? Jak je odróżnić” z kursu „Moja Beauty: wybór stylu, bezpieczeństwo i pielęgnacja dłoni i stóp” w VaraaAi Academy, czyli krótkich filmów dla klientów salonu Moja Beauty w Helsinkach. To nie jest porada medyczna. Ma ci pomóc ocenić, kiedy wystarczy poczekać, kiedy zadzwonić do salonu, a kiedy iść do lekarza.",
   ],
   sections: [

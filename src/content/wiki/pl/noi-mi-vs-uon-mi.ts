@@ -12,7 +12,7 @@ const article: WikiArticle = {
   metaDescription:
     "Lifting rzęs czy przedłużanie: czas zabiegu, ceny Moja Beauty, trwałość, odczucia na oku i pielęgnacja, a do tego wskazówki, jak wybrać to, co dla ciebie.",
   keyword: "lifting rzęs czy przedłużanie",
-  keywords: ["lifting rzęs czy przedłużanie co lepsze", "jak długo trzyma lifting rzęs", "jak długo trzyma przedłużanie rzęs", "lifting rzęs czy przedłużanie cena", "lifting krótkich rzęs", "lifting rzęs po przedłużaniu"],
+  keywords: ["lifting rzęs czy warto", "lifting rzęs czy przedłużanie co lepsze", "jak długo trzyma lifting rzęs", "jak długo trzyma przedłużanie rzęs", "lifting rzęs czy przedłużanie cena", "lifting krótkich rzęs"],
   excerpt: "Lifting rzęs podkręca twoje naturalne rzęsy, a przedłużanie dodaje nowe dla gęstości i długości. Oba zabiegi obok siebie: czas, cena, trwałość, odczucia i pielęgnacja.",
   published: "2026-12-12",
   updated: "2026-12-12",

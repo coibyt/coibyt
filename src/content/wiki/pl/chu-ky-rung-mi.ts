@@ -4,15 +4,15 @@ const img = (name: string) => `/wiki/chu-ky-rung-mi/${name}.webp`;
 
 const article: WikiArticle = {
   locale: "pl",
-  slug: "ile-rzes-dziennie-wypada",
+  slug: "ile-rzes-wypada-dziennie",
   lesson: "chu-ky-rung-mi",
   category: "tips",
-  title: "Ile rzęs dziennie wypada? Trzy fazy życia rzęsy i dlaczego przedłużone rzęsy wypadają razem z naturalnymi",
-  metaTitle: "Ile rzęs dziennie wypada? Cykl wzrostu rzęs",
+  title: "Ile rzęs wypada dziennie? Trzy fazy życia rzęsy i dlaczego przedłużone rzęsy wypadają razem z naturalnymi",
+  metaTitle: "Ile rzęs wypada dziennie? Wypadanie rzęs a norma",
   metaDescription:
     "Wypadanie 2–5 rzęs dziennie jest normalne. Poznaj trzy fazy życia rzęsy, dlaczego przedłużane rzęsy wypadają razem z naturalnymi i czemu nie wyrywać rzęs.",
-  keyword: "ile rzęs dziennie wypada",
-  keywords: ["cykl wzrostu rzęs", "czy to normalne, że wypadają rzęsy codziennie", "dlaczego wypadają przedłużane rzęsy", "czy wyrwane rzęsy odrastają", "ile rosną rzęsy", "dużo wypadających rzęs"],
+  keyword: "ile rzęs wypada dziennie",
+  keywords: ["wypadanie rzęs", "wypadanie rzęs po przedłużaniu", "cykl wzrostu rzęs", "czy to normalne, że wypadają rzęsy codziennie", "dlaczego wypadają przedłużane rzęsy", "czy wyrwane rzęsy odrastają"],
   excerpt: "Znalezienie kilku rzęs każdego ranka jest normalne. Każda rzęsa przechodzi trzy fazy, a przedłużone rzęsy wypadają razem z naturalnymi, nie dlatego, że coś jest nie tak.",
   published: "2026-12-12",
   updated: "2026-12-12",
@@ -28,7 +28,7 @@ const article: WikiArticle = {
     "Uzupełnianie rzęs po 2–3 tygodniach wypełnia luki po naturalnym wypadaniu.",
   ],
   intro: [
-    "Ile rzęs dziennie wypada i czy to normalne? Tak, normalne. Znalezienie rano kilku rzęs na poduszce lub na policzku zdarza się każdemu, z przedłużaniem czy bez. Każda rzęsa ma własny cykl życia składający się z trzech faz, a gdy dobiega on końca, rzęsa wypada, żeby na jej miejscu mogła wyrosnąć nowa.",
+    "Ile rzęs wypada dziennie i czy to normalne? Tak, normalne. Znalezienie rano kilku rzęs na poduszce lub na policzku zdarza się każdemu, z przedłużaniem czy bez. Każda rzęsa ma własny cykl życia składający się z trzech faz, a gdy dobiega on końca, rzęsa wypada, żeby na jej miejscu mogła wyrosnąć nowa.",
     "Ten artykuł powstał na podstawie lekcji „Dlaczego wypadanie 2–5 rzęs dziennie jest normalne” z kursu Moja Beauty w VaraaAi Academy, czyli krótkich filmów dla klientów salonu Moja Beauty w Helsinkach. Po lekturze zrozumiesz trzy fazy życia rzęsy, dlaczego przedłużone rzęsy wypadają stopniowo i dlaczego uzupełnianie co dwa–trzy tygodnie ma sens.",
   ],
   sections: [

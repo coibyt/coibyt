@@ -4,21 +4,21 @@ const img = (name: string) => `/wiki/gel-biab-bot-gelx/${name}.webp`;
 
 const article: WikiArticle = {
   locale: "cs",
-  slug: "biab-nebo-gel-lak-akryl-gel-x",
+  slug: "biab-nehty-nebo-gel-lak",
   lesson: "gel-biab-bot-gelx",
   category: "tips",
-  title: "BIAB nebo gel lak: v čem se liší, jak si vedou akryl a Gel-X a co se hodí na vaše nehty",
-  metaTitle: "BIAB nebo gel lak: rozdíl, akryl a Gel-X na nehty",
+  title: "BIAB nehty, nebo gel lak: v čem se liší, jak si vedou akryl a Gel-X a co se hodí k vašim nehtům",
+  metaTitle: "BIAB nehty, nebo gel lak? Rozdíly, akryl a Gel-X",
   metaDescription:
     "BIAB nebo gel lak, akryl a Gel-X: který je nejtvrdší, jak dlouho vydrží, jak se sundává a co se hodí na slabé, pevné nebo dlouhé nehty. Přehled.",
-  keyword: "biab nebo gel lak",
+  keyword: "biab nehty",
   keywords: [
+    "biab nebo gel lak",
+    "biab lak na nehty",
     "je biab lepší než gel lak",
     "gelové nebo akrylové nehty",
     "co je Gel-X",
     "biab na slabé nehty",
-    "jak dlouho vydrží biab",
-    "jsou akrylové nehty pevné",
   ],
   excerpt: "Čtyři úpravy nehtů vypadají na ruce podobně, ale liší se tvrdostí, nošením i sundáváním. Tady je přehled, podle kterého poznáte, co si objednat.",
   published: "2026-12-12",
@@ -35,7 +35,7 @@ const article: WikiArticle = {
     "Ať zvolíte cokoli: když se okraj začne odlupovat, neloupejte ho. Vraťte se do salonu na sundání nebo doplnění.",
   ],
   intro: [
-    "BIAB nebo gel lak, a kam patří akryl a Gel-X? Tuhle otázku slyšíme od klientek nejčastěji, když otevřou ceník nehtového salonu. Na ruce vypadají všechny čtyři lesklé a upravené. Rozdíl je pod leskem: v materiálu, v tvrdosti, v tom, jak vytvrzuje, a v tom, kolik zátěže musí unést váš přírodní nehet.",
+    "BIAB nehty, nebo gel lak, a kam patří akryl a Gel-X? Tuhle otázku slyšíme od klientek nejčastěji, když otevřou ceník nehtového salonu. Na ruce vypadají všechny čtyři lesklé a upravené. Rozdíl je pod leskem: v materiálu, v tvrdosti, v tom, jak vytvrzuje, a v tom, kolik zátěže musí unést váš přírodní nehet.",
     "Tento článek vychází z lekce „Gel lak, BIAB, akryl nebo Gel-X: jaký je mezi nimi rozdíl?“ z kurzu Moja Beauty v VaraaAi Academy, což jsou krátká videa pro zákaznice ze salonu Moja Beauty v Helsinkách. Na konci budete vědět, co která úprava je, která se hodí na vaše nehty a co říct nehtové designérce při rezervaci.",
   ],
   sections: [

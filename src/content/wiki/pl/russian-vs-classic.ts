@@ -12,7 +12,7 @@ const article: WikiArticle = {
   metaDescription:
     "Manicure rosyjski czy klasyczny: czym różni się praca ze skórkami, jaką linię skórek dają, ile trwają, czemu oba są higieniczne i który wybrać dla siebie.",
   keyword: "manicure rosyjski czy klasyczny",
-  keywords: ["co to jest manicure rosyjski", "manicure na sucho", "manicure frezarką", "manicure klasyczny z moczeniem", "czy manicure rosyjski boli", "cążki do skórek czy frezarka"],
+  keywords: ["manicure rosyjski co to", "co to jest manicure rosyjski", "manicure na sucho", "manicure frezarką", "manicure klasyczny z moczeniem", "czy manicure rosyjski boli"],
   excerpt: "Manicure klasyczny to moczenie dłoni i przycinanie skórek cążkami; manicure rosyjski wykonuje się na sucho frezarką z malutką frezą. Porównanie metody, linii skórek, czasu i higieny.",
   published: "2026-12-12",
   updated: "2026-12-12",

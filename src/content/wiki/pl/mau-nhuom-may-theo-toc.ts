@@ -4,15 +4,15 @@ const img = (name: string) => `/wiki/mau-nhuom-may-theo-toc/${name}.webp`;
 
 const article: WikiArticle = {
   locale: "pl",
-  slug: "kolor-farbki-do-brwi-do-koloru-wlosow",
+  slug: "henna-do-brwi-jaki-kolor-wybrac",
   lesson: "mau-nhuom-may-theo-toc",
   category: "tips",
-  title: "Kolor farbki do brwi do twoich włosów: czarne, brązowe i rozjaśniane włosy",
-  metaTitle: "Kolor farbki do brwi do włosów: czarne, brąz, blond",
+  title: "Henna i farbka do brwi: jaki kolor wybrać do czarnych, brązowych i rozjaśnianych włosów",
+  metaTitle: "Henna do brwi: jaki kolor wybrać do koloru włosów",
   metaDescription:
     "Jaka farbka do brwi pasuje do włosów: ciemny brąz do czarnych, neutralny lub popielaty brąz do brązowych, taupe do rozjaśnianych, czego unikać.",
-  keyword: "kolor farbki do brwi",
-  keywords: ["farbka do brwi do czarnych włosów", "farbka do brwi do brązowych włosów", "farbka do brwi do blond włosów", "popielaty brąz na brwi", "czy farbować brwi na czarno", "farbka do brwi taupe"],
+  keyword: "henna do brwi jaki kolor wybrać",
+  keywords: ["henna do brwi kolory", "kolor farbki do brwi", "farbka do brwi do czarnych włosów", "farbka do brwi do brązowych włosów", "farbka do brwi do blond włosów", "popielaty brąz na brwi"],
   excerpt: "Źle dobrana farbka do brwi sprawia, że twarz wygląda ostro albo blado. Oto odcień, który pasuje do czarnych, brązowych i rozjaśnianych włosów, czego unikać i jedna prosta zasada do zapamiętania.",
   published: "2026-12-12",
   updated: "2026-12-12",
@@ -28,7 +28,7 @@ const article: WikiArticle = {
     "Farbka to chemia stosowana tuż przy oczach, więc przed pierwszym farbowaniem zrób próbę uczuleniową zgodnie z instrukcją producenta.",
   ],
   intro: [
-    "Dobry kolor farbki do brwi to taki, którego nikt nie zauważa. Ludzie widzą tylko, że twarz wygląda harmonijnie i wyraziście. Gdy się pomylisz, dzieje się odwrotnie: zbyt ciemne brwi wyglądają surowo, a zbyt jasne sprawiają, że cała twarz blednie. Najłatwiej wybierać, wychodząc od koloru włosów.",
+    "Henna do brwi, jaki kolor wybrać? Dobry kolor henny lub farbki to taki, którego nikt nie zauważa. Ludzie widzą tylko, że twarz wygląda harmonijnie i wyraziście. Gdy się pomylisz, dzieje się odwrotnie: zbyt ciemne brwi wyglądają surowo, a zbyt jasne sprawiają, że cała twarz blednie. Najłatwiej wybierać, wychodząc od koloru włosów.",
     "Ten artykuł powstał na podstawie lekcji „Kolor farbki do brwi według koloru włosów: czarne, brązowe, rozjaśniane” z kursu VaraaAi Academy „Moja Beauty: wybór stylu, bezpieczeństwo i pielęgnacja dłoni i stóp”, czyli krótkich filmów dla klientów salonu Moja Beauty w Helsinkach. Po lekturze będziesz wiedzieć, o jaki odcień prosić, którego unikać i dlaczego.",
   ],
   sections: [

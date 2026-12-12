@@ -12,7 +12,7 @@ const article: WikiArticle = {
   metaDescription:
     "Popękane pięty zimą: bogaty krem i bawełniane skarpetki co noc, regularny pedicure spa na grubą skórę, czemu nie używać maszynki i kiedy iść do specjalisty.",
   keyword: "popękane pięty",
-  keywords: ["suche popękane pięty zimą", "jak zmiękczyć popękane pięty w domu", "krem do stóp i skarpetki na noc", "czy można golić pięty maszynką", "jak często robić pedicure", "kiedy iść do specjalisty z popękanymi piętami"],
+  keywords: ["popękane pięty co robić", "popękane pięty przyczyny", "suche popękane pięty zimą", "jak zmiękczyć popękane pięty w domu", "krem do stóp i skarpetki na noc", "czy można golić pięty maszynką"],
   excerpt: "Suche, popękane pięty miękną najszybciej, gdy połączysz dwie rzeczy: kilka minut pielęgnacji co wieczór i od czasu do czasu pedicure spa w salonie. Do tego dwie rzeczy, których unikać, i kiedy iść do specjalisty.",
   published: "2026-12-12",
   updated: "2026-12-12",

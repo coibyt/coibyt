@@ -286,10 +286,10 @@ const pl: Strings = {
   wiki: "Wiki",
   hubTitle: "Wiki o urodzie i prowadzeniu salonu",
   hubLead:
-    "Porady o paznokciach, rzęsach i brwiach oraz przewodnik po rezerwacji wizyt online, spisane na podstawie lekcji VaraaAi Academy. W każdym artykule jest film z lekcji.",
-  hubMetaTitle: "VaraaAi Wiki: paznokcie, rzęsy, brwi i rezerwacja wizyt",
+    "Paznokcie, rzęsy, brwi, strzyżenie i pielęgnacja skóry krok po kroku oraz poradniki prowadzenia salonu i rezerwacji online, spisane na podstawie lekcji VaraaAi Academy. W każdym artykule jest film z lekcji.",
+  hubMetaTitle: "VaraaAi Wiki: paznokcie, rzęsy, włosy, spa i salon",
   hubMetaDescription:
-    "Bezpłatne artykuły o paznokciach, przedłużaniu rzęs, brwiach i pielęgnacji po zabiegu oraz poradniki rezerwacji online. W każdym film VaraaAi Academy.",
+    "Bezpłatne artykuły o stylizacji paznokci, przedłużaniu rzęs, strzyżeniu, zabiegach spa, higienie i prowadzeniu salonu. W każdym film VaraaAi Academy.",
   searchLabel: "Szukaj artykułu",
   searchPlaceholder: "Szukaj, np. hybryda, rzęsy klasyczne…",
   searchButton: "Szukaj",
@@ -354,10 +354,10 @@ const cs: Strings = {
   wiki: "Wiki",
   hubTitle: "Wiki o kráse a vedení salonu",
   hubLead:
-    "Rady o nehtech, řasách a obočí a průvodce online rezervací, sepsané podle lekcí VaraaAi Academy. V každém článku najdete video z lekce.",
-  hubMetaTitle: "VaraaAi Wiki: nehty, řasy, obočí a rezervace termínů",
+    "Nehty, řasy, obočí, střihy a péče o pleť krok za krokem a k tomu návody na vedení salonu a online rezervace, sepsané podle lekcí VaraaAi Academy. V každém článku najdete video z lekce.",
+  hubMetaTitle: "VaraaAi Wiki: nehty, řasy, vlasy, spa a vedení salonu",
   hubMetaDescription:
-    "Bezplatné články o nehtech, prodloužení řas, obočí a péči po ošetření a návody k online rezervaci termínů. V každém článku je video VaraaAi Academy.",
+    "Bezplatné články o modeláži nehtů, prodloužení řas, střihání vlasů, spa ošetření, hygieně a vedení salonu. V každém článku je video VaraaAi Academy.",
   searchLabel: "Hledat článek",
   searchPlaceholder: "Hledejte, např. gel lak, klasické řasy…",
   searchButton: "Hledat",

@@ -4,15 +4,15 @@ const img = (name: string) => `/wiki/mau-son-theo-tong-da/${name}.webp`;
 
 const article: WikiArticle = {
   locale: "pl",
-  slug: "kolor-paznokci-do-odcienia-skory",
+  slug: "kolor-paznokci-do-karnacji",
   lesson: "mau-son-theo-tong-da",
   category: "tips",
-  title: "Kolor paznokci do odcienia skóry: najlepsze kolory dla jasnej, średniej i ciemnej karnacji",
-  metaTitle: "Kolor paznokci do odcienia skóry: jasna, średnia, ciemna",
+  title: "Kolor paznokci do karnacji: najlepsze odcienie dla jasnej, średniej i ciemnej skóry",
+  metaTitle: "Kolor paznokci do karnacji: jasna, średnia, ciemna",
   metaDescription:
     "Kolor paznokci do odcienia skóry: różowe nude i wiśnia na jasną, karmel i cegła na średnią, mokka i bordo na ciemną karnację, plus test żył na nadgarstku.",
-  keyword: "kolor paznokci do odcienia skóry",
-  keywords: ["kolory paznokci do ciemnej karnacji", "najlepszy kolor paznokci do jasnej skóry", "kolory paznokci do średniej karnacji", "zimny czy ciepły podton skóry", "nude do odcienia skóry", "kolory paznokci, które wyszczuplają dłonie"],
+  keyword: "kolor paznokci do karnacji",
+  keywords: ["kolor paznokci do ciemnej karnacji", "kolor paznokci do jasnej karnacji", "kolory paznokci do ciemnej karnacji", "najlepszy kolor paznokci do jasnej skóry", "kolory paznokci do średniej karnacji", "zimny czy ciepły podton skóry"],
   excerpt: "Ten sam lakier może rozjaśnić jedne dłonie, a drugie przygasić. Oto trzy kolory do wypróbowania dla każdego odcienia skóry, czego unikać i jak rozpoznać swój podton.",
   published: "2026-12-12",
   updated: "2026-12-12",
@@ -28,7 +28,7 @@ const article: WikiArticle = {
     "Potraktuj to jako punkt wyjścia. Zanim zdecydujesz, przyłóż próbnik do paznokcia w świetle dziennym.",
   ],
   intro: [
-    "Dobór koloru paznokci do odcienia skóry to najszybszy sposób, żeby dłonie wyglądały promienniej i smuklej, bez zmieniania czegokolwiek innego w manicure. To samo nude na jednej osobie wygląda elegancko, a na innej sprawia, że palce wydają się szare. Różnica wynika z głębi i podtonu skóry, a nie z butelki.",
+    "Dobór koloru paznokci do karnacji to najszybszy sposób, żeby dłonie wyglądały promienniej i smuklej, bez zmieniania czegokolwiek innego w manicure. To samo nude na jednej osobie wygląda elegancko, a na innej sprawia, że palce wydają się szare. Różnica wynika z głębi i podtonu skóry, a nie z butelki.",
     "Ten artykuł powstał na podstawie lekcji „Kolor paznokci według odcienia skóry: jasna, średnia, ciemna” z kursu VaraaAi Academy „Moja Beauty: wybór stylu, bezpieczeństwo oraz pielęgnacja dłoni i stóp”, czyli krótkich filmów dla klientów salonu Moja Beauty w Helsinkach. Dowiesz się, do której grupy należysz, jakie trzy kolory wypróbować na początek i nad którymi warto się dwa razy zastanowić.",
   ],
   sections: [

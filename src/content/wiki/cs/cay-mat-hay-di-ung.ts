@@ -4,15 +4,15 @@ const img = (name: string) => `/wiki/cay-mat-hay-di-ung/${name}.webp`;
 
 const article: WikiArticle = {
   locale: "cs",
-  slug: "paleni-oci-po-prodlouzeni-ras",
+  slug: "alergie-na-lepidlo-na-rasy",
   lesson: "cay-mat-hay-di-ung",
   category: "tips",
-  title: "Pálení očí po prodloužení řas: výpary lepidla, nebo alergie na lepidlo na řasy?",
-  metaTitle: "Pálení očí po prodloužení řas: výpary, nebo alergie?",
+  title: "Alergie na lepidlo na řasy, nebo pálení z výparů? Jak je rozlišit a co dělat",
+  metaTitle: "Alergie na lepidlo na řasy: příznaky a co dělat",
   metaDescription:
     "Pálení očí po prodloužení řas bývá z výparů lepidla a týž den ustoupí. Alergie se projeví za 1–2 dny svědícími, oteklými, zarudlými víčky. Jak je rozlišit.",
-  keyword: "pálení očí po prodloužení řas",
-  keywords: ["alergie na lepidlo na řasy", "příznaky alergie na prodloužení řas", "oteklá víčka po prodloužení řas", "výpary lepidla na řasy", "test snášenlivosti prodloužení řas", "svědění očí po prodloužení řas"],
+  keyword: "alergie na lepidlo na řasy",
+  keywords: ["pálení očí po prodloužení řas", "příznaky alergie na prodloužení řas", "oteklá víčka po prodloužení řas", "výpary lepidla na řasy", "test snášenlivosti prodloužení řas", "svědění očí po prodloužení řas"],
   excerpt: "Pálení a slzení očí hned po návštěvě bývá z výparů lepidla. Svědící, oteklá, zarudlá víčka za den nebo dva ukazují na alergii. Jak je rozlišit a co dělat.",
   published: "2026-12-12",
   updated: "2026-12-12",

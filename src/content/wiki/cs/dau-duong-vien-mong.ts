@@ -4,15 +4,15 @@ const img = (name: string) => `/wiki/dau-duong-vien-mong/${name}.webp`;
 
 const article: WikiArticle = {
   locale: "cs",
-  slug: "olejicek-na-nehtovou-kuzicku",
+  slug: "olejicek-na-nehty",
   lesson: "dau-duong-vien-mong",
   category: "tips",
-  title: "Olejíček na nehtovou kůžičku: 4 tvrzení, pravda či nepravda, a jak ho používat každý den",
-  metaTitle: "Olejíček na nehtovou kůžičku: pravda či nepravda",
+  title: "Olejíček na nehty a nehtovou kůžičku: 4 tvrzení, pravda či nepravda, a jak ho používat každý den",
+  metaTitle: "Olejíček na nehty a kůžičku: pravda či nepravda",
   metaDescription:
     "Potřebují gelové nehty olejíček na kůžičku? Jak často ho používat, proč suchá kůžička způsobuje záděry a jak ho nanášet každý večer pro svěží manikúru.",
-  keyword: "olejíček na nehtovou kůžičku",
-  keywords: ["jak používat olejíček na kůžičku", "olejíček na kůžičku u gelových nehtů", "jak často používat olejíček na kůžičku", "záděry", "suchá nehtová kůžička v zimě", "k čemu je olejíček na kůžičku"],
+  keyword: "olejíček na nehty",
+  keywords: ["olejíček na nehtovou kůžičku", "výživný olejíček na nehty", "jak používat olejíček na kůžičku", "olejíček na kůžičku u gelových nehtů", "jak často používat olejíček na kůžičku", "záděry"],
   excerpt: "Malá lahvička, kterou většina lidí přeskakuje. Čtyři tvrzení o olejíčku na nehtovou kůžičku, pravda či nepravda, jak ho nanášet každý večer a proč měkká kůžička udrží manikúru svěží.",
   published: "2026-12-12",
   updated: "2026-12-12",
@@ -27,7 +27,7 @@ const article: WikiArticle = {
     "Měkká, upravená nehtová kůžička udržuje manikúru úhlednou, i když nehty dorůstají.",
   ],
   intro: [
-    "Olejíček na nehtovou kůžičku je nejmenší lahvička na manikúrním stole a ta, na kterou lidé nejčastěji zapomínají. Mnozí předpokládají, že ho gelové nehty nepotřebují, nebo že stačí občasná kapka. Ve skutečnosti právě kůže kolem nehtu rozhoduje o tom, zda manikúra po několika týdnech stále vypadá upraveně, nebo začíná být rozedraná.",
+    "Olejíček na nehty a nehtovou kůžičku je nejmenší lahvička na manikúrním stole a ta, na kterou lidé nejčastěji zapomínají. Mnozí předpokládají, že ho gelové nehty nepotřebují, nebo že stačí občasná kapka. Ve skutečnosti právě kůže kolem nehtu rozhoduje o tom, zda manikúra po několika týdnech stále vypadá upraveně, nebo začíná být rozedraná.",
     "Tento článek vychází z lekce „Olejíček na nehtovou kůžičku: malá lahvička, kterou většina lidí přeskakuje“ z kurzu „Moja Beauty: výběr stylů, bezpečnost a péče o ruce a nohy“ v VaraaAi Academy, krátkých videí pro zákaznice salonu Moja Beauty v Helsinkách. Lekce je rychlý kvíz pravda či nepravda; tady je každé tvrzení vysvětleno podrobněji, spolu s tím, jak olejíček správně nanášet.",
   ],
   sections: [

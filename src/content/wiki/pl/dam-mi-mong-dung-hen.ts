@@ -12,7 +12,7 @@ const article: WikiArticle = {
   metaDescription:
     "Uzupełnianie rzęs czy nowy zestaw? Rzęsy rzedną po 2–3 tygodniach, żel odrasta po 3–4, a uzupełnianie na czas to mniej pracy i ładniejszy efekt.",
   keyword: "uzupełnianie rzęs czy nowy zestaw",
-  keywords: ["co się stanie, jeśli za długo czekam z uzupełnieniem rzęs", "co ile uzupełniać paznokcie z żelem", "odrośnięte paznokcie z żelem", "dlaczego odrośnięte paznokcie z żelem się łamią", "czy przy uzupełnianiu paznokci trzeba zdejmować całość", "żel odchodzi przed wizytą"],
+  keywords: ["uzupełnianie rzęs co ile", "co się stanie, jeśli za długo czekam z uzupełnieniem rzęs", "co ile uzupełniać paznokcie z żelem", "odrośnięte paznokcie z żelem", "dlaczego odrośnięte paznokcie z żelem się łamią", "czy przy uzupełnianiu paznokci trzeba zdejmować całość"],
   excerpt: "Czekanie, aż rzęsy znikną, a żel zacznie odchodzić, brzmi oszczędnie, ale w końcu to więcej pracy. Oto dlaczego uzupełnianie rzęs i paznokci na czas jest lepsze.",
   published: "2026-12-12",
   updated: "2026-12-12",

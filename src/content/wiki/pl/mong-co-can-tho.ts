@@ -13,12 +13,12 @@ const article: WikiArticle = {
     "Czy paznokcie muszą oddychać między hybrydami? Co naprawdę je niszczy, kiedy przestać i zapytać lekarza oraz jak dbać o nie, gdy nosisz hybrydę bez przerwy.",
   keyword: "czy paznokcie muszą oddychać",
   keywords: [
+    "czy paznokcie muszą odpocząć od hybrydy",
     "czy trzeba robić przerwę między hybrydami",
     "czy hybryda cały czas szkodzi paznokciom",
     "kiedy dać paznokciom odpocząć",
     "słabe paznokcie po hybrydzie",
     "hybryda przy grzybicy paznokci",
-    "jak dbać o paznokcie z hybrydą",
   ],
   excerpt: "Paznokcie nie oddychają, więc „danie im odetchnąć” nie czyni ich zdrowszymi. Paznokcie osłabia sposób zdejmowania i piłowania hybrydy, a są sytuacje, w których naprawdę trzeba przestać.",
   published: "2026-12-12",

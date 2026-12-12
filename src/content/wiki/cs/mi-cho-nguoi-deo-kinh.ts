@@ -12,7 +12,7 @@ const article: WikiArticle = {
   metaDescription:
     "S brýlemi lze nosit prodloužené řasy, když sedí délka a zakřivení. Čtyři zkoušky od 13 mm se zakřivením C po 9 mm se zakřivením L a proč přinést své brýle.",
   keyword: "prodloužení řas s brýlemi",
-  keywords: ["prodloužení řas když nosím brýle", "prodloužené řasy se dotýkají brýlí", "nejlepší zakřivení řas pro brýle", "řasy zakřivení L", "prodloužení řas a kontaktní čočky", "jaká délka řas k brýlím"],
+  keywords: ["prodloužení řas když nosím brýle", "prodloužené řasy se dotýkají brýlí", "nejlepší zatočení řas pro brýle", "řasy zakřivení L", "prodloužení řas a kontaktní čočky", "jaká délka řas k brýlím"],
   excerpt: "Brýle a prodloužené řasy se skvěle snesou, když délka a zakřivení odpovídají vzdálenosti mezi očima a skly. Tady jsou čtyři zkoušky z videa a jedna jednoduchá rada.",
   published: "2026-12-12",
   updated: "2026-12-12",
@@ -119,7 +119,7 @@ const article: WikiArticle = {
       a: "Jediné číslo neexistuje. Ve videu se 13 mm se zakřivením C dotýkalo skla, zatímco 10 mm D a 9 mm L ne. Správná délka závisí na vašich obroučkách, na tom, jak je nosíte, a na vašich přírodních řasách.",
     },
     {
-      q: "Které zakřivení řas je nejlepší k brýlím?",
+      q: "Které zatočení řas je nejlepší k brýlím?",
       a: "Silné zakřivení, například D nebo L, obvykle funguje lépe než C, protože špičky míří nahoru, ne ke sklu. L zvedá řasy téměř svisle a hodí se k brýlím, které sedí blízko očí.",
     },
     {

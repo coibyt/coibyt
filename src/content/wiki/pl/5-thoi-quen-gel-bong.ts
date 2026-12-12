@@ -4,21 +4,21 @@ const img = (name: string) => `/wiki/5-thoi-quen-gel-bong/${name}.webp`;
 
 const article: WikiArticle = {
   locale: "pl",
-  slug: "dlaczego-hybryda-odchodzi",
+  slug: "dlaczego-hybryda-odpryskuje",
   lesson: "5-thoi-quen-gel-bong",
   category: "tips",
-  title: "Dlaczego hybryda odchodzi? 5 codziennych nawyków, przez które lakier się odspaja, i jak naprawić każdy z nich",
-  metaTitle: "Dlaczego hybryda odchodzi? 5 nawyków do zmiany",
+  title: "Dlaczego hybryda odpryskuje i odchodzi? 5 codziennych nawyków i jak naprawić każdy z nich",
+  metaTitle: "Dlaczego hybryda odpryskuje? 5 nawyków do zmiany",
   metaDescription:
     "Hybryda odchodzi po kilku dniach? Zwykle winne są nawyki: zrywanie, paznokcie jako narzędzie, zmywanie bez rękawic, sauna, późne uzupełnianie.",
-  keyword: "dlaczego hybryda odchodzi",
+  keyword: "dlaczego hybryda odpryskuje",
   keywords: [
+    "hybryda odpryskuje na końcach",
+    "hybryda odpryskuje po kilku dniach",
     "jak sprawić, żeby hybryda dłużej się trzymała",
     "hybryda odchodzi na brzegach",
     "czy po hybrydzie można iść do sauny",
     "czy mycie naczyń niszczy hybrydę",
-    "co ile robić uzupełnianie hybrydy",
-    "hybryda odchodzi po kilku dniach",
   ],
   excerpt: "Hybryda, która odchodzi po kilku dniach, często nie jest winą lakieru, tylko codziennych nawyków. Pięć najczęstszych i sposób na każdy z nich.",
   published: "2026-12-12",
@@ -35,7 +35,7 @@ const article: WikiArticle = {
     "**Umawiaj uzupełnianie na czas** i nie czekaj dłużej niż cztery tygodnie: gdy paznokieć rośnie, hybryda przesuwa się ku końcówce, a paznokieć łatwiej się łamie i odspaja.",
   ],
   intro: [
-    "Dlaczego hybryda odchodzi już po kilku dniach? Wiele osób zadaje sobie to pytanie i obwinia lakier albo stylistkę. Tymczasem często zaczyna się od drobnych codziennych nawyków: jednorazowego odrywania brzegu, otwarcia puszki paznokciem, jednego zmywania bez rękawic. Każdy z nich dokłada siłę albo wilgoć, której cienka warstwa żelu nie wytrzyma długo.",
+    "Dlaczego hybryda odpryskuje albo odchodzi już po kilku dniach? Wiele osób zadaje sobie to pytanie i obwinia lakier albo stylistkę. Tymczasem często zaczyna się od drobnych codziennych nawyków: jednorazowego odrywania brzegu, otwarcia puszki paznokciem, jednego zmywania bez rękawic. Każdy z nich dokłada siłę albo wilgoć, której cienka warstwa żelu nie wytrzyma długo.",
     "Ten artykuł powstał na podstawie lekcji „5 nawyków, przez które hybryda odchodzi” z kursu Moja Beauty w VaraaAi Academy, czyli krótkich filmów dla klientów salonu Moja Beauty w Helsinkach. Dowiesz się, które nawyki rozluźniają twoją hybrydę, jak naprawić każdy z nich i kiedy wrócić do salonu, żeby stylistka mogła ją obejrzeć.",
   ],
   sections: [

@@ -4,15 +4,15 @@ const img = (name: string) => `/wiki/den-uv-da-tay/${name}.webp`;
 
 const article: WikiArticle = {
   locale: "cs",
-  slug: "vyzaruje-led-lampa-na-nehty-uv-zareni",
+  slug: "uv-lampa-na-nehty-a-ruce",
   lesson: "den-uv-da-tay",
   category: "tips",
-  title: "Vyzařuje LED lampa na nehty UV záření? Lampy na gel a vaše ruce: čtyři tvrzení, pravda nebo lež",
-  metaTitle: "Vyzařuje LED lampa na nehty UV záření? Lampy a ruce",
+  title: "UV lampa na nehty a vaše ruce: vyzařuje UV i LED lampa? Čtyři tvrzení, pravda, nebo lež",
+  metaTitle: "UV lampa na nehty: vyzařuje UV i LED lampa?",
   metaDescription:
     "LED lampy na nehty vyzařují také UVA. Jak dlouho gel vytvrzovat, jak ruce zakrýt krémem se širokým spektrem nebo rukavicemi bez prstů a jak udržet pokožku měkkou.",
-  keyword: "vyzařuje LED lampa na nehty UV záření",
-  keywords: ["UV lampa na gel", "opalovací krém před gelovou manikúrou", "UV rukavice bez prstů na gelové nehty", "jak dlouho vytvrzovat gel lak", "vydrží gel déle, když se vytvrzuje déle", "suché ruce od gelové manikúry"],
+  keyword: "uv lampa na nehty",
+  keywords: ["vyzařuje LED lampa UV záření", "UV lampa na gel", "opalovací krém před gelovou manikúrou", "UV rukavice bez prstů na gelové nehty", "jak dlouho vytvrzovat gel lak", "vydrží gel déle, když se vytvrzuje déle"],
   excerpt: "Čtyři tvrzení o lampách na gel a vašich rukou, pravda, nebo lež: mají LED lampy UV záření, je opalovací krém zbytečný, pomůže delší vytvrzování a záleží na hydrataci.",
   published: "2026-12-12",
   updated: "2026-12-12",
@@ -28,7 +28,7 @@ const article: WikiArticle = {
     "Všimnete-li si na kůži neobvyklé skvrny, zeptejte se **dermatologa**. Nehtové designérky nemohou kůži diagnostikovat.",
   ],
   intro: [
-    "Vyzařuje LED lampa na nehty UV záření? Je to jedna z nejčastějších otázek lidí, kteří si pravidelně dělají gelové nehty, a obvykle následuje několik dalších: vyplatí se opalovací krém a vydrží gel déle, když ho v lampě necháte o něco déle? Kolem toho kolují spousty polopravd, a proto tento článek bere tvrzení jedno po druhém, pravda, nebo lež.",
+    "UV lampa na nehty budí otázky a LED lampa také: vyzařuje UV záření? Je to jedna z nejčastějších otázek lidí, kteří si pravidelně dělají gelové nehty, a obvykle následuje několik dalších: vyplatí se opalovací krém a vydrží gel déle, když ho v lampě necháte o něco déle? Kolem toho kolují spousty polopravd, a proto tento článek bere tvrzení jedno po druhém, pravda, nebo lež.",
     "Tento článek vychází z lekce „Lampy na gel a vaše ruce: pravda, nebo lež?“ z kurzu „Moja Beauty: výběr stylů, bezpečnost a péče o ruce a nohy“ v VaraaAi Academy, což jsou krátká videa pro zákaznice salonu Moja Beauty v Helsinkách. Nejde o lékařskou radu; s dotazy ohledně vlastní kůže se obraťte na dermatologa.",
   ],
   sections: [
