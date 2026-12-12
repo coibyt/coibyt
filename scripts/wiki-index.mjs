@@ -24,14 +24,14 @@ const read = (p) => readFileSync(join(root, p), "utf8").replace(/\r\n/g, "\n");
 
 // Academy lessons that have a video (a wiki article needs one), from the curriculum files.
 const lessons = new Set();
-for (const f of ["curriculum.ts", "craft.ts", "tositeo.ts", "babelisa.ts", "moja.ts"]) {
+for (const f of ["curriculum.ts", "craft.ts", "tositeo.ts", "babelisa.ts", "moja.ts", "so-tay.ts"]) {
   const src = read(`src/lib/academy/${f}`);
   for (const m of src.matchAll(/\n  \{\n    slug: "([^"]+)",/g)) {
     const end = src.indexOf("\n  },\n", m.index);
     if (!/video: null/.test(src.slice(m.index, end))) lessons.add(m[1]);
   }
-  // moja.ts builds its lessons with L("slug", …): every one listed in its VIDEOS table has a video.
-  if (f === "moja.ts") for (const m of src.matchAll(/^ {2}"([a-z0-9-]+)": \[\d+, "[\d-]+"\],$/gm)) lessons.add(m[1]);
+  // moja.ts and so-tay.ts build their lessons in code: every one listed in its VIDEOS table has a video.
+  if (f === "moja.ts" || f === "so-tay.ts") for (const m of src.matchAll(/^ {2}"([a-z0-9-]+)": \[\d+, "[\d-]+"\],$/gm)) lessons.add(m[1]);
 }
 // Website guides are not lessons, but stand in for one (src/lib/wiki/guides.ts).
 for (const m of read("src/lib/wiki/guides.ts").matchAll(/"(web-[a-z0-9-]+)"/g)) lessons.add(m[1]);

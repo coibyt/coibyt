@@ -1,0 +1,2012 @@
+[
+ {
+  "slug": "khach-chi-chon-chu-tiem",
+  "title": {
+   "vi": "Khách chỉ chọn chủ tiệm, thợ ngồi chờ: 3 việc cần đổi",
+   "en": "Clients only want the owner? 3 changes to make",
+   "fi": "Kaikki haluavat omistajan tuoliin: 3 muutosta"
+  },
+  "summary": {
+   "vi": "Tiệm năm ghế mà khách chỉ ngồi ghế chủ: giới thiệu thợ bằng ảnh mẫu, đặt giá theo người làm và mở lịch online cho từng thợ.",
+   "en": "Five chairs, but clients want only the owner's: introduce your techs, price by who does the work and show every tech's free times online.",
+   "fi": "Viisi tuolia, mutta kaikki haluavat omistajan: esittele tekijät, hinnoittele tekijän mukaan ja näytä vapaat ajat netissä."
+  },
+  "steps": [
+   {
+    "vi": "Giới thiệu từng thợ bằng tên, tay nghề và bộ ảnh mẫu riêng trên trang của tiệm.",
+    "en": "Introduce each tech by name and skill, with their own photos on the salon page.",
+    "fi": "Esittele jokainen tekijä nimellä, osaamisella ja omilla kuvilla salongin sivulla."
+   },
+   {
+    "vi": "Đặt giá theo người làm: chủ làm giá cao hơn, thợ khác giá mềm hơn.",
+    "en": "Price by who does the work: the owner costs more, the other techs less.",
+    "fi": "Hinnoittele tekijän mukaan: omistajan hinta on korkeampi, muiden edullisempi."
+   },
+   {
+    "vi": "Cho khách tự đặt lịch online và thấy giờ trống của từng thợ.",
+    "en": "Let clients book online and see the open times for every tech.",
+    "fi": "Anna asiakkaan varata netissä ja nähdä jokaisen tekijän vapaat ajat."
+   },
+   {
+    "vi": "Mỗi tuần đếm số khách của từng người để xem ghế nào còn trống.",
+    "en": "Count each tech's clients every week to see which chairs are still empty.",
+    "fi": "Laske joka viikko kunkin tekijän asiakkaat, niin näet tyhjät tuolit."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Vì sao khách của chị Thu chỉ muốn chị làm?",
+     "en": "Why do Hanna's clients only want her?",
+     "fi": "Miksi Hannan asiakkaat haluavat vain hänet?"
+    },
+    "options": [
+     {
+      "vi": "Vì bốn thợ kia làm không đẹp",
+      "en": "Because the other four do poor work",
+      "fi": "Koska muut neljä tekevät huonoa jälkeä"
+     },
+     {
+      "vi": "Vì chưa ai giới thiệu các thợ kia cho khách",
+      "en": "Because nobody introduced the other techs to them",
+      "fi": "Koska kukaan ei ole esitellyt muita tekijöitä heille"
+     },
+     {
+      "vi": "Vì giá của chị Thu rẻ nhất",
+      "en": "Because Hanna is the cheapest",
+      "fi": "Koska Hanna on edullisin"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "vi": "Khách chọn người họ biết. Bốn thợ kia chưa được giới thiệu nên khách chưa có lý do để thử.",
+     "en": "Clients pick the person they know, and the other four were never introduced.",
+     "fi": "Asiakas valitsee sen, jonka tuntee, eikä muita neljää ole esitelty."
+    }
+   },
+   {
+    "q": {
+     "vi": "Chị Thu đặt giá thế nào?",
+     "en": "How does Hanna set her prices?",
+     "fi": "Miten Hanna hinnoittelee?"
+    },
+    "options": [
+     {
+      "vi": "Ai làm cũng một giá",
+      "en": "The same price whoever does the work",
+      "fi": "Sama hinta tekijästä riippumatta"
+     },
+     {
+      "vi": "Thợ làm giá cao hơn chủ",
+      "en": "The techs cost more than the owner",
+      "fi": "Muiden tekijöiden hinta on korkeampi kuin omistajan"
+     },
+     {
+      "vi": "Muốn đúng chủ làm thì giá cao hơn, thợ khác giá mềm hơn",
+      "en": "The owner costs more, the other techs cost less",
+      "fi": "Omistajan hinta on korkeampi, muiden edullisempi"
+     }
+    ],
+    "answer": 2,
+    "why": {
+     "vi": "Giá theo người làm cho khách tự chọn, và khách có lý do để thử thợ khác.",
+     "en": "A price by tech gives clients a real choice and a reason to try someone else.",
+     "fi": "Kun hinta riippuu tekijästä, asiakkaalla on aito valinta ja syy kokeilla toista tekijää."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "khach-chi-tin-chu-tiem",
+  "title": {
+   "vi": "Khách quen chỉ tin chủ tiệm: nói sao cho khéo?",
+   "en": "When a regular only trusts you: what to say",
+   "fi": "Vakioasiakas luottaa vain sinuun: mitä vastata?"
+  },
+  "summary": {
+   "vi": "Một câu nên tránh và hai câu nên dùng khi khách quen nói “Em chỉ tin chị thôi”.",
+   "en": "One sentence to avoid and two that work when a regular says “I only trust you”.",
+   "fi": "Yksi lause, jota välttää, ja kaksi toimivaa vastausta, kun vakioasiakas sanoo ”Luotan vain sinuun”."
+  },
+  "steps": [
+   {
+    "vi": "Đừng nói “Dạo này chị bận lắm”, khách dễ hiểu là chị không muốn làm cho họ nữa.",
+    "en": "Don't say “I'm really busy these days”; the client hears that you no longer want her.",
+    "fi": "Älä sano ”Minulla on nyt tosi kiire”. Asiakas kuulee, ettet halua enää tehdä hänen kynsiään."
+   },
+   {
+    "vi": "Giới thiệu thợ bằng tên và thế mạnh, và nói rõ chị đứng kế bên kiểm tra.",
+    "en": "Introduce the tech by name and strength, and say you will be right there, checking.",
+    "fi": "Esittele tekijä nimeltä, kerro hänen vahvuutensa ja lupaa katsoa vieressä."
+   },
+   {
+    "vi": "Cho khách chọn: thứ Ba chị làm, cuối tuần Linh làm, em muốn ngày nào?",
+    "en": "Let the client choose: you on Tuesday or Lina on the weekend.",
+    "fi": "Anna asiakkaan valita: sinä tiistaina vai Lina viikonloppuna."
+   },
+   {
+    "vi": "Chăm khách chu đáo, vì khách trung thành với cảm giác được chăm sóc.",
+    "en": "Look after clients well, because they are loyal to the feeling of being looked after.",
+    "fi": "Pidä asiakkaasta huolta, sillä juuri sille tunteelle hän on uskollinen."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Khách nghe câu “Dạo này chị bận lắm em” thành gì?",
+     "en": "What does the client hear when Hanna says “I'm really busy these days”?",
+     "fi": "Mitä asiakas kuulee, kun Hanna sanoo ”Minulla on nyt tosi kiire”?"
+    },
+    "options": [
+     {
+      "vi": "Chị không muốn làm cho em nữa",
+      "en": "She doesn't want to do my nails anymore",
+      "fi": "Hän ei halua enää tehdä kynsiäni"
+     },
+     {
+      "vi": "Tiệm sắp tăng giá",
+      "en": "The salon is about to raise its prices",
+      "fi": "Salonki aikoo nostaa hintoja"
+     },
+     {
+      "vi": "Linh làm đẹp hơn chị Thu",
+      "en": "Lina does better work than Hanna",
+      "fi": "Lina tekee parempaa jälkeä kuin Hanna"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "vi": "Khách cần yên tâm. Nói bận làm khách tưởng mình không còn được chào đón.",
+     "en": "Clients need to feel safe, and “I'm busy” sounds as if they are no longer wanted.",
+     "fi": "Asiakas tarvitsee varmuutta. Kiireestä puhuminen kuulostaa siltä, ettei hän ole enää tervetullut."
+    }
+   },
+   {
+    "q": {
+     "vi": "Câu nào cho khách chọn mà không bắt khách bỏ gì?",
+     "en": "Which answer lets the client choose without giving anything up?",
+     "fi": "Mikä vastaus antaa asiakkaan valita ilman, että hän joutuu luopumaan mistään?"
+    },
+    "options": [
+     {
+      "vi": "“Từ nay em làm với Linh luôn nha.”",
+      "en": "“From now on, you go to Lina.”",
+      "fi": "”Tästä lähtien käyt Linalla.”"
+     },
+     {
+      "vi": "“Em ráng đợi chị tháng sau.”",
+      "en": "“You'll have to wait for me until next month.”",
+      "fi": "”Joudut odottamaan minua ensi kuuhun.”"
+     },
+     {
+      "vi": "“Chị làm được thứ Ba. Cuối tuần thì Linh làm. Em muốn ngày nào?”",
+      "en": "“I can do Tuesday. On the weekend, it's Lina. Which day works for you?”",
+      "fi": "”Minulla on aikaa tiistaina. Viikonloppuna vuorossa on Lina. Kumpi päivä sopii?”"
+     }
+    ],
+    "answer": 2,
+    "why": {
+     "vi": "Khách vẫn chọn được chị Thu nên không mất gì, khách chỉ đang chọn ngày.",
+     "en": "Hanna is still an option, so the client loses nothing and simply chooses.",
+     "fi": "Hannan voi yhä valita, joten asiakas ei menetä mitään vaan valitsee itse."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "mong-bong-loi-tai-ai",
+  "title": {
+   "vi": "Móng gel bong sau 3 ngày: ai chịu?",
+   "en": "Gel peeling after 3 days: who takes the blame?",
+   "fi": "Kynsi irtosi kolmessa päivässä: kuka vastaa?"
+  },
+  "summary": {
+   "vi": "Khách nhắn móng bong sau ba ngày: tiệm chịu trước, hỏi thợ vì sao bong, rồi viết quy định bảo hành 7 ngày.",
+   "en": "A client's gel peels after three days: own it first, ask your tech why it happened, then write a 7-day free-fix rule.",
+   "fi": "Geeli irtosi kolmessa päivässä: kanna vastuu, kysy tekijältä syytä ja kirjoita 7 päivän korjauslupaus."
+  },
+  "steps": [
+   {
+    "vi": "Xin lỗi khách và mời khách quay lại làm lại miễn phí.",
+    "en": "Say sorry, invite the client back and fix it for free.",
+    "fi": "Pyydä anteeksi, kutsu asiakas takaisin ja korjaa ilmaiseksi."
+   },
+   {
+    "vi": "Nói chuyện riêng với thợ sau giờ làm, hỏi “vì sao bong” thay cho “ai sai”.",
+    "en": "Talk to the tech in private after work and ask why it peeled, never who messed up.",
+    "fi": "Juttele tekijän kanssa kahden työpäivän jälkeen ja kysy, miksi kynsi irtosi."
+   },
+   {
+    "vi": "Tìm nguyên nhân: gel chưa khô kỹ hay khách làm việc nhà nhiều.",
+    "en": "Find the cause: gel not fully cured, or lots of housework without gloves.",
+    "fi": "Etsi syy: jäikö geeli vajaakovetetuksi vai tekeekö asiakas paljon kotitöitä."
+   },
+   {
+    "vi": "Viết quy định bảo hành, ví dụ 7 ngày, và ghi rõ ngay khi khách đặt lịch.",
+    "en": "Write a rule, for example free fixes within 7 days, and show it when clients book.",
+    "fi": "Kirjoita sääntö, esimerkiksi 7 päivän korjauslupaus, ja näytä se aikaa varatessa."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Chị Thu hỏi Linh câu gì sau giờ làm?",
+     "en": "What does Hanna ask Lina after work?",
+     "fi": "Mitä Hanna kysyy Linalta työpäivän jälkeen?"
+    },
+    "options": [
+     {
+      "vi": "Ai sai?",
+      "en": "Who messed up?",
+      "fi": "Kuka mokasi?"
+     },
+     {
+      "vi": "Vì sao bong?",
+      "en": "Why did it peel?",
+      "fi": "Miksi kynsi irtosi?"
+     },
+     {
+      "vi": "Em chịu trừ bao nhiêu?",
+      "en": "How much should I deduct?",
+      "fi": "Paljonko vähennän palkastasi?"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "vi": "Biết nguyên nhân thì lần sau mới tránh được. Hỏi ai sai chỉ làm thợ giấu lỗi.",
+     "en": "Once you know why, you can prevent it. Looking for someone to blame teaches people to hide mistakes.",
+     "fi": "Kun syy tiedetään, sama ei toistu. Syyllisen etsiminen opettaa salaamaan virheet."
+    }
+   },
+   {
+    "q": {
+     "vi": "Quy định bảo hành nên để ở đâu?",
+     "en": "Where should the free-fix rule be shown?",
+     "fi": "Missä korjauslupauksen pitää näkyä?"
+    },
+    "options": [
+     {
+      "vi": "Ngay khi khách đặt lịch",
+      "en": "Right when the client books",
+      "fi": "Jo silloin, kun asiakas varaa ajan"
+     },
+     {
+      "vi": "Chỉ nói khi khách phàn nàn",
+      "en": "Only when a client complains",
+      "fi": "Vasta, kun asiakas valittaa"
+     },
+     {
+      "vi": "Chỉ thợ biết là đủ",
+      "en": "Only the techs need to know it",
+      "fi": "Riittää, että tekijät tietävät sen"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "vi": "Khách đọc trước nên yên tâm, thợ biết trước nên không sợ.",
+     "en": "Clients read it first and feel safe, and techs know it too and aren't afraid.",
+     "fi": "Asiakas tietää sen etukäteen ja on rauhallinen. Tekijäkin tietää sen eikä pelkää."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "tang-gia-lam-nail",
+  "title": {
+   "vi": "Tăng giá làm nail mà sợ mất khách: 3 bước",
+   "en": "Raising prices when you're scared clients will leave",
+   "fi": "Hinnan nosto pelottaa? 3 vaihetta"
+  },
+  "summary": {
+   "vi": "Từ 300K lên 330K, chỉ cần còn 92 trên 100 khách là tiền thu như cũ. Cách báo giá mới mà khách quen vẫn thấy được trân trọng.",
+   "en": "From €50 to €55, 91 visits bring in what 100 did. How to announce a new price and keep your regulars feeling valued.",
+   "fi": "Kun hinta nousee 50 eurosta 55 euroon, 91 käyntiä riittää samaan myyntiin. Näin kerrot siitä vakioasiakkaille."
+  },
+  "steps": [
+   {
+    "vi": "Tính số khách cần có: lấy tiền thu hiện tại chia cho giá mới.",
+    "en": "Work out the visits you need: current sales divided by the new price.",
+    "fi": "Laske, montako käyntiä riittää: jaa nykyinen myynti uudella hinnalla."
+   },
+   {
+    "vi": "Báo trước một tháng: dán ở quầy, nhắn khách quen, ghi trên trang đặt lịch.",
+    "en": "Give a month's notice: a sign at the desk, a message to regulars, a note on the booking page.",
+    "fi": "Kerro kuukautta ennen: lappu tiskille, viesti vakioasiakkaille, tieto varaussivulle."
+   },
+   {
+    "vi": "Nói lý do thật, ví dụ gel tốt hơn và bảo hành làm lại 7 ngày.",
+    "en": "Give the real reason, such as better gel and free fixes within seven days.",
+    "fi": "Kerro oikea syy, esimerkiksi parempi geeli ja seitsemän päivän korjauslupaus."
+   },
+   {
+    "vi": "Giữ giá cũ cho khách quen thêm hai tháng.",
+    "en": "Let regulars keep the old price for two more months.",
+    "fi": "Anna vakioasiakkaille vanha hinta vielä kahdeksi kuukaudeksi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Giảm giá 20% thì cần thêm bao nhiêu khách để thu bằng cũ?",
+     "en": "After a 20 percent discount, how many more clients do you need for the same sales?",
+     "fi": "Montako asiakasta lisää tarvitset samaan myyntiin, jos annat 20 prosenttia alennusta?"
+    },
+    "options": [
+     {
+      "vi": "Không cần thêm",
+      "en": "None",
+      "fi": "Ei yhtään"
+     },
+     {
+      "vi": "Thêm 1/10 số khách",
+      "en": "A tenth more",
+      "fi": "Kymmenesosan lisää"
+     },
+     {
+      "vi": "Thêm 1/4 số khách",
+      "en": "A quarter more",
+      "fi": "Neljänneksen lisää"
+     }
+    ],
+    "answer": 2,
+    "why": {
+     "vi": "100 khách giá cũ bằng 125 khách khi giá chỉ còn 80%.",
+     "en": "At 80 percent of the price, it takes 125 clients to bring in what 100 did.",
+     "fi": "Kun hinta on 80 prosenttia entisestä, sadan asiakkaan myyntiin tarvitaan 125 asiakasta."
+    }
+   },
+   {
+    "q": {
+     "vi": "Chị Thu làm gì cho khách quen khi tăng giá?",
+     "en": "What does Hanna do for her regulars when the price goes up?",
+     "fi": "Mitä Hanna tekee vakioasiakkaille, kun hinta nousee?"
+    },
+    "options": [
+     {
+      "vi": "Giảm giá 50% một lần",
+      "en": "Gives them 50 percent off once",
+      "fi": "Antaa kerran 50 prosentin alennuksen"
+     },
+     {
+      "vi": "Giữ giá cũ thêm hai tháng",
+      "en": "Keeps the old price for two more months",
+      "fi": "Pitää vanhan hinnan vielä kaksi kuukautta"
+     },
+     {
+      "vi": "Không báo để khách khỏi lo",
+      "en": "Says nothing so they don't worry",
+      "fi": "Ei kerro mitään, etteivät he huolestu"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "vi": "Hai tháng giá cũ cho khách quen thấy mình được trân trọng, và họ đã được báo trước một tháng.",
+     "en": "Two more months at the old price make regulars feel valued, and they heard about it a month ahead.",
+     "fi": "Vanha hinta kahden kuukauden ajan osoittaa arvostusta, ja asiasta kerrotaan kuukautta ennen."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "loi-nhuan-mot-bo-mong",
+  "title": {
+   "vi": "Khách trả 400K, chủ tiệm còn lại bao nhiêu?",
+   "en": "A client pays €60: how much does the owner keep?",
+   "fi": "Asiakas maksaa 60 €: paljonko jää omistajalle?"
+  },
+  "summary": {
+   "vi": "Tính từng đồng của một bộ móng 400K: thợ, mặt bằng, vật tư, thuế, lễ tân. Trong ví dụ, chủ tiệm còn 60K.",
+   "en": "Every euro of a €60 set: pay, rent, supplies, VAT, front desk. In this example the owner keeps €5.",
+   "fi": "60 euron kynnet euro eurolta: palkka, vuokra, tarvikkeet, arvonlisävero ja vastaanotto. Esimerkissä omistajalle jää 5 €."
+  },
+  "steps": [
+   {
+    "vi": "Bắt đầu từ giá khách trả, trừ tiền của thợ.",
+    "en": "Start with what the client pays and take off the tech's pay and employer costs.",
+    "fi": "Aloita asiakkaan maksamasta hinnasta ja vähennä palkka ja sivukulut."
+   },
+   {
+    "vi": "Chia tiền mặt bằng cho số bộ móng, rồi trừ vật tư và điện nước.",
+    "en": "Split the rent across every client, then take off supplies and utilities.",
+    "fi": "Jaa vuokra kaikille asiakkaille ja vähennä tarvikkeet, sähkö, vesi ja lämmitys."
+   },
+   {
+    "vi": "Trừ tiếp thuế, lễ tân, phần mềm, quảng cáo, làm lại và khách hủy.",
+    "en": "Take off VAT, the front desk, software, ads, fixes and cancellations.",
+    "fi": "Vähennä arvonlisävero, vastaanotto, ohjelmat, mainonta, korjaukset ja peruutukset."
+   },
+   {
+    "vi": "Xem chủ còn lại bao nhiêu, rồi thử với một tháng vắng.",
+    "en": "See what the owner keeps, then test a slow month.",
+    "fi": "Katso, mitä omistajalle jää, ja kokeile sitten hiljaista kuukautta."
+   },
+   {
+    "vi": "Cho thợ xem phép tính để hai bên cùng hiểu và cùng giữ tiệm.",
+    "en": "Show your techs the math so everyone keeps the salon going together.",
+    "fi": "Näytä laskelma tekijöille, niin salonkia pidetään pystyssä yhdessä."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Trong ví dụ, chủ tiệm còn lại bao nhiêu từ một bộ móng 400K?",
+     "en": "In the example, how much does the owner keep from a €60 set?",
+     "fi": "Paljonko omistajalle jää esimerkissä 60 euron kynsistä?"
+    },
+    "options": [
+     {
+      "vi": "60K, tức 15%",
+      "en": "€5, about 8 percent",
+      "fi": "5 €, noin 8 prosenttia"
+     },
+     {
+      "vi": "160K, tức 40%",
+      "en": "€24, or 40 percent",
+      "fi": "24 € eli 40 prosenttia"
+     },
+     {
+      "vi": "240K, tức 60%",
+      "en": "€36, or 60 percent",
+      "fi": "36 € eli 60 prosenttia"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "vi": "Tám khoản chi cộng lại là 340K, nên chủ còn 60K.",
+     "en": "The eight costs add up to €55, which leaves €5.",
+     "fi": "Kahdeksan kulua on yhteensä 55 €, joten jäljelle jää 5 €."
+    }
+   },
+   {
+    "q": {
+     "vi": "Tháng vắng khách thì phần của chủ ra sao?",
+     "en": "What can happen to the owner's share in a slow month?",
+     "fi": "Mitä omistajan osuudelle voi käydä hiljaisena kuukautena?"
+    },
+    "options": [
+     {
+      "vi": "Tăng lên vì ít việc hơn",
+      "en": "It grows because there is less work",
+      "fi": "Se kasvaa, koska työtä on vähemmän"
+     },
+     {
+      "vi": "Có thể về không",
+      "en": "It can drop to zero",
+      "fi": "Se voi olla nolla"
+     },
+     {
+      "vi": "Luôn giữ nguyên",
+      "en": "It always stays the same",
+      "fi": "Se pysyy aina samana"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "vi": "Con số trong ví dụ là khi tiệm kín khách. Mặt bằng vẫn phải trả dù vắng khách.",
+     "en": "The example is for a full salon. Rent still has to be paid when fewer clients come.",
+     "fi": "Esimerkissä kalenteri on täynnä. Vuokra pitää maksaa, vaikka asiakkaita olisi vähemmän."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "luong-an-chia-thue-ghe",
+  "title": {
+   "vi": "Lương cứng, ăn chia hay cho thuê ghế?",
+   "en": "Salary, commission or chair rental?",
+   "fi": "Kuukausipalkka, provisio vai vuokratuoli?"
+  },
+  "summary": {
+   "vi": "So ba cách trả công thợ bằng một tháng đông 80 bộ và một tháng vắng 40 bộ, rồi xem cách ở giữa nhiều tiệm chọn.",
+   "en": "Three ways to pay a tech, compared in a month with 130 clients and a month with 80, plus the middle way many salons choose.",
+   "fi": "Kolme palkkamallia vertailussa, kun asiakkaita on kuussa 130 tai 80, ja välimalli, jonka moni salonki valitsee."
+  },
+  "steps": [
+   {
+    "vi": "Đếm số bộ mỗi thợ làm trong tháng đông nhất và tháng vắng nhất.",
+    "en": "Count each tech's clients in your busiest and slowest month.",
+    "fi": "Laske kunkin tekijän asiakkaat vilkkaimpana ja hiljaisimpana kuukautena."
+   },
+   {
+    "vi": "Tính tiền thợ nhận theo lương cứng và theo ăn chia cho cả hai tháng.",
+    "en": "Work out her pay on a fixed salary and on commission for both months.",
+    "fi": "Laske molemmille kuukausille kuukausipalkka ja provisio."
+   },
+   {
+    "vi": "Nếu cho thuê ghế, hỏi trước về hợp đồng và thuế ở nơi bạn mở tiệm.",
+    "en": "If you rent out a chair, check the contract and tax rules in your country first.",
+    "fi": "Jos vuokraat tuolia, selvitä ensin sopimus- ja veroasiat."
+   },
+   {
+    "vi": "Thử cách ở giữa: lương cơ bản thấp cộng phần trăm theo bộ.",
+    "en": "Try the middle way: a base salary plus commission on top.",
+    "fi": "Kokeile välimallia: pohjapalkka ja provisio päälle."
+   },
+   {
+    "vi": "Ghi rõ trên giấy và hỏi kế toán trước khi chọn.",
+    "en": "Check the minimum pay rules, put it in writing and ask your accountant.",
+    "fi": "Tarkista työehtosopimus, tee kirjallinen sopimus ja kysy kirjanpitäjältä."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Tháng vắng, thợ ăn chia gặp chuyện gì?",
+     "en": "What happens to a tech on commission in a slow month?",
+     "fi": "Mitä provisiolla työskentelevälle tekijälle käy hiljaisena kuukautena?"
+    },
+    "options": [
+     {
+      "vi": "Vẫn nhận bằng tháng đông",
+      "en": "She earns the same as in a busy month",
+      "fi": "Hän ansaitsee saman kuin vilkkaana kuukautena"
+     },
+     {
+      "vi": "Nhận ít hơn lương cứng, sinh lo và có khi bỏ đi",
+      "en": "She earns less than the fixed salary, gets worried and may leave",
+      "fi": "Hän ansaitsee vähemmän kuin kuukausipalkalla, huolestuu ja voi lähteä"
+     },
+     {
+      "vi": "Phải trả tiền ghế cho tiệm",
+      "en": "She has to pay chair rent",
+      "fi": "Hänen pitää maksaa tuolivuokraa"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "vi": "Trong ví dụ, tháng vắng 40 bộ thợ chỉ còn 6,4 triệu, thấp hơn lương cứng 8 triệu.",
+     "en": "In the example, 80 clients bring her €1,520, below the €2,100 salary.",
+     "fi": "Esimerkissä 80 asiakasta tuo 1 520 euroa, mikä on alle 2 100 euron kuukausipalkan."
+    }
+   },
+   {
+    "q": {
+     "vi": "Cách “ở giữa” mà nhiều tiệm chọn là gì?",
+     "en": "What is the “in between” model many salons choose?",
+     "fi": "Mikä on välimalli, jonka moni salonki valitsee?"
+    },
+    "options": [
+     {
+      "vi": "Lương cơ bản thấp cộng phần trăm theo bộ",
+      "en": "A base salary plus commission",
+      "fi": "Pohjapalkka ja provisio päälle"
+     },
+     {
+      "vi": "Tháng đông cho thuê ghế, tháng vắng trả lương",
+      "en": "Chair rental in busy months, salary in slow ones",
+      "fi": "Vilkkaana aikana vuokratuoli, hiljaisena palkka"
+     },
+     {
+      "vi": "Chỉ trả tiền tip",
+      "en": "Tips only",
+      "fi": "Pelkät tipit"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "vi": "Thợ có phần chắc chắn, chủ không gánh hết tháng vắng, và làm nhiều thì nhận nhiều.",
+     "en": "The tech has a secure part, slow months are shared, and doing more pays more.",
+     "fi": "Tekijällä on varma osuus, hiljaisen ajan riski jaetaan ja ahkeruus näkyy palkassa."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "tiem-vang-tim-tren-google",
+  "title": {
+   "vi": "Tiệm vắng khách? Thử tìm tiệm mình trên Google",
+   "en": "Salon quiet? Look for it on Google",
+   "fi": "Salongissa hiljaista? Etsi itsesi Googlesta"
+  },
+  "summary": {
+   "vi": "Trước khi dời tiệm hay giảm giá, gõ “tiệm nail gần đây” như một khách lạ và kiểm tra ba câu: tìm ra không, có giá không, đặt đêm được không.",
+   "en": "Before you move or cut prices, search “nail salon near me” like a new client and check three things: found, priced, bookable at night.",
+   "fi": "Ennen muuttoa tai alennusta hae ”kynsistudio lähellä” kuin uusi asiakas ja tarkista löytyminen, hinnat ja iltavaraus."
+  },
+  "steps": [
+   {
+    "vi": "Đứng ngoài đường, gõ “tiệm nail gần đây” và xem tiệm mình có hiện ra không.",
+    "en": "Stand on the street, type “nail salon near me” and see if your salon shows up.",
+    "fi": "Seiso kadulla, hae ”kynsistudio lähellä” ja katso, löytyykö salonkisi."
+   },
+   {
+    "vi": "Kiểm tra địa chỉ, giờ mở cửa và ảnh thật của tiệm.",
+    "en": "Check the address, opening hours and real photos.",
+    "fi": "Tarkista osoite, aukioloajat ja oikeat kuvat."
+   },
+   {
+    "vi": "Ghi bảng giá rõ ràng để khách biết trước khi đến.",
+    "en": "Show a clear price list so clients know before they come.",
+    "fi": "Näytä selkeä hinnasto, jotta asiakas tietää hinnan etukäteen."
+   },
+   {
+    "vi": "Mở trang đặt lịch online để khách đặt được lúc mười giờ đêm.",
+    "en": "Open an online booking page that works at ten at night.",
+    "fi": "Avaa ajanvaraus netissä, niin varaus onnistuu myös kello 22."
+   },
+   {
+    "vi": "Sửa xong mới tính tới chuyện dời tiệm hay giảm giá.",
+    "en": "Only then think about moving or cutting prices.",
+    "fi": "Mieti muuttoa tai alennuksia vasta tämän jälkeen."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Chị Thu thử việc gì trước khi nghĩ tới dời tiệm hay giảm giá?",
+     "en": "What does Hanna try before moving or cutting prices?",
+     "fi": "Mitä Hanna kokeilee ennen muuttoa tai alennuksia?"
+    },
+    "options": [
+     {
+      "vi": "Phát tờ rơi trước cửa tiệm",
+      "en": "Handing out flyers at the door",
+      "fi": "Hän jakaa esitteitä ovella"
+     },
+     {
+      "vi": "Thuê thêm thợ",
+      "en": "Hiring another tech",
+      "fi": "Hän palkkaa uuden tekijän"
+     },
+     {
+      "vi": "Tìm “tiệm nail gần đây” trên điện thoại như một khách lạ",
+      "en": "Searching “nail salon near me” like a new client",
+      "fi": "Hän hakee ”kynsistudio lähellä” kuin uusi asiakas"
+     }
+    ],
+    "answer": 2,
+    "why": {
+     "vi": "Khách mới tìm trên điện thoại trước. Tiệm không hiện ra thì họ không có gì để so.",
+     "en": "New clients search on their phone first. If you don't show up, they can't choose you.",
+     "fi": "Uusi asiakas etsii ensin puhelimella. Jos salonkia ei löydy, hän ei voi valita sitä."
+    }
+   },
+   {
+    "q": {
+     "vi": "Vì sao nên ghi giá rõ ràng?",
+     "en": "Why should you show your prices?",
+     "fi": "Miksi hinnat kannattaa näyttää?"
+    },
+    "options": [
+     {
+      "vi": "Để tiệm khác biết mà tránh",
+      "en": "So other salons stay away",
+      "fi": "Jotta muut salongit pysyvät poissa"
+     },
+     {
+      "vi": "Vì nhiều khách ngại hỏi giá và sẽ đi tiệm khác",
+      "en": "Because many clients won't ask and go elsewhere",
+      "fi": "Koska moni ei kehtaa kysyä vaan menee muualle"
+     },
+     {
+      "vi": "Để khỏi cần chụp ảnh tiệm",
+      "en": "So you don't need photos",
+      "fi": "Jotta kuvia ei tarvita"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "vi": "Khách biết giá trước thì yên tâm bước vào. Không ghi giá, họ chọn tiệm có ghi.",
+     "en": "Knowing the price makes it easier to walk in. Without one, clients pick a salon that shows it.",
+     "fi": "Kun hinta on tiedossa, on helpompi tulla. Ilman hintaa asiakas valitsee toisen salongin."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "mat-khach-vi-dat-lich-tin-nhan",
+  "title": {
+   "vi": "Nhận lịch qua tin nhắn: mất bao nhiêu khách?",
+   "en": "Booking by message: how many clients do you lose?",
+   "fi": "Ajanvaraus viesteillä: montako asiakasta menetät?"
+  },
+  "summary": {
+   "vi": "Trả lời trễ, trùng giờ, quên hẹn: ví dụ một tuần mất 8 khách, một tháng 9,6 triệu, và ba chỗ cần sửa.",
+   "en": "Late replies, double bookings and forgotten visits: an example week costs 8 clients, a month €1,600. Here are the three fixes.",
+   "fi": "Myöhäiset vastaukset, päällekkäiset ajat ja unohdukset vievät esimerkissä 8 asiakasta viikossa, 1 600 € kuussa. Näin korjaat sen."
+  },
+  "steps": [
+   {
+    "vi": "Đếm một tuần: mấy khách mất vì trả lời trễ, trùng giờ, quên hẹn.",
+    "en": "Count one week: clients lost to late replies, double bookings and forgotten visits.",
+    "fi": "Laske viikon ajan asiakkaat, jotka menetit myöhäisen vastauksen, päällekkäisen ajan tai unohduksen takia."
+   },
+   {
+    "vi": "Đưa mọi lịch hẹn về một nơi.",
+    "en": "Keep every booking in one place.",
+    "fi": "Pidä kaikki varaukset yhdessä paikassa."
+   },
+   {
+    "vi": "Cho khách tự chọn giờ còn trống, khỏi chờ trả lời.",
+    "en": "Let clients pick an open time themselves.",
+    "fi": "Anna asiakkaan valita itse vapaa aika."
+   },
+   {
+    "vi": "Nhắc khách trước một ngày.",
+    "en": "Send a reminder the day before.",
+    "fi": "Lähetä muistutus päivää ennen."
+   },
+   {
+    "vi": "Giữ tin nhắn để trò chuyện, lịch hẹn thì ghi vào lịch thật.",
+    "en": "Use messages for chatting and a real calendar for bookings.",
+    "fi": "Käytä viestejä jutteluun ja oikeaa kalenteria varauksiin."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Trong ví dụ, tiệm mất nhiều khách nhất vì chuyện gì?",
+     "en": "In the example, what costs the salon the most clients?",
+     "fi": "Mikä vie esimerkissä eniten asiakkaita?"
+    },
+    "options": [
+     {
+      "vi": "Trả lời tin nhắn trễ",
+      "en": "Late replies",
+      "fi": "Myöhäiset vastaukset"
+     },
+     {
+      "vi": "Trùng giờ",
+      "en": "Double booking",
+      "fi": "Päällekkäiset ajat"
+     },
+     {
+      "vi": "Khách quên hẹn",
+      "en": "Forgotten visits",
+      "fi": "Unohtuneet ajat"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "vi": "Một tuần mất 5 khách vì trả lời trễ, 1 vì trùng giờ và 2 vì quên hẹn.",
+     "en": "In one week, late replies cost 5 clients, double booking 1 and forgotten visits 2.",
+     "fi": "Viikossa myöhäiset vastaukset vievät 5 asiakasta, päällekkäinen aika 1 ja unohdukset 2."
+    }
+   },
+   {
+    "q": {
+     "vi": "Vì sao chủ tiệm không biết mình đang mất khách?",
+     "en": "Why doesn't the owner notice the lost clients?",
+     "fi": "Miksi omistaja ei huomaa menetettyjä asiakkaita?"
+    },
+    "options": [
+     {
+      "vi": "Vì khách vẫn trả tiền",
+      "en": "Because they still pay",
+      "fi": "Koska he maksavat silti"
+     },
+     {
+      "vi": "Vì sổ hẹn ghi sai ngày",
+      "en": "Because the notebook has the wrong dates",
+      "fi": "Koska vihossa on väärät päivät"
+     },
+     {
+      "vi": "Vì không ai phàn nàn",
+      "en": "Because nobody complains",
+      "fi": "Koska kukaan ei valita"
+     }
+    ],
+    "answer": 2,
+    "why": {
+     "vi": "Khách không được trả lời thì lặng lẽ sang tiệm khác, nên phải đếm mới biết.",
+     "en": "Clients who get no answer go elsewhere without a word, so you only see it by counting.",
+     "fi": "Ilman vastausta jäänyt asiakas menee hiljaa muualle, joten menetys näkyy vain laskemalla."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "dat-coc-giu-lich",
+  "title": {
+   "vi": "Khách hủy sát giờ: có nên lấy cọc?",
+   "en": "Last-minute cancellations: should you take a deposit?",
+   "fi": "Viime hetken peruutus: pyydätkö ennakkomaksun?"
+  },
+  "summary": {
+   "vi": "Chỉ lấy cọc ba trường hợp, khoảng 20%, và nói rõ ba điều trước để giữ chỗ mà không mất khách.",
+   "en": "Take a deposit in just three cases, about 20%, and say three things up front, so you hold the spot and keep the client.",
+   "fi": "Pyydä ennakko vain kolmessa tapauksessa, noin 20 %, ja kerro kolme asiaa etukäteen. Näin pidät sekä paikan että asiakkaan."
+  },
+  "steps": [
+   {
+    "vi": "Chỉ lấy cọc khách mới đặt bộ làm lâu, khách hay hủy sát giờ, và ngày lễ Tết.",
+    "en": "Ask only new clients with a long set, people who often cancel late, and before holidays.",
+    "fi": "Pyydä ennakko vain uudelta asiakkaalta pitkään käyntiin, usein myöhään peruvalta ja juhlapyhien alla."
+   },
+   {
+    "vi": "Lấy khoảng 20%, ví dụ bộ 500 nghìn cọc 100 nghìn.",
+    "en": "Take about 20%, for example €15 on a €75 set.",
+    "fi": "Ota noin 20 %, esimerkiksi 75 euron kynsistä 15 euroa."
+   },
+   {
+    "vi": "Nói trước: cọc trừ vào hóa đơn, đổi trước một ngày thì giữ nguyên, hủy sát giờ thì mất.",
+    "en": "Say it first: comes off the bill, stays valid if moved a day ahead, lost on a last-minute cancel.",
+    "fi": "Kerro etukäteen: vähennetään laskusta, säilyy päivää ennen siirrettäessä, ei palauteta viime hetkellä."
+   },
+   {
+    "vi": "Khách có chuyện gấp thật thì linh động.",
+    "en": "Be flexible in a real emergency.",
+    "fi": "Jousta, jos syy on oikeasti vakava."
+   },
+   {
+    "vi": "Sau một tháng đếm lại số lần hủy sát giờ.",
+    "en": "Count late cancellations again after a month.",
+    "fi": "Laske myöhäiset peruutukset uudelleen kuukauden päästä."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Ai thì chị Thu KHÔNG cần lấy cọc?",
+     "en": "Who does NOT need to pay Hanna a deposit?",
+     "fi": "Keneltä Hanna EI tarvitse ennakkoa?"
+    },
+    "options": [
+     {
+      "vi": "Khách mới đặt bộ làm lâu",
+      "en": "A new client booking a long set",
+      "fi": "Uudelta asiakkaalta, joka varaa pitkän käynnin"
+     },
+     {
+      "vi": "Khách quen mười năm, luôn đúng hẹn",
+      "en": "A regular of ten years who keeps her appointments",
+      "fi": "Kymmenen vuoden vakioasiakkaalta, joka tulee ajallaan"
+     },
+     {
+      "vi": "Khách hay hủy sát giờ",
+      "en": "Someone who often cancels late",
+      "fi": "Asiakkaalta, joka peruu usein viime hetkellä"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "vi": "Cọc là để giữ chỗ trong ba trường hợp dễ bị hủy, không phải đòi của tất cả mọi người.",
+     "en": "A deposit holds the spot in three cases where it's needed. It isn't meant for everyone.",
+     "fi": "Ennakolla varataan paikka kolmessa tapauksessa. Sitä ei pyydetä kaikilta."
+    }
+   },
+   {
+    "q": {
+     "vi": "Khách đổi lịch trước một ngày thì tiền cọc ra sao?",
+     "en": "A client moves her visit a day ahead. What happens to the deposit?",
+     "fi": "Asiakas siirtää aikaansa päivää ennen. Mitä ennakolle käy?"
+    },
+    "options": [
+     {
+      "vi": "Cọc giữ nguyên",
+      "en": "It stays valid",
+      "fi": "Se säilyy"
+     },
+     {
+      "vi": "Mất cọc",
+      "en": "It is lost",
+      "fi": "Sitä ei palauteta"
+     },
+     {
+      "vi": "Phải cọc gấp đôi",
+      "en": "It doubles",
+      "fi": "Se kaksinkertaistuu"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "vi": "Đổi trước một ngày thì tiệm còn kịp xếp người khác, nên cọc vẫn còn. Chỉ hủy sát giờ mới mất.",
+     "en": "With a day's notice the salon can still fill the chair. Only a last-minute cancel loses it.",
+     "fi": "Kun siirrosta kerrotaan päivää ennen, ennakko säilyy. Vain viime hetken peruutuksessa sitä ei palauteta."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "tho-gioi-muon-nghi",
+  "title": {
+   "vi": "Thợ giỏi muốn nghỉ: giữ lại bằng cách nào?",
+   "en": "A great tech wants to leave: how do you keep them?",
+   "fi": "Hyvä tekijä haluaa lähteä: miten saat hänet jäämään?"
+  },
+  "summary": {
+   "vi": "Trước khi nói tới tăng lương, hỏi thợ ba câu, rồi hứa ba việc làm được và ghi ra giấy.",
+   "en": "Before you offer a raise, ask three questions, then make three promises you can keep and put them in writing.",
+   "fi": "Kysy kolme kysymystä ennen kuin tarjoat lisää palkkaa, ja anna sitten kolme kirjallista lupausta, jotka pystyt pitämään."
+  },
+  "steps": [
+   {
+    "vi": "Mời thợ ngồi xuống, khoan nói tới tiền.",
+    "en": "Ask the tech to sit down, and leave money for later.",
+    "fi": "Pyydä tekijä istumaan ja jätä raha myöhemmäksi."
+   },
+   {
+    "vi": "Hỏi ba câu: điều gì làm em mệt nhất, em muốn học thêm gì, một năm nữa em muốn làm gì.",
+    "en": "Ask three things: what wears you out, what do you want to learn, what do you want to do a year from now.",
+    "fi": "Kysy kolme asiaa: mikä väsyttää eniten, mitä haluaisit oppia ja mitä haluat tehdä vuoden päästä."
+   },
+   {
+    "vi": "Xem lại lương có xứng đáng so với chỗ khác không.",
+    "en": "Check that the pay is fair compared with other salons.",
+    "fi": "Tarkista, että palkka on kunnossa muihin verrattuna."
+   },
+   {
+    "vi": "Hứa vài việc làm được, có số, có ngày, và ghi ra giấy.",
+    "en": "Make a few promises with numbers and dates, in writing.",
+    "fi": "Anna muutama lupaus lukujen ja aikojen kanssa ja kirjaa ne paperille."
+   },
+   {
+    "vi": "Hỏi sớm: tuần này hỏi mỗi thợ một câu “điều gì làm em mệt nhất?”.",
+    "en": "Ask early: this week, ask your team what wears them out the most.",
+    "fi": "Kysy ajoissa: kysy tällä viikolla tiimiltäsi, mikä väsyttää eniten."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Điều gì làm Linh mệt nhất?",
+     "en": "What wears Lina out the most?",
+     "fi": "Mikä Linaa väsyttää eniten?"
+    },
+    "options": [
+     {
+      "vi": "Lương quá thấp",
+      "en": "Her pay is too low",
+      "fi": "Liian pieni palkka"
+     },
+     {
+      "vi": "Khách khó tính",
+      "en": "Difficult clients",
+      "fi": "Hankalat asiakkaat"
+     },
+     {
+      "vi": "Thứ Bảy nào cũng về sau 9 giờ",
+      "en": "Finishing after nine every Saturday",
+      "fi": "Joka lauantai työ venyy yli yhdeksään"
+     }
+    ],
+    "answer": 2,
+    "why": {
+     "vi": "Linh nói không phải tại tiền. Nhờ hỏi, chị Thu mới biết là chuyện giờ giấc ngày Thứ Bảy.",
+     "en": "Lina says it isn't about the money. Only by asking does Hanna learn about the late Saturdays.",
+     "fi": "Lina sanoo, ettei kyse ole rahasta. Vasta kysymällä Hanna saa tietää myöhäisistä lauantai-illoista."
+    }
+   },
+   {
+    "q": {
+     "vi": "Chị Thu giữ lời hứa với Linh bằng cách nào?",
+     "en": "How does Hanna make her promises to Lina?",
+     "fi": "Miten Hanna antaa lupauksensa Linalle?"
+    },
+    "options": [
+     {
+      "vi": "Ghi ba việc cụ thể ra giấy",
+      "en": "Three specific things, in writing",
+      "fi": "Kolme tarkkaa asiaa paperilla"
+     },
+     {
+      "vi": "Nói miệng là sẽ để ý hơn",
+      "en": "She says she'll try to be more attentive",
+      "fi": "Hän sanoo huomioivansa Linan paremmin"
+     },
+     {
+      "vi": "Hứa tăng lương gấp đôi",
+      "en": "She promises to double the pay",
+      "fi": "Hän lupaa kaksinkertaisen palkan"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "vi": "Hai Thứ Bảy nghỉ, một buổi học vẽ mỗi tháng, và ba tháng nữa Linh kèm thợ mới. Ghi ra giấy thì hai bên đều nhớ.",
+     "en": "Two Saturdays off and one nail art class a month, and mentoring in three months. On paper, both sides remember.",
+     "fi": "Kaksi vapaata lauantaita ja yksi koristelukurssi kuussa sekä uuden tekijän ohjaus kolmen kuukauden päästä. Paperilta molemmat muistavat ne."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "chia-khach-cho-tho",
+  "title": {
+   "vi": "Chia khách cho thợ: 3 luật để không ai ngồi chờ",
+   "en": "Sharing clients between techs: 3 fair rules",
+   "fi": "Näin jaat asiakkaat tekijöille reilusti"
+  },
+  "summary": {
+   "vi": "Khách hẹn ai người đó làm, khách vãng lai xoay vòng, bộ khó tính hai lượt: ba luật để thợ mới có khách và thợ giỏi đỡ mệt.",
+   "en": "Requested techs keep their clients, walk-ins take turns, hard sets count as two: three rules so the new tech works and the best one rests.",
+   "fi": "Toivottu tekijä saa asiakkaansa, muut jaetaan vuorotellen ja vaativat kynnet ovat kaksi vuoroa: kolme sääntöä salongin seinälle."
+  },
+  "steps": [
+   {
+    "vi": "Đếm một tuần xem mỗi thợ làm bao nhiêu khách.",
+    "en": "Count how many clients each tech does in one week.",
+    "fi": "Laske, montako asiakasta kukin tekijä tekee viikossa."
+   },
+   {
+    "vi": "Giữ nguyên khách hẹn đích danh, còn khách vãng lai thì xoay vòng theo lượt.",
+    "en": "Give clients the tech they ask for, and let walk-ins go in turns.",
+    "fi": "Anna asiakkaalle hänen toivomansa tekijä ja jaa muut vuorotellen."
+   },
+   {
+    "vi": "Tính bộ khó hai lượt, bộ thường một lượt.",
+    "en": "Count a hard set as two turns and a regular set as one.",
+    "fi": "Laske vaativat kynnet kahdeksi vuoroksi ja tavalliset yhdeksi."
+   },
+   {
+    "vi": "Cho thợ mới làm bộ đơn giản trước, nhờ thợ vững tay xem lại trước khi khách về.",
+    "en": "Start the new tech on simple sets, and have an experienced tech check before the client leaves.",
+    "fi": "Anna uuden tekijän aloittaa helpoista ja pyydä kokenutta tarkistamaan jälki ennen kuin asiakas lähtee."
+   },
+   {
+    "vi": "Dán luật lên tường và đếm lại sau một tháng.",
+    "en": "Put the rules on the wall and count again after a month.",
+    "fi": "Laita säännöt seinälle ja laske uudelleen kuukauden päästä."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Một bộ đắp có vẽ tay được tính mấy lượt?",
+     "en": "How many turns does a set with extensions and hand art count as?",
+     "fi": "Montako vuoroa ovat kynnet, joissa on pidennykset ja koristelu?"
+    },
+    "options": [
+     {
+      "vi": "Một lượt, như mọi bộ khác",
+      "en": "One, like every other set",
+      "fi": "Yksi, kuten kaikki muutkin"
+     },
+     {
+      "vi": "Không tính lượt",
+      "en": "None",
+      "fi": "Ei yhtään"
+     },
+     {
+      "vi": "Hai lượt",
+      "en": "Two",
+      "fi": "Kaksi"
+     }
+    ],
+    "answer": 2,
+    "why": {
+     "vi": "Bộ khó tốn công hơn nên tính hai lượt, bộ thường như sơn gel tính một lượt.",
+     "en": "A hard set takes more work, so it counts as two turns. A regular gel polish counts as one.",
+     "fi": "Vaativa työ vie enemmän voimia, joten se on kaksi vuoroa. Tavallinen geelilakkaus on yksi."
+    }
+   },
+   {
+    "q": {
+     "vi": "Khách hẹn đích danh Linh, nhưng hôm nay Vy đang ít khách. Ai làm?",
+     "en": "A client asks for Lina by name, but Mia has fewer clients today. Who does the set?",
+     "fi": "Asiakas toivoo Linaa, mutta Mialla on tänään vähemmän asiakkaita. Kuka tekee kynnet?"
+    },
+    "options": [
+     {
+      "vi": "Linh, vì khách hẹn ai thì người đó làm",
+      "en": "Lina, because clients get who they asked for",
+      "fi": "Lina, koska asiakas saa toivomansa tekijän"
+     },
+     {
+      "vi": "Vy, để hai người bằng nhau",
+      "en": "Mia, to even things out",
+      "fi": "Mia, jotta määrät tasoittuvat"
+     },
+     {
+      "vi": "Ai chào khách trước thì làm",
+      "en": "Whoever greets the client first",
+      "fi": "Se, joka ehtii tervehtiä ensin"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "vi": "Luật một giữ nguyên khách hẹn đích danh. Chỉ khách vãng lai mới xoay vòng.",
+     "en": "Rule one keeps requested clients with their tech. Only walk-ins go in turns.",
+     "fi": "Ensimmäisen säännön mukaan toivottu tekijä saa asiakkaansa. Vain muut asiakkaat jaetaan vuorotellen."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "chu-tiem-giao-viec",
+  "title": {
+   "vi": "Chủ tiệm giao việc gì trước cho đỡ kiệt sức?",
+   "en": "What should a salon owner hand over first?",
+   "fi": "Mitä salonkiyrittäjän kannattaa delegoida ensin?"
+  },
+  "summary": {
+   "vi": "Hai câu hỏi để biết việc nào giao được, ba việc giao trước, ba việc giữ lại và tờ hướng dẫn năm dòng cho thợ.",
+   "en": "Two questions that show which jobs to hand over, three to start with, three to keep, and five written lines for your team.",
+   "fi": "Kaksi kysymystä kertoo, minkä työn voit antaa muille. Lisäksi kolme työtä, jotka pidät itselläsi, ja viiden rivin ohje."
+  },
+  "steps": [
+   {
+    "vi": "Viết hết việc trong ngày ra giấy.",
+    "en": "Write down every job you do in a day.",
+    "fi": "Kirjoita kaikki päivän työt paperille."
+   },
+   {
+    "vi": "Hỏi mỗi việc hai câu: có lặp lại không, sai có sửa được không. Hai câu đều có thì giao.",
+    "en": "Ask two things about each: does it repeat, and can a mistake be fixed? Two yeses, hand it over.",
+    "fi": "Kysy jokaisesta: toistuuko se, ja voiko virheen korjata? Jos kaksi kertaa kyllä, anna työ muille."
+   },
+   {
+    "vi": "Giao trước ba việc: xác nhận lịch hẹn, kiểm đồ và đặt hàng, dọn và chuẩn bị bàn.",
+    "en": "Start with confirming bookings, stock and orders, and cleaning and table setup.",
+    "fi": "Aloita aikojen vahvistuksesta, varastosta ja tilauksista sekä siivouksesta ja pöytien valmistelusta."
+   },
+   {
+    "vi": "Giữ lại giá cả, tuyển người và tiền bạc.",
+    "en": "Keep prices, hiring and the money for yourself.",
+    "fi": "Pidä hinnat, rekrytointi ja rahat itselläsi."
+   },
+   {
+    "vi": "Viết năm dòng hướng dẫn, làm mẫu một lần, và đừng lấy lại việc sau lỗi nhỏ đầu tiên.",
+    "en": "Write five lines, show it once, and don't take the job back after one small mistake.",
+    "fi": "Kirjoita viiden rivin ohje, näytä kerran, äläkä ota työtä takaisin pienen virheen takia."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Khi nào một việc giao được cho thợ?",
+     "en": "When can you hand a job over?",
+     "fi": "Milloin työn voi antaa muille?"
+    },
+    "options": [
+     {
+      "vi": "Khi chủ tiệm không thích làm việc đó",
+      "en": "When the owner doesn't enjoy it",
+      "fi": "Kun omistaja ei pidä siitä"
+     },
+     {
+      "vi": "Khi việc lặp lại và làm sai thì sửa được",
+      "en": "When it repeats and a mistake can be fixed",
+      "fi": "Kun työ toistuu ja virheen voi korjata"
+     },
+     {
+      "vi": "Khi việc đó chỉ làm một lần",
+      "en": "When it only happens once",
+      "fi": "Kun työ tehdään vain kerran"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "vi": "Chị Thu hỏi mỗi việc hai câu. Hai câu đều có thì giao được.",
+     "en": "Hanna asks two questions about each job. Two yeses mean she can hand it over.",
+     "fi": "Hanna kysyy jokaisesta työstä kaksi kysymystä. Kaksi kyllä-vastausta tarkoittaa, että työn voi antaa muille."
+    }
+   },
+   {
+    "q": {
+     "vi": "Việc nào chủ tiệm nên giữ lại?",
+     "en": "Which job should the owner keep?",
+     "fi": "Minkä työn omistaja pitää itsellään?"
+    },
+    "options": [
+     {
+      "vi": "Định giá dịch vụ",
+      "en": "Setting prices",
+      "fi": "Hinnoittelun"
+     },
+     {
+      "vi": "Xác nhận lịch hẹn",
+      "en": "Confirming bookings",
+      "fi": "Aikojen vahvistamisen"
+     },
+     {
+      "vi": "Dọn và chuẩn bị bàn",
+      "en": "Cleaning and setting up tables",
+      "fi": "Siivouksen ja pöytien valmistelun"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "vi": "Giá sai là mất lời, nên giá cả, tuyển người và tiền bạc là ba việc chủ giữ lại.",
+     "en": "A wrong price costs your profit. Prices, hiring and the money stay with the owner.",
+     "fi": "Väärä hinta vie katteen. Hinnat, rekrytointi ja rahat pysyvät omistajalla."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "khach-noi-lam-tu-nhien",
+  "title": {
+   "vi": "Khách nói “tự nhiên thôi em”: hỏi lại sao cho trúng?",
+   "en": "When a client says “something natural”: what to ask",
+   "fi": "Asiakas haluaa ”jotain luonnollista”: mitä kysyt?"
+  },
+  "summary": {
+   "vi": "Ba câu hỏi chưa tới một phút và một câu nhắc lại, để khách không nhìn tay rồi hỏi sao đơn giản quá vậy.",
+   "en": "Three questions in under a minute, then say it back once, so no client looks at her finished nails and calls them plain.",
+   "fi": "Kolme kysymystä alle minuutissa ja yksi kertaus, niin asiakas ei pety valmiisiin kynsiin."
+  },
+  "steps": [
+   {
+    "vi": "Hỏi khách có hình mẫu nào không.",
+    "en": "Ask if the client has a photo.",
+    "fi": "Kysy, onko asiakkaalla mallikuvaa."
+   },
+   {
+    "vi": "Hỏi hằng ngày khách làm việc gì để chọn độ dài cho hợp.",
+    "en": "Ask what she does with her hands all day, so the length suits her.",
+    "fi": "Kysy, mitä hän tekee arjessa käsillään, jotta pituus sopii hänelle."
+   },
+   {
+    "vi": "Hỏi có gì khách không thích không.",
+    "en": "Ask if there is anything she doesn't like.",
+    "fi": "Kysy, onko jotain, mistä hän ei pidä."
+   },
+   {
+    "vi": "Nhắc lại một lần: màu, độ dài, trang trí.",
+    "en": "Say it back once: color, length, decoration.",
+    "fi": "Kertaa kerran sävy, pituus ja koristeet."
+   },
+   {
+    "vi": "Khách gật đầu rồi mới bắt đầu làm.",
+    "en": "Start only when she nods.",
+    "fi": "Aloita vasta, kun asiakas nyökkää."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Câu hỏi nào thợ hay quên hỏi nhất?",
+     "en": "Which question do many people forget to ask?",
+     "fi": "Mikä kysymys unohtuu monelta?"
+    },
+    "options": [
+     {
+      "vi": "Chị có hình mẫu nào không?",
+      "en": "Do you have a photo?",
+      "fi": "Onko sinulla mallikuvaa?"
+     },
+     {
+      "vi": "Có gì chị không thích không?",
+      "en": "Is there anything you don't like?",
+      "fi": "Onko jotain, mistä et pidä?"
+     },
+     {
+      "vi": "Hằng ngày chị làm việc gì?",
+      "en": "What do you do with your hands all day?",
+      "fi": "Mitä teet arjessa käsilläsi?"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "vi": "Chị Thu nói câu thứ ba, hỏi điều khách không thích, là câu nhiều người quên.",
+     "en": "Hanna says the third question, about what the client doesn't like, is the one many forget.",
+     "fi": "Hannan mukaan kolmas kysymys, mistä asiakas ei pidä, unohtuu monelta."
+    }
+   },
+   {
+    "q": {
+     "vi": "Khi nào thì bắt đầu làm móng?",
+     "en": "When do you start on the nails?",
+     "fi": "Milloin aloitat kynsien tekemisen?"
+    },
+    "options": [
+     {
+      "vi": "Ngay khi khách nói “tự nhiên thôi em”",
+      "en": "As soon as she says “something natural”",
+      "fi": "Heti, kun asiakas sanoo ”jotain luonnollista”"
+     },
+     {
+      "vi": "Sau khi khách chọn xong màu",
+      "en": "Once she has picked a color",
+      "fi": "Kun asiakas on valinnut sävyn"
+     },
+     {
+      "vi": "Sau khi nhắc lại và khách gật đầu",
+      "en": "After you say it back and she nods",
+      "fi": "Kun olet kerrannut toiveen ja asiakas nyökkää"
+     }
+    ],
+    "answer": 2,
+    "why": {
+     "vi": "Nhắc lại màu, độ dài, trang trí rồi đợi khách gật đầu. Một phút hỏi đỡ một tiếng sửa.",
+     "en": "Say back the color, length and decoration, then wait for the nod. One minute of questions saves an hour of fixing.",
+     "fi": "Kertaa sävy, pituus ja koristeet ja odota nyökkäystä. Minuutti kysymyksiä säästää tunnin korjaamista."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "khach-moi-khong-quay-lai",
+  "title": {
+   "vi": "Khách mới khen đẹp mà không quay lại: làm sao giữ?",
+   "en": "Why happy new clients don't come back",
+   "fi": "Miksi tyytyväinen uusi asiakas ei palaa?"
+  },
+  "summary": {
+   "vi": "40 khách mới, chỉ 10 người quay lại vì họ quên. Ba thói quen: hẹn lúc tính tiền, ghi sở thích, ba ngày sau nhắn hỏi thăm.",
+   "en": "40 new clients, only 10 came back, because they forgot. Three habits: rebook at checkout, note what they like, check in later.",
+   "fi": "40 uutta asiakasta, vain 10 palasi, koska muut unohtivat. Kolme tapaa: aika kassalla, toiveet muistiin, kuulumisten kysyminen."
+  },
+  "steps": [
+   {
+    "vi": "Đếm tháng trước có bao nhiêu khách mới và bao nhiêu người quay lại.",
+    "en": "Count last month's new clients and how many came back.",
+    "fi": "Laske viime kuun uudet asiakkaat ja se, moniko heistä palasi."
+   },
+   {
+    "vi": "Hẹn lần sau ngay lúc tính tiền: “Ba tuần nữa, giữ giờ này cho em nhé?”",
+    "en": "Offer the next visit while they pay: “In three weeks, shall I keep this time for you?”",
+    "fi": "Ehdota seuraavaa aikaa maksun yhteydessä: ”Kolmen viikon päästä, varataanko sama aika?”"
+   },
+   {
+    "vi": "Ghi một dòng về sở thích của khách.",
+    "en": "Write one line about what each client likes.",
+    "fi": "Kirjaa yksi rivi siitä, mistä asiakas pitää."
+   },
+   {
+    "vi": "Ba ngày sau nhắn hỏi thăm, không bán hàng.",
+    "en": "Send a check-in message three days later, without selling anything.",
+    "fi": "Kysy kuulumisia kolmen päivän päästä, älä myy mitään."
+   },
+   {
+    "vi": "Khách chưa muốn hẹn thì đừng ép.",
+    "en": "If they don't want to book yet, don't push.",
+    "fi": "Jos asiakas ei halua varata vielä, älä painosta."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Vì sao phần lớn khách mới của chị Thu không quay lại?",
+     "en": "Why didn't most of Hanna's new clients come back?",
+     "fi": "Miksi suurin osa Hannan uusista asiakkaista ei palannut?"
+    },
+    "options": [
+     {
+      "vi": "Họ bận rồi quên, tiện đâu làm đó",
+      "en": "They were busy, forgot, and went wherever was easy",
+      "fi": "Heillä oli kiire, he unohtivat ja menivät sinne, minne oli helppo mennä"
+     },
+     {
+      "vi": "Họ chê tiệm làm xấu",
+      "en": "They didn't like the work",
+      "fi": "He eivät pitäneet työn jäljestä"
+     },
+     {
+      "vi": "Giá của tiệm quá cao",
+      "en": "The prices were too high",
+      "fi": "Hinnat olivat liian korkeat"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "vi": "Khách nói tiệm làm đẹp, tại họ quên mất. Không ai chê.",
+     "en": "They said the nails were lovely and they just forgot. Nobody complained.",
+     "fi": "He sanoivat, että kynnet olivat hienot ja he vain unohtivat. Kukaan ei moittinut."
+    }
+   },
+   {
+    "q": {
+     "vi": "Tin nhắn ba ngày sau nên viết gì?",
+     "en": "What should the message three days later say?",
+     "fi": "Mitä kolmen päivän päästä lähetetyssä viestissä lukee?"
+    },
+    "options": [
+     {
+      "vi": "Gửi bảng giá mới",
+      "en": "Your new price list",
+      "fi": "Uusi hinnasto"
+     },
+     {
+      "vi": "Giảm giá nếu đặt lịch hôm nay",
+      "en": "A discount if they book today",
+      "fi": "Alennus, jos varaa tänään"
+     },
+     {
+      "vi": "Chỉ hỏi thăm móng có sao không",
+      "en": "Just ask how the nails are holding up",
+      "fi": "Vain kysymys, ovatko kynnet pysyneet hyvinä"
+     }
+    ],
+    "answer": 2,
+    "why": {
+     "vi": "Chỉ hỏi thăm thôi, đừng bán hàng và đừng ép khách hẹn.",
+     "en": "Just check in. Don't sell anything and don't push for a booking.",
+     "fi": "Kysy vain kuulumisia. Älä myy mitään äläkä painosta varaamaan."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "tra-loi-danh-gia-1-sao",
+  "title": {
+   "vi": "Khách chấm 1 sao: trả lời sao cho khéo?",
+   "en": "How to reply to a 1-star review",
+   "fi": "Näin vastaat yhden tähden arvosteluun"
+  },
+  "summary": {
+   "vi": "Chờ một tiếng rồi viết ba câu: xin lỗi đúng chuyện, nói đã sửa gì, mời nói chuyện riêng. Khách mới nào cũng đọc.",
+   "en": "Wait an hour, then write three sentences: apologize for the right thing, say what you changed, and take it private.",
+   "fi": "Odota tunti ja kirjoita kolme lausetta: pahoittele oikeaa asiaa, kerro, mitä muutit, ja jatka kahden kesken."
+  },
+  "steps": [
+   {
+    "vi": "Chờ một tiếng cho nguội, đừng trả lời lúc đang giận.",
+    "en": "Wait an hour to cool down before you reply.",
+    "fi": "Odota tunti ja rauhoitu ennen kuin vastaat."
+   },
+   {
+    "vi": "Câu một: cảm ơn và xin lỗi đúng chuyện khách nói.",
+    "en": "Sentence one: say thanks and apologize for the right thing.",
+    "fi": "Lause yksi: kiitä palautteesta ja pahoittele oikeaa asiaa."
+   },
+   {
+    "vi": "Câu hai: nói tiệm đã sửa gì.",
+    "en": "Sentence two: say what you changed.",
+    "fi": "Lause kaksi: kerro, mitä muutit."
+   },
+   {
+    "vi": "Câu ba: mời khách nhắn riêng để làm lại.",
+    "en": "Sentence three: invite the client to message you so you can redo the nails.",
+    "fi": "Lause kolme: pyydä asiakasta laittamaan viesti, niin korjaatte kynnet."
+   },
+   {
+    "vi": "Mời khách đang vui viết vài dòng thật, đừng nhờ viết năm sao giả.",
+    "en": "Invite happy clients to write a few honest lines, and never ask for fake five-star reviews.",
+    "fi": "Pyydä tyytyväisiä asiakkaita kirjoittamaan pari aitoa riviä, älä pyydä tekaistuja arvosteluja."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Vì sao chị Thu không nên cãi lại dưới đánh giá?",
+     "en": "Why shouldn't Hanna argue under the review?",
+     "fi": "Miksi Hannan ei kannata väitellä arvostelun alla?"
+    },
+    "options": [
+     {
+      "vi": "Vì khách sẽ không đọc câu trả lời",
+      "en": "Because the client won't read the reply",
+      "fi": "Koska asiakas ei lue vastausta"
+     },
+     {
+      "vi": "Vì khách mới cũng đọc và nhìn cách tiệm trả lời",
+      "en": "Because new clients read it too and look at how the salon replies",
+      "fi": "Koska myös uudet asiakkaat lukevat sen ja katsovat, miten salonki vastaa"
+     },
+     {
+      "vi": "Vì câu trả lời tự mất sau một tiếng",
+      "en": "Because replies disappear after an hour",
+      "fi": "Koska vastaus katoaa tunnin päästä"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "vi": "Linh nhắc: người đọc đâu chỉ có mình khách đó. Khách mới nào cũng đọc.",
+     "en": "Lina reminds her that this client isn't the only reader. Every new client reads reviews.",
+     "fi": "Lina muistuttaa, että tämän lukee moni muukin. Jokainen uusi asiakas lukee arvostelut."
+    }
+   },
+   {
+    "q": {
+     "vi": "Câu thứ hai trong lời trả lời nên nói gì?",
+     "en": "What should the second sentence of the reply say?",
+     "fi": "Mitä vastauksen toisessa lauseessa kerrotaan?"
+    },
+    "options": [
+     {
+      "vi": "Khách đã tới trễ bao nhiêu phút",
+      "en": "How late the client was",
+      "fi": "Kuinka paljon asiakas myöhästyi"
+     },
+     {
+      "vi": "Tiệm có bao nhiêu đánh giá năm sao",
+      "en": "How many five-star reviews the salon has",
+      "fi": "Montako viiden tähden arvostelua salongilla on"
+     },
+     {
+      "vi": "Tiệm đã sửa điều gì",
+      "en": "What the salon has changed",
+      "fi": "Mitä salonki on muuttanut"
+     }
+    ],
+    "answer": 2,
+    "why": {
+     "vi": "Ví dụ: “Bên em đã chừa thêm 15 phút giữa hai lịch hẹn.” Chuyện khách tới trễ thì đừng kể ra.",
+     "en": "For example: “We now leave 15 minutes between bookings.” Leave the client's lateness out of it.",
+     "fi": "Esimerkiksi: ”Jätämme nyt 15 minuuttia jokaisen ajan väliin.” Asiakkaan myöhästymisestä ei kerrota."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "vi-sao-bo-mong-gia-khac-nhau",
+  "title": {
+   "vi": "Vì sao bộ móng giá khác nhau? Trả lời khi khách chê mắc",
+   "en": "Why do nail sets cost different prices? How to answer clients",
+   "fi": "Miksi kynsien hinnat eroavat? Näin vastaat asiakkaalle"
+  },
+  "summary": {
+   "vi": "Bộ 300 nghìn và bộ 800 nghìn khác nhau ở thời gian, vật liệu, tay nghề, và tính ra mỗi giờ thì gần bằng nhau.",
+   "en": "A €50 set and a €120 set differ in time, materials and skill, yet they bring in almost the same amount per hour.",
+   "fi": "50 ja 120 euron kynsissä eroavat aika, materiaalit ja taito, mutta työtuntia kohti niistä jää lähes sama summa."
+  },
+  "steps": [
+   {
+    "vi": "Bày hai bộ móng mẫu cạnh nhau và chỉ ba thứ khác nhau: thời gian, vật liệu, tay nghề.",
+    "en": "Put two sample sets side by side and point out three differences: time, materials and skill.",
+    "fi": "Laita kahdet mallikynnet vierekkäin ja näytä kolme eroa: aika, materiaalit ja taito."
+   },
+   {
+    "vi": "Lấy giá trừ vật liệu rồi chia cho số giờ làm, để biết mỗi giờ còn bao nhiêu.",
+    "en": "Take materials off the price and divide by the hours, to see what each hour brings in.",
+    "fi": "Vähennä hinnasta materiaalit ja jaa työtunneilla, niin näet, paljonko tunnilta jää."
+   },
+   {
+    "vi": "Nói một câu cụ thể: “Bộ này em vẽ tay, hai tiếng rưỡi, đá gắn từng viên.”",
+    "en": "Say something specific: “I paint these by hand. It takes two and a half hours, and I place each gem.”",
+    "fi": "Kerro täsmällisesti: ”Maalaan nämä käsin, aikaa menee kaksi ja puoli tuntia, ja kivet kiinnitän yksitellen.”"
+   },
+   {
+    "vi": "Hỏi khách đi tiệc hay đi làm hằng ngày, rồi để khách tự chọn.",
+    "en": "Ask if it is for a party or for everyday work, and let the client decide.",
+    "fi": "Kysy, tulevatko kynnet juhliin vai arkeen, ja anna asiakkaan valita."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Ba thứ nào làm hai bộ móng khác giá nhau?",
+     "en": "Which three things make the two sets cost different amounts?",
+     "fi": "Mitkä kolme asiaa selittävät kynsien hintaeron?"
+    },
+    "options": [
+     {
+      "vi": "Màu sơn, ngày trong tuần, tuổi của khách",
+      "en": "Color, day of the week, the client's age",
+      "fi": "Väri, viikonpäivä ja asiakkaan ikä"
+     },
+     {
+      "vi": "Thời gian, vật liệu, tay nghề",
+      "en": "Time, materials, skill",
+      "fi": "Aika, materiaalit ja taito"
+     },
+     {
+      "vi": "Tiền tip, tiền cọc, tiền nhà",
+      "en": "Tips, deposits, rent",
+      "fi": "Tipit, ennakkomaksut ja vuokra"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "vi": "Chị Thu bày hai bộ ra và chỉ đúng ba thứ đó. Khách nhìn và đếm được, nên dễ hiểu hơn câu “tại nó đẹp hơn”.",
+     "en": "Hanna puts both sets side by side and points to exactly these three. A client can see and count them, which beats “it's prettier”.",
+     "fi": "Hanna laittaa kynnet vierekkäin ja näyttää juuri nämä kolme eroa. Ne voi nähdä ja laskea, toisin kuin vastauksen ”ne ovat hienommat”."
+    }
+   },
+   {
+    "q": {
+     "vi": "Khách cần móng để đi làm hằng ngày. Linh gợi ý thế nào?",
+     "en": "The client wants nails for every day. What does Lina suggest?",
+     "fi": "Asiakas haluaa kynnet arkeen. Mitä Lina ehdottaa?"
+    },
+    "options": [
+     {
+      "vi": "Bộ 300 nghìn là đủ, để khách tự chọn",
+      "en": "The €50 set is plenty, and the client decides",
+      "fi": "50 euron kynnet riittävät, ja asiakas päättää itse"
+     },
+     {
+      "vi": "Phải làm bộ 800 nghìn mới bền",
+      "en": "Only the €120 set will last",
+      "fi": "Vain 120 euron kynnet kestävät"
+     },
+     {
+      "vi": "Giảm giá bộ 800 nghìn còn một nửa",
+      "en": "The €120 set at half price",
+      "fi": "120 euron kynnet puoleen hintaan"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "vi": "Đi làm thì bộ 300 nghìn là đủ. Khách được tự chọn nên thấy thoải mái.",
+     "en": "For every day the cheaper set is plenty. The client decides for herself and feels good about it.",
+     "fi": "Arkeen edullisemmat riittävät hyvin. Asiakas valitsee itse ja on tyytyväinen."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "giam-gia-50-co-loi",
+  "title": {
+   "vi": "Giảm giá 50% có lời không? Bấm thử trước khi treo bảng",
+   "en": "Is a 50% discount worth it? Do the math before the sign goes up",
+   "fi": "Kannattaako 50 %:n alennus salongissa? Laske ensin"
+  },
+  "summary": {
+   "vi": "Giảm một nửa, lời từ 170 nghìn còn 20 nghìn một bộ. Chị Thu tính thử rồi chọn ba cách kéo khách khác.",
+   "en": "At half price a €40 set loses €3, even with every chair full. Hanna does the sum and picks three other offers.",
+   "fi": "Puoleen hintaan 40 euron kynsistä tulee 3 euroa tappiota. Hanna laskee ensin ja valitsee kolme muuta keinoa."
+  },
+  "steps": [
+   {
+    "vi": "Lấy giá đã giảm trừ vật liệu và công thợ, xem một bộ còn lại bao nhiêu.",
+    "en": "Take materials and wages off the discounted price, and see what one set leaves.",
+    "fi": "Vähennä alennetusta hinnasta materiaalit ja palkka, niin näet, paljonko yhdestä käynnistä jää."
+   },
+   {
+    "vi": "Tính cần bao nhiêu khách để lời bằng lúc chưa giảm, rồi so với số ghế của tiệm.",
+    "en": "Multiply by the number of clients: ten clients at a €3 loss is €30 gone.",
+    "fi": "Kerro tulos asiakasmäärällä: kymmenen asiakasta ja 3 euron tappio on 30 euroa miinusta."
+   },
+   {
+    "vi": "Giảm nhẹ vào giờ vắng, ví dụ 10 phần trăm sáng Thứ Ba.",
+    "en": "Give a small discount in quiet hours, such as 10 percent on Tuesday mornings.",
+    "fi": "Anna pieni alennus hiljaisina tunteina, esimerkiksi 10 prosenttia tiistaiaamuisin."
+   },
+   {
+    "vi": "Tặng kèm một việc nhỏ và giữ nguyên giá.",
+    "en": "Add a little extra and keep the price the same.",
+    "fi": "Tarjoa pieni lisäpalvelu ja pidä hinta samana."
+   },
+   {
+    "vi": "Để ưu đãi ở lần hẹn thứ hai cho khách quay lại.",
+    "en": "Put a perk on the second visit, so clients come back.",
+    "fi": "Anna etu toisesta käynnistä, jotta asiakas palaa."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Giảm giá 50% thì vật liệu và công thợ thay đổi thế nào?",
+     "en": "When you cut the price by 50%, what happens to materials and wages?",
+     "fi": "Mitä materiaaleille ja palkalle tapahtuu, kun hinta puolitetaan?"
+    },
+    "options": [
+     {
+      "vi": "Cũng giảm một nửa",
+      "en": "They are cut in half too",
+      "fi": "Nekin puolittuvat"
+     },
+     {
+      "vi": "Giảm một chút",
+      "en": "They go down a little",
+      "fi": "Ne pienenevät vähän"
+     },
+     {
+      "vi": "Vẫn y nguyên",
+      "en": "They stay the same",
+      "fi": "Ne pysyvät samoina"
+     }
+    ],
+    "answer": 2,
+    "why": {
+     "vi": "Vật liệu và công thợ vẫn 130 nghìn, nên giá còn 150 thì chỉ còn lại 20 nghìn.",
+     "en": "Materials and wages are still 23 euros, so a price of 20 euros means a loss of 3.",
+     "fi": "Materiaalit ja palkka ovat yhä 23 euroa, joten 20 euron hinnalla tulee 3 euroa tappiota."
+    }
+   },
+   {
+    "q": {
+     "vi": "Vì sao giảm 10% vào sáng Thứ Ba lại hợp lý?",
+     "en": "Why does 10% off on Tuesday morning make sense?",
+     "fi": "Miksi 10 prosentin alennus tiistaiaamuna on järkevä?"
+    },
+    "options": [
+     {
+      "vi": "Vì giờ đó ghế đang trống và một bộ vẫn còn lời",
+      "en": "The chair is empty then, and each set still leaves money",
+      "fi": "Tuoli olisi muuten tyhjä, ja käynnistä jää yhä rahaa"
+     },
+     {
+      "vi": "Vì sáng Thứ Ba không phải trả công thợ",
+      "en": "Nobody has to be paid on Tuesday mornings",
+      "fi": "Tiistaiaamuna ei tarvitse maksaa palkkaa"
+     },
+     {
+      "vi": "Vì tiệm đối diện đóng cửa hôm đó",
+      "en": "The salon across the street is closed that day",
+      "fi": "Vastapäinen salonki on silloin kiinni"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "vi": "Khách trả 270, trừ 130, vẫn được 140 nghìn. Giờ đó ghế đang trống nên có thêm khách vẫn hơn.",
+     "en": "36 minus 23 still leaves 13 euros, and that chair would be empty anyway.",
+     "fi": "36 miinus 23 on vielä 13 euroa, ja tuoli olisi muuten tyhjä."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "thang-dong-thang-vang",
+  "title": {
+   "vi": "Tháng đông, tháng vắng: tiệm nail nên để dành bao nhiêu?",
+   "en": "Busy months and slow months: how much should a salon save?",
+   "fi": "Vilkas vai hiljainen kuukausi: paljonko salongin pitää säästää?"
+  },
+  "summary": {
+   "vi": "Trước Tết thu 120 triệu, qua Tết còn 45 triệu. Chị Thu chia tiền vào bốn hũ để tháng vắng vẫn trả đủ chi phí.",
+   "en": "December brings €28,000 and January €12,000. Hanna splits busy-month money into four jars to cover the slow months.",
+   "fi": "Joulukuun myynti on 28 000 euroa ja tammikuun 12 000. Hanna jakaa vilkkaan kuun rahat neljään purkkiin."
+  },
+  "steps": [
+   {
+    "vi": "Tháng đông, chia tiền vào bốn hũ trước khi tiêu: chi phí cố định, vật liệu và thuế, để dành, lương của chủ.",
+    "en": "In a busy month, split the money into four jars before you spend: fixed costs, supplies and taxes, savings, your own pay.",
+    "fi": "Jaa vilkkaan kuun rahat neljään purkkiin ennen ostoksia: kiinteät kulut, materiaalit ja verot, säästö, oma palkka."
+   },
+   {
+    "vi": "Tính đích của hũ để dành: ba tháng chi phí cố định.",
+    "en": "Set the savings goal: three months of fixed costs.",
+    "fi": "Aseta säästötavoitteeksi kolmen kuukauden kiinteät kulut."
+   },
+   {
+    "vi": "Mỗi tháng đông bỏ một phần vào hũ, ví dụ 20 triệu, chín lần là đủ 180 triệu.",
+    "en": "Add to it every busy month. In the example, €5,000 nine times makes €45,000.",
+    "fi": "Säästä jokaisessa vilkkaassa kuussa. Esimerkissä 5 000 euroa yhdeksän kertaa on 45 000 euroa."
+   },
+   {
+    "vi": "Tháng vắng thì nhắn khách cũ, sửa đồ và tập tay nghề.",
+    "en": "In a slow month, message old clients, fix your tools and practice new skills.",
+    "fi": "Viesti hiljaisessa kuussa vanhoille asiakkaille, huolla välineet ja harjoittele."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Quỹ để dành của tiệm nên nhắm tới mức nào?",
+     "en": "How much should a salon aim to have in savings?",
+     "fi": "Kuinka suureen säästöön salongin kannattaa tähdätä?"
+    },
+    "options": [
+     {
+      "vi": "Ba tháng chi phí cố định",
+      "en": "Three months of fixed costs",
+      "fi": "Kolmen kuukauden kiinteät kulut"
+     },
+     {
+      "vi": "Một tuần doanh thu",
+      "en": "One week of sales",
+      "fi": "Yhden viikon myynti"
+     },
+     {
+      "vi": "Đủ mua một cái ghế mới",
+      "en": "Enough for one new chair",
+      "fi": "Yhden uuden tuolin hinta"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "vi": "Chị Thu lấy 60 triệu chi phí cố định nhân 3, ra 180 triệu. Bỏ dần mỗi tháng đông 20 triệu thì chín lần là đủ.",
+     "en": "Hanna multiplies €15,000 of fixed costs by three and gets €45,000. Saving €5,000 in each busy month gets there in nine goes.",
+     "fi": "Hanna kertoo 15 000 euron kiinteät kulut kolmella ja saa 45 000 euroa. Kun hän säästää vilkkaassa kuussa 5 000, yhdeksän kertaa riittää."
+    }
+   },
+   {
+    "q": {
+     "vi": "Vì sao tháng vắng tiệm bị thiếu tiền?",
+     "en": "Why does the salon come up short in the slow month?",
+     "fi": "Miksi hiljaisessa kuussa rahat eivät riitä?"
+    },
+    "options": [
+     {
+      "vi": "Vì vật liệu tăng giá gấp đôi",
+      "en": "Because supplies cost twice as much",
+      "fi": "Koska materiaalien hinta kaksinkertaistui"
+     },
+     {
+      "vi": "Vì khách không chịu trả tiền",
+      "en": "Because clients did not pay",
+      "fi": "Koska asiakkaat eivät maksaneet"
+     },
+     {
+      "vi": "Vì tiền nhà, lương, điện nước vẫn như cũ dù khách ít",
+      "en": "Because rent, wages and power stay the same with fewer clients",
+      "fi": "Koska vuokra, palkat ja sähkö pysyvät samoina, vaikka asiakkaita on vähemmän"
+     }
+    ],
+    "answer": 2,
+    "why": {
+     "vi": "Thu 45 triệu mà chi phí cố định vẫn 60 triệu, nên thiếu 15 triệu.",
+     "en": "Sales are €12,000 but fixed costs are still €15,000, so €3,000 is missing.",
+     "fi": "Myynti on 12 000 euroa, mutta kiinteät kulut ovat yhä 15 000 euroa. Puuttuu siis 3 000 euroa."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "lam-tho-hay-mo-tiem",
+  "title": {
+   "vi": "Làm thợ hay mở tiệm nail riêng? Ba câu tự hỏi trước",
+   "en": "Open your own nail salon or stay an employee? 3 questions to ask",
+   "fi": "Oma kynsistudio vai työntekijäksi? Kolme kysymystä"
+  },
+  "summary": {
+   "vi": "Chị Thu so làm thợ với làm chủ về tiền, giờ giấc, áp lực, rồi hỏi Linh ba câu trước khi tính chuyện mở tiệm.",
+   "en": "Hanna compares employee and owner on money, hours and pressure, then asks Lina three questions before she opens a salon.",
+   "fi": "Hanna vertaa työntekijän ja omistajan rahaa, työaikoja ja paineita ja kysyy Linalta kolme asiaa ennen oman salongin avaamista."
+  },
+  "steps": [
+   {
+    "vi": "Kẻ bảng hai cột, làm thợ và làm chủ, rồi so tiền, giờ giấc, áp lực.",
+    "en": "Draw a table with two columns, employee and owner, and compare money, hours and pressure.",
+    "fi": "Piirrä taulukko, jossa on työntekijän ja omistajan sarake, ja vertaa rahaa, työaikoja ja paineita."
+   },
+   {
+    "vi": "Tự hỏi: có sẵn sáu tháng chi phí chưa?",
+    "en": "Ask yourself: do I have six months of costs saved?",
+    "fi": "Kysy itseltäsi: onko puolen vuoden kulut säästössä?"
+   },
+   {
+    "vi": "Tự hỏi tiếp: chịu được tháng âm không, có thích quản người không?",
+    "en": "Then ask: can I handle a month with no income, and do I like managing people?",
+    "fi": "Kysy myös: kestänkö kuukauden ilman tuloja, ja pidänkö ihmisten johtamisesta?"
+   },
+   {
+    "vi": "Đủ ba câu thì tính tiếp, thiếu một câu thì làm thợ thêm và để dành.",
+    "en": "Three times yes, start planning. If one is missing, keep working as an employee and save.",
+    "fi": "Kolme kyllää: jatka suunnittelua. Jos yksi puuttuu, jatka työntekijänä ja säästä."
+   },
+   {
+    "vi": "Muốn thử trước thì thuê một ghế trong tiệm.",
+    "en": "To test the water, rent a chair in a salon.",
+    "fi": "Jos haluat kokeilla ensin, vuokraa tuoli salongista."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Trước khi mở tiệm, chị Thu khuyên nên có sẵn bao nhiêu tháng chi phí?",
+     "en": "How many months of costs should you have saved before opening?",
+     "fi": "Kuinka monen kuukauden kulut kannattaa olla säästössä ennen avaamista?"
+    },
+    "options": [
+     {
+      "vi": "Một tháng",
+      "en": "One month",
+      "fi": "Yhden kuukauden"
+     },
+     {
+      "vi": "Sáu tháng",
+      "en": "Six months",
+      "fi": "Kuuden kuukauden"
+     },
+     {
+      "vi": "Không cần, có khách là đủ",
+      "en": "None, clients are enough",
+      "fi": "Ei minkään, asiakkaat riittävät"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "vi": "Câu hỏi đầu tiên của chị Thu là đã có sẵn sáu tháng chi phí chưa, gồm tiền nhà, lương và vật liệu.",
+     "en": "Hanna's first question is whether six months of costs are saved: rent, wages and supplies.",
+     "fi": "Hannan ensimmäinen kysymys on, onko puolen vuoden kulut säästössä: vuokra, palkat ja materiaalit."
+    }
+   },
+   {
+    "q": {
+     "vi": "Đường ở giữa làm thợ và làm chủ là gì?",
+     "en": "What is the middle way between employee and owner?",
+     "fi": "Mikä on välimalli työntekijän ja omistajan välillä?"
+    },
+    "options": [
+     {
+      "vi": "Mở hai tiệm cùng lúc",
+      "en": "Opening two salons at once",
+      "fi": "Kahden salongin avaaminen yhtä aikaa"
+     },
+     {
+      "vi": "Nghỉ làm một năm",
+      "en": "Taking a year off",
+      "fi": "Vuoden tauko töistä"
+     },
+     {
+      "vi": "Thuê một ghế trong tiệm",
+      "en": "Renting a chair in a salon",
+      "fi": "Tuolin vuokraaminen salongista"
+     }
+    ],
+    "answer": 2,
+    "why": {
+     "vi": "Thuê một ghế thì bạn tự có khách, mà chưa phải lo cả tiệm.",
+     "en": "With a rented chair you have your own clients, without running a whole salon.",
+     "fi": "Vuokratuolissa saat omat asiakkaat ilman koko salongin huolia."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "nghi-mot-tuan-tiem-van-chay",
+  "title": {
+   "vi": "Nghỉ một tuần, tiệm nail vẫn chạy: năm việc chủ tiệm cần làm trước",
+   "en": "Take a week off: how to keep your salon running without you",
+   "fi": "Viikko lomaa: näin salonki pyörii ilman sinua"
+  },
+  "summary": {
+   "vi": "Chị Thu nghỉ hẳn một tuần, doanh thu vẫn bằng 90% tuần bình thường nhờ năm việc đã làm trước đó.",
+   "en": "Hanna takes a whole week off and sales still reach 90% of a normal week, thanks to five things she set up first.",
+   "fi": "Hanna pitää viikon lomaa, ja myynti on silti 90 prosenttia tavallisesta viikosta viiden etukäteen hoidetun asian ansiosta."
+  },
+  "steps": [
+   {
+    "vi": "Giúp khách tin cả tiệm, để họ chịu làm với thợ khác khi bạn vắng.",
+    "en": "Build trust in the whole team, so clients are happy with another tech.",
+    "fi": "Rakenna luottamusta koko tiimiin, jotta asiakkaat käyvät mielellään myös muilla tekijöillä."
+   },
+   {
+    "vi": "Ghi rõ giá và tiền cọc để ai cũng trả lời được.",
+    "en": "Write down prices and deposits, so anyone can answer.",
+    "fi": "Kirjoita hinnat ja ennakot näkyviin, jotta kuka tahansa osaa vastata."
+   },
+   {
+    "vi": "Đưa lịch hẹn về một nơi, cho khách tự chọn giờ.",
+    "en": "Keep all bookings in one place and let clients pick their own time.",
+    "fi": "Pidä varaukset yhdessä paikassa ja anna asiakkaan valita aika itse."
+   },
+   {
+    "vi": "Giao mỗi việc cho một người, kèm hướng dẫn.",
+    "en": "Put someone in charge of every job, with instructions.",
+    "fi": "Nimeä jokaiselle työlle tekijä ja kirjoita ohje."
+   },
+   {
+    "vi": "Có tiền để dành, rồi nghỉ thử và sửa trước chỗ nào bị kẹt.",
+    "en": "Have money put aside, then take time off and fix whatever gets stuck first.",
+    "fi": "Kerää säästöjä, kokeile lomaa ja korjaa ensin se, mikä menee jumiin."
+   }
+  ],
+  "quiz": [
+   {
+    "q": {
+     "vi": "Có khách chê khi chị Thu đi vắng. Linh làm gì?",
+     "en": "A client isn't happy while Hanna is away. What does Lina do?",
+     "fi": "Asiakas on tyytymätön Hannan loman aikana. Mitä Lina tekee?"
+    },
+    "options": [
+     {
+      "vi": "Bảo khách đợi chị Thu về",
+      "en": "Tells her to wait until Hanna is back",
+      "fi": "Pyytää odottamaan, kunnes Hanna palaa"
+     },
+     {
+      "vi": "Gọi chị Thu về tiệm ngay",
+      "en": "Calls Hanna back to the salon",
+      "fi": "Soittaa Hannan takaisin salonkiin"
+     },
+     {
+      "vi": "Xin lỗi, làm lại, rồi ghi vào sổ",
+      "en": "Says sorry, redoes the nails and writes it down",
+      "fi": "Pyytää anteeksi, korjaa kynnet ja kirjaa asian ylös"
+     }
+    ],
+    "answer": 2,
+    "why": {
+     "vi": "Linh xin lỗi, làm lại, rồi ghi vào sổ. Chị Thu không phải về giữa kỳ nghỉ.",
+     "en": "Lina says sorry, redoes the nails and writes it down. Hanna's holiday goes on.",
+     "fi": "Lina pyytää anteeksi, korjaa kynnet ja kirjaa asian ylös. Hannan loma jatkuu."
+    }
+   },
+   {
+    "q": {
+     "vi": "Theo video, nên sửa chỗ nào trong tiệm trước?",
+     "en": "According to the video, what should you fix first in your salon?",
+     "fi": "Mikä videon mukaan kannattaa korjata salongissa ensin?"
+    },
+    "options": [
+     {
+      "vi": "Chỗ sẽ kẹt nhất nếu bạn nghỉ một tuần",
+      "en": "Whatever would get stuck if you took a week off",
+      "fi": "Se, mikä menisi jumiin, jos olisit viikon poissa"
+     },
+     {
+      "vi": "Màu sơn tường của tiệm",
+      "en": "The color of the walls",
+      "fi": "Seinien väri"
+     },
+     {
+      "vi": "Số ghế, phải thêm năm ghế nữa",
+      "en": "The number of chairs, by adding five more",
+      "fi": "Tuolien määrä: viisi lisää"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "vi": "Tưởng tượng mình nghỉ một tuần là cách nhanh nhất để thấy việc nào còn phụ thuộc vào bạn.",
+     "en": "Imagining a week away shows you which jobs still depend on you. Start with those.",
+     "fi": "Kun kuvittelet olevasi viikon poissa, näet, mitkä työt ovat vielä sinun varassasi. Aloita niistä."
+    }
+   }
+  ]
+ }
+]
