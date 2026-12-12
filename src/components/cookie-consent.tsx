@@ -24,6 +24,15 @@ function strings(locale: string) {
       policy: "Tietosuojakäytäntö",
       settings: "Evästeasetukset",
     };
+  if (locale === "de")
+    return {
+      title: "Cookies und Datenschutz",
+      body: "Wir verwenden notwendige Cookies, damit die Website funktioniert. Mit Ihrer Einwilligung verwenden wir auch Cookies von Google und Meta, um Besuche zu messen und passende Werbung zu zeigen.",
+      accept: "Alle akzeptieren",
+      decline: "Nur notwendige",
+      policy: "Datenschutzerklärung",
+      settings: "Cookie-Einstellungen",
+    };
   return {
     title: "Cookies & privacy",
     body: "We use necessary cookies to make the site work. With your permission we also use Google and Meta cookies to measure visits and show relevant ads.",

@@ -104,7 +104,7 @@ export default async function SearchPage({ params, searchParams }: { params: Par
     prisma.category.findMany({ orderBy: { createdAt: "asc" } }),
     citiesWithSalons(category?.slug, country),
   ]);
-  const regionNames = new Intl.DisplayNames([locale === "vi" ? "vi" : locale === "fi" ? "fi" : "en"], { type: "region" });
+  const regionNames = new Intl.DisplayNames([locale === "vi" || locale === "fi" || locale === "de" ? locale : "en"], { type: "region" });
   const countries = available.map((code) => ({ code, name: regionNames.of(code) ?? code }));
   const vi = locale === "vi";
   const prefix = localePrefix(locale);
@@ -152,7 +152,7 @@ export default async function SearchPage({ params, searchParams }: { params: Par
           <nav aria-label="Breadcrumb" className="mb-4 flex flex-wrap items-center gap-1.5 text-xs text-primary-100">
             <Link href="/" className="hover:text-white">VaraaAi</Link>
             <span aria-hidden>/</span>
-            <Link href="/search" className="hover:text-white">{vi ? "Tìm kiếm" : locale === "fi" ? "Haku" : "Search"}</Link>
+            <Link href="/search" className="hover:text-white">{vi ? "Tìm kiếm" : locale === "fi" ? "Haku" : locale === "de" ? "Suche" : "Search"}</Link>
             {category && (
               <>
                 <span aria-hidden>/</span>
@@ -184,7 +184,7 @@ export default async function SearchPage({ params, searchParams }: { params: Par
               !category ? "bg-primary-600 text-white shadow" : "border border-ink-100 bg-white text-ink-700 hover:border-primary-200"
             }`}
           >
-            {vi ? "Tất cả" : locale === "fi" ? "Kaikki" : "All"}
+            {vi ? "Tất cả" : locale === "fi" ? "Kaikki" : locale === "de" ? "Alle" : "All"}
           </Link>
           {allCategories.map((c) => (
             <Link
@@ -222,7 +222,7 @@ export default async function SearchPage({ params, searchParams }: { params: Par
         <section className="mt-14 grid gap-8 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
           <div className="rounded-[28px] border border-ink-100 bg-white p-6 sm:p-8">
             <h2 className="text-xl font-bold tracking-tight text-ink-900">
-              {vi ? "Câu hỏi thường gặp" : locale === "fi" ? "Usein kysyttyä" : "Frequently asked questions"}
+              {vi ? "Câu hỏi thường gặp" : locale === "fi" ? "Usein kysyttyä" : locale === "de" ? "Häufige Fragen" : "Frequently asked questions"}
             </h2>
             <div className="mt-4 divide-y divide-ink-100">
               {seo.faq.map((f) => (
@@ -246,12 +246,16 @@ export default async function SearchPage({ params, searchParams }: { params: Par
                       ? `${categoryName(locale, category)} theo thành phố`
                       : locale === "fi"
                         ? `${categoryName(locale, category)} kaupungeittain`
-                        : `${categoryName(locale, category)} by city`
+                        : locale === "de"
+                          ? `${categoryName(locale, category)} nach Stadt`
+                          : `${categoryName(locale, category)} by city`
                     : vi
                       ? "Salon theo thành phố"
                       : locale === "fi"
                         ? "Salongit kaupungeittain"
-                        : "Salons by city"}
+                        : locale === "de"
+                          ? "Salons nach Stadt"
+                          : "Salons by city"}
                 </h2>
                 <div className="mt-3 flex flex-wrap gap-2">
                   {cities.map((c) => (
@@ -270,7 +274,7 @@ export default async function SearchPage({ params, searchParams }: { params: Par
             )}
             <div className="rounded-[28px] border border-ink-100 bg-white p-6">
               <h2 className="font-bold text-ink-900">
-                {vi ? "Tìm kiếm phổ biến" : locale === "fi" ? "Suosittuja hakuja" : "Popular searches"}
+                {vi ? "Tìm kiếm phổ biến" : locale === "fi" ? "Suosittuja hakuja" : locale === "de" ? "Beliebte Suchen" : "Popular searches"}
               </h2>
               <ul className="mt-3 space-y-2 text-sm">
                 {allCategories

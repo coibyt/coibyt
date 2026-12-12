@@ -5,7 +5,7 @@ import { formatInTimeZone } from "date-fns-tz";
  * ornaments, and — unless the owner picked their own — matching booking
  * colours on the calendar. "auto" follows the date. */
 
-type L = { vi: string; en: string; fi: string };
+type L = { vi: string; en: string; fi: string; de: string };
 
 export interface SeasonalTheme {
   id: string;
@@ -24,8 +24,8 @@ export const SEASONAL_THEMES: SeasonalTheme[] = [
   {
     id: "christmas",
     emojis: ["🎄", "❄️", "🎁", "⭐", "🔔"],
-    name: { vi: "Giáng sinh", en: "Christmas", fi: "Joulu" },
-    greeting: { vi: "Giáng sinh an lành & ấm áp", en: "Merry Christmas", fi: "Hyvää joulua" },
+    name: { vi: "Giáng sinh", en: "Christmas", fi: "Joulu", de: "Weihnachten" },
+    greeting: { vi: "Giáng sinh an lành & ấm áp", en: "Merry Christmas", fi: "Hyvää joulua", de: "Frohe Weihnachten" },
     from: "#0f3d2e",
     to: "#7a1426",
     accent: "#f0cf8a",
@@ -34,8 +34,8 @@ export const SEASONAL_THEMES: SeasonalTheme[] = [
   {
     id: "newyear",
     emojis: ["🎆", "🥂", "✨", "🎉", "🕛"],
-    name: { vi: "Năm mới", en: "New Year", fi: "Uusi vuosi" },
-    greeting: { vi: "Chúc mừng năm mới", en: "Happy New Year", fi: "Hyvää uutta vuotta" },
+    name: { vi: "Năm mới", en: "New Year", fi: "Uusi vuosi", de: "Neujahr" },
+    greeting: { vi: "Chúc mừng năm mới", en: "Happy New Year", fi: "Hyvää uutta vuotta", de: "Frohes neues Jahr" },
     from: "#0b1530",
     to: "#2f2a6b",
     accent: "#f5d48a",
@@ -44,8 +44,8 @@ export const SEASONAL_THEMES: SeasonalTheme[] = [
   {
     id: "tet",
     emojis: ["🧧", "🏮", "🌸", "🐉", "🎊"],
-    name: { vi: "Tết Nguyên Đán", en: "Lunar New Year", fi: "Kiinalainen uusivuosi" },
-    greeting: { vi: "Chúc mừng năm mới — An khang thịnh vượng", en: "Happy Lunar New Year", fi: "Hyvää kuun uutta vuotta" },
+    name: { vi: "Tết Nguyên Đán", en: "Lunar New Year", fi: "Kiinalainen uusivuosi", de: "Mondneujahr" },
+    greeting: { vi: "Chúc mừng năm mới — An khang thịnh vượng", en: "Happy Lunar New Year", fi: "Hyvää kuun uutta vuotta", de: "Alles Gute zum Mondneujahr" },
     from: "#7a0b0b",
     to: "#d42a1f",
     accent: "#ffd36b",
@@ -54,8 +54,8 @@ export const SEASONAL_THEMES: SeasonalTheme[] = [
   {
     id: "valentine",
     emojis: ["💝", "🌹", "💕", "💌", "✨"],
-    name: { vi: "Valentine", en: "Valentine's Day", fi: "Ystävänpäivä" },
-    greeting: { vi: "Valentine ngọt ngào", en: "Happy Valentine's Day", fi: "Hyvää ystävänpäivää" },
+    name: { vi: "Valentine", en: "Valentine's Day", fi: "Ystävänpäivä", de: "Valentinstag" },
+    greeting: { vi: "Valentine ngọt ngào", en: "Happy Valentine's Day", fi: "Hyvää ystävänpäivää", de: "Alles Liebe zum Valentinstag" },
     from: "#5e0d30",
     to: "#d6336c",
     accent: "#ffc2d4",
@@ -64,8 +64,8 @@ export const SEASONAL_THEMES: SeasonalTheme[] = [
   {
     id: "womensday",
     emojis: ["🌷", "💐", "🌸", "💖", "✨"],
-    name: { vi: "Ngày Phụ nữ (8/3, 20/10)", en: "Women's Day", fi: "Naistenpäivä" },
-    greeting: { vi: "Chúc mừng ngày Phụ nữ — luôn rạng rỡ", en: "Happy Women's Day", fi: "Hyvää naistenpäivää" },
+    name: { vi: "Ngày Phụ nữ (8/3, 20/10)", en: "Women's Day", fi: "Naistenpäivä", de: "Weltfrauentag" },
+    greeting: { vi: "Chúc mừng ngày Phụ nữ — luôn rạng rỡ", en: "Happy Women's Day", fi: "Hyvää naistenpäivää", de: "Alles Gute zum Weltfrauentag" },
     from: "#4f2366",
     to: "#c2549d",
     accent: "#ffd1ea",
@@ -74,8 +74,8 @@ export const SEASONAL_THEMES: SeasonalTheme[] = [
   {
     id: "easter",
     emojis: ["🐣", "🌷", "🥚", "🐰", "🌼"],
-    name: { vi: "Lễ Phục sinh", en: "Easter", fi: "Pääsiäinen" },
-    greeting: { vi: "Lễ Phục sinh vui vẻ", en: "Happy Easter", fi: "Hyvää pääsiäistä" },
+    name: { vi: "Lễ Phục sinh", en: "Easter", fi: "Pääsiäinen", de: "Ostern" },
+    greeting: { vi: "Lễ Phục sinh vui vẻ", en: "Happy Easter", fi: "Hyvää pääsiäistä", de: "Frohe Ostern" },
     from: "#3f6b4f",
     to: "#8fbf6b",
     accent: "#fff2a8",
@@ -84,8 +84,8 @@ export const SEASONAL_THEMES: SeasonalTheme[] = [
   {
     id: "vappu",
     emojis: ["🎈", "🥂", "🎓", "🎉", "🌼"],
-    name: { vi: "Vappu (Phần Lan)", en: "Vappu", fi: "Vappu" },
-    greeting: { vi: "Vappu vui vẻ", en: "Happy Vappu", fi: "Hauskaa vappua" },
+    name: { vi: "Vappu (Phần Lan)", en: "Vappu", fi: "Vappu", de: "Vappu" },
+    greeting: { vi: "Vappu vui vẻ", en: "Happy Vappu", fi: "Hauskaa vappua", de: "Fröhliches Vappu" },
     from: "#1e3a8a",
     to: "#3b82f6",
     accent: "#fde68a",
@@ -94,8 +94,8 @@ export const SEASONAL_THEMES: SeasonalTheme[] = [
   {
     id: "midsummer",
     emojis: ["🌼", "☀️", "🌿", "🔥", "🌸"],
-    name: { vi: "Lễ hội giữa hè", en: "Midsummer", fi: "Juhannus" },
-    greeting: { vi: "Mùa hè rực rỡ", en: "Happy Midsummer", fi: "Hyvää juhannusta" },
+    name: { vi: "Lễ hội giữa hè", en: "Midsummer", fi: "Juhannus", de: "Mittsommer" },
+    greeting: { vi: "Mùa hè rực rỡ", en: "Happy Midsummer", fi: "Hyvää juhannusta", de: "Schönes Mittsommerfest" },
     from: "#14532d",
     to: "#65a30d",
     accent: "#fef08a",
@@ -104,8 +104,8 @@ export const SEASONAL_THEMES: SeasonalTheme[] = [
   {
     id: "midautumn",
     emojis: ["🏮", "🥮", "🌕", "🐇", "✨"],
-    name: { vi: "Trung thu", en: "Mid-Autumn Festival", fi: "Kuujuhla" },
-    greeting: { vi: "Trung thu đoàn viên", en: "Happy Mid-Autumn Festival", fi: "Hyvää kuujuhlaa" },
+    name: { vi: "Trung thu", en: "Mid-Autumn Festival", fi: "Kuujuhla", de: "Mondfest" },
+    greeting: { vi: "Trung thu đoàn viên", en: "Happy Mid-Autumn Festival", fi: "Hyvää kuujuhlaa", de: "Frohes Mondfest" },
     from: "#1c1d4d",
     to: "#c2681a",
     accent: "#ffd27a",
@@ -114,8 +114,8 @@ export const SEASONAL_THEMES: SeasonalTheme[] = [
   {
     id: "halloween",
     emojis: ["🎃", "🦇", "👻", "🕸️", "🍬"],
-    name: { vi: "Halloween", en: "Halloween", fi: "Halloween" },
-    greeting: { vi: "Halloween vui vẻ", en: "Happy Halloween", fi: "Hauskaa halloweenia" },
+    name: { vi: "Halloween", en: "Halloween", fi: "Halloween", de: "Halloween" },
+    greeting: { vi: "Halloween vui vẻ", en: "Happy Halloween", fi: "Hauskaa halloweenia", de: "Happy Halloween" },
     from: "#1a0f24",
     to: "#c2410c",
     accent: "#fdba74",
@@ -124,8 +124,8 @@ export const SEASONAL_THEMES: SeasonalTheme[] = [
   {
     id: "independence-fi",
     emojis: ["💙", "🕯️", "❄️", "⭐", "✨"],
-    name: { vi: "Ngày Độc lập Phần Lan", en: "Finnish Independence Day", fi: "Itsenäisyyspäivä" },
-    greeting: { vi: "Mừng ngày Độc lập Phần Lan", en: "Happy Independence Day", fi: "Hyvää itsenäisyyspäivää" },
+    name: { vi: "Ngày Độc lập Phần Lan", en: "Finnish Independence Day", fi: "Itsenäisyyspäivä", de: "Finnischer Unabhängigkeitstag" },
+    greeting: { vi: "Mừng ngày Độc lập Phần Lan", en: "Happy Independence Day", fi: "Hyvää itsenäisyyspäivää", de: "Alles Gute zum finnischen Unabhängigkeitstag" },
     from: "#0b2a5b",
     to: "#2563eb",
     accent: "#e0ecff",
@@ -134,8 +134,8 @@ export const SEASONAL_THEMES: SeasonalTheme[] = [
   {
     id: "spring",
     emojis: ["🌸", "🌱", "🦋", "🌷", "☀️"],
-    name: { vi: "Mùa xuân", en: "Spring", fi: "Kevät" },
-    greeting: { vi: "Xuân tươi mới", en: "Hello spring", fi: "Ihanaa kevättä" },
+    name: { vi: "Mùa xuân", en: "Spring", fi: "Kevät", de: "Frühling" },
+    greeting: { vi: "Xuân tươi mới", en: "Hello spring", fi: "Ihanaa kevättä", de: "Hallo Frühling" },
     from: "#7a3b69",
     to: "#e58fb5",
     accent: "#fff0f7",
@@ -144,8 +144,8 @@ export const SEASONAL_THEMES: SeasonalTheme[] = [
   {
     id: "autumn",
     emojis: ["🍂", "🍁", "☕", "🌰", "🍄"],
-    name: { vi: "Mùa thu", en: "Autumn", fi: "Syksy" },
-    greeting: { vi: "Thu dịu dàng", en: "Cozy autumn", fi: "Kaunista syksyä" },
+    name: { vi: "Mùa thu", en: "Autumn", fi: "Syksy", de: "Herbst" },
+    greeting: { vi: "Thu dịu dàng", en: "Cozy autumn", fi: "Kaunista syksyä", de: "Schönen Herbst" },
     from: "#4a2412",
     to: "#c2702a",
     accent: "#ffd9a8",
@@ -210,6 +210,6 @@ export function resolveTheme(setting: string | null | undefined, timeZone: strin
   return themeById(autoTheme(year, formatInTimeZone(now, timeZone, "MM-dd")));
 }
 
-export const themeText = (x: L, locale: string) => (locale === "vi" ? x.vi : locale === "fi" ? x.fi : x.en);
+export const themeText = (x: L, locale: string) => (locale === "vi" ? x.vi : locale === "fi" ? x.fi : locale === "de" ? x.de : x.en);
 
 export const HEX_COLOR = /^#[0-9a-fA-F]{6}$/;

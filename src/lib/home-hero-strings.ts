@@ -1,5 +1,5 @@
 /** Text of the homepage hero and its search bar that isn't in the message
- * catalogues — Vietnamese, English and Finnish, with English for every
+ * catalogues — Vietnamese, English, Finnish and German, with English for every
  * other language. */
 const STRINGS = {
   vi: {
@@ -49,6 +49,22 @@ const STRINGS = {
     confirmed: "Vahvistettu",
     confirmedDetail: "Tänään · 14:00",
     reminder: "Muistutus 2 tuntia ennen",
+  },
+  de: {
+    eyebrow: "Online buchen rund um die Uhr · Für Kunden kostenlos",
+    serviceLabel: "Leistung oder Salon",
+    areaLabel: "Ort",
+    nearMe: "In meiner Nähe",
+    locating: "Standort wird gesucht…",
+    locateFailed: "Standort nicht gefunden. Bitte geben Sie eine Stadt ein.",
+    allServices: "Alle Leistungen",
+    salonsIn: "Salons in Finnland, Deutschland und Vietnam",
+    getApp: "App laden",
+    featured: "Salon im Fokus",
+    bookNow: "Buchen",
+    confirmed: "Bestätigt",
+    confirmedDetail: "Heute · 14:00",
+    reminder: "Erinnerung 2 Stunden vorher",
   },
 };
 

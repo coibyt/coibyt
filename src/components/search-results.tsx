@@ -104,6 +104,22 @@ const TEXT = {
     moreHint: "Salongit, jotka eivät vielä ota varauksia VaraaAin kautta. Katso hinnat, kartta ja salongin oma varaussivu.",
     seeAll: "Katso kaikki hakemistossa",
   },
+  de: {
+    count: (n: number) => `${n} Salon${n === 1 ? "" : "s"}`,
+    near: "In meiner Nähe",
+    list: "Liste",
+    map: "Karte",
+    noGeo: "Ihr Browser unterstützt keine Standortbestimmung.",
+    geoDenied: "Standort nicht verfügbar. Bitte erlauben Sie den Zugriff auf Ihren Standort.",
+    empty: "Keine passenden Salons gefunden",
+    emptyHint: "Versuchen Sie ein kürzeres Wort (zum Beispiel „Nägel“, „Wimpern“ oder „Haarschnitt“), entfernen Sie die Stadt oder wählen Sie oben eine Kategorie.",
+    sortedByDistance: "Nach Entfernung sortiert",
+    inCountry: "Salons in",
+    changeCountry: "Land ändern",
+    more: "Weitere Salons in der Umgebung",
+    moreHint: "Diese Salons nehmen noch keine Buchungen über VaraaAi an. Tippen Sie, um Preise, die Karte und die eigene Buchungsseite zu sehen.",
+    seeAll: "Alle im Verzeichnis ansehen",
+  },
 };
 
 export function SearchResults({

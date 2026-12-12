@@ -2,48 +2,56 @@
 // its own service vocabulary so "nails in Helsinki" and "lashes in Helsinki"
 // read as genuinely different pages to search engines, not one template.
 
-type Lang = "vi" | "en" | "fi";
+type Lang = "vi" | "en" | "fi" | "de";
 
 const HIGHLIGHTS: Record<string, Record<Lang, string>> = {
   nails: {
     vi: "sơn gel, nối móng, vẽ móng nghệ thuật, chăm sóc móng tay và móng chân",
     en: "gel polish, nail extensions, nail art, manicures and pedicures",
     fi: "geelilakkaukset, rakennekynnet, kynsitaide, manikyyrit ja pedikyyrit",
+    de: "Gellack, Nagelverlängerung, Nail Art, Maniküre und Pediküre",
   },
   "eyebrows-lashes": {
     vi: "nối mi classic, volume, hybrid, uốn mi, nhuộm và tạo dáng chân mày",
     en: "classic, volume and hybrid lash extensions, lash lifts, brow tinting and shaping",
     fi: "klassiset, volyymi- ja hybridiripsienpidennykset, ripsien kestotaivutus sekä kulmien värjäys ja muotoilu",
+    de: "Wimpernverlängerung (klassisch, Volumen und Hybrid), Wimpernlifting, Augenbrauen färben und formen",
   },
   "hair-salon": {
     vi: "cắt tóc, nhuộm, uốn, duỗi, phục hồi tóc và tạo kiểu",
     en: "haircuts, colouring, perms, hair treatments and styling",
     fi: "hiustenleikkaukset, värjäykset, permanentit, hiushoidot ja kampaukset",
+    de: "Haarschnitte, Farbe, Dauerwelle, Haarpflege und Styling",
   },
   barber: {
     vi: "cắt tóc nam, fade, cạo râu và tỉa râu",
     en: "men's haircuts, fades, shaves and beard trims",
     fi: "miesten hiustenleikkaukset, häivytykset, parranajot ja partojen muotoilut",
+    de: "Herrenhaarschnitte, Fades, Rasuren und Bartpflege",
   },
   "spa-massage": {
     vi: "massage toàn thân, massage chân, xông hơi và các liệu trình thư giãn",
     en: "full-body massage, foot massage, sauna and relaxing treatments",
     fi: "kokovartalohieronnat, jalkahieronnat, sauna ja rentouttavat hoidot",
+    de: "Ganzkörpermassagen, Fußmassagen, Sauna und Entspannung",
   },
   skincare: {
     vi: "chăm sóc da mặt, trị mụn, peel da và cấp ẩm chuyên sâu",
     en: "facials, acne treatments, peels and deep hydration",
     fi: "kasvohoidot, aknehoidot, kuorinnat ja kosteuttavat hoidot",
+    de: "Gesichtsbehandlungen, Aknebehandlungen, Peelings und intensive Feuchtigkeitspflege",
   },
   makeup: {
     vi: "trang điểm cô dâu, dự tiệc và sự kiện",
     en: "bridal, party and event makeup",
     fi: "hää-, juhla- ja tapahtumameikit",
+    de: "Braut-Make-up und Make-up für Feiern und Events",
   },
   wellness: {
     vi: "các liệu trình chăm sóc sức khoẻ và thư giãn",
     en: "wellness and relaxation treatments",
     fi: "hyvinvointi- ja rentoutushoidot",
+    de: "Wellness- und Entspannungsbehandlungen",
   },
 };
 
@@ -51,6 +59,7 @@ const GENERIC: Record<Lang, string> = {
   vi: "làm nail, nối mi, cắt tóc, spa, massage và chăm sóc da",
   en: "nails, lashes, hair, spa, massage and skincare",
   fi: "kynnet, ripset, hiukset, spa, hieronta ja ihonhoito",
+  de: "Nägel, Wimpern, Haare, Spa, Massage und Hautpflege",
 };
 
 export interface SearchSeo {
@@ -73,7 +82,7 @@ export function searchSeo(params: {
   resultCount: number;
   fromPrice: string | null;
 }): SearchSeo {
-  const lang: Lang = params.locale === "vi" || params.locale === "fi" ? params.locale : "en";
+  const lang: Lang = params.locale === "vi" || params.locale === "fi" || params.locale === "de" ? params.locale : "en";
   const cat = params.categoryName;
   const city = params.city;
   const hl = (params.categorySlug && HIGHLIGHTS[params.categorySlug]?.[lang]) || GENERIC[lang];
@@ -136,6 +145,36 @@ export function searchSeo(params: {
         {
           q: "Pitääkö maksaa etukäteen?",
           a: "Useimmissa salongeissa voit maksaa paikan päällä. Salongin maksutavat näkyvät selkeästi varausvaiheessa.",
+        },
+      ],
+    };
+  }
+
+  if (lang === "de") {
+    const where = city ? ` in ${city}` : "";
+    const h1 = params.q ? `Ergebnisse für „${params.q}“${where}` : cat ? `${cat}${where}` : city ? `Salons und Spas in ${city}` : "Finden Sie einen Salon oder ein Spa in Ihrer Nähe";
+    return {
+      indexable,
+      h1,
+      title: params.q
+        ? `Ergebnisse für „${params.q}“${where} | VaraaAi`
+        : `${cat ?? "Salons, Spas und Beauty"}${where} – Preise vergleichen & online buchen | VaraaAi`,
+      description: `Salons und Spas${where} finden: ${hl}. Sehen Sie Preise und Bewertungen echter Kunden und buchen Sie rund um die Uhr auf VaraaAi.`,
+      intro: `Entdecken Sie Salons und Spas${where} auf VaraaAi: ${hl}. Vergleichen Sie Preislisten, lesen Sie Bewertungen von Kunden, die wirklich gebucht haben, und wählen Sie Mitarbeiter und freie Zeit. Gebucht ist mit wenigen Klicks, auch außerhalb der Öffnungszeiten.`,
+      faq: [
+        {
+          q: `Wie buche ich einen Termin${where} auf VaraaAi?`,
+          a: "Wählen Sie einen Salon aus der Liste, dann Leistung, Mitarbeiter und eine freie Zeit. Geben Sie Ihre Daten ein und bestätigen Sie. Die Bestätigung kommt sofort per E-Mail. Absagen können Sie selbst in Ihrem Konto, nach den Stornobedingungen des Salons.",
+        },
+        {
+          q: `Was kostet ein Termin${where}?`,
+          a: params.fromPrice
+            ? `Auf VaraaAi beginnen die Preise bei etwa ${params.fromPrice}, je nach Salon und Behandlung. Jeder Salon zeigt seine vollständige Preisliste vor der Buchung.`
+            : "Die Preise hängen vom Salon und von der Behandlung ab. Jeder Salon zeigt seine vollständige Preisliste vor der Buchung.",
+        },
+        {
+          q: "Muss ich im Voraus bezahlen?",
+          a: "In den meisten Salons können Sie vor Ort bezahlen. Die Zahlungsarten des Salons sehen Sie bei der Buchung.",
         },
       ],
     };
