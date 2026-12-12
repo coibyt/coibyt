@@ -23,3 +23,13 @@ export function trackAdsConversion(name: AdsConversion) {
     // Measuring must never break a sign-up.
   }
 }
+
+/** A salon owner asked us to set VaraaAi up for them (/business): a lead for Meta, not a sign-up. */
+export function trackSetupLead() {
+  try {
+    const w = window as unknown as { fbq?: (...a: unknown[]) => void };
+    w.fbq?.("track", "Lead", { content_name: "Salon setup request", content_category: "business" });
+  } catch {
+    // Measuring must never break the form.
+  }
+}

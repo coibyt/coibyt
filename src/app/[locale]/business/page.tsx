@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { Suspense } from "react";
 import {
   ArrowRight,
@@ -21,6 +22,7 @@ import {
   QrCode,
   Receipt,
   ScanSearch,
+  ShieldCheck,
   ShoppingBag,
   Sparkles,
   Stamp,
@@ -39,6 +41,7 @@ import { liteStrings } from "@/lib/loyalty-lite-strings";
 import { spotlightStrings } from "@/lib/business-landing/spotlight";
 import { BusinessMapShowcase } from "@/components/business-map-showcase";
 import { BusinessQuickSignup, BusinessSignupDock } from "@/components/business-quick-signup";
+import { setupStrings } from "@/lib/business-landing/setup-strings";
 import { businessMapStrings } from "@/lib/business-landing/map-strings";
 import { faqJsonLd, jsonLd } from "@/lib/seo";
 import { ExplainerVideo } from "@/components/explainer-video";
@@ -73,18 +76,20 @@ const TOOL_META = [
 const CTA_CORAL =
   "inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-coral-400 to-coral-500 px-8 py-4 text-base font-bold text-white shadow-[0_12px_32px_-8px_rgba(236,106,71,0.8)] transition-transform hover:scale-[1.02]";
 
-/** The pitch to salon owners, kept short for visitors who come from an ad: the sign-up button and the explainer
- * video first, then what VaraaAi does in three compact groups, the search map, three steps, free tools, answers
- * to the usual questions, and a support chat (AI first, a person on request) for anything else. */
+/** The pitch to salon owners, kept short for visitors who come from an ad: the "we set it up for you" box and the
+ * explainer video  first, then the proof (the maker's own salons), how we set a salon up in 48 hours, the promise about the
+ * salon's customer list, what VaraaAi does in three compact groups, the search map, free tools, answers to the
+ * usual questions, and a support chat (AI first, a person on request) for anything else. */
 export default async function BusinessLandingPage({ params }: { params: Params }) {
   const { locale } = await params;
   const t = businessLandingStrings(locale);
+  const setup = setupStrings(locale);
   const lite = liteStrings(locale);
   const center = supportCenterStrings(locale);
   const spot = spotlightStrings(locale);
   const map = businessMapStrings(locale);
   const video = explainerVideo("business", locale);
-  // Every sign-up button of the page goes to the 3-field form at the top.
+  // Every button of the page goes to the box at the top (we set it up, or sign up alone).
   const applyHref = "#quick-signup";
   const faq = [t.faq[0], { q: map.faqQ, a: map.faqA }, t.faq[1], spot.faq, ...t.faq.slice(2)];
   // For search engines and AI assistants: what VaraaAi is, that it's free,
@@ -99,7 +104,7 @@ export default async function BusinessLandingPage({ params }: { params: Params }
       applicationSubCategory: "Salon booking and management software",
       operatingSystem: "Web, iOS, Android",
       inLanguage: locale,
-      description: t.hero.subtitle,
+      description: setup.subtitle,
       offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
       publisher: { "@type": "Organization", name: "VaraaAi", url: SITE },
     },
@@ -117,31 +122,31 @@ export default async function BusinessLandingPage({ params }: { params: Params }
         <PlatformAffiliateCookieSetter />
       </Suspense>
 
-      {/* Hero: the promise, one sign-up button, the trust points */}
+      {/* Hero: the promise, the "we set it up for you" box, the trust points */}
       <section className="relative isolate overflow-hidden bg-[#1a1326] text-white">
         <div className="pointer-events-none absolute -left-40 -top-40 -z-10 h-[32rem] w-[32rem] rounded-full bg-primary-500/40 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-48 right-0 -z-10 h-[30rem] w-[30rem] rounded-full bg-coral-500/20 blur-3xl" />
         <div className={`container grid items-center gap-12 pt-8 sm:pt-16 lg:grid-cols-[1.05fr_1fr] lg:pt-20 ${video ? "pb-32 sm:pb-44 lg:pb-20" : "pb-14 lg:pb-20"}`}>
           <div className="text-center lg:text-left">
             <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-xs font-semibold text-[#e8d3a6] ring-1 ring-[#e8d3a6]/25 backdrop-blur">
-              <Sparkles className="h-3.5 w-3.5" />
-              {t.hero.badge}
+              <Sparkles className="h-3.5 w-3.5 shrink-0" />
+              {setup.badge}
             </span>
             <h1 className="mt-4 font-serif text-[2rem] font-bold sm:mt-5 leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
-              {t.hero.title}
+              {setup.title}
               <br />
               <span className="bg-gradient-to-r from-peach-200 via-coral-400 to-primary-300 bg-clip-text text-transparent">
-                {t.hero.titleAccent}
+                {setup.titleAccent}
               </span>
             </h1>
             {/* Phones go straight from the promise to the form; the ad already told the rest. */}
-            <p className="mx-auto mt-5 hidden max-w-xl leading-relaxed text-white/75 sm:block sm:text-lg lg:mx-0">{t.hero.subtitle}</p>
-            {/* The 3-field sign-up, right here (owner, 2026-12-07) */}
+            <p className="mx-auto mt-5 hidden max-w-xl leading-relaxed text-white/75 sm:block sm:text-lg lg:mx-0">{setup.subtitle}</p>
+            {/* "Set it up for me" first, the 3-field sign-up one tap away (owner, 2026-12-12) */}
             <div className="mt-7">
               <BusinessQuickSignup locale={locale} />
             </div>
             <ul className="mt-6 flex flex-wrap justify-center gap-x-4 gap-y-1.5 text-[13px] text-white/70 sm:text-sm lg:justify-start">
-              {t.hero.trust.map((item) => (
+              {setup.trust.map((item) => (
                 <li key={item} className="flex items-center gap-1.5">
                   <Check className="h-4 w-4 text-[#e8d3a6]" />
                   {item}
@@ -167,15 +172,83 @@ export default async function BusinessLandingPage({ params }: { params: Params }
         </section>
       )}
 
-      {/* Key figures */}
-      <section className="container pt-8 sm:pt-12">
-        <div className="mx-auto grid max-w-3xl grid-cols-4 divide-x divide-ink-100 rounded-3xl bg-white py-4 shadow-card ring-1 ring-ink-100">
-          {t.stats.map((s) => (
-            <div key={s.label} className="px-1 text-center sm:px-3">
-              <p className="font-serif text-2xl font-bold text-primary-700 sm:text-3xl">{s.value}</p>
-              <p className="mt-0.5 text-[11px] font-medium leading-tight text-ink-700 sm:text-sm">{s.label}</p>
-            </div>
+      {/* Proof: VaraaAi's maker runs his own three salons on it, with the real booking page */}
+      <section className="container pt-14 sm:pt-20">
+        <div className="mx-auto grid max-w-5xl items-center gap-10 lg:grid-cols-[1.15fr_1fr] lg:gap-16">
+          <div className="text-center lg:text-left">
+            <p className="text-sm font-bold text-[#8a6a2c]">{setup.proofEyebrow}</p>
+            <h2 className="mt-2 font-serif text-[1.75rem] font-bold leading-tight text-ink-900 sm:text-4xl">{setup.proofTitle}</h2>
+            <p className="mt-4 leading-relaxed text-ink-700">{setup.proofBody}</p>
+            <ul className="mt-6 grid gap-2.5 text-left">
+              {setup.proofPoints.map((p) => (
+                <li key={p} className="flex items-center gap-3 font-semibold text-ink-900">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#f6eedd] text-[#b08a3e]">
+                    <Check className="h-4 w-4" />
+                  </span>
+                  {p}
+                </li>
+              ))}
+            </ul>
+            <Link
+              href="/b/moja-beauty"
+              target="_blank"
+              className="mt-7 inline-flex items-center justify-center gap-2 rounded-full border border-primary-200 bg-white px-6 py-3.5 font-bold text-primary-700 transition-colors hover:border-primary-400"
+            >
+              {setup.proofCta}
+              <ArrowRight className="h-5 w-5" />
+            </Link>
+          </div>
+          <div className="mx-auto w-[260px] rounded-[2.4rem] bg-[#1a1326] p-2.5 shadow-[0_40px_80px_-40px_rgba(31,24,45,0.7)] sm:w-[290px]">
+            <Image
+              src={`/business/moja-booking-${locale === "vi" || locale === "fi" ? locale : "en"}.jpg`}
+              alt={setup.proofAlt}
+              width={780}
+              height={1500}
+              sizes="290px"
+              className="h-auto w-full rounded-[1.9rem]"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Three steps: the owner leaves a number, we do the rest */}
+      <section className="container py-14 sm:py-20">
+        <h2 className="mx-auto max-w-2xl text-center font-serif text-[1.75rem] font-bold leading-tight text-ink-900 sm:text-4xl">{setup.stepsTitle}</h2>
+        <ol className="mx-auto mt-10 grid max-w-5xl gap-4 md:grid-cols-3 md:gap-6">
+          {setup.steps.map((s, i) => (
+            <li key={s.title} className="flex gap-4 rounded-3xl bg-white p-5 shadow-card ring-1 ring-ink-100 md:flex-col md:p-6">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-primary-600 to-primary-800 font-serif text-xl font-bold text-[#e8d3a6]">
+                {i + 1}
+              </span>
+              <div>
+                <h3 className="font-bold text-ink-900">{s.title}</h3>
+                <p className="mt-1 text-sm leading-relaxed text-ink-700">{s.body}</p>
+              </div>
+            </li>
           ))}
+        </ol>
+        <div className="mt-8 flex justify-center">
+          <a href={applyHref} className={`${CTA_CORAL} w-full sm:w-auto`}>
+            {setup.submit}
+            <ArrowRight className="h-5 w-5" />
+          </a>
+        </div>
+
+        {/* The customer list stays the salon's */}
+        <div className="mx-auto mt-14 max-w-3xl rounded-3xl bg-[#faf6ee] p-6 ring-1 ring-[#e8d3a6] sm:p-8">
+          <div className="flex items-center gap-3">
+            <ShieldCheck className="h-8 w-8 shrink-0 text-[#b08a3e]" />
+            <h2 className="font-serif text-2xl font-bold leading-tight text-ink-900 sm:text-3xl">{setup.dataTitle}</h2>
+          </div>
+          <p className="mt-3 text-ink-700">{setup.dataBody}</p>
+          <ul className="mt-4 grid gap-3">
+            {setup.dataPoints.map((p) => (
+              <li key={p} className="flex items-start gap-3 text-ink-900">
+                <Check className="mt-0.5 h-5 w-5 shrink-0 text-[#b08a3e]" />
+                {p}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
@@ -215,30 +288,6 @@ export default async function BusinessLandingPage({ params }: { params: Params }
       </section>
 
       <BusinessMapShowcase locale={locale} />
-
-      {/* Three steps, then the sign-up button again */}
-      <section className="container py-14 sm:py-20">
-        <h2 className="text-center font-serif text-[1.75rem] font-bold text-ink-900 sm:text-4xl">{t.stepsTitle}</h2>
-        <ol className="mx-auto mt-10 grid max-w-5xl gap-4 md:grid-cols-3 md:gap-6">
-          {t.steps.map((s, i) => (
-            <li key={s.title} className="flex gap-4 rounded-3xl bg-white p-5 shadow-card ring-1 ring-ink-100 md:flex-col md:p-6">
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-primary-600 to-primary-800 font-serif text-xl font-bold text-[#e8d3a6]">
-                {i + 1}
-              </span>
-              <div>
-                <h3 className="font-bold text-ink-900">{s.title}</h3>
-                <p className="mt-1 text-sm leading-relaxed text-ink-700">{s.body}</p>
-              </div>
-            </li>
-          ))}
-        </ol>
-        <div className="mt-8 flex justify-center">
-          <a href={applyHref} className={`${CTA_CORAL} w-full sm:w-auto`}>
-            {t.hero.cta}
-            <ArrowRight className="h-5 w-5" />
-          </a>
-        </div>
-      </section>
 
       {/* Free tools, no account needed (with the free loyalty cards) */}
       <section className="bg-mist-50/70 py-14 sm:py-20">
@@ -298,11 +347,11 @@ export default async function BusinessLandingPage({ params }: { params: Params }
       <section className="relative isolate overflow-hidden bg-[#1a1326] text-white">
         <div className="pointer-events-none absolute left-1/2 top-0 -z-10 h-80 w-[40rem] -translate-x-1/2 rounded-full bg-primary-500/30 blur-3xl" />
         <div className="container flex flex-col items-center gap-4 py-14 text-center sm:py-20">
-          <h2 className="max-w-2xl font-serif text-[1.75rem] font-bold leading-tight sm:text-5xl">{t.final.title}</h2>
-          <p className="max-w-lg text-white/75">{t.final.body}</p>
+          <h2 className="max-w-2xl font-serif text-[1.75rem] font-bold leading-tight sm:text-5xl">{setup.title} {setup.titleAccent}</h2>
+          <p className="max-w-lg text-white/75">{setup.formSub} {setup.note}</p>
           <OfferCountdown locale={locale} compact />
           <a href={applyHref} className={`${CTA_CORAL} mt-2 w-full sm:w-auto`}>
-            {t.final.cta}
+            {setup.submit}
             <ArrowRight className="h-5 w-5" />
           </a>
         </div>

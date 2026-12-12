@@ -2,11 +2,12 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import { signIn } from "next-auth/react";
-import { ArrowRight, Eye, EyeOff, Loader2, Lock, MessageCircle, X } from "lucide-react";
+import { ArrowRight, CheckCircle2, Eye, EyeOff, Loader2, Lock, MessageCircle, X } from "lucide-react";
 import { Link, useRouter } from "@/i18n/navigation";
 import { COUNTRIES } from "@/lib/countries";
-import { trackAdsConversion } from "@/lib/ads-conversions";
+import { trackAdsConversion, trackSetupLead } from "@/lib/ads-conversions";
 import { quickSignupStrings, type QuickSignupStrings } from "@/lib/business-landing/quick-signup-strings";
+import { setupStrings, type SetupStrings } from "@/lib/business-landing/setup-strings";
 import { SUPPORT_WHATSAPP, SUPPORT_ZALO, whatsappHref, zaloHref } from "@/lib/support-contact";
 import { OPEN_SUPPORT_EVENT } from "@/components/support-launcher";
 import { visitorId } from "@/components/listings/track-link";
@@ -20,6 +21,10 @@ import { visitorId } from "@/components/listings/track-link";
 // ad's utm_content (or utm_campaign) after a colon, so the funnel can be read
 // per ad: view, focus, open (the phone sheet), submit, success, fail, exists,
 // and the help buttons zalo, wa, chat.
+//
+// Since 2026-12-12 the box opens on "Set it up for me" (salon name + phone,
+// /api/setup-request): setup_focus, setup_submit, setup_success, setup_fail;
+// "self" is a switch to the sign-up form.
 
 const SOURCE_KEY = "varaaai_signup_source";
 const HERO_ID = "quick-signup";
@@ -182,6 +187,126 @@ function QuickSignupForm({ locale, t, autoFocus = false }: { locale: string; t: 
   );
 }
 
+function SetupForm({ locale, s, autoFocus = false }: { locale: string; s: SetupStrings; autoFocus?: boolean }) {
+  const ids = useId();
+  const [salonName, setSalonName] = useState("");
+  const [phone, setPhone] = useState("");
+  const [state, setState] = useState<"idle" | "sending" | "done">("idle");
+  const [error, setError] = useState("");
+  const focused = useRef(false);
+
+  function onFocus() {
+    if (focused.current) return;
+    focused.current = true;
+    track("setup_focus");
+  }
+
+  async function onSubmit(e: React.FormEvent) {
+    e.preventDefault();
+    if (phone.replace(/\D/g, "").length < 7) {
+      setError(s.errPhone);
+      return;
+    }
+    setState("sending");
+    setError("");
+    track("setup_submit");
+    const res = await fetch("/api/setup-request", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ salonName, phone, locale, source: adSource() }),
+    }).catch(() => null);
+    if (!res?.ok) {
+      const data = await res?.json().catch(() => null);
+      track("setup_fail");
+      setState("idle");
+      setError(data?.error === "PHONE" ? s.errPhone : res?.status === 429 ? s.tooMany : s.error);
+      return;
+    }
+    track("setup_success");
+    trackSetupLead();
+    setState("done");
+  }
+
+  if (state === "done") {
+    return (
+      <div className="py-4 text-center" role="status">
+        <CheckCircle2 className="mx-auto h-12 w-12 text-[#b08a3e]" />
+        <p className="mt-3 font-serif text-xl font-bold text-ink-900">{s.doneTitle}</p>
+        <p className="mt-2 text-sm leading-relaxed text-ink-700">{s.doneBody}</p>
+      </div>
+    );
+  }
+
+  return (
+    <form onSubmit={onSubmit} className="space-y-3 text-left">
+      <div>
+        <label htmlFor={`${ids}-salon`} className="mb-1 block text-sm font-semibold text-ink-700">
+          {s.salon}
+        </label>
+        <input id={`${ids}-salon`} required minLength={2} maxLength={120} autoComplete="organization" autoFocus={autoFocus} value={salonName} onChange={(e) => setSalonName(e.target.value)} onFocus={onFocus} placeholder={s.salonPh} className={INPUT} />
+      </div>
+      <div>
+        <label htmlFor={`${ids}-phone`} className="mb-1 block text-sm font-semibold text-ink-700">
+          {s.phone}
+        </label>
+        <input id={`${ids}-phone`} type="tel" required autoComplete="tel" inputMode="tel" maxLength={30} value={phone} onChange={(e) => setPhone(e.target.value)} onFocus={onFocus} placeholder={s.phonePh} className={INPUT} />
+      </div>
+      {error && (
+        <p className="rounded-xl bg-berry-50 px-3 py-2 text-sm text-berry-500" role="alert">
+          {error}
+        </p>
+      )}
+      <button
+        type="submit"
+        disabled={state === "sending"}
+        className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-coral-400 to-coral-500 px-6 py-4 text-base font-bold text-white shadow-[0_12px_32px_-8px_rgba(236,106,71,0.8)] transition-transform hover:scale-[1.01] disabled:opacity-70"
+      >
+        {state === "sending" ? <Loader2 className="h-5 w-5 animate-spin" /> : null}
+        {state === "sending" ? s.sending : s.submit}
+        {state !== "sending" && <ArrowRight className="h-5 w-5" />}
+      </button>
+      <p className="text-center text-xs leading-snug text-ink-500">
+        {s.note}{" "}
+        <Link href="/privacy" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+          {s.privacy}
+        </Link>
+      </p>
+    </form>
+  );
+}
+
+/** The box's two ways in: we set it up (first), or the owner signs up alone. */
+function SignupBox({ locale, t, s, autoFocus }: { locale: string; t: QuickSignupStrings; s: SetupStrings; autoFocus?: boolean }) {
+  const [mode, setMode] = useState<"setup" | "self">("setup");
+  const tab = (m: "setup" | "self", label: string) => (
+    <button
+      type="button"
+      aria-pressed={mode === m}
+      onClick={() => {
+        if (mode === m) return;
+        setMode(m);
+        if (m === "self") track("self");
+      }}
+      className={`rounded-full px-2 py-2.5 text-sm font-bold leading-tight transition-colors ${mode === m ? "bg-white text-ink-900 shadow-sm" : "text-ink-500 hover:text-ink-900"}`}
+    >
+      {label}
+    </button>
+  );
+  return (
+    <div>
+      <div className="grid grid-cols-2 gap-1 rounded-full bg-ink-50 p-1">
+        {tab("setup", s.tabSetup)}
+        {tab("self", s.tabSelf)}
+      </div>
+      <h2 className="mt-4 font-serif text-xl font-bold leading-snug text-ink-900 sm:text-2xl">{mode === "setup" ? s.formTitle : t.title}</h2>
+      <p className="mt-1 text-sm text-ink-500">{mode === "setup" ? s.formSub : t.sub}</p>
+      <div className="mt-4">
+        {mode === "setup" ? <SetupForm locale={locale} s={s} autoFocus={autoFocus} /> : <QuickSignupForm locale={locale} t={t} />}
+      </div>
+    </div>
+  );
+}
+
 const ZaloIcon = () => (
   <span aria-hidden className="flex h-5 w-5 items-center justify-center rounded-md bg-white text-[9px] font-black leading-none text-[#0068ff]">
     Zalo
@@ -239,17 +364,14 @@ function HelpLine({ locale, t, dark }: { locale: string; t: QuickSignupStrings; 
 /** The sign-up card at the top of the page, with the help line under it. */
 export function BusinessQuickSignup({ locale }: { locale: string }) {
   const t = quickSignupStrings(locale);
+  const s = setupStrings(locale);
   useEffect(() => {
     track("view");
   }, []);
   return (
     <div id={HERO_ID} className="mx-auto w-full max-w-md scroll-mt-24 lg:mx-0">
       <div className="rounded-3xl bg-white p-5 text-ink-900 shadow-[0_30px_70px_-30px_rgba(0,0,0,0.7)] ring-1 ring-[#e8d3a6]/60 sm:p-6">
-        <h2 className="font-serif text-xl font-bold leading-snug sm:text-2xl">{t.title}</h2>
-        <p className="mt-1 text-sm text-ink-500">{t.sub}</p>
-        <div className="mt-4">
-          <QuickSignupForm locale={locale} t={t} />
-        </div>
+        <SignupBox locale={locale} t={t} s={s} />
       </div>
       <div className="mt-3">
         <HelpLine locale={locale} t={t} dark />
@@ -262,6 +384,7 @@ export function BusinessQuickSignup({ locale }: { locale: string }) {
  * screen opens the same form in a sheet. */
 export function BusinessSignupDock({ locale }: { locale: string }) {
   const t = quickSignupStrings(locale);
+  const s = setupStrings(locale);
   const [shown, setShown] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -308,29 +431,23 @@ export function BusinessSignupDock({ locale }: { locale: string }) {
           }}
           className="flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-coral-400 to-coral-500 px-6 py-3.5 text-base font-bold text-white shadow-[0_10px_26px_-8px_rgba(236,106,71,0.8)]"
         >
-          {t.dock}
-          <span className="text-sm font-semibold text-white/80">· {t.dockNote}</span>
+          {s.dock}
+          <span className="text-sm font-semibold text-white/80">· {s.dockNote}</span>
           <ArrowRight className="h-5 w-5" />
         </button>
       </div>
 
       {open && (
-        <div className="fixed inset-0 z-[70] lg:hidden" role="dialog" aria-modal="true" aria-label={t.title}>
+        <div className="fixed inset-0 z-[70] lg:hidden" role="dialog" aria-modal="true" aria-label={s.formTitle}>
           <button type="button" aria-label={t.close} onClick={() => setOpen(false)} className="absolute inset-0 bg-[#1a1326]/60 backdrop-blur-sm" />
           <div className="absolute inset-x-0 bottom-0 max-h-[92vh] animate-slide-up overflow-y-auto rounded-t-[2rem] bg-white px-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] pt-3">
             <div className="mx-auto h-1.5 w-12 rounded-full bg-ink-100" />
-            <div className="mt-3 flex items-start justify-between gap-3">
-              <div>
-                <h2 className="font-serif text-xl font-bold leading-snug text-ink-900">{t.title}</h2>
-                <p className="mt-1 text-sm text-ink-500">{t.sub}</p>
-              </div>
+            <div className="mb-1 flex justify-end">
               <button type="button" onClick={() => setOpen(false)} aria-label={t.close} className="-mr-1 rounded-full p-2 text-ink-400 hover:bg-ink-50">
                 <X className="h-5 w-5" />
               </button>
             </div>
-            <div className="mt-4">
-              <QuickSignupForm locale={locale} t={t} autoFocus />
-            </div>
+            <SignupBox locale={locale} t={t} s={s} autoFocus />
             <div className="mt-4">
               <HelpLine locale={locale} t={t} dark={false} />
             </div>

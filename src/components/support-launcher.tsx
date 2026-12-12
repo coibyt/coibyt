@@ -21,7 +21,7 @@ export interface SupportLauncherLabels {
 /** Floating "chat with VaraaAi" button with a slide-up chat panel — the
  * public support chat (AI first when the admin has it on, a person
  * otherwise), for pages where visitors decide whether to sign up. A short
- * greeting pops up once per visit to invite questions. */
+ * greeting pops up once per visit, after 30 seconds so it does not cover a form the visitor is filling in. */
 export function SupportLauncher({
   locale,
   labels,
@@ -47,7 +47,7 @@ export function SupportLauncher({
     try {
       closed = sessionStorage.getItem(TEASER_KEY) === "1";
     } catch {}
-    const timer = closed ? null : setTimeout(() => setTeaser(true), 6000);
+    const timer = closed ? null : setTimeout(() => setTeaser(true), 30000);
     return () => {
       window.removeEventListener(OPEN_SUPPORT_EVENT, onOpen);
       if (timer) clearTimeout(timer);
