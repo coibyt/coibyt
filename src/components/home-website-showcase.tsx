@@ -11,7 +11,6 @@ const L = {
     body: "Hơn 80 mẫu dựng sẵn cho spa, nail, salon tóc, nhà hàng, phòng khám… Chọn mẫu, gõ tên tiệm, 5 phút là có website riêng.",
     points: ["Đặt lịch online 24/7", "Cửa hàng và trang ưu đãi", "Sửa ngay trên điện thoại"],
     cta: "Chọn mẫu website",
-    price: "Xem bảng giá",
     view: "Xem chi tiết",
   },
   en: {
@@ -20,7 +19,6 @@ const L = {
     body: "80+ ready-made templates for spas, nails, hair salons, restaurants, clinics… Pick one, type your business name, live in 5 minutes.",
     points: ["Online booking 24/7", "Shop and offer pages", "Edit it from your phone"],
     cta: "Pick a template",
-    price: "See pricing",
     view: "See details",
   },
   fi: {
@@ -29,7 +27,6 @@ const L = {
     body: "Yli 80 valmista pohjaa kauneushoitoloille, kynsistudioille, kampaamoille, ravintoloille… Valitse, kirjoita yrityksen nimi, valmis 5 minuutissa.",
     points: ["Ajanvaraus 24/7", "Verkkokauppa ja tarjoussivut", "Muokkaa puhelimella"],
     cta: "Valitse pohja",
-    price: "Katso hinnat",
     view: "Katso tiedot",
   },
 } as const;
@@ -69,9 +66,6 @@ export async function HomeWebsiteShowcase({ locale, country }: { locale: string;
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <Link href="/website#mau" className="inline-flex items-center justify-center gap-2 rounded-full bg-primary-700 px-7 py-3.5 font-bold text-white shadow-lg shadow-primary-900/20 transition hover:bg-primary-800">
                 <Sparkles className="h-4 w-4" /> {s.cta}
-              </Link>
-              <Link href="/website#gia" className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3.5 font-semibold text-ink-900 ring-1 ring-ink-200 transition hover:ring-primary-300">
-                {s.price} <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
           </div>
