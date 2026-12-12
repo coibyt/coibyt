@@ -14,6 +14,11 @@ export interface CampaignTemplate {
   headline: string;
   message: string;
   offerTitle?: string;
+  offerCode?: string;
+  /** Taken off by itself when booking from the email. */
+  offerPercent?: number;
+  /** The offer's last day, "MM-dd". */
+  offerUntil?: string;
   ctaLabel?: string;
   /** Hands every recipient their loyalty card. */
   loyaltyCard?: boolean;
@@ -63,6 +68,10 @@ const STRINGS = {
     offerName: "Ưu đãi",
     offerNamePh: "Giảm 20% mọi dịch vụ",
     offerCode: "Mã ưu đãi (tùy chọn)",
+    offerPercent: "Tự động giảm khi đặt lịch (%)",
+    offerPercentHint: "Khách bấm nút trong email là được trừ ngay, không cần nhập mã. Trừ cho mọi dịch vụ, đặt bao nhiêu lần cũng được, miễn ngày làm không quá hạn dùng. Để 0 nếu không muốn trừ tự động. Email gửi thử chưa trừ tiền; chỉ email gửi thật mới có.",
+    offerDateMissing: "Hãy chọn hạn dùng (từ hôm nay trở đi) cho phần giảm giá tự động.",
+    offerBooked: "{n} lịch đặt nhờ ưu đãi {pct}%",
     offerExpires: "Hạn dùng (tùy chọn)",
     cta: "Nút bấm",
     ctaNone: "Không có nút",
@@ -243,6 +252,21 @@ const STRINGS = {
     } as Record<Segment, [string, string]>,
     templates: [
       {
+        id: "christmas",
+        emoji: "🎄",
+        name: "Quà Noel, giảm 10%",
+        subject: "{ten} ơi, tặng bạn 10% làm đẹp đón Noel",
+        preheader: "Giảm 10% mọi dịch vụ. Bấm đặt lịch là được trừ ngay.",
+        headline: "Đẹp đón Noel, nhẹ ví hơn",
+        message:
+          "Chào {ten},\n\nNoel sắp đến rồi! Để bạn thật xinh trong những buổi tiệc cuối năm, chúng tôi tặng bạn 10% cho mọi dịch vụ.\n\nBạn làm bao nhiêu dịch vụ cũng được giảm, chỉ cần hẹn trước Noel. Bấm nút bên dưới để chọn dịch vụ và giờ, giá sẽ tự giảm.\n\nGiờ đẹp trước Noel hết rất nhanh, bạn đặt sớm nhé!",
+        offerTitle: "Cho mọi dịch vụ trước Noel",
+        offerCode: "NOEL10",
+        offerPercent: 10,
+        offerUntil: "12-23",
+        ctaLabel: "Đặt lịch, giảm 10%",
+      },
+      {
         id: "switch",
         emoji: "📲",
         name: "Chuyển sang VaraaAi",
@@ -374,6 +398,10 @@ const STRINGS = {
     offerName: "Offer",
     offerNamePh: "20% off every service",
     offerCode: "Offer code (optional)",
+    offerPercent: "Taken off automatically when booking (%)",
+    offerPercentHint: "Customers tap the button in the email and the discount comes off, no code needed. It covers every service and any number of bookings, as long as the appointment is within the valid date. Leave at 0 for no automatic discount. Test emails don't take anything off; only the real ones do.",
+    offerDateMissing: "Choose a valid-until date (today or later) for the automatic discount.",
+    offerBooked: "{n} bookings with the {pct}% offer",
     offerExpires: "Valid until (optional)",
     cta: "Button",
     ctaNone: "No button",
@@ -554,6 +582,21 @@ const STRINGS = {
     } as Record<Segment, [string, string]>,
     templates: [
       {
+        id: "christmas",
+        emoji: "🎄",
+        name: "Christmas gift, 10% off",
+        subject: "{ten}, 10% off to get ready for Christmas",
+        preheader: "10% off every service. It comes off when you book.",
+        headline: "Ready for Christmas, for a little less",
+        message:
+          "Hi {ten},\n\nChristmas is almost here! To help you look your best at the season's parties, we're giving you 10% off every service.\n\nHave as many treatments as you like, as long as your appointment is before Christmas. Tap the button below, pick your services and a time, and the price drops by itself.\n\nThe best times before Christmas go fast, so book early!",
+        offerTitle: "On every service before Christmas",
+        offerCode: "XMAS10",
+        offerPercent: 10,
+        offerUntil: "12-23",
+        ctaLabel: "Book with 10% off",
+      },
+      {
         id: "switch",
         emoji: "📲",
         name: "Moving to VaraaAi",
@@ -685,6 +728,10 @@ const STRINGS = {
     offerName: "Etu",
     offerNamePh: "−20 % kaikista palveluista",
     offerCode: "Etukoodi (valinnainen)",
+    offerPercent: "Alennus automaattisesti varattaessa (%)",
+    offerPercentHint: "Asiakas napauttaa viestin painiketta ja alennus vähennetään heti, koodia ei tarvita. Koskee kaikkia palveluita ja niin monta varausta kuin asiakas haluaa, kunhan aika on voimassaoloaikana. Jätä 0, jos et halua automaattista alennusta. Testiviesti ei vähennä hintaa, vain oikea lähetys.",
+    offerDateMissing: "Valitse automaattiselle alennukselle viimeinen voimassaolopäivä (tänään tai myöhemmin).",
+    offerBooked: "{n} varausta {pct} % edulla",
     offerExpires: "Voimassa asti (valinnainen)",
     cta: "Painike",
     ctaNone: "Ei painiketta",
@@ -864,6 +911,21 @@ const STRINGS = {
       IMPORTED: ["Omat yhteystiedot", "Tuotu Excelistä tai lisätty käsin"],
     } as Record<Segment, [string, string]>,
     templates: [
+      {
+        id: "christmas",
+        emoji: "🎄",
+        name: "Joululahja, −10 %",
+        subject: "{ten}, 10 % alennus ennen joulua",
+        preheader: "10 % alennus kaikista palveluista. Hinta laskee, kun varaat.",
+        headline: "Kauniina jouluun, pienemmällä hinnalla",
+        message:
+          "Hei {ten},\n\nJoulu on jo ovella! Jotta loistat pikkujouluissa ja juhlissa, annamme sinulle 10 % alennuksen kaikista palveluista.\n\nVoit ottaa niin monta palvelua kuin haluat, kunhan aikasi on ennen joulua. Napauta alla olevaa painiketta, valitse palvelut ja aika, niin hinta laskee itsestään.\n\nJoulun alla parhaat ajat menevät nopeasti, joten varaa ajoissa!",
+        offerTitle: "Kaikista palveluista ennen joulua",
+        offerCode: "JOULU10",
+        offerPercent: 10,
+        offerUntil: "12-23",
+        ctaLabel: "Varaa, −10 %",
+      },
       {
         id: "switch",
         emoji: "📲",

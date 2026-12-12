@@ -2,6 +2,7 @@ import { getRingtoneSetting } from "@/lib/ringtone-settings";
 import { busyAtOtherBranch, staffLoginUserId } from "@/lib/staff-branches";
 import { ringtoneById } from "@/lib/ringtones";
 import { rememberBookingCreator } from "@/lib/booking-creators";
+import { findCampaignOffer, salonDay } from "@/lib/campaign-offer";
 import { prisma } from "@/lib/prisma";
 import { addMinutes, format } from "date-fns";
 import { createStripeCheckoutSession } from "@/lib/payments/stripe";
@@ -83,6 +84,10 @@ export async function createBookingAndPayment(params: {
    * base service price (instead of a gift card), and the booking keeps the id
    * so the salon sees how many bookings the page brought. */
   offerPageId?: string;
+  /** The campaign email the customer came from (its cookie) — looked up again
+   * here. Its % comes off every service and add-on when the appointment is
+   * within the offer's dates; never on top of another discount. */
+  emailCampaignId?: string;
   /** Set when this checkout's guest form also created the customer's
    * account — passed through to the confirmation email so it can mention
    * the new account (never the password itself). */
@@ -117,7 +122,6 @@ export async function createBookingAndPayment(params: {
       })
     : [];
   const addOnDurationSum = addOns.reduce((sum, a) => sum + a.durationMin, 0);
-  const addOnPriceSum = addOns.reduce((sum, a) => sum + a.priceCents, 0);
 
   const extraServices = params.extraServiceIds?.length
     ? await prisma.service.findMany({
@@ -125,7 +129,6 @@ export async function createBookingAndPayment(params: {
       })
     : [];
   const extraServiceDurationSum = extraServices.reduce((sum, s) => sum + s.durationMin, 0);
-  const extraServicePriceSum = extraServices.reduce((sum, s) => sum + s.priceCents, 0);
 
   const assignmentByServiceId = new Map((params.assignments ?? []).map((a) => [a.serviceId, a]));
   const primaryAssignment = params.assignments?.find((a) => a.key === "primary");
@@ -169,8 +172,24 @@ export async function createBookingAndPayment(params: {
       ? Math.round((effectiveServicePriceCents * giftCardPurchase!.giftCard.discountPercent) / 100)
       : 0;
 
+  // The email offer: only when nothing else is taken off. Taken off line by
+  // line, so the saved services and add-ons still add up to the total (the
+  // calendar and staff income split the visit by those prices).
+  let campaignOffer =
+    offerApplies || giftCardApplies
+      ? null
+      : (params.discountCode ? await findCampaignOffer(params.businessId, { code: params.discountCode }) : null) ??
+        (params.emailCampaignId ? await findCampaignOffer(params.businessId, { campaignId: params.emailCampaignId }) : null);
+  if (campaignOffer && (campaignOffer.expired || salonDay(params.startsAt, service.business.timezone) > campaignOffer.until)) campaignOffer = null;
+  const cut = (cents: number) => (campaignOffer ? Math.round((cents * campaignOffer.percent) / 100) : 0);
+  const campaignDiscountCents =
+    cut(effectiveServicePriceCents) + [...addOns, ...extraServices].reduce((sum, x) => sum + cut(x.priceCents), 0);
+  for (const x of [...addOns, ...extraServices]) x.priceCents -= cut(x.priceCents);
+  const addOnPriceSum = addOns.reduce((sum, a) => sum + a.priceCents, 0);
+  const extraServicePriceSum = extraServices.reduce((sum, s) => sum + s.priceCents, 0);
+
   const totalPriceCents =
-    effectiveServicePriceCents + addOnPriceSum + extraServicePriceSum - discountCents;
+    effectiveServicePriceCents - cut(effectiveServicePriceCents) + addOnPriceSum + extraServicePriceSum - discountCents;
 
   const affiliate = params.affiliateCode
     ? await prisma.affiliate.findFirst({
@@ -281,6 +300,8 @@ export async function createBookingAndPayment(params: {
         source: params.source ?? "WEBSITE",
         notificationEmailsEnabled: params.sendNotificationEmails ?? true,
         offerPageId: offer?.id ?? null,
+        emailCampaignId: campaignOffer?.campaignId ?? null,
+        campaignDiscountCents: campaignOffer ? campaignDiscountCents : null,
       },
     });
 

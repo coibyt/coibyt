@@ -6,6 +6,7 @@ import { getSiteBranches } from "@/lib/site-branches";
 import { resolveSiteLocale, siteAccess, SITE_BUSINESS_SELECT } from "@/lib/site-page";
 import { PageHero, SiteShell } from "@/components/site-shell";
 import { ServiceSelectionList } from "@/components/service-selection-list";
+import { CampaignOfferBanner } from "@/components/campaign-offer-banner";
 import { categoryNameMap } from "@/lib/service-groups";
 import type { Metadata } from "next";
 import { siteMetadata } from "@/lib/site-seo";
@@ -102,6 +103,7 @@ export default async function BusinessBookingPage({
       <section className="bg-lp-bg py-14 sm:py-20">
         <div className="container max-w-3xl">
           <div className="rounded-[2rem] border border-lp-line bg-white p-4 text-ink-900 shadow-[0_30px_80px_-40px_rgba(0,0,0,0.35)] sm:p-8">
+            <CampaignOfferBanner businessSlug={slug} locale={locale} className="mb-6" />
             <ServiceSelectionList
               services={b.services.map((sv) => ({
                 ...sv,

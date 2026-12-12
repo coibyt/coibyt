@@ -40,6 +40,7 @@ import { MarketingOwnEmail } from "@/components/marketing-own-email";
 import { GROUP_ICONS, MarketingAudiencePanel, fetchAudience, type SendableGroup } from "@/components/marketing-audience-panel";
 import { Link } from "@/i18n/navigation";
 import { fill } from "@/lib/shop-strings";
+import { formatMoney } from "@/lib/money";
 import { marketingStudioStrings, type CampaignTemplate } from "@/lib/marketing-studio-strings";
 import { EMAIL_COOLDOWN_BYPASS_POINTS, EMAIL_SENT_POINTS, SEGMENTS, type Segment } from "@/lib/marketing-segments";
 
@@ -57,6 +58,8 @@ interface Content {
   offerTitle: string;
   offerCode: string;
   offerExpires: string | null;
+  /** > 0: taken off by itself when booking from the email. */
+  offerPercent: number;
   segment: Segment;
   includeCooldown: boolean;
   loyaltyCard: boolean;
@@ -84,6 +87,15 @@ interface Campaign extends Omit<Content, "preheader" | "headline" | "ctaLabel" |
   sentCount: number;
   openCount: number;
   clickCount: number;
+  /** Bookings made with the email's automatic offer (null: it has none). */
+  booked: { count: number; cents: number; currency: string | null } | null;
+}
+
+/** "12-23" → this year's date, or none once it has passed. */
+function upcomingDay(monthDay: string) {
+  const now = new Date();
+  const day = `${now.getFullYear()}-${monthDay}`;
+  return day >= now.toISOString().slice(0, 10) ? day : null;
 }
 
 const EMPTY: Content = {
@@ -98,6 +110,7 @@ const EMPTY: Content = {
   offerTitle: "",
   offerCode: "",
   offerExpires: null,
+  offerPercent: 0,
   segment: "ALL",
   includeCooldown: false,
   loyaltyCard: false,
@@ -368,7 +381,7 @@ export function MarketingStudio({
 
   // What actually goes in the email: the offer only when switched on.
   const payload = useMemo(
-    () => ({ ...c, offerTitle: offerOn ? c.offerTitle : "", offerCode: offerOn ? c.offerCode : "", offerExpires: offerOn ? c.offerExpires : null }),
+    () => ({ ...c, offerTitle: offerOn ? c.offerTitle : "", offerCode: offerOn ? c.offerCode : "", offerExpires: offerOn ? c.offerExpires : null, offerPercent: offerOn ? c.offerPercent : 0 }),
     [c, offerOn]
   );
 
@@ -397,7 +410,9 @@ export function MarketingStudio({
   const cost = seg.eligible * EMAIL_SENT_POINTS + (c.includeCooldown ? seg.cooldown * EMAIL_COOLDOWN_BYPASS_POINTS : 0);
   const left = points !== null ? points - cost : null;
   const ready = c.subject.trim() !== "" && c.message.trim() !== "";
-  const canSend = isOwner && ready && recipients > 0 && (left === null || left >= 0);
+  // The automatic discount needs a last day that isn't over.
+  const offerDateMissing = payload.offerPercent > 0 && (!payload.offerExpires || payload.offerExpires < new Date().toISOString().slice(0, 10));
+  const canSend = isOwner && ready && !offerDateMissing && recipients > 0 && (left === null || left >= 0);
 
   // Emails out so far: sent campaigns, and those still going out day by day.
   const outSoFar = (x: Campaign) => (x.status === "SENT" ? x.recipientCount : x.status === "SCHEDULED" ? x.sentCount : 0);
@@ -423,6 +438,27 @@ export function MarketingStudio({
     });
   }
 
+  /** A new % also changes the % written in the text ("10%", "NOEL10"), so
+   * the email never promises something else than what comes off. */
+  function setPercent(next: number) {
+    setC((prev) => {
+      const old = prev.offerPercent;
+      if (!old || !next) return { ...prev, offerPercent: next };
+      const swap = (s: string) => s.replace(new RegExp(`(^|[^0-9])${old}(\\s?%)`, "g"), `$1${next}$2`);
+      return {
+        ...prev,
+        offerPercent: next,
+        subject: swap(prev.subject),
+        preheader: swap(prev.preheader),
+        headline: swap(prev.headline),
+        message: swap(prev.message),
+        ctaLabel: swap(prev.ctaLabel),
+        offerTitle: swap(prev.offerTitle),
+        offerCode: prev.offerCode.replace(new RegExp(`([A-Z])${old}$`), `$1${next}`),
+      };
+    });
+  }
+
   function applyTemplate(t: CampaignTemplate) {
     setC((prev) => ({
       ...prev,
@@ -431,6 +467,9 @@ export function MarketingStudio({
       headline: t.headline,
       message: t.message,
       offerTitle: t.offerTitle ?? "",
+      offerCode: t.offerCode ?? "",
+      offerPercent: t.offerPercent ?? 0,
+      offerExpires: t.offerUntil ? upcomingDay(t.offerUntil) : null,
       ctaKind: "BOOK",
       ctaLabel: t.ctaLabel ?? "",
       loyaltyCard: !!t.loyaltyCard && !!loyaltyProgram,
@@ -589,6 +628,7 @@ export function MarketingStudio({
       offerTitle: x.offerTitle ?? "",
       offerCode: x.offerCode ?? "",
       offerExpires: x.offerExpires,
+      offerPercent: x.offerPercent,
       segment: x.segment,
       includeCooldown: x.status === "DRAFT" && x.includeCooldown,
       loyaltyCard: !!x.loyaltyCard && !!loyaltyProgram,
@@ -615,7 +655,7 @@ export function MarketingStudio({
         else setC((prev) => ({ ...prev, audience: null }));
       });
     }
-    setOfferOn(!!(x.offerTitle || x.offerCode));
+    setOfferOn(!!(x.offerTitle || x.offerCode || x.offerPercent));
     setImageUrl(x.imageId ? `/api/marketing-image/${x.imageId}` : null);
     setTab("compose");
     top.current?.scrollIntoView({ behavior: "smooth" });
@@ -1002,6 +1042,24 @@ export function MarketingStudio({
                       <input value={c.offerTitle} onChange={(e) => set("offerTitle", e.target.value)} maxLength={80} placeholder={S.offerNamePh} className={INPUT} />
                     </Field>
                   </div>
+                  <div className="rounded-2xl bg-[#fffaf0] p-3 ring-1 ring-[#ecd9ad] sm:col-span-2">
+                    <Field label={S.offerPercent}>
+                      <div className="flex items-center gap-2">
+                        <input
+                          type="number"
+                          inputMode="numeric"
+                          min={0}
+                          max={90}
+                          value={c.offerPercent || ""}
+                          onChange={(e) => setPercent(Math.min(90, Math.max(0, Math.round(Number(e.target.value) || 0))))}
+                          placeholder="0"
+                          className={`${INPUT} !w-24`}
+                        />
+                        <span className="text-sm font-bold text-ink-700">%</span>
+                      </div>
+                    </Field>
+                    <p className="mt-2 text-[11px] leading-relaxed text-[#8a6a2b]">{S.offerPercentHint}</p>
+                  </div>
                   <Field label={S.offerCode}>
                     <input
                       value={c.offerCode}
@@ -1141,6 +1199,7 @@ export function MarketingStudio({
                 <p className="mt-2 text-xs font-medium text-berry-500">{fill(S.errInsufficient, { required: cost, available: points ?? 0 })}</p>
               )}
               {!ready && <p className="mt-2 text-xs text-ink-400">{S.missing}</p>}
+              {offerDateMissing && <p className="mt-2 text-xs font-semibold text-berry-500">{S.offerDateMissing}</p>}
               {dailyLimit !== null && recipients > dailyLimit && (
                 <p className="mt-2 rounded-xl bg-amber-50 px-3 py-2 text-xs text-amber-800 ring-1 ring-amber-200">{fill(S.dailyLimitNote, { limit: dailyLimit })}</p>
               )}
@@ -1367,6 +1426,15 @@ export function MarketingStudio({
                           </div>
                         ))}
                       </div>
+                    )}
+                    {live && x.booked && (
+                      <p className="mt-3 flex items-center gap-2 rounded-2xl bg-[#fffaf0] px-3 py-2.5 text-sm font-semibold text-[#6f5320] ring-1 ring-[#ecd9ad]">
+                        <Gift className="h-4 w-4 shrink-0" />
+                        <span>
+                          {fill(S.offerBooked, { n: x.booked.count, pct: x.offerPercent })}
+                          {x.booked.currency ? ` · ${formatMoney(x.booked.cents, x.booked.currency, locale)}` : ""}
+                        </span>
+                      </p>
                     )}
                     {live && (
                       <MarketingAudiencePanel campaignId={x.id} recipientCount={sentN} S={S} isOwner={isOwner} onCompose={(group, d) => composeFor(x, group, d)} />

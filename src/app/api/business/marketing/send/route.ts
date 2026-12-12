@@ -36,6 +36,11 @@ export async function POST(req: Request) {
   if (!parsed.success) return NextResponse.json({ error: "INVALID" }, { status: 400 });
   const { content, scheduleAt, draftId } = parsed.data;
 
+  // An automatic discount needs a last day, and one that isn't over.
+  if (content.offerPercent > 0 && (!content.offerExpires || content.offerExpires < new Date().toISOString().slice(0, 10))) {
+    return NextResponse.json({ error: "OFFER_DATE" }, { status: 400 });
+  }
+
   if (content.imageId) {
     const img = await prisma.marketingImage.findFirst({ where: { id: content.imageId, businessId }, select: { id: true } });
     if (!img) return NextResponse.json({ error: "INVALID" }, { status: 400 });

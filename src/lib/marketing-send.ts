@@ -74,7 +74,7 @@ function unsubscribeUrl(r: { id: string; kind?: "user" | "contact" }) {
 
 type Content = Pick<
   EmailCampaign,
-  "subject" | "preheader" | "headline" | "message" | "imageId" | "ctaKind" | "ctaLabel" | "ctaUrl" | "offerTitle" | "offerCode" | "offerExpires"
+  "subject" | "preheader" | "headline" | "message" | "imageId" | "ctaKind" | "ctaLabel" | "ctaUrl" | "offerTitle" | "offerCode" | "offerExpires" | "offerPercent"
 >;
 
 /** One campaign rendered for one recipient — or, with no recipient, for the
@@ -104,6 +104,7 @@ export function renderCampaign(
       offerTitle: campaign.offerTitle,
       offerCode: campaign.offerCode,
       offerExpires: campaign.offerExpires,
+      offerPercent: campaign.offerPercent,
     },
     recipientName: recipient?.name ?? sampleName,
     ctaHref: track && direct ? `${SITE()}/api/marketing/c/${track}?to=cta` : direct,

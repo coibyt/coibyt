@@ -82,6 +82,8 @@ interface CalendarBooking {
   endsAt: string;
   status: string;
   priceCents: number;
+  /** Taken off by the offer in one of the salon's emails (already out of priceCents). */
+  campaignDiscountCents?: number | null;
   currency: string;
   staffId: string | null;
   serviceId: string;
@@ -3296,6 +3298,12 @@ export function BookingCalendar({
                       {formatInTimeZone(activeBooking.createdAt, businessTimezone, locale === "fi" ? "d.M.yyyy 'klo' HH.mm" : "HH:mm, dd/MM/yyyy")}
                     </span>
                   </span>
+                </p>
+              )}
+              {!!activeBooking.campaignDiscountCents && (
+                <p className="text-sm font-medium text-teal-600">
+                  {locale === "vi" ? "Đã giảm theo ưu đãi trong email" : locale === "fi" ? "Sähköpostiedun alennus vähennetty" : "Email offer already taken off"}: −
+                  {formatMoney(activeBooking.campaignDiscountCents, activeBooking.currency, locale)}
                 </p>
               )}
               <div className="flex items-center justify-between border-t border-ink-100 pt-2">

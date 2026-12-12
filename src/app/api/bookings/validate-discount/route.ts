@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
+import { findCampaignOffer } from "@/lib/campaign-offer";
 
 /** Live-preview check for a gift-card code typed into the booking summary —
  * purely informational (shows the discount before the customer confirms).
@@ -33,6 +34,11 @@ export async function POST(req: Request) {
     purchase.giftCard.serviceId === serviceId;
 
   if (!valid) {
+    // Or the code printed in one of the salon's emails.
+    const o = await findCampaignOffer(service.businessId, { code });
+    if (o && !o.expired) {
+      return NextResponse.json({ valid: true, discountPercent: o.percent, name: o.name, campaign: true, until: o.until });
+    }
     return NextResponse.json({ valid: false, error: "INVALID_CODE" });
   }
 

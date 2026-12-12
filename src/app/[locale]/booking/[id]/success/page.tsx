@@ -80,6 +80,12 @@ export default async function BookingSuccessPage({
             + {a.name} ({formatMoney(a.priceCents, booking.currency, locale)})
           </p>
         ))}
+        {!!booking.campaignDiscountCents && (
+          <p className="text-sm font-medium text-teal-600">
+            {locale === "vi" ? "Đã giảm theo ưu đãi" : locale === "fi" ? "Etu vähennetty" : "Offer taken off"}: −
+            {formatMoney(booking.campaignDiscountCents, booking.currency, locale)}
+          </p>
+        )}
         <div className="flex items-center justify-between border-t border-ink-100 pt-2">
           <span className="text-sm text-ink-400">{isCash ? t("cash") : undefined}</span>
           <span className="font-bold text-ink-900">

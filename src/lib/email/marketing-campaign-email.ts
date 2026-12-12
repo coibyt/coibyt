@@ -14,6 +14,7 @@ const T = {
     learn: "Xem chi tiết",
     offer: "Ưu đãi dành riêng cho bạn",
     code: "Mã ưu đãi",
+    auto: "Tự động giảm khi bạn đặt lịch bằng nút bên dưới, cho lịch làm đến hết ngày này.",
     until: (d: string) => `Áp dụng đến hết ngày ${d}`,
     why: (b: string) => `Bạn nhận được email này vì đã từng sử dụng dịch vụ tại ${b}.`,
     unsub: "Hủy nhận email quảng cáo",
@@ -37,6 +38,7 @@ const T = {
     learn: "Learn more",
     offer: "An offer just for you",
     code: "Offer code",
+    auto: "Taken off by itself when you book with the button below, for appointments up to this day.",
     until: (d: string) => `Valid until ${d}`,
     why: (b: string) => `You're receiving this because you've visited ${b}.`,
     unsub: "Unsubscribe from marketing emails",
@@ -60,6 +62,7 @@ const T = {
     learn: "Lue lisää",
     offer: "Etu juuri sinulle",
     code: "Etukoodi",
+    auto: "Alennus vähennetään automaattisesti, kun varaat alla olevasta painikkeesta, tähän päivään asti oleviin aikoihin.",
     until: (d: string) => `Voimassa ${d} asti`,
     why: (b: string) => `Saat tämän viestin, koska olet asioinut paikassa ${b}.`,
     unsub: "Peru markkinointiviestien tilaus",
@@ -94,6 +97,8 @@ export interface CampaignEmailInput {
   offerTitle: string | null;
   offerCode: string | null;
   offerExpires: Date | null;
+  /** > 0: comes off by itself when they book from this email. */
+  offerPercent: number;
 }
 
 /** A loyalty card handed out with the campaign — the recipient's own (new
@@ -145,13 +150,14 @@ function loyaltyBlock(card: CampaignLoyaltyCard, salonName: string, locale: stri
   ].join("");
 }
 
-function coupon(title: string | null, code: string | null, until: string | null, t: (typeof T)["en"], font: string) {
-  if (!title && !code) return "";
+function coupon(title: string | null, code: string | null, until: string | null, percent: number, auto: boolean, t: (typeof T)["en"], font: string) {
+  if (!title && !code && !percent) return "";
   return `
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:10px 0 6px;border-collapse:separate"><tr>
     <td align="center" bgcolor="#fbf6ec" style="background:#fbf6ec;background-image:linear-gradient(135deg,#fffaf0,#f6ead2);border:2px dashed ${C.gold};border-radius:20px;padding:24px 18px">
       <div style="font-size:11px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:#7a5f2c">${esc(t.offer)}</div>
-      ${title ? `<div style="font-family:${font};font-size:30px;line-height:1.2;font-weight:700;color:${C.night};margin-top:8px">${esc(title)}</div>` : ""}
+      ${percent > 0 ? `<div style="font-family:${font};font-size:52px;line-height:1.1;font-weight:700;color:#b08a3e;margin-top:8px">&minus;${percent}%</div>` : ""}
+      ${title ? `<div style="font-family:${font};font-size:${percent > 0 ? 22 : 30}px;line-height:1.2;font-weight:700;color:${C.night};margin-top:8px">${esc(title)}</div>` : ""}
       ${
         code
           ? `<table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin-top:14px"><tr><td bgcolor="${C.night}" style="background:${C.night};border-radius:12px;padding:10px 18px">
@@ -161,6 +167,7 @@ function coupon(title: string | null, code: string | null, until: string | null,
           : ""
       }
       ${until ? `<div style="font-size:12.5px;color:#7a5f2c;margin-top:12px">${esc(until)}</div>` : ""}
+      ${auto ? `<div style="font-size:12.5px;line-height:1.5;color:${C.text};margin-top:6px">${esc(t.auto)}</div>` : ""}
     </td></tr></table>`;
 }
 
@@ -197,7 +204,7 @@ export function campaignEmail(p: {
       : "",
     messageHtml(fill(c.message)),
     p.loyalty ? loyaltyBlock(p.loyalty, p.salon.name, p.locale, t, font) : "",
-    coupon(c.offerTitle, c.offerCode, until, t, font),
+    coupon(c.offerTitle, c.offerCode, until, c.offerPercent, c.offerPercent > 0 && c.ctaKind === "BOOK" && !!until, t, font),
     c.ctaKind !== "NONE" && p.ctaHref ? button(p.ctaHref, esc(ctaLabel), { variant: "dark" }) : "",
     `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:30px;border-top:1px solid ${C.hair}"><tr>
       <td style="padding-top:18px;font-size:13px;line-height:1.7;color:${C.muted}">

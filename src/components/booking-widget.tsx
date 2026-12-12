@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useSession, signIn } from "next-auth/react";
 import { WaitlistJoin } from "@/components/waitlist-join";
+import { CampaignOfferNote, offerDay, useCampaignOffer } from "@/components/campaign-offer-banner";
 import { useTranslations } from "next-intl";
 import {
   addDays,
@@ -243,10 +244,19 @@ export function BookingWidget({
   // re-validates and redeems it server-side, never trusting this.
   const [discountCode, setDiscountCode] = useState("");
   const [discountChecking, setDiscountChecking] = useState(false);
-  const [discount, setDiscount] = useState<{ percent: number; name: string } | null>(
+  const [typedDiscount, setDiscount] = useState<{ percent: number; name: string; until?: string } | null>(
     offer && offer.discountPercent > 0 ? { percent: offer.discountPercent, name: offer.label } : null
   );
   const [discountError, setDiscountError] = useState<string | null>(null);
+  // The offer from the salon's email they clicked through: comes off by
+  // itself, from every service and add-on, for appointments up to `until`.
+  // A code they type (or the offer page's own discount) goes first.
+  const emailOffer = useCampaignOffer(businessSlug, !!offer);
+  const bookedDay = format(selectedSlot ? toZonedTime(new Date(selectedSlot.startsAt), businessTimezone) : selectedDate, "yyyy-MM-dd");
+  const wantedDiscount: { percent: number; name: string; until?: string } | null =
+    typedDiscount ?? (emailOffer && !emailOffer.expired ? emailOffer : null);
+  const offerTooLate = !!wantedDiscount?.until && bookedDay > wantedDiscount.until;
+  const discount = offerTooLate ? null : wantedDiscount;
 
   const selectedAddOns = addOnOptions.filter((a) => selectedAddOnIds.has(a.id));
   const addOnPriceSum = selectedAddOns.reduce((sum, a) => sum + a.priceCents, 0);
@@ -330,7 +340,7 @@ export function BookingWidget({
         setDiscountError(locale === "vi" ? "Mã giảm giá không hợp lệ." : locale === "fi" ? "Virheellinen alennuskoodi." : "Invalid discount code.");
         return;
       }
-      setDiscount({ percent: data.discountPercent, name: data.name });
+      setDiscount({ percent: data.discountPercent, name: data.name, until: data.campaign ? data.until : undefined });
     } finally {
       setDiscountChecking(false);
     }
@@ -432,7 +442,7 @@ export function BookingWidget({
           paymentProvider: provider,
           addOnIds: Array.from(selectedAddOnIds),
           extraServiceIds: extraServices.map((s) => s.id),
-          discountCode: discount && !offer ? discountCode.trim() : undefined,
+          discountCode: typedDiscount && !offer ? discountCode.trim() : undefined,
           offerPageId: offer?.id,
           ...(isGuest
             ? {
@@ -484,8 +494,12 @@ export function BookingWidget({
     }
   }
 
+  // Rounded line by line for an email offer, as createBookingAndPayment does.
   const discountCents = discount
-    ? Math.round((effectiveServicePriceCents * discount.percent) / 100)
+    ? [effectiveServicePriceCents, ...(discount.until ? [...extraServices, ...selectedAddOns].map((x) => x.priceCents) : [])].reduce(
+        (sum, cents) => sum + Math.round((cents * discount.percent) / 100),
+        0
+      )
     : 0;
   const totalServiceCents = effectiveServicePriceCents + addOnPriceSum + extraServicePriceSum - discountCents;
   const isOfflinePayment = provider === "CASH" || provider === "BANK_TRANSFER";
@@ -970,7 +984,7 @@ export function BookingWidget({
                 {discountChecking ? <Loader2 className="h-4 w-4 animate-spin" /> : locale === "vi" ? "Áp dụng" : locale === "fi" ? "Käytä" : "Apply"}
               </button>
             </div>
-            {discount && (
+            {typedDiscount && discount && (
               <p className="mt-1.5 text-xs font-medium text-teal-600">
                 {locale === "vi"
                   ? `Đã áp dụng "${discount.name}" (-${discount.percent}%)`
@@ -1027,6 +1041,15 @@ export function BookingWidget({
               </span>
               <span className="shrink-0">-{formatMoney(discountCents, service.currency, locale)}</span>
             </div>
+          )}
+          {offerTooLate && wantedDiscount?.until && (
+            <p className="rounded-xl bg-amber-50 px-3 py-2 text-sm text-amber-800">
+              {locale === "vi"
+                ? `Ưu đãi ${wantedDiscount.percent}% chỉ áp dụng cho lịch làm đến hết ${offerDay(wantedDiscount.until, locale)}. Chọn ngày sớm hơn để được giảm.`
+                : locale === "fi"
+                  ? `${wantedDiscount.percent} % etu koskee aikoja ${offerDay(wantedDiscount.until, locale)} asti. Valitse aikaisempi päivä, niin saat alennuksen.`
+                  : `The ${wantedDiscount.percent}% offer is for appointments up to ${offerDay(wantedDiscount.until, locale)}. Pick an earlier day to get it.`}
+            </p>
           )}
           {!isOfflinePayment && service.depositCents && (
             <div className="flex justify-between gap-3 text-sm text-ink-400">

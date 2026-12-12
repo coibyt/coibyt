@@ -12,6 +12,7 @@ import {
 import { getAvailableSlots, type AvailableSlot } from "@/lib/availability";
 import { toZonedTime } from "date-fns-tz";
 import { format } from "date-fns";
+import { campaignOfferCookie } from "@/lib/campaign-offer";
 import { recordReferral, referralCookieName } from "@/lib/loyalty-referral";
 
 export async function POST(req: Request) {
@@ -137,6 +138,7 @@ export async function POST(req: Request) {
       affiliateCode,
       discountCode: data.discountCode,
       offerPageId: data.offerPageId,
+      emailCampaignId: (await cookies()).get(campaignOfferCookie(service.businessId))?.value,
       newAccountEmail,
     });
 

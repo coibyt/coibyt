@@ -509,6 +509,9 @@ model EmailCampaign {
   offerTitle      String?   @db.VarChar(80)
   offerCode       String?   @db.VarChar(40)
   offerExpires    DateTime?
+  // > 0: this % comes off by itself when a recipient books from the email,
+  // for appointments up to offerExpires (src/lib/campaign-offer.ts).
+  offerPercent    Int       @default(0)
   // Who it goes to — see src/lib/marketing-recipients.ts
   segment         String    @default("ALL") @db.VarChar(16)
   includeCooldown Boolean   @default(false)
@@ -1134,6 +1137,11 @@ model Booking {
   // The ad landing page (OfferPage) this booking was made on, if any.
   offerPageId String?
 
+  // The campaign email (EmailCampaign) whose offer this booking used, and
+  // how much it took off. priceCents is already after it.
+  emailCampaignId       String?
+  campaignDiscountCents Int?
+
   payment        Payment?
   review         Review?
   customerReview CustomerReview?
@@ -1149,6 +1157,7 @@ model Booking {
   @@index([recurringRuleId])
   @@index([rebookReminderAt])
   @@index([offerPageId])
+  @@index([emailCampaignId])
   @@index([resourceId, startsAt])
 }
 

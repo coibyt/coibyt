@@ -28,6 +28,9 @@ export const campaignContentSchema = z.object({
     .nullable()
     .optional()
     .default(null),
+  // > 0: comes off by itself when booking from the email; needs offerExpires
+  // (checked when sending, so a draft can be saved without).
+  offerPercent: z.number().int().min(0).max(90).optional().default(0),
   segment: z.enum(SEGMENTS).default("ALL"),
   includeCooldown: z.boolean().optional().default(false),
   // Attach each recipient's loyalty card (made for them if they have none).
@@ -71,6 +74,7 @@ export function campaignColumns(c: CampaignContent) {
     offerTitle: c.offerTitle || null,
     offerCode: c.offerCode || null,
     offerExpires: c.offerExpires ? new Date(`${c.offerExpires}T23:59:59Z`) : null,
+    offerPercent: c.offerPercent,
     segment: c.segment,
     includeCooldown: c.includeCooldown,
     loyaltyCard: c.loyaltyCard,

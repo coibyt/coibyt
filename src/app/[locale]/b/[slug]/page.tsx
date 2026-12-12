@@ -26,6 +26,7 @@ import { auth } from "@/auth";
 import { Link } from "@/i18n/navigation";
 import { ReviewList } from "@/components/review-list";
 import { ServiceSelectionList } from "@/components/service-selection-list";
+import { CampaignOfferBanner } from "@/components/campaign-offer-banner";
 import { BusinessIntroVideo } from "@/components/business-intro-video";
 import { BusinessLocationButton } from "@/components/business-location-button";
 import { FollowButton } from "@/components/follow-button";
@@ -307,6 +308,8 @@ export default async function BusinessProfilePage({
             </div>
           </div>
         </div>
+
+        <CampaignOfferBanner businessSlug={slug} locale={locale} className="mt-6" />
 
         <nav className="mt-6 flex gap-2 overflow-x-auto pb-1 text-sm font-semibold">
           {[
