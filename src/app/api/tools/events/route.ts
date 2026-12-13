@@ -33,7 +33,7 @@ function listingEventOk(event: string) {
 /** Salon-owner page (/business) quick sign-up: each step, optionally followed
  * by ":<utm_content of the ad>" so the funnel can be read per ad. */
 function signupEventOk(event: string) {
-  return /^(view|focus|open|submit|success|fail|exists|zalo|wa|chat|setup_focus|setup_submit|setup_success|setup_fail|self|proof)(:[a-z0-9_-]{1,60})?$/.test(event);
+  return /^(view|focus|open|submit|success|fail|exists|zalo|wa|chat|setup_focus|setup_submit|setup_success|setup_fail|self|proof|demo_open|demo_page|demo_time|demo_done|demo_form)(:[a-z0-9_-]{1,60})?$/.test(event);
 }
 
 /** /website (self-serve website plan): page view, a template previewed or

@@ -3,6 +3,7 @@ import { auth } from "@/auth";
 import { Link } from "@/i18n/navigation";
 import { NavUserMenu } from "@/components/nav-user-menu";
 import { LocaleSwitcher } from "@/components/locale-switcher";
+import { NavSignUp } from "@/components/nav-sign-up";
 import { SearchBarCompact } from "@/components/search-bar";
 import { InstallAppButton } from "@/components/install-app-button";
 
@@ -49,9 +50,9 @@ export async function Navbar() {
               <Link href="/auth/sign-in" className="btn-ghost whitespace-nowrap !px-3 sm:!px-5">
                 {locale === "pl" ? <>Zaloguj<span className="hidden sm:inline">&nbsp;się</span></> : locale === "cs" ? <>Přihlásit<span className="hidden sm:inline">&nbsp;se</span></> : t("signIn")}
               </Link>
-              <Link href="/auth/sign-up" className="btn-primary whitespace-nowrap !px-4 sm:!px-5">
+              <NavSignUp className="btn-primary whitespace-nowrap !px-4 sm:!px-5">
                 {locale === "cs" ? <>Registrovat<span className="hidden sm:inline">&nbsp;se</span></> : t("signUp")}
-              </Link>
+              </NavSignUp>
             </>
           )}
         </nav>

@@ -1,12 +1,16 @@
 "use client";
 
-import { useEffect, useId, useRef, useState } from "react";
+import dynamic from "next/dynamic";
+import { useCallback, useEffect, useId, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { signIn } from "next-auth/react";
-import { ArrowRight, CheckCircle2, Eye, EyeOff, Loader2, Lock, MessageCircle, X } from "lucide-react";
+import { ArrowRight, CheckCircle2, Eye, EyeOff, Loader2, Lock, MessageCircle, Sparkles, X } from "lucide-react";
 import { Link, useRouter } from "@/i18n/navigation";
 import { COUNTRIES } from "@/lib/countries";
 import { trackAdsConversion, trackSetupLead } from "@/lib/ads-conversions";
 import { quickSignupStrings, type QuickSignupStrings } from "@/lib/business-landing/quick-signup-strings";
+import { PREVIEW_KINDS, previewStrings, type PreviewKind } from "@/lib/business-landing/preview-strings";
+import { BUSINESS_SIGNUP_EVENT, BUSINESS_SIGNUP_HASH } from "@/lib/business-landing/signup-link";
 import { setupStrings, type SetupStrings } from "@/lib/business-landing/setup-strings";
 import { SUPPORT_WHATSAPP, SUPPORT_ZALO, whatsappHref, zaloHref } from "@/lib/support-contact";
 import { OPEN_SUPPORT_EVENT } from "@/components/support-launcher";
@@ -25,6 +29,13 @@ import { visitorId } from "@/components/listings/track-link";
 // Since 2026-12-12 the box opens on "Set it up for me" (salon name + phone,
 // /api/setup-request): setup_focus, setup_submit, setup_success, setup_fail;
 // "self" is a switch to the sign-up form.
+//
+// Since 2026-12-13 "See your salon's page" lets the owner try first, without a
+// phone number or email: demo_open, demo_page, demo_time, demo_done, demo_form.
+// /business?demo=Lily%20Nails&type=nail opens it with the name filled in (for a
+// message to one salon).
+
+const SalonPreview = dynamic(() => import("@/components/salon-preview").then((m) => m.SalonPreview), { ssr: false });
 
 const SOURCE_KEY = "varaaai_signup_source";
 const HERO_ID = "quick-signup";
@@ -69,13 +80,18 @@ function guessCountry(locale: string) {
   return locale === "vi" ? "VN" : locale === "de" ? "DE" : "FI";
 }
 
+/** A salon name from a link: letters, digits and the few signs names use. */
+function cleanSalonName(raw: string | null) {
+  return (raw ?? "").replace(/[^\p{L}\p{M}\p{N} &'’.+-]/gu, " ").replace(/\s+/g, " ").trim().slice(0, 40);
+}
+
 const INPUT =
   "block w-full rounded-xl border border-ink-200 bg-white px-4 py-3 text-base text-ink-900 placeholder:text-ink-300 focus:border-primary-500 focus:outline-none focus:ring-4 focus:ring-primary-100";
 
-function QuickSignupForm({ locale, t, autoFocus = false }: { locale: string; t: QuickSignupStrings; autoFocus?: boolean }) {
+function QuickSignupForm({ locale, t, autoFocus = false, initialName = "" }: { locale: string; t: QuickSignupStrings; autoFocus?: boolean; initialName?: string }) {
   const router = useRouter();
   const ids = useId();
-  const [name, setName] = useState("");
+  const [name, setName] = useState(initialName);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [show, setShow] = useState(false);
@@ -187,9 +203,9 @@ function QuickSignupForm({ locale, t, autoFocus = false }: { locale: string; t: 
   );
 }
 
-function SetupForm({ locale, s, autoFocus = false }: { locale: string; s: SetupStrings; autoFocus?: boolean }) {
+function SetupForm({ locale, s, autoFocus = false, initialName = "" }: { locale: string; s: SetupStrings; autoFocus?: boolean; initialName?: string }) {
   const ids = useId();
-  const [salonName, setSalonName] = useState("");
+  const [salonName, setSalonName] = useState(initialName);
   const [phone, setPhone] = useState("");
   const [state, setState] = useState<"idle" | "sending" | "done">("idle");
   const [error, setError] = useState("");
@@ -276,8 +292,13 @@ function SetupForm({ locale, s, autoFocus = false }: { locale: string; s: SetupS
 }
 
 /** The box's two ways in: we set it up (first), or the owner signs up alone. */
-function SignupBox({ locale, t, s, autoFocus }: { locale: string; t: QuickSignupStrings; s: SetupStrings; autoFocus?: boolean }) {
+function SignupBox({ locale, t, s, autoFocus, self }: { locale: string; t: QuickSignupStrings; s: SetupStrings; autoFocus?: boolean; self?: { n: number; name: string } }) {
   const [mode, setMode] = useState<"setup" | "self">("setup");
+  // "Sign up" in the menu, or "I'd rather sign up myself" in the preview.
+  const n = self?.n ?? 0;
+  useEffect(() => {
+    if (n) setMode("self");
+  }, [n]);
   const tab = (m: "setup" | "self", label: string) => (
     <button
       type="button"
@@ -301,7 +322,7 @@ function SignupBox({ locale, t, s, autoFocus }: { locale: string; t: QuickSignup
       <h2 className="mt-4 font-serif text-xl font-bold leading-snug text-ink-900 sm:text-2xl">{mode === "setup" ? s.formTitle : t.title}</h2>
       <p className="mt-1 text-sm text-ink-500">{mode === "setup" ? s.formSub : t.sub}</p>
       <div className="mt-4">
-        {mode === "setup" ? <SetupForm locale={locale} s={s} autoFocus={autoFocus} /> : <QuickSignupForm locale={locale} t={t} />}
+        {mode === "setup" ? <SetupForm locale={locale} s={s} autoFocus={autoFocus} /> : <QuickSignupForm key={n} locale={locale} t={t} autoFocus={n > 0} initialName={self?.name} />}
       </div>
     </div>
   );
@@ -365,17 +386,70 @@ function HelpLine({ locale, t, dark }: { locale: string; t: QuickSignupStrings; 
 export function BusinessQuickSignup({ locale }: { locale: string }) {
   const t = quickSignupStrings(locale);
   const s = setupStrings(locale);
+  const p = previewStrings(locale);
+  const [preview, setPreview] = useState<{ name: string; kind: PreviewKind } | null>(null);
+  const [self, setSelf] = useState({ n: 0, name: "" });
+
+  const showSelf = useCallback((name: string) => {
+    setPreview(null);
+    track("self");
+    setSelf((r) => ({ n: r.n + 1, name }));
+    document.getElementById(HERO_ID)?.scrollIntoView({ block: "start" });
+  }, []);
+  const closePreview = useCallback(() => setPreview(null), []);
+
   useEffect(() => {
     track("view");
-  }, []);
+    if (window.location.hash === BUSINESS_SIGNUP_HASH) showSelf("");
+    const q = new URLSearchParams(window.location.search);
+    const name = cleanSalonName(q.get("demo"));
+    if (name.length >= 2) {
+      track("demo_open");
+      setPreview({ name, kind: PREVIEW_KINDS.find((k) => k === q.get("type")) ?? "nail" });
+    }
+    const onSignup = () => showSelf("");
+    window.addEventListener(BUSINESS_SIGNUP_EVENT, onSignup);
+    return () => window.removeEventListener(BUSINESS_SIGNUP_EVENT, onSignup);
+  }, [showSelf]);
   return (
     <div id={HERO_ID} className="mx-auto w-full max-w-md scroll-mt-24 lg:mx-0">
       <div className="rounded-3xl bg-white p-5 text-ink-900 shadow-[0_30px_70px_-30px_rgba(0,0,0,0.7)] ring-1 ring-[#e8d3a6]/60 sm:p-6">
-        <SignupBox locale={locale} t={t} s={s} />
+        <button
+          type="button"
+          onClick={() => {
+            track("demo_open");
+            setPreview({ name: "", kind: "nail" });
+          }}
+          className="mb-4 flex w-full items-center gap-3 rounded-2xl bg-gradient-to-r from-[#faf3e4] to-[#f3e4c4] px-4 py-3 text-left ring-1 ring-[#d9bd84] transition-transform hover:scale-[1.01]"
+        >
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#1a1326] text-[#e8d3a6]">
+            <Sparkles className="h-5 w-5" />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block font-bold leading-tight text-ink-900">{p.open}</span>
+            <span className="mt-0.5 block text-sm leading-tight text-[#75592a]">{p.openNote}</span>
+          </span>
+          <ArrowRight className="h-5 w-5 shrink-0 text-[#75592a]" />
+        </button>
+        <SignupBox locale={locale} t={t} s={s} self={self} />
       </div>
       <div className="mt-3">
         <HelpLine locale={locale} t={t} dark />
       </div>
+      {preview &&
+        createPortal(
+          <SalonPreview
+            locale={locale}
+            dong={guessCountry(locale) === "VN"}
+            initialName={preview.name}
+            initialKind={preview.kind}
+            onClose={closePreview}
+            onStep={track}
+            onSelf={showSelf}
+            form={(name) => <SetupForm locale={locale} s={s} initialName={name} />}
+          />,
+          document.body,
+        )}
     </div>
   );
 }
@@ -391,9 +465,19 @@ export function BusinessSignupDock({ locale }: { locale: string }) {
   useEffect(() => {
     const el = document.getElementById(HERO_ID);
     if (!el) return;
-    const io = new IntersectionObserver(([e]) => setShown(!e.isIntersecting && e.boundingClientRect.top < 0), { threshold: 0 });
+    const root = document.documentElement;
+    const io = new IntersectionObserver(([e]) => {
+      setShown(!e.isIntersecting && e.boundingClientRect.top < 0);
+      // On phones the floating chat button sat on the form's own button; the
+      // card has a chat button of its own.
+      if (e.isIntersecting) root.dataset.signupHero = "1";
+      else delete root.dataset.signupHero;
+    }, { threshold: 0 });
     io.observe(el);
-    return () => io.disconnect();
+    return () => {
+      io.disconnect();
+      delete root.dataset.signupHero;
+    };
   }, []);
 
   // Lift the floating chat button above the bar while the bar is up.
