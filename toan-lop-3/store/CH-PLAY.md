@@ -162,7 +162,7 @@ Tải file `.aab` lên Play Console → Phát hành → Tạo bản phát hành 
 
 **Nếu build báo lỗi 429 khi tải thư viện Maven Central:** dùng bản sao của Google (`maven-central.storage-download.googleapis.com`), đặt trong `~/.gradle/init.d/`.
 
-**Mỗi lần cập nhật:** tăng số phiên bản trong `pubspec.yaml` (hiện là `version: 1.0.0+2`; bản sau ví dụ `1.0.1+3`, số sau dấu `+` phải tăng).
+**Mỗi lần cập nhật:** tăng số phiên bản trong `pubspec.yaml` (hiện là `version: 1.0.0+3`; bản sau ví dụ `1.0.1+4`, số sau dấu `+` phải tăng).
 
 ## 8. Thứ tự đăng (lần đầu)
 

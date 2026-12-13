@@ -3,6 +3,7 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 
 import '../../app_state.dart';
+import '../../config.dart';
 import '../../logic/tutor.dart' show kTeacherName;
 import '../../services/tutor_voice.dart';
 import '../app_theme.dart';
@@ -146,7 +147,7 @@ class ParentScreen extends StatelessWidget {
                   _row('Tổng điểm', '${app.progress.totalPoints}'),
                   _row('Chuỗi ngày học', '${app.streak} (dài nhất ${app.progress.bestStreak})'),
                   _row('Số ngày đã học', '${app.progress.activeDays.length}'),
-                  _row('Gói', app.isVip ? 'VIP' : 'Miễn phí'),
+                  if (!AppConfig.allFree) _row('Gói', app.isVip ? 'VIP' : 'Miễn phí'),
                 ],
               ),
               _Card(

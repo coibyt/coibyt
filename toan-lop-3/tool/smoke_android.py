@@ -88,9 +88,9 @@ def shot(name):
 def tap(text, wait=5, scrolls=6):
     for _ in range(scrolls):
         hit = [n for n in nodes() if text.lower() in n[0].lower()]
-        hit = [n for n in hit if 150 < n[2] < 2200]
+        hit = [n for n in hit if 150 < n[2] < BOTTOM]
         # Ưu tiên đúng nguyên chữ của nút, rồi mới tới câu có chứa chữ đó (lời cô giáo).
-        hit = [n for n in hit if n[0].lower() == text.lower()] or hit
+        hit = [n for n in hit if n[0].lower() == text.lower()] or [n for n in hit if n[0].lower().startswith(text.lower())]
         if hit:
             n = min(hit, key=lambda n: n[3])
             sh("shell", "input", "tap", str(n[1]), str(n[2]))
@@ -120,7 +120,11 @@ sh("logcat", "-G", "8M")
 sh("logcat", "-c")
 live = subprocess.Popen(["adb", "logcat", "-v", "time"], stdout=open("smoke/logcat-day-du.txt", "wb"), stderr=subprocess.DEVNULL)
 note(sh("shell", "am", "start", "-W", "-n", f"{P}/vn.ongvang.toan_lop_3.MainActivity").stdout.decode())
+size = re.findall(r"(\d+)x(\d+)", sh("shell", "wm", "size").stdout.decode())
+BOTTOM = int(size[-1][1]) - 150 if size else 2100
 time.sleep(3)
+if any("responding" in n[0] for n in nodes()):  # trình khởi chạy của máy ảo chậm, không phải app
+    tap("Wait", scrolls=1)
 shot("mo-app")
 time.sleep(12)
 shot("trang-chu")

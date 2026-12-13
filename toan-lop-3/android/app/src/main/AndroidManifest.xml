@@ -36,6 +36,11 @@
         <meta-data
             android:name="flutterEmbedding"
             android:value="2" />
+        <!-- Bộ vẽ Impeller (OpenGLES) làm treo cả máy ảo Android khi mở màn hình chủ đề; Skia chạy hết mọi màn hình
+             (thử 13/12/2026, xem tool/smoke_android.py). Khi nâng Flutter phải chạy thử lại rồi mới bỏ dòng này. -->
+        <meta-data
+            android:name="io.flutter.embedding.android.EnableImpeller"
+            android:value="false" />
     </application>
     <!-- Required to query activities that can process text, see:
          https://developer.android.com/training/package-visibility and

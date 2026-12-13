@@ -22,10 +22,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { ten: swangle, api: 34, ram: 4096M, profile: pixel_6, impeller: "true", emu: "-no-window -gpu swangle_indirect -no-snapshot -noaudio -no-boot-anim" }
-          - { ten: guest, api: 34, ram: 4096M, profile: pixel_6, impeller: "true", emu: "-no-window -gpu guest -no-snapshot -noaudio -no-boot-anim" }
-          - { ten: skia, api: 30, ram: 2048M, profile: pixel_3a, impeller: "false", emu: "-no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim" }
-          - { ten: co-tieng, api: 34, ram: 4096M, profile: pixel_6, impeller: "true", emu: "-no-window -gpu swiftshader_indirect -no-snapshot -no-boot-anim" }
+          - { ten: moi-1, api: 34, ram: 4096M, profile: pixel_6 }
+          - { ten: moi-2, api: 34, ram: 4096M, profile: pixel_6 }
+          - { ten: yeu-1, api: 30, ram: 2048M, profile: pixel_3a }
+          - { ten: yeu-2, api: 30, ram: 2048M, profile: pixel_3a }
     defaults: { run: { working-directory: toan-lop-3 } }
     steps:
       - uses: actions/checkout@v4
@@ -38,11 +38,6 @@ jobs:
       - uses: subosito/flutter-action@v2
         with: { channel: stable, flutter-version: "3.47.9", cache: true }
       - run: flutter pub get
-      - name: Ban thu dung Skia thay Impeller (chi de chay thu)
-        if: matrix.impeller == 'false'
-        run: |
-          sed -i 's#</application>#<meta-data android:name="io.flutter.embedding.android.EnableImpeller" android:value="false" /></application>#' android/app/src/main/AndroidManifest.xml
-          grep -c EnableImpeller android/app/src/main/AndroidManifest.xml
       - name: Ban APK chay thu tren may ao
         run: flutter build apk --release --dart-define=ALL_FREE=true --target-platform android-x64
       - name: Quyen va phien ban
@@ -62,7 +57,6 @@ jobs:
           ram-size: ${{ matrix.ram }}
           cores: 3
           disable-animations: true
-          emulator-options: ${{ matrix.emu }}
           arch: x86_64
           profile: ${{ matrix.profile }}
           working-directory: toan-lop-3
