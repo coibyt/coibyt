@@ -132,6 +132,13 @@ Mẹo:
 Ra mắt Toán Lớp 3 & Tiếng Anh: video bài giảng cho mọi bài Toán lớp 3, chế độ song ngữ Toán + Tiếng Anh với giọng bản ngữ và gần 840 từ vựng, hơn 1000 bài luyện tập có lời giải từng bước, 65 đề kiểm tra, gameshow kiểm tra năng lực. Cô Mai đọc đề và giảng bằng giọng nói.
 ```
 
+## Cách dựng hiện nay (13/12/2026)
+
+- App trên Play Console: `com.babelisa.toanlop3`, tài khoản tổ chức VaraaAi.com.
+- Đẩy nhánh `toan3-ch-play` → GitHub Actions (`.github/workflows/toan3-android.yml`) kiểm thử, dựng `.aab`, chạy thử trên máy ảo
+  và để file ở bản phát hành tạm `toan3-build`. File này ký bằng khoá tạm; ký lại bằng khoá ở máy nhà rồi mới tải lên CH Play.
+- Bản phát hành không có quyền mạng và quyền mua hàng (xem `AndroidManifest.xml`).
+
 ## 7. Tạo file cài đặt (.aab) và ký số
 
 Bản này **mở miễn phí toàn bộ nội dung** (cờ `ALL_FREE`), không có mục mua VIP. Lý do: bán VIP cần máy chủ xác minh giao dịch Google Play mà dự án chưa có.

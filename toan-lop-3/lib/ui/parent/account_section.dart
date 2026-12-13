@@ -32,6 +32,18 @@ class AccountSection extends StatelessWidget {
               builder: (context, _) => _SyncBody(sync: sync),
             ),
         ]),
+        // CH Play yêu cầu chính sách quyền riêng tư xem được ngay trong ứng dụng.
+        _box([
+          const Text('Chính sách quyền riêng tư', style: h),
+          const SizedBox(height: 6),
+          const Text('Không quảng cáo. Không thu thập dữ liệu cá nhân của bé.'),
+          TextButton(
+            key: const ValueKey('btn-privacy'),
+            onPressed: () =>
+                Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const PrivacyPolicyScreen())),
+            child: const Text('Xem chính sách'),
+          ),
+        ]),
         // Bản miễn phí toàn bộ: không có mục mua VIP.
         if (!AppConfig.allFree)
           _box([
@@ -253,4 +265,53 @@ class _VipPurchaseScreenState extends State<VipPurchaseScreen> {
       ),
     );
   }
+}
+
+/// Chính sách quyền riêng tư, cùng nội dung với trang web/privacy.html (sửa ở cả hai nơi).
+class PrivacyPolicyScreen extends StatelessWidget {
+  const PrivacyPolicyScreen({super.key});
+
+  static const _parts = <(String, String)>[
+    (
+      'Ứng dụng dành cho ai',
+      'Toán Lớp 3 & Tiếng Anh: Cô Mai (nhà phát triển: VaraaAi.com) giúp học sinh lớp 3, khoảng 8–9 tuổi, '
+          'học và ôn luyện môn Toán, có sự đồng hành của cha mẹ.',
+    ),
+    (
+      'Không thu thập dữ liệu cá nhân',
+      'Ứng dụng không yêu cầu đăng ký, tên thật, email, số điện thoại, ảnh, vị trí, danh bạ hay micro. '
+          'Không có quảng cáo, không dùng công cụ theo dõi hay phân tích của bên thứ ba, '
+          'không gửi dữ liệu học tập của bé lên máy chủ.',
+    ),
+    (
+      'Dữ liệu lưu trên máy',
+      'Tiến độ học, điểm, sao, đồng vàng và cài đặt chỉ được lưu trên chính thiết bị. '
+          'Gỡ ứng dụng hoặc xoá dữ liệu ứng dụng là xoá toàn bộ thông tin này. '
+          'Bảng xếp hạng dùng nhân vật ảo và một biệt danh ngẫu nhiên, không nối với người chơi khác; '
+          'cha mẹ có thể tắt trong khu phụ huynh.',
+    ),
+    (
+      'Giọng nói',
+      'Giọng cô giáo được đóng gói sẵn. Ứng dụng có thể dùng bộ đọc văn bản có sẵn trên máy và không ghi âm bé.',
+    ),
+    ('Liên hệ', 'hello@babelisa.com\nBản đầy đủ: https://babelisa.com/lab/toan3-9yt2a3py/privacy.html'),
+  ];
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppBar(title: const Text('Chính sách quyền riêng tư')),
+    body: SafeArea(
+      child: ListView(
+        padding: const EdgeInsets.all(16),
+        children: [
+          for (final (title, body) in _parts) ...[
+            Text(title, style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w700)),
+            const SizedBox(height: 4),
+            SelectableText(body, style: const TextStyle(fontSize: 16, height: 1.5)),
+            const SizedBox(height: 16),
+          ],
+        ],
+      ),
+    ),
+  );
 }
