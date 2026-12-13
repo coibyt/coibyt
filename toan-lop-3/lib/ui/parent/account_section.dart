@@ -19,12 +19,12 @@ class AccountSection extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         _box([
-          const Text('Tài khoản & đồng bộ', style: h),
+          Text(sync == null ? 'Dữ liệu của bé' : 'Tài khoản & đồng bộ', style: h),
           const SizedBox(height: 6),
           if (sync == null)
             const Text(
-              'Bản này chạy offline: tiến độ chỉ lưu trên máy. '
-              '(Khi có máy chủ, build với --dart-define=API_BASE_URL=... để bật đăng nhập và đồng bộ.)',
+              'Ứng dụng học được cả khi không có mạng. Tiến độ của bé chỉ lưu trên máy này, '
+              'không gửi đi đâu. Gỡ ứng dụng là xoá hết dữ liệu.',
             )
           else
             ListenableBuilder(

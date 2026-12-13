@@ -138,8 +138,8 @@ class _BoardState extends State<_Board> {
                     padding: const EdgeInsets.all(12),
                     decoration: BoxDecoration(color: AppColors.skySoft, borderRadius: BorderRadius.circular(16)),
                     child: const Text(
-                      'Bảng xếp hạng THỬ: các bạn trong bảng là dữ liệu mẫu. '
-                      'Khi bố mẹ đăng nhập tài khoản, con sẽ thi đua với các bạn thật.',
+                      'Các bạn trong bảng là nhân vật ảo để con thi đua cho vui, '
+                      'không phải người thật.',
                       style: TextStyle(fontSize: 15),
                     ),
                   ),

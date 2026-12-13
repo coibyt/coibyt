@@ -170,7 +170,7 @@ class AppTitle extends StatelessWidget {
           colors: [Color(0xFFFFF6CC), Color(0xFFFFC93C), Color(0xFFFF9F1C)],
         ).createShader(r),
         child: Text(
-          'Ong Vàng Toán 3',
+          'Toán Lớp 3',
           textAlign: TextAlign.center,
           style: TextStyle(
             fontSize: size,
@@ -181,7 +181,7 @@ class AppTitle extends StatelessWidget {
         ),
       ),
       const Text(
-        'Lớp học Toán cùng cô Mai',
+        'Học Toán & Tiếng Anh cùng cô Mai',
         style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: Color(0xFFE9E2FF)),
       ),
     ],

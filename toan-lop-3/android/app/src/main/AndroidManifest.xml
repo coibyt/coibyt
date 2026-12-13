@@ -1,6 +1,12 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Bản CH Play miễn phí, không bán gì, không dùng mạng: bỏ các quyền do thư viện tự thêm.
+         Khi bán VIP hoặc nối máy chủ thì xoá hai dòng này. -->
+    <uses-permission android:name="com.android.vending.BILLING" tools:node="remove" />
+    <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
     <application
         android:label="Toán Lớp 3"
+        android:allowBackup="false"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

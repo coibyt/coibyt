@@ -90,7 +90,7 @@ class _OngVangAppState extends State<OngVangApp> {
             app: state,
             navigatorKey: _navigatorKey,
             child: MaterialApp(
-              title: 'Ong Vàng Toán 3',
+              title: 'Toán Lớp 3',
               navigatorKey: _navigatorKey,
               debugShowCheckedModeBanner: false,
               theme: buildAppTheme(),
