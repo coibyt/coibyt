@@ -1508,6 +1508,28 @@ const CITY_MATCH: Record<MarketId, RegExp> = {
   vn: /h[oồ]\s*ch[ií]\s*minh|hcm|s[aà]i\s*g[oò]n/i,
 };
 
+/** The directory page about the same city (or area) and service as /search?category=…&city=…, when it has enough
+ * salons to be indexed (the sitemap's rule). Google is sent there: both kinds of page were competing for the same
+ * searches, and the search page ranked lower (Search Console, 2026-12-13). */
+export function directoryTwin(category: string | null | undefined, city: string | null | undefined) {
+  if (!category || !city) return null;
+  const hit = matchArea(city);
+  const m = hit?.market ?? Object.values(MARKETS).find((mk) => CITY_MATCH[mk.id].test(city));
+  if (!m) return null;
+  const service = serviceSlugs(m).find((s) => SERVICE_CATEGORY[m.services[s]] === category);
+  if (!service) return null;
+  const place = hit?.area ?? m.city;
+  if (listingsFor(m, service, place).length + varaaaiSlugsFor(m, place).length < 3) return null;
+  return { market: m, path: pagePath(m, service, place) };
+}
+/** Canonical and hreflang of that page in this language; null when the page is not offered to Google in it. */
+export function directoryTwinSeo(category: string | null | undefined, city: string | null | undefined, locale: string) {
+  const twin = isDirectoryLocale(locale) ? directoryTwin(category, city) : null;
+  if (!twin) return null;
+  const seo = directorySeo(twin.market, twin.path, locale);
+  return seo.robots.index ? { path: twin.path, alternates: seo.alternates } : null;
+}
+
 /** Directory salons to show on the /search map for a visitor in `country`:
  * same city (when one is searched) and same category (when one is picked).
  * Null when there is no directory for that country, city or category. */

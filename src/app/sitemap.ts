@@ -7,7 +7,7 @@ import { courseImage } from "@/lib/academy/course-media";
 import { wikiAreaSitemap, wikiSitemap } from "@/lib/wiki/sitemap";
 import { listLibraryWebsites } from "@/lib/website-library";
 import { INDUSTRIES } from "@/lib/template-seo";
-import { MARKETS, OWN_LANGUAGE, countryOf, listingsFor, pagePath, places, profilePath, serviceSlugs, varaaaiSlugsFor, type Market } from "@/lib/listings";
+import { MARKETS, OWN_LANGUAGE, countryOf, directoryTwin, listingsFor, pagePath, places, profilePath, serviceSlugs, varaaaiSlugsFor, type Market } from "@/lib/listings";
 
 // Built from the database on every request, so a new salon, product or
 // fanpage post is in the sitemap the moment it goes live — no rebuild.
@@ -137,6 +137,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Only category × city pairs that actually have salons — empty landing
   // pages would just be thin content.
   const pairs = new Map<string, Date | undefined>();
+  const pairSalons = new Map<string, number>();
   const cities = new Map<string, Date | undefined>();
   const byCategory = new Map<string, Date | undefined>();
   const salonEntries: Entry[] = [];
@@ -201,6 +202,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       for (const c of b.categories) {
         const key = `${c.category.slug}|${b.city}`;
         pairs.set(key, latest(pairs.get(key), salonAt));
+        pairSalons.set(key, (pairSalons.get(key) ?? 0) + 1);
       }
     }
     for (const c of b.categories) byCategory.set(c.category.slug, latest(byCategory.get(c.category.slug), salonAt));
@@ -244,6 +246,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...[...cities].flatMap(([city, at]) => entry(qs(undefined, city), 0.7, "daily", at)),
     ...[...pairs].flatMap(([p, at]) => {
       const [slug, city] = p.split("|");
+      // The directory page about the same service and city is listed instead (see directoryTwin).
+      if (directoryTwin(slug, city) || (pairSalons.get(p) ?? 0) < 3) return [];
       return entry(qs(slug, city), 0.7, "daily", at);
     }),
     ...salonEntries,

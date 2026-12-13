@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Globe, MapPin, Newspaper, ShoppingBag, Store } from "lucide-react";
 import { prisma } from "@/lib/prisma";
 import { Link } from "@/i18n/navigation";
+import { directoryTwinSeo } from "@/lib/listings";
 import { categoryName } from "@/lib/category-names";
 import { alternatesFor } from "@/lib/seo";
 
@@ -183,7 +184,7 @@ export default async function SitemapPage({ params }: { params: Promise<{ locale
                 <ul className="mt-1.5 space-y-1.5 border-l border-ink-100 pl-5">
                   {sortedCategories.map((c) => (
                     <li key={c.slug}>
-                      <Link href={search(c.slug, city)} className={`${linkClass} text-xs`}>
+                      <Link href={directoryTwinSeo(c.slug, city, locale)?.path ?? search(c.slug, city)} className={`${linkClass} text-xs`}>
                         {c.name} · {city}
                       </Link>
                     </li>

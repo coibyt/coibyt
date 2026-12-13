@@ -9,7 +9,7 @@ import { searchSeo } from "@/lib/search-seo";
 import { categoryName } from "@/lib/category-names";
 import { formatMoney } from "@/lib/money";
 import { ogImage } from "@/lib/og-image";
-import { directoryPins, langOf, matchArea, varaaaiSlugsFor } from "@/lib/listings";
+import { directoryPins, directoryTwinSeo, langOf, matchArea, varaaaiSlugsFor } from "@/lib/listings";
 import { categoriesForTerm } from "@/lib/business-search";
 
 type Params = Promise<{ locale: string }>;
@@ -77,13 +77,18 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const sp = await searchParams;
-  const { seo, category, city } = await loadPage(locale, sp);
+  const { q, seo, category, city, country, results } = await loadPage(locale, sp);
   const path = searchHref({ category: category?.slug, city });
   const url = `${SITE}${localePrefix(locale)}${path}`;
+  // The directory has a page about the same service and city: that one is for Google.
+  const twin = q ? null : directoryTwinSeo(category?.slug, city, locale);
+  // A service in a city with hardly any salons to show is not worth a search result.
+  const thin =
+    !!category && !!city && results.length < 3 && !directoryPins({ country, city, category: category.slug, lang: langOf(locale) })?.others.length;
   return {
     title: seo.title,
     description: seo.description,
-    alternates: {
+    alternates: twin?.alternates ?? {
       canonical: url,
       languages: {
         vi: `${SITE}${path}`,
@@ -91,7 +96,7 @@ export async function generateMetadata({
         fi: `${SITE}/fi${path}`,
       },
     },
-    robots: seo.indexable ? { index: true, follow: true } : { index: false, follow: true },
+    robots: seo.indexable && !thin ? { index: true, follow: true } : { index: false, follow: true },
     openGraph: { title: seo.title, description: seo.description, url, siteName: "VaraaAi", type: "website", images: [ogImage(locale)] },
   };
 }
@@ -269,7 +274,7 @@ export default async function SearchPage({ params, searchParams }: { params: Par
                   {cities.map((c) => (
                     <Link
                       key={c}
-                      href={searchHref({ category: category?.slug, city: c, country: chosen })}
+                      href={directoryTwinSeo(category?.slug, c, locale)?.path ?? searchHref({ category: category?.slug, city: c, country: chosen })}
                       className={`rounded-full px-3 py-1.5 text-sm transition-colors ${
                         c === city ? "bg-primary-50 font-semibold text-primary-700" : "bg-mist-100 text-ink-700 hover:bg-primary-50"
                       }`}
@@ -290,7 +295,7 @@ export default async function SearchPage({ params, searchParams }: { params: Par
                   .slice(0, 6)
                   .map((c) => (
                     <li key={c.id}>
-                      <Link href={searchHref({ category: c.slug, city, country: chosen })} className="text-primary-700 hover:underline">
+                      <Link href={directoryTwinSeo(c.slug, city, locale)?.path ?? searchHref({ category: c.slug, city, country: chosen })} className="text-primary-700 hover:underline">
                         {categoryName(locale, c)}
                         {city ? (vi ? ` tại ${city}` : locale === "fi" ? ` – ${city}` : ` in ${city}`) : ""}
                       </Link>
