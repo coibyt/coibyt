@@ -29,9 +29,23 @@ def note(s):
     log.flush()
 
 
+DEAD = [0]
+
+
+def dead():
+    DEAD[0] += 1
+    if DEAD[0] >= 4:
+        note("MÁY ẢO TREO HẲN: dừng ở đây")
+        os._exit(0)
+
+
 def health():
     """Máy ảo còn trả lời không, app dùng bao nhiêu bộ nhớ."""
     if sh("shell", "echo", "ok", t=15).stdout.strip() != b"ok":
+        if not os.path.exists("smoke/may-chu.txt"):
+            top = subprocess.run("top -b -n1 | head -15; ls -t /tmp/android-*/emu* 2>/dev/null; dmesg 2>/dev/null | tail -5", shell=True, capture_output=True)
+            open("smoke/may-chu.txt", "wb").write(top.stdout)
+        dead()
         return "MÁY ẢO KHÔNG TRẢ LỜI"
     pid = sh("shell", "pidof", P, t=15).stdout.decode().strip()
     if not pid:
