@@ -44,7 +44,7 @@ Toán Lớp 3 & Tiếng Anh: Cô Mai là ứng dụng học Toán lớp 3 có c�
 
 🇬🇧 TOÁN + TIẾNG ANH (SONG NGỮ)
 • Bật một nút là bé vừa học Toán vừa học Tiếng Anh.
-• Mỗi câu hỏi có bản tiếng Anh; cô đọc tiếng Việt rồi đọc tiếng Anh bằng giọng bản ngữ.
+• Mỗi câu hỏi có bản tiếng Anh; cô đọc tiếng Việt rồi đọc tiếng Anh, phát âm chuẩn.
 • Làm đúng được khen bằng tiếng Anh kèm đáp án: "Excellent! Sixty-three."
 • Gần 840 từ vựng Toán tiếng Anh có hình minh hoạ (multiply, divide, circle, perimeter…), chạm để nghe phát âm.
 • Trò chơi ôn từ: nghe từ tiếng Anh, chọn nghĩa đúng.
@@ -77,13 +77,12 @@ Toán Lớp 3 & Tiếng Anh: Cô Mai là ứng dụng học Toán lớp 3 có c�
 Bảng nhân, bảng chia 2–9; nhân, chia số có nhiều chữ số; phép chia có dư; gấp, giảm một số lần; biểu thức số; các số đến 10 000 và 100 000; làm tròn số; chữ số La Mã; hình tròn, góc vuông, hình chữ nhật, hình vuông; chu vi, diện tích; mi-li-mét, gam, mi-li-lít, nhiệt độ; xem đồng hồ, tháng – năm, tiền Việt Nam; thống kê, khả năng xảy ra.
 
 👨‍👩‍👧 AN TOÀN CHO BÉ, YÊN TÂM CHO CHA MẸ
-• Không quảng cáo.
+• Không quảng cáo, không mua hàng trong ứng dụng.
 • Không thu thập dữ liệu cá nhân, tiến độ học lưu ngay trên máy.
 • Học được cả khi không có mạng.
 • Khu phụ huynh có cổng bảo vệ, xem tiến độ học của con.
 • Nhắc bé nghỉ mắt sau mỗi phiên học.
 
-Tải Toán Lớp 3 & Tiếng Anh: Cô Mai để bé học Toán lớp 3 vui như chơi, giỏi thêm Tiếng Anh và tự tin đạt điểm 10!
 ```
 
 ## 4. Từ khoá SEO

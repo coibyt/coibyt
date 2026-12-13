@@ -265,12 +265,13 @@ class ParentScreen extends StatelessWidget {
                     title: const Text('Đổi tên của bé'),
                     onTap: () => _editName(context, app),
                   ),
-                  ListTile(
-                    contentPadding: EdgeInsets.zero,
-                    leading: const Icon(Icons.menu_book_rounded),
-                    title: const Text('Đổi bộ sách'),
-                    onTap: () => pushScreen<void>(context, const BookPickerScreen(popOnPick: true)),
-                  ),
+                  if (app.readyBooks.length > 1)
+                    ListTile(
+                      contentPadding: EdgeInsets.zero,
+                      leading: const Icon(Icons.menu_book_rounded),
+                      title: const Text('Đổi bộ sách'),
+                      onTap: () => pushScreen<void>(context, const BookPickerScreen(popOnPick: true)),
+                    ),
                   ListTile(
                     contentPadding: EdgeInsets.zero,
                     leading: const Icon(Icons.delete_outline_rounded, color: AppColors.tryAgain),

@@ -48,7 +48,7 @@ jobs:
           arch: x86_64
           profile: pixel_6
           working-directory: toan-lop-3
-          script: bash tool/smoke_android.sh
+          script: python3 tool/smoke_android.py
       - name: Dua file ra
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |

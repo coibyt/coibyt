@@ -77,6 +77,9 @@ class AppState extends ChangeNotifier {
     calendar = await content.loadCalendar();
     final raw = store.get(progressKey);
     progress = raw == null ? Progress() : Progress.fromJson(jsonDecode(raw) as Map<String, dynamic>);
+    // Mới có một bộ sách thì vào thẳng trang chủ, không bắt bé chọn.
+    final ready = readyBooks;
+    if (ready.length == 1) progress.bookId ??= ready.single.id;
     _vip = store.get(vipKey) == 'true';
     _vipUntil = DateTime.tryParse(store.get(vipUntilKey) ?? '');
     regenHearts(progress, now());
@@ -485,6 +488,9 @@ class AppState extends ChangeNotifier {
     calendar = await content.loadCalendar();
     notifyListeners();
   }
+
+  /// Các bộ sách đã có bài học.
+  List<Book> get readyBooks => [for (final b in catalog.books) if (b.chapters.isNotEmpty) b];
 
   Book? get book {
     final id = progress.bookId;
